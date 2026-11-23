@@ -105,5 +105,6 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 - [ ] Cek ulang 10 soal dan pilihan pengecoh di `data/bank-soal-contoh.json`
 - [ ] Ubah desain `design/Main.dc.html` menjadi halaman Next.js
 - [ ] Buat soal audio untuk 聴解
+- [ ] Latihan kosakata punya pilihan materi (N5+N4, N5, N4, 17 tema di `VK_TEMA` pada `web/assets/kosakata-asal.js`, istilah kerja SSW di `web/assets/kosakata-ssw.js`). Baru bidang 介護 (42 istilah, PERLU DICEK); 14 bidang lain masih "segera hadir". Pembagian tema disusun manual, perlu dicek.
 - [ ] Buat ikon aplikasi (simbol saja, bentuk kotak)
 - [ ] Cek data penjelasan kartu kosakata: `web/assets/kosakata-asal.js` (arti tiap kanji, kata serapan, kanji asli kata hiragana, ko-so-a-do) dan `web/assets/kosakata-contoh.js` (asal bentuk 448 kanji `VK_JI`, alasan 447 kata gabungan `VK_GAB`, 1.283 contoh kalimat `VK_EX` dengan furigana `漢字{かんじ}`), plus 52 `VK_MNEMO` di `web/index.html`. Atas permintaan pemilik: penjelasan memakai asal huruf/asal kata/sejarah (bukan "tulis 3x"), tiap penjelasan diberi 1 contoh kalimat singkat, kata seru dan kata keterangan tanpa asal kata (やっぱり, もう, とても, ...) tidak diberi penjelasan. File contoh dimuat saat kartu pertama kali dijawab (±60 KB setelah dikompres).
