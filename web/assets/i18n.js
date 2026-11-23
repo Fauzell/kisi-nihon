@@ -70,7 +70,7 @@
     ['kata dari daftar kosakata JLPT.','語（JLPT語彙リストより）','words from the JLPT vocabulary list.'],
 
     // --- beranda ---
-    ['Selamat pagi','おはようございます','Good morning'], ['Selamat siang','こんにちは','Good afternoon'], ['Selamat malam','こんばんは','Good evening'],
+    ['Selamat pagi','おはようございます','Good morning'], ['Selamat siang','こんにちは','Good day'], ['Selamat sore','こんにちは','Good afternoon'], ['Selamat malam','こんばんは','Good evening'],
     [', yuk lanjut latihan hari ini.','、今日も練習を続けましょう。',', let’s keep practicing today.'],
     ['Menu utama latihan','練習メニュー','Practice menu'], ['Mulai Latihan Soal','問題練習を始める','Start practice questions'],
     ['JFT-Basic A2 & SSW per bidang','JFT-Basic A2・分野別特定技能','JFT-Basic A2 & SSW by field'], ['Bank Kosakata','語彙バンク','Vocabulary Bank'], ['Akses Modul','モジュールを開く','Open modules'],

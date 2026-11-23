@@ -955,6 +955,15 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
       hub = document.getElementById('latihan'), latihan = document.getElementById('latihan-jft'),
       masuk = document.getElementById('masuk'), profil = document.getElementById('profil'), ubahprofil = document.getElementById('ubahprofil');
   var curView = null;
+  /* Sapaan Beranda mengikuti jam di HP pengguna; diperbarui tiap menit selama Beranda terbuka.
+     Jepang: おはよう 04–10, こんにちは 11–17, こんばんは 18–03.
+     Indonesia: pagi 04–10, siang 11–14, sore 15–17, malam 18–03. */
+  function greet(){
+    var hr = new Date().getHours(), malam = hr >= 18 || hr < 4;
+    document.getElementById('greet-jp').textContent = malam ? 'こんばんは' : hr < 11 ? 'おはよう' : 'こんにちは';
+    document.getElementById('greet-id').textContent = malam ? 'Selamat malam' : hr < 11 ? 'Selamat pagi' : hr < 15 ? 'Selamat siang' : 'Selamat sore';
+  }
+  setInterval(function(){ if (curView === 'beranda') greet(); }, 60000);
   function route(){
     var h = location.hash;
     var view = h === '#beranda' ? 'beranda' : h === '#latihan' ? 'hub' : h === '#latihan-jft' ? 'latihan' : (h === '#masuk' || h === '#daftar') ? 'masuk' : h === '#profil' ? 'profil' : h === '#ubah-profil' ? 'ubah' : 'landing';
@@ -967,9 +976,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
     document.body.classList.toggle('app', view === 'beranda' || view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah');
     if (view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah') window.scrollTo(0, 0);
     if (view === 'beranda'){
-      var hr = new Date().getHours();
-      document.getElementById('greet-jp').textContent = hr < 11 ? 'おはよう' : (hr < 18 ? 'こんにちは' : 'こんばんは');
-      document.getElementById('greet-id').textContent = hr < 11 ? 'Selamat pagi' : (hr < 18 ? 'Selamat siang' : 'Selamat malam');
+      greet();
       window.scrollTo(0, 0);
     } else if (view === 'latihan'){
       lxEnter(); window.scrollTo(0, 0);
