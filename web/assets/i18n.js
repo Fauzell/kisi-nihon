@@ -110,6 +110,8 @@
     ['Akun','アカウント','Account'], ['Ubah','編集','Edit'], ['Ubah profil','プロフィール編集','Edit profile'], ['[Nama]','[名前]','[Name]'],
     ['[email] · Peserta JFT-Basic A2','[email]・JFT-Basic A2 受験者','[email] · JFT-Basic A2 participant'],
     ['Data untuk sertifikat','結果通知書の情報','Details for the result sheet'],
+    ['Data profil','プロフィール情報','Profile details'],
+    ['Untuk sertifikat','結果通知書用','For the certificate'],
     ['Dipakai di lembar hasil Simulasi JFT. Isi sesuai paspor.','JFT模擬試験の結果通知書に表示されます。パスポートの通り入力してください。','Shown on the JFT mock test result sheet. Fill in as on your passport.'],
     ['Nama lengkap','氏名','Full name'], ['Kewarganegaraan','国籍','Nationality'], ['Tanggal lahir','生年月日','Date of birth'], ['Jenis kelamin','性別','Sex'],
     ['Lokasi ujian','受験地','Test location'], ['Foto','写真','Photo'], ['Foto profil','プロフィール写真','Profile photo'], ['Belum diisi','未入力','Not filled'],
