@@ -1,0 +1,59 @@
+{
+ "n": "Saifu",
+ "s": [
+  [
+   {
+    "q": "「財布」の読み方は？",
+    "o": [
+     "さいふ",
+     "ざいふ",
+     "たからぬの",
+     "さいぬの"
+    ],
+    "a": 0,
+    "e": "財布 = さいふ (dompet)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   },
+   {
+    "q": "「時計」の読み方は？",
+    "o": [
+     "じけい",
+     "とけい",
+     "ときけい",
+     "とけ"
+    ],
+    "a": 1,
+    "e": "時計 = とけい (jam / arloji)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   },
+   {
+    "q": "「去年」の読み方は？",
+    "o": [
+     "さくねん",
+     "さるとし",
+     "きょねん",
+     "きょうねん"
+    ],
+    "a": 2,
+    "e": "去年 = きょねん (tahun lalu)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   },
+   {
+    "q": "「親切」の読み方は？",
+    "o": [
+     "しんぜつ",
+     "おやせつ",
+     "しんきり",
+     "しんせつ"
+    ],
+    "a": 3,
+    "e": "親切 = しんせつ (baik hati)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   }
+  ]
+ ]
+}

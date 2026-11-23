@@ -1,0 +1,89 @@
+{
+ "n": "Sarada",
+ "s": [
+  [
+   {
+    "q": "さかなやかいが（　）、おいしいですね。",
+    "o": [
+     "うつくしくて",
+     "まずくて",
+     "ふるくて",
+     "しんせんで"
+    ],
+    "a": 3,
+    "e": "新鮮 (しんせん) = segar. “Ikan dan kerang segar, enak.”",
+    "i": 32,
+    "t": "Ikan dan kerang (…), enak ya."
+   },
+   {
+    "q": "つぎは（　）きってくださいね。",
+    "o": [
+     "かならず",
+     "ぜひ",
+     "さっき",
+     "ぜんぜん"
+    ],
+    "a": 0,
+    "e": "必ず (かならず) = pasti. “Lain kali pastikan dimatikan.”",
+    "i": 33,
+    "t": "Lain kali (…) matikan ya."
+   },
+   {
+    "q": "わたしは１１じから７じまで（　）。",
+    "o": [
+     "あびます",
+     "ねます",
+     "のぼります",
+     "おどります"
+    ],
+    "a": 1,
+    "e": "寝る (ねる) = tidur.",
+    "i": 34,
+    "t": "Saya (…) dari jam 11 sampai jam 7."
+   }
+  ],
+  [
+   {
+    "q": "A：マリンモールはどうですか？B：ちょっと（　）、安いですよ。",
+    "o": [
+     "べんりだけど",
+     "べんりで",
+     "ふべんだけど",
+     "ふべんで"
+    ],
+    "a": 2,
+    "e": "不便 (ふべん) = kurang praktis; だけど = tapi. “Kurang praktis, tapi murah.”",
+    "i": 35,
+    "t": "A: Bagaimana Marine Mall? B: Agak (…), tapi murah.",
+    "b": "Adj + けど / だけど = tetapi. ふべんだけど、安い."
+   },
+   {
+    "q": "A：これ、食べないですか？B：アレルギーが（　）、えびが食べられないんです。",
+    "o": [
+     "いるので",
+     "ですから",
+     "あるし",
+     "あるので"
+    ],
+    "a": 3,
+    "e": "〜ので = karena. アレルギーがある = punya alergi.",
+    "i": 36,
+    "t": "A: Tidak makan ini? B: Karena (…) alergi, saya tidak bisa makan udang.",
+    "b": "Bentuk biasa + ので = karena ~ (alasan, lebih sopan dari から)."
+   },
+   {
+    "q": "A：どこに行きたいですか？B：山に（　）。",
+    "o": [
+     "のぼります",
+     "およぎます",
+     "あそびます",
+     "はしります"
+    ],
+    "a": 0,
+    "e": "山に登る (のぼる) = mendaki gunung.",
+    "i": 37,
+    "t": "A: Ingin pergi ke mana? B: (…) gunung."
+   }
+  ]
+ ]
+}

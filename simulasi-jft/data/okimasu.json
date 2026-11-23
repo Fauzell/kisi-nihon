@@ -1,0 +1,77 @@
+{
+ "n": "Okimasu",
+ "s": [
+  [
+   {
+    "q": "「新しい」の読み方は？",
+    "o": [
+     "あたらい",
+     "あたらしい",
+     "しんしい",
+     "にしい"
+    ],
+    "a": 1,
+    "e": "新しい = あたらしい (baru)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   },
+   {
+    "q": "「注意」の読み方は？",
+    "o": [
+     "ちゅうじ",
+     "ちゅい",
+     "ちゅうい",
+     "じゅうい"
+    ],
+    "a": 2,
+    "e": "注意 = ちゅうい (hati-hati)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   }
+  ],
+  [
+   {
+    "q": "A：ここはあさくさです。B：わー（　）町ですね。",
+    "o": [
+     "にぎやかで",
+     "にぎやか",
+     "にぎやかの",
+     "にぎやかな"
+    ],
+    "a": 3,
+    "e": "にぎやか (ramai) kata sifat-na: sebelum kata benda tambah な. “Wah, kotanya ramai.”",
+    "i": 3,
+    "t": "A: Ini Asakusa. B: Wah, kotanya (…) ya.",
+    "b": "Kata sifat-na + な + kata benda. にぎやか → にぎやかな町."
+   },
+   {
+    "q": "これは日本へ行く前に、父が買って（　）。",
+    "o": [
+     "くれました",
+     "あげました",
+     "もらいました",
+     "いただきました"
+    ],
+    "a": 0,
+    "e": "くれる = (orang lain) memberi kepada saya. “Ini dibelikan ayah sebelum saya ke Jepang.”",
+    "i": 4,
+    "t": "Ini, ayah (…) belikan sebelum saya pergi ke Jepang.",
+    "b": "AがBに V-てくれる = A melakukan ~ untuk saya. あげる: saya ke orang lain. もらう: saya menerima."
+   },
+   {
+    "q": "A：今日の試験はどうでしたか？B：よく（　）、ぜんぜんだめでした。",
+    "o": [
+     "勉強したから",
+     "勉強したのに",
+     "勉強したら",
+     "勉強したり"
+    ],
+    "a": 1,
+    "e": "〜のに = padahal. “Padahal sudah belajar, hasilnya buruk.”",
+    "i": 5,
+    "t": "A: Bagaimana ujian hari ini? B: (…) hasilnya sama sekali tidak bagus.",
+    "b": "〜のに = padahal / meskipun (hasil berlawanan dengan harapan)."
+   }
+  ]
+ ]
+}

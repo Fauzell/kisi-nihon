@@ -1,0 +1,59 @@
+{
+ "n": "Jitensha",
+ "s": [
+  [
+   {
+    "q": "「忙しい」の読み方は？",
+    "o": [
+     "いそぐしい",
+     "いそがい",
+     "いそがしい",
+     "いそかしい"
+    ],
+    "a": 2,
+    "e": "忙しい = いそがしい (sibuk)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   },
+   {
+    "q": "「図書館」の読み方は？",
+    "o": [
+     "ずしょかん",
+     "としょうかん",
+     "としょかい",
+     "としょかん"
+    ],
+    "a": 3,
+    "e": "図書館 = としょかん (perpustakaan)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   },
+   {
+    "q": "「天気」の読み方は？",
+    "o": [
+     "てんき",
+     "でんき",
+     "てんぎ",
+     "あまき"
+    ],
+    "a": 0,
+    "e": "天気 = てんき (cuaca)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   },
+   {
+    "q": "「映画」の読み方は？",
+    "o": [
+     "えが",
+     "えいが",
+     "えいか",
+     "うつが"
+    ],
+    "a": 1,
+    "e": "映画 = えいが (film)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   }
+  ]
+ ]
+}

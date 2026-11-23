@@ -1,0 +1,102 @@
+{
+ "n": "Shatsu",
+ "s": [
+  [
+   {
+    "q": "朝からつめたい（　）がふいています。",
+    "o": [
+     "雨",
+     "雪",
+     "風",
+     "雷"
+    ],
+    "a": 2,
+    "e": "風 (かぜ) = angin. 風がふく = angin bertiup.",
+    "i": 19,
+    "t": "Sejak pagi (…) dingin bertiup."
+   },
+   {
+    "q": "父は毎日車を（　）します。",
+    "o": [
+     "運送",
+     "運動",
+     "運話",
+     "運転"
+    ],
+    "a": 3,
+    "e": "運転 (うんてん) = mengemudi. 車を運転する.",
+    "i": 20,
+    "t": "Ayah setiap hari (…) mobil."
+   }
+  ],
+  [
+   {
+    "q": "A：ベジタリアンのメニューが（　）？B：はい、こちらへどうぞ。",
+    "o": [
+     "ありますか",
+     "なりますか",
+     "いきますか",
+     "しますか"
+    ],
+    "a": 0,
+    "e": "あります = ada. “Apakah ada menu vegetarian?”",
+    "i": 21,
+    "t": "A: Menu vegetarian (…)? B: Ya, silakan ke sini."
+   },
+   {
+    "q": "A：メイさんは日本に（　）どのくらいですか？B：３か月になります。",
+    "o": [
+     "行く",
+     "来て",
+     "して",
+     "いて"
+    ],
+    "a": 1,
+    "e": "来て (きて) = sejak datang. “Sudah berapa lama sejak datang ke Jepang?”",
+    "i": 22,
+    "t": "A: Sudah berapa lama (…) di Jepang? B: Sudah 3 bulan.",
+    "b": "V-て + どのくらい = sudah berapa lama sejak ~."
+   },
+   {
+    "q": "A：これは私が昨日つくったケーキです。B：ええ。（　）ケーキですね。",
+    "o": [
+     "おもしろい",
+     "にがて",
+     "おいしそうな",
+     "おいしそう"
+    ],
+    "a": 2,
+    "e": "おいしそう = kelihatannya enak; sebelum kata benda tambah な.",
+    "i": 23,
+    "t": "A: Ini kue buatan saya kemarin. B: Wah, kue yang (…).",
+    "b": "Adj-い (tanpa い) / V-ます (tanpa ます) + そう = kelihatannya ~. Sebelum benda: そうな."
+   },
+   {
+    "q": "A：キムさん、日本語がじょうずですね。B：（　）読むのはにがてなんです。",
+    "o": [
+     "頭がいい",
+     "えらい",
+     "そうです",
+     "まだまだです"
+    ],
+    "a": 3,
+    "e": "まだまだです = masih jauh (merendah). Cara sopan membalas pujian.",
+    "i": 24,
+    "t": "A: Bahasa Jepangmu pandai. B: (…) Membaca masih sulit."
+   },
+   {
+    "q": "A：昨日から、のどがいたいです。B：（　）あたたかいお茶を飲んだほうがいいですよ。",
+    "o": [
+     "それはいけませんね",
+     "そんなことない",
+     "いやになる",
+     "そうしましょう"
+    ],
+    "a": 0,
+    "e": "それはいけませんね = wah, kasihan / gawat. Respons simpati.",
+    "i": 25,
+    "t": "A: Ada apa? B: Sejak kemarin tenggorokan sakit. A: (…) Lebih baik minum teh hangat."
+   }
+  ]
+ ]
+}

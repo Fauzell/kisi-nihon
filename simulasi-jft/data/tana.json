@@ -1,0 +1,89 @@
+{
+ "n": "Tana",
+ "s": [
+  [
+   {
+    "q": "へやの（　）を消してください。",
+    "o": [
+     "くつした",
+     "エアコン",
+     "ハンカチ",
+     "メニュー"
+    ],
+    "a": 1,
+    "e": "エアコン = AC. 消す = mematikan.",
+    "i": 38,
+    "t": "Tolong matikan (…) di ruangan."
+   },
+   {
+    "q": "まだ勉強していないので、明日のしけんは（　）です。",
+    "o": [
+     "べんり",
+     "だいじ",
+     "しんぱい",
+     "すき"
+    ],
+    "a": 2,
+    "e": "心配 (しんぱい) = khawatir.",
+    "i": 39,
+    "t": "Saya belum belajar, jadi ujian besok (…)."
+   },
+   {
+    "q": "ここでは、けいたいでんわを（　）でください。",
+    "o": [
+     "使います",
+     "使って",
+     "使う",
+     "使わない"
+    ],
+    "a": 3,
+    "e": "V-ない＋でください = tolong jangan ... “Jangan pakai ponsel di sini.”",
+    "i": 40,
+    "t": "Di sini, tolong (…) ponsel.",
+    "b": "V-ない + でください = tolong jangan ~."
+   }
+  ],
+  [
+   {
+    "q": "A：週末はすごくこんでいたので、へいじつに（　）。",
+    "o": [
+     "行ったほうがいいです",
+     "行かないほうがいいです",
+     "行ってもいいです",
+     "行きたくないです"
+    ],
+    "a": 0,
+    "e": "〜たほうがいい = sebaiknya. “Karena ramai, sebaiknya pergi di hari kerja.”",
+    "i": 41,
+    "t": "A: Akhir pekan sangat ramai, jadi (…) di hari kerja.",
+    "b": "V-た + ほうがいい = sebaiknya ~. V-ない + ほうがいい = sebaiknya tidak ~."
+   },
+   {
+    "q": "A：けんろくえんがゆうめいですよ。（　）行ってみてください。",
+    "o": [
+     "たしか",
+     "ぜひ",
+     "ぜんぜん",
+     "あまり"
+    ],
+    "a": 1,
+    "e": "ぜひ = sangat dianjurkan. “Silakan dicoba kunjungi.”",
+    "i": 42,
+    "t": "A: Kenrokuen terkenal. (…) cobalah pergi."
+   },
+   {
+    "q": "B：さとうさんですね。A：かとうです。B：（　）、かとうさんですね。",
+    "o": [
+     "ありがとう",
+     "おめでとう",
+     "しつれいしました",
+     "おねがいします"
+    ],
+    "a": 2,
+    "e": "失礼しました = mohon maaf (salah dengar nama).",
+    "i": 43,
+    "t": "B: Anda Pak Sato ya. A: Kato. B: (…), Pak Kato ya."
+   }
+  ]
+ ]
+}

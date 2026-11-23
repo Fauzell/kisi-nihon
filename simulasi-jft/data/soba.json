@@ -1,0 +1,89 @@
+{
+ "n": "Soba",
+ "s": [
+  [
+   {
+    "q": "さとうを入れすぎて、（　）なりました。",
+    "o": [
+     "にがく",
+     "あまく",
+     "ほそく",
+     "たかく"
+    ],
+    "a": 1,
+    "e": "甘い (あまい) = manis. Kebanyakan gula jadi manis.",
+    "i": 26,
+    "t": "Kebanyakan gula, jadi (…).",
+    "b": "V-ます (tanpa ます) + すぎる = terlalu ~. すぎて、Adj-く + なる = jadi ~."
+   },
+   {
+    "q": "カラオケ大会に参加したい人は、お金を（　）ください。",
+    "o": [
+     "たすけて",
+     "もらって",
+     "はらって",
+     "かえして"
+    ],
+    "a": 2,
+    "e": "払う (はらう) = membayar. “Yang ingin ikut, tolong bayar.”",
+    "i": 27,
+    "t": "Yang ingin ikut lomba karaoke, tolong (…) uangnya."
+   },
+   {
+    "q": "がっこうの（　）しきは明日です。",
+    "o": [
+     "合格",
+     "生まれる",
+     "運転",
+     "卒業"
+    ],
+    "a": 3,
+    "e": "卒業 (そつぎょう) = lulus. 卒業式 = upacara kelulusan.",
+    "i": 28,
+    "t": "Upacara (…) sekolah adalah besok."
+   }
+  ],
+  [
+   {
+    "q": "A：日曜日にさくら公園にお祭りが（　）。一緒に行きませんか？",
+    "o": [
+     "あります",
+     "います",
+     "かえります",
+     "いきます"
+    ],
+    "a": 0,
+    "e": "ある dipakai untuk acara/benda. “Hari Minggu ada festival di taman.”",
+    "i": 29,
+    "t": "A: Hari Minggu di taman Sakura (…) festival. Mau ikut?",
+    "b": "ある untuk acara/benda: お祭りがあります = ada / diadakan festival."
+   },
+   {
+    "q": "A：マリさん、この写真は（　）ですか。B：ははです。",
+    "o": [
+     "いつ",
+     "だれ",
+     "どこ",
+     "なに"
+    ],
+    "a": 1,
+    "e": "だれ = siapa. Jawabannya orang (ibu).",
+    "i": 30,
+    "t": "A: Maria, ini foto (…)? B: Ibu saya."
+   },
+   {
+    "q": "A：ひさしぶりですね。お元気ですか？B：（　）。",
+    "o": [
+     "いいえげんきです",
+     "きをつけて",
+     "おかげさまで",
+     "ごめんなさい"
+    ],
+    "a": 2,
+    "e": "おかげさまで = berkat Anda (saya baik). Jawaban sopan.",
+    "i": 31,
+    "t": "A: Lama tidak bertemu. Apa kabar? B: (…)."
+   }
+  ]
+ ]
+}

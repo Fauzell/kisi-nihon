@@ -1,0 +1,89 @@
+{
+ "n": "Kawaii",
+ "s": [
+  [
+   {
+    "q": "このきかいの使いかたを（　）くれませんか。",
+    "o": [
+     "教えて",
+     "覚えて",
+     "忘れて",
+     "買って"
+    ],
+    "a": 0,
+    "e": "教える (おしえる) = mengajarkan. “Bisakah mengajarkan cara memakai mesin ini?”",
+    "i": 14,
+    "t": "Tolong (…) cara memakai mesin ini.",
+    "b": "V-て + くれませんか = Maukah Anda ~ untuk saya? (permintaan)"
+   },
+   {
+    "q": "A：こうじょうでは、（　）仕事をしていますか？B：ぶひんをチェックしています。",
+    "o": [
+     "こんな",
+     "どんな",
+     "そんな",
+     "あんな"
+    ],
+    "a": 1,
+    "e": "どんな = seperti apa. Menanyakan jenis pekerjaan.",
+    "i": 15,
+    "t": "A: Di pabrik, Anda mengerjakan pekerjaan (…)? B: Saya memeriksa komponen."
+   },
+   {
+    "q": "「自然」の読み方は？",
+    "o": [
+     "しせん",
+     "じぜん",
+     "しぜん",
+     "じゆう"
+    ],
+    "a": 2,
+    "e": "自然 = しぜん (alami / alam)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   }
+  ],
+  [
+   {
+    "q": "A：日曜日になにをしましたか。B：しごとしましたから、とても（　）。",
+    "o": [
+     "おもしろかったです",
+     "うれしかったです",
+     "たのしかったです",
+     "いそがしかったです"
+    ],
+    "a": 3,
+    "e": "忙しい (いそがしい) = sibuk. “Karena bekerja, saya sibuk sekali.”",
+    "i": 16,
+    "t": "A: Hari Minggu Anda ngapain? B: Karena bekerja, saya sangat (…)."
+   },
+   {
+    "q": "A：アグスです。B：きれいな名前ですね。（　）A：「8月に生まれた子」という意味です。",
+    "o": [
+     "どういういみですか",
+     "とかいてありますか",
+     "とよみますか",
+     "どこですか"
+    ],
+    "a": 0,
+    "e": "どういう意味ですか = artinya apa? Lawan bicara lalu menjelaskan arti nama.",
+    "i": 17,
+    "t": "A: Saya Agus. B: Nama yang indah. (…) A: Artinya “anak yang lahir di bulan Agustus”."
+   },
+   {
+    "q": "A：あたらしいしごとはどうですか。B：たいへんです。（　）がんばります。",
+    "o": [
+     "あの",
+     "でも",
+     "すみません",
+     "だから"
+    ],
+    "a": 1,
+    "e": "でも = tetapi. “Berat, tapi saya akan berusaha.”",
+    "i": 18,
+    "t": "A: Bagaimana pekerjaan baru? B: Berat. (…) saya akan berusaha.",
+    "b": "でも = tetapi (di awal kalimat). Bandingkan だから = karena itu."
+   }
+  ]
+ ]
+}

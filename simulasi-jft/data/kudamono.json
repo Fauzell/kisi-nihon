@@ -1,0 +1,59 @@
+{
+ "n": "Kudamono",
+ "s": [
+  [
+   {
+    "q": "「果物」の読み方は？",
+    "o": [
+     "くだもの",
+     "かもの",
+     "くだもつ",
+     "はたもの"
+    ],
+    "a": 0,
+    "e": "果物 = くだもの (buah-buahan)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   },
+   {
+    "q": "「今週」の読み方は？",
+    "o": [
+     "こんしゅ",
+     "こんしゅう",
+     "いましゅう",
+     "きんしゅう"
+    ],
+    "a": 1,
+    "e": "今週 = こんしゅう (minggu ini)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   },
+   {
+    "q": "「送ります」の読み方は？",
+    "o": [
+     "おこります",
+     "とどけます",
+     "おくります",
+     "そうります"
+    ],
+    "a": 2,
+    "e": "送ります = おくります (mengirim)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   },
+   {
+    "q": "「働きます」の読み方は？",
+    "o": [
+     "はたきます",
+     "うごきます",
+     "どうきます",
+     "はたらきます"
+    ],
+    "a": 3,
+    "e": "働きます = はたらきます (bekerja)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   }
+  ]
+ ]
+}

@@ -1,0 +1,165 @@
+/* KISI NIHON · simulasi JFT-Basic A2
+   Soal tidak lagi ditulis di file ini: daftar paket ada di data/index.json,
+   isi tiap paket ada di data/<nama-paket>.json. */
+let P=[];                 // daftar paket dari data/index.json
+const PK={};              // cache paket yang sudah dimuat
+async function loadIndex(){const r=await fetch("data/index.json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);P=await r.json()}
+async function loadPack(e){if(PK[e.n])return PK[e.n];const r=await fetch("data/"+e.file,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);const p=await r.json();p.on=e.on;PK[e.n]=p;return p}
+const SN=["Moji","Kaiwa","Chōkai","Dokkai"];
+const L=["Sesi 1 · 文字と語彙 / Moji to Goi","Sesi 2 · 会話と表現 / Kaiwa to Hyōgen","Sesi 3 · 聴解 / Chōkai","Sesi 4 · 読解 / Dokkai"];
+const app=document.getElementById("app");
+const rt=document.documentElement;
+function setTheme(t){rt.dataset.theme=t;try{localStorage.setItem("kn-theme",t)}catch(e){}}
+function flipTheme(){const dk=rt.dataset.theme?rt.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;setTheme(dk?"light":"dark")}
+try{const t=localStorage.getItem("kn-theme");if(t)rt.dataset.theme=t}catch(e){}
+document.getElementById("thg").onclick=flipTheme;
+const cnt=p=>(p.s||[]).reduce((a,b)=>a+(b?b.length:0),0);
+let cur,set,name,S={};
+function home(f=""){
+ clearInterval(S.tid);app.className="";
+ app.innerHTML=`<div class="brand"><h1>KISI NIHON</h1><p>日本語学習・試験対策</p><small>LEARN • PRACTICE • ACHIEVE</small></div>${(()=>{const v=loadSave();return v?`<div class="rsm"><b>Simulasi ${v.p} belum selesai</b><small>Sesi ${v.x+1} · soal ${v.c+1}</small><div class="cb"><button class="btn" id="rs">Lanjutkan</button><button class="btn ghost" id="rd">Hapus</button></div></div>`:""})()}<h2>Pilih paket soal</h2><input id="s" placeholder="Cari nama paket..." value="${f}"><div class="grid"></div>`;
+ const g=app.querySelector(".grid");
+ P.forEach(p=>{if(!p.n.toLowerCase().includes(f.toLowerCase()))return;
+  const n=p.on?p.jumlah:0,b=document.createElement("button");b.className="pk";b.disabled=!n;
+  b.innerHTML=`<span class="tag">JFT</span><b>${p.n}</b><small>${n?n+" soal":"Segera hadir"}</small>`;
+  b.onclick=()=>go(p);g.append(b)});
+ const rs=document.getElementById("rs");if(rs){rs.onclick=resume;document.getElementById("rd").onclick=()=>{clearSave();home()}}
+ const s=document.getElementById("s");s.oninput=()=>{home(s.value);document.getElementById("s").focus()}
+}
+const DICT={"病院":"びょういん","銀行":"ぎんこう","公園":"こうえん","学校":"がっこう","行":"い","町":"まち","父":"ちち","買":"か","日本語":"にほんご","日本":"にほん","前":"まえ","今日":"きょう","試験":"しけん","勉強":"べんきょう","英語":"えいご","残念":"ざんねん","残業":"ざんぎょう","暑":"あつ","便利":"べんり","辛":"から","料理":"りょうり","右":"みぎ","持":"も","帰":"かえ","忘":"わす","熱":"ねつ","出":"だ","明日":"あした","田中":"たなか","教":"おし","覚":"おぼ","仕事":"しごと","日曜日":"にちようび","名前":"なまえ","意味":"いみ","生":"う","月":"がつ","風":"かぜ","雨":"あめ","雪":"ゆき","雷":"かみなり","車":"くるま","毎日":"まいにち","運転":"うんてん","運送":"うんそう","運動":"うんどう","来":"き","昨日":"きのう","頭":"あたま","読":"よ","参加":"さんか","大会":"たいかい","人":"ひと","入":"い","祭":"まつ","一緒":"いっしょ","写真":"しゃしん","元気":"げんき","山":"やま","週末":"しゅうまつ","消":"け","使":"つか","食":"た","朝":"あさ","安":"やす","見":"み","飲":"の","茶":"ちゃ","金":"かね","子":"こ","卒業":"そつぎょう","合格":"ごうかく","半":"はん","15分":"じゅうごふん","10分":"じゅっぷん","17分":"じゅうななふん","20分":"にじゅっぷん","30分":"さんじゅっぷん","歌手":"かしゅ","何分":"なんぷん","天気":"てんき","気持":"きも","服":"ふく","着":"き","終":"お","今度":"こんど","道":"みち","玄関":"げんかん","会社":"かいしゃ","工場":"こうじょう","医者":"いしゃ","相談":"そうだん","毎週":"まいしゅう","木曜日":"もくようび","目":"め","年":"ねん","年間":"ねんかん","平日":"へいじつ","土日祝":"どにちしゅく","十五分":"じゅうごふん","十七分":"じゅうななふん","二十分":"にじゅっぷん","三十分":"さんじゅっぷん","十分":"じゅっぷん","百八十円":"ひゃくはちじゅうえん","靴下":"くつした","旅行":"りょこう","防災訓練":"ぼうさいくんれん","肉":"にく","曜日":"ようび","友":"とも","週":"しゅう","休":"やす","日":"ひ","言葉":"ことば","売":"う","佐藤":"さとう","以上":"いじょう","一日":"いちにち","物":"もの","男":"おとこ","女":"おんな","皿":"さら","階":"かい","神奈川":"かながわ","観光":"かんこう","返":"かえ","受付":"うけつけ","係":"かかり","図書館":"としょかん","枚":"まい","薬":"くすり","青":"あお","白":"しろ","回":"かい","牛乳":"ぎゅうにゅう","冷蔵庫":"れいぞうこ","辞書":"じしょ","国":"くに","映画":"えいが","兄弟":"きょうだい","円":"えん","夏":"なつ","大阪":"おおさか","大丈夫":"だいじょうぶ","呼":"よ","土曜日":"どようび","駅":"えき","会":"あ","好":"す","今":"いま","度":"ど","作":"つく","私":"わたし","何":"なに","夜":"よる","寝":"ね","分":"わ","時":"じ","値段":"ねだん","一週間":"いっしゅうかん","本":"ほん","中":"なか","上":"うえ"};
+const RE=new RegExp(Object.keys(DICT).sort((a,b)=>b.length-a.length).join("|"),"g");
+const fmt=s=>String(Math.max(0,s)/60|0).padStart(2,"0")+":"+String(Math.max(0,s)%60).padStart(2,"0");
+const num=h=>h.split(/(<[^>]+>)/).map((t,i)=>i%2?t:t.replace(/\d+/g,'<span class="nm">$&</span>')).join("");
+const sp=h=>h.replace(/<br><span class="qq">/g,'<span class="qq">').replace(/<br>/g,'<i class="gp"></i>').replace(/(^|<i class="gp"><\/i>)([ABC])：/g,'$1<b class="spk">$2</b>：');
+const fg=(s,z)=>num((S.f||z)?sp(s).replace(RE,m=>`<ruby>${m}<rt>${DICT[m]}</rt></ruby>`):sp(s));
+const qh=(q,z)=>q.r?num(sp(q.q).replace(/「(.+?)」/,"<u>$1</u>")):fg(q.q,z);
+const ACCOUNT={nama:"Participant",email:"",foto:"",negara:"",lahir:"",jk:"",lokasi:""};const ft=v=>String(v||"-").replace(/[<>&]/g,"");/* nanti diisi dari akun yang login */
+async function go(p){if(!p.s){try{p=await loadPack(p)}catch(e){alertLoad();return}}cur=p;rules()}
+function alertLoad(){app.insertAdjacentHTML("afterbegin",`<div class="rsm"><b>Paket soal gagal dimuat</b><small>Periksa koneksi internet, lalu muat ulang halaman.</small></div>`)}
+function rules(){
+ clearInterval(S.tid);app.className="";
+ app.innerHTML=`<div class="top"><button class="btn ghost" id="bk" aria-label="Kembali">←</button><h2 style="margin:0">JFT - ${cur.n}</h2></div><div class="card"><b>Aturan ujian</b><ul class="ru"><li>Tanpa ujian berbicara dan menulis.</li><li>Waktu 60 menit untuk semua sesi.</li><li>Jawaban boleh ditinjau selama masih di sesi yang sama.</li><li>Sesi yang sudah ditinggalkan tidak bisa dibuka lagi.</li><li>Di Chōkai, soal yang sudah lewat tidak bisa dibuka lagi. Audio bisa diputar 2× per soal.</li></ul><p class="sm">${cur.s.length} sesi · ${cnt(cur)} soal · 60 menit</p><button class="btn" id="go">Mulai ujian</button></div>`;
+ document.getElementById("bk").onclick=()=>home();
+ document.getElementById("go").onclick=begin
+}
+function begin(){S={f:0,t:0,pl:{},R:[],perm:cur.s.map(d=>d.map(q=>shuf(q.o.length))),t0:Date.now(),no:"KSN-"+new Date().getFullYear()+"-"+(10000+Math.floor(Math.random()*90000))};S.end=S.t0+3600000;S.sets=build(S.perm);openSess(0)}
+const KEY="kn-sim";
+const loadSave=()=>{try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({pl:S.pl,p:cur.n,perm:S.perm,x:S.x,c:S.c,a:S.a,g:S.g,R:S.R,end:S.end,t0:S.t0,no:S.no,f:S.f,t:S.t}))}catch(e){}};
+const clearSave=()=>{try{localStorage.removeItem(KEY)}catch(e){}};
+const shuf=n=>{const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const build=perm=>cur.s.map((d,x)=>d.map((q,i)=>{const o=perm[x][i];return Object.assign({},q,{o:o.map(k=>q.o[k]),a:o.indexOf(q.a)})}));
+function runTimer(){
+ clearInterval(S.tid);
+ S.tid=setInterval(()=>{S.secs=Math.ceil((S.end-Date.now())/1000);const e=document.getElementById("tm");if(e)e.textContent=fmt(S.secs);if(S.secs<=0)timeUp()},1000)
+}
+function openSess(x){
+ clearInterval(S.tid);auStop();S.x=x;S.c=0;S.a=[];S.g=[];set=S.sets[x];name=cur.n;S.secs=Math.ceil((S.end-Date.now())/1000);
+ runTimer();exam()
+}
+async function resume(){
+ const d=loadSave();if(!d)return;const e=P.find(p=>p.n===d.p);if(!e||!e.file){clearSave();return}
+ try{cur=await loadPack(e)}catch(x){alertLoad();return}
+ S={f:d.f,t:d.t,pl:d.pl||{},R:d.R||[],t0:d.t0,no:d.no,perm:d.perm,end:d.end,x:d.x,c:d.c,a:d.a||[],g:d.g||[]};
+ S.sets=build(S.perm);set=S.sets[S.x];name=cur.n;S.secs=Math.ceil((S.end-Date.now())/1000);
+ if(S.secs<=0){timeUp();return}
+ runTimer();exam()
+}
+function timeUp(){
+ clearInterval(S.tid);auStop();document.querySelectorAll(".ov").forEach(e=>e.remove());
+ S.R[S.x]=S.a.slice();for(let x=S.x+1;x<cur.s.length;x++)S.R[x]=[];res()
+}
+function finishSess(){
+ clearInterval(S.tid);auStop();document.querySelectorAll(".ov").forEach(e=>e.remove());
+ S.R[S.x]=S.a.slice();
+ if(S.x<cur.s.length-1)openSess(S.x+1);else res()
+}
+const PLMAX=2;let AU={on:0,iv:null,a:null,p:0};
+const auStop=()=>{clearInterval(AU.iv);if(AU.a){try{AU.a.pause()}catch(e){}}AU={on:0,iv:null,a:null,p:0}};
+function auUI(q){const g=i=>document.getElementById(i);if(!g("pb"))return;const u=S.pl[S.x+"_"+S.c]||0,on=AU.on;
+ g("pn").textContent=u+"/"+PLMAX;g("pb").disabled=!!on||u>=PLMAX;g("pi").style.width=(on?AU.p:0)+"%";g("pb").classList.toggle("pl",!!on);
+ g("pm").textContent=on?"Sedang memutar…":u>=PLMAX?"Kesempatan putar habis":"Tekan ▶ (maks. "+PLMAX+"× per soal)"+(q.au?"":" · audio contoh, rekaman menyusul")}
+function auPlay(q){const k=S.x+"_"+S.c;if((S.pl[k]||0)>=PLMAX||AU.on)return;S.pl[k]=(S.pl[k]||0)+1;save();
+ const end=()=>{auStop();auUI(q)};AU.on=1;AU.p=0;
+ if(q.au){const a=new Audio(q.au);AU.a=a;a.ontimeupdate=()=>{if(a.duration){AU.p=a.currentTime/a.duration*100;auUI(q)}};a.onended=end;a.onerror=end;a.play().catch(end)}
+ else{const t0=Date.now();AU.iv=setInterval(()=>{AU.p=Math.min(100,(Date.now()-t0)/60);if(AU.p>=100)end();else auUI(q)},100)}
+ auUI(q)}
+function exam(){
+ const q=set[S.c],T=set.length,lst=S.x===2,last=S.c===T-1,fin=S.x===cur.s.length-1;
+ app.className="ex";save();
+ app.innerHTML=`<div class="hd"><div>Soal: ${S.c+1}/${T}<br>Sesi ${S.x+1}/${cur.s.length} · ${SN[S.x]}</div><div class="tm">Sisa waktu<b id="tm">${fmt(S.secs)}</b></div><button class="fin" id="fin">${fin?"Selesai":"Sesi ›"}</button></div><div class="tt">Tes: ${name}</div><div class="card"><div class="qb">${qh(q)}</div>${lst?`<div class="au"><button class="pb" id="pb" aria-label="Putar audio">▶</button><div class="pt"><i id="pi"></i></div><span class="pn" id="pn">0/2</span></div><small class="pm" id="pm"></small>`:""}${S.t?`<div class="trb">${q.t}</div>`:""}${lst?`<div class="trb">Sesi listening: tidak bisa kembali ke soal sebelumnya.</div>`:""}<div id="os"></div><div class="wm">© KISI NIHON${ACCOUNT.email?" · "+String(ACCOUNT.email).replace(/[<>&]/g,""):""}</div></div><div class="ft"><div class="fi"><button class="ib" id="gr" aria-label="Daftar soal" ${lst?"disabled":""}>▦</button><button class="ib" id="bf" aria-pressed="${!!S.f}" ${q.r?"disabled":""} title="Furigana">ふ</button><button class="ib" id="bt" aria-pressed="${!!S.t}" title="Terjemahan">ID</button><button class="ib" id="th" aria-label="Mode gelap atau terang" title="Gelap / terang"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button><span class="sp"></span><button class="ib ${S.g[S.c]?"fl":""}" id="fl" aria-label="Tandai soal" ${lst?"disabled":""}>⚑</button><button class="nb g" id="bk" aria-label="Sebelumnya" ${S.c&&!lst?"":"disabled"}>‹</button><button class="nb${last?" w":""}" id="nx" aria-label="Berikutnya">${last?(fin?"Selesai":"Sesi ›"):"›"}</button></div></div>`;
+ const os=document.getElementById("os"),$=i=>document.getElementById(i);
+ q.o.forEach((o,n)=>{const b=document.createElement("button");b.className="op"+(S.a[S.c]===n?" on":"");b.innerHTML=`<span class="ci">${"ABCD"[n]}</span><span>${fg(o)}</span>`;b.onclick=()=>{S.a[S.c]=n;if(lst){save();os.querySelectorAll(".op").forEach((e,i)=>e.classList.toggle("on",i===n))}else exam()};os.append(b)});
+ if(lst){$("pb").onclick=()=>auPlay(q);auUI(q)}
+ $("fin").onclick=confirmSess;$("gr").onclick=drawer;
+ $("bf").onclick=()=>{S.f=!S.f;exam()};$("bt").onclick=()=>{S.t=!S.t;exam()};
+ $("th").onclick=flipTheme;
+ $("fl").onclick=()=>{S.g[S.c]=!S.g[S.c];exam()};
+ $("bk").onclick=()=>{auStop();S.c--;exam()};
+ $("nx").onclick=()=>{if(last)confirmSess();else{auStop();S.c++;exam()}};
+ scrollTo(0,0)
+}
+function drawer(){
+ const o=document.createElement("div");o.className="ov";
+ const rail=S.sets.map((d,x)=>{
+  const n=d.length,dn=x<S.x?(S.R[x]||[]).filter(v=>v!=null).length:x===S.x?S.a.filter(v=>v!=null).length:0,h=34;
+  return `<div class="rl lk${x===S.x?" on":""}"><span>${SN[x]}</span><i style="height:${h}px"><b style="height:${dn/n*100}%"></b></i></div>`}).join("");
+ o.innerHTML=`<div class="dw"><div class="rail">${rail}</div><div class="dr">${set.map((_,x)=>`<button class="nn${S.a[x]!=null?" d":""}${x===S.c?" c":""}${S.g[x]?" f":""}" data-x="${x}">${x+1}</button>`).join("")}</div></div>`;
+ o.onclick=e=>{const b=e.target.closest("[data-x]");if(b)S.c=+b.dataset.x;o.remove();if(b)exam()};
+ document.body.append(o)
+}
+function confirmSess(){
+ const fin=S.x===cur.s.length-1,left=set.filter((_,x)=>S.a[x]==null).length,o=document.createElement("div");o.className="ov";
+ const info=`Terjawab ${set.length-left}/${set.length}${left?` · ${left} kosong`:""}`;
+ const warn=fin?"Jawaban tidak bisa diubah lagi.":`Sesi ${S.x+1} tidak bisa dibuka lagi.`;
+ o.innerHTML=`<div class="md" role="dialog" aria-modal="true"><p><b>${fin?"Selesaikan ujian?":`Pindah ke Sesi ${S.x+2}?`}</b></p><p class="cf">${info}<br>${warn}</p><div class="cb"><button class="btn ghost" id="n1">Tinjau lagi</button><button class="btn" id="y1">${fin?"Selesaikan":"Pindah"}</button></div></div>`;
+ document.body.append(o);o.querySelector("#n1").onclick=()=>o.remove();o.querySelector("#y1").onclick=finishSess
+}
+const SJ=[["文字と語彙","Script and Vocabulary"],["会話と表現","Conversation and Expression"],["聴解","Listening Comprehension"],["読解","Reading Comprehension"]];
+function res(){
+ clearInterval(S.tid);clearSave();app.className="";document.querySelectorAll(".ov").forEach(e=>e.remove());
+ let ok=0,tot=0,kor="";const bars=[];
+ S.sets.forEach((d,x)=>{
+  const A=S.R[x]||[];let so=0;
+  const items=d.map((q,i)=>{const v=A[i],s=v==null?2:v===q.a?1:0;if(s==1)so++;
+   const m=s==1?`<b class="mk o">✓</b>`:s==0?`<b class="mk x">✗</b>`:`<b class="mk">–</b>`;
+   return `<details class="rv"><summary>${m}${i+1}. ${qh(q,1)}</summary>${s!=1?`<p>Jawabanmu: ${s==2?"kosong":"<b>"+"ABCD"[v]+".</b> "+fg(q.o[v],1)}</p>`:""}<p><b>Benar: ${"ABCD"[q.a]}. ${fg(q.o[q.a],1)}</b></p><p>${q.e}</p>${q.b?`<div class="bp"><b>Bunpou</b> ${q.b}</div>`:""}</details>`}).join("");
+  ok+=so;tot+=d.length;bars.push(Math.round(so/d.length*100));
+  kor+=`<details class="rv rg"><summary><b>${L[x]}</b> · ${so}/${d.length}</summary>${items}</details>`});
+ S.kor=kor;
+ const sc=Math.round(10+ok/tot*240),lv=sc>=200?"A2.2 (A2)":sc>=175?"A2.1":sc>=145?"A1":"Not passed",pos=v=>((v-10)/240*100).toFixed(2),
+  el=Math.max(0,Math.round((Date.now()-S.t0)/1000)),tm=String(el/60|0).padStart(2,"0")+":"+String(el%60).padStart(2,"0"),
+  dt=new Date().toLocaleDateString("en-GB",{day:"2-digit",month:"long",year:"numeric"}),nm=String(ACCOUNT.nama||"Peserta").replace(/[<>&]/g,"");
+ const ph=ACCOUNT.foto?`<img src="${String(ACCOUNT.foto).replace(/"/g,"")}" alt="Profile photo">`:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-label="Profile photo"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>`;
+ app.innerHTML=`<article class="cert"><div class="ch"><div><b class="lg">KISI NIHON</b><small>日本語学習・試験対策</small></div><span class="bd">LEARN • PRACTICE • ACHIEVE</span></div>
+ <div class="ct"><b>練習結果通知書</b><small>Practice Test Result · JFT-Basic A2</small></div>
+ <div class="pf"><div class="ph">${ph}</div><dl class="ci2">${[["受験番号","Registration number",S.no],["氏名","Name",nm],["国籍","Nationality",ft(ACCOUNT.negara)],["生年月日","Date of birth",ft(ACCOUNT.lahir)],["性別","Sex",ft(ACCOUNT.jk)],["受験地","Test location",ft(ACCOUNT.lokasi)],["受験日","Test date",dt],["所要時間","Time taken",tm]].map(r=>`<div><dt><b>${r[0]}</b><small>${r[1]}</small></dt><dd>${r[2]}</dd></div>`).join("")}</dl></div>
+ <section class="sc"><dl class="r3"><div><dt><b>総合得点:</b><small>Total score</small></dt><dd class="big2">${sc}</dd></div><div class="x"><dt><b>得点範囲:</b><small>Score range</small></dt><dd>10–250</dd></div><div><dt><b>判定結果:</b><small>Assessment result</small></dt><dd class="big2 lv ${sc<145?"np":sc<175?"t1":sc<200?"t2":"t3"}">${lv}</dd></div><div class="x"><dt><b>判定基準点:</b><small>Passing scores</small></dt><dd>A1: 145, A2.1: 175, A2.2 (A2): 200</dd></div></dl>
+ <div class="meter"><i class="mk2" style="left:${pos(145)}%"><span>145<br>A1</span></i><i class="mk2" style="left:${pos(175)}%"><span>175<br>A2.1</span></i><i class="mk2" style="left:${pos(200)}%"><span>200<br>A2.2</span></i><i class="ax l">10</i><i class="ax r">250</i><i class="pin" style="left:${pos(sc)}%"><span>${sc}</span></i></div>
+ <b class="sh">セクション毎の正答率 · Percentage of correct answers per section</b>
+ ${bars.map((v,x)=>`<div class="sb"><div class="sl"><b>${SJ[x][0]}</b><small>${SJ[x][1]}</small></div><div class="tr"><i style="width:${v}%"></i></div><span class="pc">${v}%</span></div>`).join("")}</section>
+ <p class="sm cn">This score is only an estimate for practice (${ok} of ${tot} correct), not an official JFT-Basic result.</p></article>
+ <div class="acts"><button class="btn" id="rv">Review answers</button><button class="btn ghost" id="png">Save result</button></div>`;
+ window.onresize=fitCert;fitCert();
+ document.getElementById("rv").onclick=review;
+ (()=>{const pb=document.getElementById("png");
+  pb.onclick=async()=>{const t=pb.textContent,msg=m=>{pb.textContent=m;setTimeout(()=>pb.textContent=t,2500)};
+   if(!window.html2canvas){msg("Failed: no internet");return}
+   pb.disabled=true;pb.textContent="Saving…";
+   try{const c=await html2canvas(document.querySelector(".cert"),{scale:2,useCORS:true,backgroundColor:getComputedStyle(document.querySelector(".cert")).backgroundColor,onclone:d=>{const e=d.querySelector(".cert");e.style.zoom=1;e.style.borderRadius="0";e.style.border="0";e.style.boxShadow="none"}});
+    const bl=await new Promise(r=>c.toBlob(r,"image/png"));
+    if(!bl)throw new Error("toBlob");
+    const u=URL.createObjectURL(bl),a=document.createElement("a");
+    a.href=u;a.download="hasil-"+S.no+".png";document.body.append(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(u),4000);pb.textContent=t}
+   catch(x){msg("Save failed")}
+   pb.disabled=false}})();
+ scrollTo(0,0)
+}
+function fitCert(){const c=document.querySelector(".cert");if(!c)return;c.style.zoom=1;if(innerWidth>639)return;c.style.zoom=Math.min(1,Math.max(.8,(innerHeight-96)/c.offsetHeight))}
+function review(){
+ app.innerHTML=`<div class="top"><button class="btn ghost" id="bk" aria-label="Kembali ke hasil">←</button><h2 style="margin:0">Review jawaban</h2><button class="btn ghost" id="hm" style="margin-left:auto">Beranda</button></div>${S.kor}<div class="acts"><button class="btn" id="r">Ulangi</button><button class="btn ghost" id="h">Kembali ke beranda</button></div>`;
+ document.getElementById("bk").onclick=res2;document.getElementById("r").onclick=()=>go(cur);document.getElementById("h").onclick=()=>home();document.getElementById("hm").onclick=()=>home();scrollTo(0,0)
+}
+const res2=()=>{const R=S.R,k=S.kor;res();S.R=R;S.kor=k};
+loadIndex().then(()=>home()).catch(()=>{app.innerHTML=`<div class="brand"><h1>KISI NIHON</h1><p>日本語学習・試験対策</p><small>LEARN • PRACTICE • ACHIEVE</small></div><div class="rsm"><b>Daftar paket soal gagal dimuat</b><small>Buka lewat alamat web (http/https), bukan langsung dari file. Lalu muat ulang halaman.</small></div>`})

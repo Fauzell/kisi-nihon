@@ -1,0 +1,145 @@
+{
+ "n": "Jimushitsu",
+ "s": [
+  [
+   {
+    "q": "英語がすこし（　）。",
+    "o": [
+     "れんらくします",
+     "のみます",
+     "できます",
+     "かえります"
+    ],
+    "a": 2,
+    "e": "できる = bisa. “Bisa sedikit bahasa Inggris.”",
+    "i": 6,
+    "t": "Bahasa Inggris saya (…) sedikit."
+   },
+   {
+    "q": "すきなかしゅがみられなくて、（　）でした。",
+    "o": [
+     "暑い",
+     "残業",
+     "便利",
+     "残念"
+    ],
+    "a": 3,
+    "e": "残念 (ざんねん) = sayang sekali. “Sayang tidak bisa melihat penyanyi favorit.”",
+    "i": 7,
+    "t": "Tidak bisa melihat penyanyi favorit, (…)."
+   },
+   {
+    "q": "「外国」の読み方は？",
+    "o": [
+     "がいこく",
+     "そとくに",
+     "きこく",
+     "がいごく"
+    ],
+    "a": 0,
+    "e": "外国 = がいこく (luar negeri)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   },
+   {
+    "q": "「上手」の読み方は？",
+    "o": [
+     "じょうしゅ",
+     "じょうず",
+     "うえて",
+     "かみて"
+    ],
+    "a": 1,
+    "e": "上手 = じょうず (pandai)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+   }
+  ],
+  [
+   {
+    "q": "A：さようなら。B：（　）。",
+    "o": [
+     "ありがとう",
+     "いただきます",
+     "じゃ、また",
+     "おめでとう"
+    ],
+    "a": 2,
+    "e": "じゃ、また = sampai jumpa. Balasan untuk さようなら.",
+    "i": 8,
+    "t": "A: Sampai jumpa. B: (…)"
+   },
+   {
+    "q": "A：しょるいのかきかたを（　）。B：いいですよ。",
+    "o": [
+     "あらってもらいませんか",
+     "およいでもらいませんか",
+     "かってもらいませんか",
+     "せつめいしてもらいませんか"
+    ],
+    "a": 3,
+    "e": "説明 (せつめい) = menjelaskan. “Maukah Anda menjelaskan cara menulis dokumen?”",
+    "i": 9,
+    "t": "A: Tolong (…) cara menulis dokumen ini. B: Boleh.",
+    "b": "V-て + もらえませんか = Maukah Anda melakukan ~ untuk saya? (permintaan sopan)"
+   },
+   {
+    "q": "A：ポイントカードを持ちますか？B：すみません、（　）。",
+    "o": [
+     "忘れてしまいました",
+     "帰りました",
+     "あります",
+     "行きました"
+    ],
+    "a": 0,
+    "e": "忘れてしまいました = saya lupa membawanya.",
+    "i": 10,
+    "t": "A: Apakah Anda membawa kartu poin? B: Maaf, (…).",
+    "b": "V-て + しまいました = terlanjur / tidak sengaja ~ (ada rasa menyesal)."
+   },
+   {
+    "q": "A：右にまがって（　）ゆうびんきょくがみえます。",
+    "o": [
+     "ぜんぜん",
+     "そうすると",
+     "ぜひ",
+     "もし"
+    ],
+    "a": 1,
+    "e": "そうすると = kalau begitu / lalu. “Kalau belok kanan, kantor pos terlihat.”",
+    "i": 11,
+    "t": "Belok kanan, (…) kantor pos terlihat.",
+    "b": "そうすると = kalau begitu / lalu (hasil dari tindakan sebelumnya)."
+   },
+   {
+    "q": "A：この料理にソースをつけるとおいしいですよ。B：辛い料理は（　）なんだ。",
+    "o": [
+     "とかい",
+     "とくい",
+     "にがて",
+     "ほしい"
+    ],
+    "a": 2,
+    "e": "苦手 (にがて) = tidak suka / tidak jago. “Saya tidak suka masakan pedas.”",
+    "i": 12,
+    "t": "A: Masakan ini enak kalau diberi saus. B: Masakan pedas saya (…)."
+   }
+  ],
+  null,
+  [
+   {
+    "q": "今日、田中さんは熱を出したので、明日病院に行くつもりです。<br>田中さんはどうして？",
+    "o": [
+     "のどがいたい",
+     "おなかいたい",
+     "せき",
+     "ねつ"
+    ],
+    "a": 3,
+    "e": "熱 (ねつ) = demam. Tanaka demam, jadi besok ke rumah sakit.",
+    "i": 13,
+    "t": "Hari ini Tanaka demam, besok berencana ke rumah sakit. Tanaka kenapa?"
+   }
+  ]
+ ]
+}

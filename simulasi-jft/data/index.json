@@ -1,0 +1,114 @@
+[
+ {
+  "n": "Kuroi",
+  "on": 1,
+  "jumlah": 48,
+  "file": "kuroi.json"
+ },
+ {
+  "n": "Saifu",
+  "on": 0,
+  "jumlah": 4,
+  "file": "saifu.json"
+ },
+ {
+  "n": "Kudamono",
+  "on": 0,
+  "jumlah": 4,
+  "file": "kudamono.json"
+ },
+ {
+  "n": "Kutsushita",
+  "on": 1,
+  "jumlah": 46,
+  "file": "kutsushita.json"
+ },
+ {
+  "n": "Okimasu",
+  "on": 0,
+  "jumlah": 5,
+  "file": "okimasu.json"
+ },
+ {
+  "n": "Jitensha",
+  "on": 0,
+  "jumlah": 4,
+  "file": "jitensha.json"
+ },
+ {
+  "n": "Jimushitsu",
+  "on": 0,
+  "jumlah": 10,
+  "file": "jimushitsu.json"
+ },
+ {
+  "n": "Kawaii",
+  "on": 0,
+  "jumlah": 6,
+  "file": "kawaii.json"
+ },
+ {
+  "n": "Shatsu",
+  "on": 0,
+  "jumlah": 7,
+  "file": "shatsu.json"
+ },
+ {
+  "n": "Soba",
+  "on": 0,
+  "jumlah": 6,
+  "file": "soba.json"
+ },
+ {
+  "n": "Sarada",
+  "on": 0,
+  "jumlah": 6,
+  "file": "sarada.json"
+ },
+ {
+  "n": "Tana",
+  "on": 0,
+  "jumlah": 6,
+  "file": "tana.json"
+ },
+ {
+  "n": "Chichi",
+  "on": 0,
+  "jumlah": 0
+ },
+ {
+  "n": "Kouen",
+  "on": 0,
+  "jumlah": 0
+ },
+ {
+  "n": "Kagi",
+  "on": 0,
+  "jumlah": 0
+ },
+ {
+  "n": "Sora",
+  "on": 0,
+  "jumlah": 0
+ },
+ {
+  "n": "Okaasan",
+  "on": 0,
+  "jumlah": 0
+ },
+ {
+  "n": "Toire",
+  "on": 0,
+  "jumlah": 0
+ },
+ {
+  "n": "Basu",
+  "on": 0,
+  "jumlah": 0
+ },
+ {
+  "n": "Ichigo",
+  "on": 0,
+  "jumlah": 0
+ }
+]
