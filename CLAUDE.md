@@ -47,6 +47,8 @@ Semua halaman memakai satu file gaya bersama: `web/assets/kisi.css`. Halaman bar
 
 **Urutan isi halaman aplikasi.** Selalu dibuka dengan `.page-title`: `.kicker` (label kecil merah, huruf besar), `h1` (Outfit 800, `--t-xl`), dan satu kalimat pengantar `p`. Bagian di bawahnya diberi judul `.section-title` (garis merah 4 px di kiri). Kartu biasa `.panel`, label status `.pill` (`.pill.on` = aktif/hijau).
 
+**Bahasa antarmuka (ID / 日本語 / EN).** `web/assets/i18n.js` dimuat di setiap halaman (sebelum skrip halaman). Pilihan disimpan di localStorage `kisi-lang`; pemilih bahasa `<select data-lang-select>` ada di kepala landing, kepala Simulasi, dan Profil. Cara kerjanya: teks Indonesia di halaman dicocokkan dengan `KAMUS` (teks persis) dan `POLA` (teks berangka) lalu diganti. **Setiap teks antarmuka baru wajib ditambahkan ke KAMUS dalam tiga bahasa.** Yang tidak diterjemahkan: teks Jepang yang diujikan, isi soal, pembahasan, terjemahan soal, arti kosakata (beri `data-no-i18n` atau `lang="ja"` pada wadahnya), lembar hasil (sudah dwibahasa Jepang/Inggris), dan dashboard admin (bahasa Indonesia).
+
 **Mode gelap.** Satu kunci untuk semua halaman: localStorage `kisi-theme`. Jika belum ada, ikuti `prefers-color-scheme`. Semua warna sudah punya versi gelap di `kisi.css`.
 
 **Sentuhan.** Semua tombol dan tautan minimal 44 × 44 px (`--tap`). Atribut `hidden` selalu menyembunyikan elemen.
