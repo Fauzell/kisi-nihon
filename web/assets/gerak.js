@@ -10,6 +10,10 @@
    - Lenis (scroll halus) hanya untuk mouse/trackpad, hanya di landing page,
      dan dimatikan di halaman aplikasi (Beranda, Latihan, Profil, dll.).
    - prefers-reduced-motion: tanpa Lenis dan tanpa gerak posisi; hanya fade singkat.
+   Halaman aplikasi (Beranda, Latihan, Masuk, Profil, Ubah profil) memakai gerak
+   cepat 0,1–0,35 detik yang memberi arti: pindah halaman, jawaban benar/salah,
+   soal baru, panel penjelasan, notifikasi kecil (toast), dan Kata hari ini.
+   Layar ujian Simulasi JFT sengaja tidak dianimasikan: akurasi CBT lebih penting.
    ========================================================================== */
 (function(){
   if (!window.gsap) return;
@@ -17,6 +21,71 @@
   var landing = document.getElementById('landing');
   var heroVisible = landing && !landing.hidden && !document.body.classList.contains('app');
   var EASE = 'expo.out';
+
+  /* ================= halaman aplikasi: gerak cepat yang memberi arti ================= */
+  var FAST = reduce ? 0.15 : 0.32;
+  function move(o){ return reduce ? {} : o; }            /* gerak posisi dihilangkan saat reduced motion */
+  function isApp(){ return document.body.classList.contains('app'); }
+
+  /* 1. pindah halaman: isi halaman yang baru tampil masuk berurutan (maks. ±0,25 detik jeda total) */
+  var lastShell = null;
+  function enterView(){
+    if (!isApp()){ lastShell = null; return; }
+    var shell = document.querySelector('.app-shell:not([hidden])');
+    if (!shell || shell === lastShell) return;
+    lastShell = shell;
+    var items = shell.querySelectorAll('.app-main > *');
+    gsap.killTweensOf(items);
+    gsap.from(items, Object.assign({ autoAlpha: 0, duration: FAST + 0.05, ease: EASE, stagger: { each: 0.035, amount: 0.25 }, clearProps: 'all' }, move({ y: 12 })));
+  }
+  window.addEventListener('hashchange', function(){ requestAnimationFrame(enterView); });
+  if (isApp()) requestAnimationFrame(enterView);
+
+  /* 2. kartu kosakata: jawaban benar "mengangguk", salah "menggeleng", penjelasan membuka */
+  document.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('.vk-opt');
+    if (!b || !b.disabled) return;                       /* sudah dinilai oleh makeVK (tombol dikunci) */
+    var card = b.closest('.vk-card'); if (!card || card.dataset.gerak === '1') return;
+    card.dataset.gerak = '1';
+    var right = card.querySelector('.vk-opt.right'), wrong = card.querySelector('.vk-opt.wrong');
+    if (!reduce){
+      if (right) gsap.fromTo(right, { scale: 1 }, { keyframes: [{ scale: 1.025, duration: 0.12 }, { scale: 1, duration: 0.2 }], ease: 'power2.out', clearProps: 'transform' });
+      if (wrong) gsap.fromTo(wrong, { x: 0 }, { keyframes: [{ x: -6 }, { x: 5 }, { x: -3 }, { x: 0 }], duration: 0.32, ease: 'power1.inOut', clearProps: 'transform' });
+    }
+    var exp = card.querySelector('.vk-exp:not([hidden])');
+    if (exp) gsap.from(exp, Object.assign({ autoAlpha: 0, duration: FAST, ease: EASE, delay: 0.08, clearProps: 'all' }, move({ y: 10 })));
+  });
+  /* soal baru: pilihan jawaban masuk berurutan dari kanan (soal berganti, bukan halaman berganti) */
+  ['vk-opts', 'hv-opts'].forEach(function(id){
+    var box = document.getElementById(id); if (!box) return;
+    new MutationObserver(function(){
+      var card = box.closest('.vk-card'); if (card) card.dataset.gerak = '';
+      if (box.closest('[hidden]')) return;
+      var stem = card && card.querySelector('.vk-stem');
+      gsap.from(stem ? [stem].concat([].slice.call(box.children)) : box.children,
+        Object.assign({ autoAlpha: 0, duration: 0.26, ease: EASE, stagger: 0.03, clearProps: 'all' }, move({ x: 14 })));
+    }).observe(box, { childList: true });
+  });
+  /* penjelasan yang terisi setelah data dimuat (asal kata + contoh) ikut membuka */
+  document.querySelectorAll('.vk-exp').forEach(function(exp){
+    new MutationObserver(function(list){
+      list.forEach(function(m){ [].forEach.call(m.addedNodes, function(n){
+        if (n.nodeType === 1 && n.parentNode && n.parentNode.classList.contains('vk-tips')) gsap.from(n, { autoAlpha: 0, duration: FAST, ease: EASE, clearProps: 'all' });
+      }); });
+    }).observe(exp, { childList: true, subtree: true });
+  });
+
+  /* 3. toast "segera hadir": muncul lembut (hanya opacity, posisinya diatur CSS) */
+  var toast = document.getElementById('toast');
+  if (toast) new MutationObserver(function(){
+    if (!toast.hidden) gsap.fromTo(toast, { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.2, ease: 'power1.out', clearProps: 'opacity,visibility' });
+  }).observe(toast, { attributes: true, attributeFilter: ['hidden'] });
+
+  /* 4. Kata hari ini: contoh kalimat membuka saat datanya siap */
+  var kh = document.getElementById('kh-ex');
+  if (kh) new MutationObserver(function(){
+    if (!kh.hidden) gsap.from(kh, Object.assign({ autoAlpha: 0, duration: FAST, ease: EASE, clearProps: 'all' }, move({ y: 6 })));
+  }).observe(kh, { attributes: true, attributeFilter: ['hidden'] });
 
   /* ---------- gerak dikurangi: fade singkat saja ---------- */
   if (reduce){
