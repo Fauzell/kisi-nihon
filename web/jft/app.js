@@ -139,20 +139,20 @@ function res(){
  <b class="sh">セクション毎の正答率 · Percentage of correct answers per section</b>
  ${bars.map((v,x)=>`<div class="sb"><div class="sl"><b>${SJ[x][0]}</b><small>${SJ[x][1]}</small></div><div class="tr"><i style="width:${v}%"></i></div><span class="pc">${v}%</span></div>`).join("")}</section>
  <p class="sm cn">This score is only an estimate for practice (${ok} of ${tot} correct), not an official JFT-Basic result.</p></article>
- <div class="acts"><button class="btn" id="rv">Review answers</button><button class="btn ghost" id="png">Save result</button></div>`;
+ <div class="acts"><button class="btn" id="rv">Tinjau jawaban</button><button class="btn ghost" id="png">Simpan hasil</button></div>`;
  window.onresize=fitCert;fitCert();
  document.getElementById("rv").onclick=review;
  (()=>{const pb=document.getElementById("png");
   pb.onclick=async()=>{const t=pb.textContent,msg=m=>{pb.textContent=m;setTimeout(()=>pb.textContent=t,2500)};
-   if(!window.html2canvas){msg("Failed: no internet");return}
-   pb.disabled=true;pb.textContent="Saving…";
+   if(!window.html2canvas){msg("Gagal: tidak ada internet");return}
+   pb.disabled=true;pb.textContent="Menyimpan…";
    try{const c=await html2canvas(document.querySelector(".cert"),{scale:2,useCORS:true,backgroundColor:getComputedStyle(document.querySelector(".cert")).backgroundColor,onclone:d=>{const e=d.querySelector(".cert");e.style.zoom=1;e.style.borderRadius="0";e.style.border="0";e.style.boxShadow="none"}});
     const bl=await new Promise(r=>c.toBlob(r,"image/png"));
     if(!bl)throw new Error("toBlob");
     const u=URL.createObjectURL(bl),a=document.createElement("a");
     a.href=u;a.download="hasil-"+S.no+".png";document.body.append(a);a.click();a.remove();
     setTimeout(()=>URL.revokeObjectURL(u),4000);pb.textContent=t}
-   catch(x){msg("Save failed")}
+   catch(x){msg("Gagal menyimpan")}
    pb.disabled=false}})();
  scrollTo(0,0)
 }
