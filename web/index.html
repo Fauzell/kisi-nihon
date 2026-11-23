@@ -239,6 +239,35 @@ button.vk-item:hover{border-color:var(--ink)}
 .vk-item.locked .t b{font-size:13px}
 .vk-item.locked .t small{font-family:var(--f-jp)}
 
+/* ---------- Profil ---------- */
+.pf-card{display:flex;align-items:center;gap:var(--s-3)}
+.pf-avatar{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--on-dark);font:800 var(--t-lg)/1 var(--f-head);border:2px solid var(--red)}
+.pf-id{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.pf-id b{font:800 var(--t-lg)/1.25 var(--f-head);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pf-id small{font-size:var(--t-xs);color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pf-edit{flex:none;min-height:var(--tap);padding:0 var(--s-4);border:1.5px solid var(--ink);border-radius:var(--r-1);background:transparent;color:var(--ink);font:700 var(--t-sm) var(--f-body);cursor:pointer}
+.pf-sec{display:flex;flex-direction:column;gap:var(--s-2)}
+.pf-sec .section-title{margin-top:var(--s-2)}
+.pf-note{margin:0;font-size:var(--t-xs);color:var(--muted)}
+.pf-list{padding:0;overflow:hidden}
+.pf-row{display:flex;align-items:center;gap:var(--s-3);width:100%;min-height:52px;padding:var(--s-2) var(--s-4);border:0;border-top:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.pf-list>.pf-row:first-child{border-top:0}
+.pf-row:hover:not(.pf-static){background:var(--sunken)}
+.pf-k{flex:1;min-width:0;font:600 var(--t-sm)/1.4 var(--f-body)}
+.pf-v{flex:none;font-size:var(--t-sm);color:var(--muted)}
+.pf-chev{flex:none;color:var(--line3)}
+.pf-static{cursor:default}
+.pf-out .pf-k{color:var(--bad)}
+.pf-switch{flex:none;position:relative;width:52px;height:32px;border-radius:var(--r-pill);border:0;background:var(--line3);cursor:pointer;padding:0}
+.pf-switch span{position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#FFFFFF;transition:transform .2s}
+.pf-switch[aria-checked="true"]{background:var(--good)}
+.pf-switch[aria-checked="true"] span{transform:translateX(20px)}
+.pf-empty{display:flex;flex-direction:column;align-items:flex-start;gap:var(--s-2)}
+.pf-empty b{font:700 var(--t-md) var(--f-body)}
+.pf-empty p{margin:0;font-size:var(--t-sm);color:var(--muted);max-width:52ch}
+.pf-cta{display:inline-flex;align-items:center;min-height:var(--tap);padding:0 var(--s-4);border-radius:var(--r-1);background:var(--red);color:var(--on-red);font:700 var(--t-sm) var(--f-body);text-decoration:none}
+.pf-cta:hover{background:var(--red-hover)}
+
 /* ---------- Masuk / Daftar ---------- */
 .auth{padding-bottom:var(--s-7)}
 .au-switch{display:grid;grid-template-columns:1fr 1fr;padding:4px;border-radius:var(--r-1);background:var(--sunken);gap:4px}
@@ -556,7 +585,90 @@ button.vk-item:hover{border-color:var(--ink)}
       <button type="button" class="tab" data-go="#latihan"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Latihan</button>
       <button type="button" class="tab" data-soon="Paket"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>Paket</button>
       <button type="button" class="tab" data-soon="Modul"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>Modul</button>
-      <button type="button" class="tab" data-soon="Profil"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</button>
+      <button type="button" class="tab" data-go="#profil"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</button>
+    </div>
+  </nav>
+</div>
+
+<!-- ================= PROFIL ================= -->
+<div id="profil" class="app-shell" hidden>
+  <header class="app-head">
+    <div class="in">
+      <a href="#beranda" class="brand" aria-label="KISI NIHON, ke beranda">
+        <svg width="45" height="34" aria-hidden="true"><use href="#logo-on-dark"/></svg>
+        <span class="words"><span class="name">KISI NIHON</span><span class="sub" lang="ja">日本語学習・試験対策</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section class="page-title">
+      <span class="kicker">Profil</span>
+      <h1 class="sr-only">Profil</h1>
+    </section>
+
+    <section class="panel pf-card" aria-label="Akun">
+      <span class="pf-avatar" id="pf-avatar" aria-hidden="true">?</span>
+      <span class="pf-id">
+        <b id="pf-name">[Nama]</b>
+        <small>[email] · Peserta JFT-Basic A2</small>
+      </span>
+      <button type="button" class="pf-edit" data-soon="Ubah profil">Ubah</button>
+    </section>
+
+    <section class="pf-sec" aria-labelledby="pf-s1">
+      <h2 class="section-title" id="pf-s1">Data untuk sertifikat</h2>
+      <p class="pf-note">Dipakai di lembar hasil Simulasi JFT. Isi sesuai paspor.</p>
+      <div class="panel pf-list">
+        <button type="button" class="pf-row" data-soon="Nama lengkap"><span class="pf-k">Nama lengkap</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" class="pf-row" data-soon="Kewarganegaraan"><span class="pf-k">Kewarganegaraan</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" class="pf-row" data-soon="Tanggal lahir"><span class="pf-k">Tanggal lahir</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" class="pf-row" data-soon="Jenis kelamin"><span class="pf-k">Jenis kelamin</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" class="pf-row" data-soon="Lokasi ujian"><span class="pf-k">Lokasi ujian</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" class="pf-row" data-soon="Foto profil"><span class="pf-k">Foto</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </section>
+
+    <section class="pf-sec" aria-labelledby="pf-s2">
+      <h2 class="section-title" id="pf-s2">Riwayat latihan</h2>
+      <div class="panel pf-empty">
+        <b>Belum ada riwayat</b>
+        <p>Skor simulasi dan kosakata yang sudah kamu kuasai akan tampil di sini setelah akun tersambung ke server.</p>
+        <a href="#latihan" class="pf-cta">Mulai latihan</a>
+      </div>
+    </section>
+
+    <section class="pf-sec" aria-labelledby="pf-s3">
+      <h2 class="section-title" id="pf-s3">Pengaturan</h2>
+      <div class="panel pf-list">
+        <div class="pf-row pf-static">
+          <span class="pf-k" id="pf-dark-l">Mode gelap</span>
+          <button type="button" class="pf-switch" id="pf-dark" role="switch" aria-checked="false" aria-labelledby="pf-dark-l"><span></span></button>
+        </div>
+        <button type="button" class="pf-row" data-soon="Pilihan bahasa"><span class="pf-k">Bahasa</span><span class="pf-v">Indonesia</span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" class="pf-row" data-soon="Notifikasi"><span class="pf-k">Notifikasi</span><span class="pf-v"><span class="pill">Segera hadir</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </section>
+
+    <section class="pf-sec" aria-labelledby="pf-s4">
+      <h2 class="section-title dim" id="pf-s4">Bantuan dan akun</h2>
+      <div class="panel pf-list">
+        <button type="button" class="pf-row" data-soon="Tanya admin"><span class="pf-k">Tanya admin</span><span class="pf-v">WhatsApp</span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" class="pf-row" data-soon="Syarat dan privasi"><span class="pf-k">Syarat dan privasi</span><span class="pf-v"></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" class="pf-row pf-out" id="pf-logout"><span class="pf-k">Keluar</span></button>
+      </div>
+    </section>
+
+    <div class="app-copy">© KISI NIHON · <span lang="ja">日本語学習・試験対策</span></div>
+  </main>
+
+  <nav class="tabbar" aria-label="Navigasi aplikasi">
+    <div class="in">
+      <a href="#beranda" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Beranda</a>
+      <a href="#latihan" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Latihan</a>
+      <button type="button" class="tab" data-soon="Paket"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>Paket</button>
+      <button type="button" class="tab" data-soon="Modul"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>Modul</button>
+      <a href="#profil" class="tab" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</a>
     </div>
   </nav>
 </div>
@@ -682,7 +794,7 @@ button.vk-item:hover{border-color:var(--ink)}
       <a href="#latihan" class="tab" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Latihan</a>
       <button type="button" class="tab" data-soon="Paket"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>Paket</button>
       <button type="button" class="tab" data-soon="Modul"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>Modul</button>
-      <button type="button" class="tab" data-soon="Profil"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</button>
+      <button type="button" class="tab" data-go="#profil"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</button>
     </div>
   </nav>
 </div>
@@ -774,6 +886,7 @@ button.vk-item:hover{border-color:var(--ink)}
       b.setAttribute('aria-label', lbl); b.title = lbl;
       b.setAttribute('aria-pressed', d ? 'true' : 'false');
     });
+    var sw = document.getElementById('pf-dark'); if (sw) sw.setAttribute('aria-checked', d ? 'true' : 'false');
   }
   function toggleTheme(){
     var nd = isDark() ? 'light' : 'dark';
@@ -785,22 +898,24 @@ button.vk-item:hover{border-color:var(--ink)}
   tba.addEventListener('click', toggleTheme);
   tbl.addEventListener('click', toggleTheme);
   tbh.addEventListener('click', toggleTheme);
+  document.getElementById('pf-dark').addEventListener('click', toggleTheme);
 
   /* ---------- halaman: landing, beranda, latihan ---------- */
   var landing = document.getElementById('landing'), beranda = document.getElementById('beranda'),
       hub = document.getElementById('latihan'), latihan = document.getElementById('latihan-jft'),
-      masuk = document.getElementById('masuk');
+      masuk = document.getElementById('masuk'), profil = document.getElementById('profil');
   var curView = null;
   function route(){
     var h = location.hash;
-    var view = h === '#beranda' ? 'beranda' : h === '#latihan' ? 'hub' : h === '#latihan-jft' ? 'latihan' : (h === '#masuk' || h === '#daftar') ? 'masuk' : 'landing';
+    var view = h === '#beranda' ? 'beranda' : h === '#latihan' ? 'hub' : h === '#latihan-jft' ? 'latihan' : (h === '#masuk' || h === '#daftar') ? 'masuk' : h === '#profil' ? 'profil' : 'landing';
     if (view === 'masuk') auMode(h === '#daftar' ? 'daftar' : 'masuk');
     if (view === curView) return;
     var from = curView; curView = view;
     landing.hidden = view !== 'landing'; beranda.hidden = view !== 'beranda';
-    hub.hidden = view !== 'hub'; latihan.hidden = view !== 'latihan'; masuk.hidden = view !== 'masuk';
-    document.body.classList.toggle('app', view === 'beranda' || view === 'hub' || view === 'masuk');
-    if (view === 'hub' || view === 'masuk') window.scrollTo(0, 0);
+    hub.hidden = view !== 'hub'; latihan.hidden = view !== 'latihan'; masuk.hidden = view !== 'masuk'; profil.hidden = view !== 'profil';
+    if (view === 'profil') pfPaint();
+    document.body.classList.toggle('app', view === 'beranda' || view === 'hub' || view === 'masuk' || view === 'profil');
+    if (view === 'hub' || view === 'masuk' || view === 'profil') window.scrollTo(0, 0);
     if (view === 'beranda'){
       var hr = new Date().getHours();
       document.getElementById('greet-jp').textContent = hr < 11 ? 'おはよう' : (hr < 18 ? 'こんにちは' : 'こんばんは');
@@ -852,6 +967,17 @@ button.vk-item:hover{border-color:var(--ink)}
     if (hl) hl.textContent = auNama || '[Nama]';
     pw.value = '';               /* kata sandi langsung dibuang, tidak disimpan */
     location.hash = '#beranda';
+  });
+  /* ---------- Profil (prototipe: data hanya di memori halaman) ---------- */
+  function pfPaint(){
+    var n = auNama || '';
+    document.getElementById('pf-name').textContent = n || '[Nama]';
+    document.getElementById('pf-avatar').textContent = n ? n.charAt(0).toUpperCase() : '?';
+  }
+  document.getElementById('pf-logout').addEventListener('click', function(){
+    auNama = '';
+    var hl = document.querySelector('#beranda .page-title .hl'); if (hl) hl.textContent = '[Nama]';
+    location.hash = '#masuk';
   });
   window.addEventListener('hashchange', route);
   document.addEventListener('click', function(e){
