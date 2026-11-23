@@ -207,9 +207,9 @@ footer .lockup .sub{font-size:8px}
 .wa-join{margin-top:12px;width:100%;min-height:44px;border-radius:var(--r-2);background:var(--dark);color:var(--on-dark);font:inherit;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);cursor:pointer}
 .app-copy{text-align:center;font-size:11px;color:var(--muted);padding-top:4px}
 /* ---------- Menu latihan ---------- */
-.vk-src{display:flex;flex-direction:column;gap:var(--s-1);margin-bottom:var(--s-3)}
+.vk-src{display:flex;flex-direction:column;gap:var(--s-1);margin:0 0 var(--s-3);padding-bottom:var(--s-3);border-bottom:1px solid var(--line)}
 .vk-src-l{font-size:var(--t-sm);font-weight:700}
-.vk-src-sel{min-height:var(--tap);width:100%;padding:0 var(--s-3);border:1.5px solid var(--line);border-radius:var(--r-1);background:var(--card);color:var(--ink);font:var(--t-md) var(--f-body)}
+.vk-src-sel{min-height:var(--tap);width:100%;padding:0 var(--s-3);border:1.5px solid var(--line);border-radius:var(--r-1);background:var(--bg);color:var(--ink);font:var(--t-md) var(--f-body)}
 .vk-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-3);padding:16px;box-shadow:var(--float);font-family:var(--f-body)}
 .vk-prompt{font-size:13px;font-weight:700;line-height:1.35;margin:6px 0 4px;color:var(--muted);text-wrap:balance}
 .vk-stem{font-family:var(--f-q);font-size:24px;font-weight:500;line-height:1.9;margin:0 0 10px;text-wrap:balance}
@@ -806,16 +806,17 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
       <p><span id="vk-count"></span> <span id="vk-note">kata N5–N4 dari daftar kosakata JLPT tidak resmi.</span></p>
     </section>
 
-    <div class="vk-src">
-      <label for="vk-src" class="vk-src-l">Materi latihan</label>
-      <select id="vk-src" class="vk-src-sel" data-no-i18n></select>
-    </div>
-
-    <div class="vk-card" id="vk-card" aria-live="polite">
+    <div class="vk-card" id="vk-card">
+      <div class="vk-src">
+        <label for="vk-src" class="vk-src-l">Materi latihan</label>
+        <select id="vk-src" class="vk-src-sel" data-no-i18n></select>
+      </div>
+      <div aria-live="polite">
       <div class="vk-prompt" id="vk-label"></div>
       <div class="vk-stem" id="vk-stem" lang="ja"></div>
       <div class="vk-opts" data-no-i18n id="vk-opts" role="group" aria-label="Pilihan jawaban"></div>
       <div class="vk-exp" id="vk-exp" hidden></div>
+      </div>
       <div class="vk-foot">
         <label class="vk-tg"><input type="checkbox" id="vk-furi" checked> Furigana</label>
         <button class="vk-next" id="vk-next" type="button">Soal lain →</button>
