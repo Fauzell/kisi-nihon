@@ -164,5 +164,5 @@ function review(){
 const res2=()=>{const R=S.R,k=S.kor;res();S.R=R;S.kor=k};
 loadIndex().then(()=>home()).catch(()=>{app.innerHTML=`<div class="page-title"><span class="kicker">JFT-Basic A2 · <span lang="ja">模擬試験</span></span><h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p></div><div class="rsm"><b>Daftar paket soal gagal dimuat</b><small>Buka lewat alamat web (http/https), bukan langsung dari file. Lalu muat ulang halaman.</small></div>`});
 
-/* tombol kembali di kepala halaman: hanya tampil bila dibuka dari halaman KISI NIHON lain */
-(()=>{const b=document.getElementById("knback");if(!b)return;let same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}if(same){b.hidden=false;b.onclick=()=>history.back()}})();
+/* tombol kembali di kepala halaman: selalu ke menu Latihan (../#latihan) */
+(()=>{const b=document.getElementById("knback");if(!b)return;b.onclick=()=>{location.href="../#latihan"}})();
