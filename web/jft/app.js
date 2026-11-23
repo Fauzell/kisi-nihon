@@ -158,7 +158,7 @@ function res(){
 }
 function fitCert(){const c=document.querySelector(".cert");if(!c)return;c.style.zoom=1;if(innerWidth>639)return;c.style.zoom=Math.min(1,Math.max(.8,(innerHeight-96)/c.offsetHeight))}
 function review(){
- app.innerHTML=`<div class="top"><button class="btn ghost" id="bk" aria-label="Kembali ke hasil">←</button><h2 style="margin:0">Review jawaban</h2><button class="btn ghost" id="hm" style="margin-left:auto">Beranda</button></div>${S.kor}<div class="acts"><button class="btn" id="r">Ulangi</button><button class="btn ghost" id="h">Kembali ke beranda</button></div>`;
+ app.innerHTML=`<div class="top"><button class="btn ghost" id="bk" aria-label="Kembali ke hasil">←</button><h2 style="margin:0">Review jawaban</h2><button class="btn ghost" id="hm" style="margin-left:auto">Pilih paket</button></div>${S.kor}<div class="acts"><button class="btn" id="r">Ulangi</button><button class="btn ghost" id="h">Pilih paket soal</button></div>`;
  document.getElementById("bk").onclick=res2;document.getElementById("r").onclick=()=>go(cur);document.getElementById("h").onclick=()=>home();document.getElementById("hm").onclick=()=>home();scrollTo(0,0)
 }
 const res2=()=>{const R=S.R,k=S.kor;res();S.R=R;S.kor=k};
