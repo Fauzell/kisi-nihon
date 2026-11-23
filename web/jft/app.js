@@ -158,7 +158,7 @@ function res(){
 }
 function fitCert(){const c=document.querySelector(".cert");if(!c)return;c.style.zoom=1;if(innerWidth>639)return;c.style.zoom=Math.min(1,Math.max(.8,(innerHeight-96)/c.offsetHeight))}
 function review(){
- app.innerHTML=`<div class="top"><button class="btn ghost" id="bk" aria-label="Kembali ke hasil">←</button><h2 style="margin:0">Review jawaban</h2><button class="btn ghost" id="hm" style="margin-left:auto">Pilih paket</button></div>${S.kor}<div class="acts"><button class="btn" id="r">Ulangi</button><button class="btn ghost" id="h">Pilih paket soal</button></div>`;
+ app.innerHTML=`<div class="top"><button class="btn ghost" id="bk" aria-label="Kembali ke hasil">←</button><h2 style="margin:0">Review jawaban</h2><button class="btn ghost" id="hm" aria-label="Pilih paket soal" title="Pilih paket soal" style="margin-left:auto;width:var(--tap);height:var(--tap);padding:0;display:inline-flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></button></div>${S.kor}<div class="acts"><button class="btn" id="r">Ulangi</button><button class="btn ghost" id="h">Pilih paket soal</button></div>`;
  document.getElementById("bk").onclick=res2;document.getElementById("r").onclick=()=>go(cur);document.getElementById("h").onclick=()=>home();document.getElementById("hm").onclick=()=>home();scrollTo(0,0)
 }
 const res2=()=>{const R=S.R,k=S.kor;res();S.R=R;S.kor=k};
