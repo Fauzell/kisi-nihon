@@ -1381,37 +1381,32 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
   }
   var vkHub = makeVK('vk'), vkHero = makeVK('hv');
 
-  /* ---------- Materi latihan (menu Latihan): level JLPT, tema, atau istilah kerja SSW ---------- */
+  /* ---------- Materi latihan (menu Latihan): level JLPT atau istilah kerja SSW (tanpa tema, atas permintaan pemilik) ---------- */
   var vkSrc = document.getElementById('vk-src'), VK_SRC_KEY = 'kisi-vk-src';
   function vkSrcBuild(){
     var T = function(s){ return window.KN ? KN.t(s) : s; }, h = '', cur = vkSrc.value || 'all';
     h += '<optgroup label="' + esc(T('Level JLPT')) + '"><option value="all">' + esc(T('N5 + N4 (semua)')) + '</option><option value="5">' + esc(T('N5 saja')) + '</option><option value="4">' + esc(T('N4 saja')) + '</option></optgroup>';
     if (vkDataState === 2){
-      h += '<optgroup label="' + esc(T('Tema')) + '">' + VK_TEMA.map(function(x, i){ return '<option value="t:' + i + '">' + esc(T(x[0])) + '</option>'; }).join('') + '</optgroup>';
-      h += '<optgroup label="' + esc(T('Istilah kerja SSW')) + '">' + VK_SSW.map(function(s){
-        var nm = esc(s[1]) + (window.KN && KN.lang === 'ja' ? '' : ' · ' + esc(T(s[0])));
-        return VK_SSWDATA[s[1]] ? '<option value="s:' + esc(s[1]) + '">' + nm + '</option>'
-                                : '<option disabled>' + nm + ' (' + esc(T('segera hadir')) + ')</option>';
-      }).join('') + '</optgroup>';
+      var siap = VK_SSW.filter(function(s){ return VK_SSWDATA[s[1]]; }), belum = VK_SSW.length - siap.length;
+      h += '<optgroup label="' + esc(T('Istilah kerja SSW')) + '">' + siap.map(function(s){
+        return '<option value="s:' + esc(s[1]) + '">' + esc(s[1]) + (window.KN && KN.lang === 'ja' ? '' : ' · ' + esc(T(s[0]))) + '</option>';
+      }).join('') + (belum ? '<option disabled>' + esc(T('+ ' + belum + ' bidang lain segera hadir')) + '</option>' : '') + '</optgroup>';
     }
     vkSrc.innerHTML = h; vkSrc.value = cur; if (vkSrc.value !== cur) vkSrc.value = 'all';
   }
   function vkSrcPool(v){
     if (v === '5' || v === '4') return VK_JLPT.filter(function(d){ return d.l === +v; });
-    if (v.indexOf('t:') === 0 && typeof VK_TEMA !== 'undefined' && VK_TEMA[+v.slice(2)]){
-      var set = {}; VK_TEMA[+v.slice(2)][1].split(' ').forEach(function(w){ set[w] = 1; });
-      return VK_JLPT.filter(function(d){ return set[d.kf || d.rf]; });
-    }
     if (v.indexOf('s:') === 0){ var f = v.slice(2); return VK.filter(function(d){ return d.l === f; }); }
     return VK_JLPT;
   }
   function vkSrcApply(v){
+    if (!vkSrc.querySelector('option[value="' + v + '"]')) v = 'all';
     var a = vkSrcPool(v); if (!a.length){ v = 'all'; a = VK_JLPT; }
     vkSrc.value = v;
     document.getElementById('vk-count').textContent = a.length.toLocaleString('id-ID');
     document.getElementById('vk-note').textContent = v === 'all' ? 'kata N5–N4 dari daftar kosakata JLPT tidak resmi.'
       : v === '5' ? 'kata N5 dari daftar kosakata JLPT tidak resmi.' : v === '4' ? 'kata N4 dari daftar kosakata JLPT tidak resmi.'
-      : v.indexOf('t:') === 0 ? 'kata dalam tema ini.' : 'istilah kerja bidang SSW ini.';
+      : 'istilah kerja bidang SSW ini.';
     try { localStorage.setItem(VK_SRC_KEY, v); } catch(e){}
     vkHub.setPool(a);
   }
