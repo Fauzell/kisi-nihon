@@ -555,12 +555,12 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
       <div class="stamp" lang="ja">今日の<br>ことば</div>
       <div class="body">
         <div class="top2">
-          <span class="kw" lang="ja"><ruby>毎日<rt>まいにち</rt></ruby></span>
-          <span class="meta">mainichi · setiap hari</span>
+          <span class="kw" lang="ja" id="kh-w"><ruby>毎日<rt>まいにち</rt></ruby></span>
+          <span class="meta" id="kh-m" data-no-i18n>mainichi · setiap hari</span>
         </div>
-        <div class="ex">
-          <div class="jp" lang="ja"><ruby>毎日<rt>まいにち</rt></ruby>、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。</div>
-          <div class="meta">Setiap hari saya belajar bahasa Jepang.</div>
+        <div class="ex" id="kh-ex" hidden>
+          <div class="jp" lang="ja" id="kh-j"></div>
+          <div class="meta" id="kh-t" data-no-i18n></div>
         </div>
       </div>
     </section>
@@ -955,6 +955,43 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
       hub = document.getElementById('latihan'), latihan = document.getElementById('latihan-jft'),
       masuk = document.getElementById('masuk'), profil = document.getElementById('profil'), ubahprofil = document.getElementById('ubahprofil');
   var curView = null;
+  /* ---------- Kata hari ini: berganti tiap hari (tanggal di HP), sama untuk semua orang di hari yang sama ---------- */
+  var KANA_R = {'あ':'a','い':'i','う':'u','え':'e','お':'o','か':'ka','き':'ki','く':'ku','け':'ke','こ':'ko','さ':'sa','し':'shi','す':'su','せ':'se','そ':'so',
+    'た':'ta','ち':'chi','つ':'tsu','て':'te','と':'to','な':'na','に':'ni','ぬ':'nu','ね':'ne','の':'no','は':'ha','ひ':'hi','ふ':'fu','へ':'he','ほ':'ho',
+    'ま':'ma','み':'mi','む':'mu','め':'me','も':'mo','や':'ya','ゆ':'yu','よ':'yo','ら':'ra','り':'ri','る':'ru','れ':'re','ろ':'ro','わ':'wa','を':'o','ん':'n',
+    'が':'ga','ぎ':'gi','ぐ':'gu','げ':'ge','ご':'go','ざ':'za','じ':'ji','ず':'zu','ぜ':'ze','ぞ':'zo','だ':'da','ぢ':'ji','づ':'zu','で':'de','ど':'do',
+    'ば':'ba','び':'bi','ぶ':'bu','べ':'be','ぼ':'bo','ぱ':'pa','ぴ':'pi','ぷ':'pu','ぺ':'pe','ぽ':'po','ぁ':'a','ぃ':'i','ぅ':'u','ぇ':'e','ぉ':'o'};
+  function romaji(s){
+    s = s.replace(/[\u30a1-\u30f6]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) - 0x60); });
+    var out = '', i, c, n, r;
+    for (i = 0; i < s.length; i++){
+      c = s[i]; n = s[i + 1];
+      if (c === 'っ'){ r = KANA_R[n] || ''; out += r.charAt(0) === 'c' ? 't' : r.charAt(0); continue; }
+      if (c === 'ー'){ out += out.slice(-1); continue; }
+      r = KANA_R[c]; if (r === undefined){ out += c; continue; }
+      if (n === 'ゃ' || n === 'ゅ' || n === 'ょ'){
+        var v = {'ゃ':'a','ゅ':'u','ょ':'o'}[n];
+        r = /^(shi|chi|ji)$/.test(r) ? r.slice(0, -1) + v : r.slice(0, -1) + 'y' + v; i++;
+      }
+      if (c === 'ん' && /^[aiueoy]/.test(KANA_R[n] || '')) r = "n'";
+      out += r;
+    }
+    return out;
+  }
+  function khPaint(){
+    var d = new Date(), day = Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())) / 864e5);
+    var pool = VK.filter(function(v){ return v.k; }), it = pool[(day * 7919) % pool.length];
+    document.getElementById('kh-w').innerHTML = '<ruby>' + esc(it.kf) + '<rt>' + esc(it.rf) + '</rt></ruby>';
+    document.getElementById('kh-m').textContent = romaji(it.rf) + ' · ' + it.m;
+    var ex = document.getElementById('kh-ex'); ex.hidden = true;
+    vkLoadData(function(){
+      var e = VK_EX[it.kf + ' (' + it.rf + ')'] || VK_EX[it.kf]; if (!e) return;
+      e = e.split('|');
+      document.getElementById('kh-j').innerHTML = vkFuri(e[0]);
+      document.getElementById('kh-t').textContent = e[1];
+      ex.hidden = false;
+    });
+  }
   /* Sapaan Beranda mengikuti jam di HP pengguna; diperbarui tiap menit selama Beranda terbuka.
      Jepang: おはよう 04–10, こんにちは 11–17, こんばんは 18–03.
      Indonesia: pagi 04–10, siang 11–14, sore 15–17, malam 18–03. */
@@ -976,7 +1013,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
     document.body.classList.toggle('app', view === 'beranda' || view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah');
     if (view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah') window.scrollTo(0, 0);
     if (view === 'beranda'){
-      greet();
+      greet(); khPaint();
       window.scrollTo(0, 0);
     } else if (view === 'latihan'){
       lxEnter(); window.scrollTo(0, 0);
