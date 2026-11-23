@@ -170,9 +170,45 @@ function res(){
 }
 function fitCert(){const c=document.querySelector(".cert");if(!c)return;c.style.zoom=1;if(innerWidth>639)return;c.style.zoom=Math.min(1,Math.max(.8,(innerHeight-96)/c.offsetHeight))}
 function review(){
- app.innerHTML=`<div class="top"><button class="btn ghost" id="bk" aria-label="Kembali ke hasil">←</button><h2 style="margin:0">Tinjau jawaban</h2><button class="btn ghost" id="hm" aria-label="Pilih paket soal" title="Pilih paket soal" style="margin-left:auto;width:var(--tap);height:var(--tap);padding:0;display:inline-flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></button></div><div class="rv-filter" role="group" aria-label="Tampilkan"><button type="button" class="on" data-f="all" aria-pressed="true">Semua soal</button><button type="button" data-f="miss" aria-pressed="false">Salah & kosong saja</button></div><div id="rvl">${S.kor}</div><div class="acts"><button class="btn" id="r">Ulangi</button><button class="btn ghost" id="h">Pilih paket soal</button></div>`;
+ app.innerHTML=`<div class="top"><button class="btn ghost" id="bk" aria-label="Kembali ke hasil">←</button><h2 style="margin:0">Tinjau jawaban</h2><button class="btn ghost" id="hm" aria-label="Pilih paket soal" title="Pilih paket soal" style="margin-left:auto;width:var(--tap);height:var(--tap);padding:0;display:inline-flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></button></div>${(()=>{const n=misses().length;return n?`<button type="button" class="btn fx-start" id="fx">Pelajari ${n} soal yang salah, satu per satu</button>`:""})()}<div class="rv-filter" role="group" aria-label="Tampilkan"><button type="button" class="on" data-f="all" aria-pressed="true">Semua soal</button><button type="button" data-f="miss" aria-pressed="false">Salah & kosong saja</button></div><div id="rvl">${S.kor}</div><div class="acts"><button class="btn" id="r">Ulangi</button><button class="btn ghost" id="h">Pilih paket soal</button></div>`;
  document.getElementById("bk").onclick=res2;document.getElementById("r").onclick=()=>go(cur);document.getElementById("h").onclick=()=>home();document.getElementById("hm").onclick=()=>home();
+ const fx=document.getElementById("fx");if(fx)fx.onclick=()=>focus(misses());
  document.querySelectorAll(".rv-filter button").forEach(b=>b.onclick=()=>{const m=b.dataset.f==="miss";document.getElementById("rvl").classList.toggle("miss",m);if(m)document.querySelectorAll("#rvl .rg").forEach(g=>g.open=true);document.querySelectorAll(".rv-filter button").forEach(x=>{const on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-pressed",on)})});
+ scrollTo(0,0)
+}
+/* ---------- Mode fokus: pelajari soal yang salah satu per satu ----------
+   1. Coba jawab lagi (latihan mengingat) sebelum melihat pembahasan.
+   2. Lihat alasan: jawaban benar, jawaban sebelumnya, pembahasan, tata bahasa.
+   3. "Masih bingung" = soal diulang di akhir antrean; "Paham" = selesai. */
+function misses(){const M=[];S.sets.forEach((d,x)=>{const A=S.R[x]||[];d.forEach((q,i)=>{const v=A[i];if(v!==q.a)M.push({q,x,i,v:v==null?null:v})})});return M}
+function focus(queue,st){
+ st=st||{ok:0,again:0,total:queue.length};
+ if(!queue.length){
+  app.innerHTML=`<div class="fx"><article class="fx-card fx-end"><p class="fx-step">Selesai</p><h2>Semua soal yang salah sudah kamu pelajari</h2><p class="sm">${st.ok} soal dipahami${st.again?` · ${st.again} kali diulang karena masih bingung`:""}.</p><div class="acts"><button class="btn" id="fxr">Ulangi dari awal</button><button class="btn ghost" id="fxb">Kembali ke tinjau jawaban</button></div></article></div>`;
+  document.getElementById("fxr").onclick=()=>focus(misses());document.getElementById("fxb").onclick=review;scrollTo(0,0);return}
+ const it=queue[0],q=it.q,pct=Math.round(st.ok/st.total*100);
+ app.innerHTML=`<div class="fx"><div class="fx-top"><button class="btn ghost fx-x" id="fxx" aria-label="Tutup, kembali ke tinjau jawaban">✕</button><div class="fx-prog"><span>${st.ok} dari ${st.total} dipahami · ${L[it.x].split(" · ")[0]}, soal ${it.i+1}</span><div class="fx-bar"><i style="width:${pct}%"></i></div></div></div>
+ <article class="fx-card"><p class="fx-step" id="fxs">Langkah 1 dari 2 · Coba jawab lagi tanpa melihat pembahasan</p>
+ <div class="rv-q" lang="ja">${qh(q,1)}</div>
+ ${q.t?`<details class="fx-tr"><summary>Lihat ${q.r?"petunjuk dan arti":"terjemahan"}</summary><p>${q.t}</p></details>`:""}
+ <div class="fx-opts" role="group" aria-label="Pilihan jawaban">${q.o.map((o,k)=>`<button type="button" class="op" data-k="${k}"><span class="ci">${"ABCD"[k]}</span><span lang="ja">${fg(o,1)}</span></button>`).join("")}</div>
+ <div id="fxfb" aria-live="polite"></div></article></div>`;
+ document.getElementById("fxx").onclick=review;
+ const btns=[...document.querySelectorAll(".fx-opts .op")];
+ btns.forEach(b=>b.onclick=()=>{
+  const k=+b.dataset.k,ok=k===q.a;
+  btns.forEach(x=>{x.disabled=true;const kk=+x.dataset.k;if(kk===q.a)x.classList.add("ok");else if(kk===k)x.classList.add("bad")});
+  document.getElementById("fxs").textContent="Langkah 2 dari 2 · Pahami alasannya";
+  const prev=it.v==null?"Saat ujian soal ini tidak kamu jawab.":`Saat ujian kamu memilih <b>${"ABCD"[it.v]}. <span lang="ja">${fg(q.o[it.v],1)}</span></b>.`;
+  document.getElementById("fxfb").innerHTML=`<div class="fx-res ${ok?"good":"bad"}"><b>${ok?"✓ Benar, kali ini kamu ingat.":`✗ Belum tepat. Jawaban benar: ${"ABCD"[q.a]}.`}</b><p>${prev}</p></div>
+  <section class="rv-sec"><h4>Pembahasan</h4><p>${q.e}</p></section>
+  ${q.b?`<section class="rv-sec rv-bp"><h4>Tata bahasa · <span lang="ja">文法</span></h4><p>${q.b}</p></section>`:""}
+  <div class="fx-next"><button class="btn ghost" id="fxa">Masih bingung, ulangi nanti</button><button class="btn" id="fxo">Paham, lanjut →</button></div>`;
+  const tr=document.querySelector(".fx-tr");if(tr)tr.open=true;
+  document.getElementById("fxo").onclick=()=>{st.ok++;focus(queue.slice(1),st)};
+  document.getElementById("fxa").onclick=()=>{st.again++;focus(queue.slice(1).concat([it]),st)};
+  document.getElementById("fxfb").scrollIntoView({behavior:"smooth",block:"start"});
+ });
  scrollTo(0,0)
 }
 const res2=()=>{const R=S.R,k=S.kor;res();S.R=R;S.kor=k};
