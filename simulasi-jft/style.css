@@ -258,3 +258,43 @@ body:has(main.ex) .thg{display:none}
  .acts{margin-top:12px}
 }
 @media (max-width:639px){.sh{margin-top:14px}.sb{grid-template-columns:112px 1fr 34px}.meter{margin-bottom:38px}}
+
+/* ==========================================================
+   Gaya merek KISI NIHON: disamakan dengan landing page, Beranda, dan Latihan.
+   Warna: Ivory #F3EFE6, Charcoal #171717, Merah #A52A32 (mode gelap: teks merah #E0636B).
+   Huruf: Outfit (judul), Plus Jakarta Sans (isi), Noto Sans JP (teks Jepang),
+   Shippori Mincho (soal), Zen Kaku Gothic New (pilihan jawaban).
+   ========================================================== */
+:root{--bg:#F3EFE6;--card:#FBF9F3;--ink:#171717;--mute:#5A5550;--line:#E2DCCF;--red:#A52A32;--rt:#A52A32;--on:#F3EFE6;--box:#EEE8DC;--hd:#171717;
+ --f-head:'Outfit',system-ui,sans-serif;--f-body:'Plus Jakarta Sans','Noto Sans JP',system-ui,sans-serif;--f-jp:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;
+ --f-q:'Shippori Mincho','Hiragino Mincho ProN','Yu Mincho',serif;--f-card:'Zen Kaku Gothic New','Noto Sans JP','Hiragino Sans',sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171717;--card:#202020;--ink:#F3EFE6;--mute:#ABA59B;--line:#3A3733;--rt:#E0636B;--on:#171717;--box:#2A2826;--hd:#0E0E0E}}
+:root[data-theme="dark"]{--bg:#171717;--card:#202020;--ink:#F3EFE6;--mute:#ABA59B;--line:#3A3733;--rt:#E0636B;--on:#171717;--box:#2A2826;--hd:#0E0E0E}
+body{font-family:var(--f-body)}
+h1,h2,.brand h1,.lg,.big,.big2{font-family:var(--f-head)}
+h2{font-weight:800}
+.brand h1,.lg{font-weight:800;letter-spacing:.03em}
+.brand p,.ch small,.ct b,.ci2 dt b,.r3 dt b,.sl b,.sh{font-family:var(--f-jp)}
+.qb{font-family:var(--f-q);font-weight:600}
+.op,.ci,.trb,.exp{font-family:var(--f-card)}
+.rv summary{font-family:var(--f-q)}
+.tag{font-family:var(--f-head);letter-spacing:.08em}
+.btn{border-radius:10px;font-weight:700}
+.btn:not(.ghost){background:var(--red);color:#F3EFE6}
+.btn:not(.ghost):hover{background:#8E232A}
+.btn.ghost{border:2px solid var(--ink);background:transparent}
+.hd{border-bottom:3px solid var(--red)}
+:focus-visible{outline-color:var(--rt)}
+
+/* kepala halaman, sama dengan Beranda dan Latihan */
+.kn-head{position:sticky;top:env(safe-area-inset-top,0px);z-index:8;background:var(--hd);border-bottom:3px solid var(--red);color:#F3EFE6}
+.kn-head .in{max-width:880px;margin:0 auto;display:flex;align-items:center;gap:8px;padding:6px max(16px,env(safe-area-inset-right,0px)) 6px max(16px,env(safe-area-inset-left,0px))}
+.kn-brand{display:flex;align-items:center;gap:8px;margin-right:auto;min-width:0}
+.kn-brand .words{display:flex;flex-direction:column;gap:3px;min-width:0}
+.kn-brand b{font:800 16px/1 var(--f-head);letter-spacing:.03em}
+.kn-brand small{font:500 9px/1.2 var(--f-jp);letter-spacing:.08em;color:#CFC8B8}
+.kn-rb{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:#F3EFE6;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;margin-left:-10px}
+.kn-rb:hover,.kn-head .thg:hover{background:rgba(243,239,230,.1)}
+.kn-head .thg{position:static;flex:none;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:#F3EFE6;box-shadow:none}
+body:has(main.ex) .kn-head{display:none}
+@media (max-width:639px){.ch{padding-right:14px}}

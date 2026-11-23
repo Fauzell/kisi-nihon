@@ -9,9 +9,9 @@ const SN=["Moji","Kaiwa","Chōkai","Dokkai"];
 const L=["Sesi 1 · 文字と語彙 / Moji to Goi","Sesi 2 · 会話と表現 / Kaiwa to Hyōgen","Sesi 3 · 聴解 / Chōkai","Sesi 4 · 読解 / Dokkai"];
 const app=document.getElementById("app");
 const rt=document.documentElement;
-function setTheme(t){rt.dataset.theme=t;try{localStorage.setItem("kn-theme",t)}catch(e){}}
+function setTheme(t){rt.dataset.theme=t;try{localStorage.setItem("kisi-theme",t)}catch(e){}}
 function flipTheme(){const dk=rt.dataset.theme?rt.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;setTheme(dk?"light":"dark")}
-try{const t=localStorage.getItem("kn-theme");if(t)rt.dataset.theme=t}catch(e){}
+try{const t=localStorage.getItem("kisi-theme");if(t)rt.dataset.theme=t}catch(e){}
 document.getElementById("thg").onclick=flipTheme;
 const cnt=p=>(p.s||[]).reduce((a,b)=>a+(b?b.length:0),0);
 let cur,set,name,S={};
@@ -162,4 +162,7 @@ function review(){
  document.getElementById("bk").onclick=res2;document.getElementById("r").onclick=()=>go(cur);document.getElementById("h").onclick=()=>home();document.getElementById("hm").onclick=()=>home();scrollTo(0,0)
 }
 const res2=()=>{const R=S.R,k=S.kor;res();S.R=R;S.kor=k};
-loadIndex().then(()=>home()).catch(()=>{app.innerHTML=`<div class="brand"><h1>KISI NIHON</h1><p>日本語学習・試験対策</p><small>LEARN • PRACTICE • ACHIEVE</small></div><div class="rsm"><b>Daftar paket soal gagal dimuat</b><small>Buka lewat alamat web (http/https), bukan langsung dari file. Lalu muat ulang halaman.</small></div>`})
+loadIndex().then(()=>home()).catch(()=>{app.innerHTML=`<div class="brand"><h1>KISI NIHON</h1><p>日本語学習・試験対策</p><small>LEARN • PRACTICE • ACHIEVE</small></div><div class="rsm"><b>Daftar paket soal gagal dimuat</b><small>Buka lewat alamat web (http/https), bukan langsung dari file. Lalu muat ulang halaman.</small></div>`});
+
+/* tombol kembali di kepala halaman: hanya tampil bila dibuka dari halaman KISI NIHON lain */
+(()=>{const b=document.getElementById("knback");if(!b)return;let same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}if(same){b.hidden=false;b.onclick=()=>history.back()}})();
