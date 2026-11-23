@@ -282,4 +282,5 @@ main:not(.ex)>h2,.top h2{font:800 var(--t-lg)/1.3 var(--f-head)}
 .page-title{margin-bottom:var(--s-5)}
 .ex .card{border-radius:var(--r-3)}
 .mk.o{color:var(--good)}
-body:has(main.ex) .app-head{display:none}
+body:has(main.ex) .app-head,body:has(.cert) .app-head{display:none}   /* layar ujian dan halaman hasil tanpa kepala aplikasi */
+body:has(.cert)::before{background:var(--bg)}   /* pita status bar ikut warna halaman hasil */
