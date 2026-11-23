@@ -65,7 +65,7 @@ Semua halaman memakai satu file gaya bersama: `web/assets/kisi.css`. Halaman bar
 
 Bagian, berurutan:
 1. Menu atas menempel (sticky): logo, Simulasi JFT, Kosakata & Kanji, Modul SSW, tombol mode terang/gelap, Mulai latihan. Di layar ≤ 820px menu jadi tombol ☰.
-2. Pembuka + kartu contoh soal interaktif: soal acak dari bank soal saat halaman dibuka, pilih jawaban → "Periksa jawaban" → pembahasan + terjemahan, tombol "Soal lain".
+2. Pembuka + kartu latihan kosakata (salinan kartu di menu Latihan, satu fungsi `makeVK` dipakai dua kartu): soal kosakata acak N5–N4, langsung dinilai saat dipilih, tombol "Soal lain" dan Furigana.
 3. Fitur: simulasi JFT-Basic A2, bank kosakata, latihan kanji, modul SSW.
 4. Empat bagian JFT-Basic: 文字と語彙, 会話と表現, 聴解 (label "Segera hadir"), 読解.
 5. Modul SSW per bidang: 介護, 飲食料品製造業, 農業, 建設, ビルクリーニング, + bidang lainnya.
