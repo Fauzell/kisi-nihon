@@ -56,6 +56,7 @@ Semua halaman memakai satu file gaya bersama: `web/assets/kisi.css`. Halaman bar
 - `web/` — prototipe situs statis yang bisa langsung di-hosting (Netlify: base dan publish directory `web`).
   - `web/index.html` — landing page, Beranda (`#beranda`), Latihan kosakata (`#latihan`), Masuk/Daftar (`#masuk`, `#daftar`, tampilan saja tanpa server), dan Profil (`#profil`) dalam satu file.
   - `web/assets/kisi.css` — sistem desain bersama (lihat di atas).
+  - `web/admin/` — prototipe dashboard admin (baca saja): ringkasan, bank soal (cari/filter/kunci/pembahasan), paket ujian, pengguna dan hasil (butuh server). Membaca data dari `web/jft/data/`.
   - `web/jft/` — Simulasi JFT-Basic A2: `index.html`, `style.css`, `app.js`, `data/index.json` (daftar paket) dan `data/<paket>.json` (satu file per paket soal). Dibuka lewat http/https, bukan langsung dari file.
 - `design/Main.dc.html` — desain landing page dari kanvas Claude (format Design Component, bukan HTML biasa). Pakai sebagai acuan tampilan, struktur bagian, dan logika interaktif; tulis ulang ke framework yang dipakai.
 - `design/LogoLandscape.dc.html`, `design/LogoPortrait.dc.html` — susunan logo landscape dan portrait.
