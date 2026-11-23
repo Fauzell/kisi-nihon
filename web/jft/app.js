@@ -139,18 +139,20 @@ function res(){
   ok+=so;tot+=d.length;bars.push(Math.round(so/d.length*100));
   kor+=`<details class="rg"><summary><span class="rg-n">${L[x]}</span><span class="rg-s">${so}/${d.length} benar</span></summary><div class="rg-list">${items}</div></details>`});
  S.kor=kor;
- const sc=Math.round(10+ok/tot*240),lv=sc>=200?"A2.2 (A2)":sc>=175?"A2.1":sc>=145?"A1":"Not passed",pos=v=>((v-10)/240*100).toFixed(2),
+ let un=0;S.sets.forEach((d,x)=>d.forEach((q,i)=>{if((S.R[x]||[])[i]==null)un++}));
+ const pct=Math.round(ok/tot*100),ng=tot-ok-un,
+ 
   el=Math.max(0,Math.round((Date.now()-S.t0)/1000)),tm=String(el/60|0).padStart(2,"0")+":"+String(el%60).padStart(2,"0"),
   dt=new Date().toLocaleDateString("en-GB",{day:"2-digit",month:"long",year:"numeric"}),nm=String(ACCOUNT.nama||"Peserta").replace(/[<>&]/g,"");
  const ph=ACCOUNT.foto?`<img src="${String(ACCOUNT.foto).replace(/"/g,"")}" alt="Profile photo">`:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-label="Profile photo"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>`;
  app.innerHTML=`<article class="cert"><div class="ch"><div><b class="lg">KISI NIHON</b><small>日本語学習・試験対策</small></div><span class="bd">LEARN • PRACTICE • ACHIEVE</span></div>
  <div class="ct"><b>練習結果通知書</b><small>Practice Test Result · JFT-Basic A2</small></div>
  <div class="pf"><div class="ph">${ph}</div><dl class="ci2">${[["受験番号","Registration number",S.no],["氏名","Name",nm],["国籍","Nationality",ft(ACCOUNT.negara)],["生年月日","Date of birth",ft(ACCOUNT.lahir)],["性別","Sex",ft(ACCOUNT.jk)],["受験地","Test location",ft(ACCOUNT.lokasi)],["受験日","Test date",dt],["所要時間","Time taken",tm]].map(r=>`<div><dt><b>${r[0]}</b><small>${r[1]}</small></dt><dd>${r[2]}</dd></div>`).join("")}</dl></div>
- <section class="sc"><dl class="r3"><div><dt><b>総合得点:</b><small>Total score</small></dt><dd class="big2">${sc}</dd></div><div class="x"><dt><b>得点範囲:</b><small>Score range</small></dt><dd>10–250</dd></div><div><dt><b>判定結果:</b><small>Assessment result</small></dt><dd class="big2 lv ${sc<145?"np":sc<175?"t1":sc<200?"t2":"t3"}">${lv}</dd></div><div class="x"><dt><b>判定基準点:</b><small>Passing scores</small></dt><dd>A1: 145, A2.1: 175, A2.2 (A2): 200</dd></div></dl>
- <div class="meter"><i class="mk2" style="left:${pos(145)}%"><span>145<br>A1</span></i><i class="mk2" style="left:${pos(175)}%"><span>175<br>A2.1</span></i><i class="mk2" style="left:${pos(200)}%"><span>200<br>A2.2</span></i><i class="ax l">10</i><i class="ax r">250</i><i class="pin" style="left:${pos(sc)}%"><span>${sc}</span></i></div>
+ <section class="sc"><dl class="r3"><div><dt><b>正答数:</b><small>Correct answers</small></dt><dd class="big2">${ok}<span class="of"> / ${tot}</span></dd></div><div><dt><b>正答率:</b><small>Practice score</small></dt><dd class="big2 lv">${pct}%</dd></div><div><dt><b>誤答:</b><small>Incorrect</small></dt><dd>${ng}</dd></div><div><dt><b>無回答:</b><small>Unanswered</small></dt><dd>${un}</dd></div></dl>
+ <div class="pbar" role="img" aria-label="Practice score ${pct}%"><i style="width:${pct}%"></i></div>
  <b class="sh">セクション毎の正答率 · Percentage of correct answers per section</b>
  ${bars.map((v,x)=>`<div class="sb"><div class="sl"><b>${SJ[x][0]}</b><small>${SJ[x][1]}</small></div><div class="tr"><i style="width:${v}%"></i></div><span class="pc">${v}%</span></div>`).join("")}</section>
- <p class="sm cn">This score is only an estimate for practice (${ok} of ${tot} correct), not an official JFT-Basic result.</p></article>
+ <p class="sm cn">Practice score = correct answers ÷ total questions × 100. This is <b>not</b> an official JFT-Basic score and is not converted to the official 10–250 scale or to A1/A2 levels.</p></article>
  <div class="acts"><button class="btn" id="rv">Tinjau jawaban</button><button class="btn ghost" id="png">Simpan hasil</button></div>`;
  window.onresize=fitCert;fitCert();
  document.getElementById("rv").onclick=review;

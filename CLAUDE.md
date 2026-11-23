@@ -82,6 +82,12 @@ Mode gelap: pilihan disimpan di localStorage (`kisi-theme`); jika belum ada, iku
 
 ## Rencana teknis (dari spesifikasi proyek)
 
+Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur, 14 tabel database, mesin ujian, 3 bahasa, keamanan, 6 tahap). Aturan yang sering terlupa:
+- Skor simulasi = jumlah benar dan persentase saja, dengan label "bukan skor resmi". **Jangan** mengonversi ke skala resmi 10–250 atau level A1/A2.
+- Jangan membuat tombol hiasan yang tidak berfungsi; fitur yang belum ada ditandai jelas ("segera hadir" / "butuh server").
+- Teks Jepang yang diujikan tidak boleh diterjemahkan otomatis; pilihan bahasa hanya untuk antarmuka.
+- Kerjakan per tahap, jangan melompat. Tahap 1 = prototipe UI (folder `web/`).
+
 - Next.js + TypeScript, Tailwind CSS, shadcn/ui
 - PostgreSQL + Prisma, Supabase Auth dan Storage, hosting di Vercel
 - Bank soal diambil dari database, bukan disimpan di halaman
