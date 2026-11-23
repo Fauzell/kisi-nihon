@@ -49,6 +49,8 @@ Semua halaman memakai satu file gaya bersama: `web/assets/kisi.css`. Halaman bar
 
 **Bahasa antarmuka (ID / 日本語 / EN).** `web/assets/i18n.js` dimuat di setiap halaman (sebelum skrip halaman). Pilihan disimpan di localStorage `kisi-lang`; pemilih bahasa `<select data-lang-select>` ada di kepala landing, kepala Simulasi, dan Profil. Cara kerjanya: teks Indonesia di halaman dicocokkan dengan `KAMUS` (teks persis) dan `POLA` (teks berangka) lalu diganti. **Setiap teks antarmuka baru wajib ditambahkan ke KAMUS dalam tiga bahasa.** Yang tidak diterjemahkan: teks Jepang yang diujikan, isi soal, pembahasan, terjemahan soal, arti kosakata (beri `data-no-i18n` atau `lang="ja"` pada wadahnya), lembar hasil (sudah dwibahasa Jepang/Inggris), dan dashboard admin (bahasa Indonesia).
 
+**Ikon (satu arti, satu ikon, di semua halaman).** Ujian/latihan soal = papan klip bercentang · kosakata = huruf 語 dalam kotak (`.glyph`) · kanji = huruf 字 dalam kotak · modul SSW = tas kerja · paket = kotak · beranda = rumah · profil = orang · terkunci = gembok. Ikon garis 24×24, stroke 1.8–2, warna `currentColor`.
+
 **Mode gelap.** Satu kunci untuk semua halaman: localStorage `kisi-theme`. Jika belum ada, ikuti `prefers-color-scheme`. Semua warna sudah punya versi gelap di `kisi.css`.
 
 **Sentuhan.** Semua tombol dan tautan minimal 44 × 44 px (`--tap`). Atribut `hidden` selalu menyembunyikan elemen.
@@ -67,11 +69,11 @@ Semua halaman memakai satu file gaya bersama: `web/assets/kisi.css`. Halaman bar
 ## Landing page (sudah didesain)
 
 Bagian, berurutan:
-1. Menu atas menempel (sticky): logo, Simulasi JFT, Kosakata & Kanji, Modul SSW, tombol mode terang/gelap, Mulai latihan. Di layar ≤ 820px menu jadi tombol ☰.
+1. Menu atas menempel (sticky): logo, Simulasi JFT, Kosakata & Kanji, Modul SSW, pilihan bahasa, tombol mode terang/gelap, Mulai latihan. Di layar ≤ 820px hanya logo, bahasa, dan tema (tanpa tombol ☰, atas permintaan pemilik).
 2. Pembuka + kartu latihan kosakata (salinan kartu di menu Latihan, satu fungsi `makeVK` dipakai dua kartu): soal kosakata acak N5–N4, langsung dinilai saat dipilih, tombol "Soal lain" dan Furigana.
 3. Fitur: simulasi JFT-Basic A2, bank kosakata, latihan kanji, modul SSW.
 4. Empat bagian JFT-Basic: 文字と語彙, 会話と表現, 聴解 (label "Segera hadir"), 読解.
-5. Modul SSW per bidang: 介護, 飲食料品製造業, 農業, 建設, ビルクリーニング, + bidang lainnya.
+5. 15 bidang SSW yang membuka penerimaan (sama dengan daftar di menu Latihan; 外食業 tidak ditampilkan), tombol pembuka "Lihat 15 bidang SSW".
 6. (Bagian "Cara belajar" dihapus atas permintaan pemilik agar halaman tidak terlalu panjang.)
 7. Ajakan daftar (latar merah) + footer (logo versi gelap).
 
