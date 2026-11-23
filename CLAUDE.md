@@ -55,6 +55,8 @@ Semua halaman memakai satu file gaya bersama: `web/assets/kisi.css`. Halaman bar
 
 **Sentuhan.** Semua tombol dan tautan minimal 44 × 44 px (`--tap`). Atribut `hidden` selalu menyembunyikan elemen.
 
+**Gerak (animasi).** Hanya di landing page, lewat `web/assets/gerak.js` dengan GSAP 3.13 + ScrollTrigger dan Lenis 1.3 yang disimpan sendiri di `web/assets/vendor/` (bukan CDN; ±53 KB setelah dikompres, dimuat `defer`). Aturannya: satu momen utama (pembukaan hero: judul terbuka dari masker, kartu kosakata mendarat, lalu furigana muncul), gerak scroll hanya bila bermakna (garis progres 4 bagian ujian 01→04, daftar bidang SSW muncul sekali), isi tetap terlihat bila skrip gagal (semua animasi `from`). Lenis hanya untuk mouse/trackpad di landing dan dihapus (`destroy`, bukan `stop`) di halaman aplikasi. `prefers-reduced-motion`: tanpa Lenis dan tanpa gerak posisi, hanya fade singkat. Jangan menambah animasi masuk yang sama di setiap bagian, dan jangan memakai garis di satu sisi kotak. Pindah halaman aplikasi langsung ke atas (`behavior: 'instant'`).
+
 ## Isi folder
 
 - `web/` — prototipe situs statis yang bisa langsung di-hosting (Netlify: base dan publish directory `web`).
