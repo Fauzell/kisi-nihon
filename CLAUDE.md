@@ -69,7 +69,7 @@ Bagian, berurutan:
 3. Fitur: simulasi JFT-Basic A2, bank kosakata, latihan kanji, modul SSW.
 4. Empat bagian JFT-Basic: 文字と語彙, 会話と表現, 聴解 (label "Segera hadir"), 読解.
 5. Modul SSW per bidang: 介護, 飲食料品製造業, 農業, 建設, ビルクリーニング, + bidang lainnya.
-6. Cara belajar (3 langkah).
+6. (Bagian "Cara belajar" dihapus atas permintaan pemilik agar halaman tidak terlalu panjang.)
 7. Ajakan daftar (latar merah) + footer (logo versi gelap).
 
 Mode gelap: pilihan disimpan di localStorage (`kisi-theme`); jika belum ada, ikuti `prefers-color-scheme`.
