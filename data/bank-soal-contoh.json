@@ -1,0 +1,363 @@
+[
+ {
+  "c": "kanji",
+  "stem": [
+   {
+    "t": "駅",
+    "r": "えき",
+    "u": false
+   },
+   {
+    "t": "で",
+    "r": "",
+    "u": false
+   },
+   {
+    "t": "友達",
+    "r": "ともだち",
+    "u": false
+   },
+   {
+    "t": "に",
+    "r": "",
+    "u": false
+   },
+   {
+    "t": "会",
+    "r": "あ",
+    "u": true
+   },
+   {
+    "t": "います",
+    "r": "",
+    "u": true
+   }
+  ],
+  "ask": "Cara baca bagian bergaris bawah?",
+  "o": [
+   "あいます",
+   "かいます",
+   "まいます"
+  ],
+  "a": 0,
+  "tr": "Saya bertemu teman di stasiun.",
+  "ex": "会う dibaca あう. Bentuk sopan: あいます."
+ },
+ {
+  "c": "kanji",
+  "stem": [
+   {
+    "t": "来週",
+    "r": "らいしゅう",
+    "u": false
+   },
+   {
+    "t": "の",
+    "r": "",
+    "u": false
+   },
+   {
+    "t": "月曜日",
+    "r": "げつようび",
+    "u": false
+   },
+   {
+    "t": "は",
+    "r": "",
+    "u": false
+   },
+   {
+    "t": "休",
+    "r": "やす",
+    "u": true
+   },
+   {
+    "t": "み",
+    "r": "",
+    "u": true
+   },
+   {
+    "t": "です。",
+    "r": "",
+    "u": false
+   }
+  ],
+  "ask": "Cara baca bagian bergaris bawah?",
+  "o": [
+   "やすみ",
+   "ひるみ",
+   "あそみ"
+  ],
+  "a": 0,
+  "tr": "Hari Senin minggu depan libur.",
+  "ex": "休み dibaca やすみ (libur/istirahat)."
+ },
+ {
+  "c": "kanji",
+  "stem": [
+   {
+    "t": "やま",
+    "r": "",
+    "u": true
+   },
+   {
+    "t": "に のぼります。",
+    "r": "",
+    "u": false
+   }
+  ],
+  "ask": "Pilih kanji yang tepat untuk bagian bergaris bawah.",
+  "o": [
+   "山",
+   "川",
+   "田"
+  ],
+  "a": 0,
+  "tr": "Saya mendaki gunung.",
+  "ex": "山 = やま (gunung). 川 = かわ (sungai), 田 = た (sawah)."
+ },
+ {
+  "c": "kanji",
+  "stem": [
+   {
+    "t": "ぎんこうは ",
+    "r": "",
+    "u": false
+   },
+   {
+    "t": "みぎ",
+    "r": "",
+    "u": true
+   },
+   {
+    "t": "に あります。",
+    "r": "",
+    "u": false
+   }
+  ],
+  "ask": "Pilih kanji yang tepat untuk bagian bergaris bawah.",
+  "o": [
+   "左",
+   "右",
+   "石"
+  ],
+  "a": 1,
+  "tr": "Banknya ada di sebelah kanan.",
+  "ex": "右 = みぎ (kanan). 左 = ひだり (kiri), 石 = いし (batu)."
+ },
+ {
+  "c": "kanji",
+  "stem": [
+   {
+    "t": "のどが かわきました。（　　）を のみたいです。",
+    "r": "",
+    "u": false
+   }
+  ],
+  "ask": "Pilih kata yang paling cocok untuk kurung.",
+  "o": [
+   "みず",
+   "くつ",
+   "かさ"
+  ],
+  "a": 0,
+  "tr": "Tenggorokan saya kering. Saya ingin minum air.",
+  "ex": "のみたい (ingin minum) cocok dengan みず (air). くつ = sepatu, かさ = payung."
+ },
+ {
+  "c": "kanji",
+  "stem": [
+   {
+    "t": "この",
+    "r": "",
+    "u": false
+   },
+   {
+    "t": "部屋",
+    "r": "へや",
+    "u": false
+   },
+   {
+    "t": "は くらいです。でんきを（　　）ください。",
+    "r": "",
+    "u": false
+   }
+  ],
+  "ask": "Pilih kata yang paling cocok untuk kurung.",
+  "o": [
+   "つけて",
+   "けして",
+   "しめて"
+  ],
+  "a": 0,
+  "tr": "Ruangan ini gelap. Tolong nyalakan lampunya.",
+  "ex": "でんきをつける = menyalakan lampu. けす = mematikan, しめる = menutup."
+ },
+ {
+  "c": "kaiwa",
+  "dlg": [
+   [
+    "A",
+    "いっしょに ひるごはんを たべませんか。"
+   ],
+   [
+    "B",
+    "（　　）"
+   ]
+  ],
+  "ask": "Pilih jawaban yang paling cocok untuk B.",
+  "o": [
+   "いいですね。たべましょう。",
+   "どういたしまして。",
+   "いってきます。"
+  ],
+  "a": 0,
+  "tr": "A: Mau makan siang bersama? B: Boleh. Ayo makan.",
+  "ex": "Ajakan ～ませんか dijawab dengan persetujuan seperti いいですね. どういたしまして = sama-sama, いってきます = saya berangkat."
+ },
+ {
+  "c": "kaiwa",
+  "dlg": [
+   [
+    "A",
+    "これを ください。"
+   ],
+   [
+    "B",
+    "（　　）"
+   ]
+  ],
+  "ask": "Pilih jawaban yang paling cocok untuk B (penjual).",
+  "o": [
+   "いってらっしゃい。",
+   "はい、300円です。",
+   "おやすみなさい。"
+  ],
+  "a": 1,
+  "tr": "A: Saya minta yang ini. B: Baik, 300 yen.",
+  "ex": "Penjual menyebut harga. いってらっしゃい = hati-hati di jalan, おやすみなさい = selamat tidur."
+ },
+ {
+  "c": "dokkai",
+  "notice": [
+   {
+    "t": "ごみは ",
+    "r": "",
+    "u": false
+   },
+   {
+    "t": "月曜日",
+    "r": "げつようび",
+    "u": false
+   },
+   {
+    "t": "と ",
+    "r": "",
+    "u": false
+   },
+   {
+    "t": "木曜日",
+    "r": "もくようび",
+    "u": false
+   },
+   {
+    "t": "の ",
+    "r": "",
+    "u": false
+   },
+   {
+    "t": "朝",
+    "r": "あさ",
+    "u": false
+   },
+   {
+    "t": " 8時までに ",
+    "r": "",
+    "u": false
+   },
+   {
+    "t": "出",
+    "r": "だ",
+    "u": false
+   },
+   {
+    "t": "して ください。",
+    "r": "",
+    "u": false
+   }
+  ],
+  "ask": "ごみを だすのは いつですか。",
+  "o": [
+   "月曜日と木曜日の朝",
+   "火曜日と金曜日の朝",
+   "月曜日と木曜日の夜"
+  ],
+  "a": 0,
+  "tr": "Tolong keluarkan sampah paling lambat pukul 8 pagi pada hari Senin dan Kamis.",
+  "ex": "Teks menyebut 月曜日 dan 木曜日, pagi, sampai pukul 8."
+ },
+ {
+  "c": "dokkai",
+  "passage": [
+   {
+    "t": "田中",
+    "r": "たなか",
+    "u": false
+   },
+   {
+    "t": "さんは ",
+    "r": "",
+    "u": false
+   },
+   {
+    "t": "毎朝",
+    "r": "まいあさ",
+    "u": false
+   },
+   {
+    "t": " 6時に おきます。それから 30分 はしります。",
+    "r": "",
+    "u": false
+   },
+   {
+    "t": "会社",
+    "r": "かいしゃ",
+    "u": false
+   },
+   {
+    "t": "には ",
+    "r": "",
+    "u": false
+   },
+   {
+    "t": "電車",
+    "r": "でんしゃ",
+    "u": false
+   },
+   {
+    "t": "で ",
+    "r": "",
+    "u": false
+   },
+   {
+    "t": "行",
+    "r": "い",
+    "u": false
+   },
+   {
+    "t": "きます。",
+    "r": "",
+    "u": false
+   }
+  ],
+  "ask": "田中さんは かいしゃへ どうやって いきますか。",
+  "o": [
+   "でんしゃ",
+   "じてんしゃ",
+   "バス"
+  ],
+  "a": 0,
+  "tr": "Tanaka bangun pukul 6 setiap pagi, lalu berlari 30 menit. Ia pergi ke kantor naik kereta.",
+  "ex": "Kalimat terakhir: 電車で行きます (pergi naik kereta)."
+ }
+]

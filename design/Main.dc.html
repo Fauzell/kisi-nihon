@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>KISI NIHON — Latihan JFT-Basic & SSW</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Noto+Sans+JP:wght@400;500;700&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;family=Shippori+Mincho:wght@600;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F3EFE6}
+a{color:#A52A32}a:hover{color:#7E1F26}
+rt{font:400 0.5em 'Zen Kaku Gothic New',sans-serif;color:var(--muted)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+section[id]{scroll-margin-top:84px}
+@media (max-width: 820px){.nav-links.open{max-height:calc(100vh - 80px);overflow-y:auto}}
+img,svg{max-width:100%}
+.only-mobile{display:none !important}
+@media (max-width: 820px){
+.hide-mobile{display:none !important}
+.only-mobile{display:inline-flex !important}
+.nav-links{display:none !important;order:3;flex-basis:100%;flex-direction:column;align-items:stretch !important;gap:0 !important;padding:8px 0 4px;border-top:1px solid var(--line)}
+.nav-links.open{display:flex !important}
+.nav-links a{min-height:48px;font-size:16px}
+}
+
+
+</style>
+</helmet>
+<div style="{{themeVars}} width: 100%; background: var(--bg); transition: background 0.2s; font-family: 'Plus Jakarta Sans', sans-serif; color: var(--ink)">
+<header style="position: sticky; top: 0; z-index: 50; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: 0 6px 16px -14px rgba(0,0,0,0.5)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 14px clamp(16px, 4vw, 24px); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 28px">
+<a href="#top" aria-label="KISI NIHON, beranda" style="text-decoration: none"><sc-if value="{{isLight}}" hint-placeholder-val="{{true}}"><div style="display: flex; align-items: center; gap: 10px"><svg width="61" height="46" viewBox="0 0 200 150" role="img" aria-label="Simbol KISI NIHON" style="display: block; flex-shrink: 0"><circle cx="100" cy="58" r="46" fill="#A52A32"/><path d="M88 50 L112 50 L156 120 L44 120 Z" fill="#171717"/><path d="M88 50 L112 50 L120.8 64 L113 60 L106 68 L100 61 L94 68 L87 60 L79.2 64 Z" fill="#F3EFE6"/><path d="M100 112 Q62 90 16 100 L16 128 Q62 118 100 142 Z" fill="#171717" stroke="#F3EFE6" stroke-width="5" stroke-linejoin="round"/><path d="M100 112 Q138 90 184 100 L184 128 Q138 118 100 142 Z" fill="#171717" stroke="#F3EFE6" stroke-width="5" stroke-linejoin="round"/><path d="M96 128 Q60 112 22 116" fill="none" stroke="#F3EFE6" stroke-width="3" stroke-linecap="round"/><path d="M104 128 Q140 112 178 116" fill="none" stroke="#F3EFE6" stroke-width="3" stroke-linecap="round"/></svg><span aria-hidden="true" style="display: block; width: 1px; height: 36px; background: #171717; opacity: 0.85"></span><div style="display: flex; flex-direction: column; align-items: flex-start; gap: 3px"><span style="font-family: Outfit, sans-serif; font-weight: 800; font-size: 19px; line-height: 0.9; letter-spacing: 0.03em; color: #171717; white-space: nowrap">KISI NIHON</span><span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-weight: 500; font-size: 6px; letter-spacing: 0.12em; color: #171717; white-space: nowrap">日本語学習・試験対策</span></div></div></sc-if><sc-if value="{{isDark}}" hint-placeholder-val="{{false}}"><div style="display: flex; align-items: center; gap: 10px"><svg width="61" height="46" viewBox="0 0 200 150" role="img" aria-label="Simbol KISI NIHON" style="display: block; flex-shrink: 0"><circle cx="100" cy="58" r="46" fill="#A52A32"/><path d="M88 50 L112 50 L156 120 L44 120 Z" fill="#F3EFE6"/><path d="M79.2 64 L87 60 L94 68 L100 61 L106 68 L113 60 L120.8 64" fill="none" stroke="#171717" stroke-width="3" stroke-linejoin="round"/><path d="M100 112 Q62 90 16 100 L16 128 Q62 118 100 142 Z" fill="#F3EFE6" stroke="#171717" stroke-width="5" stroke-linejoin="round"/><path d="M100 112 Q138 90 184 100 L184 128 Q138 118 100 142 Z" fill="#F3EFE6" stroke="#171717" stroke-width="5" stroke-linejoin="round"/><path d="M96 128 Q60 112 22 116" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round"/><path d="M104 128 Q140 112 178 116" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round"/></svg><span aria-hidden="true" style="display: block; width: 1px; height: 36px; background: #F3EFE6; opacity: 0.85"></span><div style="display: flex; flex-direction: column; align-items: flex-start; gap: 3px"><span style="font-family: Outfit, sans-serif; font-weight: 800; font-size: 19px; line-height: 0.9; letter-spacing: 0.03em; color: #F3EFE6; white-space: nowrap">KISI NIHON</span><span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-weight: 500; font-size: 6px; letter-spacing: 0.12em; color: #F3EFE6; white-space: nowrap">日本語学習・試験対策</span></div></div></sc-if></a>
+<nav id="menu-utama" aria-label="Menu utama" class="nav-links {{menuClass}}" style="display: flex; align-items: center; gap: 4px 28px; font-size: 15px; font-weight: 600">
+<a href="#ujian" onClick="{{closeMenu}}" style="color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px">Simulasi JFT</a>
+<a href="#fitur" onClick="{{closeMenu}}" style="color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px">Kosakata &amp; Kanji</a>
+<a href="#ssw" onClick="{{closeMenu}}" style="color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px">Modul SSW</a>
+<a href="#mulai" onClick="{{closeMenu}}" class="only-mobile" style="background: #A52A32; color: #F3EFE6; border-radius: 10px; min-height: 48px; align-items: center; justify-content: center; font-weight: 700; text-decoration: none; margin-top: 8px">Mulai latihan</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 10px">
+<button type="button" onClick="{{toggleTheme}}" aria-label="{{themeLabel}}" aria-pressed="{{isDark}}" title="{{themeLabel}}" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; min-width: 44px; justify-content: center; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer"><sc-if value="{{isLight}}" hint-placeholder-val="{{true}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></sc-if><sc-if value="{{isDark}}" hint-placeholder-val="{{false}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></sc-if><span class="hide-mobile">{{themeText}}</span></button>
+<span class="hide-mobile" style="display: inline-flex"><a href="#mulai" style="background: #A52A32; color: #F3EFE6; border: 2px solid #A52A32; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 10px; font-weight: 700; font-size: 16px; text-decoration: none; white-space: nowrap">Mulai latihan</a></span>
+<button type="button" class="only-mobile" onClick="{{toggleMenu}}" aria-expanded="{{menuOpen}}" aria-controls="menu-utama" aria-label="{{menuLabel}}" style="width: 44px; height: 44px; align-items: center; justify-content: center; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; padding: 0"><sc-if value="{{menuClosed}}" hint-placeholder-val="{{true}}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></sc-if><sc-if value="{{menuOpen}}" hint-placeholder-val="{{false}}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></sc-if></button>
+</div>
+</div></header><main><section id="top" style="max-width: 1200px; margin: 0 auto; padding: clamp(40px, 8vw, 88px) clamp(16px, 4vw, 24px) clamp(56px, 9vw, 96px); display: flex; flex-wrap: wrap; align-items: center; gap: clamp(32px, 5vw, 56px)">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: clamp(18px, 3vw, 24px)">
+<span style="display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; letter-spacing: 0.14em; color: var(--acc)"><span style="display: block; width: 28px; height: 2px; background: #A52A32"></span>LEARN · PRACTICE · ACHIEVE</span>
+<h1 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 800; font-size: clamp(34px, 6.2vw, 60px); line-height: 1.08; letter-spacing: -0.01em; color: var(--ink)">Lulus JFT-Basic &amp; SSW dengan latihan yang terarah.</h1>
+<p style="margin: 0; font-size: clamp(16px, 2vw, 19px); line-height: 1.6; color: var(--ink2); max-width: 34em">Soal latihan, bank kosakata, kanji, dan modul SSW semua bidang dalam satu tempat — dengan furigana dan terjemahan bahasa Indonesia di setiap pembahasan.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: stretch"><a href="#mulai" style="background: #A52A32; color: #F3EFE6; border: 2px solid #A52A32; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 10px; font-weight: 700; font-size: 16px; text-decoration: none; white-space: nowrap">Mulai simulasi JFT</a><a href="#ssw" style="background: transparent; color: var(--ink); border: 2px solid var(--ink); display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 10px; font-weight: 700; font-size: 16px; text-decoration: none; white-space: nowrap">Lihat modul SSW</a></div>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center">
+<figure aria-label="Contoh soal interaktif" style="margin: 0; width: 100%; max-width: 480px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: clamp(16px, 4vw, 26px); box-sizing: border-box; font-family: 'Zen Kaku Gothic New', sans-serif; color: var(--ink); box-shadow: 0 24px 48px -28px rgba(23,23,23,0.35)">
+<div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px; color: var(--muted); font-size: 14px"><span style="display: inline-flex; align-items: center; gap: 6px; color: var(--acc); font-weight: 700"><sc-if value="{{q.isKanji}}" hint-placeholder-val="{{true}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M12 9v7M8 16h8"/></svg></sc-if><sc-if value="{{q.isKaiwa}}" hint-placeholder-val="{{false}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 5h14v10H10l-4 4v-4H5z"/></svg></sc-if><sc-if value="{{q.isDokkai}}" hint-placeholder-val="{{false}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M6 3h9l3 3v15H6z"/><path d="M9 11h6M9 15h6"/></svg></sc-if>{{q.catName}}</span><span style="margin-left: auto; font-variant-numeric: tabular-nums; white-space: nowrap">Soal {{q.no}} dari {{total}}</span></div>
+<sc-if value="{{q.hasDlg}}" hint-placeholder-val="{{false}}"><div style="display: grid; gap: 6px; margin-bottom: 10px"><sc-for list="{{q.dlg}}" as="d" hint-placeholder-count="2"><p lang="ja" style="margin: 0; font: 600 17.8px/1.9 'Shippori Mincho', serif; overflow-wrap: anywhere"><b style="font: 700 14px 'Zen Kaku Gothic New', sans-serif; color: var(--muted); margin-right: 6px">{{d.who}}</b>{{d.text}}</p></sc-for></div></sc-if>
+<sc-if value="{{q.hasStem}}" hint-placeholder-val="{{true}}"><p lang="ja" style="margin: 0; font: 600 clamp(18px, 3.6vw, 22.7px)/1.9 'Shippori Mincho', serif; overflow-wrap: anywhere"><sc-for list="{{q.parts}}" as="p" hint-placeholder-count="5"><sc-if value="{{p.isRuby}}" hint-placeholder-val="{{false}}"><ruby style="{{p.style}}">{{p.t}}<rt>{{p.r}}</rt></ruby></sc-if><sc-if value="{{p.isPlain}}" hint-placeholder-val="{{true}}"><span style="{{p.style}}">{{p.t}}</span></sc-if></sc-for></p></sc-if>
+<sc-if value="{{q.hasPassage}}" hint-placeholder-val="{{false}}"><div style="{{q.passageStyle}}"><p lang="ja" style="margin: 0; font: 600 17.8px/2 'Shippori Mincho', serif; overflow-wrap: anywhere"><sc-for list="{{q.parts}}" as="p" hint-placeholder-count="5"><sc-if value="{{p.isRuby}}" hint-placeholder-val="{{false}}"><ruby style="{{p.style}}">{{p.t}}<rt>{{p.r}}</rt></ruby></sc-if><sc-if value="{{p.isPlain}}" hint-placeholder-val="{{true}}"><span style="{{p.style}}">{{p.t}}</span></sc-if></sc-for></p></div></sc-if>
+<p style="{{q.askStyle}}">{{q.ask}}</p>
+<div role="group" aria-label="Pilihan jawaban" style="margin-top: 16px; display: grid; gap: 6px"><sc-for list="{{opts}}" as="o" hint-placeholder-count="3"><button type="button" onClick="{{o.pick}}" aria-pressed="{{o.selected}}" aria-label="{{o.aria}}" style="{{o.style}}"><span style="{{o.keyStyle}}">{{o.key}}</span><span lang="ja" style="min-width: 0; overflow-wrap: anywhere">{{o.text}}</span><sc-if value="{{o.isRight}}" hint-placeholder-val="{{false}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-left: auto"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></sc-if><sc-if value="{{o.isWrong}}" hint-placeholder-val="{{false}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-left: auto; color: var(--acc)"><path d="M6 6l12 12M18 6L6 18"/></svg></sc-if></button></sc-for></div>
+<sc-if value="{{checked}}" hint-placeholder-val="{{false}}"><div role="status" style="{{fbBox}}"><p style="margin: 0 0 4px; font: 700 14px/1.4 'Zen Kaku Gothic New', sans-serif; display: flex; align-items: center; gap: 6px; color: {{fbColor}}"><sc-if value="{{isCorrect}}" hint-placeholder-val="{{true}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></sc-if><sc-if value="{{isIncorrect}}" hint-placeholder-val="{{false}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M6 6l12 12M18 6L6 18"/></svg></sc-if>{{fbTitle}}</p><p style="margin: 0; font-size: 14px; line-height: 1.6">{{q.ex}}</p></div><p style="margin: 10px 0 0; color: var(--muted); font-size: 14px; line-height: 1.6">{{q.tr}}</p></sc-if>
+<div style="display: flex; gap: 10px; margin-top: 26px; flex-wrap: wrap; align-items: center"><button type="button" onClick="{{check}}" disabled="{{cantCheck}}" style="{{checkStyle}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Periksa jawaban</button><span style="flex: 1"></span><button type="button" onClick="{{next}}" style="display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px; border-radius: 6px; font: inherit; font-weight: 700; cursor: pointer; border: 1px solid var(--ink); background: transparent; color: var(--ink)">Soal lain<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+<p style="margin: 16px 0 0; padding-top: 10px; border-top: 1px solid var(--line); font-size: 11px; color: var(--muted)">© KISI NIHON</p>
+</figure></div></section><section id="fitur" style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 24px) clamp(56px, 9vw, 96px); display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px">
+<span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0.14em; color: var(--acc)">学習メニュー</span>
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 800; font-size: clamp(28px, 4.4vw, 40px); line-height: 1.18; color: var(--ink)">Semua yang kamu butuhkan untuk persiapan ujian</h2></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px"><article style="flex: 1 1 240px; min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: clamp(20px, 4vw, 28px); display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; justify-content: space-between"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" style="stroke: var(--acc)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-size: 14px; color: var(--muted)">模擬試験</span></div>
+<h3 style="margin: 0; font-family: Outfit, sans-serif; font-size: 22px; font-weight: 700; color: var(--ink)">Simulasi JFT-Basic A2</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink2)">Paket soal dengan format 4 bagian ujian, lengkap dengan timer dan skor akhir.</p>
+</article><article style="flex: 1 1 240px; min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: clamp(20px, 4vw, 28px); display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; justify-content: space-between"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" style="stroke: var(--acc)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M9 7h6"/></svg><span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-size: 14px; color: var(--muted)">語彙</span></div>
+<h3 style="margin: 0; font-family: Outfit, sans-serif; font-size: 22px; font-weight: 700; color: var(--ink)">Bank kosakata</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink2)">Kosakata per tema dengan furigana, arti bahasa Indonesia, dan contoh kalimat.</p>
+</article><article style="flex: 1 1 240px; min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: clamp(20px, 4vw, 28px); display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; justify-content: space-between"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" style="stroke: var(--acc)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h14M12 3v18M7 11h10M6 16l-1 4M18 16l1 4"/></svg><span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-size: 14px; color: var(--muted)">漢字</span></div>
+<h3 style="margin: 0; font-family: Outfit, sans-serif; font-size: 22px; font-weight: 700; color: var(--ink)">Latihan kanji</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink2)">Kenali bacaan dan arti kanji yang sering muncul di soal JFT dan SSW.</p>
+</article><article style="flex: 1 1 240px; min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: clamp(20px, 4vw, 28px); display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; justify-content: space-between"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" style="stroke: var(--acc)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M10 21v-6h4v6"/></svg><span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-size: 14px; color: var(--muted)">特定技能</span></div>
+<h3 style="margin: 0; font-family: Outfit, sans-serif; font-size: 22px; font-weight: 700; color: var(--ink)">Modul SSW per bidang</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink2)">Materi dan soal sesuai bidang kerja tokutei ginou yang kamu tuju.</p>
+</article></div></section><section id="ujian" style="background: var(--band)">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(56px, 9vw, 96px) clamp(16px, 4vw, 24px); display: flex; flex-wrap: wrap; gap: clamp(32px, 5vw, 56px); align-items: flex-start">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0.14em; color: #E9A9AE">JFT-Basic 模擬試験</span>
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 800; font-size: clamp(28px, 4.4vw, 40px); line-height: 1.18; color: #F3EFE6">Latihan mengikuti 4 bagian ujian JFT-Basic</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #C9C3B8">Kerjakan per bagian untuk mengasah kelemahan, atau ambil simulasi penuh untuk merasakan ujian sesungguhnya.</p>
+<div><a href="#mulai" style="background: #A52A32; color: #F3EFE6; border: 2px solid #A52A32; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 10px; font-weight: 700; font-size: 16px; text-decoration: none; white-space: nowrap">Coba simulasi</a></div></div>
+<ol style="flex: 1 1 440px; min-width: 0; list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(243,239,230,0.18)"><li style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid rgba(243,239,230,0.18)">
+<div style="display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap"><span style="font-family: Outfit, sans-serif; font-weight: 700; font-size: 15px; color: #E9A9AE">01</span><span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 22px; color: #F3EFE6">文字と語彙</span><span style="font-size: 16px; color: #C9C3B8">Huruf & kosakata</span></div>
+
+</li><li style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid rgba(243,239,230,0.18)">
+<div style="display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap"><span style="font-family: Outfit, sans-serif; font-weight: 700; font-size: 15px; color: #E9A9AE">02</span><span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 22px; color: #F3EFE6">会話と表現</span><span style="font-size: 16px; color: #C9C3B8">Percakapan & ungkapan</span></div>
+
+</li><li style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid rgba(243,239,230,0.18)">
+<div style="display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap"><span style="font-family: Outfit, sans-serif; font-weight: 700; font-size: 15px; color: #E9A9AE">03</span><span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 22px; color: #F3EFE6">聴解</span><span style="font-size: 16px; color: #C9C3B8">Mendengarkan</span></div>
+<span style="font-size: 13px; font-weight: 600; color: #F3EFE6; border: 1px solid rgba(243,239,230,0.5); border-radius: 999px; padding: 4px 12px; white-space: nowrap">Segera hadir</span>
+</li><li style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid rgba(243,239,230,0.18)">
+<div style="display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap"><span style="font-family: Outfit, sans-serif; font-weight: 700; font-size: 15px; color: #E9A9AE">04</span><span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 22px; color: #F3EFE6">読解</span><span style="font-size: 16px; color: #C9C3B8">Membaca</span></div>
+
+</li></ol>
+</div></section><section id="ssw" style="max-width: 1200px; margin: 0 auto; padding: clamp(56px, 9vw, 96px) clamp(16px, 4vw, 24px); display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 620px">
+<span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0.14em; color: var(--acc)">特定技能（SSW）</span>
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 800; font-size: clamp(28px, 4.4vw, 40px); line-height: 1.18; color: var(--ink)">Modul SSW untuk setiap bidang kerja</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: var(--ink2)">Pilih bidangmu, pelajari istilah kerjanya, lalu uji pemahaman dengan soal latihan.</p></div></div>
+<ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); gap: 14px"><li style="display: flex; flex-direction: column; gap: 2px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px"><span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 18px; color: var(--ink); overflow-wrap: anywhere">介護</span><span style="font-size: 14px; color: var(--muted)">Kaigo</span></li><li style="display: flex; flex-direction: column; gap: 2px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px"><span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 18px; color: var(--ink); overflow-wrap: anywhere">飲食料品製造業</span><span style="font-size: 14px; color: var(--muted)">Pengolahan makanan</span></li><li style="display: flex; flex-direction: column; gap: 2px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px"><span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 18px; color: var(--ink); overflow-wrap: anywhere">農業</span><span style="font-size: 14px; color: var(--muted)">Pertanian</span></li><li style="display: flex; flex-direction: column; gap: 2px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px"><span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 18px; color: var(--ink); overflow-wrap: anywhere">建設</span><span style="font-size: 14px; color: var(--muted)">Konstruksi</span></li><li style="display: flex; flex-direction: column; gap: 2px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px"><span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: 18px; color: var(--ink); overflow-wrap: anywhere">ビルクリーニング</span><span style="font-size: 14px; color: var(--muted)">Kebersihan gedung</span></li><li style="display: flex; align-items: center; border: 1px dashed var(--line3); border-radius: 12px; padding: 14px 18px; font-size: 15px; font-weight: 600; color: var(--ink2)">+ bidang lainnya</li></ul>
+</section><section style="border-top: 1px solid var(--line)">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(56px, 9vw, 96px) clamp(16px, 4vw, 24px); display: flex; flex-direction: column; gap: 40px">
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 800; font-size: clamp(28px, 4.4vw, 40px); line-height: 1.18; color: var(--ink)">Cara belajar di KISI NIHON</h2>
+<ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 40px"><li style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: Outfit, sans-serif; font-weight: 800; font-size: clamp(34px, 5vw, 44px); line-height: 1; color: var(--acc)">1</span>
+<h3 style="margin: 0; font-family: Outfit, sans-serif; font-size: 22px; font-weight: 700; color: var(--ink)">Pilih ujian</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink2)">JFT-Basic A2 atau modul SSW sesuai bidang kerjamu.</p></li><li style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: Outfit, sans-serif; font-weight: 800; font-size: clamp(34px, 5vw, 44px); line-height: 1; color: var(--acc)">2</span>
+<h3 style="margin: 0; font-family: Outfit, sans-serif; font-size: 22px; font-weight: 700; color: var(--ink)">Latihan per kategori</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink2)">Kerjakan soal per bagian atau langsung simulasi penuh.</p></li><li style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: Outfit, sans-serif; font-weight: 800; font-size: clamp(34px, 5vw, 44px); line-height: 1; color: var(--acc)">3</span>
+<h3 style="margin: 0; font-family: Outfit, sans-serif; font-size: 22px; font-weight: 700; color: var(--ink)">Pelajari pembahasan</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink2)">Setiap soal dilengkapi furigana dan terjemahan Indonesia.</p></li></ol></div></section><section id="mulai" style="background: #A52A32">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 8vw, 80px) clamp(16px, 4vw, 24px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px">
+<h2 style="margin: 0; font-family: Outfit, sans-serif; font-weight: 800; font-size: clamp(28px, 4.4vw, 40px); line-height: 1.18; color: #F3EFE6">Siap mulai latihan hari ini?</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #F3EFE6">Buat akun dan kerjakan paket soal pertamamu sekarang.</p></div>
+<a href="#mulai" style="background: #F3EFE6; color: #A52A32; border: 2px solid #F3EFE6; display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 10px; font-weight: 700; font-size: 17px; text-decoration: none">Daftar gratis</a>
+</div></section></main><footer style="background: var(--foot)">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(40px, 6vw, 56px) clamp(16px, 4vw, 24px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
+<div style="display: flex; align-items: center; gap: 12px"><svg width="75" height="56" viewBox="0 0 200 150" role="img" aria-label="Simbol KISI NIHON" style="display: block; flex-shrink: 0"><circle cx="100" cy="58" r="46" fill="#A52A32"/><path d="M88 50 L112 50 L156 120 L44 120 Z" fill="#F3EFE6"/><path d="M79.2 64 L87 60 L94 68 L100 61 L106 68 L113 60 L120.8 64" fill="none" stroke="#171717" stroke-width="3" stroke-linejoin="round"/><path d="M100 112 Q62 90 16 100 L16 128 Q62 118 100 142 Z" fill="#F3EFE6" stroke="#171717" stroke-width="5" stroke-linejoin="round"/><path d="M100 112 Q138 90 184 100 L184 128 Q138 118 100 142 Z" fill="#F3EFE6" stroke="#171717" stroke-width="5" stroke-linejoin="round"/><path d="M96 128 Q60 112 22 116" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round"/><path d="M104 128 Q140 112 178 116" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round"/></svg><span aria-hidden="true" style="display: block; width: 1px; height: 44px; background: #F3EFE6; opacity: 0.85"></span><div style="display: flex; flex-direction: column; align-items: flex-start; gap: 4px"><span style="font-family: Outfit, sans-serif; font-weight: 800; font-size: 24px; line-height: 0.9; letter-spacing: 0.03em; color: #F3EFE6; white-space: nowrap">KISI NIHON</span><span lang="ja" style="font-family: 'Noto Sans JP', sans-serif; font-weight: 500; font-size: 8px; letter-spacing: 0.12em; color: #F3EFE6; white-space: nowrap">日本語学習・試験対策</span></div></div>
+<nav aria-label="Tautan footer" style="display: flex; flex-wrap: wrap; gap: 12px 28px; font-size: 15px">
+<a href="#ujian" style="color: #F3EFE6; text-decoration: none">Simulasi JFT</a><a href="#fitur" style="color: #F3EFE6; text-decoration: none">Kosakata</a><a href="#ssw" style="color: #F3EFE6; text-decoration: none">Modul SSW</a><a href="#top" style="color: #F3EFE6; text-decoration: none">Kontak</a></nav>
+<p style="margin: 0; flex-basis: 100%; font-size: 14px; color: #A8A298">© 2026 KISI NIHON. Situs latihan mandiri, tidak berafiliasi dengan penyelenggara ujian JFT-Basic maupun SSW.</p>
+</div></footer></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark": {"editor": "boolean", "default": false}, "$preview": {"width": 1440, "height": 3900}}'>
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+let saved = null;
+try { saved = window.localStorage.getItem('kisi-theme'); } catch (e) {}
+let dark = saved ? saved === 'dark' : !!props.dark;
+if (!saved && props.dark === undefined) { try { dark = window.matchMedia('(prefers-color-scheme: dark)').matches; } catch (e) {} }
+this.state = { idx: 0, sel: null, checked: false, dark, menu: false };
+}
+componentDidMount() {
+this.setState({ idx: Math.floor(Math.random() * BANK.length), sel: null, checked: false });
+}
+renderVals() {
+const s = this.state || {};
+const dark = !!s.dark;
+const T = dark ? THEMES.dark : THEMES.light;
+const themeVars = Object.keys(T).map((k) => '--' + k + ': ' + T[k] + ';').join(' ');
+const raw = BANK[s.idx || 0];
+const checked = !!s.checked;
+const hasSel = s.sel !== null && s.sel !== undefined;
+const ZEN = "'Zen Kaku Gothic New', sans-serif", MIN = "'Shippori Mincho', serif";
+const mapParts = (ps) => (ps || []).map((p) => ({
+t: p.t, r: p.r, isRuby: !!p.r, isPlain: !p.r,
+style: p.u ? 'text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; text-decoration-color: var(--acc)' : ''
+}));
+const pas = raw.notice || raw.passage;
+const q = {
+no: (s.idx || 0) + 1, catName: CATS[raw.c],
+isKanji: raw.c === 'kanji', isKaiwa: raw.c === 'kaiwa', isDokkai: raw.c === 'dokkai',
+hasDlg: !!raw.dlg, dlg: (raw.dlg || []).map((d) => ({ who: d[0], text: d[1] })),
+hasStem: !!raw.stem, hasPassage: !!pas,
+parts: mapParts(raw.stem || pas),
+passageStyle: raw.notice
+? 'border: 1px solid var(--line); border-left: 3px solid #A52A32; padding: 10px 16px; border-radius: 6px; margin-bottom: 10px'
+: 'border-left: 3px solid #A52A32; padding-left: 16px; margin-bottom: 10px',
+ask: raw.ask,
+askStyle: raw.stem
+? 'margin: 10px 0 0; color: var(--muted); font-size: 14px; line-height: 1.6'
+: 'margin: 10px 0 0; font: 700 17.8px/1.8 ' + MIN,
+tr: raw.tr, ex: raw.ex
+};
+const L = 'ABC';
+const base = 'display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; padding: 10px 16px; border-radius: 6px; background: transparent; color: var(--ink); font: 500 17.8px/1.8 ' + ZEN + '; cursor: pointer; box-sizing: border-box; ';
+const keyBase = 'width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font: 700 14px/1 ' + ZEN + '; flex: none; ';
+const opts = raw.o.map((text, k) => {
+const right = checked && k === raw.a;
+const wrong = checked && k === s.sel && k !== raw.a;
+const sel = !checked && k === s.sel;
+let style = base + 'border: 1px solid var(--line);';
+let keyStyle = keyBase + 'border: 1px solid var(--line);';
+if (right) { style = base + 'border: 2px solid var(--ink); background: var(--rightbg); padding: 9px 15px;'; keyStyle = keyBase + 'background: var(--ink); color: var(--bg);'; }
+else if (wrong) { style = base + 'border: 2px solid #A52A32; background: var(--wrongbg); padding: 9px 15px;'; keyStyle = keyBase + 'background: #A52A32; color: #F3EFE6;'; }
+else if (sel) { style = base + 'border: 2px solid var(--ink); padding: 9px 15px;'; keyStyle = keyBase + 'background: var(--ink); color: var(--bg);'; }
+if (checked) style += ' cursor: default;';
+return {
+key: L[k], text, style, keyStyle, selected: sel, isRight: right, isWrong: wrong,
+aria: L[k] + ', ' + text + (right ? ', jawaban benar' : wrong ? ', jawaban kamu salah' : ''),
+pick: () => { if (!this.state.checked) this.setState({ sel: k }); }
+};
+});
+const ok = checked && s.sel === raw.a;
+const btn = 'display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px; border-radius: 6px; font: inherit; font-weight: 700; ';
+const cantCheck = checked || !hasSel;
+return {
+themeVars, isDark: dark, isLight: !dark,
+themeText: dark ? 'Mode terang' : 'Mode gelap',
+themeLabel: dark ? 'Ganti ke mode terang' : 'Ganti ke mode gelap',
+toggleTheme: () => {
+const nd = !this.state.dark;
+try { window.localStorage.setItem('kisi-theme', nd ? 'dark' : 'light'); } catch (e) {}
+this.setState({ dark: nd });
+},
+menuOpen: !!s.menu, menuClosed: !s.menu, menuClass: s.menu ? 'open' : '',
+menuLabel: s.menu ? 'Tutup menu' : 'Buka menu',
+toggleMenu: () => this.setState({ menu: !this.state.menu }),
+closeMenu: () => { if (this.state.menu) this.setState({ menu: false }); },
+q, opts, total: BANK.length, checked,
+isCorrect: ok, isIncorrect: !ok,
+fbTitle: ok ? 'Benar' : 'Belum tepat',
+fbColor: ok ? 'var(--ink)' : 'var(--acc)',
+fbBox: 'margin-top: 16px; padding: 10px 16px; border-radius: 6px; border: 1px solid ' + (ok ? 'var(--line)' : '#A52A32'),
+cantCheck,
+checkStyle: btn + 'border: 1px solid #A52A32; background: #A52A32; color: #F3EFE6; ' + (cantCheck ? 'opacity: 0.4; cursor: not-allowed;' : 'cursor: pointer;'),
+check: () => { if (this.state.sel !== null && this.state.sel !== undefined && !this.state.checked) this.setState({ checked: true }); },
+next: () => {
+let n = Math.floor(Math.random() * BANK.length);
+if (BANK.length > 1 && n === this.state.idx) n = (n + 1) % BANK.length;
+this.setState({ idx: n, sel: null, checked: false });
+}
+};
+}
+}
+var CATS = { kanji: 'Kanji dan kosakata', kaiwa: 'Percakapan dan ungkapan', dokkai: 'Membaca' };
+var THEMES = {
+light: { bg: '#F3EFE6', ink: '#171717', ink2: '#4A4540', muted: '#5A5550', card: '#FBF9F3', surface: '#FFFFFF', line: '#E2DCCF', line2: '#EEE8DC', line3: '#B8B0A2', acc: '#A52A32', band: '#171717', foot: '#171717', rightbg: 'rgba(23,23,23,0.07)', wrongbg: 'rgba(165,42,50,0.1)' },
+dark: { bg: '#171717', ink: '#F3EFE6', ink2: '#CFC9BE', muted: '#ABA59B', card: '#202020', surface: '#242220', line: '#3A3733', line2: '#33302C', line3: '#6A645D', acc: '#E0636B', band: '#24211F', foot: '#0E0E0E', rightbg: 'rgba(243,239,230,0.09)', wrongbg: 'rgba(165,42,50,0.22)' }
+};
+var BANK = [{"c": "kanji", "stem": [{"t": "駅", "r": "えき", "u": false}, {"t": "で", "r": "", "u": false}, {"t": "友達", "r": "ともだち", "u": false}, {"t": "に", "r": "", "u": false}, {"t": "会", "r": "あ", "u": true}, {"t": "います", "r": "", "u": true}], "ask": "Cara baca bagian bergaris bawah?", "o": ["あいます", "かいます", "まいます"], "a": 0, "tr": "Saya bertemu teman di stasiun.", "ex": "会う dibaca あう. Bentuk sopan: あいます."}, {"c": "kanji", "stem": [{"t": "来週", "r": "らいしゅう", "u": false}, {"t": "の", "r": "", "u": false}, {"t": "月曜日", "r": "げつようび", "u": false}, {"t": "は", "r": "", "u": false}, {"t": "休", "r": "やす", "u": true}, {"t": "み", "r": "", "u": true}, {"t": "です。", "r": "", "u": false}], "ask": "Cara baca bagian bergaris bawah?", "o": ["やすみ", "ひるみ", "あそみ"], "a": 0, "tr": "Hari Senin minggu depan libur.", "ex": "休み dibaca やすみ (libur/istirahat)."}, {"c": "kanji", "stem": [{"t": "やま", "r": "", "u": true}, {"t": "に のぼります。", "r": "", "u": false}], "ask": "Pilih kanji yang tepat untuk bagian bergaris bawah.", "o": ["山", "川", "田"], "a": 0, "tr": "Saya mendaki gunung.", "ex": "山 = やま (gunung). 川 = かわ (sungai), 田 = た (sawah)."}, {"c": "kanji", "stem": [{"t": "ぎんこうは ", "r": "", "u": false}, {"t": "みぎ", "r": "", "u": true}, {"t": "に あります。", "r": "", "u": false}], "ask": "Pilih kanji yang tepat untuk bagian bergaris bawah.", "o": ["左", "右", "石"], "a": 1, "tr": "Banknya ada di sebelah kanan.", "ex": "右 = みぎ (kanan). 左 = ひだり (kiri), 石 = いし (batu)."}, {"c": "kanji", "stem": [{"t": "のどが かわきました。（　　）を のみたいです。", "r": "", "u": false}], "ask": "Pilih kata yang paling cocok untuk kurung.", "o": ["みず", "くつ", "かさ"], "a": 0, "tr": "Tenggorokan saya kering. Saya ingin minum air.", "ex": "のみたい (ingin minum) cocok dengan みず (air). くつ = sepatu, かさ = payung."}, {"c": "kanji", "stem": [{"t": "この", "r": "", "u": false}, {"t": "部屋", "r": "へや", "u": false}, {"t": "は くらいです。でんきを（　　）ください。", "r": "", "u": false}], "ask": "Pilih kata yang paling cocok untuk kurung.", "o": ["つけて", "けして", "しめて"], "a": 0, "tr": "Ruangan ini gelap. Tolong nyalakan lampunya.", "ex": "でんきをつける = menyalakan lampu. けす = mematikan, しめる = menutup."}, {"c": "kaiwa", "dlg": [["A", "いっしょに ひるごはんを たべませんか。"], ["B", "（　　）"]], "ask": "Pilih jawaban yang paling cocok untuk B.", "o": ["いいですね。たべましょう。", "どういたしまして。", "いってきます。"], "a": 0, "tr": "A: Mau makan siang bersama? B: Boleh. Ayo makan.", "ex": "Ajakan ～ませんか dijawab dengan persetujuan seperti いいですね. どういたしまして = sama-sama, いってきます = saya berangkat."}, {"c": "kaiwa", "dlg": [["A", "これを ください。"], ["B", "（　　）"]], "ask": "Pilih jawaban yang paling cocok untuk B (penjual).", "o": ["いってらっしゃい。", "はい、300円です。", "おやすみなさい。"], "a": 1, "tr": "A: Saya minta yang ini. B: Baik, 300 yen.", "ex": "Penjual menyebut harga. いってらっしゃい = hati-hati di jalan, おやすみなさい = selamat tidur."}, {"c": "dokkai", "notice": [{"t": "ごみは ", "r": "", "u": false}, {"t": "月曜日", "r": "げつようび", "u": false}, {"t": "と ", "r": "", "u": false}, {"t": "木曜日", "r": "もくようび", "u": false}, {"t": "の ", "r": "", "u": false}, {"t": "朝", "r": "あさ", "u": false}, {"t": " 8時までに ", "r": "", "u": false}, {"t": "出", "r": "だ", "u": false}, {"t": "して ください。", "r": "", "u": false}], "ask": "ごみを だすのは いつですか。", "o": ["月曜日と木曜日の朝", "火曜日と金曜日の朝", "月曜日と木曜日の夜"], "a": 0, "tr": "Tolong keluarkan sampah paling lambat pukul 8 pagi pada hari Senin dan Kamis.", "ex": "Teks menyebut 月曜日 dan 木曜日, pagi, sampai pukul 8."}, {"c": "dokkai", "passage": [{"t": "田中", "r": "たなか", "u": false}, {"t": "さんは ", "r": "", "u": false}, {"t": "毎朝", "r": "まいあさ", "u": false}, {"t": " 6時に おきます。それから 30分 はしります。", "r": "", "u": false}, {"t": "会社", "r": "かいしゃ", "u": false}, {"t": "には ", "r": "", "u": false}, {"t": "電車", "r": "でんしゃ", "u": false}, {"t": "で ", "r": "", "u": false}, {"t": "行", "r": "い", "u": false}, {"t": "きます。", "r": "", "u": false}], "ask": "田中さんは かいしゃへ どうやって いきますか。", "o": ["でんしゃ", "じてんしゃ", "バス"], "a": 0, "tr": "Tanaka bangun pukul 6 setiap pagi, lalu berlari 30 menit. Ia pergi ke kantor naik kereta.", "ex": "Kalimat terakhir: 電車で行きます (pergi naik kereta)."}];
+</script>
+</body>
+</html>
