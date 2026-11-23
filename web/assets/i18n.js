@@ -108,6 +108,7 @@
 
     // --- profil ---
     ['Akun','アカウント','Account'], ['Ubah','編集','Edit'], ['Ubah profil','プロフィール編集','Edit profile'], ['[Nama]','[名前]','[Name]'],
+    ['· Peserta JFT-Basic A2','・JFT-Basic A2 受験者','· JFT-Basic A2 participant'], ['Ubah email','メールアドレス変更','Change email'],
     ['[email] · Peserta JFT-Basic A2','[email]・JFT-Basic A2 受験者','[email] · JFT-Basic A2 participant'],
     ['Data untuk sertifikat','結果通知書の情報','Details for the result sheet'],
     ['Data akun','アカウント情報','Account details'],
