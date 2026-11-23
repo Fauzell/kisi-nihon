@@ -106,4 +106,4 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 - [ ] Ubah desain `design/Main.dc.html` menjadi halaman Next.js
 - [ ] Buat soal audio untuk 聴解
 - [ ] Buat ikon aplikasi (simbol saja, bentuk kotak)
-- [ ] Cek 52 jembatan keledai kanji (`VK_MNEMO` di `web/index.html`) dan tambah untuk kata lain; kata tanpa jembatan keledai memakai cara mengingat umum (tulis + ucapkan + buat kalimat)
+- [ ] Cek data cara mengingat kosakata di `web/assets/kosakata-asal.js` (arti tiap kanji `VK_KANJI`, asal kata serapan `VK_KATA`, kanji asli kata hiragana `VK_HIRA`, pola ko-so-a-do) dan 52 asal bentuk huruf `VK_MNEMO` di `web/index.html`. Atas permintaan pemilik, cara mengingat memakai arti, asal kata, dan sejarah huruf, **bukan** "tulis 3x lalu buat kalimat". Kata seru (はい, ええ, ...) hanya menampilkan arti.
