@@ -122,10 +122,21 @@ function res(){
  S.sets.forEach((d,x)=>{
   const A=S.R[x]||[];let so=0;
   const items=d.map((q,i)=>{const v=A[i],s=v==null?2:v===q.a?1:0;if(s==1)so++;
-   const m=s==1?`<b class="mk o">✓</b>`:s==0?`<b class="mk x">✗</b>`:`<b class="mk">–</b>`;
-   return `<details class="rv"><summary>${m}${i+1}. ${qh(q,1)}</summary>${s!=1?`<p>Jawabanmu: ${s==2?"kosong":"<b>"+"ABCD"[v]+".</b> "+fg(q.o[v],1)}</p>`:""}<p><b>Benar: ${"ABCD"[q.a]}. ${fg(q.o[q.a],1)}</b></p><p>${q.e}</p>${q.b?`<div class="bp"><b>Bunpou</b> ${q.b}</div>`:""}</details>`}).join("");
+   const st=s==1?["ok","✓","Benar"]:s==0?["bad","✗","Salah"]:["none","–","Tidak dijawab"];
+   const raw=q.q.includes('<span class="qq">')?q.q.split('<span class="qq">')[1]:q.q;
+   const peek=raw.replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();
+   const opt=k=>`<span class="ci">${"ABCD"[k]}</span><span class="rv-t" lang="ja">${fg(q.o[k],1)}</span>`;
+   const ans=s==1
+    ?`<div class="rv-a good"><dt>Jawaban kamu · benar</dt><dd>${opt(v)}</dd></div>`
+    :`<div class="rv-a ${s==0?"bad":"none"}"><dt>Jawaban kamu</dt><dd>${s==2?'<span class="rv-t">Tidak dijawab</span>':opt(v)}</dd></div><div class="rv-a good"><dt>Jawaban benar</dt><dd>${opt(q.a)}</dd></div>`;
+   return `<details class="rv s-${st[0]}"><summary><span class="rv-no">${i+1}</span><span class="rv-st ${st[0]}"><b aria-hidden="true">${st[1]}</b>${st[2]}</span><span class="rv-peek" lang="ja">${peek}</span></summary>`
+    +`<div class="rv-body"><div class="rv-q" lang="ja">${qh(q,1)}</div><dl class="rv-ans">${ans}</dl>`
+    +`<section class="rv-sec"><h4>Pembahasan</h4><p>${q.e}</p></section>`
+    +(q.t?`<section class="rv-sec"><h4>${q.r?"Petunjuk dan arti":"Terjemahan"}</h4><p>${q.t}</p></section>`:"")
+    +(q.b?`<section class="rv-sec rv-bp"><h4>Tata bahasa · <span lang="ja">文法</span></h4><p>${q.b}</p></section>`:"")
+    +`</div></details>`}).join("");
   ok+=so;tot+=d.length;bars.push(Math.round(so/d.length*100));
-  kor+=`<details class="rv rg"><summary><b>${L[x]}</b> · ${so}/${d.length}</summary>${items}</details>`});
+  kor+=`<details class="rg"><summary><span class="rg-n">${L[x]}</span><span class="rg-s">${so}/${d.length} benar</span></summary><div class="rg-list">${items}</div></details>`});
  S.kor=kor;
  const sc=Math.round(10+ok/tot*240),lv=sc>=200?"A2.2 (A2)":sc>=175?"A2.1":sc>=145?"A1":"Not passed",pos=v=>((v-10)/240*100).toFixed(2),
   el=Math.max(0,Math.round((Date.now()-S.t0)/1000)),tm=String(el/60|0).padStart(2,"0")+":"+String(el%60).padStart(2,"0"),
@@ -158,8 +169,10 @@ function res(){
 }
 function fitCert(){const c=document.querySelector(".cert");if(!c)return;c.style.zoom=1;if(innerWidth>639)return;c.style.zoom=Math.min(1,Math.max(.8,(innerHeight-96)/c.offsetHeight))}
 function review(){
- app.innerHTML=`<div class="top"><button class="btn ghost" id="bk" aria-label="Kembali ke hasil">←</button><h2 style="margin:0">Review jawaban</h2><button class="btn ghost" id="hm" aria-label="Pilih paket soal" title="Pilih paket soal" style="margin-left:auto;width:var(--tap);height:var(--tap);padding:0;display:inline-flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></button></div>${S.kor}<div class="acts"><button class="btn" id="r">Ulangi</button><button class="btn ghost" id="h">Pilih paket soal</button></div>`;
- document.getElementById("bk").onclick=res2;document.getElementById("r").onclick=()=>go(cur);document.getElementById("h").onclick=()=>home();document.getElementById("hm").onclick=()=>home();scrollTo(0,0)
+ app.innerHTML=`<div class="top"><button class="btn ghost" id="bk" aria-label="Kembali ke hasil">←</button><h2 style="margin:0">Tinjau jawaban</h2><button class="btn ghost" id="hm" aria-label="Pilih paket soal" title="Pilih paket soal" style="margin-left:auto;width:var(--tap);height:var(--tap);padding:0;display:inline-flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></button></div><div class="rv-filter" role="group" aria-label="Tampilkan"><button type="button" class="on" data-f="all" aria-pressed="true">Semua soal</button><button type="button" data-f="miss" aria-pressed="false">Salah & kosong saja</button></div><div id="rvl">${S.kor}</div><div class="acts"><button class="btn" id="r">Ulangi</button><button class="btn ghost" id="h">Pilih paket soal</button></div>`;
+ document.getElementById("bk").onclick=res2;document.getElementById("r").onclick=()=>go(cur);document.getElementById("h").onclick=()=>home();document.getElementById("hm").onclick=()=>home();
+ document.querySelectorAll(".rv-filter button").forEach(b=>b.onclick=()=>{const m=b.dataset.f==="miss";document.getElementById("rvl").classList.toggle("miss",m);if(m)document.querySelectorAll("#rvl .rg").forEach(g=>g.open=true);document.querySelectorAll(".rv-filter button").forEach(x=>{const on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-pressed",on)})});
+ scrollTo(0,0)
 }
 const res2=()=>{const R=S.R,k=S.kor;res();S.R=R;S.kor=k};
 loadIndex().then(()=>home()).catch(()=>{app.innerHTML=`<div class="page-title"><span class="kicker">JFT-Basic A2 · <span lang="ja">模擬試験</span></span><h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p></div><div class="rsm"><b>Daftar paket soal gagal dimuat</b><small>Buka lewat alamat web (http/https), bukan langsung dari file. Lalu muat ulang halaman.</small></div>`});

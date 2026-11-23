@@ -284,3 +284,52 @@ main:not(.ex)>h2,.top h2{font:800 var(--t-lg)/1.3 var(--f-head)}
 .mk.o{color:var(--good)}
 body:has(main.ex) .app-head,body:has(.cert) .app-head{display:none}   /* layar ujian dan halaman hasil tanpa kepala aplikasi */
 body:has(.cert)::before{background:var(--bg)}   /* pita status bar ikut warna halaman hasil */
+
+/* ==========================================================================
+   Tinjau jawaban: urutan baca = status -> soal -> jawaban -> pembahasan.
+   - Hierarki: nomor + status di baris ringkas, isi lengkap saat dibuka.
+   - Kedekatan: jawaban kamu dan jawaban benar berdampingan untuk dibandingkan.
+   - Warna arti selalu ditemani ikon + kata (tidak mengandalkan warna saja).
+   - Teks penjelasan maks. 65 karakter per baris, jarak baris 1.75.
+   ========================================================================== */
+.rv-filter{display:inline-flex;border:1px solid var(--line);border-radius:var(--r-1);overflow:hidden;margin:0 0 var(--s-4);background:var(--card)}
+.rv-filter button{font:600 var(--t-sm) var(--f-body);color:var(--ink);background:transparent;border:0;min-height:var(--tap);padding:0 var(--s-4);cursor:pointer}
+.rv-filter button.on{background:var(--ink);color:var(--bg)}
+#rvl.miss .rv.s-ok{display:none}
+
+.rg{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:var(--r-2);margin:0 0 var(--s-3);padding:0}
+.rg>summary{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3);min-height:var(--tap);padding:var(--s-3) var(--s-4);cursor:pointer;line-height:1.4;list-style:none}
+.rg>summary::-webkit-details-marker,.rv>summary::-webkit-details-marker{display:none}
+.rg-n{font:700 var(--t-sm)/1.4 var(--f-body)}
+.rg-s{flex:none;font:700 var(--t-xs)/1 var(--f-body);padding:6px 10px;border-radius:var(--r-pill);background:var(--sunken);color:var(--ink2);font-variant-numeric:tabular-nums}
+.rg-list{display:grid;gap:var(--s-2);padding:0 var(--s-3) var(--s-3)}
+
+.rv,.rg .rv{background:var(--bg);border:1px solid var(--line);border-radius:var(--r-1);margin:0;padding:0}
+.rv>summary{display:flex;align-items:center;gap:var(--s-3);min-height:52px;padding:var(--s-2) var(--s-3);cursor:pointer;list-style:none;font-family:var(--f-body);line-height:1.4}
+.rv[open]>summary{border-bottom:1px solid var(--line)}
+.rv-no{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--sunken);font:700 var(--t-xs) var(--f-body);font-variant-numeric:tabular-nums}
+.rv-st{flex:none;display:inline-flex;align-items:center;gap:4px;font:700 var(--t-xs)/1 var(--f-body);padding:6px 8px;border-radius:var(--r-pill)}
+.rv-st.ok{background:var(--good-bg);color:var(--good)}
+.rv-st.bad{background:var(--bad-bg);color:var(--bad)}
+.rv-st.none{background:var(--sunken);color:var(--muted)}
+.rv-peek{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink2);font:var(--t-sm)/1.4 var(--f-jp)}
+
+.rv-body{display:grid;gap:var(--s-4);padding:var(--s-4)}
+.rv-q{background:var(--sunken);border-radius:var(--r-1);padding:var(--s-4);font:500 var(--t-lg)/2 var(--f-q);overflow-wrap:anywhere}
+.rv-q .qq{margin-top:var(--s-3);padding-top:var(--s-3)}
+.rv-ans{display:grid;gap:var(--s-2);margin:0}
+.rv-a{border:1px solid var(--line);border-left:4px solid var(--line3);border-radius:var(--r-1);padding:var(--s-2) var(--s-3);background:var(--card)}
+.rv-a.good{border-left-color:var(--good);background:var(--good-bg)}
+.rv-a.bad{border-left-color:var(--bad);background:var(--bad-bg)}
+.rv-a dt{font:700 var(--t-xs)/1.4 var(--f-body);letter-spacing:.04em;color:var(--muted);margin-bottom:2px}
+.rv-a.good dt{color:var(--good)}
+.rv-a.bad dt{color:var(--bad)}
+.rv-a dd{margin:0;display:flex;align-items:center;gap:var(--s-3)}
+.rv-a .ci{width:26px;height:26px;font-size:var(--t-xs);background:var(--bg);flex:none}
+.rv-t{font:500 var(--t-md)/1.7 var(--f-card);overflow-wrap:anywhere}
+.rv-sec h4{margin:0 0 var(--s-1);font:700 var(--t-xs)/1.4 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.rv-sec p{margin:0;max-width:65ch;font:400 15px/1.75 var(--f-body);color:var(--ink)}
+.rv-bp{border-left:3px solid var(--red);padding-left:var(--s-3)}
+@media (min-width:640px){.rv-ans{grid-template-columns:1fr 1fr}.rv-ans .rv-a.good:only-child{grid-column:1/-1}}
+
+.rg,.rg-list>*,.rv>summary,.rv-body,.rv-body>*{min-width:0}   /* cegah teks ringkas memaksa kartu melebar */
