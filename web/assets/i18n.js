@@ -160,6 +160,7 @@
   /* Teks yang mengandung angka/nama: [pola, 日本語, English] ($1, $2 ... = bagian yang ditangkap) */
   var POLA = [
     [/^(\d+) soal$/, '$1問', '$1 questions'],
+    [/^\+ (\d+) bidang lainnya$/, '+ ほか$1分野', '+ $1 more fields'],
     [/^(\d+) sesi · (\d+) soal · (\d+) menit$/, '$1セクション・$2問・$3分', '$1 sections · $2 questions · $3 min'],
     [/^(\d+) dari (\d+) dipahami · Sesi (\d+), soal (\d+)$/, '$2問中$1問 理解済み・セクション$3 第$4問', '$1 of $2 understood · Section $3, question $4'],
     [/^(\d+)\/(\d+) benar$/, '$1/$2 正解', '$1/$2 correct'],

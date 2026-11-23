@@ -73,7 +73,7 @@ Bagian, berurutan:
 2. Pembuka + kartu latihan kosakata (salinan kartu di menu Latihan, satu fungsi `makeVK` dipakai dua kartu): soal kosakata acak N5–N4, langsung dinilai saat dipilih, tombol "Soal lain" dan Furigana.
 3. Fitur: simulasi JFT-Basic A2, bank kosakata, latihan kanji, modul SSW.
 4. Empat bagian JFT-Basic: 文字と語彙, 会話と表現, 聴解 (label "Segera hadir"), 読解.
-5. 15 bidang SSW yang membuka penerimaan (sama dengan daftar di menu Latihan; 外食業 tidak ditampilkan), tombol pembuka "Lihat 15 bidang SSW".
+5. Bidang SSW: judul "15 bidang SSW yang membuka penerimaan", tampil 5 bidang perwakilan (介護, 飲食料品製造業, 農業, 建設, ビルクリーニング) + "+ 10 bidang lainnya"; daftar lengkap ada di menu Latihan; 外食業 tidak ditampilkan. Tombol pembuka "Lihat 15 bidang SSW".
 6. (Bagian "Cara belajar" dihapus atas permintaan pemilik agar halaman tidak terlalu panjang.)
 7. Ajakan daftar (latar merah) + footer (logo versi gelap).
 
