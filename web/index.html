@@ -266,7 +266,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
 .pf-id{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
 .pf-id b{font:800 var(--t-lg)/1.25 var(--f-head);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pf-id small{font-size:var(--t-xs);color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.pf-edit{flex:none;min-height:var(--tap);padding:0 var(--s-4);border:1.5px solid var(--ink);border-radius:var(--r-1);background:transparent;color:var(--ink);font:700 var(--t-sm) var(--f-body);cursor:pointer}
+.pf-edit{flex:none;display:inline-flex;align-items:center;text-decoration:none;min-height:var(--tap);padding:0 var(--s-4);border:1.5px solid var(--ink);border-radius:var(--r-1);background:transparent;color:var(--ink);font:700 var(--t-sm) var(--f-body);cursor:pointer}
 .pf-sec{display:flex;flex-direction:column;gap:var(--s-2)}
 .pf-sec .section-title{margin-top:var(--s-2)}
 .pf-sub{margin:var(--s-4) 0 0;font-size:var(--t-sm);font-weight:700}
@@ -634,25 +634,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
         <b id="pf-name">[Nama]</b>
         <small>[email] · Peserta JFT-Basic A2</small>
       </span>
-      <button type="button" class="pf-edit" data-soon="Ubah profil">Ubah</button>
-    </section>
-
-    <section class="pf-sec" aria-labelledby="pf-s1">
-      <h2 class="section-title" id="pf-s1">Data profil</h2>
-      <div class="panel pf-list">
-        <button type="button" class="pf-row" data-soon="Nama panggilan"><span class="pf-k">Nama panggilan</span><span class="pf-v" id="pf-nick"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-        <button type="button" class="pf-row" data-soon="Email"><span class="pf-k">Email</span><span class="pf-v">[email]</span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-      </div>
-      <h3 class="pf-sub">Untuk sertifikat</h3>
-      <p class="pf-note">Dipakai di lembar hasil Simulasi JFT. Isi sesuai paspor.</p>
-      <div class="panel pf-list">
-        <button type="button" class="pf-row" data-soon="Nama lengkap"><span class="pf-k">Nama lengkap</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-        <button type="button" class="pf-row" data-soon="Kewarganegaraan"><span class="pf-k">Kewarganegaraan</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-        <button type="button" class="pf-row" data-soon="Tanggal lahir"><span class="pf-k">Tanggal lahir</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-        <button type="button" class="pf-row" data-soon="Jenis kelamin"><span class="pf-k">Jenis kelamin</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-        <button type="button" class="pf-row" data-soon="Lokasi ujian"><span class="pf-k">Lokasi ujian</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-        <button type="button" class="pf-row" data-soon="Foto profil"><span class="pf-k">Foto</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-      </div>
+      <a href="#ubah-profil" class="pf-edit">Ubah</a>
     </section>
 
     <section class="pf-sec" aria-labelledby="pf-s2">
@@ -697,6 +679,49 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
       <a href="#profil" class="tab" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</a>
     </div>
   </nav>
+</div>
+
+<!-- ===== UBAH PROFIL (halaman turunan Profil: tombol kembali, tanpa menu bawah) ===== -->
+<div id="ubahprofil" class="app-shell" hidden>
+  <header class="app-head">
+    <div class="in">
+      <a href="#profil" class="round-btn" aria-label="Kembali ke profil">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      </a>
+      <span class="brand">
+        <svg width="45" height="34" aria-hidden="true"><use href="#logo-on-dark"/></svg>
+        <span class="words"><span class="name">KISI NIHON</span><span class="sub" lang="ja">日本語学習・試験対策</span></span>
+      </span>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section class="page-title">
+      <span class="kicker">Profil</span>
+      <h1>Ubah profil</h1>
+      <p>Data akun dan data untuk sertifikat Simulasi JFT.</p>
+    </section>
+
+    <section class="pf-sec" aria-labelledby="pf-s1">
+      <h2 class="section-title" id="pf-s1">Data akun</h2>
+      <div class="panel pf-list">
+        <button type="button" class="pf-row" data-soon="Nama panggilan"><span class="pf-k">Nama panggilan</span><span class="pf-v" id="pf-nick"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" class="pf-row" data-soon="Email"><span class="pf-k">Email</span><span class="pf-v">[email]</span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+      <h3 class="pf-sub">Untuk sertifikat</h3>
+      <p class="pf-note">Dipakai di lembar hasil Simulasi JFT. Isi sesuai paspor.</p>
+      <div class="panel pf-list">
+        <button type="button" class="pf-row" data-soon="Nama lengkap"><span class="pf-k">Nama lengkap</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" class="pf-row" data-soon="Kewarganegaraan"><span class="pf-k">Kewarganegaraan</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" class="pf-row" data-soon="Tanggal lahir"><span class="pf-k">Tanggal lahir</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" class="pf-row" data-soon="Jenis kelamin"><span class="pf-k">Jenis kelamin</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" class="pf-row" data-soon="Lokasi ujian"><span class="pf-k">Lokasi ujian</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" class="pf-row" data-soon="Foto profil"><span class="pf-k">Foto</span><span class="pf-v"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </section>
+
+    <div class="app-copy">© KISI NIHON · <span lang="ja">日本語学習・試験対策</span></div>
+  </main>
 </div>
 
 <!-- ================= MASUK / DAFTAR ================= -->
@@ -932,19 +957,19 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
   /* ---------- halaman: landing, beranda, latihan ---------- */
   var landing = document.getElementById('landing'), beranda = document.getElementById('beranda'),
       hub = document.getElementById('latihan'), latihan = document.getElementById('latihan-jft'),
-      masuk = document.getElementById('masuk'), profil = document.getElementById('profil');
+      masuk = document.getElementById('masuk'), profil = document.getElementById('profil'), ubahprofil = document.getElementById('ubahprofil');
   var curView = null;
   function route(){
     var h = location.hash;
-    var view = h === '#beranda' ? 'beranda' : h === '#latihan' ? 'hub' : h === '#latihan-jft' ? 'latihan' : (h === '#masuk' || h === '#daftar') ? 'masuk' : h === '#profil' ? 'profil' : 'landing';
+    var view = h === '#beranda' ? 'beranda' : h === '#latihan' ? 'hub' : h === '#latihan-jft' ? 'latihan' : (h === '#masuk' || h === '#daftar') ? 'masuk' : h === '#profil' ? 'profil' : h === '#ubah-profil' ? 'ubah' : 'landing';
     if (view === 'masuk') auMode(h === '#daftar' ? 'daftar' : 'masuk');
     if (view === curView) return;
     var from = curView; curView = view;
     landing.hidden = view !== 'landing'; beranda.hidden = view !== 'beranda';
-    hub.hidden = view !== 'hub'; latihan.hidden = view !== 'latihan'; masuk.hidden = view !== 'masuk'; profil.hidden = view !== 'profil';
-    if (view === 'profil') pfPaint();
-    document.body.classList.toggle('app', view === 'beranda' || view === 'hub' || view === 'masuk' || view === 'profil');
-    if (view === 'hub' || view === 'masuk' || view === 'profil') window.scrollTo(0, 0);
+    hub.hidden = view !== 'hub'; latihan.hidden = view !== 'latihan'; masuk.hidden = view !== 'masuk'; profil.hidden = view !== 'profil'; ubahprofil.hidden = view !== 'ubah';
+    if (view === 'profil' || view === 'ubah') pfPaint();
+    document.body.classList.toggle('app', view === 'beranda' || view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah');
+    if (view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah') window.scrollTo(0, 0);
     if (view === 'beranda'){
       var hr = new Date().getHours();
       document.getElementById('greet-jp').textContent = hr < 11 ? 'おはよう' : (hr < 18 ? 'こんにちは' : 'こんばんは');
