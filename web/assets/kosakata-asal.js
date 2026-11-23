@@ -4,7 +4,7 @@
                 ber-kanji sebagai gabungan arti kanji penyusunnya.
    - VK_KATA  : asal bahasa kata serapan (katakana).
    - VK_HIRA  : asal kata / kanji asli untuk kata yang biasa ditulis hiragana.
-   Kata seru (はい, ええ, ああ, ...) sengaja tidak diberi asal kata.
+   Kata seru dan kata keterangan tanpa asal kata (はい, やっぱり, もう, とても, ...) sengaja tidak diberi penjelasan.
    PERLU DICEK oleh pemilik: ketepatan arti dan asal kata.
    ========================================================================== */
 var VK_KANJI = {"一":"satu","丁":"blok; hitungan","七":"tujuh","万":"sepuluh ribu","丈":"kokoh; ukuran","三":"tiga","上":"atas","下":"bawah","不":"tidak","世":"dunia; generasi","両":"kedua","並":"berjajar","中":"tengah; dalam","丸":"bulat","主":"utama; tuan","久":"lama","乗":"naik (kendaraan)","九":"sembilan","乳":"susu","乾":"kering","予":"sebelumnya","争":"bersaing","事":"hal; urusan","二":"dua","五":"lima","亡":"mati","交":"bersilang; bertukar","人":"orang","今":"sekarang","介":"perantara","仕":"melayani","付":"menempel","代":"ganti; zaman","以":"dengan; dari","休":"istirahat","会":"bertemu","伝":"menyampaikan","伯":"kakak dari orang tua","似":"mirip","低":"rendah","住":"tinggal","体":"tubuh","何":"apa","作":"membuat","使":"memakai","例":"contoh","供":"menyertai; mempersembahkan","便":"praktis; kiriman","係":"bertugas; hubungan","倍":"kali lipat","倒":"roboh","借":"meminjam","傘":"payung","備":"menyiapkan","働":"bekerja","僕":"saya (pria)","億":"seratus juta","優":"lembut; unggul","元":"asal; dasar","兄":"kakak laki-laki","先":"depan; lebih dulu","光":"cahaya","入":"masuk","全":"semua","八":"delapan","公":"umum; publik","六":"enam","具":"alat; isi","典":"aturan; kitab","内":"dalam","写":"menyalin; memotret","冬":"musim dingin","冷":"dingin (benda)","凄":"dahsyat","出":"keluar","分":"bagian; menit; mengerti","切":"memotong","初":"pertama; awal","別":"lain; pisah","利":"guna; untung","則":"aturan","前":"depan; sebelum","割":"membagi; pecah","力":"tenaga","勉":"berusaha keras","動":"bergerak","務":"tugas","勝":"menang","勢":"kekuatan","勤":"bekerja (dinas)","包":"membungkus","化":"berubah","北":"utara","医":"pengobatan","十":"sepuluh","千":"seribu","午":"tengah hari","半":"setengah","卒":"lulus; selesai","南":"selatan","単":"tunggal; sederhana","危":"bahaya","卵":"telur","厚":"tebal","原":"asal; padang","厳":"ketat; keras","去":"pergi; berlalu","参":"ikut; datang (rendah hati)","友":"teman","反":"berlawanan","取":"mengambil","受":"menerima","口":"mulut","古":"lama; tua","召":"memanggil","台":"alas; mesin","史":"sejarah","右":"kanan","号":"nomor","合":"cocok; bergabung","同":"sama","名":"nama","向":"menghadap","君":"kamu; tuan","吸":"menghisap","吹":"meniup","呂":"tulang punggung (dalam 風呂)","周":"keliling","味":"rasa","呼":"memanggil","命":"nyawa; perintah","咲":"mekar","品":"barang","員":"anggota","問":"bertanya; soal","喜":"gembira","喫":"menikmati (minum, merokok)","噌":"(dipakai dalam 味噌, miso)","噛":"menggigit","四":"empat","回":"putaran; kali","因":"sebab","団":"kelompok","困":"kesulitan","図":"gambar; peta","国":"negara","園":"taman","土":"tanah","地":"bumi; tempat","坂":"tanjakan","坊":"biksu; anak laki-laki","堂":"aula","堅":"keras","報":"kabar; laporan","場":"tempat","塗":"mengecat; mengoles","塩":"garam","増":"bertambah","壁":"dinding","壊":"rusak","声":"suara","売":"menjual","変":"berubah; aneh","夏":"musim panas","夕":"senja","外":"luar","多":"banyak","夜":"malam","夢":"mimpi","大":"besar","天":"langit","太":"gemuk; tebal","夫":"suami; pria","失":"kehilangan","奥":"bagian dalam","女":"perempuan","好":"suka","妹":"adik perempuan","妻":"istri","姉":"kakak perempuan","始":"mulai","娘":"anak perempuan","婚":"nikah","婦":"wanita; istri","嫌":"tidak suka","嬢":"nona","子":"anak","字":"huruf","存":"ada; tahu","季":"musim","学":"belajar","宅":"rumah","守":"menjaga","安":"tenang; murah","官":"pejabat","定":"menetapkan","客":"tamu","室":"ruangan","家":"rumah; keluarga","宿":"penginapan","寂":"sepi","寄":"mendekat; mampir","寒":"dingin (cuaca)","寝":"tidur","察":"memeriksa","寧":"tenang; sopan","寺":"kuil Buddha","対":"terhadap; lawan","封":"menyegel","射":"menembak; menyinari","将":"pemimpin; masa depan","尋":"bertanya; mencari","小":"kecil","少":"sedikit","局":"kantor; biro","居":"berada","届":"mengantarkan sampai","屋":"rumah; toko","展":"membentang; pameran","山":"gunung","岸":"tepi; pantai","島":"pulau","川":"sungai","工":"kerja; teknik","左":"kiri","差":"selisih","市":"kota; pasar","布":"kain","席":"tempat duduk","帰":"pulang","常":"biasa; selalu","帽":"topi","年":"tahun","広":"luas","店":"toko","度":"derajat; kali","座":"duduk","庫":"gudang","庭":"halaman","廊":"lorong","建":"membangun","弁":"bekal; bicara","引":"menarik","弟":"adik laki-laki","弱":"lemah","強":"kuat","弾":"memetik; peluru","当":"tepat; kena","形":"bentuk","役":"peran; tugas","彼":"dia (laki-laki)","待":"menunggu","律":"hukum; irama","後":"belakang; sesudah","徒":"murid; berjalan kaki","御":"(awalan hormat)","復":"kembali; mengulang","心":"hati","必":"pasti","忘":"lupa","忙":"sibuk","念":"pikiran; perhatian","怒":"marah","怖":"takut","思":"berpikir","急":"mendadak; cepat","性":"sifat","恥":"malu","息":"napas; putra","悪":"buruk","悲":"sedih","意":"maksud; pikiran","慣":"terbiasa","慮":"menimbang","懸":"menggantung","戦":"perang","戸":"pintu","戻":"kembali","房":"kamar; kumpulan","所":"tempat","手":"tangan","打":"memukul","払":"membayar","承":"menerima; menyetujui","技":"teknik","投":"melempar","折":"melipat; patah","押":"mendorong; menekan","招":"mengundang","拝":"menyembah; hormat","拾":"memungut","持":"memegang; membawa","指":"jari; menunjuk","捕":"menangkap","捨":"membuang","掃":"menyapu","授":"memberikan; mengajar","掛":"menggantung","探":"mencari","換":"menukar","揺":"bergoyang","撮":"memotret","支":"menopang; cabang","放":"melepas","政":"pemerintahan","故":"sebab; almarhum","敗":"kalah","教":"mengajar","散":"menyebar","数":"jumlah; angka","文":"tulisan; kalimat","料":"bahan; biaya","新":"baru","方":"arah; cara; pihak","旅":"perjalanan","族":"suku; keluarga","日":"hari; matahari","早":"cepat; awal","明":"terang","易":"mudah","昔":"dahulu","星":"bintang","映":"memantulkan; film","春":"musim semi","昨":"kemarin; yang lalu","昼":"siang","時":"waktu","晩":"malam","普":"umum","景":"pemandangan","晴":"cerah","暇":"senggang","暑":"panas (cuaca)","暖":"hangat","暗":"gelap","暮":"senja; hidup","曇":"berawan","曜":"hari dalam pekan","曲":"lagu; bengkok","書":"menulis","替":"mengganti","最":"paling","月":"bulan","有":"ada; memiliki","服":"pakaian","朝":"pagi","木":"pohon; kayu","本":"buku; asal","机":"meja","村":"desa","束":"ikatan; janji","来":"datang","東":"timur","林":"hutan kecil","果":"buah; hasil","枝":"ranting","柔":"lembut","校":"sekolah","案":"rencana; usul","棒":"tongkat","棚":"rak","森":"hutan","植":"menanam","業":"pekerjaan; industri","楽":"senang; musik","構":"menyusun; peduli","横":"samping","橋":"jembatan","機":"mesin; kesempatan","次":"berikutnya","欲":"ingin","歌":"lagu","止":"berhenti","正":"benar","歩":"berjalan","歯":"gigi","歳":"usia; tahun","歴":"riwayat","死":"mati","残":"tersisa","段":"anak tangga; tingkat","母":"ibu","毎":"setiap","比":"membandingkan","毛":"bulu; rambut","民":"rakyat","気":"semangat; udara","水":"air","汚":"kotor","池":"kolam","決":"memutuskan","汽":"uap","沸":"mendidih","治":"menyembuhkan; memerintah","泊":"menginap","法":"hukum; cara","泣":"menangis","泥":"lumpur","注":"menuang; perhatian","泳":"berenang","洋":"samudra; Barat","洗":"mencuci","活":"hidup; aktif","浅":"dangkal","海":"laut","消":"memadamkan; hilang","涼":"sejuk","深":"dalam","済":"selesai","渡":"menyeberang; menyerahkan","温":"hangat","港":"pelabuhan","湖":"danau","湯":"air panas","準":"standar; persiapan","滑":"licin","漢":"(Dinasti) Han; Cina","漫":"sembarang; komik","漬":"merendam","濯":"membilas","火":"api","灯":"lampu","灰":"abu","点":"titik; menyalakan","為":"demi","無":"tidak ada","焼":"membakar; memanggang","熱":"panas; demam","父":"ayah","片":"sepotong; sebelah","牛":"sapi","物":"benda","特":"khusus","犬":"anjing","狭":"sempit","猫":"kucing","玄":"misterius (dalam 玄関)","珍":"langka","理":"logika; alasan","瓶":"botol; vas","甘":"manis","生":"hidup; lahir","産":"menghasilkan; melahirkan","用":"urusan; memakai","田":"sawah","由":"alasan; asal","申":"berkata (rendah hati)","男":"laki-laki","町":"kota kecil","画":"gambar","界":"dunia; batas","留":"tinggal; tetap","番":"nomor; giliran","畳":"tatami; melipat","疲":"lelah","病":"penyakit","痛":"nyeri","痩":"kurus","発":"berangkat; mengeluarkan","登":"mendaki","白":"putih","百":"seratus","皆":"semua","皿":"piring","盗":"mencuri","盛":"ramai; menumpuk","目":"mata","直":"lurus; memperbaiki","相":"saling","看":"menjaga; melihat","真":"benar; tepat","眠":"tidur; mengantuk","眼":"bola mata","着":"memakai; tiba","知":"tahu","短":"pendek","石":"batu","砂":"pasir","研":"mengasah; meneliti","確":"pasti","磨":"menggosok","礼":"sopan santun; terima kasih","社":"perusahaan; kuil","祈":"berdoa","祖":"leluhur","祝":"merayakan","神":"dewa","祭":"festival","私":"saya; pribadi","秋":"musim gugur","科":"bidang ilmu","移":"pindah","究":"meneliti","空":"langit; kosong","窓":"jendela","立":"berdiri","章":"bab; lencana","競":"bersaing","笑":"tertawa","符":"tanda; tiket","筆":"kuas; pena","等":"dan sebagainya; setara","筒":"tabung","答":"jawaban","箱":"kotak","節":"ruas; musim","簡":"sederhana","米":"beras","糖":"gula","糸":"benang","約":"janji; kira-kira","紅":"merah tua","紙":"kertas","細":"halus; kecil","紹":"memperkenalkan","終":"selesai","組":"kelompok; merakit","経":"melewati; mengelola","結":"mengikat","絡":"terjalin; kontak","絵":"gambar","絹":"sutra","続":"berlanjut","綿":"katun","緑":"hijau","緒":"tali; bersama","線":"garis","締":"mengikat; mengencangkan","練":"berlatih","置":"meletakkan","美":"indah","義":"kebenaran; makna","習":"belajar dengan berlatih","翻":"membalik; menerjemahkan","考":"berpikir","者":"orang","耳":"telinga","聞":"mendengar","肉":"daging","育":"membesarkan","背":"punggung; tinggi badan","脱":"melepas","腕":"lengan","自":"diri sendiri","致":"melakukan; menyebabkan","興":"minat; bangkit","舎":"bangunan; pondok","舞":"menari","舟":"perahu","良":"baik","色":"warna","花":"bunga","若":"muda","苦":"pahit; sulit","英":"Inggris; unggul","茶":"teh","草":"rumput","荷":"muatan","菓":"kue","菜":"sayur","落":"jatuh","葉":"daun","蔵":"gudang","薄":"tipis","薬":"obat","虫":"serangga","血":"darah","行":"pergi; baris","術":"teknik; seni","表":"permukaan; tabel","袋":"kantong","裏":"belakang; sisi balik","複":"rangkap","西":"barat","要":"perlu; penting","見":"melihat","規":"aturan","覚":"ingat; terbangun","覧":"melihat (menyeluruh)","親":"orang tua; akrab","角":"sudut","触":"menyentuh","言":"berkata","計":"mengukur; menghitung","記":"mencatat","訪":"mengunjungi","訳":"terjemahan; alasan","試":"mencoba","話":"berbicara; cerita","誌":"catatan; majalah","誕":"lahir","語":"kata; bahasa","説":"menjelaskan","読":"membaca","誰":"siapa","課":"bagian; pelajaran","調":"menyelidiki; nada","談":"berbincang","講":"kuliah","謝":"berterima kasih; minta maaf","警":"waspada; menjaga","議":"musyawarah","護":"melindungi","豚":"babi","負":"kalah; memikul","財":"harta","買":"membeli","貸":"meminjamkan","貼":"menempel","貿":"berdagang","賑":"ramai","質":"kualitas; bertanya","贈":"memberi hadiah","赤":"merah","走":"berlari","起":"bangun","越":"melewati","趣":"selera; minat","足":"kaki; cukup","踊":"menari","踏":"menginjak","車":"kendaraan; mobil","転":"berputar; jatuh","軽":"ringan","輩":"rekan; angkatan","輪":"roda; lingkaran","輸":"mengangkut","辛":"pedas; berat","辞":"kata; berhenti","辺":"sekitar","込":"masuk; padat","迎":"menyambut","近":"dekat","返":"mengembalikan","退":"mundur","送":"mengirim","逃":"melarikan diri","途":"jalan; tengah jalan","通":"melewati","速":"cepat","連":"membawa serta; rangkaian","週":"pekan","進":"maju","遅":"lambat; terlambat","遊":"bermain","運":"mengangkut; nasib","過":"melewati; berlebih","道":"jalan","達":"mencapai; (penanda jamak orang)","違":"berbeda","遠":"jauh","適":"cocok","選":"memilih","邪":"jahat; salah","郊":"pinggiran kota","部":"bagian","郵":"pos","都":"ibu kota","配":"membagikan; khawatir","酒":"sake; minuman keras","重":"berat","野":"ladang; liar","金":"emas; uang","釣":"memancing","鉄":"besi","鉛":"timah hitam","銀":"perak","鏡":"cermin","長":"panjang; kepala","門":"gerbang","閉":"menutup","開":"membuka","間":"antara; ruang","関":"penghubung; gerbang","降":"turun","院":"lembaga","除":"menyingkirkan","険":"curam; bahaya","隅":"sudut","階":"lantai; tingkat","際":"tepi; saat","障":"halangan","隣":"sebelah","集":"berkumpul","雑":"campur","難":"sulit","雨":"hujan","雪":"salju","雲":"awan","零":"nol","電":"listrik","震":"gemetar; gempa","青":"biru","静":"tenang","非":"bukan","靴":"sepatu","音":"bunyi","頭":"kepala","頼":"meminta; mengandalkan","題":"judul; soal","風":"angin","飛":"terbang","食":"makan","飯":"nasi","飲":"minum","飴":"permen","飾":"menghias","館":"gedung","首":"leher","駅":"stasiun","駐":"parkir; menetap","騒":"ribut","験":"menguji","驚":"terkejut","高":"tinggi; mahal","髪":"rambut","魚":"ikan","鳥":"burung","鳴":"berbunyi (hewan)","黄":"kuning","黒":"hitam","鼻":"hidung"};
@@ -57,8 +57,6 @@ var VK_HIRA = {
 "つまらない":"Kanjinya 詰まらない: 詰まる (terisi penuh) dalam bentuk negatif = tidak ada isinya, membosankan.",
 "できる":"Kanjinya 出来る: 出 (keluar) + 来 (datang) = sesuatu muncul atau jadi, maka \"bisa\" atau \"selesai\".",
 "どうして":"どう (bagaimana) + して (melakukan) = \"bagaimana bisa\", jadi \"mengapa\".",
-"どうぞ":"Ungkapan mempersilakan, dipakai saat memberi atau menawarkan.",
-"とても":"Kata penguat \"sangat\", dipakai dengan kata sifat.",
 "なぜ":"Kanjinya 何故: 何 (apa) + 故 (sebab) = sebab apa, jadi \"mengapa\".",
 "など":"Kanjinya 等: 等 (dan sejenisnya).",
 "なる":"Kanjinya 成る: 成 (menjadi, tercapai).",
@@ -71,13 +69,9 @@ var VK_HIRA = {
 "まだ":"Kanjinya 未だ: 未 (belum).",
 "まっすぐ":"Kanjinya 真っ直ぐ: 真 (sungguh) + 直 (lurus) = lurus sekali.",
 "みんな":"Kanjinya 皆: dari みな (semua) yang diucapkan lebih panjang.",
-"もう":"Kata \"sudah\" atau \"lagi\". Contoh: もう一度 (sekali lagi).",
-"もっと":"Kata \"lebih\" untuk menambah tingkat.",
 "やる":"Kanjinya 遣る. Bentuk santai dari する atau memberi kepada yang lebih rendah.",
-"ゆっくりと":"Kata keterangan \"pelan-pelan, santai\".",
 "よく":"Dari 良い (baik) menjadi kata keterangan: \"dengan baik\" atau \"sering\".",
 "りっぱ":"Kanjinya 立派: 立 (berdiri) + 派 (aliran) = berdiri tegak menonjol, jadi \"hebat, megah\".",
-"より":"Partikel pembanding \"daripada\".",
 "あいさつ":"Kanjinya 挨拶: aslinya istilah Buddha Zen untuk saling menguji pemahaman, kini \"salam\".",
 "あかちゃん":"Kanjinya 赤ちゃん: 赤 (merah). Kulit bayi baru lahir tampak kemerahan.",
 "あげる":"Kanjinya 上げる: 上 (atas). Memberi kepada orang lain, seolah \"mengangkat\" kepadanya.",
@@ -98,7 +92,6 @@ var VK_HIRA = {
 "おもちゃ":"Dari もちあそび (benda yang dipegang untuk bermain). Kanjinya 玩具.",
 "かっこう":"Kanjinya 格好: 格 (bentuk) + 好 (bagus) = penampilan.",
 "かまう":"Kanjinya 構う: 構 (peduli, mengurus).",
-"きっと":"Kata keterangan \"pasti\" untuk dugaan yang kuat.",
 "くださる":"Kanjinya 下さる: kata hormat untuk くれる (memberi kepada saya).",
 "くれる":"Kanjinya 呉れる. Orang lain memberi kepada saya.",
 "けが":"Kanjinya 怪我: 怪 (aneh) + 我 (diri) = sesuatu yang tak terduga menimpa diri, yaitu luka.",
@@ -112,13 +105,10 @@ var VK_HIRA = {
 "これから":"これ (ini) + から (dari) = dari sekarang.",
 "さっき":"Kanjinya 先 (sebelumnya): \"tadi\".",
 "しかる":"Kanjinya 叱る: 口 (mulut) + 七. Memarahi dengan kata-kata.",
-"しっかり":"Kata keterangan \"kuat, teguh, sungguh-sungguh\".",
 "しばらく":"Kanjinya 暫く: 暫 (sementara).",
 "じゃま":"Kanjinya 邪魔: 邪 (jahat) + 魔 (setan). Dalam Buddhisme, yang menghalangi latihan, jadi \"gangguan\".",
 "ずいぶん":"Kanjinya 随分: 随 (mengikuti) + 分 (bagian) = cukup banyak.",
 "すく":"Kanjinya 空く: 空 (kosong). お腹がすく = perut kosong, lapar.",
-"すっかり":"Kata keterangan \"sepenuhnya\".",
-"すっと":"Kata keterangan untuk gerakan lancar atau perasaan lega.",
 "すばらしい":"Kanjinya 素晴らしい: 素 (polos) + 晴 (cerah) = sangat cemerlang.",
 "すり":"Kanjinya 掏摸 (pencopet). Biasa ditulis hiragana.",
 "すると":"する (melakukan) + と (lalu) = \"lalu, maka\".",
@@ -127,18 +117,15 @@ var VK_HIRA = {
 "それで":"それ (itu) + で (dengan) = karena itu.",
 "それに":"それ (itu) + に (ke) = ditambah itu, jadi \"lagi pula\".",
 "それほど":"それ (itu) + 程 (ukuran) = sebegitu.",
-"そろそろ":"Kata keterangan \"sudah hampir waktunya\".",
 "たいてい":"Kanjinya 大抵: 大 (besar) + 抵 (sampai) = sebagian besar, jadi \"biasanya\".",
 "だから":"だ (adalah) + から (karena) = karena itu.",
 "たまに":"Kanjinya 偶に: 偶 (kebetulan) = sesekali.",
 "だめ":"Kanjinya 駄目: dari permainan go, \"mata\" (目) yang tidak berguna (駄). Jadi \"tidak boleh, percuma\".",
-"ちっとも":"Kata keterangan \"sedikit pun (tidak)\", dipakai dengan negatif.",
 "ちゃん":"Bentuk akrab dari さん, untuk anak-anak atau teman dekat.",
 "つもり":"Kanjinya 積もり: 積もる (menumpuk, memperkirakan) = perkiraan atau niat.",
 "できるだけ":"できる (bisa) + だけ (sebatas) = sebatas yang bisa.",
 "とうとう":"Kanjinya 到頭: 到 (sampai) + 頭 (ujung) = sampai ke ujung, jadi \"akhirnya\".",
 "とこや":"Kanjinya 床屋: 床 (alas lantai) + 屋 (toko). Dulu tukang cukur bekerja di lapak beralas.",
-"どんどん":"Bunyi tiruan untuk sesuatu yang terus maju: \"terus-menerus, makin\".",
 "なさる":"Kata hormat untuk する (melakukan).",
 "なるべく":"Kanjinya 成る可く: なる (menjadi) + べく (sedapat mungkin) = sebisa mungkin.",
 "なるほど":"Kanjinya 成程: 成 (menjadi) + 程 (ukuran) = memang begitu adanya, \"oh begitu\".",
@@ -148,9 +135,7 @@ var VK_HIRA = {
 "ねっしん":"Kanjinya 熱心: 熱 (panas) + 心 (hati) = berhati panas, tekun dan antusias.",
 "のど":"Kanjinya 喉 (tenggorokan): 口 (mulut) + 侯.",
 "はず":"Kanjinya 筈: ujung anak panah yang pas dengan tali busur, jadi \"seharusnya\".",
-"はっきり":"Kata keterangan \"jelas\".",
 "ひげ":"Kanjinya 髭 / 髯: 髟 (rambut panjang) di atas.",
-"びっくり":"Kata tiruan rasa kaget: \"terkejut\".",
 "ひどい":"Kanjinya 酷い: 酷 (kejam, parah).",
 "ぶどう":"Kanjinya 葡萄. Kata ini masuk dari bahasa Cina.",
 "ほど":"Kanjinya 程 (ukuran, kadar).",
@@ -164,7 +149,6 @@ var VK_HIRA = {
 "もちろん":"Kanjinya 勿論: 勿 (tidak perlu) + 論 (diperdebatkan) = tak perlu diperdebatkan, \"tentu saja\".",
 "もっとも":"Kanjinya 最も: 最 (paling).",
 "もらう":"Kanjinya 貰う (menerima).",
-"やっと":"Kata keterangan \"akhirnya\" setelah usaha atau penantian.",
 "よろしい":"Kanjinya 宜しい: bentuk sopan dari いい (baik, boleh)."
 };
 

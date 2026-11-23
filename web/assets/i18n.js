@@ -65,7 +65,7 @@
     ['Soal lain →','次の問題 →','Next question →'],
     ['Jembatan keledai','覚え方のヒント','Memory trick'], ['Cara mengingat','覚え方','How to remember'],
     ['Arti tiap kanji','漢字の意味','Meaning of each kanji'], ['Asal bentuk huruf','字の成り立ち','Origin of the character'],
-    ['Kata serapan','外来語','Loanword'], ['Pola ko-so-a-do','こそあど','Ko-so-a-do pattern'], ['Asal kata','語源','Word origin'],
+    ['Kata serapan','外来語','Loanword'], ['Arti gabungan kanji','熟語の成り立ち','Why these kanji'], ['Contoh','例文','Example'], ['Pola ko-so-a-do','こそあど','Ko-so-a-do pattern'], ['Asal kata','語源','Word origin'],
     ['Kata ini akan muncul lagi beberapa soal lagi.','この語は数問後にもう一度出題されます。','This word will appear again in a few questions.'], ['Pilihan jawaban','選択肢','Answer choices'],
     ['kata dari daftar kosakata JLPT.','語（JLPT語彙リストより）','words from the JLPT vocabulary list.'],
 

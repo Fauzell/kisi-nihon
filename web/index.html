@@ -239,6 +239,12 @@ footer .lockup .sub{font-size:8px}
 .vk-ew .pill{align-self:center}
 .vk-eh{font-weight:700;color:var(--acc)}
 .vk-again{color:var(--muted);font-size:var(--t-xs)}
+.vk-tips{display:grid;gap:6px}
+.vk-tips:empty{display:none}
+.vk-ex{display:grid;gap:2px}
+.vk-exj{font:500 var(--t-md)/1.9 var(--f-q)}
+.vk-exj rt{font-size:.55em}
+.vk-ext{color:var(--muted)}
 
 .vk-list{display:grid;gap:6px}
 .vk-item{display:flex;align-items:center;gap:10px;padding:10px;border:1px solid var(--line);border-radius:var(--r-2);background:var(--card);color:var(--ink);text-decoration:none;width:100%;text-align:left;font:inherit}
@@ -881,7 +887,6 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
 <div class="toast" id="toast" role="status" hidden></div>
 
 <script src="assets/i18n.js"></script>
-<script src="assets/kosakata-asal.js"></script>
 <script>
 (function(){
   var root = document.documentElement;
@@ -1186,26 +1191,55 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
     return vkShuffle(out);
   }
   var VK_MNEMO = {"山": "Bentuk 山 seperti tiga puncak gunung yang berjajar.", "川": "Tiga garis 川 seperti air sungai yang mengalir.", "木": "木 seperti pohon: batang tegak, dahan ke samping, akar ke bawah.", "日": "日 awalnya gambar matahari bulat dengan titik di tengah; kini jadi kotak bergaris.", "口": "口 adalah kotak seperti mulut yang terbuka.", "目": "目 seperti mata yang diputar tegak, garis di dalamnya adalah kelopak.", "人": "人 seperti orang yang sedang berjalan dengan dua kaki.", "火": "火 seperti nyala api dengan percikan di kiri dan kanan.", "水": "水 seperti aliran air yang memercik ke kiri dan kanan.", "雨": "雨 seperti awan di langit dengan titik-titik hujan di bawahnya.", "門": "門 seperti gerbang dengan dua daun pintu.", "車": "車 awalnya gambar kereta dilihat dari atas: badan di tengah, poros dan roda di kedua sisi.", "手": "手 seperti telapak tangan dengan jari-jari terbuka.", "上": "Garis pendek berada DI ATAS garis dasar, jadi 上 = atas.", "下": "Garis menggantung DI BAWAH garis dasar, jadi 下 = bawah.", "休む": "休 = 亻(orang) + 木(pohon): orang bersandar di pohon, yaitu beristirahat.", "休み": "休 = 亻(orang) + 木(pohon): orang bersandar di pohon, yaitu istirahat atau libur.", "明るい": "明 = 日(matahari) + 月(bulan): dua sumber cahaya, jadi terang.", "男": "男 = 田(sawah) + 力(tenaga): yang bekerja dengan tenaga di sawah, cara mengingat tradisional untuk laki-laki.", "好き": "好 = 女(perempuan) + 子(anak): ibu yang menggendong anaknya, jadi suka atau sayang.", "森": "Tiga 木 (pohon) = banyak pohon = hutan lebat.", "林": "Dua 木 (pohon) = hutan kecil. Tambah satu pohon lagi menjadi 森, hutan lebat.", "本": "本 = 木 (pohon) + garis di bagian akar: \"pokok, asal\". Dari situ juga dipakai untuk buku.", "中": "中 = garis yang menembus tepat di tengah kotak, jadi dalam atau tengah.", "入る": "入 seperti orang yang melangkah masuk ke dalam.", "花": "花 = 艹 (tumbuhan) di atas 化 (berubah): tumbuhan yang berubah menjadi bunga.", "石": "石 seperti batu (口) di bawah tebing (厂).", "一": "Jumlah garisnya sama dengan angkanya: satu garis = satu.", "二": "Jumlah garisnya sama dengan angkanya: dua garis = dua.", "三": "Jumlah garisnya sama dengan angkanya: tiga garis = tiga.", "力": "力 seperti lengan yang menegang memperlihatkan otot, jadi tenaga.", "女": "女 awalnya gambar perempuan yang duduk berlutut dengan tangan bersilang.", "子": "子 seperti bayi terbungkus kain dengan kedua lengan terbuka.", "子供": "子 seperti bayi terbungkus kain dengan kedua lengan terbuka.", "犬": "犬 = 大 + satu titik: bayangkan titik itu sebagai telinga anjing.", "魚": "魚: kepala di atas, badan bersisik di tengah, sirip ekor (灬) di bawah.", "鳥": "鳥: gambar burung dengan paruh di atas dan kaki (灬) di bawah.", "体": "体 = 亻(orang) + 本(pokok): pokok dari seseorang adalah tubuhnya.", "高い": "高 seperti menara bertingkat yang menjulang tinggi.", "古い": "古 = 十 (sepuluh) + 口 (mulut): diceritakan dari mulut ke mulut selama sepuluh generasi, jadi lama.", "東": "東 = 日 (matahari) di balik 木 (pohon): matahari terbit dari balik pohon, arah timur.", "電気": "電 = 雨 (awan hujan) + kilat di bawahnya: listrik seperti kilat dari awan.", "電車": "電 = 雨 (awan hujan) + kilat di bawahnya: kereta yang berjalan dengan listrik.", "見る": "見 = 目 (mata) di atas kaki: mata yang berjalan, yaitu melihat.", "聞く": "聞 = 耳 (telinga) di dalam 門 (gerbang): menempelkan telinga di gerbang untuk mendengar.", "話す": "話 = 言 (kata) + 舌 (lidah): kata-kata yang keluar dari lidah, yaitu berbicara.", "飲む": "飲 = 食 (makanan) + 欠 (orang membuka mulut lebar): membuka mulut untuk minum.", "行く": "行 awalnya gambar persimpangan jalan: tempat orang pergi.", "立つ": "立 seperti orang yang berdiri tegak di atas tanah.", "右": "右 = tangan + 口 (mulut): tangan yang menyuap makanan ke mulut, yaitu tangan kanan.", "左": "左 = tangan + 工 (alat): tangan yang memegang alat, yaitu tangan kiri.", "雪": "雪 = 雨 (hujan) + 彐 (tangan menyapu): hujan yang bisa disapu, yaitu salju."};  /* jembatan keledai bentuk kanji, PERLU DICEK */
-  /* Cara mengingat: arti tiap kanji, asal kata serapan, kanji asli kata hiragana, pola ko-so-a-do.
-     Data di assets/kosakata-asal.js (PERLU DICEK). Tanpa data: hanya arti kata, tanpa tips umum. */
+  /* Penjelasan kata: asal bentuk huruf / alasan gabungan kanji / asal kata serapan / kanji asli kata hiragana,
+     ditambah satu contoh kalimat. Data (±60 KB setelah dikompres) baru dimuat saat kartu pertama kali dijawab.
+     Data di assets/kosakata-asal.js dan assets/kosakata-contoh.js (PERLU DICEK). Kata seru tanpa penjelasan. */
+  var vkDataState = 0, vkDataWait = [];
+  function vkLoadData(cb){
+    if (vkDataState === 2) return cb();
+    vkDataWait.push(cb);
+    if (vkDataState === 1) return;
+    vkDataState = 1;
+    var left = 2;
+    function done(){ if (--left) return; vkDataState = 2; var w = vkDataWait; vkDataWait = []; w.forEach(function(f){ f(); }); }
+    ['assets/kosakata-asal.js', 'assets/kosakata-contoh.js'].forEach(function(src){
+      var s = document.createElement('script'); s.src = src; s.onload = done;
+      s.onerror = function(){ vkDataState = 0; vkDataWait = []; };
+      document.head.appendChild(s);
+    });
+  }
+  function vkFuri(s){
+    return esc(s).replace(/([\u4e00-\u9fff\u3005]+)\{([^}]+)\}/g, '<ruby>$1<rt>$2</rt></ruby>');
+  }
   function vkTip(it){
-    var out = [], w = it.rf;
-    if (it.k){
-      var ks = [];
-      Array.prototype.forEach.call(it.kf, function(c){ if (VK_KANJI[c] && ks.indexOf(c) < 0) ks.push(c); });
-      if (ks.length > 1 || (ks.length === 1 && !VK_MNEMO[it.kf]))
-        out.push({ h: 'Arti tiap kanji', t: ks.map(function(c){ return c + ' (' + VK_KANJI[c] + ')'; }).join(' + ') });
-      if (VK_MNEMO[it.kf]) out.push({ h: 'Asal bentuk huruf', t: VK_MNEMO[it.kf] });
+    var out = [], w = it.rf, key = it.k ? it.kf : it.rf, kk = key + ' (' + it.rf + ')';
+    if (typeof VK_EX === 'undefined') return out;
+    var ks = it.k ? (it.kf.match(/[\u4e00-\u9fff]/g) || []).filter(function(c, i, a){ return a.indexOf(c) === i; }) : [];
+    if (it.k && ks.length > 1){
+      var g = VK_GAB[kk] || VK_GAB[key];
+      if (g) out.push({ h: 'Arti gabungan kanji', t: g });
+      else out.push({ h: 'Arti tiap kanji', t: ks.filter(function(c){ return VK_KANJI[c]; }).map(function(c){ return c + ' (' + VK_KANJI[c] + ')'; }).join(' + ') });
+    } else if (it.k){
+      var m = VK_MNEMO[it.kf] || VK_JI[ks[0]];
+      if (m) out.push({ h: 'Asal bentuk huruf', t: m });
     } else if (VK_KATA[w]){
       var s = VK_KATA[w];
       out.push({ h: 'Kata serapan', t: 'Dari bahasa ' + s[0] + ' "' + s[1] + '"' + (s[2] ? ', ' + s[2] : '') + '.' });
     } else if (VK_KOSOADO[w]){
-      var g = VK_KOSOADO[w];
-      out.push({ h: 'Pola ko-so-a-do', t: g[0] + ' = ' + VK_KOSOADO_ARTI[g[0]] + ' · ' + g[1] + '. Polanya: こ dekat pembicara, そ dekat lawan bicara, あ jauh dari keduanya, ど kata tanya.' });
+      var o = VK_KOSOADO[w];
+      out.push({ h: 'Pola ko-so-a-do', t: o[0] + ' = ' + VK_KOSOADO_ARTI[o[0]] + ' · ' + o[1] + '. Polanya: こ dekat pembicara, そ dekat lawan bicara, あ jauh dari keduanya, ど kata tanya.' });
     } else if (VK_HIRA[w]){
       out.push({ h: 'Asal kata', t: VK_HIRA[w] });
     }
+    var ex = VK_EX[kk] || VK_EX[key];
+    if (out.length && ex){ var e = ex.split('|'); out.push({ h: 'Contoh', ja: e[0], t: e[1] }); }
     return out;
+  }
+  function vkTipHTML(it){
+    return vkTip(it).map(function(x){
+      if (x.ja) return '<p class="vk-ex"><span class="vk-eh">' + x.h + '</span> <span class="vk-exj" lang="ja">' + vkFuri(x.ja) + '</span><span class="vk-ext" data-no-i18n>' + esc(x.t) + '</span></p>';
+      return '<p><span class="vk-eh">' + x.h + '</span> <span data-no-i18n>' + esc(x.t) + '</span></p>';
+    }).join('');
   }
   /* Satu kartu kosakata. pfx = awalan id elemen: 'vk' (menu Latihan), 'hv' (landing page). */
   function makeVK(pfx){
@@ -1239,12 +1273,13 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
       $('label').textContent = (ok ? 'Benar. ' : 'Belum tepat. ') + $('label').textContent;
       /* penjelasan + cara mengingat; kata yang salah dimasukkan lagi ke antrean supaya muncul 3-4 soal lagi */
       if (!ok) queue.splice(Math.max(0, queue.length - 3), 0, cur);
-      var tip = vkTip(cur);
       $('exp').innerHTML = '<p class="vk-ew"><b lang="ja">' + (cur.k ? '<ruby>'+esc(cur.kf)+'<rt>'+esc(cur.rf)+'</rt></ruby>' : esc(cur.rf)) + '</b>'
         + '<span class="vk-em" data-no-i18n>= ' + esc(cur.m) + '</span><span class="pill">JLPT N' + cur.l + '</span></p>'
-        + tip.map(function(x){ return '<p><span class="vk-eh">' + x.h + '</span> <span data-no-i18n>' + esc(x.t) + '</span></p>'; }).join('')
+        + '<div class="vk-tips"></div>'
         + (ok ? '' : '<p class="vk-again">Kata ini akan muncul lagi beberapa soal lagi.</p>');
       $('exp').hidden = false;
+      var shown = cur;
+      vkLoadData(function(){ if (cur !== shown) return; var b = $('exp').querySelector('.vk-tips'); if (b) b.innerHTML = vkTipHTML(shown); });
     }
     $('opts').addEventListener('click', function(e){ var b = e.target.closest('.vk-opt'); if (b) answer(b); });
     $('next').addEventListener('click', next);
