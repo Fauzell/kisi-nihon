@@ -17,7 +17,7 @@ const cnt=p=>(p.s||[]).reduce((a,b)=>a+(b?b.length:0),0);
 let cur,set,name,S={};
 function home(f=""){
  clearInterval(S.tid);app.className="";
- app.innerHTML=`<div class="brand"><h1>KISI NIHON</h1><p>日本語学習・試験対策</p><small>LEARN • PRACTICE • ACHIEVE</small></div>${(()=>{const v=loadSave();return v?`<div class="rsm"><b>Simulasi ${v.p} belum selesai</b><small>Sesi ${v.x+1} · soal ${v.c+1}</small><div class="cb"><button class="btn" id="rs">Lanjutkan</button><button class="btn ghost" id="rd">Hapus</button></div></div>`:""})()}<h2>Pilih paket soal</h2><input id="s" placeholder="Cari nama paket..." value="${f}"><div class="grid"></div>`;
+ app.innerHTML=`<div class="page-title"><span class="kicker">JFT-Basic A2 · <span lang="ja">模擬試験</span></span><h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p></div>${(()=>{const v=loadSave();return v?`<div class="rsm"><b>Simulasi ${v.p} belum selesai</b><small>Sesi ${v.x+1} · soal ${v.c+1}</small><div class="cb"><button class="btn" id="rs">Lanjutkan</button><button class="btn ghost" id="rd">Hapus</button></div></div>`:""})()}<h2 class="section-title">Pilih paket soal</h2><input id="s" placeholder="Cari nama paket..." value="${f}"><div class="grid"></div>`;
  const g=app.querySelector(".grid");
  P.forEach(p=>{if(!p.n.toLowerCase().includes(f.toLowerCase()))return;
   const n=p.on?p.jumlah:0,b=document.createElement("button");b.className="pk";b.disabled=!n;
@@ -162,7 +162,7 @@ function review(){
  document.getElementById("bk").onclick=res2;document.getElementById("r").onclick=()=>go(cur);document.getElementById("h").onclick=()=>home();document.getElementById("hm").onclick=()=>home();scrollTo(0,0)
 }
 const res2=()=>{const R=S.R,k=S.kor;res();S.R=R;S.kor=k};
-loadIndex().then(()=>home()).catch(()=>{app.innerHTML=`<div class="brand"><h1>KISI NIHON</h1><p>日本語学習・試験対策</p><small>LEARN • PRACTICE • ACHIEVE</small></div><div class="rsm"><b>Daftar paket soal gagal dimuat</b><small>Buka lewat alamat web (http/https), bukan langsung dari file. Lalu muat ulang halaman.</small></div>`});
+loadIndex().then(()=>home()).catch(()=>{app.innerHTML=`<div class="page-title"><span class="kicker">JFT-Basic A2 · <span lang="ja">模擬試験</span></span><h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p></div><div class="rsm"><b>Daftar paket soal gagal dimuat</b><small>Buka lewat alamat web (http/https), bukan langsung dari file. Lalu muat ulang halaman.</small></div>`});
 
 /* tombol kembali di kepala halaman: hanya tampil bila dibuka dari halaman KISI NIHON lain */
 (()=>{const b=document.getElementById("knback");if(!b)return;let same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}if(same){b.hidden=false;b.onclick=()=>history.back()}})();

@@ -1,0 +1,157 @@
+/* ==========================================================================
+   KISI NIHON · sistem desain bersama
+   Dipakai SEMUA halaman (landing, Beranda, Latihan, Simulasi JFT, halaman baru).
+   Aturan lengkap: lihat bagian "Sistem desain" di CLAUDE.md.
+
+   Isi file:
+   1. Token: warna, huruf, ukuran huruf, jarak, sudut, bayangan, ukuran tata letak
+   2. Dasar: body, fokus, ruby
+   3. Komponen kerangka aplikasi: .app-shell, .app-head, .round-btn, .badge,
+      .app-main, .page-title, .panel, .pill, .section-title, .tabbar, .toast
+   Halaman boleh menambah gaya sendiri, tapi warna, huruf, jarak, dan sudut
+   WAJIB diambil dari token di bawah, bukan angka bebas.
+   ========================================================================== */
+
+/* ---------- 1. Token ---------- */
+:root{
+  /* Warna merek. Aturan 60-30-10: ivory latar (±65%), charcoal teks dan
+     bidang gelap (±25%), merah hanya untuk aksen (±10%). */
+  --bg:#F3EFE6;          /* latar halaman (Ivory White) */
+  --card:#FBF9F3;        /* kartu dan panel */
+  --surface:#FFFFFF;     /* kontrol timbul: tombol ikon, input */
+  --sunken:#EEE8DC;      /* kotak cekung: kotak soal, chip nomor */
+  --ink:#171717;         /* teks utama (Charcoal Black) */
+  --ink2:#4A4540;        /* teks isi sekunder */
+  --muted:#5A5550;       /* keterangan kecil (kontras 4.5:1 di ivory) */
+  --line:#E2DCCF;        /* garis tepi tipis */
+  --line3:#B8B0A2;       /* garis tepi tegas / putus-putus */
+  --red:#A52A32;         /* Japanese Red: tombol utama, garis aksen */
+  --red-hover:#8E232A;
+  --on-red:#F3EFE6;      /* teks di atas merah */
+  --acc:#A52A32;         /* teks berwarna merah di atas latar halaman */
+
+  /* Bidang gelap (kepala aplikasi, kartu utama, band, footer) */
+  --dark:#171717;        /* kepala aplikasi, kartu utama, footer */
+  --band:#171717;        /* pita lebar di landing page */
+  --dark2:#232220;       /* elemen di atas bidang gelap */
+  --dark-line:#3A3835;
+  --dark-edge:#171717;   /* tepi bidang gelap (terlihat di mode gelap) */
+  --dark-hair:rgba(243,239,230,.18);
+  --on-dark:#F3EFE6;
+  --on-dark2:#C9C3B8;
+  --on-dark-acc:#E8858C; /* teks merah di atas bidang gelap */
+
+  /* Warna arti (terpisah dari aksen merek) */
+  --good:#2F6B3F; --good-bg:#E0EEDF;
+  --bad:#A52A32;  --bad-bg:#F3DCDA;
+
+  --shadow:rgba(23,23,23,.35);
+  --logo-light:flex; --logo-dark:none;   /* logo mana yang tampil */
+
+  /* Huruf */
+  --f-head:'Outfit',system-ui,sans-serif;                                     /* judul, angka besar, "KISI NIHON" */
+  --f-body:'Plus Jakarta Sans','Noto Sans JP',system-ui,sans-serif;           /* teks isi dan tombol */
+  --f-jp:'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif;               /* label Jepang di UI */
+  --f-q:'Shippori Mincho','Hiragino Mincho ProN','Yu Mincho',serif;           /* teks soal Jepang */
+  --f-card:'Zen Kaku Gothic New','Noto Sans JP','Hiragino Sans',sans-serif;   /* pilihan jawaban, pembahasan */
+
+  /* Skala huruf: rasio 1.25 (major third) dari dasar 16px */
+  --t-xs:12px; --t-sm:14px; --t-md:16px; --t-lg:20px; --t-xl:25px; --t-2xl:31px; --t-3xl:39px; --t-4xl:49px;
+
+  /* Jarak: kelipatan 4px (grid 8 poin) */
+  --s-1:4px; --s-2:8px; --s-3:12px; --s-4:16px; --s-5:24px; --s-6:32px; --s-7:48px; --s-8:64px; --s-9:96px;
+
+  /* Sudut: tiga tingkat saja */
+  --r-1:8px;    /* kontrol: tombol, input, pilihan jawaban, tile kecil */
+  --r-2:12px;   /* kartu dan panel */
+  --r-3:16px;   /* kartu utama (hero) dan kartu soal */
+  --r-pill:999px;
+
+  /* Bayangan: satu tingkat, hanya untuk elemen melayang */
+  --float:0 18px 40px -22px var(--shadow);
+
+  /* Tata letak */
+  --max-site:1200px;   /* landing page */
+  --max-app:640px;     /* halaman aplikasi (Beranda, Latihan, menu Simulasi) */
+  --max-exam:960px;    /* layar ujian */
+  --tap:44px;          /* ukuran sentuh minimum */
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#171717; --card:#202020; --surface:#242220; --sunken:#2A2826;
+  --ink:#F3EFE6; --ink2:#CFC9BE; --muted:#ABA59B; --line:#3A3733; --line3:#6A645D;
+  --acc:#E0636B;
+  --dark:#0E0E0E; --band:#24211F; --dark-edge:#3A3733;
+  --good:#7CC48E; --good-bg:#1F3326; --bad:#E5737A; --bad-bg:#3A2123;
+  --shadow:rgba(0,0,0,.6);
+  --logo-light:none; --logo-dark:flex; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#171717; --card:#202020; --surface:#242220; --sunken:#2A2826;
+  --ink:#F3EFE6; --ink2:#CFC9BE; --muted:#ABA59B; --line:#3A3733; --line3:#6A645D;
+  --acc:#E0636B;
+  --dark:#0E0E0E; --band:#24211F; --dark-edge:#3A3733;
+  --good:#7CC48E; --good-bg:#1F3326; --bad:#E5737A; --bad-bg:#3A2123;
+  --shadow:rgba(0,0,0,.6);
+  --logo-light:none; --logo-dark:flex; color-scheme:dark;
+}
+
+/* ---------- 2. Dasar ---------- */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:var(--t-md);line-height:1.6}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+[hidden]{display:none!important}   /* atribut hidden selalu menang atas display komponen */
+h1,h2,h3{text-wrap:balance}
+rt{font:400 .5em var(--f-card);color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* ---------- 3. Kerangka aplikasi ---------- */
+/* Pita di atas status bar HP mengikuti warna kepala aplikasi */
+body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--dark)}
+
+.app-shell{max-width:var(--max-app);margin:0 auto;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);font-size:var(--t-sm);line-height:1.5}
+@media (min-width:680px){.app-shell{border-left:1px solid var(--line);border-right:1px solid var(--line)}}
+
+/* Kepala aplikasi. Urutan isi selalu: [kembali] [logo] ... [aksi]
+   - Halaman tab utama (Beranda, Latihan): tanpa tombol kembali.
+   - Halaman turunan (Simulasi JFT, detail): dengan tombol kembali. */
+.app-head{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--dark);border-bottom:3px solid var(--red);color:var(--on-dark)}
+.app-head .in{max-width:var(--max-app);margin:0 auto;display:flex;align-items:center;gap:var(--s-1);min-height:56px;padding-block:var(--s-1);padding-left:max(var(--s-4),env(safe-area-inset-left,0px));padding-right:max(var(--s-2),env(safe-area-inset-right,0px))}
+.app-head .brand{display:flex;align-items:center;gap:var(--s-2);margin-right:auto;min-width:0;color:var(--on-dark);text-decoration:none}
+.app-head .words{display:flex;flex-direction:column;gap:3px;min-width:0}
+.app-head .name{font:800 var(--t-md)/1 var(--f-head);letter-spacing:.03em}
+.app-head .sub{font:500 9px/1.2 var(--f-jp);letter-spacing:.08em;color:var(--on-dark2)}
+.app-head .round-btn:first-child{margin-left:calc(-1 * var(--s-3))}
+
+.round-btn{position:relative;flex:none;width:var(--tap);height:var(--tap);border:0;border-radius:50%;background:transparent;color:var(--on-dark);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font:inherit}
+.round-btn:hover{background:rgba(243,239,230,.1)}
+.badge{position:absolute;top:6px;right:6px;min-width:16px;height:16px;border-radius:var(--r-pill);background:var(--red);color:#FFFFFF;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center}
+
+.app-main{flex:1;display:flex;flex-direction:column;gap:var(--s-4);padding-block:var(--s-5) 112px;padding-left:max(var(--s-4),env(safe-area-inset-left,0px));padding-right:max(var(--s-4),env(safe-area-inset-right,0px))}
+
+/* Judul halaman: label kecil (merah) + judul + kalimat pengantar */
+.page-title{display:flex;flex-direction:column;gap:var(--s-1)}
+.page-title .kicker{font:700 var(--t-xs)/1.4 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.page-title h1{margin:0;font:800 var(--t-xl)/1.25 var(--f-head);letter-spacing:0;color:var(--ink)}
+.page-title h1 .hl{color:var(--acc)}  /* kata yang ditonjolkan, mis. nama */
+.page-title p{margin:0;color:var(--muted);font-size:var(--t-sm)}
+
+/* Kartu / panel biasa */
+.panel{padding:var(--s-4);border-radius:var(--r-2);background:var(--card);border:1px solid var(--line)}
+
+/* Label status kecil */
+.pill{flex:none;font-size:11px;font-weight:700;padding:var(--s-1) 10px;border-radius:var(--r-pill);background:var(--bg);color:var(--muted);border:1px solid var(--line);white-space:nowrap}
+.pill.on{background:var(--good-bg);color:var(--good);border-color:transparent}
+
+/* Judul bagian di dalam halaman aplikasi */
+.section-title{display:flex;align-items:center;gap:var(--s-3);font:800 var(--t-md)/1.3 var(--f-body);margin:var(--s-3) 0 0}
+.section-title::before{content:"";width:4px;height:18px;border-radius:2px;background:var(--red)}
+.section-title.dim::before{background:var(--line3)}
+
+/* Menu bawah: hanya di halaman tab utama */
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+.tabbar .in{max-width:var(--max-app);margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+.tab{min-height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:inherit;font-size:11px;color:var(--muted);text-decoration:none;background:transparent;border:0;cursor:pointer}
+.tab[aria-current="page"]{color:var(--acc);font-weight:700}
+
+.toast{position:fixed;left:50%;bottom:calc(150px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px var(--s-4);border-radius:var(--r-pill);font-size:13px;font-weight:600;z-index:70;max-width:calc(100% - 32px);text-align:center}

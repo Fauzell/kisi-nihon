@@ -28,8 +28,35 @@ Logo: matahari merah + Fuji + buku terbuka, versi sederhana (tanpa awan). File d
 
 Tulisan "KISI NIHON" memakai Outfit 800, letter-spacing 0.03em.
 
+## Sistem desain (WAJIB untuk setiap halaman, termasuk halaman baru)
+
+Semua halaman memakai satu file gaya bersama: `web/assets/kisi.css`. Halaman baru **harus** memuatnya lebih dulu (`<link rel="stylesheet" href="assets/kisi.css">`, atau `../assets/kisi.css` dari subfolder), lalu baru gaya khusus halaman itu. Gaya khusus halaman hanya boleh memakai token dari `kisi.css` untuk warna, huruf, jarak, dan sudut. Jangan menulis angka atau warna bebas. Kalau butuh token baru, tambahkan ke `kisi.css` dan catat di sini.
+
+**Warna (aturan 60-30-10).** Ivory `--bg` untuk latar (±65%), charcoal `--ink` / `--dark` untuk teks dan bidang gelap (±25%), merah `--red` hanya untuk aksen (±10%): tombol utama, tab aktif, garis aksen, label kecil. Teks merah di atas latar halaman pakai `--acc` (mode gelap otomatis `#E0636B`). Teks merah di atas bidang gelap pakai `--on-dark-acc` (`#E8858C`). Benar/salah pakai warna arti `--good` (hijau) dan `--bad`, bukan hitam.
+
+**Huruf.** `--f-head` Outfit (judul, angka besar, tulisan KISI NIHON 800 + letter-spacing .03em), `--f-body` Plus Jakarta Sans (isi, tombol), `--f-jp` Noto Sans JP (label Jepang di UI), `--f-q` Shippori Mincho (teks soal), `--f-card` Zen Kaku Gothic New (pilihan jawaban, pembahasan). Ukuran memakai skala 1.25: `--t-xs` 12 · `--t-sm` 14 · `--t-md` 16 · `--t-lg` 20 · `--t-xl` 25 · `--t-2xl` 31 · `--t-3xl` 39 · `--t-4xl` 49.
+
+**Jarak.** Kelipatan 4 px: `--s-1` 4 · `--s-2` 8 · `--s-3` 12 · `--s-4` 16 · `--s-5` 24 · `--s-6` 32 · `--s-7` 48 · `--s-8` 64 · `--s-9` 96. Jangan memakai 13, 21, 34 (deret Fibonacci lama).
+
+**Sudut.** Tiga tingkat: `--r-1` 8 px (tombol, input, pilihan jawaban, tile kecil), `--r-2` 12 px (kartu, panel), `--r-3` 16 px (kartu utama dan kartu soal), `--r-pill` untuk label. Bayangan hanya `--float`, dan hanya untuk elemen melayang (kartu soal di landing, kartu kosakata).
+
+**Tata letak.** Ada tiga kerangka:
+1. *Situs* (landing page): kepala terang yang menempel, isi selebar `--max-site` 1200 px, bagian bergantian ivory dan pita gelap/merah.
+2. *Aplikasi* (Beranda, Latihan, menu Simulasi, halaman baru setelah login): `<body class="app">`, `.app-shell` selebar `--max-app` 640 px, `.app-head` gelap dengan garis merah 3 px, lalu `.app-main`. Isi kepala selalu berurutan: [tombol kembali] [logo KISI NIHON] … [aksi seperti tema/notifikasi]. Halaman tab utama (Beranda, Latihan, Paket, Modul, Profil) memakai menu bawah `.tabbar` dan **tanpa** tombol kembali. Halaman turunan (Simulasi JFT, detail modul, dll.) memakai tombol kembali dan **tanpa** menu bawah.
+3. *Ujian* (layar soal Simulasi JFT): kepala ujian dengan timer menggantikan kepala aplikasi, kartu soal selebar `--max-exam` 960 px.
+
+**Urutan isi halaman aplikasi.** Selalu dibuka dengan `.page-title`: `.kicker` (label kecil merah, huruf besar), `h1` (Outfit 800, `--t-xl`), dan satu kalimat pengantar `p`. Bagian di bawahnya diberi judul `.section-title` (garis merah 4 px di kiri). Kartu biasa `.panel`, label status `.pill` (`.pill.on` = aktif/hijau).
+
+**Mode gelap.** Satu kunci untuk semua halaman: localStorage `kisi-theme`. Jika belum ada, ikuti `prefers-color-scheme`. Semua warna sudah punya versi gelap di `kisi.css`.
+
+**Sentuhan.** Semua tombol dan tautan minimal 44 × 44 px (`--tap`). Atribut `hidden` selalu menyembunyikan elemen.
+
 ## Isi folder
 
+- `web/` — prototipe situs statis yang bisa langsung di-hosting (Netlify: base dan publish directory `web`).
+  - `web/index.html` — landing page, Beranda (`#beranda`), dan Latihan kosakata (`#latihan`) dalam satu file.
+  - `web/assets/kisi.css` — sistem desain bersama (lihat di atas).
+  - `web/jft/` — Simulasi JFT-Basic A2: `index.html`, `style.css`, `app.js`, `data/index.json` (daftar paket) dan `data/<paket>.json` (satu file per paket soal). Dibuka lewat http/https, bukan langsung dari file.
 - `design/Main.dc.html` — desain landing page dari kanvas Claude (format Design Component, bukan HTML biasa). Pakai sebagai acuan tampilan, struktur bagian, dan logika interaktif; tulis ulang ke framework yang dipakai.
 - `design/LogoLandscape.dc.html`, `design/LogoPortrait.dc.html` — susunan logo landscape dan portrait.
 - `data/bank-soal-contoh.json` — 10 soal contoh untuk kartu soal di landing page. Kategori: `kanji` (Kanji dan kosakata), `kaiwa` (Percakapan dan ungkapan), `dokkai` (Membaca). Teks soal berupa potongan `{t, r, u}`: `t` = teks, `r` = furigana (kosong jika tidak ada), `u` = digarisbawahi.

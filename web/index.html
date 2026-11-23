@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KISI NIHON</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/kisi.css">
+<style>
+/* Layout: one 1200px column; ivory sections alternate with charcoal and red full-width bands. */
+/* Token warna/huruf/jarak/sudut ada di assets/kisi.css. Di sini hanya token khusus halaman ini. */
+:root{--wa:#1F8A4C; --wa-bg:#EAF5EE; --wa-line:#BFE0CB; --wa-fg:#1A6E3D}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--wa-bg:#16301F; --wa-line:#2B5A3B; --wa-fg:#8FD9A8}}
+:root[data-theme="dark"]{--wa-bg:#16301F; --wa-line:#2B5A3B; --wa-fg:#8FD9A8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;transition:background .2s}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+h1,h2,h3{text-wrap:balance}
+rt{font:400 .5em var(--f-card);color:var(--muted)}
+section[id]{scroll-margin-top:84px}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+@media (min-width:700px){.wrap{padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}}
+.eyebrow{font-family:var(--f-jp);font-weight:700;font-size:15px;letter-spacing:.14em;color:var(--acc)}
+h2{margin:0;font-family:var(--f-head);font-weight:800;font-size:clamp(28px,4.4vw,40px);line-height:1.18}
+h3{margin:0;font-family:var(--f-head);font-size:22px;font-weight:700}
+.lead{margin:0;font-size:17px;line-height:1.6;color:var(--ink2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:var(--r-1);font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap;border:2px solid var(--red);background:var(--red);color:var(--on-red)}
+.btn:hover{background:var(--red-hover);border-color:var(--red-hover);color:var(--on-red)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 6px 16px -14px rgba(0,0,0,.5)}
+.bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 28px;padding-block:14px}
+.brand{text-decoration:none;color:var(--ink)}
+.lockup{align-items:center;gap:10px}
+.lockup .rule{display:block;width:1px;height:36px;background:currentColor;opacity:.85}
+.lockup .words{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.lockup .name{font-family:var(--f-head);font-weight:800;font-size:19px;line-height:.9;letter-spacing:.03em;white-space:nowrap}
+.lockup .sub{font-family:var(--f-jp);font-weight:500;font-size:6px;letter-spacing:.12em;white-space:nowrap}
+.lk-light{display:var(--logo-light)} .lk-dark{display:var(--logo-dark)}
+.nav-links{display:flex;align-items:center;gap:4px 28px;font-size:15px;font-weight:600}
+.nav-links a{color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.nav-links a:hover{color:var(--acc)}
+.tools{display:flex;align-items:center;gap:10px}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:44px;padding:0 12px;border-radius:var(--r-3);border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.menu-btn{border-radius:var(--r-1);padding:0;width:44px}
+.only-mobile{display:none!important}
+@media (max-width:820px){
+  .hide-mobile{display:none!important}
+  .only-mobile{display:inline-flex!important}
+  .nav-links{display:none;order:3;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0;padding:8px 0 4px;border-top:1px solid var(--line)}
+  .nav-links.open{display:flex;max-height:calc(100vh - 80px);overflow-y:auto}
+  .nav-links a{min-height:48px;font-size:16px}
+  .nav-links a.btn{justify-content:center;margin-top:8px;color:var(--on-red)}
+}
+
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(32px,5vw,56px);padding-block:clamp(40px,8vw,88px) clamp(56px,9vw,96px)}
+.hero-copy{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:clamp(18px,3vw,24px)}
+.tagline{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:700;letter-spacing:.14em;color:var(--acc)}
+.tagline::before{content:"";width:28px;height:2px;background:var(--red)}
+h1{margin:0;font-family:var(--f-head);font-weight:800;font-size:clamp(34px,6.2vw,60px);line-height:1.08;letter-spacing:-.01em}
+.hero-copy p{margin:0;font-size:clamp(16px,2vw,19px);line-height:1.6;color:var(--ink2);max-width:34em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-card{flex:1 1 380px;min-width:0;display:flex;justify-content:center}
+
+/* question card */
+.qcard{margin:0;width:100%;max-width:480px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-3);padding:clamp(16px,4vw,26px);font-family:var(--f-card);color:var(--ink);box-shadow:var(--float)}
+.qhead{display:flex;align-items:center;gap:10px;margin-bottom:16px;color:var(--muted);font-size:14px}
+.qcat{display:inline-flex;align-items:center;gap:6px;color:var(--acc);font-weight:700}
+.qno{margin-left:auto;font-variant-numeric:tabular-nums;white-space:nowrap}
+.jp-stem{margin:0;font:600 clamp(18px,3.6vw,22.7px)/1.9 var(--f-q);overflow-wrap:anywhere}
+.jp-pass{margin:0;font:600 17.8px/2 var(--f-q);overflow-wrap:anywhere}
+.dlg{display:grid;gap:6px;margin-bottom:10px}
+.dlg p{margin:0;font:600 17.8px/1.9 var(--f-q);overflow-wrap:anywhere}
+.dlg b{font:700 14px var(--f-card);color:var(--muted);margin-right:6px}
+.passage{border-left:3px solid var(--red);padding-left:16px;margin-bottom:10px}
+.notice{border:1px solid var(--line);border-left:3px solid var(--red);padding:10px 16px;border-radius:var(--r-1);margin-bottom:10px}
+.u{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;text-decoration-color:var(--acc)}
+.ask{margin:10px 0 0;color:var(--muted);font-size:14px;line-height:1.6}
+.ask.jp{color:var(--ink);font:700 17.8px/1.8 var(--f-q)}
+.opts{margin-top:16px;display:grid;gap:6px}
+.opt{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:10px 16px;border-radius:var(--r-1);background:transparent;color:var(--ink);font:500 17.8px/1.8 var(--f-card);cursor:pointer;border:1px solid var(--line)}
+.opt:hover:not([disabled]){border-color:var(--line3)}
+.opt .key{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:700 14px/1 var(--f-card);flex:none;border:1px solid var(--line)}
+.opt .txt{min-width:0;overflow-wrap:anywhere}
+.opt .mark{margin-left:auto;flex:none}
+.opt.sel,.opt.right{border:2px solid var(--ink);padding:9px 15px}
+.opt.sel .key,.opt.right .key{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.opt.right{background:var(--good-bg);border-color:var(--good)}
+.opt.right .key{background:var(--good);border-color:var(--good);color:var(--bg)}
+.opt.right .mark{color:var(--good)}
+.opt.wrong{border:2px solid var(--red);background:var(--bad-bg);padding:9px 15px}
+.opt.wrong .key{background:var(--red);color:var(--on-red);border-color:var(--red)}
+.opt.wrong .mark{color:var(--acc)}
+.opt[disabled]{cursor:default}
+.fb{margin-top:16px;padding:10px 16px;border-radius:var(--r-1);border:1px solid var(--line)}
+.fb.bad{border-color:var(--red)}
+.fb-title{margin:0 0 4px;font:700 14px/1.4 var(--f-card);display:flex;align-items:center;gap:6px}
+.fb.bad .fb-title{color:var(--acc)}
+.fb p{margin:0;font-size:14px;line-height:1.6}
+.tr{margin:10px 0 0;color:var(--muted);font-size:14px;line-height:1.6}
+.qactions{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap;align-items:center}
+.qbtn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:var(--r-1);font:inherit;font-weight:700;cursor:pointer;border:1px solid var(--ink);background:transparent;color:var(--ink)}
+.qbtn.primary{border-color:var(--red);background:var(--red);color:var(--on-red)}
+.qbtn.primary:disabled{opacity:.4;cursor:not-allowed}
+.qfoot{margin:16px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
+
+/* features */
+.features{display:flex;flex-direction:column;gap:40px;padding-block:0 clamp(56px,9vw,96px)}
+.sec-head{display:flex;flex-direction:column;gap:12px;max-width:640px}
+.grid4{display:flex;flex-wrap:wrap;gap:20px}
+.feat{flex:1 1 240px;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r-2);padding:clamp(20px,4vw,28px);display:flex;flex-direction:column;gap:14px}
+.feat .top{display:flex;align-items:center;justify-content:space-between}
+.feat .top svg{stroke:var(--acc)}
+.feat .top span{font-family:var(--f-jp);font-size:14px;color:var(--muted)}
+.feat p{margin:0;font-size:16px;line-height:1.6;color:var(--ink2)}
+
+/* JFT band */
+.band{background:var(--band);color:var(--on-dark)}
+.band-in{display:flex;flex-wrap:wrap;gap:clamp(32px,5vw,56px);align-items:flex-start;padding-block:clamp(56px,9vw,96px)}
+.band-copy{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:18px}
+.band .eyebrow{color:var(--on-dark-acc)}
+.band .lead{color:var(--on-dark2)}
+.parts{flex:1 1 440px;min-width:0;list-style:none;margin:0;padding:0;border-top:1px solid var(--dark-hair)}
+.parts li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--dark-hair)}
+.parts .l{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.parts .n{font-family:var(--f-head);font-weight:700;font-size:15px;color:var(--on-dark-acc);font-variant-numeric:tabular-nums}
+.parts .ja{font-family:var(--f-jp);font-weight:700;font-size:22px}
+.parts .id{font-size:16px;color:var(--on-dark2)}
+.band-pill{font-size:13px;font-weight:600;border:1px solid rgba(243,239,230,.5);border-radius:var(--r-3);padding:4px 12px;white-space:nowrap}
+
+/* SSW */
+.ssw{display:flex;flex-direction:column;gap:36px;padding-block:clamp(56px,9vw,96px)}
+.fields{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:14px}
+.fields li{display:flex;flex-direction:column;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-2);padding:14px 18px}
+.fields .ja{font-family:var(--f-jp);font-weight:700;font-size:18px;overflow-wrap:anywhere}
+.fields .id{font-size:14px;color:var(--muted)}
+.fields li.more{flex-direction:row;align-items:center;background:transparent;border:1px dashed var(--line3);font-size:15px;font-weight:600;color:var(--ink2)}
+
+/* steps */
+.steps-sec{border-top:1px solid var(--line)}
+.steps-in{display:flex;flex-direction:column;gap:40px;padding-block:clamp(56px,9vw,96px)}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:40px}
+.steps li{flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:12px}
+.steps .num{font-family:var(--f-head);font-weight:800;font-size:clamp(34px,5vw,44px);line-height:1;color:var(--acc)}
+.steps p{margin:0;font-size:16px;line-height:1.6;color:var(--ink2)}
+
+/* CTA + footer */
+.cta{background:var(--red);color:var(--on-red)}
+.cta-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px;padding-block:clamp(48px,8vw,80px)}
+.cta-in div{display:flex;flex-direction:column;gap:10px;max-width:640px}
+.cta-in p{margin:0;font-size:17px;line-height:1.6}
+.btn.inverse{background:var(--on-red);color:#A52A32;border-color:var(--on-red);min-height:52px;padding:0 28px;font-size:17px}
+.btn.inverse:hover{background:#FFFFFF;border-color:#FFFFFF;color:#A52A32}
+footer{background:var(--dark);color:var(--on-dark)}
+.foot-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:32px;padding-block:clamp(40px,6vw,56px)}
+footer .lockup{display:flex;gap:12px}
+footer .lockup .rule{height:44px}
+footer .lockup .name{font-size:24px}
+footer .lockup .sub{font-size:8px}
+footer nav{display:flex;flex-wrap:wrap;gap:12px 28px;font-size:15px}
+footer nav a{color:var(--on-dark);text-decoration:none}
+footer nav a:hover{text-decoration:underline}
+.legal{margin:0;flex-basis:100%;font-size:14px;color:var(--on-dark2)}
+
+/* ---------- Beranda (setelah daftar) ---------- */
+.hero2{position:relative;overflow:hidden;padding:12px;border-radius:var(--r-3);background:var(--dark);border:1px solid var(--dark-edge);display:flex;flex-direction:column;gap:8px}
+.hero2::before{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:var(--red);opacity:.22}
+.tile{position:relative;font:inherit;text-align:left;cursor:pointer;border:0;width:100%}
+.tile-main{min-height:68px;padding:12px;border-radius:var(--r-2);background:var(--red);color:#FFFFFF;display:flex;align-items:center;gap:12px}
+.tile-main:hover{background:var(--red-hover)}
+.tile-main .ico{width:42px;height:42px;border-radius:var(--r-2);background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;flex:none}
+.tile-main .t{flex:1;display:flex;flex-direction:column}
+.tile-main b{font-size:16px}
+.tile-main small{font-size:11px;opacity:.85}
+.tile-row{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tile-sm{min-height:56px;padding:8px 8px 8px 12px;border-radius:var(--r-2);border:1px solid var(--dark-line);background:var(--dark2);color:var(--on-dark);display:flex;align-items:center;gap:8px}
+.tile-sm:hover{border-color:#5C5750}
+.tile-sm .ico{color:var(--on-dark-acc);display:flex;flex:none}
+.tile-sm .t{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3}
+.tile-sm small{font-family:var(--f-jp);font-size:11px;color:var(--on-dark-acc);font-weight:600}
+.tile-sm b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.word{display:flex;gap:16px;align-items:center}
+.stamp{flex:none;width:68px;height:68px;border-radius:50%;border:2px solid var(--red);color:var(--acc);display:flex;align-items:center;justify-content:center;transform:rotate(-6deg);font-family:var(--f-jp);font-size:11px;font-weight:700;line-height:1.2;text-align:center}
+.word .body{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
+.word .top2{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.word .kw{font-family:var(--f-q);font-size:22px;font-weight:800;line-height:1.7}
+.word .meta{font-size:11px;color:var(--muted)}
+.word .ex{padding-top:8px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+.word .ex .jp{font-family:var(--f-q);font-weight:600;line-height:2.1;font-size:15px}
+.word rt{font-size:.55em}
+.banner{height:150px;border-radius:var(--r-3);border:1.5px dashed var(--line3);background:var(--card);color:var(--muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:0 24px}
+.banner b{color:var(--ink)}
+.dots{display:flex;justify-content:center;gap:6px;padding-top:8px}
+.dots span{width:6px;height:6px;border-radius:3px;background:var(--line3)}
+.dots span:first-child{width:21px;background:var(--red)}
+.wa-toggle{width:100%;min-height:44px;padding:0;border:0;background:transparent;color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:12px;text-align:left;font:inherit}
+.wa-ico{width:42px;height:42px;border-radius:var(--r-2);background:var(--wa);color:#FFFFFF;display:flex;align-items:center;justify-content:center;flex:none}
+.wa-toggle .t{flex:1;display:flex;flex-direction:column}
+.wa-toggle b{font-size:16px}
+.wa-toggle small,.wa-state{font-size:11px;color:var(--muted)}
+.wa-state{font-weight:600}
+.wa-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.wa-chip{min-height:44px;padding:0 12px;border-radius:var(--r-2);border:1px solid var(--wa-line);background:var(--wa-bg);color:var(--wa-fg);font:inherit;font-weight:600;display:flex;align-items:center;text-align:left;cursor:pointer}
+.wa-join{margin-top:12px;width:100%;min-height:44px;border-radius:var(--r-2);background:var(--dark);color:var(--on-dark);font:inherit;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);cursor:pointer}
+.app-copy{text-align:center;font-size:11px;color:var(--muted);padding-top:4px}
+.fab{position:fixed;right:max(16px,calc(50% - 264px),calc(env(safe-area-inset-right,0px) + 16px));bottom:calc(84px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;background:var(--wa);color:#FFFFFF;border:0;box-shadow:0 4px 13px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:40}
+/* ---------- Menu latihan ---------- */
+.vk-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-3);padding:16px;box-shadow:var(--float);font-family:var(--f-body)}
+.vk-prompt{font-size:13px;font-weight:700;line-height:1.35;margin:6px 0 4px;color:var(--muted);text-wrap:balance}
+.vk-stem{font-family:var(--f-q);font-size:24px;font-weight:600;line-height:1.9;margin:0 0 10px;text-wrap:balance}
+.vk-stem.small{font-family:var(--f-body);font-size:19px;line-height:1.4;font-weight:700}
+.vk-stem .target{display:inline-block;border-bottom:3px solid var(--red);padding-bottom:1px;line-height:1.3}
+.vk-stem rt{font-size:.42em}
+.vk-opts{display:grid;gap:6px}
+.vk-opt{display:flex;align-items:center;gap:10px;text-align:left;width:100%;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:var(--r-2);padding:6px 10px;cursor:pointer;font:700 15px/1.35 var(--f-body);min-height:44px}
+.vk-opt:hover:not(:disabled){border-color:var(--ink)}
+.vk-opt .n{flex:none;width:16px;font-size:13px;color:var(--muted)}
+.vk-opt .jp{font-family:var(--f-q);font-size:15px;line-height:1.7}
+.vk-opt.right{background:var(--good-bg);border-color:var(--good)}
+.vk-opt.wrong{background:var(--bad-bg);border-color:var(--bad)}
+.vk-opt:disabled{cursor:default}
+.vk-opt .gl{margin-left:auto;padding-left:10px;text-align:right;font-size:11px;font-weight:500;color:var(--muted);line-height:1.3;max-width:48%}
+.vk-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
+.vk-tg{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:var(--muted);cursor:pointer;min-height:44px}
+.vk-tg input{width:16px;height:16px;accent-color:var(--red);margin:0}
+.vk-next{flex:none;min-height:44px;background:transparent;color:var(--ink);border:1.5px solid var(--ink);border-radius:var(--r-2);padding:0 12px;font:800 13px var(--f-body);cursor:pointer}
+.vk-next:hover{background:var(--ink);color:var(--bg)}
+.vk-credit{font-size:11px;color:var(--muted);letter-spacing:.06em}
+.vk-card.nofuri rt{display:none}
+.vk-list{display:grid;gap:6px}
+.vk-item{display:flex;align-items:center;gap:10px;padding:10px;border:1px solid var(--line);border-radius:var(--r-2);background:var(--card);color:var(--ink);text-decoration:none;width:100%;text-align:left;font:inherit}
+button.vk-item{cursor:pointer}
+button.vk-item:hover{border-color:var(--ink)}
+.vk-ico{flex:none;width:38px;height:38px;border-radius:var(--r-1);display:grid;place-items:center;background:var(--ink);color:var(--bg)}
+.vk-item .t{flex:1;min-width:0}
+.vk-item .t b{display:block;font-size:15px;line-height:1.3}
+.vk-item .t small{display:block;color:var(--muted);font-size:11px}
+.vk-item.locked{border-style:dashed;background:transparent;color:var(--muted)}
+.vk-item.locked .vk-ico{background:var(--line);color:var(--muted)}
+.vk-item.locked .t b{font-size:13px}
+.vk-item.locked .t small{font-family:var(--f-jp)}
+
+/* ---------- Halaman latihan ---------- */
+.lx{min-height:100vh;background:var(--bg)}
+.lx-head{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.lx-bar{max-width:1040px;margin:0 auto;display:flex;align-items:center;gap:10px;padding-block:8px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.lx-back{flex:none;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:var(--r-1);border:1px solid var(--line);color:var(--ink);background:var(--surface)}
+.lx-brand{margin-right:auto;color:var(--ink);text-decoration:none;min-width:0}
+.lx .lockup .rule{height:30px}
+.lx-timer{display:flex;align-items:center;gap:6px;min-height:44px;font:700 17px/1 var(--f-card);font-variant-numeric:tabular-nums;padding:0 12px;border:1px solid var(--line);border-radius:var(--r-1);background:var(--card)}
+.lx-timer.low{border-color:var(--red);color:var(--acc)}
+.lx-main{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:200px minmax(0,1fr);gap:26px;align-items:start;padding-block:26px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.lx-main.done{grid-template-columns:minmax(0,1fr)}
+.lx-side{position:sticky;top:calc(env(safe-area-inset-top,0px) + 84px)}
+.lx-side h2{font:700 14px/1.3 var(--f-card);margin:0 0 10px}
+.lx-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.lx-grid button{aspect-ratio:1;border:1px solid var(--line);border-radius:var(--r-1);background:var(--card);color:var(--ink);font:500 14px var(--f-card);font-variant-numeric:tabular-nums;cursor:pointer;padding:0}
+.lx-grid button.cur{border:2px solid var(--red);color:var(--acc);font-weight:700}
+.lx-grid button.ans{background:var(--line)}
+.lx-grid button.ok{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lx-grid button.ng{background:var(--red);color:var(--on-red);border-color:var(--red)}
+.lx-legend{margin-top:16px;font-size:11px;color:var(--muted);display:grid;gap:6px}
+.lx-legend span{display:flex;align-items:center;gap:6px}
+.lx-legend i{width:12px;height:12px;border-radius:3px;border:1px solid var(--line)}
+.lx-toggles{margin-top:16px;display:grid;gap:6px}
+.lx-tg{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:var(--r-1);background:transparent;color:var(--ink);font:500 14px var(--f-card);cursor:pointer}
+.lx-tg[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lx-card{max-width:none}
+.lx.nofuri rt{display:none}
+.lx-actions{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;align-items:center}
+.lx-actions .qbtn:disabled{opacity:.4;cursor:not-allowed}
+.lx-res h2{font:800 28.9px/1.3 var(--f-q);margin:0}
+.lx-score{display:flex;align-items:baseline;gap:10px;margin:10px 0 16px}
+.lx-score b{font:800 52px/1 var(--f-q);color:var(--acc);font-variant-numeric:tabular-nums}
+.lx-who{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;padding:10px 16px;border:1px solid var(--line);border-radius:var(--r-1);margin:0 0 16px;font-size:14px}
+.lx-who dt{color:var(--muted)} .lx-who dd{margin:0;font-weight:500}
+.lx-cat{margin:12px 0}
+.lx-cat .row{display:flex;justify-content:space-between;gap:10px;font-weight:500;margin-bottom:4px}
+.lx-cat .row span:first-child{display:inline-flex;align-items:center;gap:6px;color:var(--acc)}
+.lx-meter{height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.lx-meter i{display:block;height:100%;background:var(--red)}
+@media (max-width:760px){
+  .lx-main{grid-template-columns:minmax(0,1fr);gap:16px;padding-top:16px}
+  .lx-side{position:static}
+  .lx-grid{grid-template-columns:repeat(10,minmax(0,1fr))}
+  .lx-legend{display:none}
+  .lx-toggles{grid-template-columns:1fr 1fr}
+}
+@media (max-width:440px){.lx .lockup .words{display:none}.lx .lockup .rule{display:none}}
+</style>
+</head>
+<body>
+
+<!-- logo symbol definitions -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="logo-on-light" viewBox="0 0 200 150"><circle cx="100" cy="58" r="46" fill="#A52A32"/><path d="M88 50 L112 50 L156 120 L44 120 Z" fill="#171717"/><path d="M88 50 L112 50 L120.8 64 L113 60 L106 68 L100 61 L94 68 L87 60 L79.2 64 Z" fill="#F3EFE6"/><path d="M100 112 Q62 90 16 100 L16 128 Q62 118 100 142 Z" fill="#171717" stroke="#F3EFE6" stroke-width="5" stroke-linejoin="round"/><path d="M100 112 Q138 90 184 100 L184 128 Q138 118 100 142 Z" fill="#171717" stroke="#F3EFE6" stroke-width="5" stroke-linejoin="round"/><path d="M96 128 Q60 112 22 116" fill="none" stroke="#F3EFE6" stroke-width="3" stroke-linecap="round"/><path d="M104 128 Q140 112 178 116" fill="none" stroke="#F3EFE6" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="logo-on-dark" viewBox="0 0 200 150"><circle cx="100" cy="58" r="46" fill="#A52A32"/><path d="M88 50 L112 50 L156 120 L44 120 Z" fill="#F3EFE6"/><path d="M79.2 64 L87 60 L94 68 L100 61 L106 68 L113 60 L120.8 64" fill="none" stroke="#171717" stroke-width="3" stroke-linejoin="round"/><path d="M100 112 Q62 90 16 100 L16 128 Q62 118 100 142 Z" fill="#F3EFE6" stroke="#171717" stroke-width="5" stroke-linejoin="round"/><path d="M100 112 Q138 90 184 100 L184 128 Q138 118 100 142 Z" fill="#F3EFE6" stroke="#171717" stroke-width="5" stroke-linejoin="round"/><path d="M96 128 Q60 112 22 116" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round"/><path d="M104 128 Q140 112 178 116" fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<div id="landing">
+<header>
+  <div class="wrap bar">
+    <a href="#top" class="brand" aria-label="KISI NIHON, beranda">
+      <span class="lockup lk-light"><svg width="61" height="46" aria-hidden="true"><use href="#logo-on-light"/></svg><span class="rule"></span><span class="words"><span class="name">KISI NIHON</span><span class="sub" lang="ja">日本語学習・試験対策</span></span></span>
+      <span class="lockup lk-dark"><svg width="61" height="46" aria-hidden="true"><use href="#logo-on-dark"/></svg><span class="rule"></span><span class="words"><span class="name">KISI NIHON</span><span class="sub" lang="ja">日本語学習・試験対策</span></span></span>
+    </a>
+    <nav id="menu-utama" class="nav-links" aria-label="Menu utama">
+      <a href="#ujian">Simulasi JFT</a>
+      <a href="#fitur">Kosakata &amp; Kanji</a>
+      <a href="#ssw">Modul SSW</a>
+      <a href="#mulai" class="btn only-mobile">Mulai latihan</a>
+    </nav>
+    <div class="tools">
+      <button type="button" id="theme-btn" class="icon-btn" aria-pressed="false">
+        <svg id="ic-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg id="ic-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <span class="hide-mobile" id="theme-text">Mode gelap</span>
+      </button>
+      <a href="#mulai" class="btn hide-mobile">Mulai latihan</a>
+      <button type="button" id="menu-btn" class="icon-btn menu-btn only-mobile" aria-expanded="false" aria-controls="menu-utama" aria-label="Buka menu">
+        <svg id="ic-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg id="ic-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="top" class="wrap hero">
+    <div class="hero-copy">
+      <span class="tagline">LEARN · PRACTICE · ACHIEVE</span>
+      <h1>Lulus JFT-Basic &amp; SSW dengan latihan yang terarah.</h1>
+      <p>Soal latihan, bank kosakata, kanji, dan modul SSW semua bidang dalam satu tempat, dengan furigana dan terjemahan bahasa Indonesia di setiap pembahasan.</p>
+      <div class="ctas"><a href="#mulai" class="btn">Mulai simulasi JFT</a><a href="#ssw" class="btn ghost">Lihat modul SSW</a></div>
+    </div>
+    <div class="hero-card">
+      <figure class="qcard" aria-label="Contoh soal interaktif">
+        <div class="qhead"><span class="qcat" id="q-cat"></span><span class="qno" id="q-no"></span></div>
+        <div id="q-body"></div>
+        <div class="opts" role="group" aria-label="Pilihan jawaban" id="q-opts"></div>
+        <div id="q-fb" role="status"></div>
+        <div class="qactions">
+          <button type="button" class="qbtn primary" id="q-check" disabled>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Periksa jawaban</button>
+          <span style="flex:1"></span>
+          <button type="button" class="qbtn" id="q-next">Soal lain
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+        <p class="qfoot">© KISI NIHON</p>
+      </figure>
+    </div>
+  </section>
+
+  <section id="fitur" class="wrap features">
+    <div class="sec-head">
+      <span class="eyebrow" lang="ja">学習メニュー</span>
+      <h2>Semua yang kamu butuhkan untuk persiapan ujian</h2>
+    </div>
+    <div class="grid4">
+      <article class="feat">
+        <div class="top"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span lang="ja">模擬試験</span></div>
+        <h3>Simulasi JFT-Basic A2</h3>
+        <p>Paket soal dengan format 4 bagian ujian, lengkap dengan timer dan skor akhir.</p>
+      </article>
+      <article class="feat">
+        <div class="top"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M9 7h6"/></svg><span lang="ja">語彙</span></div>
+        <h3>Bank kosakata</h3>
+        <p>Kosakata per tema dengan furigana, arti bahasa Indonesia, dan contoh kalimat.</p>
+      </article>
+      <article class="feat">
+        <div class="top"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h14M12 3v18M7 11h10M6 16l-1 4M18 16l1 4"/></svg><span lang="ja">漢字</span></div>
+        <h3>Latihan kanji</h3>
+        <p>Kenali bacaan dan arti kanji yang sering muncul di soal JFT dan SSW.</p>
+      </article>
+      <article class="feat">
+        <div class="top"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M10 21v-6h4v6"/></svg><span lang="ja">特定技能</span></div>
+        <h3>Modul SSW per bidang</h3>
+        <p>Materi dan soal sesuai bidang kerja tokutei ginou yang kamu tuju.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="ujian" class="band">
+    <div class="wrap band-in">
+      <div class="band-copy">
+        <span class="eyebrow" lang="ja">JFT-Basic 模擬試験</span>
+        <h2>Latihan mengikuti 4 bagian ujian JFT-Basic</h2>
+        <p class="lead">Kerjakan per bagian untuk mengasah kelemahan, atau ambil simulasi penuh untuk merasakan ujian sesungguhnya.</p>
+        <div><a href="#mulai" class="btn">Coba simulasi</a></div>
+      </div>
+      <ol class="parts">
+        <li><div class="l"><span class="n">01</span><span class="ja" lang="ja">文字と語彙</span><span class="id">Huruf &amp; kosakata</span></div></li>
+        <li><div class="l"><span class="n">02</span><span class="ja" lang="ja">会話と表現</span><span class="id">Percakapan &amp; ungkapan</span></div></li>
+        <li><div class="l"><span class="n">03</span><span class="ja" lang="ja">聴解</span><span class="id">Mendengarkan</span></div><span class="band-pill">Segera hadir</span></li>
+        <li><div class="l"><span class="n">04</span><span class="ja" lang="ja">読解</span><span class="id">Membaca</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="ssw" class="wrap ssw">
+    <div class="sec-head">
+      <span class="eyebrow" lang="ja">特定技能（SSW）</span>
+      <h2>Modul SSW untuk setiap bidang kerja</h2>
+      <p class="lead">Pilih bidangmu, pelajari istilah kerjanya, lalu uji pemahaman dengan soal latihan.</p>
+    </div>
+    <ul class="fields">
+      <li><span class="ja" lang="ja">介護</span><span class="id">Kaigo</span></li>
+      <li><span class="ja" lang="ja">飲食料品製造業</span><span class="id">Pengolahan makanan</span></li>
+      <li><span class="ja" lang="ja">農業</span><span class="id">Pertanian</span></li>
+      <li><span class="ja" lang="ja">建設</span><span class="id">Konstruksi</span></li>
+      <li><span class="ja" lang="ja">ビルクリーニング</span><span class="id">Kebersihan gedung</span></li>
+      <li class="more">+ bidang lainnya</li>
+    </ul>
+  </section>
+
+  <section class="steps-sec">
+    <div class="wrap steps-in">
+      <h2>Cara belajar di KISI NIHON</h2>
+      <ol class="steps">
+        <li><span class="num">1</span><h3>Pilih ujian</h3><p>JFT-Basic A2 atau modul SSW sesuai bidang kerjamu.</p></li>
+        <li><span class="num">2</span><h3>Latihan per kategori</h3><p>Kerjakan soal per bagian atau langsung simulasi penuh.</p></li>
+        <li><span class="num">3</span><h3>Pelajari pembahasan</h3><p>Setiap soal dilengkapi furigana dan terjemahan Indonesia.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="mulai" class="cta">
+    <div class="wrap cta-in">
+      <div>
+        <h2>Siap mulai latihan hari ini?</h2>
+        <p>Buat akun dan kerjakan paket soal pertamamu sekarang.</p>
+      </div>
+      <a href="#beranda" class="btn inverse">Daftar gratis</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span class="lockup"><svg width="75" height="56" aria-hidden="true"><use href="#logo-on-dark"/></svg><span class="rule"></span><span class="words"><span class="name">KISI NIHON</span><span class="sub" lang="ja">日本語学習・試験対策</span></span></span>
+    <nav aria-label="Tautan footer">
+      <a href="#ujian">Simulasi JFT</a><a href="#fitur">Kosakata</a><a href="#ssw">Modul SSW</a><a href="#top">Kontak</a>
+    </nav>
+    <p class="legal">© 2026 KISI NIHON. Situs latihan mandiri, tidak berafiliasi dengan penyelenggara ujian JFT-Basic maupun SSW.</p>
+  </div>
+</footer>
+</div>
+
+<!-- ================= BERANDA ================= -->
+<div id="beranda" class="app-shell" hidden>
+  <header class="app-head">
+    <div class="in">
+      <a href="#top" class="brand" aria-label="KISI NIHON, kembali ke halaman utama">
+        <svg width="45" height="34" aria-hidden="true"><use href="#logo-on-dark"/></svg>
+        <span class="words"><span class="name">KISI NIHON</span><span class="sub" lang="ja">日本語学習・試験対策</span></span>
+      </a>
+      <div style="display:flex;align-items:center">
+        <button type="button" id="theme-btn-app" class="round-btn">
+          <svg class="ic-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          <svg class="ic-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button type="button" class="round-btn" data-soon="Notifikasi" aria-label="Notifikasi, 2 baru">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg>
+          <span class="badge" aria-hidden="true">2</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section class="page-title">
+      <div class="kicker">JFT-BASIC A2 · SSW <span lang="ja">特定技能</span></div>
+      <h1><span lang="ja" id="greet-jp">こんにちは</span>、<span class="hl">[Nama]</span></h1>
+      <p><span id="greet-id">Selamat siang</span>, yuk lanjut latihan hari ini.</p>
+    </section>
+
+    <section class="hero2" aria-label="Menu utama latihan">
+      <button type="button" class="tile tile-main" data-go="#latihan">
+        <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></span>
+        <span class="t"><b>Mulai Latihan Soal</b><small>JFT-Basic A2 &amp; SSW per bidang</small></span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+      <div class="tile-row">
+        <button type="button" class="tile tile-sm" data-soon="Bank kosakata">
+          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg></span>
+          <span class="t"><small lang="ja">語彙・漢字</small><b>Bank Kosakata</b></span>
+        </button>
+        <button type="button" class="tile tile-sm" data-soon="Modul SSW">
+          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
+          <span class="t"><small lang="ja">教材</small><b>Akses Modul</b></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="panel word" aria-label="Kata hari ini">
+      <div class="stamp" lang="ja">今日の<br>ことば</div>
+      <div class="body">
+        <div class="top2">
+          <span class="kw" lang="ja"><ruby>毎日<rt>まいにち</rt></ruby></span>
+          <span class="meta">mainichi · setiap hari</span>
+        </div>
+        <div class="ex">
+          <div class="jp" lang="ja"><ruby>毎日<rt>まいにち</rt></ruby>、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。</div>
+          <div class="meta">Setiap hari saya belajar bahasa Jepang.</div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Info dan promo">
+      <div class="banner">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>
+        <b>[Banner info / promo]</b>
+        <span style="font-size:11px">Gambar 1200×500 · bisa digeser (slider)</span>
+      </div>
+      <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
+    </section>
+
+    <section class="panel" style="padding:13px 16px">
+      <button type="button" class="wa-toggle" id="wa-toggle" aria-expanded="true" aria-controls="wa-list">
+        <span class="wa-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></span>
+        <span class="t"><b>Grup Belajar Saya</b><small>[3] grup sesuai akses kamu</small></span>
+        <span class="wa-state" id="wa-state">Tutup ▲</span>
+      </button>
+      <div id="wa-list">
+        <div class="wa-groups">
+          <button type="button" class="wa-chip" data-soon="Grup JFT-Basic A2">JFT-Basic A2</button>
+          <button type="button" class="wa-chip" data-soon="Grup bidang SSW">[Bidang SSW 1]</button>
+          <button type="button" class="wa-chip" data-soon="Grup bidang SSW">[Bidang SSW 2]</button>
+        </div>
+        <button type="button" class="wa-join" data-soon="Grup umum">Gabung Grup Umum KISI NIHON
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <div class="app-copy">© KISI NIHON · <span lang="ja">日本語学習・試験対策</span></div>
+  </main>
+
+  <button type="button" class="fab" data-soon="Tanya admin" aria-label="Tanya admin lewat WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2zM3 15a2 2 0 0 0 2 2h1v-6H5a2 2 0 0 0-2 2z"/><path d="M21 17v1a3 3 0 0 1-3 3h-4"/></svg>
+  </button>
+
+  <nav class="tabbar" aria-label="Navigasi aplikasi">
+    <div class="in">
+      <a href="#beranda" class="tab" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Beranda</a>
+      <button type="button" class="tab" data-go="#latihan"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Latihan</button>
+      <button type="button" class="tab" data-soon="Paket"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>Paket</button>
+      <button type="button" class="tab" data-soon="Modul"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>Modul</button>
+      <button type="button" class="tab" data-soon="Profil"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</button>
+    </div>
+  </nav>
+</div>
+
+<!-- ================= MENU LATIHAN ================= -->
+<div id="latihan" class="app-shell" hidden>
+  <header class="app-head">
+    <div class="in">
+      <a href="#beranda" class="brand" aria-label="KISI NIHON, ke beranda">
+        <svg width="45" height="34" aria-hidden="true"><use href="#logo-on-dark"/></svg>
+        <span class="words"><span class="name">KISI NIHON</span><span class="sub" lang="ja">日本語学習・試験対策</span></span>
+      </a>
+      <button type="button" id="theme-btn-hub" class="round-btn">
+        <svg class="ic-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="ic-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section class="page-title">
+      <div class="kicker"><span lang="ja">語彙</span> · JLPT N5–N4</div>
+      <h1>Latihan Kosakata N5 sampai N4</h1>
+      <p><span id="vk-count"></span> kata dari daftar kosakata JLPT.</p>
+    </section>
+
+    <div class="vk-card" id="vk-card" aria-live="polite">
+      <div class="vk-prompt" id="vk-label"></div>
+      <div class="vk-stem" id="vk-stem" lang="ja"></div>
+      <div class="vk-opts" id="vk-opts" role="group" aria-label="Pilihan jawaban"></div>
+      <div class="vk-foot">
+        <label class="vk-tg"><input type="checkbox" id="vk-furi" checked> Furigana</label>
+        <button class="vk-next" id="vk-next" type="button">Soal lain →</button>
+      </div>
+      <div class="vk-credit">© KISI NIHON</div>
+    </div>
+
+    <section aria-labelledby="vk-akses" style="display:flex;flex-direction:column;gap:6px">
+      <h2 class="section-title" id="vk-akses">Akses Anda</h2>
+      <div class="vk-list">
+        <a href="jft/index.html" class="vk-item">
+          <span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><path d="M9 14l2 2 4-4"/></svg></span>
+          <span class="t"><b>JFT-Basic A2</b><small>Simulasi ujian · 4 sesi · 60 menit</small></span>
+          <span class="pill on">Mulai</span>
+        </a>
+        <div class="vk-item">
+          <span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/><path d="M8 21h8"/></svg></span>
+          <span class="t"><b>Demo</b><small>Coba tampilan ujian</small></span>
+          <span class="pill">Segera</span>
+        </div>
+      </div>
+
+      <h2 class="section-title dim">Kategori Lainnya</h2>
+      <div class="vk-list" id="vk-ssw"></div>
+    </section>
+
+    <div class="app-copy">© KISI NIHON · <span lang="ja">日本語学習・試験対策</span></div>
+  </main>
+
+  <nav class="tabbar" aria-label="Navigasi aplikasi">
+    <div class="in">
+      <a href="#beranda" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Beranda</a>
+      <a href="#latihan" class="tab" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Latihan</a>
+      <button type="button" class="tab" data-soon="Paket"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>Paket</button>
+      <button type="button" class="tab" data-soon="Modul"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>Modul</button>
+      <button type="button" class="tab" data-soon="Profil"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</button>
+    </div>
+  </nav>
+</div>
+
+<!-- ================= LATIHAN JFT ================= -->
+<div id="latihan-jft" class="lx" hidden>
+  <header class="lx-head">
+    <div class="lx-bar">
+      <a href="#latihan" class="lx-back" aria-label="Kembali ke menu latihan">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      </a>
+      <span class="lx-brand">
+        <span class="lockup lk-light"><svg width="45" height="34" aria-hidden="true"><use href="#logo-on-light"/></svg><span class="rule"></span><span class="words"><span class="name">KISI NIHON</span><span class="sub" lang="ja">日本語学習・試験対策</span></span></span>
+        <span class="lockup lk-dark"><svg width="45" height="34" aria-hidden="true"><use href="#logo-on-dark"/></svg><span class="rule"></span><span class="words"><span class="name">KISI NIHON</span><span class="sub" lang="ja">日本語学習・試験対策</span></span></span>
+      </span>
+      <div class="lx-timer" id="lx-timer" role="timer" aria-label="Sisa waktu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="lx-time">60:00</span>
+      </div>
+      <button type="button" id="theme-btn-lx" class="icon-btn">
+        <svg class="ic-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="ic-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="lx-main" id="lx-main">
+    <aside class="lx-side" id="lx-side">
+      <h2>Daftar soal</h2>
+      <div class="lx-grid" id="lx-nav"></div>
+      <div class="lx-legend">
+        <span><i style="background:var(--line)"></i>Sudah dijawab</span>
+        <span><i style="background:var(--ink);border-color:var(--ink)"></i>Benar</span>
+        <span><i style="background:var(--red);border-color:var(--red)"></i>Salah</span>
+      </div>
+      <div class="lx-toggles">
+        <button type="button" class="lx-tg" id="lx-furi" aria-pressed="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M12 9v7M8 16h8"/></svg>Furigana</button>
+        <button type="button" class="lx-tg" id="lx-trbtn" aria-pressed="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h9M8.5 4v2M6 6c.5 3 2.5 5.5 5.5 7M12 6c-.5 3-3 6-7 8"/><path d="M13 20l4-9 4 9M14.5 17h5"/></svg>Terjemahan</button>
+      </div>
+    </aside>
+
+    <section id="lx-stage">
+      <article class="qcard lx-card" id="lx-card" aria-live="polite"></article>
+      <div class="lx-actions">
+        <button type="button" class="qbtn" id="lx-prev">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Sebelumnya</button>
+        <button type="button" class="qbtn primary" id="lx-check">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Periksa jawaban</button>
+        <span style="flex:1"></span>
+        <button type="button" class="qbtn" id="lx-next">Berikutnya
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <button type="button" class="qbtn" id="lx-finish">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4M6 5h11l-2 4 2 4H6"/></svg>Selesai</button>
+      </div>
+    </section>
+
+    <section id="lx-result" hidden></section>
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+(function(){
+  var root = document.documentElement;
+
+  /* ---------- tema ---------- */
+  var saved = null;
+  try { saved = localStorage.getItem('kisi-theme'); } catch(e){}
+  if (saved === 'dark' || saved === 'light') root.setAttribute('data-theme', saved);
+  function isDark(){
+    var t = root.getAttribute('data-theme');
+    if (t) return t === 'dark';
+    try { return matchMedia('(prefers-color-scheme: dark)').matches; } catch(e){ return false; }
+  }
+  var tb = document.getElementById('theme-btn'), tba = document.getElementById('theme-btn-app'), tbl = document.getElementById('theme-btn-lx'), tbh = document.getElementById('theme-btn-hub');
+  function paintTheme(){
+    var d = isDark();
+    document.getElementById('ic-moon').hidden = d;
+    document.getElementById('ic-sun').hidden = !d;
+    [tba, tbl, tbh].forEach(function(b){
+      b.querySelector('.ic-moon').hidden = d;
+      b.querySelector('.ic-sun').hidden = !d;
+    });
+    document.getElementById('theme-text').textContent = d ? 'Mode terang' : 'Mode gelap';
+    var lbl = d ? 'Ganti ke mode terang' : 'Ganti ke mode gelap';
+    [tb, tba, tbl, tbh].forEach(function(b){
+      b.setAttribute('aria-label', lbl); b.title = lbl;
+      b.setAttribute('aria-pressed', d ? 'true' : 'false');
+    });
+  }
+  function toggleTheme(){
+    var nd = isDark() ? 'light' : 'dark';
+    root.setAttribute('data-theme', nd);
+    try { localStorage.setItem('kisi-theme', nd); } catch(e){}
+    paintTheme();
+  }
+  tb.addEventListener('click', toggleTheme);
+  tba.addEventListener('click', toggleTheme);
+  tbl.addEventListener('click', toggleTheme);
+  tbh.addEventListener('click', toggleTheme);
+
+  /* ---------- halaman: landing, beranda, latihan ---------- */
+  var landing = document.getElementById('landing'), beranda = document.getElementById('beranda'),
+      hub = document.getElementById('latihan'), latihan = document.getElementById('latihan-jft');
+  var curView = null;
+  function route(){
+    var h = location.hash;
+    var view = h === '#beranda' ? 'beranda' : h === '#latihan' ? 'hub' : h === '#latihan-jft' ? 'latihan' : 'landing';
+    if (view === curView) return;
+    var from = curView; curView = view;
+    landing.hidden = view !== 'landing'; beranda.hidden = view !== 'beranda';
+    hub.hidden = view !== 'hub'; latihan.hidden = view !== 'latihan';
+    document.body.classList.toggle('app', view === 'beranda' || view === 'hub');
+    if (view === 'hub') window.scrollTo(0, 0);
+    if (view === 'beranda'){
+      var hr = new Date().getHours();
+      document.getElementById('greet-jp').textContent = hr < 11 ? 'おはよう' : (hr < 18 ? 'こんにちは' : 'こんばんは');
+      document.getElementById('greet-id').textContent = hr < 11 ? 'Selamat pagi' : (hr < 18 ? 'Selamat siang' : 'Selamat malam');
+      window.scrollTo(0, 0);
+    } else if (view === 'latihan'){
+      lxEnter(); window.scrollTo(0, 0);
+    } else if (from && from !== 'landing'){
+      if (h === '#top' || !h) window.scrollTo(0, 0);
+      else { var t = document.querySelector(h); if (t) t.scrollIntoView(); }
+    }
+  }
+  window.addEventListener('hashchange', route);
+  document.addEventListener('click', function(e){
+    var g = e.target.closest('[data-go]'); if (g) location.hash = g.getAttribute('data-go');
+  });
+
+  /* ---------- beranda: grup WA + tombol yang belum aktif ---------- */
+  var waBtn = document.getElementById('wa-toggle'), waList = document.getElementById('wa-list');
+  waBtn.addEventListener('click', function(){
+    var open = waList.hidden;
+    waList.hidden = !open;
+    waBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.getElementById('wa-state').textContent = open ? 'Tutup ▲' : 'Buka ▼';
+  });
+  var toast = document.getElementById('toast'), toastT;
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-soon]'); if (!b) return;
+    toast.textContent = b.getAttribute('data-soon') + ': segera hadir';
+    toast.hidden = false;
+    clearTimeout(toastT); toastT = setTimeout(function(){ toast.hidden = true; }, 2200);
+  });
+  try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', paintTheme); } catch(e){}
+  new MutationObserver(paintTheme).observe(root, {attributes:true, attributeFilter:['data-theme']});
+  paintTheme();
+
+  /* ---------- menu mobile ---------- */
+  var nav = document.getElementById('menu-utama'), mb = document.getElementById('menu-btn');
+  function setMenu(open){
+    nav.classList.toggle('open', open);
+    mb.setAttribute('aria-expanded', open ? 'true' : 'false');
+    mb.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+    document.getElementById('ic-open').hidden = open;
+    document.getElementById('ic-close').hidden = !open;
+  }
+  mb.addEventListener('click', function(){ setMenu(!nav.classList.contains('open')); });
+  nav.addEventListener('click', function(e){ if (e.target.closest('a')) setMenu(false); });
+
+  /* ---------- kartu contoh soal ---------- */
+  var CATS = { kanji:'Kanji dan kosakata', kaiwa:'Percakapan dan ungkapan', dokkai:'Membaca' };
+  var ICONS = {
+    kanji:'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M12 9v7M8 16h8"/>',
+    kaiwa:'<path d="M5 5h14v10H10l-4 4v-4H5z"/>',
+    dokkai:'<path d="M6 3h9l3 3v15H6z"/><path d="M9 11h6M9 15h6"/>'
+  };
+  var CHECK = '<path d="M5 12.5l4.5 4.5L19 7.5"/>', CROSS = '<path d="M6 6l12 12M18 6L6 18"/>';
+  function ic(p, extra){ return '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"'+(extra||'')+'>'+p+'</svg>'; }
+
+  var BANK = [{"c":"kanji","stem":[{"t":"駅","r":"えき","u":false},{"t":"で","r":"","u":false},{"t":"友達","r":"ともだち","u":false},{"t":"に","r":"","u":false},{"t":"会","r":"あ","u":true},{"t":"います","r":"","u":true}],"ask":"Cara baca bagian bergaris bawah?","o":["あいます","かいます","まいます"],"a":0,"tr":"Saya bertemu teman di stasiun.","ex":"会う dibaca あう. Bentuk sopan: あいます."},{"c":"kanji","stem":[{"t":"来週","r":"らいしゅう","u":false},{"t":"の","r":"","u":false},{"t":"月曜日","r":"げつようび","u":false},{"t":"は","r":"","u":false},{"t":"休","r":"やす","u":true},{"t":"み","r":"","u":true},{"t":"です。","r":"","u":false}],"ask":"Cara baca bagian bergaris bawah?","o":["やすみ","ひるみ","あそみ"],"a":0,"tr":"Hari Senin minggu depan libur.","ex":"休み dibaca やすみ (libur/istirahat)."},{"c":"kanji","stem":[{"t":"やま","r":"","u":true},{"t":"に のぼります。","r":"","u":false}],"ask":"Pilih kanji yang tepat untuk bagian bergaris bawah.","o":["山","川","田"],"a":0,"tr":"Saya mendaki gunung.","ex":"山 = やま (gunung). 川 = かわ (sungai), 田 = た (sawah)."},{"c":"kanji","stem":[{"t":"ぎんこうは ","r":"","u":false},{"t":"みぎ","r":"","u":true},{"t":"に あります。","r":"","u":false}],"ask":"Pilih kanji yang tepat untuk bagian bergaris bawah.","o":["左","右","石"],"a":1,"tr":"Banknya ada di sebelah kanan.","ex":"右 = みぎ (kanan). 左 = ひだり (kiri), 石 = いし (batu)."},{"c":"kanji","stem":[{"t":"のどが かわきました。（　　）を のみたいです。","r":"","u":false}],"ask":"Pilih kata yang paling cocok untuk kurung.","o":["みず","くつ","かさ"],"a":0,"tr":"Tenggorokan saya kering. Saya ingin minum air.","ex":"のみたい (ingin minum) cocok dengan みず (air). くつ = sepatu, かさ = payung."},{"c":"kanji","stem":[{"t":"この","r":"","u":false},{"t":"部屋","r":"へや","u":false},{"t":"は くらいです。でんきを（　　）ください。","r":"","u":false}],"ask":"Pilih kata yang paling cocok untuk kurung.","o":["つけて","けして","しめて"],"a":0,"tr":"Ruangan ini gelap. Tolong nyalakan lampunya.","ex":"でんきをつける = menyalakan lampu. けす = mematikan, しめる = menutup."},{"c":"kaiwa","dlg":[["A","いっしょに ひるごはんを たべませんか。"],["B","（　　）"]],"ask":"Pilih jawaban yang paling cocok untuk B.","o":["いいですね。たべましょう。","どういたしまして。","いってきます。"],"a":0,"tr":"A: Mau makan siang bersama? B: Boleh. Ayo makan.","ex":"Ajakan ～ませんか dijawab dengan persetujuan seperti いいですね. どういたしまして = sama-sama, いってきます = saya berangkat."},{"c":"kaiwa","dlg":[["A","これを ください。"],["B","（　　）"]],"ask":"Pilih jawaban yang paling cocok untuk B (penjual).","o":["いってらっしゃい。","はい、300円です。","おやすみなさい。"],"a":1,"tr":"A: Saya minta yang ini. B: Baik, 300 yen.","ex":"Penjual menyebut harga. いってらっしゃい = hati-hati di jalan, おやすみなさい = selamat tidur."},{"c":"dokkai","notice":[{"t":"ごみは ","r":"","u":false},{"t":"月曜日","r":"げつようび","u":false},{"t":"と ","r":"","u":false},{"t":"木曜日","r":"もくようび","u":false},{"t":"の ","r":"","u":false},{"t":"朝","r":"あさ","u":false},{"t":" 8時までに ","r":"","u":false},{"t":"出","r":"だ","u":false},{"t":"して ください。","r":"","u":false}],"ask":"ごみを だすのは いつですか。","o":["月曜日と木曜日の朝","火曜日と金曜日の朝","月曜日と木曜日の夜"],"a":0,"tr":"Tolong keluarkan sampah paling lambat pukul 8 pagi pada hari Senin dan Kamis.","ex":"Teks menyebut 月曜日 dan 木曜日, pagi, sampai pukul 8."},{"c":"dokkai","passage":[{"t":"田中","r":"たなか","u":false},{"t":"さんは ","r":"","u":false},{"t":"毎朝","r":"まいあさ","u":false},{"t":" 6時に おきます。それから 30分 はしります。","r":"","u":false},{"t":"会社","r":"かいしゃ","u":false},{"t":"には ","r":"","u":false},{"t":"電車","r":"でんしゃ","u":false},{"t":"で ","r":"","u":false},{"t":"行","r":"い","u":false},{"t":"きます。","r":"","u":false}],"ask":"田中さんは かいしゃへ どうやって いきますか。","o":["でんしゃ","じてんしゃ","バス"],"a":0,"tr":"Tanaka bangun pukul 6 setiap pagi, lalu berlari 30 menit. Ia pergi ke kantor naik kereta.","ex":"Kalimat terakhir: 電車で行きます (pergi naik kereta)."}];
+
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function parts(ps){
+    return ps.map(function(p){
+      var cls = p.u ? ' class="u"' : '';
+      return p.r ? '<ruby'+cls+'>'+esc(p.t)+'<rt>'+esc(p.r)+'</rt></ruby>' : '<span'+cls+'>'+esc(p.t)+'</span>';
+    }).join('');
+  }
+
+  var st = { idx: Math.floor(Math.random()*BANK.length), sel: null, checked: false };
+  var elCat = document.getElementById('q-cat'), elNo = document.getElementById('q-no'),
+      elBody = document.getElementById('q-body'), elOpts = document.getElementById('q-opts'),
+      elFb = document.getElementById('q-fb'), elCheck = document.getElementById('q-check');
+
+  function renderQuestion(){
+    var q = BANK[st.idx];
+    elCat.innerHTML = ic(ICONS[q.c]) + esc(CATS[q.c]);
+    elNo.textContent = 'Soal ' + (st.idx+1) + ' dari ' + BANK.length;
+    var h = '';
+    if (q.dlg) h += '<div class="dlg">' + q.dlg.map(function(d){ return '<p lang="ja"><b>'+esc(d[0])+'</b>'+esc(d[1])+'</p>'; }).join('') + '</div>';
+    if (q.stem) h += '<p class="jp-stem" lang="ja">' + parts(q.stem) + '</p>';
+    var pas = q.notice || q.passage;
+    if (pas) h += '<div class="'+(q.notice?'notice':'passage')+'"><p class="jp-pass" lang="ja">' + parts(pas) + '</p></div>';
+    var askJp = !q.stem && !q.dlg && /[ぁ-んァ-ン一-龯]/.test(q.ask);
+    h += '<p class="ask'+(askJp?' jp':'')+'"'+(askJp?' lang="ja"':'')+'>' + esc(q.ask) + '</p>';
+    elBody.innerHTML = h;
+    renderState();
+  }
+
+  function renderState(){
+    var q = BANK[st.idx], L = 'ABC';
+    elOpts.innerHTML = q.o.map(function(text, k){
+      var right = st.checked && k === q.a, wrong = st.checked && k === st.sel && k !== q.a, sel = !st.checked && k === st.sel;
+      var cls = 'opt' + (right?' right':wrong?' wrong':sel?' sel':'');
+      var aria = L[k] + ', ' + text + (right ? ', jawaban benar' : wrong ? ', jawaban kamu salah' : '');
+      var mark = right ? ic(CHECK, ' class="mark"') : wrong ? ic(CROSS, ' class="mark"') : '';
+      return '<button type="button" id="opt-'+k+'" class="'+cls+'" data-k="'+k+'" aria-pressed="'+(sel?'true':'false')+'" aria-label="'+esc(aria)+'"'+(st.checked?' disabled':'')+'><span class="key">'+L[k]+'</span><span class="txt" lang="ja">'+esc(text)+'</span>'+mark+'</button>';
+    }).join('');
+    elCheck.disabled = st.checked || st.sel === null;
+    if (st.checked){
+      var ok = st.sel === q.a;
+      elFb.innerHTML = '<div class="fb'+(ok?'':' bad')+'"><p class="fb-title">'+ic(ok?CHECK:CROSS)+(ok?'Benar':'Belum tepat')+'</p><p>'+esc(q.ex)+'</p></div><p class="tr">'+esc(q.tr)+'</p>';
+    } else elFb.innerHTML = '';
+  }
+
+  elOpts.addEventListener('click', function(e){
+    var b = e.target.closest('.opt'); if (!b || st.checked) return;
+    st.sel = +b.getAttribute('data-k'); renderState();
+    var f = document.getElementById('opt-'+st.sel); if (f) f.focus();
+  });
+  elCheck.addEventListener('click', function(){ if (st.sel !== null && !st.checked){ st.checked = true; renderState(); } });
+  document.getElementById('q-next').addEventListener('click', function(){
+    var n = Math.floor(Math.random()*BANK.length);
+    if (BANK.length > 1 && n === st.idx) n = (n+1) % BANK.length;
+    st = { idx:n, sel:null, checked:false }; renderQuestion();
+  });
+  renderQuestion();
+
+  /* ---------- halaman latihan ---------- */
+  var TOTAL = 60*60, lx = null;
+  var lxMain = document.getElementById('lx-main'), lxSide = document.getElementById('lx-side'),
+      lxStage = document.getElementById('lx-stage'), lxRes = document.getElementById('lx-result'),
+      lxCard = document.getElementById('lx-card'), lxNav = document.getElementById('lx-nav'),
+      lxTime = document.getElementById('lx-time'), lxTimer = document.getElementById('lx-timer');
+  function fmt(s){ return String(Math.floor(s/60)).padStart(2,'0') + ':' + String(s%60).padStart(2,'0'); }
+  function lxReset(){
+    lx = { i:0, ans:BANK.map(function(){return null;}), chk:BANK.map(function(){return false;}), left:TOTAL, done:false, tr:false };
+    lxRes.hidden = true; lxStage.hidden = false; lxSide.hidden = false; lxMain.classList.remove('done');
+    document.getElementById('lx-trbtn').setAttribute('aria-pressed','false');
+    lxTime.textContent = fmt(lx.left); lxTimer.classList.remove('low');
+    lxRender();
+  }
+  function lxEnter(){ if (!lx) lxReset(); }
+  setInterval(function(){
+    if (!lx || lx.done || latihan.hidden) return;
+    lx.left--; lxTime.textContent = fmt(lx.left);
+    lxTimer.classList.toggle('low', lx.left <= 300);
+    if (lx.left <= 0) lxFinish();
+  }, 1000);
+
+  function lxRender(){
+    var q = BANK[lx.i], n = lx.i, done = lx.chk[n], L = 'ABC';
+    var h = '<div class="qhead"><span class="qcat">'+ic(ICONS[q.c])+esc(CATS[q.c])+'</span><span class="qno">Soal '+(n+1)+' dari '+BANK.length+'</span></div>';
+    if (q.dlg) h += '<div class="dlg">' + q.dlg.map(function(d){ return '<p lang="ja"><b>'+esc(d[0])+'</b>'+esc(d[1])+'</p>'; }).join('') + '</div>';
+    if (q.stem) h += '<p class="jp-stem" lang="ja">' + parts(q.stem) + '</p>';
+    var pas = q.notice || q.passage;
+    if (pas) h += '<div class="'+(q.notice?'notice':'passage')+'"><p class="jp-pass" lang="ja">' + parts(pas) + '</p></div>';
+    var askJp = !q.stem && !q.dlg && /[ぁ-んァ-ン一-龯]/.test(q.ask);
+    h += '<p class="ask'+(askJp?' jp':'')+'"'+(askJp?' lang="ja"':'')+'>' + esc(q.ask) + '</p>';
+    h += '<div class="opts" role="group" aria-label="Pilihan jawaban">' + q.o.map(function(text, k){
+      var right = done && k === q.a, wrong = done && k === lx.ans[n] && k !== q.a, sel = !done && k === lx.ans[n];
+      var cls = 'opt' + (right?' right':wrong?' wrong':sel?' sel':'');
+      var aria = L[k] + ', ' + text + (right ? ', jawaban benar' : wrong ? ', jawaban kamu salah' : '');
+      var mark = right ? ic(CHECK, ' class="mark"') : wrong ? ic(CROSS, ' class="mark"') : '';
+      return '<button type="button" id="lx-opt-'+k+'" class="'+cls+'" data-k="'+k+'" aria-pressed="'+(sel?'true':'false')+'" aria-label="'+esc(aria)+'"'+(done?' disabled':'')+'><span class="key">'+L[k]+'</span><span class="txt" lang="ja">'+esc(text)+'</span>'+mark+'</button>';
+    }).join('') + '</div>';
+    if (done){
+      var ok = lx.ans[n] === q.a;
+      h += '<div class="fb'+(ok?'':' bad')+'"><p class="fb-title">'+ic(ok?CHECK:CROSS)+(ok?'Benar':'Belum tepat')+'</p><p>'+esc(q.ex)+'</p></div>';
+    }
+    if (done || lx.tr) h += '<p class="tr">'+esc(q.tr)+'</p>';
+    h += '<p class="qfoot">© KISI NIHON</p>';
+    lxCard.innerHTML = h;
+    document.getElementById('lx-prev').disabled = n === 0;
+    document.getElementById('lx-next').disabled = n === BANK.length - 1;
+    document.getElementById('lx-check').disabled = done || lx.ans[n] === null;
+    lxNav.innerHTML = BANK.map(function(qq, m){
+      var c = [];
+      if (m === lx.i) c.push('cur');
+      if (lx.chk[m]) c.push(lx.ans[m] === qq.a ? 'ok' : 'ng'); else if (lx.ans[m] !== null) c.push('ans');
+      var s = lx.chk[m] ? (lx.ans[m] === qq.a ? ', benar' : ', salah') : (lx.ans[m] !== null ? ', sudah dijawab' : '');
+      return '<button type="button" class="'+c.join(' ')+'" data-n="'+m+'" aria-label="Soal '+(m+1)+s+'"'+(m===lx.i?' aria-current="step"':'')+'>'+(m+1)+'</button>';
+    }).join('');
+  }
+
+  lxCard.addEventListener('click', function(e){
+    var b = e.target.closest('.opt'); if (!b || lx.chk[lx.i]) return;
+    lx.ans[lx.i] = +b.getAttribute('data-k'); lxRender();
+    var f = document.getElementById('lx-opt-'+lx.ans[lx.i]); if (f) f.focus();
+  });
+  lxNav.addEventListener('click', function(e){ var b = e.target.closest('button'); if (b){ lx.i = +b.getAttribute('data-n'); lxRender(); } });
+  document.getElementById('lx-check').addEventListener('click', function(){ if (lx.ans[lx.i] !== null){ lx.chk[lx.i] = true; lxRender(); } });
+  document.getElementById('lx-prev').addEventListener('click', function(){ if (lx.i > 0){ lx.i--; lxRender(); } });
+  document.getElementById('lx-next').addEventListener('click', function(){ if (lx.i < BANK.length-1){ lx.i++; lxRender(); } });
+  document.getElementById('lx-finish').addEventListener('click', lxFinish);
+  document.getElementById('lx-furi').addEventListener('click', function(){
+    var on = this.getAttribute('aria-pressed') === 'true';
+    this.setAttribute('aria-pressed', on ? 'false' : 'true');
+    latihan.classList.toggle('nofuri', on);
+  });
+  document.getElementById('lx-trbtn').addEventListener('click', function(){
+    lx.tr = !lx.tr; this.setAttribute('aria-pressed', lx.tr ? 'true' : 'false'); lxRender();
+  });
+
+  function lxFinish(){
+    lx.done = true;
+    var correct = BANK.filter(function(q, n){ return lx.ans[n] === q.a; }).length;
+    var unans = lx.ans.filter(function(a){ return a === null; }).length;
+    var rows = Object.keys(CATS).map(function(k){
+      var idx = []; BANK.forEach(function(q, n){ if (q.c === k) idx.push(n); });
+      var ok = idx.filter(function(n){ return lx.ans[n] === BANK[n].a; }).length;
+      return '<div class="lx-cat"><div class="row"><span>'+ic(ICONS[k])+esc(CATS[k])+'</span><span style="font-variant-numeric:tabular-nums">'+ok+' / '+idx.length+'</span></div><div class="lx-meter"><i style="width:'+(idx.length ? ok/idx.length*100 : 0)+'%"></i></div></div>';
+    }).join('');
+    lxSide.hidden = true; lxStage.hidden = true; lxMain.classList.add('done');
+    lxRes.innerHTML = '<article class="qcard lx-card lx-res">'
+      + '<div class="qhead"><span class="qcat">'+ic('<path d="M6 21V4M6 5h11l-2 4 2 4H6"/>')+'Hasil latihan</span></div>'
+      + '<h2>Latihan selesai</h2>'
+      + '<div class="lx-score"><b>'+correct+'</b><span>benar dari '+BANK.length+' soal</span></div>'
+      + '<dl class="lx-who"><dt>Peserta</dt><dd>[Nama]</dd><dt>Ujian</dt><dd>JFT-Basic A2, latihan</dd>'
+      + '<dt>Waktu terpakai</dt><dd style="font-variant-numeric:tabular-nums">'+fmt(TOTAL - lx.left)+' dari 60:00</dd>'
+      + '<dt>Belum dijawab</dt><dd>'+unans+' soal</dd></dl>'
+      + rows
+      + '<div class="lx-actions"><button type="button" class="qbtn primary" id="lx-redo">'+ic('<path d="M4 12a8 8 0 1114 5.3M4 5v7h7"/>')+'Ulangi latihan</button>'
+      + '<a href="#latihan" class="qbtn" style="text-decoration:none">Kembali ke menu latihan</a></div>'
+      + '<p class="qfoot">© KISI NIHON</p></article>';
+    lxRes.hidden = false;
+    document.getElementById('lx-redo').addEventListener('click', function(){ lxReset(); window.scrollTo(0,0); });
+    window.scrollTo(0, 0);
+  }
+
+  var VK_DATA = [[5,"会う","あう","bertemu"],[5,"青","あお","biru"],[5,"青い","あおい","(yang) biru"],[5,"赤","あか","merah"],[5,"赤い","あかい","(yang) merah"],[5,"明るい","あかるい","terang; ceria"],[5,"秋","あき","musim gugur"],[5,"開く","あく","terbuka"],[5,"開ける","あける","membuka"],[5,"上げる","あげる","memberi; mengangkat"],[5,"朝","あさ","pagi"],[5,"朝御飯","あさごはん","sarapan"],[5,"","あさって","lusa"],[5,"足","あし","kaki"],[5,"明日","あした","besok"],[5,"","あそこ","di sana (jauh)"],[5,"遊ぶ","あそぶ","bermain"],[5,"暖かい","あたたかい","hangat"],[5,"頭","あたま","kepala"],[5,"新しい","あたらしい","baru"],[5,"","あちら","sebelah sana (sopan)"],[5,"暑い","あつい","panas (cuaca)"],[5,"熱い","あつい","panas (benda)"],[5,"厚い","あつい","tebal"],[5,"","あっち","sebelah sana"],[5,"後","あと","setelah; belakang"],[5,"","あなた","Anda; kamu"],[5,"兄","あに","kakak laki-laki (saya)"],[5,"姉","あね","kakak perempuan (saya)"],[5,"","あの","itu (jauh)"],[5,"","アパート","apartemen"],[5,"","あびる","mandi guyur; menyiram diri"],[5,"危ない","あぶない","berbahaya"],[5,"甘い","あまい","manis"],[5,"","あまり","tidak begitu (dengan bentuk negatif)"],[5,"雨","あめ","hujan"],[5,"飴","あめ","permen"],[5,"洗う","あらう","mencuci"],[5,"","ある","ada (benda)"],[5,"歩く","あるく","berjalan kaki"],[5,"","あれ","itu (jauh)"],[5,"良い","いい・よい","bagus; baik"],[5,"","いいえ","tidak"],[5,"言う","いう","berkata"],[5,"家","いえ","rumah"],[5,"","いかが","bagaimana (sopan)"],[5,"行く","いく・ゆく","pergi"],[5,"","いくつ","berapa (jumlah/umur)"],[5,"","いくら","berapa (harga)"],[5,"池","いけ","kolam"],[5,"医者","いしゃ","dokter"],[5,"","いす","kursi"],[5,"忙しい","いそがしい","sibuk"],[5,"痛い","いたい","sakit"],[5,"一","いち","satu"],[5,"一日","いちにち","sehari penuh"],[5,"","いちばん","paling"],[5,"","いつ","kapan"],[5,"五日","いつか","tanggal 5; lima hari"],[5,"一緒","いっしょ","bersama"],[5,"五つ","いつつ","lima (buah)"],[5,"","いつも","selalu"],[5,"犬","いぬ","anjing"],[5,"今","いま","sekarang"],[5,"意味","いみ","arti"],[5,"妹","いもうと","adik perempuan"],[5,"嫌","いや","tidak suka; enggan"],[5,"入口","いりぐち","pintu masuk"],[5,"居る","いる","ada (makhluk hidup)"],[5,"要る","いる","perlu"],[5,"入れる","いれる","memasukkan"],[5,"色","いろ","warna"],[5,"","いろいろ","bermacam-macam"],[5,"上","うえ","atas"],[5,"後ろ","うしろ","belakang"],[5,"薄い","うすい","tipis; encer"],[5,"歌","うた","lagu"],[5,"歌う","うたう","menyanyi"],[5,"生まれる","うまれる","lahir"],[5,"海","うみ","laut"],[5,"売る","うる","menjual"],[5,"","うるさい","berisik"],[5,"上着","うわぎ","jaket; baju luar"],[5,"絵","え","gambar; lukisan"],[5,"映画","えいが","film"],[5,"映画館","えいがかん","bioskop"],[5,"英語","えいご","bahasa Inggris"],[5,"","ええ","ya"],[5,"駅","えき","stasiun"],[5,"","エレベーター","lift"],[5,"鉛筆","えんぴつ","pensil"],[5,"","おいしい","enak"],[5,"多い","おおい","banyak"],[5,"大きい","おおきい","besar"],[5,"大きな","おおきな","besar"],[5,"大勢","おおぜい","banyak orang"],[5,"お母さん","おかあさん","ibu"],[5,"お菓子","おかし","kue; camilan"],[5,"お金","おかね","uang"],[5,"起きる","おきる","bangun"],[5,"置く","おく","meletakkan"],[5,"奥さん","おくさん","istri (orang lain)"],[5,"お酒","おさけ","sake; minuman keras"],[5,"お皿","おさら","piring"],[5,"お祖父さん","おじいさん","kakek"],[5,"伯父さん","おじさん","paman; bapak-bapak"],[5,"教える","おしえる","mengajar; memberi tahu"],[5,"押す","おす","mendorong; menekan"],[5,"遅い","おそい","lambat; terlambat"],[5,"お茶","おちゃ","teh"],[5,"お手洗い","おてあらい","toilet"],[5,"お父さん","おとうさん","ayah"],[5,"弟","おとうと","adik laki-laki"],[5,"男","おとこ","laki-laki"],[5,"男の子","おとこのこ","anak laki-laki"],[5,"一昨日","おととい","kemarin lusa"],[5,"一昨年","おととし","dua tahun lalu"],[5,"大人","おとな","orang dewasa"],[5,"","おなか","perut"],[5,"同じ","おなじ","sama"],[5,"お兄さん","おにいさん","kakak laki-laki"],[5,"お姉さん","おねえさん","kakak perempuan"],[5,"お祖母さん","おばあさん","nenek"],[5,"伯母さん","おばさん","bibi; ibu-ibu"],[5,"お風呂","おふろ","bak mandi; mandi air hangat"],[5,"お弁当","おべんとう","bekal makan"],[5,"覚える","おぼえる","mengingat; menghafal"],[5,"","おまわりさん","polisi"],[5,"重い","おもい","berat"],[5,"","おもしろい","menarik; lucu"],[5,"泳ぐ","およぐ","berenang"],[5,"降りる","おりる","turun (dari kendaraan)"],[5,"終わる","おわる","selesai"],[5,"音楽","おんがく","musik"],[5,"女","おんな","perempuan"],[5,"女の子","おんなのこ","anak perempuan"],[5,"外国","がいこく","luar negeri"],[5,"外国人","がいこくじん","orang asing"],[5,"会社","かいしゃ","perusahaan"],[5,"階段","かいだん","tangga"],[5,"買い物","かいもの","belanja"],[5,"買う","かう","membeli"],[5,"返す","かえす","mengembalikan"],[5,"帰る","かえる","pulang"],[5,"","かかる","memerlukan (waktu/biaya)"],[5,"","かぎ","kunci"],[5,"書く","かく","menulis"],[5,"学生","がくせい","pelajar; mahasiswa"],[5,"","かける","menggantung; memasang; menelepon"],[5,"傘","かさ","payung"],[5,"貸す","かす","meminjamkan"],[5,"風","かぜ","angin"],[5,"風邪","かぜ","masuk angin; flu"],[5,"家族","かぞく","keluarga"],[5,"方","かた","pihak; orang (sopan)"],[5,"学校","がっこう","sekolah"],[5,"","カップ","cangkir"],[5,"家庭","かてい","rumah tangga"],[5,"角","かど","sudut; tikungan"],[5,"","かばん","tas"],[5,"花瓶","かびん","vas bunga"],[5,"紙","かみ","kertas"],[5,"","カメラ","kamera"],[5,"火曜日","かようび","hari Selasa"],[5,"辛い","からい","pedas"],[5,"体","からだ","tubuh"],[5,"借りる","かりる","meminjam"],[5,"軽い","かるい","ringan"],[5,"","カレー","kari"],[5,"","カレンダー","kalender"],[5,"川","かわ","sungai"],[5,"","かわいい","lucu; imut"],[5,"漢字","かんじ","kanji"],[5,"木","き","pohon"],[5,"黄色","きいろ","kuning"],[5,"黄色い","きいろい","(yang) kuning"],[5,"消える","きえる","padam; hilang"],[5,"聞く","きく","mendengar; bertanya"],[5,"北","きた","utara"],[5,"","ギター","gitar"],[5,"汚い","きたない","kotor"],[5,"喫茶店","きっさてん","kafe"],[5,"切手","きって","perangko"],[5,"切符","きっぷ","tiket"],[5,"昨日","きのう","kemarin"],[5,"九","きゅう・く","sembilan"],[5,"牛肉","ぎゅうにく","daging sapi"],[5,"牛乳","ぎゅうにゅう","susu sapi"],[5,"今日","きょう","hari ini"],[5,"教室","きょうしつ","ruang kelas"],[5,"兄弟","きょうだい","saudara kandung"],[5,"去年","きょねん","tahun lalu"],[5,"嫌い","きらい","tidak suka; benci"],[5,"切る","きる","memotong"],[5,"着る","きる","memakai (pakaian atas)"],[5,"","きれい","cantik; bersih"],[5,"","キロ","kilo"],[5,"","キログラム","kilogram"],[5,"","キロメートル","kilometer"],[5,"銀行","ぎんこう","bank"],[5,"金曜日","きんようび","hari Jumat"],[5,"薬","くすり","obat"],[5,"","ください","tolong beri"],[5,"果物","くだもの","buah"],[5,"口","くち","mulut"],[5,"靴","くつ","sepatu"],[5,"靴下","くつした","kaus kaki"],[5,"国","くに","negara"],[5,"曇り","くもり","berawan"],[5,"曇る","くもる","menjadi berawan"],[5,"暗い","くらい","gelap"],[5,"","クラス","kelas"],[5,"","グラム","gram"],[5,"来る","くる","datang"],[5,"車","くるま","mobil"],[5,"黒","くろ","hitam"],[5,"黒い","くろい","(yang) hitam"],[5,"警官","けいかん","polisi"],[5,"今朝","けさ","pagi ini"],[5,"消す","けす","mematikan; menghapus"],[5,"結構","けっこう","cukup; bagus"],[5,"結婚","けっこん","pernikahan"],[5,"月曜日","げつようび","hari Senin"],[5,"玄関","げんかん","pintu masuk rumah"],[5,"元気","げんき","sehat; bersemangat"],[5,"五","ご","lima"],[5,"公園","こうえん","taman"],[5,"交差点","こうさてん","persimpangan"],[5,"紅茶","こうちゃ","teh hitam"],[5,"交番","こうばん","pos polisi"],[5,"声","こえ","suara"],[5,"","コート","mantel"],[5,"","コーヒー","kopi"],[5,"","ここ","di sini"],[5,"午後","ごご","siang/sore (PM)"],[5,"九日","ここのか","tanggal 9"],[5,"九つ","ここのつ","sembilan (buah)"],[5,"午前","ごぜん","pagi (AM)"],[5,"答える","こたえる","menjawab"],[5,"","こちら","sebelah sini"],[5,"","こっち","sebelah sini"],[5,"","コップ","gelas"],[5,"今年","ことし","tahun ini"],[5,"言葉","ことば","kata; bahasa"],[5,"子供","こども","anak"],[5,"","この","ini"],[5,"御飯","ごはん","nasi; makan"],[5,"","コピーする","memfotokopi"],[5,"困る","こまる","kesulitan"],[5,"","これ","ini"],[5,"今月","こんげつ","bulan ini"],[5,"今週","こんしゅう","minggu ini"],[5,"","こんな","seperti ini"],[5,"今晩","こんばん","malam ini"],[5,"","さあ","nah; entahlah"],[5,"財布","さいふ","dompet"],[5,"魚","さかな","ikan"],[5,"先","さき","duluan; ujung"],[5,"咲く","さく","mekar"],[5,"作文","さくぶん","karangan"],[5,"差す","さす","membuka (payung)"],[5,"雑誌","ざっし","majalah"],[5,"砂糖","さとう","gula"],[5,"寒い","さむい","dingin (cuaca)"],[5,"さ来年","さらいねん","tahun setelah tahun depan"],[5,"三","さん","tiga"],[5,"散歩","さんぽ","jalan-jalan santai"],[5,"四","し・よん","empat"],[5,"塩","しお","garam"],[5,"","しかし","tetapi"],[5,"時間","じかん","waktu; jam"],[5,"仕事","しごと","pekerjaan"],[5,"辞書","じしょ","kamus"],[5,"静か","しずか","tenang"],[5,"下","した","bawah"],[5,"七","しち・なな","tujuh"],[5,"質問","しつもん","pertanyaan"],[5,"自転車","じてんしゃ","sepeda"],[5,"自動車","じどうしゃ","mobil"],[5,"死ぬ","しぬ","mati"],[5,"自分","じぶん","diri sendiri"],[5,"閉まる","しまる","tertutup"],[5,"閉める","しめる","menutup"],[5,"締める","しめる","mengikat; mengencangkan"],[5,"","じゃ・じゃあ","kalau begitu"],[5,"写真","しゃしん","foto"],[5,"","シャツ","kemeja; kaus"],[5,"","シャワー","pancuran; mandi shower"],[5,"十","じゅう・とお","sepuluh"],[5,"授業","じゅぎょう","pelajaran"],[5,"宿題","しゅくだい","PR"],[5,"上手","じょうず","pandai"],[5,"丈夫","じょうぶ","kuat; awet"],[5,"","しょうゆ","kecap asin"],[5,"食堂","しょくどう","kantin; ruang makan"],[5,"知る","しる","tahu"],[5,"白","しろ","putih"],[5,"白い","しろい","(yang) putih"],[5,"新聞","しんぶん","koran"],[5,"水曜日","すいようび","hari Rabu"],[5,"吸う","すう","menghisap; merokok"],[5,"","スカート","rok"],[5,"好き","すき","suka"],[5,"少ない","すくない","sedikit"],[5,"","すぐに","segera"],[5,"少し","すこし","sedikit"],[5,"涼しい","すずしい","sejuk"],[5,"","ストーブ","pemanas"],[5,"","スプーン","sendok"],[5,"","スポーツ","olahraga"],[5,"","ズボン","celana panjang"],[5,"住む","すむ","tinggal"],[5,"","スリッパ","sandal rumah"],[5,"","する","melakukan"],[5,"座る","すわる","duduk"],[5,"背","せ","tinggi badan; punggung"],[5,"生徒","せいと","murid"],[5,"","セーター","sweter"],[5,"","せっけん","sabun"],[5,"背広","せびろ","jas"],[5,"狭い","せまい","sempit"],[5,"","ゼロ","nol"],[5,"千","せん","seribu"],[5,"先月","せんげつ","bulan lalu"],[5,"先週","せんしゅう","minggu lalu"],[5,"先生","せんせい","guru"],[5,"洗濯","せんたく","mencuci pakaian"],[5,"全部","ぜんぶ","semua"],[5,"掃除","そうじ","membersihkan"],[5,"","そして・そうして","lalu; dan"],[5,"","そこ","di situ"],[5,"","そちら","sebelah situ"],[5,"","そっち","sebelah situ"],[5,"外","そと","luar"],[5,"","その","itu"],[5,"","そば","dekat; samping"],[5,"空","そら","langit"],[5,"","それ","itu"],[5,"","それから","setelah itu"],[5,"","それでは","kalau begitu"],[5,"大学","だいがく","universitas"],[5,"大使館","たいしかん","kedutaan besar"],[5,"大丈夫","だいじょうぶ","tidak apa-apa"],[5,"大好き","だいすき","sangat suka"],[5,"大切","たいせつ","penting; berharga"],[5,"台所","だいどころ","dapur"],[5,"","たいへん","gawat; sangat"],[5,"高い","たかい","tinggi; mahal"],[5,"","たくさん","banyak"],[5,"","タクシー","taksi"],[5,"出す","だす","mengeluarkan; mengirim"],[5,"立つ","たつ","berdiri"],[5,"建物","たてもの","gedung"],[5,"楽しい","たのしい","menyenangkan"],[5,"頼む","たのむ","meminta; memesan"],[5,"","たばこ","rokok"],[5,"","たぶん","mungkin"],[5,"食べ物","たべもの","makanan"],[5,"食べる","たべる","makan"],[5,"卵","たまご","telur"],[5,"誰","だれ","siapa"],[5,"誕生日","たんじょうび","hari ulang tahun"],[5,"","だんだん","lama-lama; sedikit demi sedikit"],[5,"小さい","ちいさい","kecil"],[5,"小さな","ちいさな","kecil"],[5,"近い","ちかい","dekat"],[5,"違う","ちがう","berbeda; salah"],[5,"近く","ちかく","dekat (tempat)"],[5,"地下鉄","ちかてつ","kereta bawah tanah"],[5,"地図","ちず","peta"],[5,"茶色","ちゃいろ","cokelat"],[5,"","ちゃわん","mangkuk nasi"],[5,"","ちょうど","tepat"],[5,"","ちょっと","sebentar; sedikit"],[5,"一日","ついたち","tanggal 1"],[5,"使う","つかう","menggunakan"],[5,"疲れる","つかれる","lelah"],[5,"次","つぎ","berikutnya"],[5,"着く","つく","tiba"],[5,"机","つくえ","meja"],[5,"作る","つくる","membuat"],[5,"","つける","menyalakan; memasang"],[5,"勤める","つとめる","bekerja (di perusahaan)"],[5,"","つまらない","membosankan"],[5,"冷たい","つめたい","dingin (benda)"],[5,"強い","つよい","kuat"],[5,"手","て","tangan"],[5,"","テープ","pita; kaset"],[5,"","テーブル","meja"],[5,"","テープレコーダー","perekam kaset"],[5,"出かける","でかける","pergi keluar"],[5,"手紙","てがみ","surat"],[5,"","できる","bisa; selesai"],[5,"出口","でぐち","pintu keluar"],[5,"","テスト","ujian"],[5,"","では","kalau begitu"],[5,"","デパート","pusat perbelanjaan"],[5,"","でも","tetapi; tapi"],[5,"出る","でる","keluar"],[5,"","テレビ","televisi"],[5,"天気","てんき","cuaca"],[5,"電気","でんき","listrik; lampu"],[5,"電車","でんしゃ","kereta listrik"],[5,"電話","でんわ","telepon"],[5,"戸","と","pintu (geser)"],[5,"","ドア","pintu"],[5,"","トイレ","toilet"],[5,"","どう","bagaimana"],[5,"","どうして","mengapa"],[5,"","どうぞ","silakan"],[5,"動物","どうぶつ","hewan"],[5,"","どうも","terima kasih; entah mengapa"],[5,"遠い","とおい","jauh"],[5,"十日","とおか","tanggal 10"],[5,"時々","ときどき","kadang-kadang"],[5,"時計","とけい","jam"],[5,"","どこ","di mana"],[5,"所","ところ","tempat"],[5,"年","とし","tahun; usia"],[5,"図書館","としょかん","perpustakaan"],[5,"","どちら","yang mana; sebelah mana"],[5,"","どっち","yang mana"],[5,"","とても","sangat"],[5,"","どなた","siapa (sopan)"],[5,"隣","となり","sebelah"],[5,"","どの","yang mana"],[5,"飛ぶ","とぶ","terbang"],[5,"止まる","とまる","berhenti"],[5,"友達","ともだち","teman"],[5,"土曜日","どようび","hari Sabtu"],[5,"鳥","とり","burung"],[5,"とり肉","とりにく","daging ayam"],[5,"取る","とる","mengambil"],[5,"撮る","とる","memotret"],[5,"","どれ","yang mana"],[5,"","ナイフ","pisau"],[5,"中","なか","dalam"],[5,"長い","ながい","panjang"],[5,"鳴く","なく","berbunyi (hewan)"],[5,"無くす","なくす","menghilangkan"],[5,"","なぜ","mengapa"],[5,"夏","なつ","musim panas"],[5,"夏休み","なつやすみ","liburan musim panas"],[5,"","など","dan lain-lain"],[5,"七つ","ななつ","tujuh (buah)"],[5,"七日","なのか","tanggal 7"],[5,"名前","なまえ","nama"],[5,"習う","ならう","belajar"],[5,"並ぶ","ならぶ","berbaris"],[5,"並べる","ならべる","menyusun"],[5,"","なる","menjadi"],[5,"何","なん・なに","apa"],[5,"二","に","dua"],[5,"賑やか","にぎやか","ramai"],[5,"肉","にく","daging"],[5,"西","にし","barat"],[5,"日曜日","にちようび","hari Minggu"],[5,"荷物","にもつ","barang bawaan"],[5,"","ニュース","berita"],[5,"庭","にわ","halaman"],[5,"脱ぐ","ぬぐ","melepas (pakaian)"],[5,"温い","ぬるい","suam-suam kuku"],[5,"","ネクタイ","dasi"],[5,"猫","ねこ","kucing"],[5,"寝る","ねる","tidur"],[5,"","ノート","buku catatan"],[5,"登る","のぼる","mendaki"],[5,"飲み物","のみもの","minuman"],[5,"飲む","のむ","minum"],[5,"乗る","のる","naik (kendaraan)"],[5,"歯","は","gigi"],[5,"","パーティー","pesta"],[5,"","はい","ya"],[5,"灰皿","はいざら","asbak"],[5,"入る","はいる","masuk"],[5,"葉書","はがき","kartu pos"],[5,"","はく","memakai (sepatu/celana)"],[5,"箱","はこ","kotak"],[5,"橋","はし","jembatan"],[5,"","はし","sumpit"],[5,"始まる","はじまる","dimulai"],[5,"初め・始め","はじめ","awal"],[5,"初めて","はじめて","pertama kali"],[5,"走る","はしる","berlari"],[5,"","バス","bus"],[5,"","バター","mentega"],[5,"二十歳","はたち","usia 20 tahun"],[5,"働く","はたらく","bekerja"],[5,"八","はち","delapan"],[5,"二十日","はつか","tanggal 20"],[5,"花","はな","bunga"],[5,"鼻","はな","hidung"],[5,"話","はなし","cerita; pembicaraan"],[5,"話す","はなす","berbicara"],[5,"早い","はやい","cepat (awal)"],[5,"速い","はやい","cepat (kecepatan)"],[5,"春","はる","musim semi"],[5,"貼る","はる","menempel"],[5,"晴れ","はれ","cerah"],[5,"晴れる","はれる","menjadi cerah"],[5,"半","はん","setengah"],[5,"晩","ばん","malam"],[5,"","パン","roti"],[5,"","ハンカチ","saputangan"],[5,"番号","ばんごう","nomor"],[5,"晩御飯","ばんごはん","makan malam"],[5,"半分","はんぶん","setengah"],[5,"東","ひがし","timur"],[5,"引く","ひく","menarik"],[5,"弾く","ひく","memainkan (alat musik)"],[5,"低い","ひくい","rendah"],[5,"飛行機","ひこうき","pesawat"],[5,"左","ひだり","kiri"],[5,"人","ひと","orang"],[5,"一つ","ひとつ","satu (buah)"],[5,"一月","ひとつき","satu bulan"],[5,"一人","ひとり","satu orang"],[5,"暇","ひま","waktu luang"],[5,"百","ひゃく","seratus"],[5,"病院","びょういん","rumah sakit"],[5,"病気","びょうき","sakit (penyakit)"],[5,"昼","ひる","siang"],[5,"昼御飯","ひるごはん","makan siang"],[5,"広い","ひろい","luas"],[5,"","フィルム","film (kamera)"],[5,"封筒","ふうとう","amplop"],[5,"","プール","kolam renang"],[5,"","フォーク","garpu"],[5,"吹く","ふく","bertiup"],[5,"服","ふく","pakaian"],[5,"二つ","ふたつ","dua (buah)"],[5,"豚肉","ぶたにく","daging babi"],[5,"二人","ふたり","dua orang"],[5,"二日","ふつか","tanggal 2"],[5,"太い","ふとい","tebal; besar (batang)"],[5,"冬","ふゆ","musim dingin"],[5,"降る","ふる","turun (hujan/salju)"],[5,"古い","ふるい","lama"],[5,"文章","ぶんしょう","kalimat; tulisan"],[5,"","ページ","halaman"],[5,"下手","へた","tidak pandai"],[5,"","ベッド","tempat tidur"],[5,"","ペット","hewan peliharaan"],[5,"部屋","へや","kamar"],[5,"辺","へん","sekitar"],[5,"","ペン","pena"],[5,"勉強","べんきょう","belajar"],[5,"便利","べんり","praktis"],[5,"帽子","ぼうし","topi"],[5,"","ボールペン","bolpoin"],[5,"","ほか","lain; selain"],[5,"","ポケット","saku"],[5,"欲しい","ほしい","ingin (punya)"],[5,"","ポスト","kotak pos"],[5,"細い","ほそい","kurus; ramping"],[5,"","ボタン","kancing; tombol"],[5,"","ホテル","hotel"],[5,"本","ほん","buku"],[5,"本棚","ほんだな","rak buku"],[5,"","ほんとう","benar; sungguh"],[5,"毎朝","まいあさ","setiap pagi"],[5,"毎月","まいげつ・まいつき","setiap bulan"],[5,"毎週","まいしゅう","setiap minggu"],[5,"毎日","まいにち","setiap hari"],[5,"毎年","まいねん・まいとし","setiap tahun"],[5,"毎晩","まいばん","setiap malam"],[5,"前","まえ","depan; sebelum"],[5,"曲がる","まがる","berbelok"],[5,"","まずい","tidak enak"],[5,"","また","lagi"],[5,"","まだ","masih; belum"],[5,"町","まち","kota kecil; kota"],[5,"待つ","まつ","menunggu"],[5,"","まっすぐ","lurus"],[5,"","マッチ","korek api"],[5,"窓","まど","jendela"],[5,"丸い・円い","まるい","bulat"],[5,"万","まん","sepuluh ribu"],[5,"万年筆","まんねんひつ","pulpen tinta"],[5,"磨く","みがく","menggosok; menyikat"],[5,"右","みぎ","kanan"],[5,"短い","みじかい","pendek"],[5,"水","みず","air"],[5,"店","みせ","toko"],[5,"見せる","みせる","menunjukkan"],[5,"道","みち","jalan"],[5,"三日","みっか","tanggal 3"],[5,"三つ","みっつ","tiga (buah)"],[5,"緑","みどり","hijau"],[5,"皆さん","みなさん","semuanya (sopan)"],[5,"南","みなみ","selatan"],[5,"耳","みみ","telinga"],[5,"見る","みる","melihat"],[5,"","みんな","semua orang"],[5,"六日","むいか","tanggal 6"],[5,"向こう","むこう","seberang"],[5,"難しい","むずかしい","sulit"],[5,"六つ","むっつ","enam (buah)"],[5,"村","むら","desa"],[5,"目","め","mata"],[5,"","メートル","meter"],[5,"眼鏡","めがね","kacamata"],[5,"","もう","sudah; lagi"],[5,"もう一度","もういちど","sekali lagi"],[5,"木曜日","もくようび","hari Kamis"],[5,"持つ","もつ","membawa; memegang"],[5,"","もっと","lebih"],[5,"物","もの","benda"],[5,"門","もん","gerbang"],[5,"問題","もんだい","soal; masalah"],[5,"八百屋","やおや","toko sayur"],[5,"野菜","やさい","sayuran"],[5,"易しい","やさしい","mudah"],[5,"安い","やすい","murah"],[5,"休み","やすみ","libur"],[5,"休む","やすむ","beristirahat; absen"],[5,"八つ","やっつ","delapan (buah)"],[5,"山","やま","gunung"],[5,"","やる","melakukan; memberi"],[5,"夕方","ゆうがた","sore"],[5,"夕飯","ゆうはん","makan malam"],[5,"郵便局","ゆうびんきょく","kantor pos"],[5,"昨夜","ゆうべ","tadi malam"],[5,"有名","ゆうめい","terkenal"],[5,"雪","ゆき","salju"],[5,"","ゆっくりと","pelan-pelan"],[5,"八日","ようか","tanggal 8"],[5,"洋服","ようふく","pakaian Barat"],[5,"","よく","sering; baik-baik"],[5,"横","よこ","samping; lebar"],[5,"四日","よっか","tanggal 4"],[5,"四つ","よっつ","empat (buah)"],[5,"呼ぶ","よぶ","memanggil"],[5,"読む","よむ","membaca"],[5,"夜","よる","malam"],[5,"弱い","よわい","lemah"],[5,"来月","らいげつ","bulan depan"],[5,"来週","らいしゅう","minggu depan"],[5,"来年","らいねん","tahun depan"],[5,"","ラジオ","radio"],[5,"","ラジカセ","radio kaset"],[5,"","りっぱ","hebat; megah"],[5,"留学生","りゅうがくせい","pelajar asing"],[5,"両親","りょうしん","orang tua"],[5,"料理","りょうり","masakan"],[5,"旅行","りょこう","bepergian"],[5,"零","れい","nol"],[5,"冷蔵庫","れいぞうこ","kulkas"],[5,"","レコード","piringan hitam"],[5,"","レストラン","restoran"],[5,"練習","れんしゅう","latihan"],[5,"廊下","ろうか","lorong"],[5,"六","ろく","enam"],[5,"","ワイシャツ","kemeja putih"],[5,"若い","わかい","muda"],[5,"分かる","わかる","mengerti"],[5,"忘れる","わすれる","lupa"],[5,"私","わたし・わたくし","saya"],[5,"渡す","わたす","menyerahkan"],[5,"渡る","わたる","menyeberang"],[5,"悪い","わるい","buruk"],[5,"","より","daripada"],[5,"方","ほう","pihak; sisi"],[4,"","あ","ah; eh"],[4,"","ああ","begitu (seperti itu)"],[4,"","あいさつ","salam; sapaan"],[4,"間","あいだ","antara; selama"],[4,"合う","あう","cocok; pas"],[4,"","あかちゃん","bayi"],[4,"上がる","あがる","naik; masuk (rumah)"],[4,"赤ん坊","あかんぼう","bayi"],[4,"空く","あく","kosong; lowong"],[4,"","アクセサリー","aksesori"],[4,"","あげる","memberi"],[4,"浅い","あさい","dangkal"],[4,"味","あじ","rasa"],[4,"","アジア","Asia"],[4,"明日","あす","besok"],[4,"遊び","あそび","permainan; bermain"],[4,"集まる","あつまる","berkumpul"],[4,"集める","あつめる","mengumpulkan"],[4,"","アナウンサー","penyiar"],[4,"","アフリカ","Afrika"],[4,"","アメリカ","Amerika"],[4,"謝る","あやまる","meminta maaf"],[4,"","アルコール","alkohol"],[4,"","アルバイト","kerja sambilan"],[4,"安心","あんしん","lega; tenang"],[4,"安全","あんぜん","aman"],[4,"","あんな","seperti itu (jauh)"],[4,"案内","あんない","panduan; memandu"],[4,"以下","いか","ke bawah; berikut"],[4,"以外","いがい","selain"],[4,"医学","いがく","ilmu kedokteran"],[4,"生きる","いきる","hidup"],[4,"意見","いけん","pendapat"],[4,"石","いし","batu"],[4,"","いじめる","merundung; menyakiti"],[4,"以上","いじょう","lebih dari; di atas"],[4,"急ぐ","いそぐ","bergegas"],[4,"致す","いたす","melakukan (rendah hati)"],[4,"","いただく","menerima; makan (rendah hati)"],[4,"一度","いちど","sekali"],[4,"一生懸命","いっしょうけんめい","sungguh-sungguh"],[4,"","いっぱい","penuh; banyak"],[4,"糸","いと","benang"],[4,"以内","いない","dalam batas; kurang dari"],[4,"田舎","いなか","pedesaan; kampung"],[4,"祈る","いのる","berdoa; berharap"],[4,"","いらっしゃる","ada/datang/pergi (hormat)"],[4,"植える","うえる","menanam"],[4,"","うかがう","bertanya; berkunjung (rendah hati)"],[4,"受付","うけつけ","resepsionis; penerimaan"],[4,"受ける","うける","menerima; mengikuti (ujian)"],[4,"動く","うごく","bergerak"],[4,"","うそ","bohong"],[4,"","うち","rumah; dalam"],[4,"打つ","うつ","memukul; mengetik"],[4,"美しい","うつくしい","indah"],[4,"写す","うつす","menyalin; memotret"],[4,"移る","うつる","pindah"],[4,"腕","うで","lengan"],[4,"","うまい","enak; pandai"],[4,"裏","うら","belakang; sisi balik"],[4,"売り場","うりば","tempat penjualan; konter"],[4,"","うれしい","senang"],[4,"","うん","ya (akrab)"],[4,"運転","うんてん","mengemudi"],[4,"運転手","うんてんしゅ","sopir"],[4,"運動","うんどう","olahraga; gerak"],[4,"","エスカレーター","eskalator"],[4,"枝","えだ","ranting"],[4,"選ぶ","えらぶ","memilih"],[4,"遠慮","えんりょ","sungkan; menahan diri"],[4,"","おいでになる","datang/pergi/ada (hormat)"],[4,"お祝い","おいわい","perayaan; ucapan selamat"],[4,"","オートバイ","sepeda motor"],[4,"","おかげ","berkat"],[4,"","おかしい","aneh; lucu"],[4,"億","おく","seratus juta"],[4,"屋上","おくじょう","atap gedung"],[4,"贈り物","おくりもの","hadiah"],[4,"送る","おくる","mengirim; mengantar"],[4,"遅れる","おくれる","terlambat"],[4,"起こす","おこす","membangunkan; menimbulkan"],[4,"行う","おこなう","melaksanakan"],[4,"怒る","おこる","marah"],[4,"押し入れ","おしいれ","lemari tempat futon"],[4,"お嬢さん","おじょうさん","putri (orang lain)"],[4,"お宅","おたく","rumah Anda"],[4,"落ちる","おちる","jatuh; gagal"],[4,"","おっしゃる","berkata (hormat)"],[4,"夫","おっと","suami (saya)"],[4,"","おつり","uang kembalian"],[4,"音","おと","bunyi"],[4,"落とす","おとす","menjatuhkan"],[4,"踊り","おどり","tarian"],[4,"踊る","おどる","menari"],[4,"驚く","おどろく","terkejut"],[4,"お祭り","おまつり","festival"],[4,"お見舞い","おみまい","menjenguk orang sakit"],[4,"お土産","おみやげ","oleh-oleh"],[4,"思い出す","おもいだす","teringat"],[4,"思う","おもう","berpikir; merasa"],[4,"","おもちゃ","mainan"],[4,"表","おもて","depan; sisi muka"],[4,"親","おや","orang tua"],[4,"下りる","おりる","turun"],[4,"折る","おる","mematahkan; melipat"],[4,"お礼","おれい","ucapan terima kasih"],[4,"折れる","おれる","patah"],[4,"終わり","おわり","akhir"],[4,"","カーテン","tirai"],[4,"海岸","かいがん","pantai"],[4,"会議","かいぎ","rapat"],[4,"会議室","かいぎしつ","ruang rapat"],[4,"会場","かいじょう","tempat acara"],[4,"会話","かいわ","percakapan"],[4,"帰り","かえり","perjalanan pulang"],[4,"変える","かえる","mengubah"],[4,"科学","かがく","sains"],[4,"鏡","かがみ","cermin"],[4,"掛ける","かける","menggantung; memasang"],[4,"飾る","かざる","menghias"],[4,"火事","かじ","kebakaran"],[4,"","ガス","gas"],[4,"","ガソリン","bensin"],[4,"","ガソリンスタンド","pompa bensin"],[4,"堅い・硬い・固い","かたい","keras; kaku"],[4,"形","かたち","bentuk"],[4,"片付ける","かたづける","membereskan"],[4,"課長","かちょう","kepala seksi"],[4,"勝つ","かつ","menang"],[4,"","かっこう","penampilan; gaya"],[4,"家内","かない","istri (saya)"],[4,"悲しい","かなしい","sedih"],[4,"必ず","かならず","pasti; tentu"],[4,"お金持ち","おかねもち・かねもち","orang kaya"],[4,"彼女","かのじょ","dia (perempuan); pacar"],[4,"壁","かべ","dinding"],[4,"","かまう","peduli"],[4,"髪","かみ","rambut"],[4,"噛む","かむ","menggigit; mengunyah"],[4,"通う","かよう","pulang-pergi; rutin ke"],[4,"","ガラス","kaca"],[4,"彼","かれ","dia (laki-laki); pacar"],[4,"彼ら","かれら","mereka"],[4,"乾く","かわく","kering"],[4,"代わり","かわり","pengganti"],[4,"変わる","かわる","berubah"],[4,"考える","かんがえる","berpikir"],[4,"関係","かんけい","hubungan"],[4,"看護婦","かんごふ","perawat (perempuan)"],[4,"簡単","かんたん","mudah; sederhana"],[4,"気","き","semangat; perasaan"],[4,"機会","きかい","kesempatan"],[4,"危険","きけん","bahaya"],[4,"聞こえる","きこえる","terdengar"],[4,"汽車","きしゃ","kereta api"],[4,"技術","ぎじゅつ","teknologi; keterampilan"],[4,"季節","きせつ","musim"],[4,"規則","きそく","peraturan"],[4,"","きっと","pasti"],[4,"絹","きぬ","sutra"],[4,"厳しい","きびしい","keras; ketat"],[4,"気分","きぶん","suasana hati"],[4,"決まる","きまる","ditetapkan"],[4,"君","きみ","kamu (akrab)"],[4,"決める","きめる","memutuskan"],[4,"気持ち","きもち","perasaan"],[4,"着物","きもの","kimono"],[4,"客","きゃく","tamu; pelanggan"],[4,"急","きゅう","mendadak; mendesak"],[4,"急行","きゅうこう","kereta ekspres"],[4,"教育","きょういく","pendidikan"],[4,"教会","きょうかい","gereja"],[4,"競争","きょうそう","persaingan"],[4,"興味","きょうみ","minat"],[4,"近所","きんじょ","tetangga; sekitar"],[4,"具合","ぐあい","kondisi"],[4,"空気","くうき","udara"],[4,"空港","くうこう","bandara"],[4,"草","くさ","rumput"],[4,"","くださる","memberi (hormat)"],[4,"首","くび","leher"],[4,"雲","くも","awan"],[4,"比べる","くらべる","membandingkan"],[4,"","くれる","memberi (kepada saya)"],[4,"暮れる","くれる","gelap (senja)"],[4,"君","くん","sapaan akrab (anak laki-laki)"],[4,"毛","け","rambut; bulu"],[4,"計画","けいかく","rencana"],[4,"経験","けいけん","pengalaman"],[4,"経済","けいざい","ekonomi"],[4,"警察","けいさつ","polisi"],[4,"","ケーキ","kue"],[4,"","けが","luka"],[4,"景色","けしき","pemandangan"],[4,"消しゴム","けしゴム","penghapus"],[4,"下宿","げしゅく","indekos"],[4,"決して","けっして","sama sekali tidak"],[4,"","けれど・けれども","tetapi"],[4,"原因","げんいん","penyebab"],[4,"","けんか","pertengkaran"],[4,"研究","けんきゅう","penelitian"],[4,"研究室","けんきゅうしつ","ruang penelitian; lab"],[4,"見物","けんぶつ","wisata; melihat-lihat"],[4,"子","こ","anak"],[4,"","こう","begini"],[4,"郊外","こうがい","pinggiran kota"],[4,"講義","こうぎ","kuliah"],[4,"工業","こうぎょう","industri"],[4,"高校","こうこう","SMA"],[4,"高校生","こうこうせい","siswa SMA"],[4,"工場","こうじょう","pabrik"],[4,"校長","こうちょう","kepala sekolah"],[4,"交通","こうつう","lalu lintas"],[4,"講堂","こうどう","aula"],[4,"高等学校","こうとうがっこう","sekolah menengah atas"],[4,"公務員","こうむいん","pegawai negeri"],[4,"国際","こくさい","internasional"],[4,"心","こころ","hati"],[4,"御主人","ごしゅじん","suami (orang lain)"],[4,"故障","こしょう","rusak"],[4,"ご存じ","ごぞんじ","mengetahui (hormat)"],[4,"答","こたえ","jawaban"],[4,"","ごちそう","hidangan istimewa; traktiran"],[4,"","こと","hal"],[4,"小鳥","ことり","burung kecil"],[4,"","このあいだ","beberapa waktu lalu"],[4,"","このごろ","akhir-akhir ini"],[4,"細かい","こまかい","kecil; terperinci"],[4,"","ごみ","sampah"],[4,"込む","こむ","ramai; padat"],[4,"米","こめ","beras"],[4,"","ごらんになる","melihat (hormat)"],[4,"","これから","mulai sekarang"],[4,"怖い","こわい","menakutkan"],[4,"壊す","こわす","merusak"],[4,"壊れる","こわれる","rusak"],[4,"","コンサート","konser"],[4,"今度","こんど","kali ini; lain kali"],[4,"","コンピューター","komputer"],[4,"今夜","こんや","malam ini"],[4,"最近","さいきん","akhir-akhir ini"],[4,"最後","さいご","terakhir"],[4,"最初","さいしょ","pertama; awal"],[4,"坂","さか","tanjakan; lereng"],[4,"探す","さがす","mencari"],[4,"下がる","さがる","turun; mundur"],[4,"盛ん","さかん","berkembang pesat"],[4,"下げる","さげる","menurunkan"],[4,"差し上げる","さしあげる","memberi (rendah hati)"],[4,"","さっき","tadi"],[4,"寂しい","さびしい","kesepian"],[4,"さ来月","さらいげつ","dua bulan lagi"],[4,"さ来週","さらいしゅう","dua minggu lagi"],[4,"","サラダ","salad"],[4,"騒ぐ","さわぐ","ribut"],[4,"触る","さわる","menyentuh"],[4,"産業","さんぎょう","industri"],[4,"","サンダル","sandal"],[4,"","サンドイッチ","sandwich"],[4,"残念","ざんねん","sayang sekali"],[4,"市","し","kota (administratif)"],[4,"字","じ","huruf; aksara"],[4,"試合","しあい","pertandingan"],[4,"仕方","しかた","cara"],[4,"","しかる","memarahi"],[4,"試験","しけん","ujian"],[4,"事故","じこ","kecelakaan"],[4,"地震","じしん","gempa bumi"],[4,"時代","じだい","zaman"],[4,"下着","したぎ","pakaian dalam"],[4,"支度","したく","persiapan"],[4,"","しっかり","dengan kuat; teguh"],[4,"失敗","しっぱい","kegagalan"],[4,"辞典","じてん","kamus"],[4,"品物","しなもの","barang"],[4,"","しばらく","sebentar; lama tak"],[4,"島","しま","pulau"],[4,"市民","しみん","warga kota"],[4,"事務所","じむしょ","kantor"],[4,"社会","しゃかい","masyarakat"],[4,"社長","しゃちょう","direktur utama"],[4,"","じゃま","gangguan"],[4,"","ジャム","selai"],[4,"自由","じゆう","bebas"],[4,"習慣","しゅうかん","kebiasaan"],[4,"住所","じゅうしょ","alamat"],[4,"柔道","じゅうどう","judo"],[4,"十分","じゅうぶん","cukup"],[4,"出席","しゅっせき","kehadiran"],[4,"出発","しゅっぱつ","keberangkatan"],[4,"趣味","しゅみ","hobi"],[4,"準備","じゅんび","persiapan"],[4,"紹介","しょうかい","perkenalan"],[4,"小学校","しょうがっこう","SD"],[4,"小説","しょうせつ","novel"],[4,"招待","しょうたい","undangan"],[4,"承知","しょうち","mengerti; setuju"],[4,"将来","しょうらい","masa depan"],[4,"食事","しょくじ","makan; hidangan"],[4,"食料品","しょくりょうひん","bahan makanan"],[4,"女性","じょせい","wanita"],[4,"知らせる","しらせる","memberi tahu"],[4,"調べる","しらべる","memeriksa; mencari tahu"],[4,"人口","じんこう","jumlah penduduk"],[4,"神社","じんじゃ","kuil Shinto"],[4,"親切","しんせつ","ramah; baik hati"],[4,"心配","しんぱい","khawatir"],[4,"新聞社","しんぶんしゃ","perusahaan surat kabar"],[4,"水泳","すいえい","renang"],[4,"水道","すいどう","saluran air"],[4,"","ずいぶん","cukup; lumayan"],[4,"数学","すうがく","matematika"],[4,"","スーツ","jas setelan"],[4,"","スーツケース","koper"],[4,"過ぎる","すぎる","melewati; terlalu"],[4,"","すく","kosong; lapar"],[4,"","スクリーン","layar"],[4,"凄い","すごい","hebat; dahsyat"],[4,"進む","すすむ","maju"],[4,"","すっかり","sepenuhnya"],[4,"","すっと","dengan lancar; lega"],[4,"","ステーキ","steak"],[4,"捨てる","すてる","membuang"],[4,"","ステレオ","stereo"],[4,"砂","すな","pasir"],[4,"","すばらしい","luar biasa"],[4,"滑る","すべる","tergelincir"],[4,"隅","すみ","sudut"],[4,"済む","すむ","selesai"],[4,"","すり","pencopet"],[4,"","すると","lalu; maka"],[4,"生活","せいかつ","kehidupan"],[4,"生産","せいさん","produksi"],[4,"政治","せいじ","politik"],[4,"西洋","せいよう","Barat"],[4,"世界","せかい","dunia"],[4,"席","せき","tempat duduk"],[4,"説明","せつめい","penjelasan"],[4,"背中","せなか","punggung"],[4,"","ぜひ","pasti; harus"],[4,"世話","せわ","mengurus; bantuan"],[4,"線","せん","garis"],[4,"","ぜんぜん","sama sekali (tidak)"],[4,"戦争","せんそう","perang"],[4,"先輩","せんぱい","senior"],[4,"","そう","begitu"],[4,"相談","そうだん","konsultasi"],[4,"育てる","そだてる","membesarkan"],[4,"卒業","そつぎょう","kelulusan"],[4,"祖父","そふ","kakek (saya)"],[4,"","ソフト","lunak; perangkat lunak"],[4,"祖母","そぼ","nenek (saya)"],[4,"","それで","oleh karena itu"],[4,"","それに","lagi pula"],[4,"","それほど","sebegitu"],[4,"","そろそろ","sudah hampir waktunya"],[4,"","そんな","seperti itu"],[4,"","そんなに","sebegitu"],[4,"退院","たいいん","keluar rumah sakit"],[4,"大学生","だいがくせい","mahasiswa"],[4,"大事","だいじ","penting"],[4,"大体","だいたい","kira-kira; pada dasarnya"],[4,"","たいてい","biasanya"],[4,"","タイプ","tipe; mengetik"],[4,"大分","だいぶ","cukup banyak"],[4,"台風","たいふう","topan"],[4,"倒れる","たおれる","roboh; pingsan"],[4,"","だから","karena itu"],[4,"確か","たしか","pasti; kalau tidak salah"],[4,"足す","たす","menambah"],[4,"訪ねる","たずねる","mengunjungi"],[4,"尋ねる","たずねる","bertanya"],[4,"正しい","ただしい","benar"],[4,"畳","たたみ","tikar tatami"],[4,"立てる","たてる","menegakkan; menyusun (rencana)"],[4,"建てる","たてる","membangun"],[4,"例えば","たとえば","misalnya"],[4,"棚","たな","rak"],[4,"楽しみ","たのしみ","hal yang dinantikan"],[4,"楽しむ","たのしむ","menikmati"],[4,"","たまに","sesekali"],[4,"為","ため","demi; untuk"],[4,"","だめ","tidak boleh; percuma"],[4,"足りる","たりる","cukup"],[4,"男性","だんせい","pria"],[4,"暖房","だんぼう","pemanas ruangan"],[4,"血","ち","darah"],[4,"","チェック","memeriksa"],[4,"力","ちから","tenaga"],[4,"","ちっとも","sedikit pun (tidak)"],[4,"","ちゃん","sapaan akrab (anak)"],[4,"注意","ちゅうい","perhatian; hati-hati"],[4,"中学校","ちゅうがっこう","SMP"],[4,"注射","ちゅうしゃ","suntik"],[4,"駐車場","ちゅうしゃじょう","tempat parkir"],[4,"地理","ちり","geografi"],[4,"捕まえる","つかまえる","menangkap"],[4,"付く","つく","menempel; menyala"],[4,"漬ける","つける","merendam; mengawetkan"],[4,"都合","つごう","kondisi; kesempatan"],[4,"伝える","つたえる","menyampaikan"],[4,"続く","つづく","berlanjut"],[4,"続ける","つづける","melanjutkan"],[4,"包む","つつむ","membungkus"],[4,"妻","つま","istri (saya)"],[4,"","つもり","berniat"],[4,"釣る","つる","memancing"],[4,"連れる","つれる","membawa (orang)"],[4,"丁寧","ていねい","sopan; teliti"],[4,"","テキスト","buku teks"],[4,"適当","てきとう","pantas; asal-asalan"],[4,"","できるだけ","sebisa mungkin"],[4,"手伝う","てつだう","membantu"],[4,"","テニス","tenis"],[4,"手袋","てぶくろ","sarung tangan"],[4,"寺","てら","kuil Buddha"],[4,"点","てん","poin; titik"],[4,"店員","てんいん","pegawai toko"],[4,"天気予報","てんきよほう","ramalan cuaca"],[4,"電灯","でんとう","lampu listrik"],[4,"電報","でんぽう","telegram"],[4,"展覧会","てんらんかい","pameran"],[4,"都","と","metropolis (Tokyo)"],[4,"道具","どうぐ","perkakas"],[4,"","とうとう","akhirnya"],[4,"動物園","どうぶつえん","kebun binatang"],[4,"遠く","とおく","jauh"],[4,"通る","とおる","melewati"],[4,"特に","とくに","terutama"],[4,"特別","とくべつ","istimewa"],[4,"","とこや","tukang cukur"],[4,"途中","とちゅう","di tengah jalan"],[4,"特急","とっきゅう","kereta ekspres khusus"],[4,"届ける","とどける","mengantarkan"],[4,"泊まる","とまる","menginap"],[4,"止める","とめる","menghentikan"],[4,"取り替える","とりかえる","menukar; mengganti"],[4,"泥棒","どろぼう","pencuri"],[4,"","どんどん","terus-menerus; makin"],[4,"直す","なおす","memperbaiki"],[4,"直る","なおる","pulih; diperbaiki"],[4,"治る","なおる","sembuh"],[4,"中々","なかなか","cukup; tidak mudah"],[4,"泣く","なく","menangis"],[4,"無くなる","なくなる","hilang; habis"],[4,"亡くなる","なくなる","meninggal"],[4,"投げる","なげる","melempar"],[4,"","なさる","melakukan (hormat)"],[4,"鳴る","なる","berbunyi"],[4,"","なるべく","sebisa mungkin"],[4,"","なるほど","oh begitu"],[4,"慣れる","なれる","terbiasa"],[4,"","におい","bau"],[4,"苦い","にがい","pahit"],[4,"二階建て","にかいだて","dua lantai"],[4,"逃げる","にげる","melarikan diri"],[4,"日記","にっき","buku harian"],[4,"入院","にゅういん","masuk rumah sakit"],[4,"入学","にゅうがく","masuk sekolah"],[4,"似る","にる","mirip"],[4,"人形","にんぎょう","boneka"],[4,"盗む","ぬすむ","mencuri"],[4,"塗る","ぬる","mengecat; mengoles"],[4,"","ぬれる","basah"],[4,"","ねだん","harga"],[4,"熱","ねつ","demam; panas"],[4,"","ねっしん","tekun; antusias"],[4,"寝坊","ねぼう","bangun kesiangan"],[4,"眠い","ねむい","mengantuk"],[4,"眠る","ねむる","tertidur"],[4,"残る","のこる","tersisa"],[4,"","のど","tenggorokan"],[4,"乗り換える","のりかえる","berganti kendaraan"],[4,"乗り物","のりもの","kendaraan"],[4,"葉","は","daun"],[4,"場合","ばあい","keadaan; kasus"],[4,"","パート","pekerja paruh waktu"],[4,"倍","ばい","dua kali lipat"],[4,"拝見","はいけん","melihat (rendah hati)"],[4,"歯医者","はいしゃ","dokter gigi"],[4,"運ぶ","はこぶ","mengangkut"],[4,"始める","はじめる","memulai"],[4,"場所","ばしょ","tempat"],[4,"","はず","seharusnya"],[4,"恥ずかしい","はずかしい","malu"],[4,"","パソコン","komputer pribadi"],[4,"発音","はつおん","pelafalan"],[4,"","はっきり","jelas"],[4,"花見","はなみ","melihat bunga sakura"],[4,"林","はやし","hutan kecil"],[4,"払う","はらう","membayar"],[4,"番組","ばんぐみ","acara (TV)"],[4,"反対","はんたい","berlawanan; menentang"],[4,"","ハンドバッグ","tas tangan"],[4,"日","ひ","hari; matahari"],[4,"火","ひ","api"],[4,"","ピアノ","piano"],[4,"冷える","ひえる","menjadi dingin"],[4,"光","ひかり","cahaya"],[4,"光る","ひかる","bersinar"],[4,"引き出し","ひきだし","laci"],[4,"引き出す","ひきだす","menarik keluar; menarik uang"],[4,"","ひげ","kumis; janggut"],[4,"飛行場","ひこうじょう","lapangan terbang"],[4,"久しぶり","ひさしぶり","sudah lama tidak"],[4,"美術館","びじゅつかん","museum seni"],[4,"非常に","ひじょうに","sangat"],[4,"","びっくり","terkejut"],[4,"引っ越す","ひっこす","pindah rumah"],[4,"必要","ひつよう","perlu"],[4,"","ひどい","parah; kejam"],[4,"開く","ひらく","membuka; diadakan"],[4,"","ビル","gedung"],[4,"昼間","ひるま","siang hari"],[4,"昼休み","ひるやすみ","istirahat siang"],[4,"拾う","ひろう","memungut"],[4,"","ファックス","faks"],[4,"増える","ふえる","bertambah"],[4,"深い","ふかい","dalam"],[4,"複雑","ふくざつ","rumit"],[4,"復習","ふくしゅう","mengulang pelajaran"],[4,"部長","ぶちょう","kepala departemen"],[4,"普通","ふつう","biasa; kereta lokal"],[4,"","ぶどう","anggur"],[4,"太る","ふとる","gemuk"],[4,"布団","ふとん","futon; kasur lipat"],[4,"舟","ふね","perahu"],[4,"不便","ふべん","tidak praktis"],[4,"踏む","ふむ","menginjak"],[4,"降り出す","ふりだす","mulai turun (hujan)"],[4,"","プレゼント","hadiah"],[4,"文化","ぶんか","budaya"],[4,"文学","ぶんがく","sastra"],[4,"文法","ぶんぽう","tata bahasa"],[4,"別","べつ","lain; terpisah"],[4,"","ベル","bel"],[4,"変","へん","aneh"],[4,"返事","へんじ","balasan"],[4,"貿易","ぼうえき","perdagangan"],[4,"放送","ほうそう","siaran"],[4,"法律","ほうりつ","hukum"],[4,"僕","ぼく","saya (laki-laki)"],[4,"星","ほし","bintang"],[4,"","ほど","sekitar; sebanyak"],[4,"","ほとんど","hampir semua"],[4,"","ほめる","memuji"],[4,"翻訳","ほんやく","terjemahan"],[4,"参る","まいる","pergi/datang (rendah hati)"],[4,"負ける","まける","kalah"],[4,"","まじめ","serius; rajin"],[4,"","まず","pertama-tama"],[4,"","または","atau"],[4,"間違える","まちがえる","salah; keliru"],[4,"間に合う","まにあう","sempat; tepat waktu"],[4,"周り","まわり","sekeliling"],[4,"回る","まわる","berputar"],[4,"漫画","まんが","komik"],[4,"真中","まんなか","tengah"],[4,"見える","みえる","terlihat"],[4,"湖","みずうみ","danau"],[4,"味噌","みそ","miso"],[4,"見つかる","みつかる","ditemukan"],[4,"見つける","みつける","menemukan"],[4,"皆","みな","semuanya"],[4,"港","みなと","pelabuhan"],[4,"向かう","むかう","menuju"],[4,"迎える","むかえる","menjemput; menyambut"],[4,"昔","むかし","dahulu"],[4,"虫","むし","serangga"],[4,"息子","むすこ","anak laki-laki (saya)"],[4,"娘","むすめ","anak perempuan (saya)"],[4,"無理","むり","mustahil; berlebihan"],[4,"召し上がる","めしあがる","makan/minum (hormat)"],[4,"珍しい","めずらしい","langka; jarang"],[4,"申し上げる","もうしあげる","mengatakan (rendah hati)"],[4,"申す","もうす","berkata (rendah hati)"],[4,"","もうすぐ","sebentar lagi"],[4,"","もし","jika"],[4,"","もちろん","tentu saja"],[4,"","もっとも","paling; memang"],[4,"戻る","もどる","kembali"],[4,"木綿","もめん","katun"],[4,"","もらう","menerima"],[4,"森","もり","hutan"],[4,"焼く","やく","membakar; memanggang"],[4,"約束","やくそく","janji"],[4,"役に立つ","やくにたつ","berguna"],[4,"焼ける","やける","terbakar; matang"],[4,"優しい","やさしい","baik hati; lembut"],[4,"痩せる","やせる","menjadi kurus"],[4,"","やっと","akhirnya"],[4,"","やっぱり・やはり","ternyata; memang"],[4,"止む","やむ","berhenti (hujan)"],[4,"止める","やめる","berhenti; menghentikan (kebiasaan)"],[4,"柔らかい","やわらかい","lembut"],[4,"湯","ゆ","air panas"],[4,"輸出","ゆしゅつ","ekspor"],[4,"輸入","ゆにゅう","impor"],[4,"指","ゆび","jari"],[4,"指輪","ゆびわ","cincin"],[4,"夢","ゆめ","mimpi"],[4,"揺れる","ゆれる","bergoyang"],[4,"用","よう","urusan; keperluan"],[4,"用意","ようい","persiapan"],[4,"用事","ようじ","urusan"],[4,"汚れる","よごれる","menjadi kotor"],[4,"予習","よしゅう","menyiapkan pelajaran"],[4,"予定","よてい","rencana"],[4,"予約","よやく","reservasi"],[4,"寄る","よる","mampir"],[4,"喜ぶ","よろこぶ","bergembira"],[4,"","よろしい","baik; boleh (sopan)"],[4,"理由","りゆう","alasan"],[4,"利用","りよう","memanfaatkan"],[4,"両方","りょうほう","keduanya"],[4,"旅館","りょかん","penginapan Jepang"],[4,"留守","るす","tidak di rumah"],[4,"冷房","れいぼう","pendingin ruangan"],[4,"歴史","れきし","sejarah"],[4,"","レジ","kasir"],[4,"","レポート・リポート","laporan"],[4,"連絡","れんらく","kontak"],[4,"","ワープロ","pengolah kata"],[4,"沸かす","わかす","memanaskan; mendidihkan"],[4,"別れる","わかれる","berpisah"],[4,"沸く","わく","mendidih"],[4,"訳","わけ","alasan; arti"],[4,"忘れ物","わすれもの","barang tertinggal"],[4,"笑う","わらう","tertawa"],[4,"割合","わりあい","perbandingan; cukup"],[4,"割れる","われる","pecah"],[4,"泳ぎ方","およぎかた","cara berenang"]];
+  var VK = VK_DATA.map(function(x, i){ return { id:i, l:x[0], k:x[1], r:x[2], m:x[3], kf:x[1].split('・')[0], rf:x[2].split('・')[0] }; });
+  function vkShuffle(a){ a = a.slice(); for (var i = a.length-1; i > 0; i--){ var j = Math.floor(Math.random()*(i+1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  var VK_LET = ['A','B','C','D'];
+  document.getElementById('vk-count').textContent = VK.length.toLocaleString('id-ID');
+
+  /* bidang SSW: 外食業 tidak dimasukkan karena penerimaan 1号 barunya dihentikan */
+  var VK_SSW = [
+    ['Kaigo','介護'],['Pembersihan Gedung','ビルクリーニング'],['Manufaktur Produk Industri','工業製品製造業'],
+    ['Konstruksi','建設'],['Perkapalan dan Industri Maritim','造船・舶用工業'],['Perawatan Mobil','自動車整備'],
+    ['Penerbangan','航空'],['Akomodasi','宿泊'],['Pertanian','農業'],['Perikanan','漁業'],
+    ['Manufaktur Makanan dan Minuman','飲食料品製造業'],['Angkutan Mobil','自動車運送業'],['Kereta Api','鉄道'],
+    ['Kehutanan','林業'],['Industri Kayu','木材産業']
+  ];
+  document.getElementById('vk-ssw').innerHTML = VK_SSW.map(function(s){
+    return '<div class="vk-item locked"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>'
+      + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small></span><span class="pill">Segera</span></div>';
+  }).join('');
+
+  function vkWord(it){ return it.k ? '<ruby>'+esc(it.kf)+'<rt>'+esc(it.rf)+'</rt></ruby>' : esc(it.rf); }
+  var vkQueue = [], vkCur = null, vkLocked = false, vkMode = 'meaning';
+  function vkPick(){ if (!vkQueue.length) vkQueue = vkShuffle(VK); return vkQueue.pop(); }
+  function vkPickMode(it){ var m = ['meaning','word']; if (it.k) m.push('reading'); return m[Math.floor(Math.random()*m.length)]; }
+  function vkOptions(it, mode){
+    var c = VK.filter(function(d){ return d.id !== it.id; });
+    if (mode === 'reading') c = c.filter(function(d){ return d.k && d.rf !== it.rf; });
+    if (mode === 'meaning') c = c.filter(function(d){ return d.m !== it.m; });
+    if (mode === 'word') c = c.filter(function(d){ return d.kf+d.rf !== it.kf+it.rf; });
+    var key = function(d){ return mode === 'meaning' ? d.m : mode === 'reading' ? d.rf : d.id; };
+    var seen = {}; seen[key(it)] = 1; var out = [it];
+    var sh = vkShuffle(c);
+    for (var i = 0; i < sh.length && out.length < 4; i++){ var v = key(sh[i]); if (seen[v]) continue; seen[v] = 1; out.push(sh[i]); }
+    return vkShuffle(out);
+  }
+  function vkNew(){
+    vkCur = vkPick(); vkLocked = false;
+    var mode = vkPickMode(vkCur), stem = document.getElementById('vk-stem'), lab = document.getElementById('vk-label');
+    if (mode === 'meaning'){ lab.textContent = 'Apa arti kata yang digarisbawahi?'; stem.className = 'vk-stem'; stem.setAttribute('lang','ja'); stem.innerHTML = '<span class="target">'+vkWord(vkCur)+'</span>'; }
+    else if (mode === 'reading'){ lab.textContent = 'Bagaimana cara membaca kata yang digarisbawahi?'; stem.className = 'vk-stem'; stem.setAttribute('lang','ja'); stem.innerHTML = '<span class="target">'+esc(vkCur.kf)+'</span>'; }
+    else { lab.textContent = 'Mana kata Jepang yang artinya sesuai?'; stem.className = 'vk-stem small'; stem.setAttribute('lang','id'); stem.innerHTML = '<span class="target">'+esc(vkCur.m)+'</span>'; }
+    vkMode = mode;
+    document.getElementById('vk-opts').innerHTML = vkOptions(vkCur, mode).map(function(o, i){
+      var txt = mode === 'meaning' ? '<span>'+esc(o.m)+'</span>' : mode === 'reading' ? '<span class="jp" lang="ja">'+esc(o.rf)+'</span>' : '<span class="jp" lang="ja">'+vkWord(o)+'</span>';
+      return '<button type="button" class="vk-opt" data-id="'+o.id+'"><span class="n">'+VK_LET[i]+'</span>'+txt+'</button>';
+    }).join('');
+  }
+  function vkAnswer(btn){
+    if (vkLocked) return; vkLocked = true;
+    var ok = +btn.getAttribute('data-id') === vkCur.id;
+    var all = document.querySelectorAll('#vk-opts .vk-opt');
+    Array.prototype.forEach.call(all, function(b){
+      b.disabled = true;
+      var o = VK[+b.getAttribute('data-id')];
+      if (o.id === vkCur.id) b.classList.add('right');
+      var g = document.createElement('span'); g.className = 'gl';
+      g.textContent = vkMode === 'meaning' ? (o.k ? o.kf+' ('+o.rf+')' : o.rf) : o.m;
+      b.appendChild(g);
+    });
+    if (!ok) btn.classList.add('wrong');
+    var lab = document.getElementById('vk-label');
+    lab.textContent = (ok ? 'Benar. ' : 'Belum tepat. ') + lab.textContent;
+  }
+  document.getElementById('vk-opts').addEventListener('click', function(e){ var b = e.target.closest('.vk-opt'); if (b) vkAnswer(b); });
+  document.getElementById('vk-next').addEventListener('click', vkNew);
+  document.getElementById('vk-furi').addEventListener('change', function(){ document.getElementById('vk-card').classList.toggle('nofuri', !this.checked); });
+  document.addEventListener('keydown', function(e){
+    if (hub.hidden) return;
+    if (e.target && /INPUT|SELECT|TEXTAREA/.test(e.target.tagName) && e.target.type !== 'checkbox') return;
+    var k = (e.key || '').toLowerCase();
+    var i = '1234'.indexOf(k) >= 0 ? '1234'.indexOf(k) : 'abcd'.indexOf(k);
+    if (k.length === 1 && i >= 0 && !vkLocked){ var b = document.querySelectorAll('#vk-opts .vk-opt')[i]; if (b) b.click(); }
+    else if ((e.key === 'Enter' || e.key === 'ArrowRight') && vkLocked && e.target.tagName !== 'BUTTON'){ e.preventDefault(); vkNew(); }
+  });
+  vkNew();
+
+  route();
+})();
+</script>
+</body>
+</html>
