@@ -62,7 +62,9 @@
     ['Bagaimana cara membaca kata yang digarisbawahi?','下線の語の読み方はどれですか？','How is the underlined word read?'],
     ['Mana kata Jepang yang artinya sesuai?','意味に合う日本語はどれですか？','Which Japanese word matches the meaning?'],
     ['Benar.','正解。','Correct.'], ['Belum tepat.','不正解。','Not quite.'],
-    ['Soal lain →','次の問題 →','Next question →'], ['Pilihan jawaban','選択肢','Answer choices'],
+    ['Soal lain →','次の問題 →','Next question →'],
+    ['Jembatan keledai','覚え方のヒント','Memory trick'], ['Cara mengingat','覚え方','How to remember'],
+    ['Kata ini akan muncul lagi beberapa soal lagi.','この語は数問後にもう一度出題されます。','This word will appear again in a few questions.'], ['Pilihan jawaban','選択肢','Answer choices'],
     ['kata dari daftar kosakata JLPT.','語（JLPT語彙リストより）','words from the JLPT vocabulary list.'],
 
     // --- beranda ---

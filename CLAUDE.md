@@ -106,3 +106,4 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 - [ ] Ubah desain `design/Main.dc.html` menjadi halaman Next.js
 - [ ] Buat soal audio untuk 聴解
 - [ ] Buat ikon aplikasi (simbol saja, bentuk kotak)
+- [ ] Cek 52 jembatan keledai kanji (`VK_MNEMO` di `web/index.html`) dan tambah untuk kata lain; kata tanpa jembatan keledai memakai cara mengingat umum (tulis + ucapkan + buat kalimat)
