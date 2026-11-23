@@ -19,8 +19,8 @@ Web latihan JFT-Basic A2 dan SSW (soal latihan, modul per bidang, bank kosakata,
 | Merah teks di mode gelap | `#E8858C` (landing page), `#E0636B` (halaman latihan) |
 | Subjudul | 日本語学習・試験対策 |
 | Tagline | LEARN · PRACTICE · ACHIEVE |
-| Font landing page | Outfit (judul), Plus Jakarta Sans (isi), Noto Sans JP (teks Jepang) |
-| Font kartu soal | Shippori Mincho (soal), Zen Kaku Gothic New (isi) |
+| Font judul | Outfit 700/800, disimpan sendiri di `web/assets/fonts/` (bukan Google Fonts) |
+| Font isi dan teks Jepang | Font sistem perangkat: iPhone SF + Hiragino Sans, Android Roboto + Noto Sans CJK, Windows Segoe UI + Meiryo |
 
 Logo: matahari merah + Fuji + buku terbuka, versi sederhana (tanpa awan). File di `assets/`:
 - `logo-simbol.svg` — untuk latar terang
@@ -34,7 +34,7 @@ Semua halaman memakai satu file gaya bersama: `web/assets/kisi.css`. Halaman bar
 
 **Warna (aturan 60-30-10).** Ivory `--bg` untuk latar (±65%), charcoal `--ink` / `--dark` untuk teks dan bidang gelap (±25%), merah `--red` hanya untuk aksen (±10%): tombol utama, tab aktif, garis aksen, label kecil. Teks merah di atas latar halaman pakai `--acc` (mode gelap otomatis `#E0636B`). Teks merah di atas bidang gelap pakai `--on-dark-acc` (`#E8858C`). Benar/salah pakai warna arti `--good` (hijau) dan `--bad`, bukan hitam.
 
-**Huruf.** `--f-head` Outfit (judul, angka besar, tulisan KISI NIHON 800 + letter-spacing .03em), `--f-body` Plus Jakarta Sans (isi, tombol), `--f-jp` Noto Sans JP (label Jepang di UI), `--f-q` Shippori Mincho (teks soal), `--f-card` Zen Kaku Gothic New (pilihan jawaban, pembahasan). Ukuran memakai skala 1.25: `--t-xs` 12 · `--t-sm` 14 · `--t-md` 16 · `--t-lg` 20 · `--t-xl` 25 · `--t-2xl` 31 · `--t-3xl` 39 · `--t-4xl` 49.
+**Huruf (diputuskan demi kecepatan dan pengalaman pengguna).** `--f-head` Outfit hanya untuk judul, angka besar, dan tulisan KISI NIHON (800 + letter-spacing .03em). File Outfit Latin disimpan di `web/assets/fonts/`, ±14 KB per ketebalan. `--f-body` adalah font sistem untuk isi dan tombol. `--f-jp`, `--f-q` (soal), dan `--f-card` (pilihan jawaban) adalah font Jepang sistem bergaya gothic, berat 500 untuk teks soal. Jangan menambah Google Fonts atau font Jepang yang diunduh. Jangan mengunggah file SF Pro / Hiragino (lisensi Apple). Soal tidak memakai mincho, karena gothic lebih tegas di layar HP. Hasil ukur: dari ±300–770 KB font per halaman menjadi 14–28 KB. Ukuran memakai skala 1.25: `--t-xs` 12 · `--t-sm` 14 · `--t-md` 16 · `--t-lg` 20 · `--t-xl` 25 · `--t-2xl` 31 · `--t-3xl` 39 · `--t-4xl` 49.
 
 **Jarak.** Kelipatan 4 px: `--s-1` 4 · `--s-2` 8 · `--s-3` 12 · `--s-4` 16 · `--s-5` 24 · `--s-6` 32 · `--s-7` 48 · `--s-8` 64 · `--s-9` 96. Jangan memakai 13, 21, 34 (deret Fibonacci lama).
 

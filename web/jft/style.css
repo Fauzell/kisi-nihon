@@ -1,7 +1,7 @@
 :root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans JP","Noto Sans",system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--f-body)}
 main{max-width:560px;margin:0 auto;padding:16px}
 h2{font-size:20px;margin:6px 0 12px}
 input{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-2);background:var(--card);color:var(--ink);font:inherit;margin-bottom:14px}
@@ -262,7 +262,7 @@ h1,h2,.lg,.big,.big2{font-family:var(--f-head)}
 h2{font-weight:800}
 .lg{font-weight:800;letter-spacing:.03em}
 .ch small,.ct b,.ci2 dt b,.r3 dt b,.sl b,.sh{font-family:var(--f-jp)}
-.qb{font-family:var(--f-q);font-weight:600}
+.qb{font-family:var(--f-q);font-weight:500}
 .op,.ci,.trb,.exp{font-family:var(--f-card)}
 .rv summary{font-family:var(--f-q)}
 .tag{font-family:var(--f-head);letter-spacing:.08em}
