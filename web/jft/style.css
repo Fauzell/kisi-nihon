@@ -333,3 +333,6 @@ body:has(.cert)::before{background:var(--bg)}   /* pita status bar ikut warna ha
 @media (min-width:640px){.rv-ans{grid-template-columns:1fr 1fr}.rv-ans .rv-a.good:only-child{grid-column:1/-1}}
 
 .rg,.rg-list>*,.rv>summary,.rv-body,.rv-body>*{min-width:0}   /* cegah teks ringkas memaksa kartu melebar */
+/* terjemahan menempel di bawah soal (konteks makna dulu, baru jawaban dan alasan) */
+.rv-gloss{margin-top:calc(-1 * var(--s-2))}
+.rv-gloss p{color:var(--ink2);font-size:var(--t-sm)}

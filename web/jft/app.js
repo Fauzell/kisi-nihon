@@ -130,9 +130,10 @@ function res(){
     ?`<div class="rv-a good"><dt>Jawaban kamu · benar</dt><dd>${opt(v)}</dd></div>`
     :`<div class="rv-a ${s==0?"bad":"none"}"><dt>Jawaban kamu</dt><dd>${s==2?'<span class="rv-t">Tidak dijawab</span>':opt(v)}</dd></div><div class="rv-a good"><dt>Jawaban benar</dt><dd>${opt(q.a)}</dd></div>`;
    return `<details class="rv s-${st[0]}"><summary><span class="rv-no">${i+1}</span><span class="rv-st ${st[0]}"><b aria-hidden="true">${st[1]}</b>${st[2]}</span><span class="rv-peek" lang="ja">${peek}</span></summary>`
-    +`<div class="rv-body"><div class="rv-q" lang="ja">${qh(q,1)}</div><dl class="rv-ans">${ans}</dl>`
+    +`<div class="rv-body"><div class="rv-q" lang="ja">${qh(q,1)}</div>`
+    +(q.t?`<section class="rv-sec rv-gloss"><h4>${q.r?"Petunjuk dan arti":"Terjemahan"}</h4><p>${q.t}</p></section>`:"")
+    +`<dl class="rv-ans">${ans}</dl>`
     +`<section class="rv-sec"><h4>Pembahasan</h4><p>${q.e}</p></section>`
-    +(q.t?`<section class="rv-sec"><h4>${q.r?"Petunjuk dan arti":"Terjemahan"}</h4><p>${q.t}</p></section>`:"")
     +(q.b?`<section class="rv-sec rv-bp"><h4>Tata bahasa · <span lang="ja">文法</span></h4><p>${q.b}</p></section>`:"")
     +`</div></details>`}).join("");
   ok+=so;tot+=d.length;bars.push(Math.round(so/d.length*100));
