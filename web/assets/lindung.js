@@ -4,7 +4,8 @@
      Kolom isian (input, textarea, select) tetap bisa dipakai seperti biasa.
    - Screenshot TIDAK bisa diblokir oleh web mana pun. Yang dilakukan di sini hanya
      penghambat: isi diburamkan saat halaman ditinggal (daftar aplikasi terbaru di HP),
-     dan clipboard dikosongkan setelah tombol PrintScreen di komputer.
+     saat tombol awal pintasan screenshot ditekan (Cmd+Shift di Mac, Win+Shift dan
+     PrintScreen di Windows), dan clipboard dikosongkan setelah PrintScreen.
    - Perlindungan utama materi berbayar ada di server (Tahap 2): isi dikirim per bab
      hanya ke pembeli, 1 akun 1 perangkat, watermark, dan batas laju.
    ========================================================================== */
@@ -59,11 +60,62 @@
   });
 
   /* halaman ditinggal (pindah aplikasi, daftar aplikasi terbaru): isi diburamkan */
-  function blur(on){ root.classList.toggle('lindung-blur', on); }
+  var holdUntil = 0, holdTimer = 0;
+  function blur(on){
+    if (!on && Date.now() < holdUntil) return;   /* sedang ditahan setelah pintasan screenshot */
+    root.classList.toggle('lindung-blur', on);
+  }
   document.addEventListener('visibilitychange', function(){ blur(document.hidden); });
   window.addEventListener('pagehide', function(){ blur(true); });
   window.addEventListener('pageshow', function(){ blur(false); });
   window.addEventListener('focus', function(){ blur(false); });
   /* komputer: alat potong layar (Snipping Tool dll.) membuat jendela kehilangan fokus */
   if (window.matchMedia && matchMedia('(pointer: fine)').matches) window.addEventListener('blur', function(){ blur(true); });
+
+  /* pintasan screenshot di komputer. Semua diawali tombol yang sampai ke browser:
+     Mac Cmd+Shift (+3/4/5), Windows Win+Shift (+S), PrintScreen.
+     Begitu tombol awal ditekan, isi langsung diburamkan dan ditahan minimal 3 detik,
+     lalu kembali jelas saat mouse/keyboard dipakai lagi (paling lama 10 detik). */
+  function hold(){
+    holdUntil = Date.now() + 3000;
+    root.classList.add('lindung-blur');
+    clearTimeout(holdTimer);
+    holdTimer = setTimeout(function(){ holdUntil = 0; root.classList.remove('lindung-blur'); }, 10000);
+  }
+  function release(){
+    if (!root.classList.contains('lindung-blur') || Date.now() < holdUntil || document.hidden) return;
+    if (!document.hasFocus()) return;
+    clearTimeout(holdTimer); holdUntil = 0; root.classList.remove('lindung-blur');
+  }
+  document.addEventListener('keydown', function(e){
+    var k = e.key || '';
+    if (k === 'PrintScreen' || k === 'Snapshot' ||
+        (e.metaKey && e.shiftKey) || (k === 'Meta' && e.shiftKey) || (k === 'Shift' && e.metaKey) ||
+        (k === 'OS' && e.shiftKey)) hold();
+  }, true);
+  document.addEventListener('keyup', function(e){ if (e.key === 'PrintScreen') hold(); }, true);
+  ['pointermove', 'pointerdown', 'wheel', 'touchstart'].forEach(function(ev){
+    document.addEventListener(ev, release, { passive: true, capture: true });
+  });
 })();
+
+/* ---------- ganti tema dengan animasi (dipakai semua halaman) ----------
+   kisiFlip(tombol, ganti): ganti() mengubah data-theme. Bila browser mendukung
+   View Transitions, warna baru menyebar melingkar dari tombol yang ditekan;
+   ikon matahari/bulan berputar masuk. prefers-reduced-motion: langsung ganti. */
+window.kisiFlip = function(btn, ganti){
+  var root = document.documentElement;
+  var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (calm){ ganti(); return; }
+  root.classList.add('th-go');
+  clearTimeout(window.kisiFlip._t);
+  window.kisiFlip._t = setTimeout(function(){ root.classList.remove('th-go'); }, 700);
+  if (!document.startViewTransition || !btn || !btn.getBoundingClientRect){ ganti(); return; }
+  var r = btn.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+  var end = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+  var vt = document.startViewTransition(ganti);
+  vt.ready.then(function(){
+    root.animate({ clipPath: ['circle(0px at ' + x + 'px ' + y + 'px)', 'circle(' + end + 'px at ' + x + 'px ' + y + 'px)'] },
+      { duration: 450, easing: 'cubic-bezier(.4,0,.2,1)', pseudoElement: '::view-transition-new(root)' });
+  }).catch(function(){});
+};

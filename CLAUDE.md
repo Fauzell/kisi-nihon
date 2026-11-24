@@ -51,7 +51,7 @@ Semua halaman memakai satu file gaya bersama: `web/assets/kisi.css`. Halaman bar
 
 **Ikon (satu arti, satu ikon, di semua halaman).** Ujian/latihan soal = papan klip bercentang · kosakata = huruf 語 dalam kotak (`.glyph`) · kanji = huruf 字 dalam kotak · modul SSW = tas kerja · paket = kotak · beranda = rumah · profil = orang · terkunci = gembok. Ikon garis 24×24, stroke 1.8–2, warna `currentColor`.
 
-**Mode gelap.** Satu kunci untuk semua halaman: localStorage `kisi-theme`. Jika belum ada, ikuti `prefers-color-scheme`. Semua warna sudah punya versi gelap di `kisi.css`.
+**Mode gelap.** Satu kunci untuk semua halaman: localStorage `kisi-theme`. Jika belum ada, ikuti `prefers-color-scheme`. Semua warna sudah punya versi gelap di `kisi.css`. Ikon tombol tema: **bulan saat terang, matahari saat gelap** (keputusan pemilik). Ganti tema lewat `kisiFlip(tombol, ganti)` di `lindung.js`: warna baru menyebar melingkar dari tombol (View Transitions) dan ikon berputar masuk; reduced motion langsung ganti.
 
 **Sentuhan.** Semua tombol dan tautan minimal 44 × 44 px (`--tap`). Atribut `hidden` selalu menyembunyikan elemen.
 
@@ -121,7 +121,7 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 - **1 akun = 1 perangkat.** Login di perangkat baru mengeluarkan perangkat lama atau meminta pindah perangkat; pindah perangkat dibatasi (mis. 1× per 30 hari) atau lewat admin.
 - Batas laju buka bab/soal per jam; akun yang menguras data diblokir sementara.
 - Watermark samar ID/email pembeli di halaman materi.
-- Penghambat ringan (sudah dipasang di Tahap 1 lewat `web/assets/lindung.js` + aturan `.lindung` di `kisi.css`, dimuat sebelum `i18n.js` di setiap halaman): teks tidak bisa dipilih/disalin/dipotong/diseret, klik kanan dan cetak dimatikan (kolom isian tetap normal), isi diburamkan saat halaman ditinggal atau jendela kehilangan fokus (komputer), clipboard dikosongkan setelah PrintScreen. Soal dan pilihan diacak.
+- Penghambat ringan (sudah dipasang di Tahap 1 lewat `web/assets/lindung.js` + aturan `.lindung` di `kisi.css`, dimuat sebelum `i18n.js` di setiap halaman): teks tidak bisa dipilih/disalin/dipotong/diseret, klik kanan dan cetak dimatikan (kolom isian tetap normal), isi diburamkan saat halaman ditinggal atau jendela kehilangan fokus (komputer) dan saat tombol awal pintasan screenshot ditekan (Cmd+Shift di Mac, Win+Shift/PrintScreen di Windows; ditahan min. 3 detik), clipboard dikosongkan setelah PrintScreen. Soal dan pilihan diacak.
 - Syarat penggunaan melarang menyalin dan menyebarkan.
 - Catatan jujur untuk pemilik: web tidak bisa 100% mencegah screenshot; blokir screenshot hanya lewat aplikasi Android asli.
 

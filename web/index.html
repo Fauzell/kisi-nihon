@@ -1288,11 +1288,9 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
     try { localStorage.setItem('kisi-theme', nd); } catch(e){}
     paintTheme();
   }
-  tb.addEventListener('click', toggleTheme);
-  tba.addEventListener('click', toggleTheme);
-  tbl.addEventListener('click', toggleTheme);
-  tbh.addEventListener('click', toggleTheme);
-  document.getElementById('pf-dark').addEventListener('click', toggleTheme);
+  [tb, tba, tbl, tbh, document.getElementById('pf-dark')].forEach(function(b){
+    b.addEventListener('click', function(){ window.kisiFlip ? kisiFlip(b, toggleTheme) : toggleTheme(); });
+  });
 
   /* ---------- halaman: landing, beranda, latihan ---------- */
   var landing = document.getElementById('landing'), beranda = document.getElementById('beranda'),

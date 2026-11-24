@@ -119,6 +119,18 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);fo
 [hidden]{display:none!important}   /* atribut hidden selalu menang atas display komponen */
 h1,h2,h3{text-wrap:balance}
 rt{font:400 .5em var(--f-card);color:var(--muted)}
+
+/* ganti tema: ikon matahari (saat gelap) / bulan (saat terang) berputar masuk, warna menyebar dari tombol */
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+@keyframes th-sun{from{transform:rotate(-120deg) scale(.3);opacity:0}to{transform:none;opacity:1}}
+@keyframes th-moon{from{transform:rotate(60deg) scale(.3);opacity:0}to{transform:none;opacity:1}}
+.th-go .ic-sun:not([hidden]),.th-go .th-sun{animation:th-sun .45s cubic-bezier(.3,1.4,.5,1)}
+.th-go .ic-moon:not([hidden]),.th-go .th-moon{animation:th-moon .45s cubic-bezier(.3,1.4,.5,1)}
+/* ikon tema yang diatur CSS (halaman Simulasi JFT) */
+.th-sun{display:none}
+:root[data-theme="dark"] .th-sun{display:inline}
+:root[data-theme="dark"] .th-moon{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .th-sun{display:inline}:root:not([data-theme="light"]) .th-moon{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 /* ---------- 3. Kerangka aplikasi ---------- */
