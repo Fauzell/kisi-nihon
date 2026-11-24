@@ -83,6 +83,8 @@ Mode gelap: pilihan disimpan di localStorage (`kisi-theme`); jika belum ada, iku
 
 ## Keputusan konten
 
+- Model jualan: bukan langganan "premium", tapi **Paket Materi per bidang SSW** berisi latihan kosakata N5–N4 tanpa batas, latihan istilah kerja bidang itu, latihan soal SSW bidang itu, dan modul (nanti). Akses Simulasi JFT dijual terpisah. Pengguna gratis: kosakata N5–N4 20 soal/hari, SSW tanpa versi gratis.
+
 - 外食業 (restoran) TIDAK ditampilkan: penerimaan SSW baru dihentikan sejak 13 April 2026 karena batas 50.000 orang. Rencana pemerintah: dapur rumah sakit/panti lansia pindah ke 飲食料品製造業 dan dibuka lagi April 2027. Cek ulang status ini sebelum rilis.
 - Belum ada data harga, testimoni, atau kontak. Jangan mengarang; pakai placeholder seperti [HARGA].
 - Soal audio (聴解) belum dibuat.
@@ -106,7 +108,7 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 - [ ] Samakan kartu contoh soal dengan halaman "Latihan Kerja Jepang (Pilot)"
 - [ ] Cek ulang 10 soal dan pilihan pengecoh di `data/bank-soal-contoh.json`
 - [ ] Ubah desain `design/Main.dc.html` menjadi halaman Next.js
-- [ ] Batas latihan kosakata gratis 20 soal/hari (`VK_FREE` di `web/index.html`, localStorage `kisi-vk-kuota`, dipakai bersama kartu landing dan Latihan). Istilah kerja SSW tanpa versi gratis: bidang tampil terkunci tapi bisa diklik (kartu menampilkan ajakan Premium). Masih bisa diakali di HP; pindahkan ke server di Tahap 2 bersama status pembeli akses.
+- [ ] Batas latihan kosakata gratis 20 soal/hari (`VK_FREE` di `web/index.html`, localStorage `kisi-vk-kuota`, dipakai bersama kartu landing dan Latihan). Istilah kerja SSW tanpa versi gratis: bidang tampil terkunci tapi bisa diklik (kartu menampilkan ajakan beli Paket Materi). Masih bisa diakali di HP; pindahkan ke server di Tahap 2 bersama status pembeli akses.
 - [ ] Buat soal audio untuk 聴解
 - [ ] Latihan kosakata punya pilihan materi (N5+N4, N5, N4, istilah kerja SSW di `web/assets/kosakata-ssw.js`; pilihan tema dihapus atas permintaan pemilik). Baru bidang 介護 (42 istilah, PERLU DICEK); 14 bidang lain masih "segera hadir".
 - [ ] Buat ikon aplikasi (simbol saja, bentuk kotak)

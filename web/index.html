@@ -911,16 +911,16 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
       <div class="vk-list" id="vk-ssw-top"></div>
 
       <div class="prem" aria-labelledby="prem-h">
-        <div class="prem-top"><span class="prem-k">Akses Premium</span><span class="pill">Segera hadir</span></div>
-        <h3 id="prem-h">Belajar lengkap untuk JFT-Basic dan SSW</h3>
+        <div class="prem-top"><span class="prem-k">Paket Materi</span><span class="pill">Segera hadir</span></div>
+        <h3 id="prem-h">Beli materi sesuai bidang SSW-mu</h3>
         <ul class="prem-list">
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Semua paket Simulasi JFT-Basic A2, lengkap dengan pembahasan</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Istilah kerja dan modul untuk semua 15 bidang SSW</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Riwayat skor dan progres belajar tersimpan di akunmu</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Latihan soal baru setiap kali paket ditambah</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Latihan kosakata N5–N4 tanpa batas harian</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Latihan istilah kerja bidang SSW yang kamu beli</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Latihan soal SSW untuk bidang tersebut</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Modul belajar bidang SSW (segera hadir)</span></li>
         </ul>
         <p class="prem-price">Harga: <b>[HARGA]</b></p>
-        <button type="button" class="prem-btn" data-soon="Akses Premium">Lihat paket premium</button>
+        <button type="button" class="prem-btn" data-soon="Paket Materi">Lihat paket materi</button>
       </div>
 
       <h2 class="section-title dim">Kategori Lainnya</h2>
@@ -1358,9 +1358,9 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
   var VK_SSW_TOP = 3;   /* 3 bidang teratas tampil di "Akses unggulan" */
   function vkSswItem(s){
     /* SSW tanpa versi gratis: semua bidang tampil terkunci, tapi tetap bisa diklik.
-       Bidang yang datanya sudah ada membuka kartu latihan dalam keadaan terkunci (ajakan Premium). */
+       Bidang yang datanya sudah ada membuka kartu latihan dalam keadaan terkunci (ajakan beli Paket Materi). */
     if (VK_SSW_SIAP.indexOf(s[1]) >= 0) return '<button type="button" class="vk-item locked" data-vk-src="s:' + esc(s[1]) + '"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>'
-      + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small></span><span class="pill">Premium</span></button>';
+      + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small></span><span class="pill">Berbayar</span></button>';
     return '<button type="button" class="vk-item locked" data-soon="' + esc(s[0]) + '"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>'
       + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small></span><span class="pill">Segera</span></button>';
   }
@@ -1477,11 +1477,11 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
       if (lockBox){
         lockBox.hidden = !on;
         if (on) lockBox.innerHTML = (kind === 'ssw'
-            ? '<b>' + esc(T('Istilah kerja SSW khusus Akses Premium')) + '</b>'
-              + '<p>' + esc(T('Latihan istilah kerja SSW tidak punya versi gratis. Buka dengan Akses Premium, atau pilih N5/N4 untuk latihan gratis.')) + '</p>'
+            ? '<b>' + esc(T('Istilah kerja SSW termasuk Paket Materi')) + '</b>'
+              + '<p>' + esc(T('Latihan istilah kerja SSW tidak punya versi gratis. Beli Paket Materi bidang ini, atau pilih N5/N4 untuk latihan gratis.')) + '</p>'
             : '<b>' + esc(T('Latihan gratis hari ini sudah habis')) + '</b>'
-              + '<p>' + esc(T('Kamu sudah menjawab ' + VK_FREE + ' soal hari ini. Latihan gratis dibuka lagi besok, atau buka semua latihan dengan Akses Premium.')) + '</p>')
-          + '<a href="#latihan" class="vk-lock-btn" data-prem>' + esc(T('Lihat Akses Premium')) + '</a>';
+              + '<p>' + esc(T('Kamu sudah menjawab ' + VK_FREE + ' soal hari ini. Latihan gratis dibuka lagi besok, atau latihan tanpa batas dengan Paket Materi.')) + '</p>')
+          + '<a href="#latihan" class="vk-lock-btn" data-prem>' + esc(T('Lihat Paket Materi')) + '</a>';
       }
       ['label', 'stem', 'opts'].forEach(function(s){ $(s).hidden = on; });
       $('next').hidden = on;
@@ -1538,7 +1538,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
   document.addEventListener('kisi:lang', vkQuotaPaint);
   /* pindah halaman: kartu yang masih menampilkan soal ikut terkunci jika jatah sudah habis */
   window.addEventListener('hashchange', function(){ vkHub.refresh(); vkHero.refresh(); vkQuotaPaint(); });
-  /* tombol "Lihat Akses Premium" di kartu yang terkunci: buka menu Latihan lalu gulir ke kartu Premium */
+  /* tombol "Lihat Paket Materi" di kartu yang terkunci: buka menu Latihan lalu gulir ke kartu Paket Materi */
   document.addEventListener('click', function(e){
     var a = e.target.closest && e.target.closest('[data-prem]'); if (!a) return;
     e.preventDefault();
@@ -1554,7 +1554,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
     if (vkDataState === 2){
       var siap = VK_SSW.filter(function(s){ return VK_SSWDATA[s[1]]; }), belum = VK_SSW.length - siap.length;
       h += '<optgroup label="' + esc(T('Istilah kerja SSW')) + '">' + siap.map(function(s){
-        return '<option value="s:' + esc(s[1]) + '">' + esc(s[1]) + (window.KN && KN.lang === 'ja' ? '' : ' · ' + esc(T(s[0]))) + ' (' + esc(T('Premium')) + ')</option>';
+        return '<option value="s:' + esc(s[1]) + '">' + esc(s[1]) + (window.KN && KN.lang === 'ja' ? '' : ' · ' + esc(T(s[0]))) + ' (' + esc(T('Berbayar')) + ')</option>';
       }).join('') + (belum ? '<option disabled>' + esc(T('+ ' + belum + ' bidang lain segera hadir')) + '</option>' : '') + '</optgroup>';
     }
     vkSrc.innerHTML = h; vkSrc.value = cur; if (vkSrc.value !== cur) vkSrc.value = 'all';
