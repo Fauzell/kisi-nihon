@@ -211,9 +211,29 @@ footer .lockup .sub{font-size:8px}
 .word rt{font-size:.55em}
 .banner{height:150px;border-radius:var(--r-3);border:1.5px dashed var(--line3);background:var(--card);color:var(--muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:0 24px}
 .banner b{color:var(--ink)}
-.dots{display:flex;justify-content:center;gap:6px;padding-top:8px}
-.dots span{width:6px;height:6px;border-radius:3px;background:var(--line3)}
-.dots span:first-child{width:21px;background:var(--red)}
+.promo{display:grid;gap:var(--s-1)}
+.pr-track{display:grid;grid-auto-flow:column;grid-auto-columns:100%;gap:var(--s-3);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:var(--r-3);overscroll-behavior-x:contain}
+.pr-track::-webkit-scrollbar{display:none}
+.pr-track:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.pr-slide{scroll-snap-align:start;min-height:150px;padding:var(--s-4) var(--s-5);border-radius:var(--r-3);display:flex;flex-direction:column;align-items:flex-start;gap:var(--s-1)}
+.pr-k{font:700 var(--t-xs)/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase}
+.pr-h{font:800 var(--t-lg)/1.2 var(--f-head);letter-spacing:.01em}
+.pr-d{font-size:var(--t-sm);line-height:1.45}
+.pr-cta{margin-top:auto;display:inline-flex;align-items:center;min-height:var(--tap);padding:0 var(--s-4);border-radius:var(--r-1);font:700 var(--t-sm) var(--f-body);text-decoration:none}
+.pr-dark{background:var(--dark);color:var(--on-dark);border:1.5px solid var(--dark-edge)}
+.pr-dark .pr-k{color:var(--on-dark-acc)}
+.pr-dark .pr-cta{background:var(--red);color:var(--on-red)}
+.pr-red{background:var(--red);color:var(--on-red)}
+.pr-red .pr-k{color:var(--on-red);opacity:.85}
+.pr-red .pr-cta{background:var(--on-red);color:var(--red)}
+.pr-light{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+.pr-light .pr-k{color:var(--acc)}
+.pr-light .pr-d{color:var(--muted)}
+.pr-light .pr-cta{background:var(--ink);color:var(--bg)}
+.dots{display:flex;justify-content:center;gap:0}
+.pr-dot{width:var(--s-6);height:var(--tap);display:grid;place-items:center;border:0;background:transparent;padding:0;cursor:pointer}
+.pr-dot::before{content:"";width:6px;height:6px;border-radius:3px;background:var(--line3);transition:width .2s,background .2s}
+.pr-dot[aria-current="true"]::before{width:21px;background:var(--red)}
 .wa-toggle{width:100%;min-height:44px;padding:0;border:0;background:transparent;color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:12px;text-align:left;font:inherit}
 .wa-ico{width:42px;height:42px;border-radius:var(--r-2);background:var(--wa);color:#FFFFFF;display:flex;align-items:center;justify-content:center;flex:none}
 .wa-toggle .t{flex:1;display:flex;flex-direction:column}
@@ -643,13 +663,28 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
       </div>
     </section>
 
-    <section aria-label="Info dan promo">
-      <div class="banner">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>
-        <b>[Banner info / promo]</b>
-        <span style="font-size:11px">Gambar 1200×500 · bisa digeser (slider)</span>
+    <section class="promo" aria-label="Info dan promo" aria-roledescription="carousel">
+      <div class="pr-track" id="pr-track" tabindex="0">
+        <div class="pr-slide pr-dark" role="group" aria-roledescription="slide" aria-label="1 dari 3">
+          <span class="pr-k">Paket 1</span>
+          <b class="pr-h">JFT + 1 bidang SSW</b>
+          <span class="pr-d">Simulasi JFT lengkap dan materi satu bidang SSW pilihanmu.</span>
+          <a href="#paket" class="pr-cta">Lihat paket</a>
+        </div>
+        <div class="pr-slide pr-red" role="group" aria-roledescription="slide" aria-label="2 dari 3">
+          <span class="pr-k">Paket 2</span>
+          <b class="pr-h">2 bidang SSW: utama dan cadangan</b>
+          <span class="pr-d">Bidang cadangan siap saat penerimaan bidang utama ditutup.</span>
+          <a href="#paket" class="pr-cta">Lihat paket</a>
+        </div>
+        <div class="pr-slide pr-light" role="group" aria-roledescription="slide" aria-label="3 dari 3">
+          <span class="pr-k">Gratis</span>
+          <b class="pr-h">Coba Demo Simulasi JFT</b>
+          <span class="pr-d">4 sesi · 12 soal · 15 menit, dengan sistem ujian yang sama.</span>
+          <a href="jft/index.html?demo" class="pr-cta">Coba Demo</a>
+        </div>
       </div>
-      <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="dots" id="pr-dots"><button type="button" class="pr-dot" data-i="0" aria-label="Promo 1" aria-current="true"></button><button type="button" class="pr-dot" data-i="1" aria-label="Promo 2"></button><button type="button" class="pr-dot" data-i="2" aria-label="Promo 3"></button></div>
     </section>
 
     <section class="panel" style="padding:13px 16px">
@@ -1389,6 +1424,24 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
       var io = new IntersectionObserver(function(en){ if (en[0].isIntersecting){ b.classList.add('nudge'); io.disconnect(); } }, { threshold: 0.6 });
       io.observe(b);
     }
+  })();
+
+  /* Beranda: slider promo (geser dengan jari, ketuk titik, berganti otomatis tiap 5 detik) */
+  (function(){
+    var tr = document.getElementById('pr-track'); if (!tr) return;
+    var dots = [].slice.call(document.querySelectorAll('#pr-dots .pr-dot')), n = dots.length, cur = 0, timer = null, hold = false;
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function paint(i){ cur = i; dots.forEach(function(d, k){ if (k === i) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); }); }
+    function go(i, smooth){ i = (i + n) % n; tr.scrollTo({ left: i * tr.clientWidth, behavior: smooth && !reduce ? 'smooth' : 'instant' }); paint(i); }
+    var st; tr.addEventListener('scroll', function(){ clearTimeout(st); st = setTimeout(function(){ paint(Math.round(tr.scrollLeft / tr.clientWidth)); }, 60); }, { passive: true });
+    dots.forEach(function(d){ d.addEventListener('click', function(){ go(+d.getAttribute('data-i'), true); restart(); }); });
+    function visible(){ return !document.hidden && !tr.closest('[hidden]') && tr.clientWidth > 0; }
+    function restart(){ clearInterval(timer); if (reduce) return; timer = setInterval(function(){ if (!hold && visible()) go(cur + 1, true); }, 5000); }
+    ['pointerdown', 'focusin', 'mouseenter'].forEach(function(ev){ tr.addEventListener(ev, function(){ hold = true; }); });
+    ['pointerup', 'focusout', 'mouseleave'].forEach(function(ev){ tr.addEventListener(ev, function(){ hold = false; restart(); }); });
+    tr.addEventListener('keydown', function(e){ if (e.key === 'ArrowRight'){ e.preventDefault(); go(cur + 1, true); } else if (e.key === 'ArrowLeft'){ e.preventDefault(); go(cur - 1, true); } });
+    window.addEventListener('resize', function(){ go(cur, false); });
+    restart();
   })();
 
   var toast = document.getElementById('toast'), toastT;
