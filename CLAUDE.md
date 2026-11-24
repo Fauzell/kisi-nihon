@@ -51,7 +51,7 @@ Semua halaman memakai satu file gaya bersama: `web/assets/kisi.css`. Halaman bar
 
 **Ikon (satu arti, satu ikon, di semua halaman).** Ujian/latihan soal = papan klip bercentang · kosakata = huruf 語 dalam kotak (`.glyph`) · kanji = huruf 字 dalam kotak · modul SSW = tas kerja · paket = kotak · beranda = rumah · profil = orang · terkunci = gembok. Ikon garis 24×24, stroke 1.8–2, warna `currentColor`.
 
-**Mode gelap.** Satu kunci untuk semua halaman: localStorage `kisi-theme`. Jika belum ada, ikuti `prefers-color-scheme`. Semua warna sudah punya versi gelap di `kisi.css`. Ikon tombol tema: **bulan saat terang, matahari saat gelap** (keputusan pemilik). Ganti tema lewat `kisiFlip(tombol, ganti)` di `lindung.js`: warna baru menyebar melingkar dari tombol (View Transitions) dan ikon berputar masuk; reduced motion langsung ganti.
+**Mode gelap.** Satu kunci untuk semua halaman: localStorage `kisi-theme`. Jika belum ada, ikuti `prefers-color-scheme`. Semua warna sudah punya versi gelap di `kisi.css`. Ikon tombol tema: **bulan saat terang, matahari saat gelap** (keputusan pemilik). Ganti tema lewat `kisiFlip(tombol, ganti)` di `lindung.js`: cukup ikon berputar masuk; tanpa efek halaman penuh demi kinerja (keputusan pemilik); reduced motion langsung ganti.
 
 **Sentuhan.** Semua tombol dan tautan minimal 44 × 44 px (`--tap`). Atribut `hidden` selalu menyembunyikan elemen.
 

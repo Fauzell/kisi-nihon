@@ -99,23 +99,15 @@
   });
 })();
 
-/* ---------- ganti tema dengan animasi (dipakai semua halaman) ----------
-   kisiFlip(tombol, ganti): ganti() mengubah data-theme. Bila browser mendukung
-   View Transitions, warna baru menyebar melingkar dari tombol yang ditekan;
-   ikon matahari/bulan berputar masuk. prefers-reduced-motion: langsung ganti. */
+/* ---------- ganti tema (dipakai semua halaman) ----------
+   kisiFlip(tombol, ganti): ganti() mengubah data-theme, lalu ikon matahari/bulan
+   berputar masuk (hanya ikon kecil, ringan di HP). Sengaja tanpa efek halaman penuh
+   (View Transitions) demi kinerja, keputusan pemilik. Reduced motion: tanpa putaran. */
 window.kisiFlip = function(btn, ganti){
   var root = document.documentElement;
-  var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (calm){ ganti(); return; }
+  ganti();
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   root.classList.add('th-go');
   clearTimeout(window.kisiFlip._t);
-  window.kisiFlip._t = setTimeout(function(){ root.classList.remove('th-go'); }, 700);
-  if (!document.startViewTransition || !btn || !btn.getBoundingClientRect){ ganti(); return; }
-  var r = btn.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
-  var end = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
-  var vt = document.startViewTransition(ganti);
-  vt.ready.then(function(){
-    root.animate({ clipPath: ['circle(0px at ' + x + 'px ' + y + 'px)', 'circle(' + end + 'px at ' + x + 'px ' + y + 'px)'] },
-      { duration: 450, easing: 'cubic-bezier(.4,0,.2,1)', pseudoElement: '::view-transition-new(root)' });
-  }).catch(function(){});
+  window.kisiFlip._t = setTimeout(function(){ root.classList.remove('th-go'); }, 500);
 };

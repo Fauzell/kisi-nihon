@@ -120,8 +120,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);fo
 h1,h2,h3{text-wrap:balance}
 rt{font:400 .5em var(--f-card);color:var(--muted)}
 
-/* ganti tema: ikon matahari (saat gelap) / bulan (saat terang) berputar masuk, warna menyebar dari tombol */
-::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+/* ganti tema: ikon matahari (saat gelap) / bulan (saat terang) berputar masuk */
 @keyframes th-sun{from{transform:rotate(-120deg) scale(.3);opacity:0}to{transform:none;opacity:1}}
 @keyframes th-moon{from{transform:rotate(60deg) scale(.3);opacity:0}to{transform:none;opacity:1}}
 .th-go .ic-sun:not([hidden]),.th-go .th-sun{animation:th-sun .45s cubic-bezier(.3,1.4,.5,1)}
