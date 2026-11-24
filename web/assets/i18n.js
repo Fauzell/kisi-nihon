@@ -332,6 +332,7 @@
     [/^(\d+) soal · Berbayar$/, '$1問・有料', '$1 questions · Paid'],
     [/^Promo (\d+)$/, 'お知らせ $1', 'Offer $1'],
     [/^(\d+) dari (\d+)$/, '$1 / $2', '$1 of $2'],
+    [/^(\d+) paket · ([\d–]+) soal\/paket · (\d+) menit$/, '$1パック・1パック$2問・$3分', '$1 packages · $2 questions each · $3 min'],
     [/^Soal: (\d+)\/(\d+)$/, '問題：$1/$2', 'Question: $1/$2'],
     [/^Sesi (\d+)\/(\d+) · (.+)$/, 'セクション $1/$2・$3', 'Section $1/$2 · $3'],
     [/^Sesi (\d+) · (.+)$/, 'セクション$1・$2', 'Section $1 · $2'],

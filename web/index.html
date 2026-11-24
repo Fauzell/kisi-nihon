@@ -1102,7 +1102,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
       <div class="vk-list">
         <a href="jft/index.html?demo" class="vk-item">
           <span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/><path d="M8 21h8"/></svg></span>
-          <span class="t"><b>Demo</b><small>2 paket · 12 soal · 15 menit</small></span>
+          <span class="t"><b>Demo</b><small id="demo-info">2 paket · 12 soal/paket · 15 menit</small></span>
           <span class="pill on">Mulai</span>
         </a>
       </div>
@@ -1113,7 +1113,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
         <!--  Simulasi JFT berbayar (seperti SSW): terkunci tapi bisa diklik; yang gratis hanya Demo -->
         <a href="jft/index.html" class="vk-item locked">
           <span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
-          <span class="t"><b>JFT-Basic A2</b><small>Simulasi ujian · 4 sesi · 60 menit</small></span>
+          <span class="t"><b>JFT-Basic A2</b><small id="jft-info">2 paket · 46–48 soal/paket · 60 menit</small></span>
           <span class="pill">Berbayar</span>
         </a>
       </div>
@@ -1465,6 +1465,25 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
     tr.addEventListener('keydown', function(e){ if (e.key === 'ArrowRight'){ e.preventDefault(); go(cur + 1, true); } else if (e.key === 'ArrowLeft'){ e.preventDefault(); go(cur - 1, true); } });
     window.addEventListener('resize', function(){ go(cur, false); });
     restart();
+  })();
+
+  /* Latihan: keterangan paket JFT dan Demo dihitung dari daftar paket (jumlah paket aktif, soal per paket, menit) */
+  (function(){
+    if (!window.KD) return;
+    function info(list){
+      if (!list.length) return null;
+      var n = list.map(function(p){ return p.jumlah; }), lo = Math.min.apply(null, n), hi = Math.max.apply(null, n);
+      return list.length + ' paket · ' + (lo === hi ? lo : lo + '–' + hi) + ' soal/paket · ' + (list[0].menit || 60) + ' menit';
+    }
+    function paint(P){
+      var on = P.filter(function(p){ return p.on && p.jumlah; });
+      [['jft-info', on.filter(function(p){ return !p.demo; })], ['demo-info', on.filter(function(p){ return p.demo; })]].forEach(function(x){
+        var el = document.getElementById(x[0]), s = info(x[1]); if (el && s) el.textContent = window.KN ? KN.t(s) : s;
+      });
+    }
+    var P = null;
+    KD.json('jft/data/index.json', { cache: 'no-cache' }).then(function(d){ P = d; paint(P); }).catch(function(){});
+    document.addEventListener('kisi:lang', function(){ if (P) paint(P); });
   })();
 
   var toast = document.getElementById('toast'), toastT;
