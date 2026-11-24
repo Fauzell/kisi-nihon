@@ -133,6 +133,8 @@
     ['Tanpa akun, kamu tetap bisa mencoba gratis: Demo Simulasi JFT dan latihan kosakata N5–N4 20 soal per hari.','アカウントがなくても無料で試せます：JFT模擬試験デモと、N5〜N4語彙練習（1日20問）。','Without an account you can still try for free: the JFT mock test demo and N5–N4 vocabulary practice (20 questions a day).'],
     ['Lihat paket','パックを見る','See packages'],
     ['Tampilkan lebih sedikit','閉じる','Show less'],
+    ['Mulai simulasi ujian','模擬試験を始める','Start the mock test'],
+    ['Lihat daftar SSW','特定技能の分野一覧','See the SSW fields'],
     ['Jembatan keledai','覚え方のヒント','Memory trick'], ['Cara mengingat','覚え方','How to remember'],
     ['Arti tiap kanji','漢字の意味','Meaning of each kanji'], ['Asal bentuk huruf','字の成り立ち','Origin of the character'],
     ['Kata serapan','外来語','Loanword'], ['Arti gabungan kanji','熟語の成り立ち','Why these kanji'], ['Contoh','例文','Example'], ['Pola ko-so-a-do','こそあど','Ko-so-a-do pattern'], ['Asal kata','語源','Word origin'],
