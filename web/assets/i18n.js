@@ -167,6 +167,8 @@
     ['Coba gratis dulu, tanpa daftar.','まずは登録なしで無料体験。','Try it free first, no sign-up.'],
     ['Coba gratis','無料で試す','Try for free'],
     ['Bidang 外食業 (restoran) tidak ditampilkan: penerimaan baru sedang dihentikan.','外食業は新規受け入れ停止中のため表示していません。','The 外食業 (restaurant) field is not shown: new intake is paused.'],
+    ['Soal latihan orisinal mengikuti format ujian, lengkap dengan furigana dan pembahasan.','試験形式に沿ったオリジナル練習問題。ふりがなと解説つき。','Original practice questions in the exam format, with furigana and explanations.'],
+    ['Format CBT + timer. Bukan skor resmi.','CBT形式＋タイマー。公式スコアではありません。','CBT format + timer. Not an official score.'],
     ['Jembatan keledai','覚え方のヒント','Memory trick'], ['Cara mengingat','覚え方','How to remember'],
     ['Arti tiap kanji','漢字の意味','Meaning of each kanji'], ['Asal bentuk huruf','字の成り立ち','Origin of the character'],
     ['Kata serapan','外来語','Loanword'], ['Arti gabungan kanji','熟語の成り立ち','Why these kanji'], ['Contoh','例文','Example'], ['Pola ko-so-a-do','こそあど','Ko-so-a-do pattern'], ['Asal kata','語源','Word origin'],
