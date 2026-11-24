@@ -87,6 +87,8 @@
   /* Tata letak */
   --max-site:1200px;   /* landing page */
   --max-app:640px;     /* halaman aplikasi (Beranda, Latihan, menu Simulasi) */
+  --max-app-wide:1200px; /* halaman aplikasi di layar ≥1024px: menu samping + 2 kolom */
+  --side-nav:220px;    /* lebar menu samping aplikasi di layar lebar */
   --max-exam:960px;    /* layar ujian */
   --tap:44px;          /* ukuran sentuh minimum */
 }
@@ -167,6 +169,33 @@ body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-i
 .tabbar .in{max-width:var(--max-app);margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
 .tab{min-height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:inherit;font-size:11px;white-space:nowrap;letter-spacing:-.01em;color:var(--muted);text-decoration:none;background:transparent;border:0;cursor:pointer}
 .tab[aria-current="page"]{color:var(--acc);font-weight:700}
+
+/* ---------- Layar lebar (laptop/desktop ≥1024px): bukan tampilan HP yang diperbesar ----------
+   Menu bawah jadi menu samping kiri, isi halaman tab utama memakai 2 kolom,
+   halaman baca (tanpa menu) dibuat rata tengah selebar ±760px. Di HP tidak berubah. */
+@media (min-width:1024px){
+  .app-shell{max-width:var(--max-app-wide);border-left:0;border-right:0}
+  .app-head .in{max-width:var(--max-app-wide)}
+  /* kepala gelap selebar layar: latar penuh di belakang kepala (tinggi kepala 56 px + garis merah 3 px) */
+  body.app::before{content:"";position:fixed;top:0;left:0;right:0;height:56px;background:var(--dark);border-bottom:3px solid var(--red);z-index:49;pointer-events:none}
+  .app-shell:has(> .tabbar){display:grid;grid-template-columns:var(--side-nav) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:var(--s-6)}
+  .app-shell:has(> .tabbar) > .app-head{grid-column:1 / -1;grid-row:1}
+  .app-shell:has(> .tabbar) > .app-main{grid-column:2;grid-row:2;padding-bottom:var(--s-7);padding-right:var(--s-5)}
+  .app-shell > .tabbar{grid-column:1;grid-row:2;position:sticky;top:calc(59px + var(--s-5));align-self:start;bottom:auto;left:auto;right:auto;margin:var(--s-5) 0 0 var(--s-5);background:transparent;border:0;padding:0}
+  .tabbar .in{max-width:none;display:flex;flex-direction:column;gap:var(--s-1);padding:0}
+  .tab{flex-direction:row;justify-content:flex-start;gap:var(--s-3);min-height:var(--tap);padding:0 var(--s-3);border-radius:var(--r-1);font-size:var(--t-md);font-weight:600;color:var(--ink)}
+  .tab:hover{background:var(--sunken)}
+  .tab[aria-current="page"]{background:var(--sunken);color:var(--acc)}
+  .toast{bottom:var(--s-6)}
+  /* halaman tab utama: 2 kolom; judul halaman dan footer selebar penuh */
+  .app-shell:has(> .tabbar) > .app-main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-5);align-content:start;align-items:start}
+  .app-shell:has(> .tabbar) > .app-main > .page-title,
+  .app-shell:has(> .tabbar) > .app-main > .app-copy,
+  .app-shell:has(> .tabbar) > .app-main > .lg-note,
+  .app-shell:has(> .tabbar) > .app-main > .pk-sec{grid-column:1 / -1}
+  /* halaman baca/turunan tanpa menu: rata tengah */
+  .app-shell:not(:has(> .tabbar)) > .app-main{width:100%;max-width:760px;margin-inline:auto}
+}
 
 .toast{position:fixed;left:50%;bottom:calc(150px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px var(--s-4);border-radius:var(--r-pill);font-size:13px;font-weight:600;z-index:70;max-width:calc(100% - 32px);text-align:center}
 

@@ -219,6 +219,7 @@
     ['Semua harga sekali bayar, akses selamanya.','すべて一度の支払いで、ずっと使えます。','All prices are one-time payments with lifetime access.'],
     ['per bidang SSW · sekali bayar, akses selamanya','特定技能1分野あたり・一度の支払いでずっと使える','per SSW field · one payment, lifetime access'],
     ['Akun gratis tetap dapat Demo Simulasi JFT dan latihan kosakata N5–N4 20 soal per hari.','無料アカウントでも、JFT模擬試験デモとN5〜N4語彙練習（1日20問）が使えます。','A free account still gets the JFT mock test demo and N5–N4 vocabulary practice (20 questions a day).'],
+    ['Belajar di HP atau laptop','スマホでもパソコンでも学べる','Study on your phone or laptop'],
     ['Jembatan keledai','覚え方のヒント','Memory trick'], ['Cara mengingat','覚え方','How to remember'],
     ['Arti tiap kanji','漢字の意味','Meaning of each kanji'], ['Asal bentuk huruf','字の成り立ち','Origin of the character'],
     ['Kata serapan','外来語','Loanword'], ['Arti gabungan kanji','熟語の成り立ち','Why these kanji'], ['Contoh','例文','Example'], ['Pola ko-so-a-do','こそあど','Ko-so-a-do pattern'], ['Asal kata','語源','Word origin'],
