@@ -205,6 +205,7 @@
     ['Buat akun gratis, semua latihan langsung terbuka.','無料アカウントを作れば、すべての練習が使えます。','Create a free account and every practice opens up.'],
     ['Tonton iklan, tambah 10 soal','広告を見て10問追加','Watch an ad, get 10 more'],
     ['Iklan berhadiah','動画広告で追加','Rewarded ad'],
+    ['Akses terkunci','ロック中のコース','Locked access'],
     ['Jembatan keledai','覚え方のヒント','Memory trick'], ['Cara mengingat','覚え方','How to remember'],
     ['Arti tiap kanji','漢字の意味','Meaning of each kanji'], ['Asal bentuk huruf','字の成り立ち','Origin of the character'],
     ['Kata serapan','外来語','Loanword'], ['Arti gabungan kanji','熟語の成り立ち','Why these kanji'], ['Contoh','例文','Example'], ['Pola ko-so-a-do','こそあど','Ko-so-a-do pattern'], ['Asal kata','語源','Word origin'],
