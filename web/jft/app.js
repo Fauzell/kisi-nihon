@@ -41,7 +41,7 @@ const ACCOUNT={nama:"Participant",email:"",foto:"",negara:"",lahir:"",jk:"",loka
 async function go(p){if(!p.s){try{p=await loadPack(p)}catch(e){alertLoad();return}}cur=p;rules()}
 function locked(p){
  const o=document.getElementById("paid");if(o)o.remove();
- app.querySelector(".page-title").insertAdjacentHTML("afterend",`<div class="rsm" id="paid" role="status"><b>Paket ${p.n} berbayar</b><small>Simulasi lengkap termasuk Akses JFT-Basic A2. Harga [HARGA], pembelian segera hadir. Coba gratis dulu lewat Demo.</small><div class="cb"><a class="btn" href="?demo">Coba Demo</a><a class="btn ghost" href="../#paket">Lihat paket</a></div></div>`);
+ app.querySelector(".page-title").insertAdjacentHTML("afterend",`<div class="rsm" id="paid" role="status"><b>Paket ${p.n} berbayar</b><small>Simulasi lengkap termasuk Akses JFT-Basic A2: Rp35.000 sekali bayar, akses selamanya. Pembelian segera hadir. Coba gratis dulu lewat Demo.</small><div class="cb"><a class="btn" href="?demo">Coba Demo</a><a class="btn ghost" href="../#paket">Lihat paket</a></div></div>`);
  document.getElementById("paid").scrollIntoView({behavior:"smooth",block:"center"})}
 function alertLoad(){app.insertAdjacentHTML("afterbegin",`<div class="rsm"><b>Paket soal gagal dimuat</b><small>Periksa koneksi internet, lalu muat ulang halaman.</small></div>`)}
 function rules(){

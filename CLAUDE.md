@@ -86,6 +86,8 @@ Mode gelap: pilihan disimpan di localStorage (`kisi-theme`); jika belum ada, iku
 
 ## Keputusan konten
 
+- **Harga (keputusan pemilik, 24 Nov 2026), sekali bayar, akses selamanya:** JFT-Basic A2 Rp35.000 · 1 bidang SSW Rp40.000 · Paket 1 JFT + 1 SSW Rp60.000 · Paket 2 dua SSW Rp70.000. Efek "harga turun" memakai harga coret yang **jujur** = total kalau dibeli terpisah (Rp75.000 → Rp60.000, hemat 20%; Rp80.000 → Rp70.000). Dilarang harga coret palsu atau menaikkan harga lalu dicoret (UU 8/1999 Pasal 9, pidana/denda s.d. Rp2 miliar). Label "Paling hemat" hanya pada paket dengan potongan terbesar. Harga satuan tampil di bawah sebagai pembanding.
+
 - **Kuota gratis (keputusan pemilik):** 20 soal kosakata per hari **per perangkat** untuk pengguna gratis, reset tiap hari. Tambahan kuota lewat **iklan video berhadiah** (tombol "Tonton iklan, tambah 10 soal" hanya di kartu menu Latihan saat jatah habis, bukan di landing; sekarang bertanda segera hadir, aktif di Tahap 2, jumlah bonus +10 masih usulan). Materi berbayar (Simulasi JFT lengkap, SSW, modul) tetap terkunci.
 
 - **Riset pasar (Nov 2026, untuk copywriting):** ±108 ribu WNI pemegang SSW (Juni 2026, nomor 2 setelah Vietnam) dan terus naik. Rasa sakit utama: biaya ujian JFT ±Rp550 ribu per kali, tidak bisa dikembalikan, ujian ulang harus menunggu; banyak gagal karena tidak latihan simulasi penuh. Pesaing: Sore Nihongo (±Rp49 rb/bln), simulasijft.com (Rp75–120 rb), JFT Guru, PDF soal; kelas lengkap jutaan. Pembeda KISI NIHON: furigana + pembahasan bahasa Indonesia, istilah kerja per bidang dengan asal kata, paket bidang utama + cadangan, ringan di HP. Sudut utama: "Jangan sampai bayar ujian JFT dua kali — latihan dulu". Angka biaya ujian jangan ditulis di web (cepat berubah).

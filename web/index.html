@@ -391,6 +391,17 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
 .pk-card>p{margin:0;font-size:var(--t-sm);line-height:1.5;color:var(--muted)}
 .pk-list svg{color:var(--acc)}
 .pk-card .prem-price b{color:var(--ink)}
+.pk-top{display:flex;align-items:center;justify-content:space-between;gap:var(--s-2)}
+.pk-harga{display:grid;gap:2px;padding:var(--s-3) 0 var(--s-1);border-top:1px solid var(--line)}
+.pk-was{font-size:var(--t-sm);color:var(--muted)}
+.pk-was s{text-decoration-thickness:1.5px}
+.pk-now{font:800 var(--t-2xl)/1.1 var(--f-head);color:var(--ink)}
+.pk-save{justify-self:start;margin-top:var(--s-1);padding:2px var(--s-2);border-radius:var(--r-pill);background:var(--good-bg);color:var(--good);font:700 var(--t-xs)/1.6 var(--f-body)}
+.pk-term{font-size:var(--t-xs);color:var(--muted)}
+.pk-sec{display:grid;gap:var(--s-2)}
+.pk-sec .pf-k small{display:block;font-weight:400;font-size:var(--t-xs);color:var(--muted)}
+.pk-v{font:800 var(--t-md) var(--f-head);color:var(--ink)}
+.pk-note{margin:0;font-size:var(--t-xs);color:var(--muted)}
 .lg-note{margin:0;padding:var(--s-3) var(--s-4);border-radius:var(--r-1);background:var(--sunken);font-size:var(--t-sm);color:var(--muted)}
 .lg-body{display:grid;gap:var(--s-2);padding:var(--s-4)}
 .lg-body h3{margin:var(--s-3) 0 0;font:700 var(--t-md)/1.4 var(--f-body);color:var(--ink)}
@@ -856,7 +867,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
     </section>
 
     <section class="panel pk-card" aria-labelledby="pk-a">
-      <span class="pk-k">Paket 1</span>
+      <span class="pk-top"><span class="pk-k">Paket 1</span><span class="pill on">Paling hemat</span></span>
       <h2 id="pk-a">JFT + 1 bidang SSW</h2>
       <p>Untuk persiapan JFT-Basic A2 sekaligus ujian keterampilan satu bidang SSW.</p>
       <ul class="prem-list pk-list">
@@ -865,7 +876,12 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Modul belajar bidang SSW (segera hadir)</span></li>
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Latihan kosakata N5–N4 tanpa batas harian</span></li>
       </ul>
-      <p class="prem-price">Harga: <b>[HARGA]</b></p>
+      <div class="pk-harga">
+        <span class="pk-was"><s>Rp75.000</s> <span>kalau beli terpisah</span></span>
+        <b class="pk-now">Rp60.000</b>
+        <span class="pk-save">Hemat Rp15.000 (20%)</span>
+        <span class="pk-term">Sekali bayar, akses selamanya</span>
+      </div>
       <button type="button" class="prem-btn" data-soon="Pembelian paket">Beli paket</button>
     </section>
 
@@ -879,11 +895,25 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Modul belajar kedua bidang (segera hadir)</span></li>
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Latihan kosakata N5–N4 tanpa batas harian</span></li>
       </ul>
-      <p class="prem-price">Harga: <b>[HARGA]</b></p>
+      <div class="pk-harga">
+        <span class="pk-was"><s>Rp80.000</s> <span>kalau beli terpisah</span></span>
+        <b class="pk-now">Rp70.000</b>
+        <span class="pk-save">Hemat Rp10.000</span>
+        <span class="pk-term">Sekali bayar, akses selamanya</span>
+      </div>
       <button type="button" class="prem-btn" data-soon="Pembelian paket">Beli paket</button>
     </section>
 
-    <p class="lg-note">Tanpa akun, kamu tetap bisa mencoba gratis: Demo Simulasi JFT dan latihan kosakata N5–N4 20 soal per hari.</p>
+    <section class="pk-sec" aria-labelledby="pk-satuan">
+      <h2 class="section-title dim" id="pk-satuan">Beli satuan</h2>
+      <div class="panel pf-list">
+        <button type="button" class="pf-row" data-soon="Pembelian paket"><span class="pf-k">JFT-Basic A2<small>Semua paket simulasi</small></span><span class="pf-v pk-v">Rp35.000</span></button>
+        <button type="button" class="pf-row" data-soon="Pembelian paket"><span class="pf-k">1 bidang SSW<small>Paket Materi per bidang</small></span><span class="pf-v pk-v">Rp40.000</span></button>
+      </div>
+      <p class="pk-note">Semua harga sekali bayar, akses selamanya.</p>
+    </section>
+
+    <p class="lg-note">Akun gratis tetap dapat Demo Simulasi JFT dan latihan kosakata N5–N4 20 soal per hari.</p>
 
     <div class="app-copy">© KISI NIHON · <span lang="ja">日本語学習・試験対策</span></div>
   </main>
@@ -934,7 +964,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
         <h3>4. Versi uji coba</h3>
         <p>Situs ini masih versi uji coba. Akun, login, dan pembayaran belum aktif. Fitur dan isi dapat berubah sewaktu-waktu.</p>
         <h3>5. Pembelian Paket Materi (nanti)</h3>
-        <p>Harga ([HARGA]), cara bayar, dan ketentuan pengembalian dana ([KETENTUAN PENGEMBALIAN DANA]) akan diumumkan di halaman ini sebelum pembelian dibuka.</p>
+        <p>Harga sekali bayar dengan akses selamanya: JFT-Basic A2 Rp35.000, 1 bidang SSW Rp40.000, Paket JFT + 1 bidang SSW Rp60.000, Paket 2 bidang SSW Rp70.000. Cara bayar dan ketentuan pengembalian dana ([KETENTUAN PENGEMBALIAN DANA]) diumumkan di halaman ini sebelum pembelian dibuka.</p>
       </div>
     </section>
 
@@ -1124,7 +1154,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Latihan soal SSW untuk bidang tersebut</span></li>
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Modul belajar bidang SSW (segera hadir)</span></li>
         </ul>
-        <p class="prem-price">Harga: <b>[HARGA]</b></p>
+        <p class="prem-price"><b>Rp40.000</b> <span>per bidang SSW · sekali bayar, akses selamanya</span></p>
         <a href="#paket" class="prem-btn">Lihat paket materi</a>
       </div>
 
