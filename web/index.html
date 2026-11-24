@@ -155,9 +155,15 @@ h1{margin:0;font-family:var(--f-head);font-weight:800;font-size:clamp(34px,6.2vw
 .fields .ja{font-family:var(--f-jp);font-weight:700;font-size:18px;overflow-wrap:anywhere}
 .fields .id{font-size:14px;color:var(--muted)}
 .ssw-note{margin:0;font-size:var(--t-sm);color:var(--muted)}
-.fields li.more{flex-direction:row;align-items:center;background:transparent;border:1px dashed var(--line3);font-size:15px;font-weight:600;color:var(--ink2);padding:0}
-.fields .more-btn{flex:1;align-self:stretch;min-height:var(--tap);padding:14px 18px;border:0;border-radius:var(--r-2);background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer}
-.fields .more-btn:hover{color:var(--ink)}
+.fields li.more{flex-direction:row;align-items:center;background:var(--card);border:1.5px solid var(--red);font-size:15px;font-weight:700;color:var(--acc);padding:0;transition:background .15s}
+.fields li.more:hover{background:var(--sunken)}
+.fields .more-btn{flex:1;align-self:stretch;display:flex;align-items:center;justify-content:space-between;gap:var(--s-2);min-height:var(--tap);padding:14px 18px;border:0;border-radius:var(--r-2);background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.fields .more-chev{flex:none;transition:transform .2s}
+.fields .more-btn[aria-expanded="true"] .more-chev{transform:rotate(180deg)}
+@media (prefers-reduced-motion: no-preference){
+  .fields .more-btn.nudge .more-chev{animation:more-nudge .9s ease-in-out 2}
+}
+@keyframes more-nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
 .fields li.extra[hidden]{display:none}
 .fields li.more.open{order:99}
 
@@ -542,7 +548,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
       <li><span class="ja" lang="ja">農業</span><span class="id">Pertanian</span></li>
       <li><span class="ja" lang="ja">建設</span><span class="id">Konstruksi</span></li>
       <li><span class="ja" lang="ja">ビルクリーニング</span><span class="id">Pembersihan Gedung</span></li>
-      <li class="more"><button type="button" class="more-btn" id="ssw-more" aria-expanded="false">+ 10 bidang lainnya</button></li>
+      <li class="more"><button type="button" class="more-btn" id="ssw-more" aria-expanded="false"><span class="more-t">+ 10 bidang lainnya</span><svg class="more-chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></li>
       <li class="extra" hidden><span class="ja" lang="ja">工業製品製造業</span><span class="id">Manufaktur Produk Industri</span></li>
       <li class="extra" hidden><span class="ja" lang="ja">造船・舶用工業</span><span class="id">Perkapalan dan Industri Maritim</span></li>
       <li class="extra" hidden><span class="ja" lang="ja">自動車整備</span><span class="id">Perawatan Mobil</span></li>
@@ -1376,8 +1382,13 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
       b.setAttribute('aria-expanded', open ? 'true' : 'false');
       li.classList.toggle('open', open);
       document.querySelectorAll('.fields li.extra').forEach(function(x){ x.hidden = !open; });
-      b.textContent = T(open ? 'Tampilkan lebih sedikit' : '+ 10 bidang lainnya');
+      b.querySelector('.more-t').textContent = T(open ? 'Tampilkan lebih sedikit' : '+ 10 bidang lainnya');
     });
+    /* tanda bisa dibuka: panah bergerak 2 kali saat daftar bidang pertama kali terlihat */
+    if ('IntersectionObserver' in window){
+      var io = new IntersectionObserver(function(en){ if (en[0].isIntersecting){ b.classList.add('nudge'); io.disconnect(); } }, { threshold: 0.6 });
+      io.observe(b);
+    }
   })();
 
   var toast = document.getElementById('toast'), toastT;
