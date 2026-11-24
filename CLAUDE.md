@@ -105,6 +105,16 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 - Saat ujian, kunci jawaban tidak boleh dikirim ke browser sebelum ujian selesai
 - Kerjakan bertahap: UI dulu, lalu database dan login, lalu mesin ujian
 
+## Perlindungan materi berbayar (wajib di Tahap 2, keputusan pemilik)
+
+- Modul dan soal hanya di server, dikirim per bab/per soal ke akun yang login dan sudah membeli (bukan file statis, bukan PDF). Kunci jawaban dikirim setelah jawaban dikumpulkan.
+- **1 akun = 1 perangkat.** Login di perangkat baru mengeluarkan perangkat lama atau meminta pindah perangkat; pindah perangkat dibatasi (mis. 1× per 30 hari) atau lewat admin.
+- Batas laju buka bab/soal per jam; akun yang menguras data diblokir sementara.
+- Watermark samar ID/email pembeli di halaman materi.
+- Penghambat ringan: teks tidak bisa dipilih/disalin, klik kanan dan cetak dimatikan, soal dan pilihan diacak.
+- Syarat penggunaan melarang menyalin dan menyebarkan.
+- Catatan jujur untuk pemilik: web tidak bisa 100% mencegah screenshot; blokir screenshot hanya lewat aplikasi Android asli.
+
 ## Yang masih perlu dikerjakan
 
 - [ ] Samakan kartu contoh soal dengan halaman "Latihan Kerja Jepang (Pilot)"
