@@ -1,0 +1,268 @@
+<title>Rencana Modul SSW</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&display=swap">
+<style>
+/* Tata letak: dokumen rencana satu kolom 760px; mockup layar HP berjajar dan membungkus. Token mengikuti merek KISI NIHON. */
+:root{
+  --bg:#F3EFE6; --card:#FBF9F4; --ink:#171717; --ink2:#4A4640; --muted:#6F6A62; --line:#DDD6C8;
+  --red:#A52A32; --acc:#A52A32; --dark:#171717; --on-dark:#F3EFE6; --on-dark-acc:#E8858C;
+  --good:#2F7A45; --good-bg:#E3F0E6; --soft:#EFE8DA;
+  --f-head:'Outfit', system-ui, sans-serif;
+  --f-body:system-ui,-apple-system,"Segoe UI",Roboto,"Hiragino Sans","Noto Sans CJK JP","Noto Sans JP",Meiryo,sans-serif;
+  --f-jp:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans CJK JP","Noto Sans JP",Meiryo,"Yu Gothic",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#171717; --card:#202020; --ink:#F3EFE6; --ink2:#CFC9BE; --muted:#ABA59B; --line:#3A3733;
+  --acc:#E0636B; --dark:#0E0E0E; --good:#7CC48E; --good-bg:#1F3326; --soft:#262320; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#171717; --card:#202020; --ink:#F3EFE6; --ink2:#CFC9BE; --muted:#ABA59B; --line:#3A3733;
+  --acc:#E0636B; --dark:#0E0E0E; --good:#7CC48E; --good-bg:#1F3326; --soft:#262320; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding-block:32px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-head);line-height:1.2;text-wrap:balance;margin:0}
+h1{font-size:39px;font-weight:800;letter-spacing:.01em}
+h2{font-size:25px;font-weight:800;margin-top:48px;padding-left:12px;border-left:4px solid var(--red)}
+h3{font-size:18px;font-weight:700;margin-top:24px}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+.lead{font-size:18px;color:var(--ink2);margin:12px 0 0}
+p{margin:8px 0}
+ul,ol{padding-left:20px;margin:8px 0}
+li{margin:4px 0}
+.jp{font-family:var(--f-jp)}
+ruby rt{font-size:.55em;color:var(--muted)}
+.cek{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--acc);border:1px solid currentColor;border-radius:999px;padding:0 8px;vertical-align:middle}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:16px}
+.rek{background:var(--dark);color:var(--on-dark);border-radius:16px;padding:20px 24px;margin-top:24px}
+.rek b{color:var(--on-dark-acc)}
+.rek ol{margin:8px 0 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+.tw{overflow-x:auto;margin-top:12px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+.opt{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}
+.opt.pick{border:2px solid var(--red)}
+.opt .tag{font-family:var(--f-head);font-weight:800;font-size:20px}
+.opt .pill{display:inline-block;font-size:11px;font-weight:700;background:var(--red);color:#fff;border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+.plus{color:var(--good)} .min{color:var(--acc)}
+/* mockup layar HP */
+.phones{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px}
+.ph{width:236px;max-width:100%;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--bg);font-size:12px;line-height:1.45;flex:none}
+.ph-cap{font-size:12px;color:var(--muted);margin-top:6px;width:236px;max-width:100%}
+.ph-h{background:var(--dark);color:var(--on-dark);border-bottom:3px solid var(--red);padding:10px 12px;display:flex;align-items:center;gap:8px;font-family:var(--f-head);font-weight:800;letter-spacing:.03em;font-size:12px}
+.ph-b{padding:12px;display:flex;flex-direction:column;gap:8px;min-height:330px}
+.ph .k{font-size:9px;font-weight:700;letter-spacing:.1em;color:var(--acc);text-transform:uppercase}
+.ph .t{font-family:var(--f-head);font-weight:800;font-size:15px}
+.row{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px}
+.row .n{flex:1;min-width:0}
+.row small{display:block;color:var(--muted);font-size:10px}
+.dot{width:18px;height:18px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:10px;font-weight:700}
+.dot.ok{background:var(--good);color:#fff}
+.dot.now{border:2px solid var(--red);color:var(--acc)}
+.dot.no{border:1px solid var(--line);color:var(--muted)}
+.bar{height:6px;border-radius:999px;background:var(--soft);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--red)}
+.btn{background:var(--red);color:#fff;border-radius:8px;text-align:center;padding:8px;font-weight:700;margin-top:auto}
+.btn.gh{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.term{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px}
+.term .w{font-family:var(--f-jp);font-size:18px;font-weight:500}
+.ch{border:1px solid var(--line);border-radius:8px;padding:6px 8px;background:var(--card)}
+.ch.ok{border-color:var(--good);background:var(--good-bg)}
+.steps{display:flex;gap:3px}.steps i{flex:1;height:4px;border-radius:2px;background:var(--soft)}.steps i.on{background:var(--red)}
+.lock{opacity:.55}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;font-size:14px}
+.flow span{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+.flow b{color:var(--muted);font-weight:400}
+.src li{font-size:14px}
+a{color:var(--acc)}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.q{background:var(--soft);border-radius:12px;padding:16px 20px;margin-top:16px}
+</style>
+
+<div class="wrap">
+  <div class="kicker">Rencana menu Modul · Tahap 1 → 2</div>
+  <h1>Rencana Modul SSW</h1>
+  <p class="lead">Riset cara bikin modul yang efektif buat calon pekerja SSW, bentuk halamannya, dan opsi yang perlu kamu pilih.</p>
+
+  <div class="rek">
+    <b>Rekomendasi singkat</b>
+    <ol>
+      <li>1 modul = 1 bidang SSW. Isinya bab yang mengikuti cakupan ujian skill resmi bidang itu.</li>
+      <li>1 pelajaran = 1 tujuan, selesai 3–7 menit, dan selalu ditutup kuis pendek.</li>
+      <li>Format: langkah bertahap (opsi C). Di HP tampil per kartu, di laptop tampil sebagai satu halaman.</li>
+      <li>Mulai pilot dari <span class="jp">介護</span> (sudah ada 42 istilah): 1 bab, 5 pelajaran.</li>
+      <li>Tulis ulang dengan bahasa sendiri. Teks resmi cuma jadi acuan isi, jangan disalin.</li>
+    </ol>
+  </div>
+
+  <h2>1. Hasil riset</h2>
+
+  <h3>Bahan resmi sudah ada per bidang</h3>
+  <p>Beberapa bidang punya teks belajar resmi gratis. Ini jadi acuan <em>apa</em> yang diujikan:</p>
+  <div class="tw"><table>
+    <thead><tr><th>Bidang</th><th>Teks resmi</th><th>Bahasa Indonesia?</th></tr></thead>
+    <tbody>
+      <tr><td class="jp">介護</td><td><span class="jp">介護の特定技能評価試験学習テキスト</span> (改訂2版), Kemenkes Jepang (MHLW)</td><td>Perlu dicek</td></tr>
+      <tr><td class="jp">ビルクリーニング</td><td><span class="jp">目指せ！ビルクリーニング特定技能評価試験</span>, MHLW</td><td>Ada</td></tr>
+      <tr><td class="jp">農業</td><td>E-learning <span class="jp">日本の農業を学ぼう</span> (全国農業会議所): 9 teks pertanian tanaman + 4 teks peternakan</td><td>Ada</td></tr>
+      <tr><td class="jp">飲食料品製造業</td><td>Teks belajar edisi 2 + lampiran + daftar istilah (食品産業センター)</td><td>Perlu dicek</td></tr>
+      <tr><td>Bidang lain</td><td>Pedoman ujian per bidang di situs Imigrasi Jepang; sebagian ada contoh soal</td><td>Beragam</td></tr>
+    </tbody>
+  </table></div>
+  <p><span class="cek">PERLU DICEK</span> Teks resmi punya hak cipta. Pakai sebagai acuan cakupan, lalu tulis materi sendiri. Kalau mau dikutip atau dilink, cek dulu aturan pemakaian di tiap situs.</p>
+
+  <h3>Cara belajar yang terbukti efektif</h3>
+  <ul>
+    <li><b>Latihan mengingat lebih kuat dari baca ulang.</b> Di riset Roediger &amp; Karpicke (2006), yang dites ingat lebih lama daripada yang cuma baca ulang. Jadi tiap pelajaran wajib ada kuis.</li>
+    <li><b>Potong kecil (segmenting).</b> Prinsip Mayer: materi dipecah jadi bagian kecil yang dibuka sendiri oleh pembaca, bukan satu teks panjang.</li>
+    <li><b>Buang yang nggak perlu (coherence) dan tandai yang penting (signaling).</b> Cocok dengan minat baca rendah: poin, istilah tebal, gambar sederhana.</li>
+    <li><b>1 tujuan per pelajaran, 3–7 menit.</b> Pelajaran harus punya tujuan, latihan, dan umpan balik. Tanpa itu, isinya cuma "cemilan informasi".</li>
+    <li><b>Diulang berjarak.</b> Istilah yang salah dimunculkan lagi besok dan minggu depan. Ini nyambung dengan ide "Ulangi kata salah" di Beranda.</li>
+  </ul>
+
+  <h3>Bentuk ujian skill yang perlu disiapin</h3>
+  <p>Ujian skill (<span class="jp">技能試験</span>) umumnya terdiri dari teori (<span class="jp">学科</span>) dan praktik atau penilaian situasi (<span class="jp">実技</span>). Soal praktik di CBT biasanya pakai gambar: "mana tindakan yang benar?". Karena itu tiap pelajaran perlu contoh situasi kerja bergambar, bukan cuma hafalan istilah.</p>
+
+  <h2>2. Struktur modul</h2>
+  <div class="flow"><span>Bidang (<span class="jp">介護</span>)</span><b>→</b><span>Bab (±6–10)</span><b>→</b><span>Pelajaran 3–7 menit</span><b>→</b><span>Kuis bab</span><b>→</b><span>Ujian latihan bidang</span></div>
+
+  <h3>Isi 1 pelajaran (6 langkah)</h3>
+  <ol>
+    <li><b>Tujuan:</b> 1 kalimat, misalnya "Kamu bisa membantu pengguna kursi roda turun tangga."</li>
+    <li><b>Istilah kunci:</b> 3–5 kata, lengkap dengan kanji, furigana, arti, dan asal kata (format sama dengan kartu kosakata).</li>
+    <li><b>Penjelasan:</b> maksimal 3 poin pendek dan 1 gambar.</li>
+    <li><b>Situasi kerja:</b> gambar atau dialog pendek, lalu tanya "kalau kamu, apa yang dilakukan?".</li>
+    <li><b>Cek cepat:</b> 2–3 soal dengan format soal ujian. Umpan balik langsung muncul dalam bahasa Indonesia.</li>
+    <li><b>Ringkasan:</b> 3 poin, dan istilah yang salah otomatis masuk daftar ulang.</li>
+  </ol>
+
+  <h2>3. Gambaran halaman</h2>
+  <p>Ini gambaran kasar buat HP. Di laptop, susunannya mengikuti tata letak 2 kolom yang sudah ada.</p>
+
+  <div class="phones">
+    <div>
+      <div class="ph" aria-label="Contoh layar daftar modul">
+        <div class="ph-h">KISI NIHON</div>
+        <div class="ph-b">
+          <div class="k">Modul</div>
+          <div class="t">Modul SSW kamu</div>
+          <div class="row"><span class="jp" style="font-size:16px">介</span><div class="n"><b class="jp">介護</b><small>Bab 2 dari 8 · 25%</small><div class="bar"><i style="width:25%"></i></div></div></div>
+          <div class="k" style="margin-top:6px">Terkunci</div>
+          <div class="row lock"><span>🔒</span><div class="n"><b class="jp">農業</b><small>8 bab · Rp40.000</small></div></div>
+          <div class="row lock"><span>🔒</span><div class="n"><b class="jp">ビルクリーニング</b><small>6 bab · Rp40.000</small></div></div>
+          <div class="btn">Lanjutkan belajar</div>
+        </div>
+      </div>
+      <div class="ph-cap">A. Menu Modul: bidang milikmu di atas, bidang lain terkunci di bawah.</div>
+    </div>
+
+    <div>
+      <div class="ph" aria-label="Contoh layar detail bidang">
+        <div class="ph-h">‹ KISI NIHON</div>
+        <div class="ph-b">
+          <div class="k">介護 · 8 bab</div>
+          <div class="t">Modul Kaigo</div>
+          <div class="bar"><i style="width:25%"></i></div>
+          <div class="row"><span class="dot ok">✓</span><div class="n"><b>1. Dasar kaigo</b><small>5 pelajaran · kuis 90%</small></div></div>
+          <div class="row"><span class="dot now">2</span><div class="n"><b>2. Membantu berpindah</b><small>Pelajaran 2 dari 5</small></div></div>
+          <div class="row"><span class="dot no">3</span><div class="n"><b>3. Makan dan minum</b><small>6 pelajaran · ±30 menit</small></div></div>
+          <div class="row"><span class="dot no">4</span><div class="n"><b>4. Mandi dan kebersihan</b><small>5 pelajaran</small></div></div>
+          <div class="btn">Lanjut: Kursi roda</div>
+        </div>
+      </div>
+      <div class="ph-cap">B. Detail bidang: progres, daftar bab, dan satu tombol "Lanjut".</div>
+    </div>
+
+    <div>
+      <div class="ph" aria-label="Contoh layar pelajaran">
+        <div class="ph-h">✕ &nbsp;2.2 Kursi roda</div>
+        <div class="ph-b">
+          <div class="steps"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></div>
+          <div class="k">Istilah kunci</div>
+          <div class="term"><div class="w"><ruby>車<rt>くるま</rt></ruby>いす</div><small>kursi roda · 車 mobil/roda + いす kursi</small></div>
+          <div class="term"><div class="w"><ruby>段差<rt>だんさ</rt></ruby></div><small>beda tinggi lantai, undakan</small></div>
+          <div class="term"><div class="w">ブレーキをかける</div><small>memasang rem</small></div>
+          <div class="btn">Lanjut</div>
+        </div>
+      </div>
+      <div class="ph-cap">C. Pelajaran per langkah: garis di atas menunjukkan langkah 2 dari 6.</div>
+    </div>
+
+    <div>
+      <div class="ph" aria-label="Contoh layar cek cepat">
+        <div class="ph-h">✕ &nbsp;2.2 Kursi roda</div>
+        <div class="ph-b">
+          <div class="steps"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          <div class="k">Cek cepat 1/3</div>
+          <div class="jp" style="font-size:14px;font-weight:500"><ruby>車<rt>くるま</rt></ruby>いすで<ruby>段差<rt>だんさ</rt></ruby>を<ruby>下<rt>お</rt></ruby>りるとき、どうしますか。</div>
+          <div class="ch jp">A　<ruby>前<rt>まえ</rt></ruby><ruby>向<rt>む</rt></ruby>きで<ruby>下<rt>お</rt></ruby>りる</div>
+          <div class="ch ok jp">B　<ruby>後<rt>うし</rt></ruby>ろ<ruby>向<rt>む</rt></ruby>きで<ruby>下<rt>お</rt></ruby>りる ✓</div>
+          <div class="ch jp">C　<ruby>急<rt>いそ</rt></ruby>いで<ruby>下<rt>お</rt></ruby>りる</div>
+          <small style="color:var(--muted)">Benar! Turun mundur supaya badan pengguna nggak terdorong ke depan.</small>
+        </div>
+      </div>
+      <div class="ph-cap">D. Cek cepat: soal berformat ujian dengan pembahasan bahasa Indonesia. <span class="cek">PERLU DICEK</span></div>
+    </div>
+  </div>
+
+  <h2>4. Opsi yang perlu kamu pilih</h2>
+
+  <h3>Format pelajaran</h3>
+  <div class="opts">
+    <div class="opt"><div class="tag">A · Kartu geser</div><p>Satu layar satu langkah, seperti aplikasi belajar bahasa.</p><p class="plus">+ Paling enak di HP, progres jelas</p><p class="min">− Di laptop terasa sempit, susah dibaca ulang</p></div>
+    <div class="opt"><div class="tag">B · Artikel gulir</div><p>Satu halaman panjang dengan kuis di sela-sela.</p><p class="plus">+ Paling mudah ditulis, enak dibaca ulang</p><p class="min">− Terasa panjang, banyak yang berhenti di tengah</p></div>
+    <div class="opt pick"><div class="tag">C · Langkah bertahap<span class="pill">Saran</span></div><p>Isi sama, tapi dibuka per langkah. HP tampil per kartu, laptop tampil semua.</p><p class="plus">+ Cocok di dua perangkat, data bisa dikirim per langkah (lebih aman)</p><p class="min">− Sedikit lebih rumit dibuat</p></div>
+  </div>
+
+  <h3>Urutan bab</h3>
+  <div class="opts">
+    <div class="opt pick"><div class="tag">Bebas, ada saran urutan<span class="pill">Saran</span></div><p>Semua bab terbuka, tapi tombol "Lanjut" mengarahkan ke bab berikutnya.</p><p class="plus">+ Cocok buat yang ujiannya sudah dekat</p></div>
+    <div class="opt"><div class="tag">Berurutan</div><p>Bab berikutnya baru terbuka setelah kuis bab sebelumnya ≥ 70%.</p><p class="min">− Bikin frustrasi pengguna yang sudah paham</p></div>
+  </div>
+
+  <h3>Media</h3>
+  <div class="opts">
+    <div class="opt pick"><div class="tag">Teks + ilustrasi garis<span class="pill">Saran</span></div><p>Ilustrasi SVG sederhana. Ringan di HP dan susah dicuri utuh.</p></div>
+    <div class="opt"><div class="tag">Foto</div><p>Lebih nyata, tapi berat dan harus foto sendiri (hak cipta).</p></div>
+    <div class="opt"><div class="tag">Video</div><p>Menarik, tapi mahal dibuat, boros kuota, dan mudah direkam ulang.</p></div>
+  </div>
+
+  <h2>5. Cara mengisi dari Google Drive</h2>
+  <div class="flow"><span>1. Inventaris file per bidang</span><b>→</b><span>2. Petakan ke cakupan ujian resmi</span><b>→</b><span>3. Tulis per pelajaran pakai template 6 langkah</span><b>→</b><span>4. Cek bahasa Jepang</span><b>→</b><span>5. Saya masukkan ke web</span></div>
+  <p>Kamu cukup kirim isi per pelajaran lewat chat, misalnya foto catatan atau teks. Saya yang merapikan ke template, menambah furigana, dan membuat soal cek cepat. Sebelum tayang, isi tetap ditandai PERLU DICEK.</p>
+
+  <h2>6. Urutan kerja yang disarankan</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Langkah</th><th>Isi</th><th>Tahap</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Halaman Modul (layar A–D) dengan 1 bab pilot <span class="jp">介護</span>, isi contoh</td><td>1 (sekarang)</td></tr>
+      <tr><td>2</td><td>Kamu cek tampilan dan isi pilot, lalu kita rapikan template</td><td>1</td></tr>
+      <tr><td>3</td><td>Isi semua bab <span class="jp">介護</span>, lalu bidang laris berikutnya</td><td>1–2</td></tr>
+      <tr><td>4</td><td>Materi pindah ke server: dikirim per langkah ke pembeli, plus watermark</td><td>2</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="q">
+    <b>Yang perlu kamu jawab:</b>
+    <ol>
+      <li>Format pelajaran: A, B, atau C?</li>
+      <li>Urutan bab: bebas atau berurutan?</li>
+      <li>Bidang pilot: <span class="jp">介護</span> atau bidang lain?</li>
+    </ol>
+  </div>
+
+  <h2>Referensi</h2>
+  <ul class="src">
+    <li><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/blc_tokuteiginou02.html">MHLW: teks ujian ビルクリーニング, ada versi bahasa Indonesia</a></li>
+    <li><a href="https://www.mhlw.go.jp/content/12000000/001498828.pdf">MHLW: ralat teks ujian 介護 (改訂版/改訂2版)</a></li>
+    <li><a href="https://www.maff.go.jp/j/keiei/foreigner/attach/pdf/250828-35.pdf">MAFF: e-learning 日本の農業を学ぼう, ada versi Indonesia</a></li>
+    <li><a href="https://www.vn.emb-japan.go.jp/files/100217415.pdf">Kedutaan Jepang di Vietnam: daftar bahan belajar per bidang (termasuk 飲食料品製造業)</a></li>
+    <li><a href="https://www.moj.go.jp/isa/applications/ssw/nyuukokukanri01_00135.html">Imigrasi Jepang: pedoman ujian skill per bidang</a></li>
+    <li><a href="https://www.mhlw.go.jp/content/11800000/001658976.pdf">MHLW: rencana perubahan ujian per bidang</a></li>
+    <li><a href="https://psychology.ecu.edu/wp-content/pv-uploads/sites/216/2019/03/Roediger-Karpicke-2006.pdf">Roediger &amp; Karpicke (2006): Test-Enhanced Learning</a></li>
+    <li><a href="https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf">Mayer: prinsip desain materi multimedia (segmenting, signaling, coherence)</a></li>
+    <li><a href="https://www.rti.org/insights/top-five-tips-ensure-effective-microlearning">RTI: tips microlearning yang efektif</a></li>
+    <li><a href="https://journals.bme.hu/oee/article/download/41662/24146?inline=1">Sachdeva: risiko microlearning tanpa tujuan dan latihan</a></li>
+  </ul>
+</div>
