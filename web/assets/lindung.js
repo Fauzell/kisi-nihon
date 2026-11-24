@@ -8,6 +8,30 @@
    - Perlindungan utama materi berbayar ada di server (Tahap 2): isi dikirim per bab
      hanya ke pembeli, 1 akun 1 perangkat, watermark, dan batas laju.
    ========================================================================== */
+/* ---------- data tersandi ----------
+   Saat deploy (tools/build.mjs), data soal (jft/data/*.json → *.dat) dan data kosakata
+   (assets/kosakata-*.js) disandikan supaya tidak terbaca sebagai teks biasa.
+   KD(teks) membuka sandi; KD.json(alamat) memuat file data (.dat bila tersandi, .json bila belum).
+   ENC dan KEY diisi oleh skrip build; di folder web/ (pengembangan) ENC = false. */
+(function(){
+  var ENC = false, KEY = 7;
+  /* sandi ringan per huruf: ukuran file tetap kecil setelah dikompres server */
+  function KD(s){
+    var out = [], step = 8192;
+    for (var i = 0; i < s.length; i += step){
+      var part = s.slice(i, i + step), a = new Array(part.length);
+      for (var j = 0; j < part.length; j++) a[j] = part.charCodeAt(j) ^ KEY;
+      out.push(String.fromCharCode.apply(null, a));
+    }
+    return JSON.parse(out.join(''));
+  }
+  KD.json = function(url, opt){
+    if (!ENC) return fetch(url, opt).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); });
+    return fetch(url.replace(/\.json$/, '.dat'), opt).then(function(r){ if (!r.ok) throw new Error(r.status); return r.text(); }).then(KD);
+  };
+  window.KD = KD;
+})();
+
 (function(){
   var root = document.documentElement;
   root.classList.add('lindung');

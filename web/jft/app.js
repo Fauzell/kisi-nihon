@@ -5,8 +5,8 @@ const DEMO=new URLSearchParams(location.search).has("demo");  // jft/index.html?
 const MENIT=p=>p.menit||60;
 let P=[];                 // daftar paket dari data/index.json
 const PK={};              // cache paket yang sudah dimuat
-async function loadIndex(){const r=await fetch("data/index.json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);P=await r.json()}
-async function loadPack(e){if(PK[e.n])return PK[e.n];const r=await fetch("data/"+e.file,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);const p=await r.json();p.on=e.on;p.menit=e.menit;p.demo=e.demo;PK[e.n]=p;return p}
+async function loadIndex(){P=await KD.json("data/index.json",{cache:"no-cache"})}
+async function loadPack(e){if(PK[e.n])return PK[e.n];const p=await KD.json("data/"+e.file,{cache:"no-cache"});p.on=e.on;p.menit=e.menit;p.demo=e.demo;PK[e.n]=p;return p}
 const SN=["Moji","Kaiwa","Chōkai","Dokkai"];
 const L=["Sesi 1 · 文字と語彙 / Moji to Goi","Sesi 2 · 会話と表現 / Kaiwa to Hyōgen","Sesi 3 · 聴解 / Chōkai","Sesi 4 · 読解 / Dokkai"];
 const app=document.getElementById("app");

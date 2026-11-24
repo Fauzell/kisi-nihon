@@ -59,7 +59,9 @@ Semua halaman memakai satu file gaya bersama: `web/assets/kisi.css`. Halaman bar
 
 ## Isi folder
 
-- `web/` — prototipe situs statis yang bisa langsung di-hosting (Netlify: base dan publish directory `web`).
+- `web/` — sumber situs statis (yang diedit). **Netlify tidak menayangkan `web/` langsung**: `npm ci && npm run build` menjalankan `tools/build.mjs` yang menyalin `web/` ke `dist/` (yang ditayangkan), menyandikan data soal (`jft/data/*.json` → `*.dat`) dan data kosakata (`assets/kosakata-*.js`, lewat `KD()` di `assets/lindung.js`), mengacak semua JS milik sendiri (javascript-obfuscator 4.1.1; `assets/vendor/` tidak diubah), dan membuang komentar HTML/CSS. Kunci sandi acak setiap build. Uji perubahan penting juga di `dist/` (bukan hanya `web/`). Artifact pratinjau tetap dibangun dari `web/`.
+- `netlify.toml` — perintah build, publish `dist`, dan header keamanan (CSP dengan `frame-ancestors 'none'`, X-Frame-Options, HSTS, nosniff, Permissions-Policy, X-Robots-Tag noai). Kalau menambah sumber eksternal (CDN, API, pembayaran), tambahkan hostnya ke CSP.
+- `web/robots.txt` — memblokir robot AI/pengumpul data dan `/jft/data/`.
   - `web/index.html` — landing page, Beranda (`#beranda`), Latihan kosakata (`#latihan`), Masuk/Daftar (`#masuk`, `#daftar`, tampilan saja tanpa server), Profil (`#profil`), dan Ubah profil (`#ubah-profil`, data akun + data sertifikat, dibuka dari tombol Ubah) dalam satu file. Paket (`#paket`, tab utama: Paket 1 = JFT + 1 bidang SSW, Paket 2 = 2 bidang SSW utama dan cadangan, harga [HARGA], tombol beli segera hadir), Syarat dan privasi (`#syarat`, draf berbahasa Indonesia, pengelola ditulis "Tim KISI NIHON", kontak lewat formulir saran; placeholder [HARGA], [KETENTUAN PENGEMBALIAN DANA]; perbarui setiap kali data yang disimpan/dikirim berubah, PERLU DICEK ahli hukum). Profil punya formulir "Saran dan masukan" (Netlify Forms, nama form `saran`; kiriman dibaca di Netlify → Forms; form detection sudah diaktifkan di proyek Netlify).
   - `web/assets/kisi.css` — sistem desain bersama (lihat di atas).
 
