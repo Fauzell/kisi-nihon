@@ -341,7 +341,10 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
 .prem-price{margin:0;font-size:var(--t-sm)}
 .prem-btn{min-height:var(--tap);border:0;border-radius:var(--r-1);background:var(--red);color:var(--on-red);font:700 var(--t-md) var(--f-body);cursor:pointer}
 .prem-btn:hover{background:var(--red-hover)}
-.sr-form{display:grid;gap:var(--s-4);padding:var(--s-4)}
+.sr-form{display:grid;gap:var(--s-4);padding:var(--s-4);border-top:1px solid var(--line)}
+.sr-form[hidden]{display:none}
+.sr-chev{transition:transform .2s}
+.sr-tg[aria-expanded="true"] .sr-chev{transform:rotate(180deg)}
 .sr-form textarea,.sr-form select{width:100%;padding:var(--s-3);border:1.5px solid var(--line3);border-radius:var(--r-1);background:var(--surface);color:var(--ink);font:400 var(--t-md)/1.5 var(--f-body)}
 .sr-form select{min-height:48px;padding-block:0}
 .sr-form textarea{min-height:120px;resize:vertical}
@@ -699,7 +702,9 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
     <section class="pf-sec" aria-labelledby="pf-s5">
       <h2 class="section-title" id="pf-s5">Saran dan masukan</h2>
       <!-- Netlify Forms: dikenali saat deploy (data-netlify), kiriman tersimpan di Netlify → Forms → saran -->
-      <form class="panel sr-form" name="saran" id="sr-form" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+      <div class="panel pf-list sr-box">
+      <button type="button" class="pf-row sr-tg" id="sr-tg" aria-expanded="false" aria-controls="sr-form"><span class="pf-k">Tulis saran atau laporkan soal yang keliru</span><svg class="pf-chev sr-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <form class="sr-form" name="saran" id="sr-form" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate hidden>
         <input type="hidden" name="form-name" value="saran">
         <p class="sr-hp" aria-hidden="true"><label>Jangan diisi <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <div class="au-field">
@@ -723,6 +728,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
         <button type="submit" class="au-submit" id="sr-kirim">Kirim saran</button>
         <p class="sr-msg" id="sr-msg" role="status" hidden></p>
       </form>
+      </div>
     </section>
 
     <section class="pf-sec" aria-labelledby="pf-s4">
@@ -1188,6 +1194,12 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
   /* ---------- Saran dan masukan (Profil): dikirim ke Netlify Forms ---------- */
   (function(){
     var f = document.getElementById('sr-form'); if (!f) return;
+    var tg = document.getElementById('sr-tg');
+    tg.addEventListener('click', function(){
+      var open = tg.getAttribute('aria-expanded') !== 'true';
+      tg.setAttribute('aria-expanded', open ? 'true' : 'false'); f.hidden = !open;
+      if (open) document.getElementById('sr-jenis').focus({ preventScroll: true });
+    });
     var isi = document.getElementById('sr-isi'), err = document.getElementById('sr-err'), msg = document.getElementById('sr-msg'), btn = document.getElementById('sr-kirim');
     var T = function(s){ return window.KN ? KN.t(s) : s; };
     function show(cls, s){ msg.className = 'sr-msg ' + cls; msg.textContent = T(s); msg.hidden = false; }

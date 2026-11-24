@@ -109,6 +109,7 @@
     ['Istilah kerja SSW termasuk Paket Materi','特定技能の仕事用語は教材パックに含まれます','SSW work terms are part of the material pack'],
     ['Latihan istilah kerja SSW tidak punya versi gratis. Beli Paket Materi bidang ini, atau pilih N5/N4 untuk latihan gratis.','特定技能の仕事用語には無料版がありません。この分野の教材パックを購入するか、無料練習はN5/N4を選んでください。','SSW work terms have no free version. Buy the material pack for this field, or choose N5/N4 for free practice.'],
     ['Berbayar','有料','Paid'],
+    ['Tulis saran atau laporkan soal yang keliru','ご意見・問題の誤りを送る','Send a suggestion or report a wrong question'],
     ['Jembatan keledai','覚え方のヒント','Memory trick'], ['Cara mengingat','覚え方','How to remember'],
     ['Arti tiap kanji','漢字の意味','Meaning of each kanji'], ['Asal bentuk huruf','字の成り立ち','Origin of the character'],
     ['Kata serapan','外来語','Loanword'], ['Arti gabungan kanji','熟語の成り立ち','Why these kanji'], ['Contoh','例文','Example'], ['Pola ko-so-a-do','こそあど','Ko-so-a-do pattern'], ['Asal kata','語源','Word origin'],
