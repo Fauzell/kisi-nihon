@@ -60,7 +60,7 @@ Semua halaman memakai satu file gaya bersama: `web/assets/kisi.css`. Halaman bar
 ## Isi folder
 
 - `web/` — prototipe situs statis yang bisa langsung di-hosting (Netlify: base dan publish directory `web`).
-  - `web/index.html` — landing page, Beranda (`#beranda`), Latihan kosakata (`#latihan`), Masuk/Daftar (`#masuk`, `#daftar`, tampilan saja tanpa server), Profil (`#profil`), dan Ubah profil (`#ubah-profil`, data akun + data sertifikat, dibuka dari tombol Ubah) dalam satu file. Syarat dan privasi (`#syarat`, draf berbahasa Indonesia, placeholder [NAMA PENGELOLA], [KONTAK], [HARGA], [KETENTUAN PENGEMBALIAN DANA]; perbarui setiap kali data yang disimpan/dikirim berubah, PERLU DICEK ahli hukum). Profil punya formulir "Saran dan masukan" (Netlify Forms, nama form `saran`; kiriman dibaca di Netlify → Forms; form detection sudah diaktifkan di proyek Netlify).
+  - `web/index.html` — landing page, Beranda (`#beranda`), Latihan kosakata (`#latihan`), Masuk/Daftar (`#masuk`, `#daftar`, tampilan saja tanpa server), Profil (`#profil`), dan Ubah profil (`#ubah-profil`, data akun + data sertifikat, dibuka dari tombol Ubah) dalam satu file. Syarat dan privasi (`#syarat`, draf berbahasa Indonesia, pengelola ditulis "Tim KISI NIHON", kontak lewat formulir saran; placeholder [HARGA], [KETENTUAN PENGEMBALIAN DANA]; perbarui setiap kali data yang disimpan/dikirim berubah, PERLU DICEK ahli hukum). Profil punya formulir "Saran dan masukan" (Netlify Forms, nama form `saran`; kiriman dibaca di Netlify → Forms; form detection sudah diaktifkan di proyek Netlify).
   - `web/assets/kisi.css` — sistem desain bersama (lihat di atas).
   - `web/admin/` — prototipe dashboard admin (baca saja): ringkasan, bank soal (cari/filter/kunci/pembahasan), paket ujian, pengguna dan hasil (butuh server). Membaca data dari `web/jft/data/`.
   - `web/jft/` — Simulasi JFT-Basic A2: `index.html`, `style.css`, `app.js`, `data/index.json` (daftar paket) dan `data/<paket>.json` (satu file per paket soal). Paket dengan `"demo":1` (Demo 1, Demo 2: 3 soal per sesi dari Kuroi/Kutsushita, `"menit":15`) hanya tampil di `jft/index.html?demo` (tombol Demo di menu Latihan) dan tidak dihitung di bank soal admin. Dibuka lewat http/https, bukan langsung dari file.
@@ -86,6 +86,7 @@ Mode gelap: pilihan disimpan di localStorage (`kisi-theme`); jika belum ada, iku
 - Model jualan: bukan langganan "premium", tapi **Paket Materi per bidang SSW** berisi latihan kosakata N5–N4 tanpa batas, latihan istilah kerja bidang itu, latihan soal SSW bidang itu, dan modul (nanti). Akses Simulasi JFT dijual terpisah. Pengguna gratis: kosakata N5–N4 20 soal/hari, SSW tanpa versi gratis.
 
 - 外食業 (restoran) TIDAK ditampilkan: penerimaan SSW baru dihentikan sejak 13 April 2026 karena batas 50.000 orang. Rencana pemerintah: dapur rumah sakit/panti lansia pindah ke 飲食料品製造業 dan dibuka lagi April 2027. Cek ulang status ini sebelum rilis.
+- Pemilik ingin tetap anonim: jangan tampilkan nama, asal, atau data pribadi pemilik di situs. Pengelola selalu ditulis "Tim KISI NIHON"; kontak lewat formulir Saran dan masukan.
 - Belum ada data harga, testimoni, atau kontak. Jangan mengarang; pakai placeholder seperti [HARGA].
 - Soal audio (聴解) belum dibuat.
 
