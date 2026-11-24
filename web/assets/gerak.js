@@ -87,6 +87,25 @@
     if (!kh.hidden) gsap.from(kh, Object.assign({ autoAlpha: 0, duration: FAST, ease: EASE, clearProps: 'all' }, move({ y: 6 })));
   }).observe(kh, { attributes: true, attributeFilter: ['hidden'] });
 
+  /* 5. buka-tutup: isi yang baru muncul masuk lembut (bidang SSW lainnya, formulir saran) */
+  document.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('#ssw-more, #sr-tg');
+    if (!b || b.getAttribute('aria-expanded') !== 'true') return;
+    if (b.id === 'ssw-more'){
+      var items = document.querySelectorAll('.fields li.extra:not([hidden])');
+      gsap.from(items, Object.assign({ autoAlpha: 0, duration: 0.3, ease: EASE, stagger: 0.03, clearProps: 'all' }, move({ y: 10 })));
+    } else {
+      var f = document.getElementById('sr-form');
+      if (f) gsap.from(f.children, Object.assign({ autoAlpha: 0, duration: FAST, ease: EASE, stagger: 0.04, clearProps: 'all' }, move({ y: 8 })));
+    }
+  });
+  /* 6. kartu kosakata terkunci (jatah habis / SSW berbayar): pesan muncul lembut */
+  new MutationObserver(function(list){
+    list.forEach(function(m){ [].forEach.call(m.addedNodes, function(n){
+      if (n.nodeType === 1 && n.classList && n.classList.contains('vk-lock')) gsap.from(n, Object.assign({ autoAlpha: 0, duration: FAST, ease: EASE, clearProps: 'all' }, move({ y: 8 })));
+    }); });
+  }).observe(document.body, { childList: true, subtree: true });
+
   /* ---------- gerak dikurangi: fade singkat saja ---------- */
   if (reduce){
     if (heroVisible) gsap.from('.hero-copy > *, .hero-card', { autoAlpha: 0, duration: 0.25, stagger: 0.04, clearProps: 'all' });
