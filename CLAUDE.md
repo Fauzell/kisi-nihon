@@ -130,6 +130,8 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 
 ## Yang masih perlu dikerjakan
 
+- [ ] **INGATKAN PEMILIK** saat Tahap 2 siap menerima pengguna (login + pembayaran jalan): tambahkan **sistem peringatan 2 tahap**. Pelanggaran pertama = 1× keringanan + peringatan (email/notifikasi di akun, tercatat); pelanggaran kedua = akun langsung diblokir. Contoh pelanggaran yang dideteksi: berbagi akun/login di perangkat lain, menguras materi (melewati batas laju), materi bocor yang terlacak dari watermark, penipuan/pembatalan pembayaran (chargeback), spam atau kata kasar di formulir saran. Perlu: tabel pelanggaran + riwayat, halaman admin untuk meninjau dan membatalkan, pasal di Syarat penggunaan, dan jalur banding. Jangan dikerjakan sebelum pemilik setuju (keputusan pemilik 24 Nov 2026).
+
 - [ ] Samakan kartu contoh soal dengan halaman "Latihan Kerja Jepang (Pilot)"
 - [ ] Cek ulang 10 soal dan pilihan pengecoh di `data/bank-soal-contoh.json`
 - [ ] Ubah desain `design/Main.dc.html` menjadi halaman Next.js
