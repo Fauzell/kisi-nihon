@@ -1648,8 +1648,8 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
   function vkSswItem(s){
     /* SSW tanpa versi gratis: semua bidang tampil terkunci, tapi tetap bisa diklik.
        Bidang yang datanya sudah ada membuka kartu latihan dalam keadaan terkunci (ajakan beli Paket Materi). */
-    if (VK_SSW_SIAP.indexOf(s[1]) >= 0) return '<button type="button" class="vk-item locked" data-vk-src="s:' + esc(s[1]) + '"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>'
-      + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small></span><span class="pill">Berbayar</span></button>';
+    if (VK_SSW_SIAP.indexOf(s[1]) >= 0) return '<a href="#paket" class="vk-item locked"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>'
+      + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small></span><span class="pill">Berbayar</span></a>';
     return '<button type="button" class="vk-item locked" data-soon="' + esc(s[0]) + '"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>'
       + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small></span><span class="pill">Segera</span></button>';
   }
@@ -1841,7 +1841,8 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
     if (vkDataState === 2){
       var siap = VK_SSW.filter(function(s){ return VK_SSWDATA[s[1]]; }), belum = VK_SSW.length - siap.length;
       h += '<optgroup label="' + esc(T('Istilah kerja SSW')) + '">' + siap.map(function(s){
-        return '<option value="s:' + esc(s[1]) + '">' + esc(s[1]) + (window.KN && KN.lang === 'ja' ? '' : ' · ' + esc(T(s[0]))) + ' (' + esc(T('Berbayar')) + ')</option>';
+        /* SSW yang belum dibeli: terlihat di pilihan tapi tidak bisa dipilih (keputusan pemilik) */
+        return '<option value="s:' + esc(s[1]) + '" disabled>' + esc(s[1]) + (window.KN && KN.lang === 'ja' ? '' : ' · ' + esc(T(s[0]))) + ' (' + esc(T('Berbayar')) + ')</option>';
       }).join('') + (belum ? '<option disabled>' + esc(T('+ ' + belum + ' bidang lain segera hadir')) + '</option>' : '') + '</optgroup>';
     }
     vkSrc.innerHTML = h; vkSrc.value = cur; if (vkSrc.value !== cur) vkSrc.value = 'all';
@@ -1852,7 +1853,8 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
     return VK_JLPT;
   }
   function vkSrcApply(v){
-    if (!vkSrc.querySelector('option[value="' + v + '"]')) v = 'all';
+    var o = vkSrc.querySelector('option[value="' + v + '"]');
+    if (!o || o.disabled) v = 'all';
     var a = vkSrcPool(v); if (!a.length){ v = 'all'; a = VK_JLPT; }
     vkSrc.value = v;
     document.getElementById('vk-count').textContent = a.length.toLocaleString('id-ID');
