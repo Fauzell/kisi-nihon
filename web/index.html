@@ -242,8 +242,8 @@ footer .lockup .sub{font-size:8px}
 .pr-light .pr-cta{background:var(--ink);color:var(--bg)}
 .dots{display:flex;justify-content:center;gap:0}
 .pr-dot{width:var(--s-6);height:var(--tap);display:grid;place-items:center;border:0;background:transparent;padding:0;cursor:pointer}
-.pr-dot::before{content:"";width:6px;height:6px;border-radius:3px;background:var(--line3);transition:width .2s,background .2s}
-.pr-dot[aria-current="true"]::before{width:21px;background:var(--red)}
+.pr-dot{--on:0}
+.pr-dot::before{content:"";width:calc(6px + 15px * var(--on));height:6px;border-radius:3px;background:color-mix(in srgb,var(--red) calc(var(--on) * 100%),var(--line3))}
 .wa-toggle{width:100%;min-height:44px;padding:0;border:0;background:transparent;color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:12px;text-align:left;font:inherit}
 .wa-ico{width:42px;height:42px;border-radius:var(--r-2);background:var(--wa);color:#FFFFFF;display:flex;align-items:center;justify-content:center;flex:none}
 .wa-toggle .t{flex:1;display:flex;flex-direction:column}
@@ -1500,7 +1500,15 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     function paint(i){ cur = i; dots.forEach(function(d, k){ if (k === i) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); }); }
     function go(i, smooth){ i = (i + n) % n; tr.scrollTo({ left: i * tr.clientWidth, behavior: smooth && !reduce ? 'smooth' : 'instant' }); paint(i); }
-    var st; tr.addEventListener('scroll', function(){ clearTimeout(st); st = setTimeout(function(){ paint(Math.round(tr.scrollLeft / tr.clientWidth)); }, 60); }, { passive: true });
+    /* indikator mengikuti geseran secara langsung: lebar tiap titik mengikuti posisi kartu */
+    var raf = 0;
+    function follow(){
+      raf = 0; var pos = tr.scrollLeft / (tr.clientWidth || 1);
+      dots.forEach(function(d, k){ d.style.setProperty('--on', Math.max(0, 1 - Math.abs(pos - k)).toFixed(3)); });
+      var i = Math.round(pos); if (i !== cur && i >= 0 && i < n) paint(i);
+    }
+    tr.addEventListener('scroll', function(){ if (!raf) raf = requestAnimationFrame(follow); }, { passive: true });
+    follow();
     dots.forEach(function(d){ d.addEventListener('click', function(){ go(+d.getAttribute('data-i'), true); restart(); }); });
     function visible(){ return !document.hidden && !tr.closest('[hidden]') && tr.clientWidth > 0; }
     function restart(){ clearInterval(timer); if (reduce) return; timer = setInterval(function(){ if (!hold && visible()) go(cur + 1, true); }, 5000); }
