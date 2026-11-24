@@ -1481,15 +1481,19 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
     }).join('');
   }
 
+  /* kabar untuk assets/gerak.js: pilih jawaban, periksa, pindah soal (dir 1 = maju, -1 = mundur) */
+  function lxEmit(type, extra){ document.dispatchEvent(new CustomEvent('kisi:lx', { detail: Object.assign({ type: type }, extra || {}) })); }
   lxCard.addEventListener('click', function(e){
     var b = e.target.closest('.opt'); if (!b || lx.chk[lx.i]) return;
     lx.ans[lx.i] = +b.getAttribute('data-k'); lxRender();
     var f = document.getElementById('lx-opt-'+lx.ans[lx.i]); if (f) f.focus();
+    lxEmit('select', { k: lx.ans[lx.i] });
   });
-  lxNav.addEventListener('click', function(e){ var b = e.target.closest('button'); if (b){ lx.i = +b.getAttribute('data-n'); lxRender(); } });
-  document.getElementById('lx-check').addEventListener('click', function(){ if (lx.ans[lx.i] !== null){ lx.chk[lx.i] = true; lxRender(); } });
-  document.getElementById('lx-prev').addEventListener('click', function(){ if (lx.i > 0){ lx.i--; lxRender(); } });
-  document.getElementById('lx-next').addEventListener('click', function(){ if (lx.i < BANK.length-1){ lx.i++; lxRender(); } });
+  function lxGo(m){ if (m === lx.i || m < 0 || m >= BANK.length) return; var d = m > lx.i ? 1 : -1; lx.i = m; lxRender(); lxEmit('move', { dir: d }); }
+  lxNav.addEventListener('click', function(e){ var b = e.target.closest('button'); if (b) lxGo(+b.getAttribute('data-n')); });
+  document.getElementById('lx-check').addEventListener('click', function(){ if (lx.ans[lx.i] !== null){ lx.chk[lx.i] = true; lxRender(); lxEmit('check', { ok: lx.ans[lx.i] === BANK[lx.i].a }); } });
+  document.getElementById('lx-prev').addEventListener('click', function(){ lxGo(lx.i - 1); });
+  document.getElementById('lx-next').addEventListener('click', function(){ lxGo(lx.i + 1); });
   document.getElementById('lx-finish').addEventListener('click', lxFinish);
   document.getElementById('lx-furi').addEventListener('click', function(){
     var on = this.getAttribute('aria-pressed') === 'true';

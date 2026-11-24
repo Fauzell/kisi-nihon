@@ -13,6 +13,7 @@
    Halaman aplikasi (Beranda, Latihan, Masuk, Profil, Ubah profil) memakai gerak
    cepat 0,1–0,35 detik yang memberi arti: pindah halaman, jawaban benar/salah,
    soal baru, panel penjelasan, notifikasi kecil (toast), dan Kata hari ini.
+   Latihan Soal (mode latihan) memakai gerak umpan balik yang sama dengan kartu kosakata.
    Layar ujian Simulasi JFT sengaja tidak dianimasikan: akurasi CBT lebih penting.
    ========================================================================== */
 (function(){
@@ -105,6 +106,27 @@
       if (n.nodeType === 1 && n.classList && n.classList.contains('vk-lock')) gsap.from(n, Object.assign({ autoAlpha: 0, duration: FAST, ease: EASE, clearProps: 'all' }, move({ y: 8 })));
     }); });
   }).observe(document.body, { childList: true, subtree: true });
+
+  /* 7. Latihan Soal (#latihan-jft, mode latihan dengan umpan balik):
+        pilih = pilihan "ditekan", periksa = benar mengangguk / salah menggeleng + penjelasan membuka,
+        pindah soal = isi kartu masuk dari arah yang dituju. Layar ujian Simulasi JFT tetap tanpa gerak. */
+  document.addEventListener('kisi:lx', function(e){
+    var d = e.detail || {}, card = document.getElementById('lx-card'); if (!card) return;
+    if (d.type === 'select'){
+      var s = document.getElementById('lx-opt-' + d.k);
+      if (s && !reduce) gsap.fromTo(s, { scale: 0.98 }, { scale: 1, duration: 0.18, ease: 'power2.out', clearProps: 'transform' });
+    } else if (d.type === 'check'){
+      var right = card.querySelector('.opt.right'), wrong = card.querySelector('.opt.wrong'), fb = card.querySelector('.fb');
+      if (!reduce){
+        if (right) gsap.fromTo(right, { scale: 1 }, { keyframes: [{ scale: 1.025, duration: 0.12 }, { scale: 1, duration: 0.2 }], ease: 'power2.out', clearProps: 'transform' });
+        if (wrong) gsap.fromTo(wrong, { x: 0 }, { keyframes: [{ x: -6 }, { x: 5 }, { x: -3 }, { x: 0 }], duration: 0.32, ease: 'power1.inOut', clearProps: 'transform' });
+      }
+      var after = [fb, card.querySelector('.tr')].filter(Boolean);
+      if (after.length) gsap.from(after, Object.assign({ autoAlpha: 0, duration: FAST, ease: EASE, delay: 0.08, stagger: 0.05, clearProps: 'all' }, move({ y: 10 })));
+    } else if (d.type === 'move'){
+      gsap.from(card.children, Object.assign({ autoAlpha: 0, duration: 0.26, ease: EASE, stagger: 0.025, clearProps: 'all' }, move({ x: 14 * (d.dir || 1) })));
+    }
+  });
 
   /* ---------- gerak dikurangi: fade singkat saja ---------- */
   if (reduce){
