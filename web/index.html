@@ -402,6 +402,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
 .sr-msg.ok{color:var(--good)}
 .sr-msg.no{color:var(--bad)}
 .sr-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.au-gate{margin:0 0 var(--s-2);padding:var(--s-3) var(--s-4);border-radius:var(--r-1);background:var(--sunken);color:var(--ink);font:600 var(--t-sm)/1.5 var(--f-body)}
 .au-submit{min-height:52px;border:0;border-radius:var(--r-1);background:var(--red);color:var(--on-red);font:700 var(--t-md) var(--f-body);cursor:pointer}
 .au-submit:hover{background:var(--red-hover)}
 .au-or{display:flex;align-items:center;gap:var(--s-3);color:var(--muted);font-size:var(--t-xs)}
@@ -498,7 +499,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
       <span class="tagline">LEARN · PRACTICE · ACHIEVE</span>
       <h1>Jangan sampai bayar ujian JFT dua kali.</h1>
       <p>Latihan dulu di sini. Soal buatan tim kami, format CBT, ada furigana dan pembahasannya.</p>
-      <div class="ctas"><a href="#beranda" class="btn">Coba gratis sekarang</a><a href="#ssw" class="btn ghost">Lihat daftar SSW</a></div>
+      <div class="ctas"><a href="#daftar" class="btn">Daftar gratis</a><a href="#ssw" class="btn ghost">Lihat daftar SSW</a></div>
     </div>
     <div class="hero-card">
       <div class="vk-card" id="hv-card" aria-live="polite" aria-label="Contoh latihan kosakata">
@@ -550,7 +551,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
         <span class="eyebrow" lang="ja">JFT-Basic 模擬試験</span>
         <h2>4 bagian ujian JFT-Basic</h2>
         <p class="lead">Khusus JFT-Basic A2, ujian bahasa buat SSW 1.</p>
-        <div><a href="#latihan" class="btn">Coba latihannya</a></div>
+        <div><a href="#daftar" class="btn">Daftar gratis</a></div>
       </div>
       <ol class="parts">
         <li><div class="l"><span class="n">01</span><span class="ja" lang="ja">文字と語彙</span><span class="id">Huruf &amp; kosakata</span></div></li>
@@ -592,10 +593,10 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
   <section id="mulai" class="cta">
     <div class="wrap cta-in">
       <div>
-        <h2>Coba gratis dulu sebelum bayar ujian</h2>
-        <p>Coba semua fiturnya dulu, nggak perlu daftar.</p>
+        <h2>Mau latihan lebih banyak?</h2>
+        <p>Buat akun gratis, semua latihan langsung terbuka.</p>
       </div>
-      <a href="#beranda" class="btn inverse">Masuk dan coba gratis</a>
+      <a href="#daftar" class="btn inverse">Daftar gratis</a>
     </div>
   </section>
 </main>
@@ -1011,6 +1012,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
     <section class="page-title">
       <span class="kicker" id="au-kicker">Akun KISI NIHON</span>
       <h1 id="au-title">Masuk ke akunmu</h1>
+      <p class="au-gate" id="au-gate" role="status" hidden>Buat akun gratis dulu, ya. Setelah itu semua latihan langsung terbuka.</p>
       <p id="au-lead">Lanjutkan latihan JFT-Basic A2 dan SSW dari terakhir kali kamu berhenti.</p>
     </section>
 
@@ -1298,8 +1300,18 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
     document.getElementById('greet-id').textContent = malam ? 'Selamat malam' : hr < 11 ? 'Selamat pagi' : hr < 15 ? 'Selamat siang' : 'Selamat sore';
   }
   setInterval(function(){ if (curView === 'beranda') greet(); }, 60000);
+  /* Gerbang akun (prototipe): halaman aplikasi hanya terbuka setelah Daftar/Masuk.
+     Tanda sesi "kisi-sesi" di sessionStorage (hilang saat tab ditutup), tanpa nama/email/kata sandi.
+     Di Tahap 2 diganti sesi login sungguhan dari server. Landing dan Syarat dan privasi tetap terbuka. */
+  var AU_KEY = 'kisi-sesi', AU_LOCK = ['#beranda', '#latihan', '#latihan-jft', '#profil', '#ubah-profil', '#paket'];
+  function auIn(){ try { return sessionStorage.getItem(AU_KEY) === '1'; } catch(e){ return !!auEmail; } }
+  function auSet(on){ try { if (on) sessionStorage.setItem(AU_KEY, '1'); else sessionStorage.removeItem(AU_KEY); } catch(e){} }
+  var auGated = false;
   function route(){
     var h = location.hash;
+    if (AU_LOCK.indexOf(h) >= 0 && !auIn()){ auGated = true; history.replaceState(null, '', '#daftar'); h = '#daftar'; }
+    else if (h !== '#daftar' && h !== '#masuk') auGated = false;
+    var gate = document.getElementById('au-gate'); if (gate) gate.hidden = !auGated;
     var view = h === '#beranda' ? 'beranda' : h === '#latihan' ? 'hub' : h === '#latihan-jft' ? 'latihan' : (h === '#masuk' || h === '#daftar') ? 'masuk' : h === '#profil' ? 'profil' : h === '#ubah-profil' ? 'ubah' : h === '#syarat' ? 'syarat' : h === '#paket' ? 'paket' : 'landing';
     if (view === 'masuk') auMode(h === '#daftar' ? 'daftar' : 'masuk');
     if (view === curView) return;
@@ -1359,6 +1371,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
     var hl = document.querySelector('#beranda .page-title .hl');
     if (hl) hl.textContent = auNama || '[Nama]';
     pw.value = '';               /* kata sandi langsung dibuang, tidak disimpan */
+    auSet(true); auGated = false;
     location.hash = '#beranda';
   });
   /* ---------- Profil (prototipe: data hanya di memori halaman) ---------- */
@@ -1372,7 +1385,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
     document.getElementById('pf-mail2').textContent = auEmail || '[email]';
   }
   document.getElementById('pf-logout').addEventListener('click', function(){
-    auNama = ''; auEmail = '';
+    auNama = ''; auEmail = ''; auSet(false);
     var hl = document.querySelector('#beranda .page-title .hl'); if (hl) hl.textContent = '[Nama]';
     location.hash = '#masuk';
   });
