@@ -74,7 +74,7 @@ Semua halaman memakai satu file gaya bersama: `web/assets/kisi.css`. Halaman bar
 ## Landing page (sudah didesain)
 
 Bagian, berurutan:
-1. Menu atas menempel (sticky): logo, Simulasi JFT, Kosakata & Kanji, Modul SSW, pilihan bahasa, tombol mode terang/gelap, Mulai latihan. Di layar ≤ 820px hanya logo, bahasa, dan tema (tanpa tombol ☰, atas permintaan pemilik).
+1. Menu atas menempel (sticky): logo, Simulasi JFT, Kosakata & Kanji, Modul SSW, pilihan bahasa, tombol mode terang/gelap, Masuk (ghost) dan Daftar gratis. Di hero dan ajakan akhir ada tautan kecil "Sudah punya akun? Masuk" (terlihat juga di HP). Di layar ≤ 820px hanya logo, bahasa, dan tema (tanpa tombol ☰, atas permintaan pemilik).
 2. Pembuka + kartu latihan kosakata (salinan kartu di menu Latihan, satu fungsi `makeVK` dipakai dua kartu): soal kosakata acak N5–N4, langsung dinilai saat dipilih, tombol "Soal lain" dan Furigana.
 3. Fitur: simulasi JFT-Basic A2, bank kosakata, latihan kanji, modul SSW.
 4. Empat bagian JFT-Basic: 文字と語彙, 会話と表現, 聴解 (label "Segera hadir"), 読解.
