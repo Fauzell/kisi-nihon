@@ -367,6 +367,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
 .vk-lock b{font:700 var(--t-md)/1.4 var(--f-body);color:var(--ink)}
 .vk-lock p{margin:0;font-size:var(--t-sm);line-height:1.5;color:var(--muted)}
 .vk-lock-btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap);padding:0 var(--s-4);border-radius:var(--r-1);background:var(--red);color:var(--on-red);font:700 var(--t-sm) var(--f-body);text-decoration:none}
+.vk-ad-btn{min-height:var(--tap);padding:0 var(--s-4);border:1.5px solid var(--line3);border-radius:var(--r-1);background:transparent;color:var(--ink);font:600 var(--t-sm) var(--f-body);cursor:pointer}
 .vk-quota{margin:0;font-size:var(--t-xs);color:var(--muted);text-align:center}
 .prem{display:grid;gap:var(--s-3);padding:var(--s-5) var(--s-4);border-radius:var(--r-2);background:var(--dark);color:var(--on-dark)}
 .prem-top{display:flex;align-items:center;justify-content:space-between;gap:var(--s-2)}
@@ -1748,7 +1749,9 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
               + '<p>' + esc(T('Latihan istilah kerja SSW tidak punya versi gratis. Beli Paket Materi bidang ini, atau pilih N5/N4 untuk latihan gratis.')) + '</p>'
             : '<b>' + esc(T('Latihan gratis hari ini sudah habis')) + '</b>'
               + '<p>' + esc(T('Kamu sudah menjawab ' + VK_FREE + ' soal hari ini. Latihan gratis dibuka lagi besok, atau latihan tanpa batas dengan Paket Materi.')) + '</p>')
-          + '<a href="#paket" class="vk-lock-btn">' + esc(T('Lihat Paket Materi')) + '</a>';
+          + '<a href="#paket" class="vk-lock-btn">' + esc(T('Lihat Paket Materi')) + '</a>'
+          /* bonus kuota lewat iklan video berhadiah: hanya di menu Latihan (bukan landing), hanya untuk jatah harian. Aktif di Tahap 2. */
+          + (pfx === 'vk' && kind !== 'ssw' ? '<button type="button" class="vk-ad-btn" data-soon="Iklan berhadiah">' + esc(T('Tonton iklan, tambah 10 soal')) + '</button>' : '');
       }
       ['label', 'stem', 'opts'].forEach(function(s){ $(s).hidden = on; });
       $('next').hidden = on;
