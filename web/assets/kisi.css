@@ -177,3 +177,13 @@ body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-i
 .lang-sel{min-height:var(--tap);padding:0 28px 0 var(--s-3);border:1px solid var(--line);border-radius:var(--r-pill);background:var(--surface);color:var(--ink);font:600 var(--t-sm) var(--f-body);cursor:pointer;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 15px) 52%,calc(100% - 10px) 52%;background-size:5px 5px;background-repeat:no-repeat}
 .app-head .lang-sel{border-color:var(--dark-line);background-color:transparent;color:var(--on-dark)}
 .app-head .lang-sel option{color:#171717;background:#FFFFFF}
+
+/* ---------- perlindungan isi (assets/lindung.js): tidak bisa dipilih, disalin, dicetak ---------- */
+.lindung body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.lindung input,.lindung textarea,.lindung select,.lindung [contenteditable="true"]{-webkit-user-select:text;user-select:text}
+.lindung img,.lindung svg{-webkit-user-drag:none}
+.lindung-blur body{filter:blur(16px)}
+@media print{
+  .lindung body{display:none!important}
+  .lindung::before{content:"KISI NIHON: halaman ini tidak bisa dicetak.";display:block;padding:var(--s-6);font:600 var(--t-lg) var(--f-body)}
+}

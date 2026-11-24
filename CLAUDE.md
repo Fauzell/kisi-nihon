@@ -111,7 +111,7 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 - **1 akun = 1 perangkat.** Login di perangkat baru mengeluarkan perangkat lama atau meminta pindah perangkat; pindah perangkat dibatasi (mis. 1× per 30 hari) atau lewat admin.
 - Batas laju buka bab/soal per jam; akun yang menguras data diblokir sementara.
 - Watermark samar ID/email pembeli di halaman materi.
-- Penghambat ringan: teks tidak bisa dipilih/disalin, klik kanan dan cetak dimatikan, soal dan pilihan diacak.
+- Penghambat ringan (sudah dipasang di Tahap 1 lewat `web/assets/lindung.js` + aturan `.lindung` di `kisi.css`, dimuat sebelum `i18n.js` di setiap halaman): teks tidak bisa dipilih/disalin/dipotong/diseret, klik kanan dan cetak dimatikan (kolom isian tetap normal), isi diburamkan saat halaman ditinggal atau jendela kehilangan fokus (komputer), clipboard dikosongkan setelah PrintScreen. Soal dan pilihan diacak.
 - Syarat penggunaan melarang menyalin dan menyebarkan.
 - Catatan jujur untuk pemilik: web tidak bisa 100% mencegah screenshot; blokir screenshot hanya lewat aplikasi Android asli.
 
