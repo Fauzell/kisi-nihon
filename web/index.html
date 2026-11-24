@@ -189,6 +189,11 @@ footer .lockup .sub{font-size:8px}
 .tile{position:relative;font:inherit;text-align:left;cursor:pointer;border:0;width:100%}
 .tile-main{min-height:68px;padding:12px;border-radius:var(--r-2);background:var(--red);color:#FFFFFF;display:flex;align-items:center;gap:12px}
 .tile-main:hover{background:var(--red-hover)}
+.tile-main .tile-arr{flex:none;transition:transform .2s ease-out}
+@media (prefers-reduced-motion: no-preference){
+  .tile-main:hover .tile-arr,.tile-main.pressed .tile-arr{transform:translateX(4px)}
+  .app .tile.pressed{transform:scale(.97)}
+}
 .tile-main .ico{width:42px;height:42px;border-radius:var(--r-2);background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;flex:none}
 .tile-main .t{flex:1;display:flex;flex-direction:column}
 .tile-main b{font-size:16px}
@@ -635,7 +640,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
       <button type="button" class="tile tile-main" data-go="#latihan">
         <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></span>
         <span class="t"><b>Mulai Latihan Soal</b><small>JFT-Basic A2 &amp; SSW per bidang</small></span>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+        <svg class="tile-arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
       </button>
       <div class="tile-row">
         <button type="button" class="tile tile-sm" data-soon="Bank kosakata">
@@ -1373,7 +1378,11 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
   });
   window.addEventListener('hashchange', route);
   document.addEventListener('click', function(e){
-    var g = e.target.closest('[data-go]'); if (g) location.hash = g.getAttribute('data-go');
+    var g = e.target.closest('[data-go]'); if (!g) return;
+    /* tile menu: beri waktu ±0,14 detik supaya umpan balik tekan terlihat sebelum pindah halaman */
+    var wait = g.classList.contains('tile') && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+    if (wait){ g.classList.add('pressed'); setTimeout(function(){ g.classList.remove('pressed'); location.hash = g.getAttribute('data-go'); }, 140); }
+    else location.hash = g.getAttribute('data-go');
   });
 
   /* ---------- beranda: grup WA + tombol yang belum aktif ---------- */
