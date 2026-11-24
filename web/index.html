@@ -341,8 +341,14 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
 .prem-list li{display:flex;gap:var(--s-2);align-items:flex-start;font-size:var(--t-sm);line-height:1.5}
 .prem-list svg{flex:none;margin-top:1px;color:var(--on-dark-acc)}
 .prem-price{margin:0;font-size:var(--t-sm)}
-.prem-btn{min-height:var(--tap);border:0;border-radius:var(--r-1);background:var(--red);color:var(--on-red);font:700 var(--t-md) var(--f-body);cursor:pointer}
+.prem-btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;min-height:var(--tap);border:0;border-radius:var(--r-1);background:var(--red);color:var(--on-red);font:700 var(--t-md) var(--f-body);cursor:pointer}
 .prem-btn:hover{background:var(--red-hover)}
+.pk-card{display:grid;gap:var(--s-3);padding:var(--s-5) var(--s-4)}
+.pk-k{font:700 var(--t-xs)/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.pk-card h2{margin:0;font:800 var(--t-lg)/1.25 var(--f-head);letter-spacing:.01em}
+.pk-card>p{margin:0;font-size:var(--t-sm);line-height:1.5;color:var(--muted)}
+.pk-list svg{color:var(--acc)}
+.pk-card .prem-price b{color:var(--ink)}
 .lg-note{margin:0;padding:var(--s-3) var(--s-4);border-radius:var(--r-1);background:var(--sunken);font-size:var(--t-sm);color:var(--muted)}
 .lg-body{display:grid;gap:var(--s-2);padding:var(--s-4)}
 .lg-body h3{margin:var(--s-3) 0 0;font:700 var(--t-md)/1.4 var(--f-body);color:var(--ink)}
@@ -652,7 +658,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
     <div class="in">
       <a href="#beranda" class="tab" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Beranda</a>
       <button type="button" class="tab" data-go="#latihan"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Latihan</button>
-      <button type="button" class="tab" data-soon="Paket"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>Paket</button>
+      <a href="#paket" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>Paket</a>
       <button type="button" class="tab" data-soon="Modul"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>Modul</button>
       <button type="button" class="tab" data-go="#profil"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</button>
     </div>
@@ -754,9 +760,71 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
     <div class="in">
       <a href="#beranda" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Beranda</a>
       <a href="#latihan" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Latihan</a>
-      <button type="button" class="tab" data-soon="Paket"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>Paket</button>
+      <a href="#paket" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>Paket</a>
       <button type="button" class="tab" data-soon="Modul"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>Modul</button>
       <a href="#profil" class="tab" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</a>
+    </div>
+  </nav>
+</div>
+
+<!-- ===== PAKET (halaman tab utama: menu bawah, tanpa tombol kembali) ===== -->
+<div id="paket" class="app-shell" hidden>
+  <header class="app-head">
+    <div class="in">
+      <a href="#beranda" class="brand" aria-label="KISI NIHON, ke beranda">
+        <svg width="45" height="34" aria-hidden="true"><use href="#logo-on-dark"/></svg>
+        <span class="words"><span class="name">KISI NIHON</span><span class="sub" lang="ja">日本語学習・試験対策</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section class="page-title">
+      <span class="kicker">Paket</span>
+      <h1>Pilih paket belajar</h1>
+      <p>Pembelian dibuka setelah akun dan pembayaran aktif.</p>
+    </section>
+
+    <section class="panel pk-card" aria-labelledby="pk-a">
+      <span class="pk-k">Paket 1</span>
+      <h2 id="pk-a">JFT + 1 bidang SSW</h2>
+      <p>Untuk persiapan JFT-Basic A2 sekaligus ujian keterampilan satu bidang SSW.</p>
+      <ul class="prem-list pk-list">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Semua paket Simulasi JFT-Basic A2, lengkap dengan pembahasan</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Paket Materi 1 bidang SSW pilihanmu: istilah kerja dan latihan soal SSW</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Modul belajar bidang SSW (segera hadir)</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Latihan kosakata N5–N4 tanpa batas harian</span></li>
+      </ul>
+      <p class="prem-price">Harga: <b>[HARGA]</b></p>
+      <button type="button" class="prem-btn" data-soon="Pembelian paket">Beli paket</button>
+    </section>
+
+    <section class="panel pk-card" aria-labelledby="pk-b">
+      <span class="pk-k">Paket 2</span>
+      <h2 id="pk-b">2 bidang SSW: utama dan cadangan</h2>
+      <p>Bidang cadangan berguna jika penerimaan bidang utama sedang ditutup atau kuotanya penuh.</p>
+      <ul class="prem-list pk-list">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Paket Materi bidang SSW utama: istilah kerja dan latihan soal SSW</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Paket Materi bidang SSW cadangan: istilah kerja dan latihan soal SSW</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Modul belajar kedua bidang (segera hadir)</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Latihan kosakata N5–N4 tanpa batas harian</span></li>
+      </ul>
+      <p class="prem-price">Harga: <b>[HARGA]</b></p>
+      <button type="button" class="prem-btn" data-soon="Pembelian paket">Beli paket</button>
+    </section>
+
+    <p class="lg-note">Tanpa akun, kamu tetap bisa mencoba gratis: Demo Simulasi JFT dan latihan kosakata N5–N4 20 soal per hari.</p>
+
+    <div class="app-copy">© KISI NIHON · <span lang="ja">日本語学習・試験対策</span></div>
+  </main>
+
+  <nav class="tabbar" aria-label="Navigasi aplikasi">
+    <div class="in">
+      <a href="#beranda" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Beranda</a>
+      <a href="#latihan" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Latihan</a>
+      <a href="#paket" class="tab" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>Paket</a>
+      <button type="button" class="tab" data-soon="Modul"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>Modul</button>
+      <a href="#profil" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</a>
     </div>
   </nav>
 </div>
@@ -995,7 +1063,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Modul belajar bidang SSW (segera hadir)</span></li>
         </ul>
         <p class="prem-price">Harga: <b>[HARGA]</b></p>
-        <button type="button" class="prem-btn" data-soon="Paket Materi">Lihat paket materi</button>
+        <a href="#paket" class="prem-btn">Lihat paket materi</a>
       </div>
 
       <h2 class="section-title dim">Kategori Lainnya</h2>
@@ -1009,7 +1077,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
     <div class="in">
       <a href="#beranda" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Beranda</a>
       <a href="#latihan" class="tab" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Latihan</a>
-      <button type="button" class="tab" data-soon="Paket"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>Paket</button>
+      <a href="#paket" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>Paket</a>
       <button type="button" class="tab" data-soon="Modul"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>Modul</button>
       <button type="button" class="tab" data-go="#profil"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</button>
     </div>
@@ -1121,7 +1189,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
   /* ---------- halaman: landing, beranda, latihan ---------- */
   var landing = document.getElementById('landing'), beranda = document.getElementById('beranda'),
       hub = document.getElementById('latihan'), latihan = document.getElementById('latihan-jft'),
-      masuk = document.getElementById('masuk'), profil = document.getElementById('profil'), ubahprofil = document.getElementById('ubahprofil'), syarat = document.getElementById('syarat');
+      masuk = document.getElementById('masuk'), profil = document.getElementById('profil'), ubahprofil = document.getElementById('ubahprofil'), syarat = document.getElementById('syarat'), paket = document.getElementById('paket');
   var curView = null;
   /* ---------- Kata hari ini: berganti tiap hari (tanggal di HP), sama untuk semua orang di hari yang sama ---------- */
   var KANA_R = {'あ':'a','い':'i','う':'u','え':'e','お':'o','か':'ka','き':'ki','く':'ku','け':'ke','こ':'ko','さ':'sa','し':'shi','す':'su','せ':'se','そ':'so',
@@ -1171,15 +1239,15 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
   setInterval(function(){ if (curView === 'beranda') greet(); }, 60000);
   function route(){
     var h = location.hash;
-    var view = h === '#beranda' ? 'beranda' : h === '#latihan' ? 'hub' : h === '#latihan-jft' ? 'latihan' : (h === '#masuk' || h === '#daftar') ? 'masuk' : h === '#profil' ? 'profil' : h === '#ubah-profil' ? 'ubah' : h === '#syarat' ? 'syarat' : 'landing';
+    var view = h === '#beranda' ? 'beranda' : h === '#latihan' ? 'hub' : h === '#latihan-jft' ? 'latihan' : (h === '#masuk' || h === '#daftar') ? 'masuk' : h === '#profil' ? 'profil' : h === '#ubah-profil' ? 'ubah' : h === '#syarat' ? 'syarat' : h === '#paket' ? 'paket' : 'landing';
     if (view === 'masuk') auMode(h === '#daftar' ? 'daftar' : 'masuk');
     if (view === curView) return;
     var from = curView; curView = view;
     landing.hidden = view !== 'landing'; beranda.hidden = view !== 'beranda';
-    hub.hidden = view !== 'hub'; latihan.hidden = view !== 'latihan'; masuk.hidden = view !== 'masuk'; profil.hidden = view !== 'profil'; ubahprofil.hidden = view !== 'ubah'; syarat.hidden = view !== 'syarat';
+    hub.hidden = view !== 'hub'; latihan.hidden = view !== 'latihan'; masuk.hidden = view !== 'masuk'; profil.hidden = view !== 'profil'; ubahprofil.hidden = view !== 'ubah'; syarat.hidden = view !== 'syarat'; paket.hidden = view !== 'paket';
     if (view === 'profil' || view === 'ubah') pfPaint();
-    document.body.classList.toggle('app', view === 'beranda' || view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat');
-    if (view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat') window.scrollTo({ top: 0, behavior: 'instant' });
+    document.body.classList.toggle('app', view === 'beranda' || view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat' || view === 'paket');
+    if (view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat' || view === 'paket') window.scrollTo({ top: 0, behavior: 'instant' });
     if (view === 'hub' && typeof vkSrcInit === 'function') vkSrcInit();
     if (view === 'beranda'){
       greet(); khPaint();
@@ -1562,7 +1630,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
               + '<p>' + esc(T('Latihan istilah kerja SSW tidak punya versi gratis. Beli Paket Materi bidang ini, atau pilih N5/N4 untuk latihan gratis.')) + '</p>'
             : '<b>' + esc(T('Latihan gratis hari ini sudah habis')) + '</b>'
               + '<p>' + esc(T('Kamu sudah menjawab ' + VK_FREE + ' soal hari ini. Latihan gratis dibuka lagi besok, atau latihan tanpa batas dengan Paket Materi.')) + '</p>')
-          + '<a href="#latihan" class="vk-lock-btn" data-prem>' + esc(T('Lihat Paket Materi')) + '</a>';
+          + '<a href="#paket" class="vk-lock-btn">' + esc(T('Lihat Paket Materi')) + '</a>';
       }
       ['label', 'stem', 'opts'].forEach(function(s){ $(s).hidden = on; });
       $('next').hidden = on;
@@ -1619,13 +1687,6 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
   document.addEventListener('kisi:lang', vkQuotaPaint);
   /* pindah halaman: kartu yang masih menampilkan soal ikut terkunci jika jatah sudah habis */
   window.addEventListener('hashchange', function(){ vkHub.refresh(); vkHero.refresh(); vkQuotaPaint(); });
-  /* tombol "Lihat Paket Materi" di kartu yang terkunci: buka menu Latihan lalu gulir ke kartu Paket Materi */
-  document.addEventListener('click', function(e){
-    var a = e.target.closest && e.target.closest('[data-prem]'); if (!a) return;
-    e.preventDefault();
-    function go(){ var c = document.querySelector('#latihan .prem'); if (c) c.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
-    if (location.hash === '#latihan') go(); else { location.hash = '#latihan'; setTimeout(go, 120); }
-  });
 
   /* ---------- Materi latihan (menu Latihan): level JLPT atau istilah kerja SSW (tanpa tema, atas permintaan pemilik) ---------- */
   var vkSrc = document.getElementById('vk-src'), VK_SRC_KEY = 'kisi-vk-src';
