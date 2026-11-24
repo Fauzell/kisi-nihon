@@ -83,7 +83,7 @@ Mode gelap: pilihan disimpan di localStorage (`kisi-theme`); jika belum ada, iku
 
 ## Keputusan konten
 
-- Model jualan: bukan langganan "premium", tapi **Paket Materi per bidang SSW** berisi latihan kosakata N5–N4 tanpa batas, latihan istilah kerja bidang itu, latihan soal SSW bidang itu, dan modul (nanti). Akses Simulasi JFT dijual terpisah. Pengguna gratis: kosakata N5–N4 20 soal/hari, SSW tanpa versi gratis.
+- Model jualan: bukan langganan "premium", tapi **Paket Materi per bidang SSW** berisi latihan kosakata N5–N4 tanpa batas, latihan istilah kerja bidang itu, latihan soal SSW bidang itu, dan modul (nanti). Akses Simulasi JFT-Basic A2 dijual terpisah dan juga berbayar (paket tampil terkunci tapi bisa diklik, muncul ajakan Coba Demo). Pengguna gratis: kosakata N5–N4 20 soal/hari, Demo 1–2 Simulasi JFT, SSW tanpa versi gratis. Demo hanya untuk pengguna yang belum membeli akses atau paket apa pun (sembunyikan untuk pembeli di Tahap 2).
 
 - 外食業 (restoran) TIDAK ditampilkan: penerimaan SSW baru dihentikan sejak 13 April 2026 karena batas 50.000 orang. Rencana pemerintah: dapur rumah sakit/panti lansia pindah ke 飲食料品製造業 dan dibuka lagi April 2027. Cek ulang status ini sebelum rilis.
 - Pemilik ingin tetap anonim: jangan tampilkan nama, asal, atau data pribadi pemilik di situs. Pengelola selalu ditulis "Tim KISI NIHON"; kontak lewat formulir Saran dan masukan.

@@ -11,6 +11,8 @@ input{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:va
 .pk b,.row b{display:block}.pk small,.row small{color:var(--muted)}
 .tag{font-size:12px;color:var(--acc);font-weight:700}
 .pk:disabled,.row:disabled{opacity:.5;cursor:default}
+.pk.locked{border-style:dashed;background:transparent;color:var(--muted)}
+.pk.locked b{color:var(--ink)}
 .row{width:100%;margin-bottom:10px;border-left:5px solid var(--red)}
 .row:disabled{border-left-color:var(--line)}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}

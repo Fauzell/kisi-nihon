@@ -19,12 +19,14 @@ const cnt=p=>(p.s||[]).reduce((a,b)=>a+(b?b.length:0),0);
 let cur,set,name,S={};
 function home(f=""){
  clearInterval(S.tid);app.className="";
- app.innerHTML=`<div class="page-title"><span class="kicker">JFT-Basic A2 · <span lang="ja">模擬試験</span></span>${DEMO?`<h1>Demo Simulasi JFT</h1><p>Versi singkat dengan sistem yang sama: 4 sesi · 15 menit · pembahasan dan terjemahan Indonesia</p>`:`<h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p>`}</div>${(()=>{const v=loadSave(),e=v&&P.find(x=>x.n===v.p);return e&&!!e.demo===DEMO?`<div class="rsm"><b>Simulasi ${v.p} belum selesai</b><small>Sesi ${v.x+1} · soal ${v.c+1}</small><div class="cb"><button class="btn" id="rs">Lanjutkan</button><button class="btn ghost" id="rd">Hapus</button></div></div>`:""})()}<h2 class="section-title">Pilih paket soal</h2><input id="s" aria-label="Cari nama paket" placeholder="Cari nama paket..." value="${f}"><div class="grid"></div>`;
+ app.innerHTML=`<div class="page-title"><span class="kicker">JFT-Basic A2 · <span lang="ja">模擬試験</span></span>${DEMO?`<h1>Demo Simulasi JFT</h1><p>Versi singkat dengan sistem yang sama: 4 sesi · 15 menit · pembahasan dan terjemahan Indonesia</p>`:`<h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p>`}</div>${(()=>{const v=loadSave(),e=v&&P.find(x=>x.n===v.p);return e&&e.demo&&DEMO?`<div class="rsm"><b>Simulasi ${v.p} belum selesai</b><small>Sesi ${v.x+1} · soal ${v.c+1}</small><div class="cb"><button class="btn" id="rs">Lanjutkan</button><button class="btn ghost" id="rd">Hapus</button></div></div>`:""})()}<h2 class="section-title">Pilih paket soal</h2><input id="s" aria-label="Cari nama paket" placeholder="Cari nama paket..." value="${f}"><div class="grid"></div>`;
  const g=app.querySelector(".grid");
  P.forEach(p=>{if(!!p.demo!==DEMO||!p.n.toLowerCase().includes(f.toLowerCase()))return;
-  const n=p.on?p.jumlah:0,b=document.createElement("button");b.className="pk";b.disabled=!n;
-  b.innerHTML=`<span class="tag">${p.demo?"DEMO":"JFT"}</span><b>${p.n}</b><small>${n?(p.demo?n+" soal · "+MENIT(p)+" menit":n+" soal"):"Segera hadir"}</small>`;
-  b.onclick=()=>go(p);g.append(b)});
+  /* Simulasi lengkap berbayar (seperti SSW): paket tampil terkunci tapi bisa diklik. Yang gratis hanya Demo,
+     untuk pengguna yang belum membeli akses atau paket apa pun. Cek pembeli dilakukan di server (Tahap 2). */
+  const n=p.on?p.jumlah:0,paid=!p.demo,b=document.createElement("button");b.className="pk"+(paid&&n?" locked":"");b.disabled=!n;
+  b.innerHTML=`<span class="tag">${p.demo?"DEMO":"JFT"}</span><b>${p.n}</b><small>${n?(p.demo?n+" soal · "+MENIT(p)+" menit":n+" soal · Berbayar"):"Segera hadir"}</small>`;
+  b.onclick=()=>paid?locked(p):go(p);g.append(b)});
  const rs=document.getElementById("rs");if(rs){rs.onclick=resume;document.getElementById("rd").onclick=()=>{clearSave();home()}}
  const s=document.getElementById("s");s.oninput=()=>{home(s.value);document.getElementById("s").focus()}
 }
@@ -37,6 +39,10 @@ const fg=(s,z)=>num((S.f||z)?sp(s).replace(RE,m=>`<ruby>${m}<rt>${DICT[m]}</rt><
 const qh=(q,z)=>q.r?num(sp(q.q).replace(/「(.+?)」/,"<u>$1</u>")):fg(q.q,z);
 const ACCOUNT={nama:"Participant",email:"",foto:"",negara:"",lahir:"",jk:"",lokasi:""};const ft=v=>String(v||"-").replace(/[<>&]/g,"");/* nanti diisi dari akun yang login */
 async function go(p){if(!p.s){try{p=await loadPack(p)}catch(e){alertLoad();return}}cur=p;rules()}
+function locked(p){
+ const o=document.getElementById("paid");if(o)o.remove();
+ app.querySelector(".page-title").insertAdjacentHTML("afterend",`<div class="rsm" id="paid" role="status"><b>Paket ${p.n} berbayar</b><small>Simulasi lengkap termasuk Akses JFT-Basic A2. Harga [HARGA], pembelian segera hadir. Coba gratis dulu lewat Demo.</small><div class="cb"><a class="btn" href="?demo">Coba Demo</a></div></div>`);
+ document.getElementById("paid").scrollIntoView({behavior:"smooth",block:"center"})}
 function alertLoad(){app.insertAdjacentHTML("afterbegin",`<div class="rsm"><b>Paket soal gagal dimuat</b><small>Periksa koneksi internet, lalu muat ulang halaman.</small></div>`)}
 function rules(){
  clearInterval(S.tid);app.className="";
