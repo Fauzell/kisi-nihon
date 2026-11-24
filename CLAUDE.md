@@ -78,13 +78,15 @@ Bagian, berurutan:
 2. Pembuka + kartu latihan kosakata (salinan kartu di menu Latihan, satu fungsi `makeVK` dipakai dua kartu): soal kosakata acak N5–N4, langsung dinilai saat dipilih, tombol "Soal lain" dan Furigana.
 3. Fitur: simulasi JFT-Basic A2, bank kosakata, latihan kanji, modul SSW.
 4. Empat bagian JFT-Basic: 文字と語彙, 会話と表現, 聴解 (label "Segera hadir"), 読解.
-5. Bidang SSW: judul "15 bidang SSW yang membuka penerimaan", tampil 5 bidang perwakilan (介護, 飲食料品製造業, 農業, 建設, ビルクリーニング) + "+ 10 bidang lainnya"; daftar lengkap ada di menu Latihan; 外食業 tidak ditampilkan. Tombol pembuka hero: "Mulai simulasi ujian" (ke Demo Simulasi JFT) dan "Lihat daftar SSW"; "+ 10 bidang lainnya" bisa diklik untuk menampilkan sisanya.
+5. Bidang SSW: judul "15 bidang Tokutei Ginou yang membuka penerimaan", tampil 5 bidang perwakilan (介護, 飲食料品製造業, 農業, 建設, ビルクリーニング) + "+ 10 bidang lainnya"; daftar lengkap ada di menu Latihan; 外食業 tidak ditampilkan. Tombol pembuka hero: "Mulai simulasi ujian" (ke Demo Simulasi JFT) dan "Lihat daftar SSW"; "+ 10 bidang lainnya" bisa diklik untuk menampilkan sisanya.
 6. (Bagian "Cara belajar" dihapus atas permintaan pemilik agar halaman tidak terlalu panjang.)
 7. Ajakan daftar (latar merah) + footer (logo versi gelap).
 
 Mode gelap: pilihan disimpan di localStorage (`kisi-theme`); jika belum ada, ikuti `prefers-color-scheme`.
 
 ## Keputusan konten
+
+- Copywriting memakai istilah yang dipakai calon pekerja dan LPK (dicek ke sumber resmi seperti ssw.go.jp bila menyangkut aturan): Tokutei Ginou/SSW (Pekerja Berketerampilan Spesifik), SSW 1/2 (1号/2号), ujian skill per bidang (技能試験), ujian bahasa JFT-Basic atau JLPT N4, LPK, ex-magang (TITP), mensetsu. Jangan menjanjikan kelulusan atau keberangkatan; tetap tulis "bukan skor resmi".
 
 - Model jualan: bukan langganan "premium", tapi **Paket Materi per bidang SSW** berisi latihan kosakata N5–N4 tanpa batas, latihan istilah kerja bidang itu, latihan soal SSW bidang itu, dan modul (nanti). Akses Simulasi JFT-Basic A2 dijual terpisah dan juga berbayar (paket tampil terkunci tapi bisa diklik, muncul ajakan Coba Demo). Pengguna gratis: kosakata N5–N4 20 soal/hari, Demo 1–2 Simulasi JFT, SSW tanpa versi gratis. Demo hanya untuk pengguna yang belum membeli akses atau paket apa pun (sembunyikan untuk pembeli di Tahap 2).
 
