@@ -117,6 +117,17 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 - Syarat penggunaan melarang menyalin dan menyebarkan.
 - Catatan jujur untuk pemilik: web tidak bisa 100% mencegah screenshot; blokir screenshot hanya lewat aplikasi Android asli.
 
+## Perlindungan data pengguna dan anonimitas pemilik (wajib di Tahap 2, keputusan pemilik)
+
+- Transit: HTTPS/TLS 1.3 + HSTS. Database dan backup terenkripsi (AES-256, bawaan Supabase).
+- Data pribadi sensitif (nama lengkap, tanggal lahir, kewarganegaraan, jenis kelamin, lokasi ujian, foto) dienkripsi lagi per kolom (AES-256-GCM, mis. Supabase Vault/pgsodium); kunci di luar database.
+- Kata sandi hanya hash (Supabase Auth, bcrypt); sediakan login kode email/passkey. Admin wajib 2FA.
+- RLS di setiap tabel; service key hanya di server, tidak pernah di browser.
+- Data minimum: data sertifikat tetap opsional; pengguna bisa menghapus akun; data tidak aktif dihapus berkala.
+- Pembayaran lewat Midtrans/Xendit; data kartu/e-wallet tidak pernah disimpan di server sendiri.
+- Kebocoran data: beri tahu pengguna maks. 3×24 jam (UU PDP). Perbarui halaman Syarat dan privasi sebelum akun dibuka.
+- Pemilik tetap anonim: email khusus KISI NIHON untuk semua layanan, 2FA di GitHub/Netlify/SumoPod/Supabase, WHOIS privacy domain, commit memakai email noreply. Jangan menulis nama/kontak pribadi pemilik di repo atau situs.
+
 ## Yang masih perlu dikerjakan
 
 - [ ] Samakan kartu contoh soal dengan halaman "Latihan Kerja Jepang (Pilot)"
