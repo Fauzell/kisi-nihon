@@ -1,0 +1,4 @@
+# Netlify: situs statis di folder web/ (tanpa build)
+[build]
+  publish = "web"
+  command = ""
