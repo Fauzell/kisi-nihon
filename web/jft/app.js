@@ -225,7 +225,10 @@ const res2=()=>{const R=S.R,k=S.kor;res();S.R=R;S.kor=k};
 /* gerbang akun (prototipe, sama dengan halaman utama): tanpa tanda sesi, arahkan ke Daftar */
 const AKUN=(()=>{try{return sessionStorage.getItem("kisi-sesi")==="1"}catch(e){return true}})();
 if(!AKUN)location.replace("../#latihan");   /* #latihan terkunci → halaman utama mengarahkan ke Daftar dengan pesan */
-else loadIndex().then(()=>home()).catch(()=>{app.innerHTML=`<div class="page-title"><span class="kicker">JFT-Basic A2 · <span lang="ja">模擬試験</span></span><h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p></div><div class="rsm"><b>Daftar paket soal gagal dimuat</b><small>Buka lewat alamat web (http/https), bukan langsung dari file. Lalu muat ulang halaman.</small></div>`});
+else loadIndex().then(()=>{
+ /* ?paket=Nama: langsung ke aturan ujian paket itu (mis. dari slider Beranda), tanpa daftar pilihan paket */
+ const want=new URLSearchParams(location.search).get("paket"),p=want&&P.find(x=>x.n===want&&!!x.demo===DEMO&&x.on);
+ if(p)go(p);else home()}).catch(()=>{app.innerHTML=`<div class="page-title"><span class="kicker">JFT-Basic A2 · <span lang="ja">模擬試験</span></span><h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p></div><div class="rsm"><b>Daftar paket soal gagal dimuat</b><small>Buka lewat alamat web (http/https), bukan langsung dari file. Lalu muat ulang halaman.</small></div>`});
 
 /* tombol kembali di kepala halaman: selalu ke menu Latihan (../#latihan) */
 (()=>{const b=document.getElementById("knback");if(!b)return;b.onclick=()=>{location.href="../#latihan"}})();
