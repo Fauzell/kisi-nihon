@@ -1,10 +1,12 @@
 /* KISI NIHON · simulasi JFT-Basic A2
    Soal tidak lagi ditulis di file ini: daftar paket ada di data/index.json,
    isi tiap paket ada di data/<nama-paket>.json. */
+const DEMO=new URLSearchParams(location.search).has("demo");  // jft/index.html?demo = hanya paket demo
+const MENIT=p=>p.menit||60;
 let P=[];                 // daftar paket dari data/index.json
 const PK={};              // cache paket yang sudah dimuat
 async function loadIndex(){const r=await fetch("data/index.json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);P=await r.json()}
-async function loadPack(e){if(PK[e.n])return PK[e.n];const r=await fetch("data/"+e.file,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);const p=await r.json();p.on=e.on;PK[e.n]=p;return p}
+async function loadPack(e){if(PK[e.n])return PK[e.n];const r=await fetch("data/"+e.file,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);const p=await r.json();p.on=e.on;p.menit=e.menit;p.demo=e.demo;PK[e.n]=p;return p}
 const SN=["Moji","Kaiwa","Chōkai","Dokkai"];
 const L=["Sesi 1 · 文字と語彙 / Moji to Goi","Sesi 2 · 会話と表現 / Kaiwa to Hyōgen","Sesi 3 · 聴解 / Chōkai","Sesi 4 · 読解 / Dokkai"];
 const app=document.getElementById("app");
@@ -17,11 +19,11 @@ const cnt=p=>(p.s||[]).reduce((a,b)=>a+(b?b.length:0),0);
 let cur,set,name,S={};
 function home(f=""){
  clearInterval(S.tid);app.className="";
- app.innerHTML=`<div class="page-title"><span class="kicker">JFT-Basic A2 · <span lang="ja">模擬試験</span></span><h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p></div>${(()=>{const v=loadSave();return v?`<div class="rsm"><b>Simulasi ${v.p} belum selesai</b><small>Sesi ${v.x+1} · soal ${v.c+1}</small><div class="cb"><button class="btn" id="rs">Lanjutkan</button><button class="btn ghost" id="rd">Hapus</button></div></div>`:""})()}<h2 class="section-title">Pilih paket soal</h2><input id="s" aria-label="Cari nama paket" placeholder="Cari nama paket..." value="${f}"><div class="grid"></div>`;
+ app.innerHTML=`<div class="page-title"><span class="kicker">JFT-Basic A2 · <span lang="ja">模擬試験</span></span>${DEMO?`<h1>Demo Simulasi JFT</h1><p>Versi singkat dengan sistem yang sama: 4 sesi · 15 menit · pembahasan dan terjemahan Indonesia</p>`:`<h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p>`}</div>${(()=>{const v=loadSave(),e=v&&P.find(x=>x.n===v.p);return e&&!!e.demo===DEMO?`<div class="rsm"><b>Simulasi ${v.p} belum selesai</b><small>Sesi ${v.x+1} · soal ${v.c+1}</small><div class="cb"><button class="btn" id="rs">Lanjutkan</button><button class="btn ghost" id="rd">Hapus</button></div></div>`:""})()}<h2 class="section-title">Pilih paket soal</h2><input id="s" aria-label="Cari nama paket" placeholder="Cari nama paket..." value="${f}"><div class="grid"></div>`;
  const g=app.querySelector(".grid");
- P.forEach(p=>{if(!p.n.toLowerCase().includes(f.toLowerCase()))return;
+ P.forEach(p=>{if(!!p.demo!==DEMO||!p.n.toLowerCase().includes(f.toLowerCase()))return;
   const n=p.on?p.jumlah:0,b=document.createElement("button");b.className="pk";b.disabled=!n;
-  b.innerHTML=`<span class="tag">JFT</span><b>${p.n}</b><small>${n?n+" soal":"Segera hadir"}</small>`;
+  b.innerHTML=`<span class="tag">${p.demo?"DEMO":"JFT"}</span><b>${p.n}</b><small>${n?(p.demo?n+" soal · "+MENIT(p)+" menit":n+" soal"):"Segera hadir"}</small>`;
   b.onclick=()=>go(p);g.append(b)});
  const rs=document.getElementById("rs");if(rs){rs.onclick=resume;document.getElementById("rd").onclick=()=>{clearSave();home()}}
  const s=document.getElementById("s");s.oninput=()=>{home(s.value);document.getElementById("s").focus()}
@@ -38,11 +40,11 @@ async function go(p){if(!p.s){try{p=await loadPack(p)}catch(e){alertLoad();retur
 function alertLoad(){app.insertAdjacentHTML("afterbegin",`<div class="rsm"><b>Paket soal gagal dimuat</b><small>Periksa koneksi internet, lalu muat ulang halaman.</small></div>`)}
 function rules(){
  clearInterval(S.tid);app.className="";
- app.innerHTML=`<div class="top"><button class="btn ghost" id="bk" aria-label="Kembali">←</button><h2 style="margin:0">JFT - ${cur.n}</h2></div><div class="card"><b>Aturan ujian</b><ul class="ru"><li>Tanpa ujian berbicara dan menulis.</li><li>Waktu 60 menit untuk semua sesi.</li><li>Jawaban boleh ditinjau selama masih di sesi yang sama.</li><li>Sesi yang sudah ditinggalkan tidak bisa dibuka lagi.</li><li>Di Chōkai, soal yang sudah lewat tidak bisa dibuka lagi. Audio bisa diputar 2× per soal.</li></ul><p class="sm">${cur.s.length} sesi · ${cnt(cur)} soal · 60 menit</p><button class="btn" id="go">Mulai ujian</button></div>`;
+ app.innerHTML=`<div class="top"><button class="btn ghost" id="bk" aria-label="Kembali">←</button><h2 style="margin:0">JFT - ${cur.n}</h2></div><div class="card"><b>Aturan ujian</b><ul class="ru"><li>Tanpa ujian berbicara dan menulis.</li><li>Waktu ${MENIT(cur)} menit untuk semua sesi.</li><li>Jawaban boleh ditinjau selama masih di sesi yang sama.</li><li>Sesi yang sudah ditinggalkan tidak bisa dibuka lagi.</li><li>Di Chōkai, soal yang sudah lewat tidak bisa dibuka lagi. Audio bisa diputar 2× per soal.</li></ul><p class="sm">${cur.s.length} sesi · ${cnt(cur)} soal · ${MENIT(cur)} menit</p><button class="btn" id="go">Mulai ujian</button></div>`;
  document.getElementById("bk").onclick=()=>home();
  document.getElementById("go").onclick=begin
 }
-function begin(){S={f:0,t:0,pl:{},R:[],perm:cur.s.map(d=>d.map(q=>shuf(q.o.length))),t0:Date.now(),no:"KSN-"+new Date().getFullYear()+"-"+(10000+Math.floor(Math.random()*90000))};S.end=S.t0+3600000;S.sets=build(S.perm);openSess(0)}
+function begin(){S={f:0,t:0,pl:{},R:[],perm:cur.s.map(d=>d.map(q=>shuf(q.o.length))),t0:Date.now(),no:"KSN-"+new Date().getFullYear()+"-"+(10000+Math.floor(Math.random()*90000))};S.end=S.t0+MENIT(cur)*60000;S.sets=build(S.perm);openSess(0)}
 const KEY="kn-sim";
 const loadSave=()=>{try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({pl:S.pl,p:cur.n,perm:S.perm,x:S.x,c:S.c,a:S.a,g:S.g,R:S.R,end:S.end,t0:S.t0,no:S.no,f:S.f,t:S.t}))}catch(e){}};

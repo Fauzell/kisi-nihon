@@ -1,5 +1,21 @@
 [
  {
+  "n": "Demo 1",
+  "on": 1,
+  "jumlah": 12,
+  "file": "demo-1.json",
+  "demo": 1,
+  "menit": 15
+ },
+ {
+  "n": "Demo 2",
+  "on": 1,
+  "jumlah": 12,
+  "file": "demo-2.json",
+  "demo": 1,
+  "menit": 15
+ },
+ {
   "n": "Kuroi",
   "on": 1,
   "jumlah": 48,

@@ -22,7 +22,8 @@
   async function load(){
     var r = await fetch('../jft/data/index.json', { cache: 'no-cache' });
     if (!r.ok) throw new Error('index ' + r.status);
-    DATA.index = await r.json();
+    /* paket demo (Demo 1, Demo 2) berisi salinan soal paket lain: tidak dihitung dua kali di bank soal */
+    DATA.index = (await r.json()).filter(function(p){ return !p.demo; });
     var files = DATA.index.filter(function(p){ return p.file; });
     DATA.packs = await Promise.all(files.map(function(p){
       return fetch('../jft/data/' + p.file, { cache: 'no-cache' }).then(function(x){ if (!x.ok) throw new Error(p.file); return x.json(); })
