@@ -106,7 +106,7 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 - [ ] Samakan kartu contoh soal dengan halaman "Latihan Kerja Jepang (Pilot)"
 - [ ] Cek ulang 10 soal dan pilihan pengecoh di `data/bank-soal-contoh.json`
 - [ ] Ubah desain `design/Main.dc.html` menjadi halaman Next.js
-- [ ] Batas latihan kosakata gratis 20 soal/hari (`VK_FREE` di `web/index.html`, localStorage `kisi-vk-kuota`, dipakai bersama kartu landing dan Latihan). Masih bisa diakali di HP; pindahkan ke server di Tahap 2 bersama status pembeli akses.
+- [ ] Batas latihan kosakata gratis 20 soal/hari (`VK_FREE` di `web/index.html`, localStorage `kisi-vk-kuota`, dipakai bersama kartu landing dan Latihan). Istilah kerja SSW tanpa versi gratis: bidang tampil terkunci tapi bisa diklik (kartu menampilkan ajakan Premium). Masih bisa diakali di HP; pindahkan ke server di Tahap 2 bersama status pembeli akses.
 - [ ] Buat soal audio untuk 聴解
 - [ ] Latihan kosakata punya pilihan materi (N5+N4, N5, N4, istilah kerja SSW di `web/assets/kosakata-ssw.js`; pilihan tema dihapus atas permintaan pemilik). Baru bidang 介護 (42 istilah, PERLU DICEK); 14 bidang lain masih "segera hadir".
 - [ ] Buat ikon aplikasi (simbol saja, bentuk kotak)

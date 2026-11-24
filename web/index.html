@@ -270,6 +270,8 @@ button.vk-item:hover{border-color:var(--ink)}
 .vk-item .t b{display:block;font-size:15px;line-height:1.3}
 .vk-item .t small{display:block;color:var(--muted);font-size:11px}
 .vk-item.locked{border-style:dashed;background:transparent;color:var(--muted)}
+button.vk-item.locked{width:100%;text-align:left;font:inherit;cursor:pointer}
+button.vk-item.locked:hover{border-color:var(--line3);color:var(--ink)}
 .vk-item.locked .vk-ico{background:var(--line);color:var(--muted)}
 .vk-item.locked .t b{font-size:13px}
 .vk-item.locked .t small{font-family:var(--f-jp)}
@@ -1355,10 +1357,12 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
   var VK_SSW_SIAP = ['介護'];   /* bidang yang istilah kerjanya sudah ada di assets/kosakata-ssw.js */
   var VK_SSW_TOP = 3;   /* 3 bidang teratas tampil di "Akses unggulan" */
   function vkSswItem(s){
-    if (VK_SSW_SIAP.indexOf(s[1]) >= 0) return '<button type="button" class="vk-item" data-vk-src="s:' + esc(s[1]) + '"><span class="vk-ico"><span class="glyph" lang="ja" aria-hidden="true">語</span></span>'
-      + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small></span><span class="pill on">Istilah kerja</span></button>';
-    return '<div class="vk-item locked"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>'
-      + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small></span><span class="pill">Segera</span></div>';
+    /* SSW tanpa versi gratis: semua bidang tampil terkunci, tapi tetap bisa diklik.
+       Bidang yang datanya sudah ada membuka kartu latihan dalam keadaan terkunci (ajakan Premium). */
+    if (VK_SSW_SIAP.indexOf(s[1]) >= 0) return '<button type="button" class="vk-item locked" data-vk-src="s:' + esc(s[1]) + '"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>'
+      + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small></span><span class="pill">Premium</span></button>';
+    return '<button type="button" class="vk-item locked" data-soon="' + esc(s[0]) + '"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>'
+      + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small></span><span class="pill">Segera</span></button>';
   }
   document.getElementById('vk-ssw-top').innerHTML = VK_SSW.slice(0, VK_SSW_TOP).map(vkSswItem).join('');
   document.getElementById('vk-ssw').innerHTML = VK_SSW.slice(VK_SSW_TOP).map(vkSswItem).join('');
@@ -1461,10 +1465,10 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
   }
   function makeVK(pfx){
     var $ = function(s){ return document.getElementById(pfx + '-' + s); };
-    var queue = [], cur = null, locked = false, mode = 'meaning', pool = VK_JLPT;
+    var queue = [], cur = null, locked = false, mode = 'meaning', pool = VK_JLPT, prem = false;
     function pick(){ if (!queue.length) queue = vkShuffle(pool); return queue.pop(); }
     var lockBox = null;
-    function showLock(on){
+    function showLock(on, kind){
       var T = function(s){ return window.KN ? KN.t(s) : s; };
       if (on && !lockBox){
         lockBox = document.createElement('div'); lockBox.className = 'vk-lock'; lockBox.setAttribute('role', 'status');
@@ -1472,8 +1476,11 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
       }
       if (lockBox){
         lockBox.hidden = !on;
-        if (on) lockBox.innerHTML = '<b>' + esc(T('Latihan gratis hari ini sudah habis')) + '</b>'
-          + '<p>' + esc(T('Kamu sudah menjawab ' + VK_FREE + ' soal hari ini. Latihan gratis dibuka lagi besok, atau buka semua latihan dengan Akses Premium.')) + '</p>'
+        if (on) lockBox.innerHTML = (kind === 'ssw'
+            ? '<b>' + esc(T('Istilah kerja SSW khusus Akses Premium')) + '</b>'
+              + '<p>' + esc(T('Latihan istilah kerja SSW tidak punya versi gratis. Buka dengan Akses Premium, atau pilih N5/N4 untuk latihan gratis.')) + '</p>'
+            : '<b>' + esc(T('Latihan gratis hari ini sudah habis')) + '</b>'
+              + '<p>' + esc(T('Kamu sudah menjawab ' + VK_FREE + ' soal hari ini. Latihan gratis dibuka lagi besok, atau buka semua latihan dengan Akses Premium.')) + '</p>')
           + '<a href="#latihan" class="vk-lock-btn" data-prem>' + esc(T('Lihat Akses Premium')) + '</a>';
       }
       ['label', 'stem', 'opts'].forEach(function(s){ $(s).hidden = on; });
@@ -1481,6 +1488,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
       if (on){ $('exp').hidden = true; $('exp').innerHTML = ''; }
     }
     function next(){
+      if (prem){ cur = null; locked = true; showLock(true, 'ssw'); return; }
       if (vkUsed() >= VK_FREE){ cur = null; locked = true; showLock(true); return; }
       showLock(false);
       cur = pick(); locked = false; mode = vkPickMode(cur);
@@ -1496,7 +1504,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
     }
     function answer(btn){
       if (locked) return;
-      if (vkUsed() >= VK_FREE){ next(); return; }   /* jatah habis di kartu lain (landing/Latihan) */
+      if (prem || vkUsed() >= VK_FREE){ next(); return; }   /* SSW terkunci / jatah habis di kartu lain */
       locked = true; vkCount();
       var ok = +btn.getAttribute('data-id') === cur.id;
       Array.prototype.forEach.call($('opts').querySelectorAll('.vk-opt'), function(b){
@@ -1523,7 +1531,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
     $('next').addEventListener('click', next);
     $('furi').addEventListener('change', function(){ $('card').classList.toggle('nofuri', !this.checked); });
     next();
-    return { refresh: function(){ if (vkUsed() >= VK_FREE && cur) next(); }, next: next, setPool: function(a){ pool = a; queue = []; next(); }, locked: function(){ return locked; }, choose: function(i){ var b = $('opts').querySelectorAll('.vk-opt')[i]; if (b) b.click(); } };
+    return { refresh: function(){ if (vkUsed() >= VK_FREE && cur) next(); }, next: next, setPool: function(a, p){ pool = a; prem = !!p; queue = []; next(); }, locked: function(){ return locked; }, choose: function(i){ var b = $('opts').querySelectorAll('.vk-opt')[i]; if (b) b.click(); } };
   }
   var vkHub = makeVK('vk'), vkHero = makeVK('hv');
   vkQuotaPaint();
@@ -1546,7 +1554,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
     if (vkDataState === 2){
       var siap = VK_SSW.filter(function(s){ return VK_SSWDATA[s[1]]; }), belum = VK_SSW.length - siap.length;
       h += '<optgroup label="' + esc(T('Istilah kerja SSW')) + '">' + siap.map(function(s){
-        return '<option value="s:' + esc(s[1]) + '">' + esc(s[1]) + (window.KN && KN.lang === 'ja' ? '' : ' · ' + esc(T(s[0]))) + '</option>';
+        return '<option value="s:' + esc(s[1]) + '">' + esc(s[1]) + (window.KN && KN.lang === 'ja' ? '' : ' · ' + esc(T(s[0]))) + ' (' + esc(T('Premium')) + ')</option>';
       }).join('') + (belum ? '<option disabled>' + esc(T('+ ' + belum + ' bidang lain segera hadir')) + '</option>' : '') + '</optgroup>';
     }
     vkSrc.innerHTML = h; vkSrc.value = cur; if (vkSrc.value !== cur) vkSrc.value = 'all';
@@ -1565,7 +1573,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
       : v === '5' ? 'kata N5 dari daftar kosakata JLPT tidak resmi.' : v === '4' ? 'kata N4 dari daftar kosakata JLPT tidak resmi.'
       : 'istilah kerja bidang SSW ini.';
     try { localStorage.setItem(VK_SRC_KEY, v); } catch(e){}
-    vkHub.setPool(a);
+    vkHub.setPool(a, v.indexOf('s:') === 0);
   }
   vkSrc.addEventListener('change', function(){ vkSrcApply(this.value); });
   ['vk-ssw', 'vk-ssw-top'].forEach(function(id){ document.getElementById(id).addEventListener('click', vkSswClick); });

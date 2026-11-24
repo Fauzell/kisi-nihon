@@ -106,6 +106,9 @@
     ['Lihat paket premium','プレミアムを見る','See premium plans'],
     ['Latihan gratis hari ini sudah habis','本日の無料練習は終了しました','Free practice for today is used up'],
     ['Lihat Akses Premium','プレミアムを見る','See Premium access'],
+    ['Istilah kerja SSW khusus Akses Premium','特定技能の仕事用語はプレミアム限定です','SSW work terms are Premium only'],
+    ['Latihan istilah kerja SSW tidak punya versi gratis. Buka dengan Akses Premium, atau pilih N5/N4 untuk latihan gratis.','特定技能の仕事用語には無料版がありません。プレミアムで利用するか、無料練習はN5/N4を選んでください。','SSW work terms have no free version. Unlock them with Premium access, or choose N5/N4 for free practice.'],
+    ['Premium','プレミアム','Premium'],
     ['Jembatan keledai','覚え方のヒント','Memory trick'], ['Cara mengingat','覚え方','How to remember'],
     ['Arti tiap kanji','漢字の意味','Meaning of each kanji'], ['Asal bentuk huruf','字の成り立ち','Origin of the character'],
     ['Kata serapan','外来語','Loanword'], ['Arti gabungan kanji','熟語の成り立ち','Why these kanji'], ['Contoh','例文','Example'], ['Pola ko-so-a-do','こそあど','Ko-so-a-do pattern'], ['Asal kata','語源','Word origin'],
@@ -244,7 +247,7 @@
     [/^✗ Belum tepat\. Jawaban benar: ([A-D])\.$/, '✗ 不正解。正しい答え：$1', '✗ Not quite. Correct answer: $1.'],
     [/^(\d+) soal dipahami\.$/, '$1問を理解しました。', '$1 questions understood.'],
     [/^(Benar|Belum tepat)\. (.+)$/, function(m, a, b){ return tr(a + '.') + ' ' + tr(b); }],
-    [/^(.+): segera hadir$/, function(m, a){ return tr(a) + '：' + tr('segera hadir'); }]
+    [/^(.+): segera hadir$/, function(m, a){ return tr(a) + (KN.lang === 'ja' ? '：' : ': ') + tr('segera hadir'); }]
   ];
   var IDX = { ja: 1, en: 2 }, MAP = {};
   KAMUS.forEach(function(r){ MAP[r[0]] = r; });
