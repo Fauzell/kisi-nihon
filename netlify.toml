@@ -1,0 +1,6 @@
+# Repo ini belum memiliki aplikasi (belum ada package.json / framework).
+# File di-deploy apa adanya sebagai situs statis, tanpa langkah build.
+# Ganti pengaturan ini saat proyek Next.js sudah dibuat.
+[build]
+  command = ""
+  publish = "."
