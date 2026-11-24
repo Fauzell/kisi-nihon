@@ -324,6 +324,11 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
 .au-hint{font-size:var(--t-xs);color:var(--muted)}
 .au-err{font-size:var(--t-xs);color:var(--bad);font-weight:600}
 .au-link{justify-self:end;min-height:var(--tap);margin:calc(-1 * var(--s-2)) 0;border:0;background:transparent;color:var(--acc);font:600 var(--t-sm) var(--f-body);cursor:pointer;padding:0}
+.vk-lock{display:grid;gap:var(--s-2);padding:var(--s-4);border:1.5px dashed var(--line3);border-radius:var(--r-2);background:var(--sunken);text-align:center;justify-items:center}
+.vk-lock b{font:700 var(--t-md)/1.4 var(--f-body);color:var(--ink)}
+.vk-lock p{margin:0;font-size:var(--t-sm);line-height:1.5;color:var(--muted)}
+.vk-lock-btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap);padding:0 var(--s-4);border-radius:var(--r-1);background:var(--red);color:var(--on-red);font:700 var(--t-sm) var(--f-body);text-decoration:none}
+.vk-quota{margin:0;font-size:var(--t-xs);color:var(--muted);text-align:center}
 .prem{display:grid;gap:var(--s-3);padding:var(--s-5) var(--s-4);border-radius:var(--r-2);background:var(--dark);color:var(--on-dark)}
 .prem-top{display:flex;align-items:center;justify-content:space-between;gap:var(--s-2)}
 .prem-k{font:700 var(--t-xs)/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--on-dark-acc)}
@@ -881,6 +886,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
         <label class="vk-tg"><input type="checkbox" id="vk-furi" checked> Furigana</label>
         <button class="vk-next" id="vk-next" type="button">Soal lain →</button>
       </div>
+      <p class="vk-quota" id="vk-quota"></p>
       <div class="vk-credit">© KISI NIHON</div>
     </div>
 
@@ -1431,11 +1437,52 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
     }).join('');
   }
   /* Satu kartu kosakata. pfx = awalan id elemen: 'vk' (menu Latihan), 'hv' (landing page). */
+  /* ---------- Batas latihan gratis (pengguna tanpa akses JFT/SSW) ----------
+     Prototipe: hitungan disimpan di HP (localStorage), jadi masih bisa diakali.
+     Batas yang sebenarnya dicek di server setelah login dan pembayaran ada (Tahap 2). */
+  var VK_FREE = 20, VK_QKEY = 'kisi-vk-kuota';
+  function vkToday(){ var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+  function vkQuota(){
+    var q = null; try { q = JSON.parse(localStorage.getItem(VK_QKEY)); } catch(e){}
+    if (!q || q.d !== vkToday()) q = { d: vkToday(), n: 0 };
+    return q;
+  }
+  var vkQMem = null;   /* cadangan jika localStorage tidak bisa dipakai */
+  function vkUsed(){ var q = vkQuota(); if (vkQMem && vkQMem.d === q.d && vkQMem.n > q.n) q = vkQMem; return q.n; }
+  function vkCount(){
+    var q = vkQuota(); q.n = Math.max(q.n, vkQMem && vkQMem.d === q.d ? vkQMem.n : 0) + 1; vkQMem = q;
+    try { localStorage.setItem(VK_QKEY, JSON.stringify(q)); } catch(e){}
+    vkQuotaPaint();
+  }
+  function vkQuotaPaint(){
+    var el = document.getElementById('vk-quota'); if (!el) return;
+    var s = 'Sisa latihan gratis hari ini: ' + Math.max(0, VK_FREE - vkUsed()) + ' dari ' + VK_FREE + ' soal';
+    el.textContent = window.KN ? KN.t(s) : s;
+  }
   function makeVK(pfx){
     var $ = function(s){ return document.getElementById(pfx + '-' + s); };
     var queue = [], cur = null, locked = false, mode = 'meaning', pool = VK_JLPT;
     function pick(){ if (!queue.length) queue = vkShuffle(pool); return queue.pop(); }
+    var lockBox = null;
+    function showLock(on){
+      var T = function(s){ return window.KN ? KN.t(s) : s; };
+      if (on && !lockBox){
+        lockBox = document.createElement('div'); lockBox.className = 'vk-lock'; lockBox.setAttribute('role', 'status');
+        $('opts').parentNode.insertBefore(lockBox, $('opts'));
+      }
+      if (lockBox){
+        lockBox.hidden = !on;
+        if (on) lockBox.innerHTML = '<b>' + esc(T('Latihan gratis hari ini sudah habis')) + '</b>'
+          + '<p>' + esc(T('Kamu sudah menjawab ' + VK_FREE + ' soal hari ini. Latihan gratis dibuka lagi besok, atau buka semua latihan dengan Akses Premium.')) + '</p>'
+          + '<a href="#latihan" class="vk-lock-btn" data-prem>' + esc(T('Lihat Akses Premium')) + '</a>';
+      }
+      ['label', 'stem', 'opts'].forEach(function(s){ $(s).hidden = on; });
+      $('next').hidden = on;
+      if (on){ $('exp').hidden = true; $('exp').innerHTML = ''; }
+    }
     function next(){
+      if (vkUsed() >= VK_FREE){ cur = null; locked = true; showLock(true); return; }
+      showLock(false);
       cur = pick(); locked = false; mode = vkPickMode(cur);
       $('exp').hidden = true; $('exp').innerHTML = '';
       var stem = $('stem'), lab = $('label');
@@ -1448,7 +1495,9 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
       }).join('');
     }
     function answer(btn){
-      if (locked) return; locked = true;
+      if (locked) return;
+      if (vkUsed() >= VK_FREE){ next(); return; }   /* jatah habis di kartu lain (landing/Latihan) */
+      locked = true; vkCount();
       var ok = +btn.getAttribute('data-id') === cur.id;
       Array.prototype.forEach.call($('opts').querySelectorAll('.vk-opt'), function(b){
         b.disabled = true;
@@ -1474,9 +1523,20 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] .vk-item.
     $('next').addEventListener('click', next);
     $('furi').addEventListener('change', function(){ $('card').classList.toggle('nofuri', !this.checked); });
     next();
-    return { next: next, setPool: function(a){ pool = a; queue = []; next(); }, locked: function(){ return locked; }, choose: function(i){ var b = $('opts').querySelectorAll('.vk-opt')[i]; if (b) b.click(); } };
+    return { refresh: function(){ if (vkUsed() >= VK_FREE && cur) next(); }, next: next, setPool: function(a){ pool = a; queue = []; next(); }, locked: function(){ return locked; }, choose: function(i){ var b = $('opts').querySelectorAll('.vk-opt')[i]; if (b) b.click(); } };
   }
   var vkHub = makeVK('vk'), vkHero = makeVK('hv');
+  vkQuotaPaint();
+  document.addEventListener('kisi:lang', vkQuotaPaint);
+  /* pindah halaman: kartu yang masih menampilkan soal ikut terkunci jika jatah sudah habis */
+  window.addEventListener('hashchange', function(){ vkHub.refresh(); vkHero.refresh(); vkQuotaPaint(); });
+  /* tombol "Lihat Akses Premium" di kartu yang terkunci: buka menu Latihan lalu gulir ke kartu Premium */
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('[data-prem]'); if (!a) return;
+    e.preventDefault();
+    function go(){ var c = document.querySelector('#latihan .prem'); if (c) c.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+    if (location.hash === '#latihan') go(); else { location.hash = '#latihan'; setTimeout(go, 120); }
+  });
 
   /* ---------- Materi latihan (menu Latihan): level JLPT atau istilah kerja SSW (tanpa tema, atas permintaan pemilik) ---------- */
   var vkSrc = document.getElementById('vk-src'), VK_SRC_KEY = 'kisi-vk-src';
