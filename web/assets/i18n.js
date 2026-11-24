@@ -182,6 +182,7 @@
     ['Coba gratis sebelum bayar ujian','受験料を払う前に、無料で試そう','Try it free before you pay for the exam'],
     ['Demo Simulasi JFT, tanpa daftar.','JFT模擬試験デモ。登録不要。','JFT mock test demo, no sign-up.'],
     ['Coba simulasi gratis','無料で模擬試験を試す','Try a free mock test'],
+    ['Khusus JFT-Basic A2, ujian bahasa syarat SSW 1.','特定技能1号に必要な日本語試験、JFT-Basic A2専用。','JFT-Basic A2 only, the language test required for SSW 1.'],
     ['Jembatan keledai','覚え方のヒント','Memory trick'], ['Cara mengingat','覚え方','How to remember'],
     ['Arti tiap kanji','漢字の意味','Meaning of each kanji'], ['Asal bentuk huruf','字の成り立ち','Origin of the character'],
     ['Kata serapan','外来語','Loanword'], ['Arti gabungan kanji','熟語の成り立ち','Why these kanji'], ['Contoh','例文','Example'], ['Pola ko-so-a-do','こそあど','Ko-so-a-do pattern'], ['Asal kata','語源','Word origin'],
