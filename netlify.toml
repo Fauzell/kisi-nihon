@@ -1,4 +1,5 @@
-# Netlify: situs statis di folder web/ (tanpa build)
+# Situs statis di folder web/ (prototipe Tahap 1), tanpa langkah build.
+# Ganti pengaturan ini saat proyek Next.js sudah dibuat.
 [build]
-  publish = "web"
   command = ""
+  publish = "web"
