@@ -155,7 +155,11 @@ h1{margin:0;font-family:var(--f-head);font-weight:800;font-size:clamp(34px,6.2vw
 .fields .ja{font-family:var(--f-jp);font-weight:700;font-size:18px;overflow-wrap:anywhere}
 .fields .id{font-size:14px;color:var(--muted)}
 .ssw-note{margin:0;font-size:var(--t-sm);color:var(--muted)}
-.fields li.more{flex-direction:row;align-items:center;background:transparent;border:1px dashed var(--line3);font-size:15px;font-weight:600;color:var(--ink2)}
+.fields li.more{flex-direction:row;align-items:center;background:transparent;border:1px dashed var(--line3);font-size:15px;font-weight:600;color:var(--ink2);padding:0}
+.fields .more-btn{flex:1;align-self:stretch;min-height:var(--tap);padding:14px 18px;border:0;border-radius:var(--r-2);background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.fields .more-btn:hover{color:var(--ink)}
+.fields li.extra[hidden]{display:none}
+.fields li.more.open{order:99}
 
 
 /* CTA + footer */
@@ -538,7 +542,17 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
       <li><span class="ja" lang="ja">農業</span><span class="id">Pertanian</span></li>
       <li><span class="ja" lang="ja">建設</span><span class="id">Konstruksi</span></li>
       <li><span class="ja" lang="ja">ビルクリーニング</span><span class="id">Pembersihan Gedung</span></li>
-      <li class="more">+ 10 bidang lainnya</li>
+      <li class="more"><button type="button" class="more-btn" id="ssw-more" aria-expanded="false">+ 10 bidang lainnya</button></li>
+      <li class="extra" hidden><span class="ja" lang="ja">工業製品製造業</span><span class="id">Manufaktur Produk Industri</span></li>
+      <li class="extra" hidden><span class="ja" lang="ja">造船・舶用工業</span><span class="id">Perkapalan dan Industri Maritim</span></li>
+      <li class="extra" hidden><span class="ja" lang="ja">自動車整備</span><span class="id">Perawatan Mobil</span></li>
+      <li class="extra" hidden><span class="ja" lang="ja">航空</span><span class="id">Penerbangan</span></li>
+      <li class="extra" hidden><span class="ja" lang="ja">宿泊</span><span class="id">Akomodasi</span></li>
+      <li class="extra" hidden><span class="ja" lang="ja">漁業</span><span class="id">Perikanan</span></li>
+      <li class="extra" hidden><span class="ja" lang="ja">自動車運送業</span><span class="id">Angkutan Mobil</span></li>
+      <li class="extra" hidden><span class="ja" lang="ja">鉄道</span><span class="id">Kereta Api</span></li>
+      <li class="extra" hidden><span class="ja" lang="ja">林業</span><span class="id">Kehutanan</span></li>
+      <li class="extra" hidden><span class="ja" lang="ja">木材産業</span><span class="id">Industri Kayu</span></li>
     </ul>
     <p class="ssw-note">Materi dan soal tiap bidang sedang disiapkan. Bidang <span lang="ja">外食業</span> (restoran) tidak ditampilkan karena penerimaan barunya sedang dihentikan.</p>
   </section>
@@ -1350,6 +1364,19 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-ssw .
         .then(function(r){ if (!r.ok) throw new Error(r.status); f.reset(); show('ok', 'Terima kasih! Saranmu sudah terkirim.'); })
         .catch(function(){ show('no', 'Saran belum terkirim. Periksa koneksi internet, lalu coba lagi.'); })
         .then(function(){ btn.disabled = false; btn.textContent = T('Kirim saran'); });
+    });
+  })();
+
+  /* landing: tampilkan 10 bidang SSW lainnya */
+  (function(){
+    var b = document.getElementById('ssw-more'); if (!b) return;
+    var li = b.parentNode, T = function(s){ return window.KN ? KN.t(s) : s; };
+    b.addEventListener('click', function(){
+      var open = b.getAttribute('aria-expanded') !== 'true';
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      li.classList.toggle('open', open);
+      document.querySelectorAll('.fields li.extra').forEach(function(x){ x.hidden = !open; });
+      b.textContent = T(open ? 'Tampilkan lebih sedikit' : '+ 10 bidang lainnya');
     });
   })();
 
