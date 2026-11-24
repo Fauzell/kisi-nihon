@@ -187,3 +187,6 @@ body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-i
   .lindung body{display:none!important}
   .lindung::before{content:"KISI NIHON: halaman ini tidak bisa dicetak.";display:block;padding:var(--s-6);font:600 var(--t-lg) var(--f-body)}
 }
+
+/* sorotan biru bawaan browser HP saat mengetuk dimatikan; umpan balik tekan diganti efek mengecil (.97) */
+*{-webkit-tap-highlight-color:transparent}
