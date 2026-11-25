@@ -1,0 +1,400 @@
+{
+  "_catatan": "Modul 自動車整備 · Perawatan Mobil. Materi berbayar: SENGAJA di luar web/. Ditulis ulang total oleh Tim KISI NIHON. Sumber di Drive modul/jidousha (soal 3級シャシ 2024, contoh soal praktik SSW, daftar kosakata pihak lain) hanya acuan topik; tangkapan layar kursus pihak lain tidak dipakai. Belum ada buku resmi 3級 sebagai korpus. Template 6 langkah: docs/rencana-modul.html. Tujuan terukur: docs/rencana-modul-jidousha.md. Istilah kunci merujuk konten/ssw/jidousha-istilah.js dan umum-istilah.js. Furigana: 漢字{かな}. PERLU DICEK (fakta teknis, angka, bahasa Jepang).",
+  "bidang": "自動車整備",
+  "nama": "Perawatan Mobil",
+  "buku": { "A": ["ガソリン・エンジン", "Mesin bensin"], "B": ["シャシ", "Sasis"], "C": ["基礎・実技", "Dasar dan praktik"] },
+  "pilot": ["C2"],
+  "bab": [
+    {
+      "kode": "A1", "judul": "Cara kerja mesin 4 langkah",
+      "tujuan": "Kamu bisa mengurutkan 4 langkah mesin bensin dan menghitung rasio kompresi.",
+      "pelajaran": [{
+        "judul": "Hisap, kompresi, usaha, buang",
+        "tujuan": "Kamu bisa mengurutkan 4 langkah dan menghitung rasio kompresi dari dua angka.",
+        "istilah": ["内燃機関", "行程", "吸入", "圧縮", "燃焼", "排気", "上死点", "圧縮比"],
+        "poin": [
+          "**Mesin bensin bekerja dalam 4 langkah:** hisap (吸入) → kompresi (圧縮) → usaha/pembakaran (燃焼) → buang (排気). Satu siklus = poros engkol berputar 2 kali.",
+          "**Titik atas piston = 上死点 (TMA), titik bawah = 下死点 (TMB).** Busi memercik sesaat sebelum TMA di akhir langkah kompresi.",
+          "**Rasio kompresi (圧縮比) = (volume silinder + volume ruang bakar) ÷ volume ruang bakar.** Contoh: (400 + 40) ÷ 40 = 11."
+        ],
+        "situasi": {
+          "tanya": "Satu silinder punya volume 450 cc dan ruang bakar 50 cc. Berapa rasio kompresinya?",
+          "jawab": "10. Hitungannya (450 + 50) ÷ 50 = 10.",
+          "alasan": "Volume ruang bakar ikut dijumlahkan, karena saat piston di TMB seluruh ruang itu terisi campuran."
+        },
+        "cek": [
+          { "q": "4サイクル・エンジンは、吸入{きゅうにゅう}、圧縮{あっしゅく}、燃焼{ねんしょう}、排気{はいき}の順{じゅん}に動{うご}く。", "a": true, "why": "Urutannya hisap, kompresi, usaha, buang." },
+          { "q": "1サイクルの間{あいだ}に、クランクシャフトは1回{かい}だけ回{まわ}る。", "a": false, "why": "Mesin 4 langkah: poros engkol berputar 2 kali per siklus." },
+          { "q": "ピストンがいちばん上{うえ}にある位置{いち}を下死点{かしてん}という。", "a": false, "why": "Posisi paling atas = 上死点 (TMA). 下死点 = paling bawah." },
+          { "q": "排気量{はいきりょう}400cm3、燃焼室{ねんしょうしつ}40cm3の圧縮比{あっしゅくひ}は11である。", "a": true, "why": "(400 + 40) ÷ 40 = 11." }
+        ],
+        "ringkas": ["Hisap → kompresi → usaha → buang.", "TMA = 上死点, TMB = 下死点.", "Rasio kompresi = (silinder + ruang bakar) ÷ ruang bakar."]
+      }]
+    },
+    {
+      "kode": "A2", "judul": "Badan mesin",
+      "tujuan": "Kamu bisa menyebut fungsi komponen utama mesin dan memilih tindakan benar saat bongkar kepala silinder.",
+      "pelajaran": [{
+        "judul": "Kepala silinder sampai poros engkol",
+        "tujuan": "Kamu bisa mencocokkan 5 komponen mesin dengan fungsinya dan memilih 2 aturan bongkar pasang kepala silinder.",
+        "istilah": ["シリンダ・ヘッド", "シリンダ・ブロック", "ピストン", "ピストン・リング", "クランクシャフト", "ガスケット", "摩耗", "気密"],
+        "poin": [
+          "**Piston naik turun, poros engkol (クランクシャフト) mengubahnya jadi putaran.** Penghubungnya batang piston (コンロッド).",
+          "**Ring piston menjaga kedap udara (気密) dan mengikis oli.** Kalau ring atau silinder aus (摩耗), kompresi bocor dan oli bisa ikut terbakar.",
+          "**Paking kepala silinder (ヘッド・ガスケット) selalu diganti baru** setelah dibongkar. Baut kepala silinder bisa beda panjang, jadi tandai posisinya."
+        ],
+        "situasi": {
+          "tanya": "Kepala silinder baru selesai dibongkar. Paking lamanya masih terlihat bagus. Boleh dipakai lagi?",
+          "jawab": "Tidak. Pakai paking baru.",
+          "alasan": "Paking sudah gepeng karena ditekan baut. Kalau dipakai lagi, kompresi atau air pendingin bisa bocor."
+        },
+        "cek": [
+          { "q": "ヘッド・ガスケットは、きれいなら再使用{さいしよう}してよい。", "a": false, "why": "Paking kepala silinder diganti baru setiap dibongkar." },
+          { "q": "シリンダ・ヘッド・ボルトは長{なが}さが違{ちが}うものがあるので、位置{いち}が分{わ}かるようにする。", "a": true, "why": "Baut bisa beda panjang. Tandai supaya tidak tertukar." },
+          { "q": "ピストン・リングが摩耗{まもう}すると、燃焼室{ねんしょうしつ}の気密{きみつ}が保{たも}てなくなる。", "a": true, "why": "Ring aus = kompresi bocor." },
+          { "q": "クランクシャフトは、回転{かいてん}をピストンの上下{じょうげ}運動{うんどう}に変{か}える。", "a": false, "why": "Kebalikannya: gerak naik turun piston diubah jadi putaran." }
+        ],
+        "ringkas": ["Piston naik turun, poros engkol berputar.", "Ring piston menjaga kedap udara.", "Paking kepala silinder selalu baru."]
+      }]
+    },
+    {
+      "kode": "A3", "judul": "Pelumasan dan pendinginan",
+      "tujuan": "Kamu bisa memeriksa oli dan air pendingin dengan aman dan menjelaskan kerja termostat.",
+      "pelajaran": [{
+        "judul": "Oli melumasi, air mendinginkan",
+        "tujuan": "Kamu bisa memilih cara aman memeriksa oli dan air pendingin, serta kapan termostat membuka.",
+        "istilah": ["潤滑", "エンジン・オイル", "オイル・レベル・ゲージ", "冷却水", "ラジエータ", "ラジエータ・キャップ", "サーモスタット", "オーバーヒート"],
+        "poin": [
+          "**Oli (エンジン・オイル) melumasi, mendinginkan, dan membersihkan mesin.** Cek jumlahnya dengan tongkat ukur saat mobil di tempat datar dan mesin mati.",
+          "**Termostat (サーモスタット) tertutup saat mesin dingin** supaya mesin cepat panas. Saat air panas, lilin di dalamnya memuai dan katup membuka ke radiator.",
+          "**Sistem pendingin diberi tekanan** supaya air tidak mendidih di 100 °C. Karena itu, **jangan buka tutup radiator saat mesin panas.**"
+        ],
+        "situasi": {
+          "tanya": "Mesin baru dimatikan setelah overheat. Pelanggan minta kamu langsung buka tutup radiator untuk cek air. Apa yang kamu lakukan?",
+          "jawab": "Tunggu sampai mesin dingin, baru buka tutup radiator pelan-pelan dengan kain.",
+          "alasan": "Air panas bertekanan bisa menyembur dan membuat luka bakar."
+        },
+        "cek": [
+          { "q": "エンジンが熱{あつ}い時{とき}は、ラジエータ・キャップを開{あ}けない。", "a": true, "why": "Air panas bertekanan bisa menyembur." },
+          { "q": "水温{すいおん}が低{ひく}い時{とき}、サーモスタットは開{ひら}いている。", "a": false, "why": "Saat dingin termostat tertutup supaya mesin cepat panas." },
+          { "q": "冷却装置{れいきゃくそうち}に圧力{あつりょく}をかけると、水{みず}は沸騰{ふっとう}しにくくなる。", "a": true, "why": "Tekanan menaikkan titik didih air." },
+          { "q": "オイルの量{りょう}は、車{くるま}を傾{かたむ}けた状態{じょうたい}で点検{てんけん}する。", "a": false, "why": "Cek oli di tempat datar supaya hasilnya benar." }
+        ],
+        "ringkas": ["Cek oli di tempat datar, mesin mati.", "Termostat: dingin tertutup, panas membuka.", "Mesin panas: jangan buka tutup radiator."]
+      }]
+    },
+    {
+      "kode": "A4", "judul": "Bahan bakar, udara, dan gas buang",
+      "tujuan": "Kamu bisa menyebut jalur bahan bakar dan udara, serta 3 gas berbahaya di gas buang.",
+      "pelajaran": [{
+        "judul": "Dari tangki sampai knalpot",
+        "tujuan": "Kamu bisa mengurutkan jalur bahan bakar dan udara, lalu menyebut CO, HC, dan NOx.",
+        "istilah": ["燃料", "混合気", "空燃比", "噴射", "インジェクタ", "エア・クリーナ", "マフラ", "触媒"],
+        "poin": [
+          "**Bensin:** tangki → pompa → injektor (インジェクタ) yang menyemprotkan seperti kabut. **Udara:** saringan udara (エア・クリーナ) → katup gas → ruang bakar. Saringan kotor = udara kurang, pembakaran jelek.",
+          "**Campuran (混合気) perlu lebih kaya saat start dan beban berat.** Perbandingan udara dan bensin disebut 空燃比.",
+          "**Gas buang mengandung CO, HC, dan NOx.** Katalis (触媒) mengurangi ketiganya, lalu knalpot (マフラ) meredam suara."
+        ],
+        "situasi": {
+          "tanya": "Mobil terasa lemas dan boros. Saringan udaranya hitam pekat. Apa yang kamu sarankan?",
+          "jawab": "Bersihkan atau ganti elemen saringan udara.",
+          "alasan": "Saringan tersumbat membuat udara masuk kurang. Pembakaran tidak sempurna, tenaga turun dan gas buang bertambah kotor."
+        },
+        "cek": [
+          { "q": "エア・クリーナが詰{つ}まると、吸入{きゅうにゅう}空気量{くうきりょう}が減{へ}る。", "a": true, "why": "Saringan tersumbat = udara masuk berkurang." },
+          { "q": "インジェクタは、燃料{ねんりょう}を霧状{きりじょう}にして噴射{ふんしゃ}する。", "a": true, "why": "Injektor menyemprotkan bensin seperti kabut." },
+          { "q": "触媒{しょくばい}は、排気{はいき}の音{おと}を小{ちい}さくする部品{ぶひん}である。", "a": false, "why": "Katalis mengurangi gas berbahaya. Yang meredam suara adalah knalpot (マフラ)." },
+          { "q": "ブローバイ・ガスは、燃料{ねんりょう}タンクから蒸発{じょうはつ}したガスである。", "a": false, "why": "Blow-by = gas pembakaran yang bocor lewat celah piston ke bak mesin." }
+        ],
+        "ringkas": ["Injektor menyemprot bensin seperti kabut.", "Saringan udara kotor = tenaga turun.", "Katalis kurangi CO, HC, NOx; knalpot redam suara."]
+      }]
+    },
+    {
+      "kode": "A5", "judul": "Pengapian, starter, dan aki",
+      "tujuan": "Kamu bisa menjelaskan kerja koil, busi, starter, alternator, dan memasang kabel jumper dengan urutan aman.",
+      "pelajaran": [{
+        "judul": "Listrik untuk menyalakan mesin",
+        "tujuan": "Kamu bisa memilih fungsi 4 komponen kelistrikan mesin dan urutan memasang kabel jumper.",
+        "istilah": ["点火", "スパーク・プラグ", "イグニション・コイル", "スタータ", "オルタネータ", "バッテリ", "充電", "ブースタ・ケーブル"],
+        "poin": [
+          "**Koil pengapian (イグニション・コイル) mengubah 12 V jadi tegangan tinggi.** Kumparan sekunder punya lilitan lebih banyak dari primer. Tegangan itu membuat busi memercik.",
+          "**Starter memutar mesin saat start; alternator (オルタネータ) membangkitkan listrik dan mengisi aki** saat mesin hidup.",
+          "**Kabel jumper:** pasang ＋ aki mati → ＋ aki bantuan → － aki bantuan → massa/bodi mobil mogok (jauh dari aki). Lepas dengan urutan terbalik."
+        ],
+        "situasi": {
+          "tanya": "Mobil pelanggan tidak bisa start karena aki soak. Kabel jumper ＋ sudah terpasang di kedua aki. Kabel － terakhir dipasang di mana?",
+          "jawab": "Di bagian logam mesin atau bodi mobil yang mogok, jauh dari aki.",
+          "alasan": "Sambungan terakhir bisa memercik. Aki bisa mengeluarkan gas mudah meledak, jadi percikan dijauhkan dari aki."
+        },
+        "cek": [
+          { "q": "イグニション・コイルの二次{にじ}コイルは、一次{いちじ}コイルより巻数{まきすう}が多{おお}い。", "a": true, "why": "Lilitan sekunder lebih banyak, jadi tegangannya naik tinggi." },
+          { "q": "オルタネータは、エンジンを始動{しどう}させるためのモータである。", "a": false, "why": "Yang memutar mesin saat start adalah スタータ. Alternator membangkitkan listrik." },
+          { "q": "ブースタ・ケーブルの最後{さいご}の接続{せつぞく}は、故障車{こしょうしゃ}のバッテリの－端子{たんし}にする。", "a": false, "why": "Sambungan terakhir di massa mesin/bodi, jauh dari aki, supaya percikan tidak dekat gas aki." },
+          { "q": "バッテリの電解液{でんかいえき}が目{め}に入{はい}ったら、すぐ水{みず}で洗{あら}う。", "a": true, "why": "Air aki mengandung asam. Bilas dengan air banyak, lalu ke dokter." }
+        ],
+        "ringkas": ["Koil membuat tegangan tinggi untuk busi.", "Starter memutar, alternator mengisi.", "Kabel jumper terakhir: massa, jauh dari aki."]
+      }]
+    },
+    {
+      "kode": "A6", "judul": "Sensor dan kontrol elektronik",
+      "tujuan": "Kamu bisa mencocokkan sensor utama dengan yang diukurnya dan membaca arti lampu peringatan.",
+      "pelajaran": [{
+        "judul": "Sensor melapor, ECU memutuskan",
+        "tujuan": "Kamu bisa mencocokkan 4 sensor dengan yang diukurnya dan memilih langkah saat lampu peringatan menyala.",
+        "istilah": ["センサ", "制御", "検出", "ECU", "O2センサ", "水温センサ", "サーミスタ", "警告灯"],
+        "poin": [
+          "**Sensor mendeteksi (検出), ECU menghitung, aktuator bergerak.** Contoh: ECU mengatur lama injektor menyemprot dari data sensor.",
+          "**Pasangan sensor:** katup gas → sensor posisi throttle; suhu air → sensor suhu (memakai termistor); oksigen di gas buang → sensor O2 (zirkonia).",
+          "**Lampu peringatan (警告灯) menyala = ECU menyimpan kode kerusakan.** Baca kodenya dengan scan tool sebelum mengganti komponen."
+        ],
+        "situasi": {
+          "tanya": "Lampu peringatan mesin menyala. Rekan kerja langsung mau mengganti sensor O2. Apa sarannya?",
+          "jawab": "Baca dulu kode kerusakan dengan scan tool, lalu periksa kabel dan sensor yang ditunjuk.",
+          "alasan": "Penyebabnya bisa kabel, konektor, atau sensor lain. Mengganti tanpa diagnosis buang biaya."
+        },
+        "cek": [
+          { "q": "水温{すいおん}センサには、サーミスタが使{つか}われている。", "a": true, "why": "Termistor berubah hambatannya sesuai suhu." },
+          { "q": "O2センサは、冷却水{れいきゃくすい}の温度{おんど}を検出{けんしゅつ}する。", "a": false, "why": "Sensor O2 mengukur oksigen di gas buang." },
+          { "q": "スロットル・ポジション・センサは、スロットル・バルブの開{ひら}き具合{ぐあい}を検出{けんしゅつ}する。", "a": true, "why": "Sensor ini membaca seberapa besar katup gas membuka." },
+          { "q": "警告灯{けいこくとう}が点{つ}いたら、まずセンサを新品{しんぴん}に交換{こうかん}する。", "a": false, "why": "Diagnosis dulu dengan scan tool. Penyebabnya belum tentu sensor." }
+        ],
+        "ringkas": ["Sensor deteksi, ECU hitung, aktuator gerak.", "Suhu air = termistor, gas buang = sensor O2.", "Lampu peringatan: baca kode dulu."]
+      }]
+    },
+    {
+      "kode": "B1", "judul": "Kopling dan transmisi",
+      "tujuan": "Kamu bisa menyebut penyebab kopling selip dan fungsi transmisi manual dan otomatis.",
+      "pelajaran": [{
+        "judul": "Menyambung dan mengubah tenaga",
+        "tujuan": "Kamu bisa memilih 2 penyebab kopling selip dan menjelaskan fungsi sinkromes dan torque converter.",
+        "istilah": ["クラッチ", "クラッチ・ディスク", "滑り", "トランスミッション", "変速", "歯車", "シンクロメッシュ", "トルク・コンバータ"],
+        "poin": [
+          "**Kopling menyambung dan memutus tenaga mesin ke transmisi.** Selip bisa karena plat kopling aus atau **kena oli**.",
+          "**Transmisi manual mengubah torsi dan kecepatan dengan roda gigi.** Sinkromes (シンクロメッシュ) menyamakan putaran supaya pindah gigi halus.",
+          "**Transmisi otomatis memakai torque converter** (oli menyalurkan tenaga). Pompa oli AT diputar mesin bersama impeler pompa torque converter."
+        ],
+        "situasi": {
+          "tanya": "Saat menanjak, putaran mesin naik tapi mobil tidak bertambah cepat. Bau gosong tercium. Kemungkinan apa?",
+          "jawab": "Kopling selip. Periksa plat kopling: aus atau ada oli.",
+          "alasan": "Tenaga mesin tidak tersalur penuh, jadi rpm naik tanpa tambahan kecepatan. Gesekan selip membuat bau gosong."
+        },
+        "cek": [
+          { "q": "クラッチ・フェーシングにオイルが付{つ}くと、クラッチが滑{すべ}る原因{げんいん}になる。", "a": true, "why": "Oli membuat permukaan licin, kopling selip." },
+          { "q": "シンクロメッシュ機構{きこう}は、変速{へんそく}をスムーズにするための仕組{しく}みである。", "a": true, "why": "Sinkromes menyamakan putaran gigi sebelum masuk." },
+          { "q": "トルク・コンバータは、歯車{はぐるま}だけで力{ちから}を伝{つた}える。", "a": false, "why": "Torque converter menyalurkan tenaga lewat oli (fluida)." },
+          { "q": "低{ひく}いギヤほど、車{くるま}の速度{そくど}は速{はや}くなる。", "a": false, "why": "Gigi rendah = torsi besar, kecepatan rendah." }
+        ],
+        "ringkas": ["Kopling selip: plat aus atau kena oli.", "Sinkromes = pindah gigi halus.", "AT pakai torque converter berisi oli."]
+      }]
+    },
+    {
+      "kode": "B2", "judul": "Gardan, poros, dan bearing",
+      "tujuan": "Kamu bisa menghitung rasio reduksi akhir dan menjelaskan fungsi gardan.",
+      "pelajaran": [{
+        "judul": "Tenaga sampai ke roda",
+        "tujuan": "Kamu bisa menghitung rasio reduksi akhir dari jumlah gigi dan memilih alat ukur backlash.",
+        "istilah": ["ファイナル・ギヤ", "ディファレンシャル", "減速比", "リング・ギヤ", "ドライブ・ピニオン", "バックラッシュ", "ベアリング", "駆動"],
+        "poin": [
+          "**Gigi akhir (ファイナル・ギヤ) menurunkan putaran dan memperbesar torsi.** Rasio reduksi akhir = jumlah gigi ring gear ÷ jumlah gigi drive pinion.",
+          "**Gardan (ディファレンシャル) membuat roda kiri dan kanan bisa berputar beda kecepatan** saat menikung.",
+          "**Celah antar-gigi (バックラッシュ) diukur dengan dial gauge.** Bearing (ベアリング) yang berbunyi atau kasar diganti."
+        ],
+        "situasi": {
+          "tanya": "Ring gear punya 41 gigi, drive pinion 10 gigi. Berapa rasio reduksi akhirnya?",
+          "jawab": "4,1. Hitungannya 41 ÷ 10.",
+          "alasan": "Pinion harus berputar 4,1 kali untuk memutar ring gear 1 kali. Putaran turun, torsi naik."
+        },
+        "cek": [
+          { "q": "終減速比{しゅうげんそくひ}は、リング・ギヤの歯数{はすう}をドライブ・ピニオンの歯数{はすう}で割{わ}った値{あたい}である。", "a": true, "why": "Ring gear ÷ pinion." },
+          { "q": "ディファレンシャルは、カーブで左右{さゆう}の車輪{しゃりん}の回転{かいてん}の差{さ}を作{つく}る。", "a": true, "why": "Roda luar berputar lebih cepat dari roda dalam." },
+          { "q": "バックラッシュは、ノギスを使{つか}って測{はか}る。", "a": false, "why": "Backlash diukur dengan dial gauge." },
+          { "q": "ファイナル・ギヤは、回転{かいてん}を速{はや}くしてトルクを小{ちい}さくする。", "a": false, "why": "Kebalikannya: putaran turun, torsi naik." }
+        ],
+        "ringkas": ["Rasio akhir = ring gear ÷ pinion.", "Gardan: roda kiri-kanan beda putaran.", "Backlash diukur dengan dial gauge."]
+      }]
+    },
+    {
+      "kode": "B3", "judul": "Suspensi",
+      "tujuan": "Kamu bisa membedakan fungsi pegas dan shock absorber dan mengenali tanda kerusakannya.",
+      "pelajaran": [{
+        "judul": "Pegas menahan, peredam menenangkan",
+        "tujuan": "Kamu bisa memilih fungsi pegas dan shock absorber serta 2 tanda shock absorber rusak.",
+        "istilah": ["サスペンション", "衝撃", "緩和", "スプリング", "ショック・アブソーバ", "減衰", "振動", "荷重"],
+        "poin": [
+          "**Pegas (スプリング) menahan beban dan meredam guncangan jalan.** Mobil penumpang banyak pakai pegas spiral, truk pakai pegas daun.",
+          "**Shock absorber meredam (減衰) ayunan pegas** dengan mengalirkan oli lewat katup kecil. Umumnya peredaman saat memanjang dibuat lebih kuat dari saat memendek.",
+          "**Tanda shock absorber rusak:** oli merembes, mobil terus memantul setelah polisi tidur, ban aus bergelombang."
+        ],
+        "situasi": {
+          "tanya": "Setelah melewati polisi tidur, mobil memantul naik turun beberapa kali. Komponen apa yang dicek dulu?",
+          "jawab": "Shock absorber: cek rembesan oli dan daya redamnya.",
+          "alasan": "Pegas yang tidak diredam terus berayun. Tugas meredam ayunan itu ada di shock absorber."
+        },
+        "cek": [
+          { "q": "ショック・アブソーバは、スプリングの振動{しんどう}を減衰{げんすい}させる。", "a": true, "why": "Shock absorber menenangkan ayunan pegas." },
+          { "q": "ショック・アブソーバは、オイルが流{なが}れる量{りょう}を変{か}えて減衰力{げんすいりょく}を出{だ}す。", "a": true, "why": "Oli dialirkan lewat katup kecil." },
+          { "q": "ばね定数{ていすう}が大{おお}きいほど、スプリングは軟{やわ}らかい。", "a": false, "why": "Konstanta pegas besar = pegas lebih keras." },
+          { "q": "ショック・アブソーバからオイルが漏{も}れていても、性能{せいのう}は変{か}わらない。", "a": false, "why": "Oli bocor = daya redam berkurang." }
+        ],
+        "ringkas": ["Pegas menahan beban dan guncangan.", "Shock absorber meredam ayunan dengan oli.", "Memantul terus = cek shock absorber."]
+      }]
+    },
+    {
+      "kode": "B4", "judul": "Kemudi, roda, dan ban",
+      "tujuan": "Kamu bisa memeriksa ban dengan benar dan menjelaskan akibat spooring yang meleset.",
+      "pelajaran": [{
+        "judul": "Ban, pelek, dan spooring",
+        "tujuan": "Kamu bisa memilih cara benar mengukur tekanan dan alur ban, mengencangkan mur roda, dan membaca tanda spooring meleset.",
+        "istilah": ["ステアリング", "ホイール・アライメント", "キャンバ", "キャスタ", "空気圧", "溝", "ホイール・ナット", "片減り"],
+        "poin": [
+          "**Tekanan angin (空気圧) diukur saat ban dingin.** Kedalaman alur (溝) diukur dengan depth gauge.",
+          "**Mur roda dikencangkan bersilang (対角線順), 2–3 putaran bertahap,** lalu terakhir dengan kunci torsi sesuai torsi standar.",
+          "**Spooring (ホイール・アライメント) meleset → ban aus sebelah (片減り), setir menarik.** Caster membantu mobil stabil lurus dan setir kembali sendiri."
+        ],
+        "situasi": {
+          "tanya": "Pelanggan datang setelah jalan tol 2 jam dan minta tekanan ban dicek sekarang. Apa yang perlu kamu ingat?",
+          "jawab": "Ban sedang panas, jadi angkanya lebih tinggi dari biasa. Idealnya cek ulang saat ban dingin; jangan kurangi angin hanya karena angka panas.",
+          "alasan": "Udara memuai saat panas. Standar tekanan dibuat untuk ban dingin."
+        },
+        "cek": [
+          { "q": "タイヤの空気圧{くうきあつ}は、タイヤが冷{つめ}たい時{とき}に点検{てんけん}する。", "a": true, "why": "Standar tekanan berlaku untuk ban dingin." },
+          { "q": "ホイール・ナットは、一{ひと}つずつ順番{じゅんばん}に一度{いちど}で強{つよ}く締{し}める。", "a": false, "why": "Dikencangkan bersilang, bertahap 2–3 kali, lalu dengan kunci torsi." },
+          { "q": "タイヤの溝{みぞ}の深{ふか}さは、デプス・ゲージで測{はか}る。", "a": true, "why": "Depth gauge mengukur kedalaman alur." },
+          { "q": "キャスタには、ハンドルの戻{もど}りを良{よ}くする効果{こうか}はない。", "a": false, "why": "Caster membantu setir kembali lurus dan menjaga kestabilan." }
+        ],
+        "ringkas": ["Tekanan ban diukur saat dingin.", "Mur roda bersilang, terakhir kunci torsi.", "Ban aus sebelah = cek spooring."]
+      }]
+    },
+    {
+      "kode": "B5", "judul": "Rem",
+      "tujuan": "Kamu bisa menjelaskan jalur tekanan rem hidrolik dan membedakan fading dengan vapor lock.",
+      "pelajaran": [{
+        "judul": "Pedal, minyak rem, kampas",
+        "tujuan": "Kamu bisa mengurutkan jalur tekanan rem dan memilih penyebab fading dan vapor lock.",
+        "istilah": ["ブレーキ", "制動力", "マスタ・シリンダ", "ブレーキ液", "液圧", "フェード現象", "ベーパ・ロック", "倍力装置"],
+        "poin": [
+          "**Pedal → booster (倍力装置) → master rem → minyak rem → kaliper/silinder roda → kampas.** Master rem tandem punya 2 piston untuk 2 jalur, jadi kalau satu jalur bocor, jalur lain masih bekerja.",
+          "**Fading (フェード現象) = kampas terlalu panas, gesekan turun.** **Vapor lock (ベーパ・ロック) = minyak rem mendidih dan berbuih,** pedal jadi dalam.",
+          "**Minyak rem menyerap air; makin banyak air, titik didih makin turun.** Minyak rem juga merusak cat, segera bilas kalau tumpah."
+        ],
+        "situasi": {
+          "tanya": "Saat servis, minyak rem tumpah ke bodi mobil. Apa yang kamu lakukan?",
+          "jawab": "Segera bilas dengan air banyak dan lap.",
+          "alasan": "Minyak rem merusak cat walau sebentar."
+        },
+        "cek": [
+          { "q": "ブレーキ液{えき}は、水分{すいぶん}が増{ふ}えると沸点{ふってん}が下{さ}がる。", "a": true, "why": "Air dalam minyak rem menurunkan titik didih." },
+          { "q": "フェード現象{げんしょう}とは、ブレーキ液{えき}が沸騰{ふっとう}して気泡{きほう}ができる現象{げんしょう}である。", "a": false, "why": "Itu vapor lock. Fading = kampas terlalu panas, gesekan turun." },
+          { "q": "ブレーキ液{えき}が塗装面{とそうめん}に付{つ}いたら、すぐに水{みず}で洗{あら}う。", "a": true, "why": "Minyak rem merusak cat." },
+          { "q": "タンデム・マスタ・シリンダは、片方{かたほう}の系統{けいとう}が漏{も}れると両方{りょうほう}とも効{き}かなくなる。", "a": false, "why": "Dua jalur terpisah. Jika satu bocor, jalur lain masih bekerja." }
+        ],
+        "ringkas": ["Pedal → booster → master → minyak rem → kampas.", "Fading = kampas panas; vapor lock = minyak rem mendidih.", "Minyak rem tumpah di cat: bilas segera."]
+      }]
+    },
+    {
+      "kode": "B6", "judul": "Lampu, rangka, dan aturan",
+      "tujuan": "Kamu bisa menyebut nama dan fungsi lampu kendaraan serta jenis pemeriksaan berkala.",
+      "pelajaran": [{
+        "judul": "Lampu wajib dan pemeriksaan",
+        "tujuan": "Kamu bisa mencocokkan 5 lampu dengan namanya dan membedakan pemeriksaan harian, berkala, dan shaken.",
+        "istilah": ["灯火装置", "前照灯", "方向指示器", "制動灯", "尾灯", "番号灯", "保安基準", "定期点検"],
+        "poin": [
+          "**Lampu wajib:** lampu depan (前照灯), sein (方向指示器), lampu rem (制動灯), lampu belakang (尾灯), lampu mundur (後退灯), lampu pelat nomor (番号灯). Reflektor belakang berwarna merah.",
+          "**Lampu pelat nomor menyala bersama lampu belakang.** Sein berkedip cepat biasanya tanda ada bohlam sein yang putus.",
+          "**Aturan teknis kendaraan = 保安基準.** Pemeriksaan: harian (日常点検) oleh pemakai, berkala (定期点検), dan uji kelayakan (車検)."
+        ],
+        "situasi": {
+          "tanya": "Sein kiri berkedip jauh lebih cepat dari sein kanan. Apa yang dicek dulu?",
+          "jawab": "Bohlam sein kiri depan dan belakang. Kemungkinan ada yang putus.",
+          "alasan": "Kalau satu bohlam putus, beban berubah dan kedipan jadi cepat. Ini tanda yang bisa dilihat dari kursi pengemudi."
+        },
+        "cek": [
+          { "q": "番号灯{ばんごうとう}は、尾灯{びとう}と一緒{いっしょ}に点灯{てんとう}する。", "a": true, "why": "Lampu pelat nomor menyala bersama lampu belakang." },
+          { "q": "後部反射器{こうぶはんしゃき}の色{いろ}は、白色{はくしょく}である。", "a": false, "why": "Reflektor belakang berwarna merah." },
+          { "q": "方向指示器{ほうこうしじき}の点滅{てんめつ}が速{はや}い時{とき}は、電球{でんきゅう}の球切{たまぎ}れを疑{うたが}う。", "a": true, "why": "Bohlam putus mengubah beban, kedipan jadi cepat." },
+          { "q": "日常点検{にちじょうてんけん}は、整備工場{せいびこうじょう}だけが行{おこな}う点検{てんけん}である。", "a": false, "why": "Pemeriksaan harian dilakukan pemakai kendaraan sendiri." }
+        ],
+        "ringkas": ["Lampu pelat nomor ikut lampu belakang.", "Sein cepat = cek bohlam putus.", "Harian, berkala, shaken: tiga jenis pemeriksaan."]
+      }]
+    },
+    {
+      "kode": "C1", "judul": "Keselamatan kerja di bengkel",
+      "tujuan": "Kamu bisa memilih langkah aman saat mengangkat mobil dan memakai alat pelindung yang tepat.",
+      "pelajaran": [{
+        "judul": "Dongkrak, ganjal, dan pelindung",
+        "tujuan": "Kamu bisa mengurutkan langkah aman mengangkat mobil dan memilih alat pelindung untuk 3 pekerjaan.",
+        "istilah": ["ジャッキ", "リジッド・ラック", "輪止め", "保護具", "保護めがね", "火気厳禁", "換気", "指差し確認"],
+        "poin": [
+          "**Mengangkat mobil:** tempat datar → rem parkir → ganjal roda (輪止め) → dongkrak di titik angkat → **topang dengan jack stand (リジッド・ラック) sebelum masuk ke bawah.**",
+          "**Pakai pelindung sesuai kerja:** kacamata untuk gerinda dan cairan. **Jangan pakai sarung tangan kain di mesin yang berputar** (bisa tergulung).",
+          "**Dekat bensin dilarang ada api (火気厳禁).** Menyalakan mesin di dalam ruangan wajib ventilasi (換気) karena gas CO."
+        ],
+        "situasi": {
+          "tanya": "Mobil sudah naik dengan dongkrak. Rekan kerja langsung masuk ke bawah mobil untuk ganti oli. Apa yang kamu katakan?",
+          "jawab": "Stop. Pasang jack stand dulu, baru masuk ke bawah.",
+          "alasan": "Dongkrak bisa turun atau tergelincir. Jack stand yang menahan mobil kalau dongkrak gagal."
+        },
+        "cek": [
+          { "q": "ジャッキで上{あ}げただけの車{くるま}の下{した}に入{はい}ってはいけない。", "a": true, "why": "Topang dengan jack stand dulu." },
+          { "q": "ボール盤{ばん}など回転{かいてん}する機械{きかい}では、軍手{ぐんて}をして作業{さぎょう}する。", "a": false, "why": "Sarung tangan bisa tergulung mesin yang berputar." },
+          { "q": "室内{しつない}でエンジンをかける時{とき}は、換気{かんき}をする。", "a": true, "why": "Gas buang mengandung CO yang beracun." },
+          { "q": "輪止{わど}めは、車{くるま}を上{あ}げた後{あと}でするものだ。", "a": false, "why": "Ganjal roda dipasang sebelum mengangkat mobil." }
+        ],
+        "ringkas": ["Ganjal roda dulu, lalu dongkrak.", "Masuk ke bawah hanya setelah jack stand terpasang.", "Mesin berputar: tanpa sarung tangan kain."]
+      }]
+    },
+    {
+      "kode": "C2", "judul": "Alat dan alat ukur",
+      "tujuan": "Kamu bisa memilih alat ukur yang tepat, memakai multimeter untuk tegangan aki, dan membaca mikrometer.",
+      "pelajaran": [{
+        "judul": "Ukur dengan alat yang tepat",
+        "tujuan": "Kamu bisa mencocokkan 4 alat ukur dengan yang diukurnya dan menyiapkan multimeter untuk mengukur tegangan aki.",
+        "istilah": ["工具", "トルク・レンチ", "測定", "マイクロメータ", "ノギス", "ダイヤル・ゲージ", "シックネス・ゲージ", "サーキット・テスタ"],
+        "poin": [
+          "**Pilih alat sesuai yang diukur:** diameter luar → mikrometer (マイクロメータ); diameter dalam/kedalaman → jangka sorong (ノギス); kebengkokan/oleng → dial gauge; celah → feeler gauge (シックネス・ゲージ).",
+          "**Ukur tegangan aki dengan multimeter (サーキット・テスタ):** probe merah ke ＋, hitam ke －, saklar di **DCV**. Aki 12 V sehat menunjukkan sekitar 12 V atau lebih.",
+          "**Baut penting dikencangkan dengan kunci torsi (トルク・レンチ) sesuai torsi standar.** Bandingkan hasil ukur dengan nilai standar (規定値) di buku servis."
+        ],
+        "situasi": {
+          "tanya": "Kamu disuruh mengukur tegangan aki. Saklar multimeter sedang di posisi DCmA. Apa yang kamu lakukan sebelum menempelkan probe?",
+          "jawab": "Pindahkan saklar ke DCV, lalu probe merah ke ＋ dan hitam ke －.",
+          "alasan": "Posisi mA mengukur arus. Kalau dipakai untuk tegangan aki, sekring multimeter bisa putus dan hasilnya salah."
+        },
+        "cek": [
+          { "q": "バッテリの電圧{でんあつ}を測{はか}る時{とき}は、ファンクション・スイッチをDCVにする。", "a": true, "why": "Tegangan arus searah = DCV." },
+          { "q": "赤{あか}いプローブは、バッテリの－端子{たんし}に当{あ}てる。", "a": false, "why": "Probe merah ke ＋, hitam ke －." },
+          { "q": "バルブ・ステムの外径{がいけい}は、マイクロメータで測{はか}る。", "a": true, "why": "Mikrometer untuk diameter luar dengan teliti." },
+          { "q": "クランクシャフトの曲{ま}がりは、シックネス・ゲージで測{はか}る。", "a": false, "why": "Kebengkokan diukur dengan dial gauge. Feeler gauge untuk celah." },
+          { "q": "ボルトを規定{きてい}トルクで締{し}める時{とき}は、トルク・レンチを使{つか}う。", "a": true, "why": "Kunci torsi memastikan kekencangan sesuai standar." }
+        ],
+        "ringkas": ["Luar = mikrometer, bengkok = dial gauge, celah = feeler gauge.", "Tegangan aki: DCV, merah ke ＋.", "Baut penting: kunci torsi sesuai standar."]
+      }]
+    },
+    {
+      "kode": "C3", "judul": "Dasar listrik dan bongkar pasang",
+      "tujuan": "Kamu bisa menghitung hukum Ohm dan mengikuti aturan dasar bongkar pasang komponen.",
+      "pelajaran": [{
+        "judul": "Volt, ampere, ohm, dan urutan kerja",
+        "tujuan": "Kamu bisa menghitung V = I × R dan memilih 3 aturan bongkar pasang yang benar.",
+        "istilah": ["電圧", "電流", "抵抗", "回路", "断線", "ヒューズ", "分解", "組み立て"],
+        "poin": [
+          "**Hukum Ohm: tegangan (電圧) = arus (電流) × hambatan (抵抗).** Contoh: 12 V ÷ 4 Ω = 3 A.",
+          "**Lampu tidak menyala → cek sekring (ヒューズ), kabel putus (断線), dan massa (アース).** Ukur tegangan di beberapa titik untuk mencari bagian yang putus.",
+          "**Bongkar pasang:** tandai posisi dan urutan saat membongkar, rakit dengan urutan kebalikan, baut kepala silinder dikencangkan dari tengah ke luar bersilang, paking dan seal pakai yang baru."
+        ],
+        "situasi": {
+          "tanya": "Rangkaian 12 V dengan satu hambatan. Amperemeter menunjukkan 2 A. Berapa nilai hambatannya?",
+          "jawab": "6 Ω. Hitungannya 12 ÷ 2.",
+          "alasan": "R = V ÷ I."
+        },
+        "cek": [
+          { "q": "12Vの回路{かいろ}で抵抗{ていこう}が4Ωなら、電流{でんりゅう}は3Aである。", "a": true, "why": "I = V ÷ R = 12 ÷ 4 = 3 A." },
+          { "q": "抵抗{ていこう}が大{おお}きくなると、電流{でんりゅう}も大{おお}きくなる。", "a": false, "why": "Tegangan sama, hambatan naik → arus turun." },
+          { "q": "シリンダ・ヘッド・ボルトは、中央{ちゅうおう}から外側{そとがわ}へ順番{じゅんばん}に締{し}める。", "a": true, "why": "Dari tengah ke luar supaya kepala silinder tertekan rata." },
+          { "q": "組{く}み立{た}ては、分解{ぶんかい}と同{おな}じ順番{じゅんばん}で行{おこな}う。", "a": false, "why": "Rakit dengan urutan kebalikan dari membongkar." }
+        ],
+        "ringkas": ["V = I × R.", "Lampu mati: cek sekring, kabel, massa.", "Rakit kebalikan urutan bongkar; paking baru."]
+      }]
+    }
+  ]
+}

@@ -5,7 +5,7 @@
    PENTING (keamanan materi):
    - Sakelar akses penuh HANYA ada di salinan ini. web/ dan dist/ (situs asli) tidak berubah, karena sakelar
      berbasis localStorage di situs asli = siapa pun bisa membuka materi berbayar.
-   - Salinan ini memuat materi lengkap dari konten/ (semua bab modul + semua istilah 航空). Artifact-nya harus
+   - Salinan ini memuat materi lengkap dari konten/ (semua bab modul + semua istilah bidang yang punya modul). Artifact-nya harus
      tetap PRIVAT (hanya pemilik). Jangan dibagikan ke publik.
    Sakelar disimpan di localStorage `kisi-pratinjau-akses` ("penuh" atau kosong); ganti = muat ulang halaman. */
 import fs from 'node:fs';
@@ -44,7 +44,7 @@ h = ganti(h, "var VK_FREE = 20,", "var VK_FREE = window.KISI_PENUH ? 1e9 : 20,",
 h = ganti(h, `'<option value="s:' + esc(s[1]) + '" disabled>'`, `'<option value="s:' + esc(s[1]) + '"' + (window.KISI_PENUH ? '' : ' disabled') + '>'`, 'index.html');
 h = ganti(h, `' (' + esc(T('Berbayar')) + ')</option>'`, `' (' + (window.KISI_PENUH ? 'akses penuh' : esc(T('Berbayar'))) + ')</option>'`, 'index.html');
 h = ganti(h, "vkHub.setPool(a, v.indexOf('s:') === 0);", "vkHub.setPool(a, v.indexOf('s:') === 0 && !window.KISI_PENUH);", 'index.html');
-h = ganti(h, "      if (!b.buka) return;\n      b.kata.forEach", "      if (!b.pilot) return;\n      b.kata.forEach", 'index.html');
+h = ganti(h, "        if (!b.buka) return;\n        b.kata.forEach", "        if (!b.pilot) return;\n        b.kata.forEach", 'index.html');
 h = h.replace(/(\s*)$/, '\n' + SAKELAR);
 tulis('index.html', h);
 
@@ -55,23 +55,29 @@ x = ganti(x, '</body>', SAKELAR + '</body>', 'x/index.html');
 tulis('x/index.html', x);
 tulis('x/app.js', ganti(baca('x/app.js'), 'paid=!p.demo,', 'paid=!p.demo&&!window.KISI_PENUH,', 'x/app.js'));
 
-/* 3. Modul: isi semua bab dari konten/, bab non-pilot dibuka hanya saat akses penuh */
-const M = JSON.parse(fs.readFileSync('konten/ssw/koukuu-gh-modul.json', 'utf8'));
-const pilot = new Set(M.pilot);
-const tmp = path.join(OUT, '_semua.json'), tmpOut = path.join(OUT, '_semua.js');
-fs.writeFileSync(tmp, JSON.stringify({ ...M, pilot: M.bab.map((b) => b.kode) }));
-execFileSync('node', ['tools/modul-pilot.mjs', tmp, 'konten/ssw/koukuu-gh-istilah.js,konten/ssw/umum-istilah.js', tmpOut], { stdio: 'ignore' });
-const ctx = {}; vm.createContext(ctx); vm.runInContext(fs.readFileSync(tmpOut, 'utf8'), ctx);
-const V = JSON.parse(JSON.stringify(ctx.VK_MODUL));
-V.bab.forEach((b) => { b.pilot = pilot.has(b.kode); b.buka = b.pilot; });
-tulis('assets/kosakata-modul-gh.js', `/* PRATINJAU (tools/pratinjau.mjs): semua bab; bab non-pilot terbuka hanya saat akses penuh. */
-var VK_MODUL = ${JSON.stringify(V)};
-if (window.KISI_PENUH) VK_MODUL.bab.forEach(function(b){ b.buka = true; });
+/* 3. Modul: isi semua bab dari konten/, bab non-pilot dibuka hanya saat akses penuh (satu file per bidang, lihat MD_FILES) */
+const MODUL = [
+  ['konten/ssw/koukuu-gh-modul.json', 'konten/ssw/koukuu-gh-istilah.js', 'assets/kosakata-modul-gh.js', 'VK_MODUL'],
+  ['konten/ssw/jidousha-modul.json', 'konten/ssw/jidousha-istilah.js', 'assets/kosakata-modul-jidousha.js', 'VK_MODUL_JD'],
+];
+for (const [mf, isf, out, nama] of MODUL) {
+  const M = JSON.parse(fs.readFileSync(mf, 'utf8'));
+  const pilot = new Set(M.pilot);
+  const tmp = path.join(OUT, '_semua.json'), tmpOut = path.join(OUT, '_semua.js');
+  fs.writeFileSync(tmp, JSON.stringify({ ...M, pilot: M.bab.map((b) => b.kode) }));
+  execFileSync('node', ['tools/modul-pilot.mjs', tmp, isf + ',konten/ssw/umum-istilah.js', tmpOut, nama], { stdio: 'ignore' });
+  const ctx = {}; vm.createContext(ctx); vm.runInContext(fs.readFileSync(tmpOut, 'utf8'), ctx);
+  const V = JSON.parse(JSON.stringify(ctx[nama]));
+  V.bab.forEach((b) => { b.pilot = pilot.has(b.kode); b.buka = b.pilot; });
+  tulis(out, `/* PRATINJAU (tools/pratinjau.mjs): semua bab; bab non-pilot terbuka hanya saat akses penuh. */
+var ${nama} = ${JSON.stringify(V)};
+if (window.KISI_PENUH) ${nama}.bab.forEach(function(b){ b.buka = true; });
 `);
-fs.rmSync(tmp); fs.rmSync(tmpOut);
+  fs.rmSync(tmp); fs.rmSync(tmpOut);
+}
 
-/* 4. Istilah kerja 航空 lengkap untuk kartu Latihan (pilihan "s:航空", terkunci saat gratis) */
-tulis('assets/kosakata-ssw.js', baca('assets/kosakata-ssw.js') + '\n' + fs.readFileSync('konten/ssw/koukuu-gh-istilah.js', 'utf8'));
+/* 4. Istilah kerja lengkap untuk kartu Latihan (pilihan "s:<bidang>", terkunci saat gratis) */
+tulis('assets/kosakata-ssw.js', [baca('assets/kosakata-ssw.js'), ...MODUL.map((m) => fs.readFileSync(m[1], 'utf8'))].join('\n'));
 
 /* 5. file yang tidak perlu ikut ke artifact */
 fs.rmSync(path.join(OUT, 'assets/fonts/OFL-Outfit.txt'), { force: true });

@@ -1,5 +1,8 @@
 /* Cek modul bidang SSW lalu buat file pilot untuk web.
    Pakai: node tools/modul-pilot.mjs konten/ssw/koukuu-gh-modul.json konten/ssw/koukuu-gh-istilah.js,konten/ssw/umum-istilah.js web/assets/kosakata-modul-gh.js
+          node tools/modul-pilot.mjs konten/ssw/jidousha-modul.json konten/ssw/jidousha-istilah.js,konten/ssw/umum-istilah.js web/assets/kosakata-modul-jidousha.js VK_MODUL_JD
+   Argumen ke-4 = nama variabel global (bawaan VK_MODUL). Tiap bidang wajib nama sendiri, karena build
+   menyandikan tiap file kosakata-*.js terpisah per nama variabel (tools/build.mjs); daftar di MD_FILES (web/index.html).
    - Cek: tiap bab punya tujuan + pelajaran; tiap pelajaran punya tujuan, 1–3 poin... (≤ 3 poin, template 6 langkah),
      situasi (tanya/jawab/alasan), ≥ 3 cek cepat, 3 ringkasan; setiap istilah kunci ada di daftar istilah;
      setiap kanji di soal cek punya furigana {..}.
@@ -9,7 +12,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 
-const [modulFile, istilahArg, outFile] = process.argv.slice(2);
+const [modulFile, istilahArg, outFile, varName = 'VK_MODUL'] = process.argv.slice(2);
 if (!modulFile || !istilahArg || !outFile) { console.error('Pakai: node tools/modul-pilot.mjs <modul.json> <istilah.js>[,umum.js] <keluaran.js>'); process.exit(1); }
 const M = JSON.parse(fs.readFileSync(modulFile, 'utf8'));
 const istilah = new Map();
@@ -61,6 +64,6 @@ const web = {
 if (salah) { console.log(`\n${salah} kesalahan, file web tidak dibuat`); process.exit(1); }
 fs.writeFileSync(outFile, `/* DIBUAT OTOMATIS oleh tools/modul-pilot.mjs dari ${modulFile}. Jangan diedit manual.
    Hanya bab pilot (${[...pilot].join(', ')}) yang berisi materi; bab lain hanya judul dan tujuan. PERLU DICEK. */
-var VK_MODUL = ${JSON.stringify(web)};
+var ${varName} = ${JSON.stringify(web)};
 `);
 console.log(`${M.bidang}: ${M.bab.length} bab, ${nPel} pelajaran, ${nCek} cek cepat · pilot: ${[...pilot].join(', ')} -> ${outFile} (${fs.statSync(outFile).size} byte)`);
