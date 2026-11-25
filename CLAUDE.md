@@ -26,7 +26,7 @@ Logo (diganti 25 Nov 2026): simbol jendela 日 (bingkai kisi + matahari merah te
 
 Tulisan "KISI NIHON" di logo adalah gambar Archivo. Teks judul lain di halaman tetap Outfit 800, letter-spacing 0.03em.
 
-Ikon dan pratinjau link (dibuat dari simbol + Outfit, di `web/`): `favicon.ico` (16/32/48), `favicon.svg` (ikut mode gelap), `apple-touch-icon.png` 180, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `manifest.webmanifest` (bisa "Tambahkan ke layar utama"), dan `og-image.png` 1200×630 untuk pratinjau WhatsApp/Facebook/X (meta `og:*` di `index.html`). Kalau logo berubah, buat ulang semuanya.
+Ikon dan pratinjau link (dibuat dari simbol jendela 日, di `web/`; gambar pratinjau memakai tulisan logo SVG + Outfit untuk teks bawah): `favicon.ico` (16/32/48), `favicon.svg` (ikut mode gelap), `apple-touch-icon.png` 180, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `manifest.webmanifest` (bisa "Tambahkan ke layar utama"), dan `og-image.png` 1200×630 untuk pratinjau WhatsApp/Facebook/X (meta `og:*` di `index.html`). Kalau logo berubah, buat ulang semuanya.
 
 ## Sistem desain (WAJIB untuk setiap halaman, termasuk halaman baru)
 
