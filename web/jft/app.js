@@ -37,7 +37,8 @@ const num=h=>h.split(/(<[^>]+>)/).map((t,i)=>i%2?t:t.replace(/\d+/g,'<span class
 const sp=h=>h.replace(/<br><span class="qq">/g,'<span class="qq">').replace(/<br>/g,'<i class="gp"></i>').replace(/(^|<i class="gp"><\/i>)([ABC])：/g,'$1<b class="spk">$2</b>：');
 const fg=(s,z)=>num((S.f||z)?sp(s).replace(RE,m=>`<ruby>${m}<rt>${DICT[m]}</rt></ruby>`):sp(s));
 const qh=(q,z)=>q.r?num(sp(q.q).replace(/「(.+?)」/,"<u>$1</u>")):fg(q.q,z);
-const ACCOUNT={nama:"Participant",email:"",foto:"",negara:"",lahir:"",jk:"",lokasi:""};const ft=v=>String(v||"-").replace(/[<>&]/g,"");/* nanti diisi dari akun yang login */
+/* data lembar hasil: diisi pengguna sendiri lewat "Lengkapi lembar hasil", disimpan di perangkat ini saja (kisi-lembar) */
+const LK="kisi-lembar",ACCOUNT=Object.assign({nama:"",email:"",foto:"",negara:"",lahir:"",jk:"",lokasi:""},(()=>{try{return JSON.parse(localStorage.getItem(LK))||{}}catch(e){return{}}})());const ft=v=>String(v||"-").replace(/[<>&]/g,"");/* nanti diisi dari akun yang login */
 async function go(p){if(!p.s){try{p=await loadPack(p)}catch(e){alertLoad();return}}cur=p;rules()}
 function locked(p){
  const o=document.getElementById("paid");if(o)o.remove();
@@ -151,19 +152,44 @@ function res(){
  const pct=Math.round(ok/tot*100),ng=tot-ok-un,
  
   el=Math.max(0,Math.round((Date.now()-S.t0)/1000)),tm=String(el/60|0).padStart(2,"0")+":"+String(el%60).padStart(2,"0"),
-  dt=new Date().toLocaleDateString("en-GB",{day:"2-digit",month:"long",year:"numeric"}),nm=String(ACCOUNT.nama||"Peserta").replace(/[<>&]/g,"");
+  dt=new Date().toLocaleDateString("en-GB",{day:"2-digit",month:"long",year:"numeric"});
  const ph=ACCOUNT.foto?`<img src="${String(ACCOUNT.foto).replace(/"/g,"")}" alt="Profile photo">`:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-label="Profile photo"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>`;
+ const lahir=v=>v?new Date(v+"T00:00").toLocaleDateString("en-GB",{day:"2-digit",month:"long",year:"numeric"}):"-";
+ const pfH=()=>`<div class="ph">${ph}</div><dl class="ci2">${[["受験番号","Registration number",S.no],["氏名","Name",ft(ACCOUNT.nama).toUpperCase()],["国籍","Nationality",ft(ACCOUNT.negara)],["生年月日","Date of birth",lahir(ACCOUNT.lahir)],["性別","Sex",{L:"Male",P:"Female"}[ACCOUNT.jk]||"-"],["受験地","Test location",ft(ACCOUNT.lokasi)],["受験日","Test date",dt],["所要時間","Time taken",tm]].map(r=>`<div><dt><b>${r[0]}</b><small>${r[1]}</small></dt><dd>${r[2]}</dd></div>`).join("")}</dl>`;
  app.innerHTML=`<article class="cert"><div class="ch"><div><b class="lg">KISI NIHON</b><small>日本語学習・試験対策</small></div><span class="bd">LEARN • PRACTICE • ACHIEVE</span></div>
  <div class="ct"><b>練習結果通知書</b><small>Practice Test Result · JFT-Basic A2</small></div>
- <div class="pf"><div class="ph">${ph}</div><dl class="ci2">${[["受験番号","Registration number",S.no],["氏名","Name",nm],["国籍","Nationality",ft(ACCOUNT.negara)],["生年月日","Date of birth",ft(ACCOUNT.lahir)],["性別","Sex",ft(ACCOUNT.jk)],["受験地","Test location",ft(ACCOUNT.lokasi)],["受験日","Test date",dt],["所要時間","Time taken",tm]].map(r=>`<div><dt><b>${r[0]}</b><small>${r[1]}</small></dt><dd>${r[2]}</dd></div>`).join("")}</dl></div>
+ <div class="pf">${pfH()}</div>
  <section class="sc"><dl class="r3"><div><dt><b>正答数:</b><small>Correct answers</small></dt><dd class="big2">${ok}<span class="of"> / ${tot}</span></dd></div><div><dt><b>正答率:</b><small>Practice score</small></dt><dd class="big2 lv">${pct}%</dd></div><div><dt><b>誤答:</b><small>Incorrect</small></dt><dd>${ng}</dd></div><div><dt><b>無回答:</b><small>Unanswered</small></dt><dd>${un}</dd></div></dl>
  <div class="pbar" role="img" aria-label="Practice score ${pct}%"><i style="width:${pct}%"></i></div>
  <b class="sh">セクション毎の正答率 · Percentage of correct answers per section</b>
  ${bars.map((v,x)=>`<div class="sb"><div class="sl"><b>${SJ[x][0]}</b><small>${SJ[x][1]}</small></div><div class="tr"><i style="width:${v}%"></i></div><span class="pc">${v}%</span></div>`).join("")}</section>
  <p class="sm cn">Practice score = correct answers ÷ total questions × 100. This is <b>not</b> an official JFT-Basic score and is not converted to the official 10–250 scale or to A1/A2 levels.</p></article>
+ <div id="lkw"></div>
  <div class="acts"><button class="btn" id="rv">Tinjau jawaban</button><button class="btn ghost" id="png">Simpan hasil</button></div>`;
  window.onresize=fitCert;fitCert();
  document.getElementById("rv").onclick=review;
+ /* progressive profiling: data lembar hasil baru diminta saat lembar hasil terlihat kosong */
+ const kosong=()=>["nama","negara","lahir","jk","lokasi"].some(k=>!ACCOUNT[k]);
+ const paintLk=()=>{const w=document.getElementById("lkw");if(!w)return;
+  w.innerHTML=kosong()?`<div class="lk"><p>Beberapa kolom lembar hasilmu masih kosong.</p><button type="button" class="btn ghost" id="lkb">Lengkapi lembar hasil</button></div>`:"";
+  const b=document.getElementById("lkb");if(b)b.onclick=openLk};
+ const openLk=()=>{const o=document.createElement("div");o.className="ov";
+  o.innerHTML=`<form class="md lkf" role="dialog" aria-modal="true" aria-labelledby="lkt"><p><b id="lkt">Lengkapi lembar hasil</b></p><p class="cf">Opsional. Disimpan di perangkat ini saja.</p>
+  <label for="lk-nama">Nama sesuai paspor</label><input id="lk-nama" maxlength="60" autocomplete="name">
+  <label for="lk-negara">Kewarganegaraan</label><input id="lk-negara" maxlength="40" autocomplete="country-name" placeholder="Contoh: Indonesia">
+  <label for="lk-lahir">Tanggal lahir</label><input id="lk-lahir" type="date" min="1940-01-01" max="${new Date().toISOString().slice(0,10)}">
+  <label for="lk-jk">Jenis kelamin</label><select id="lk-jk"><option value="">Pilih</option><option value="L">Laki-laki</option><option value="P">Perempuan</option></select>
+  <label for="lk-lokasi">Lokasi ujian</label><input id="lk-lokasi" maxlength="40" placeholder="Contoh: Jakarta">
+  <div class="cb"><button type="button" class="btn ghost" id="lk-no">Batal</button><button type="submit" class="btn" id="lk-ok">Simpan</button></div></form>`;
+  document.body.append(o);const f=o.querySelector("form"),F=["nama","negara","lahir","jk","lokasi"];
+  F.forEach(k=>{f.querySelector("#lk-"+k).value=ACCOUNT[k]||""});
+  const close=()=>{o.remove();const b=document.getElementById("lkb");if(b)b.focus()};
+  o.querySelector("#lk-no").onclick=close;o.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+  f.onsubmit=e=>{e.preventDefault();const d={};F.forEach(k=>{const v=f.querySelector("#lk-"+k).value.trim();ACCOUNT[k]=v;if(v)d[k]=v});
+   try{Object.keys(d).length?localStorage.setItem(LK,JSON.stringify(d)):localStorage.removeItem(LK)}catch(x){}
+   const pf=document.querySelector(".cert .pf");if(pf)pf.innerHTML=pfH();o.remove();paintLk();fitCert()};
+  f.querySelector("#lk-nama").focus()};
+ paintLk();
  (()=>{const pb=document.getElementById("png");
   pb.onclick=async()=>{const t=pb.textContent,msg=m=>{pb.textContent=m;setTimeout(()=>pb.textContent=t,2500)};
    pb.disabled=true;pb.textContent="Menyimpan…";
@@ -225,7 +251,7 @@ function focus(queue,st){
 }
 const res2=()=>{const R=S.R,k=S.kor;res();S.R=R;S.kor=k};
 /* gerbang akun (prototipe, sama dengan halaman utama): tanpa tanda sesi, arahkan ke Daftar */
-const AKUN=(()=>{try{return sessionStorage.getItem("kisi-sesi")==="1"}catch(e){return true}})();
+const AKUN=window.kisiSesi?kisiSesi.ok():true;   /* tanda masuk 7 hari, lihat lindung.js */
 if(!AKUN)location.replace("../#latihan");   /* #latihan terkunci → halaman utama mengarahkan ke Daftar dengan pesan */
 else loadIndex().then(()=>{
  /* ?paket=Nama: langsung ke aturan ujian paket itu (mis. dari slider Beranda), tanpa daftar pilihan paket */

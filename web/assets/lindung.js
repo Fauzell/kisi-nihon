@@ -113,3 +113,21 @@ window.kisiFlip = function(btn, ganti){
   clearTimeout(window.kisiFlip._t);
   window.kisiFlip._t = setTimeout(function(){ root.classList.remove('th-go'); }, 500);
 };
+
+/* ---------- tanda masuk (prototipe) ----------
+   kisiSesi.ok(): true bila sudah masuk dan terakhir dibuka kurang dari 7 hari lalu (hitungan diulang
+   setiap kali dibuka). Tetap masuk walau browser ditutup. Hanya berisi waktu, tanpa data pribadi.
+   Tahap 2: diganti sesi login Google dari server (cookie HttpOnly) dengan aturan yang sama. */
+window.kisiSesi = (function(){
+  var KEY = 'kisi-sesi', MAX = 7 * 24 * 60 * 60 * 1000;
+  function get(){ try { return +localStorage.getItem(KEY) || 0; } catch(e){ return 0; } }
+  function on(){ try { localStorage.setItem(KEY, String(Date.now())); sessionStorage.removeItem(KEY); } catch(e){} }
+  function off(){ try { localStorage.removeItem(KEY); sessionStorage.removeItem(KEY); } catch(e){} }
+  function ok(){
+    var t = get();
+    if (!t) return false;
+    if (Date.now() - t > MAX){ off(); return false; }
+    on(); return true;
+  }
+  return { ok: ok, on: on, off: off };
+})();

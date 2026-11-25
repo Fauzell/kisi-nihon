@@ -355,6 +355,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
 .pf-note{margin:0;font-size:var(--t-xs);color:var(--muted)}
 .pf-list{padding:0;overflow:hidden}
 .pf-row{display:flex;align-items:center;gap:var(--s-3);width:100%;min-height:52px;padding:var(--s-2) var(--s-4);border:0;border-top:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.pf-ro{cursor:default}   /* baris yang hanya dibaca (data dari Google / lembar hasil) */
 .pf-list>.pf-row:first-child{border-top:0}
 .pf-row:hover:not(.pf-static){background:var(--sunken)}
 .pf-k{flex:1;min-width:0;font:600 var(--t-sm)/1.4 var(--f-body)}
@@ -374,23 +375,10 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
 
 /* ---------- Masuk / Daftar ---------- */
 .auth{padding-bottom:var(--s-7)}
-.au-switch{display:grid;grid-template-columns:1fr 1fr;padding:4px;border-radius:var(--r-1);background:var(--sunken);gap:4px}
-.au-switch button{min-height:var(--tap);border:0;border-radius:6px;background:transparent;color:var(--muted);font:700 var(--t-sm) var(--f-body);cursor:pointer}
-.au-switch button[aria-selected="true"]{background:var(--card);color:var(--ink);box-shadow:0 1px 2px var(--shadow)}
-.au-form{display:grid;gap:var(--s-4);padding:var(--s-5) var(--s-4)}
-.au-field{display:grid;gap:6px}
-.au-field label{font:600 var(--t-sm)/1.4 var(--f-body);color:var(--ink)}
-.au-field input{width:100%;min-height:48px;padding:0 var(--s-3);border:1.5px solid var(--line3);border-radius:var(--r-1);background:var(--surface);color:var(--ink);font:400 var(--t-md) var(--f-body)}
-.au-field input::placeholder{color:var(--muted);opacity:.7}
-.au-field input:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px var(--sunken)}
-.au-field input[aria-invalid="true"]{border-color:var(--bad)}
-.au-pass{position:relative}
-.au-pass input{padding-right:52px}
-.au-eye{position:absolute;right:2px;top:2px;width:var(--tap);height:var(--tap);border:0;background:transparent;color:var(--muted);cursor:pointer;display:grid;place-items:center;border-radius:var(--r-1)}
-.au-eye[aria-pressed="true"]{color:var(--ink)}
-.au-hint{font-size:var(--t-xs);color:var(--muted)}
-.au-err{font-size:var(--t-xs);color:var(--bad);font-weight:600}
-.au-link{justify-self:end;min-height:var(--tap);margin:calc(-1 * var(--s-2)) 0;border:0;background:transparent;color:var(--acc);font:600 var(--t-sm) var(--f-body);cursor:pointer;padding:0}
+.au-box{display:grid;gap:var(--s-3);padding:var(--s-5) var(--s-4)}
+.au-small{margin:0;text-align:center;font-size:var(--t-sm);color:var(--muted)}
+.au-ok{margin:0;text-align:center;font-size:var(--t-xs);line-height:1.5;color:var(--muted)}
+.au-ok a{color:var(--acc);font-weight:600}
 .vk-lock{display:grid;gap:var(--s-2);padding:var(--s-4);border:1.5px dashed var(--line3);border-radius:var(--r-2);background:var(--sunken);text-align:center;justify-items:center}
 .vk-lock b{font:700 var(--t-md)/1.4 var(--f-body);color:var(--ink)}
 .vk-lock p{margin:0;font-size:var(--t-sm);line-height:1.5;color:var(--muted)}
@@ -450,8 +438,6 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
 .au-gate{margin:0 0 var(--s-2);padding:var(--s-3) var(--s-4);border-radius:var(--r-1);background:var(--sunken);color:var(--ink);font:600 var(--t-sm)/1.5 var(--f-body)}
 .au-submit{min-height:52px;border:0;border-radius:var(--r-1);background:var(--red);color:var(--on-red);font:700 var(--t-md) var(--f-body);cursor:pointer}
 .au-submit:hover{background:var(--red-hover)}
-.au-or{display:flex;align-items:center;gap:var(--s-3);color:var(--muted);font-size:var(--t-xs)}
-.au-or::before,.au-or::after{content:"";flex:1;height:1px;background:var(--line)}
 .au-google{min-height:48px;display:flex;align-items:center;justify-content:center;gap:var(--s-2);border:1.5px solid var(--line3);border-radius:var(--r-1);background:var(--surface);color:var(--ink);font:600 var(--t-sm) var(--f-body);cursor:pointer}
 .au-note{margin:0;text-align:center;font-size:var(--t-xs);color:var(--muted)}
 .au-admin{align-self:center;min-height:var(--tap);display:inline-flex;align-items:center;font:600 var(--t-sm) var(--f-body);color:var(--acc)}
@@ -1017,11 +1003,11 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
       <h2 class="section-title" id="lg-s2">Kebijakan privasi</h2>
       <div class="panel lg-body" data-no-i18n lang="id">
         <h3>6. Data yang tersimpan di perangkatmu</h3>
-        <p>Untuk mengingat pilihanmu, situs menyimpan di browser perangkatmu: tema terang/gelap, bahasa, materi latihan, hitungan latihan gratis harian, dan Simulasi JFT yang belum selesai. Data ini tidak dikirim ke kami. Kamu bisa menghapusnya dengan menghapus data situs di pengaturan browser.</p>
+        <p>Untuk mengingat pilihanmu, situs menyimpan di browser perangkatmu: tema terang/gelap, bahasa, materi latihan, hitungan latihan gratis harian, Simulasi JFT yang belum selesai, tanda masuk (hangus setelah 7 hari tidak dibuka atau saat kamu Keluar), dan data lembar hasil yang kamu isi sendiri (nama, kewarganegaraan, tanggal lahir, jenis kelamin, lokasi ujian). Untuk menghapus data lembar hasil, kosongkan kolomnya lalu simpan. Data ini tidak dikirim ke kami. Kamu bisa menghapusnya dengan menghapus data situs di pengaturan browser.</p>
         <h3>7. Data yang kamu kirim</h3>
         <p>Formulir Saran dan masukan mengirim jenis saran, isi saran, dan email (opsional) ke layanan Netlify Forms, yang servernya berada di luar Indonesia. Data ini hanya dibaca pengelola untuk menanggapi saran. Jangan menulis data pribadi yang sensitif di formulir.</p>
-        <h3>8. Halaman Masuk dan Ubah profil</h3>
-        <p>Pada versi uji coba ini, halaman Masuk, Daftar, dan Ubah profil hanya tampilan. Data yang kamu ketik di sana tidak dikirim dan tidak disimpan.</p>
+        <h3>8. Masuk dengan Google</h3>
+        <p>Nanti akun dibuat lewat Google, dan kami hanya memakai nama dan email dari akun Google-mu. Akun hanya untuk usia 18 tahun ke atas. Pada versi uji coba ini, tombol Masuk dengan Google belum terhubung ke Google dan tidak ada data akun yang dikirim.</p>
         <h3>9. Layanan pihak ketiga</h3>
         <p>Situs di-hosting oleh Netlify, yang mencatat data teknis seperti alamat IP untuk keamanan dan operasional. Semua kode dan huruf dimuat dari server situs ini sendiri, tanpa layanan pihak ketiga lain. Situs ini tidak memakai iklan dan tidak memakai pelacak analitik.</p>
         <h3>10. Setelah akun aktif (nanti)</h3>
@@ -1053,24 +1039,24 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
     <section class="page-title">
       <span class="kicker">Profil</span>
       <h1>Ubah profil</h1>
-      <p>Data akun dan data untuk sertifikat Simulasi JFT.</p>
+      <p>Data akun dan data lembar hasil Simulasi JFT.</p>
     </section>
 
     <section class="pf-sec" aria-labelledby="pf-s1">
       <h2 class="section-title" id="pf-s1">Data akun</h2>
       <div class="panel pf-list">
-        <button type="button" class="pf-row" data-soon="Nama panggilan"><span class="pf-k">Nama panggilan</span><span class="pf-v" id="pf-nick"><span class="pill">Belum diisi</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-        <button type="button" class="pf-row" data-soon="Ubah email"><span class="pf-k">Email</span><span class="pf-v" id="pf-mail2" data-no-i18n>[email]</span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <div class="pf-row pf-ro"><span class="pf-k">Nama</span><span class="pf-v" id="pf-nick">[Nama dari Google]</span></div>
+        <div class="pf-row pf-ro"><span class="pf-k">Email</span><span class="pf-v" id="pf-mail2">[Email dari Google]</span></div>
       </div>
-      <h3 class="pf-sub">Untuk sertifikat (opsional)</h3>
-      <p class="pf-note">Tidak wajib diisi. Data ini hanya untuk mempercantik lembar hasil Simulasi JFT; tanpa data ini simulasi tetap bisa dikerjakan.</p>
+      <p class="pf-note">Nama dan email diambil dari akun Google-mu.</p>
+      <h3 class="pf-sub">Untuk lembar hasil (opsional)</h3>
+      <p class="pf-note">Diisi lewat tombol "Lengkapi lembar hasil" setelah Simulasi JFT selesai. Disimpan di perangkat ini saja.</p>
       <div class="panel pf-list">
-        <button type="button" class="pf-row" data-soon="Nama lengkap"><span class="pf-k">Nama lengkap</span><span class="pf-v"><span class="pill">Opsional</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-        <button type="button" class="pf-row" data-soon="Kewarganegaraan"><span class="pf-k">Kewarganegaraan</span><span class="pf-v"><span class="pill">Opsional</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-        <button type="button" class="pf-row" data-soon="Tanggal lahir"><span class="pf-k">Tanggal lahir</span><span class="pf-v"><span class="pill">Opsional</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-        <button type="button" class="pf-row" data-soon="Jenis kelamin"><span class="pf-k">Jenis kelamin</span><span class="pf-v"><span class="pill">Opsional</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-        <button type="button" class="pf-row" data-soon="Lokasi ujian"><span class="pf-k">Lokasi ujian</span><span class="pf-v"><span class="pill">Opsional</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-        <button type="button" class="pf-row" data-soon="Foto profil"><span class="pf-k">Foto</span><span class="pf-v"><span class="pill">Opsional</span></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <div class="pf-row pf-ro"><span class="pf-k">Nama sesuai paspor</span><span class="pf-v" id="pf-c-nama"><span class="pill">Opsional</span></span></div>
+        <div class="pf-row pf-ro"><span class="pf-k">Kewarganegaraan</span><span class="pf-v" id="pf-c-negara"><span class="pill">Opsional</span></span></div>
+        <div class="pf-row pf-ro"><span class="pf-k">Tanggal lahir</span><span class="pf-v" id="pf-c-lahir"><span class="pill">Opsional</span></span></div>
+        <div class="pf-row pf-ro"><span class="pf-k">Jenis kelamin</span><span class="pf-v" id="pf-c-jk"><span class="pill">Opsional</span></span></div>
+        <div class="pf-row pf-ro"><span class="pf-k">Lokasi ujian</span><span class="pf-v" id="pf-c-lokasi"><span class="pill">Opsional</span></span></div>
       </div>
     </section>
 
@@ -1094,48 +1080,22 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
 
   <main class="app-main auth">
     <section class="page-title">
-      <span class="kicker" id="au-kicker">Akun KISI NIHON</span>
-      <h1 id="au-title">Masuk ke akunmu</h1>
+      <span class="kicker">Akun KISI NIHON</span>
+      <h1>Masuk atau daftar</h1>
       <p class="au-gate" id="au-gate" role="status" hidden>Buat akun gratis dulu, ya. Setelah itu semua latihan langsung terbuka.</p>
-      <p id="au-lead">Lanjutkan latihan JFT-Basic A2 dan SSW dari terakhir kali kamu berhenti.</p>
+      <p>Akun baru dan akun lama, caranya sama.</p>
     </section>
 
-    <div class="au-switch" role="tablist" aria-label="Pilih masuk atau daftar">
-      <button type="button" role="tab" id="tab-masuk" aria-selected="true" aria-controls="au-form">Masuk</button>
-      <button type="button" role="tab" id="tab-daftar" aria-selected="false" aria-controls="au-form">Daftar</button>
+    <div class="panel au-box">
+      <button type="button" class="au-google" id="au-google">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.7v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.3a12 12 0 0 0 0 10.8z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>
+        Masuk dengan Google
+      </button>
+      <p class="au-small">1 ketukan, tanpa kata sandi. Kami hanya memakai nama dan email.</p>
+      <p class="au-ok">Dengan masuk, kamu setuju dengan <a href="#syarat">Syarat dan privasi</a> dan berusia 18 tahun ke atas.</p>
     </div>
 
-    <form class="panel au-form" id="au-form" novalidate>
-      <div class="au-field" id="f-nama" hidden>
-        <label for="au-nama">Nama panggilan</label>
-        <input id="au-nama" name="nama" type="text" autocomplete="nickname" maxlength="40" placeholder="Contoh: Dadan">
-      </div>
-      <div class="au-field">
-        <label for="au-email">Email</label>
-        <input id="au-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="nama@email.com" required>
-        <small class="au-err" id="err-email" hidden>Tulis email yang benar, misalnya nama@email.com.</small>
-      </div>
-      <div class="au-field">
-        <label for="au-pass">Kata sandi</label>
-        <div class="au-pass">
-          <input id="au-pass" name="password" type="password" autocomplete="current-password" minlength="8" required>
-          <button type="button" class="au-eye" id="au-eye" aria-label="Tampilkan kata sandi" aria-pressed="false">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
-          </button>
-        </div>
-        <small class="au-hint" id="hint-pass" hidden>Minimal 8 karakter.</small>
-        <small class="au-err" id="err-pass" hidden>Kata sandi minimal 8 karakter.</small>
-      </div>
-      <button type="button" class="au-link" id="au-lupa" data-soon="Lupa kata sandi">Lupa kata sandi?</button>
-      <button type="submit" class="au-submit" id="au-submit">Masuk</button>
-      <div class="au-or" aria-hidden="true"><span>atau</span></div>
-      <button type="button" class="au-google" data-soon="Masuk dengan Google">
-        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5a5.6 5.6 0 0 1-2.4 3.7v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.3a12 12 0 0 0 0 10.8z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>
-        Lanjut dengan Google
-      </button>
-    </form>
-
-    <p class="au-note">Prototipe: halaman ini belum terhubung ke server. Data yang kamu ketik tidak dikirim atau disimpan.</p>
+    <p class="au-note">Prototipe: tombol ini belum terhubung ke Google. Menekannya hanya membuka halaman latihan di perangkat ini.</p>
   </main>
 </div>
 
@@ -1384,12 +1344,13 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
     document.getElementById('greet-id').textContent = malam ? 'Selamat malam' : hr < 11 ? 'Selamat pagi' : hr < 15 ? 'Selamat siang' : 'Selamat sore';
   }
   setInterval(function(){ if (curView === 'beranda') greet(); }, 60000);
-  /* Gerbang akun (prototipe): halaman aplikasi hanya terbuka setelah Daftar/Masuk.
-     Tanda sesi "kisi-sesi" di sessionStorage (hilang saat tab ditutup), tanpa nama/email/kata sandi.
-     Di Tahap 2 diganti sesi login sungguhan dari server. Landing dan Syarat dan privasi tetap terbuka. */
-  var AU_KEY = 'kisi-sesi', AU_LOCK = ['#beranda', '#latihan', '#latihan-jft', '#profil', '#ubah-profil', '#paket'];
-  function auIn(){ try { return sessionStorage.getItem(AU_KEY) === '1'; } catch(e){ return !!auEmail; } }
-  function auSet(on){ try { if (on) sessionStorage.setItem(AU_KEY, '1'); else sessionStorage.removeItem(AU_KEY); } catch(e){} }
+  /* Gerbang akun (prototipe): halaman aplikasi hanya terbuka setelah Masuk.
+     Tanda masuk "kisi-sesi" (waktu terakhir dibuka) di localStorage lewat kisiSesi di lindung.js:
+     tetap masuk walau browser ditutup, hangus setelah 7 hari tidak dibuka, hilang saat Keluar.
+     Tanpa nama/email/kata sandi. Di Tahap 2 diganti sesi login Google dari server. */
+  var AU_LOCK = ['#beranda', '#latihan', '#latihan-jft', '#profil', '#ubah-profil', '#paket'];
+  function auIn(){ return window.kisiSesi ? kisiSesi.ok() : false; }
+  function auSet(on){ if (window.kisiSesi){ if (on) kisiSesi.on(); else kisiSesi.off(); } }
   var auGated = false;
   function route(){
     var h = location.hash;
@@ -1397,7 +1358,6 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
     else if (h !== '#daftar' && h !== '#masuk') auGated = false;
     var gate = document.getElementById('au-gate'); if (gate) gate.hidden = !auGated;
     var view = h === '#beranda' ? 'beranda' : h === '#latihan' ? 'hub' : h === '#latihan-jft' ? 'latihan' : (h === '#masuk' || h === '#daftar') ? 'masuk' : h === '#profil' ? 'profil' : h === '#ubah-profil' ? 'ubah' : h === '#syarat' ? 'syarat' : h === '#paket' ? 'paket' : 'landing';
-    if (view === 'masuk') auMode(h === '#daftar' ? 'daftar' : 'masuk');
     if (view === curView) return;
     var from = curView; curView = view;
     landing.hidden = view !== 'landing'; beranda.hidden = view !== 'beranda';
@@ -1416,61 +1376,24 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
       else { var t = document.querySelector(h); if (t) t.scrollIntoView(); }
     }
   }
-  /* ---------- Masuk / Daftar (prototipe: tidak ada data yang dikirim atau disimpan) ---------- */
-  var auMode_ = 'masuk', auNama = '', auEmail = '';   /* hanya di memori halaman, tidak disimpan */
-  function auMode(m){
-    auMode_ = m; var d = m === 'daftar';
-    document.getElementById('tab-masuk').setAttribute('aria-selected', d ? 'false' : 'true');
-    document.getElementById('tab-daftar').setAttribute('aria-selected', d ? 'true' : 'false');
-    document.getElementById('f-nama').hidden = !d;
-    document.getElementById('au-lupa').hidden = d;
-    document.getElementById('hint-pass').hidden = !d;
-    document.getElementById('au-pass').setAttribute('autocomplete', d ? 'new-password' : 'current-password');
-    document.getElementById('au-submit').textContent = d ? 'Buat akun' : 'Masuk';
-    document.getElementById('au-kicker').textContent = d ? 'Daftar gratis' : 'Akun KISI NIHON';
-    document.getElementById('au-title').textContent = d ? 'Buat akun baru' : 'Masuk ke akunmu';
-    document.getElementById('au-lead').textContent = d ? 'Gratis. Simpan progres latihan JFT-Basic A2 dan SSW di semua perangkatmu.' : 'Lanjutkan latihan JFT-Basic A2 dan SSW dari terakhir kali kamu berhenti.';
-  }
-  document.getElementById('tab-masuk').addEventListener('click', function(){ history.replaceState(null, '', '#masuk'); auMode('masuk'); });
-  document.getElementById('tab-daftar').addEventListener('click', function(){ history.replaceState(null, '', '#daftar'); auMode('daftar'); });
-  document.getElementById('au-eye').addEventListener('click', function(){
-    var i = document.getElementById('au-pass'), show = i.type === 'password';
-    i.type = show ? 'text' : 'password';
-    this.setAttribute('aria-pressed', show ? 'true' : 'false');
-    this.setAttribute('aria-label', show ? 'Sembunyikan kata sandi' : 'Tampilkan kata sandi');
-  });
-  [['au-email','err-email'],['au-pass','err-pass']].forEach(function(f){
-    document.getElementById(f[0]).addEventListener('input', function(){ this.setAttribute('aria-invalid','false'); document.getElementById(f[1]).hidden = true; });
-  });
-  document.getElementById('au-form').addEventListener('submit', function(e){
-    e.preventDefault();
-    var em = document.getElementById('au-email'), pw = document.getElementById('au-pass');
-    var okE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim()), okP = pw.value.length >= 8;
-    em.setAttribute('aria-invalid', okE ? 'false' : 'true'); document.getElementById('err-email').hidden = okE;
-    pw.setAttribute('aria-invalid', okP ? 'false' : 'true'); document.getElementById('err-pass').hidden = okP;
-    if (!okE) { em.focus(); return; }
-    if (!okP) { pw.focus(); return; }
-    auNama = auMode_ === 'daftar' ? document.getElementById('au-nama').value.trim() : '';
-    auEmail = em.value.trim();   /* email dari halaman Masuk/Daftar dipakai di Profil dan Ubah profil */
-    var hl = document.querySelector('#beranda .page-title .hl');
-    if (hl) hl.textContent = auNama || '[Nama]';
-    pw.value = '';               /* kata sandi langsung dibuang, tidak disimpan */
+  /* ---------- Masuk / Daftar: satu tombol Google (prototipe: belum terhubung ke Google) ---------- */
+  document.getElementById('au-google').addEventListener('click', function(){
     auSet(true); auGated = false;
     location.hash = '#beranda';
   });
-  /* ---------- Profil (prototipe: data hanya di memori halaman) ---------- */
+  /* ---------- Profil: nama dan email nanti dari akun Google (Tahap 2); data lembar hasil dari perangkat ini ---------- */
   function pfPaint(){
-    var n = auNama || '';
-    document.getElementById('pf-name').textContent = n || '[Nama]';
-    var nk = document.getElementById('pf-nick');
-    if (n) nk.textContent = n; else nk.innerHTML = '<span class="pill">Belum diisi</span>';
-    document.getElementById('pf-avatar').textContent = n ? n.charAt(0).toUpperCase() : '?';
-    document.getElementById('pf-mail').textContent = auEmail || '[email]';
-    document.getElementById('pf-mail2').textContent = auEmail || '[email]';
+    var L = {}; try { L = JSON.parse(localStorage.getItem('kisi-lembar')) || {}; } catch(e){}
+    var jk = { L: 'Laki-laki', P: 'Perempuan' };
+    var lahir = L.lahir ? new Date(L.lahir + 'T00:00').toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+    [['pf-c-nama', L.nama], ['pf-c-negara', L.negara], ['pf-c-lahir', lahir], ['pf-c-jk', jk[L.jk]], ['pf-c-lokasi', L.lokasi]].forEach(function(r){
+      var el = document.getElementById(r[0]); if (!el) return;
+      if (r[1]) { el.textContent = r[1]; el.setAttribute('data-no-i18n', ''); }
+      else { el.removeAttribute('data-no-i18n'); el.innerHTML = '<span class="pill">Opsional</span>'; }
+    });
   }
   document.getElementById('pf-logout').addEventListener('click', function(){
-    auNama = ''; auEmail = ''; auSet(false);
-    var hl = document.querySelector('#beranda .page-title .hl'); if (hl) hl.textContent = '[Nama]';
+    auSet(false);
     location.hash = '#masuk';
   });
   window.addEventListener('hashchange', route);
