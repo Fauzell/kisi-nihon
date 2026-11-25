@@ -482,5 +482,215 @@
     "duluan",
     "お (sopan) + 先 (depan, lebih dulu) + に.",
     "お先{さき}に失礼{しつれい}します。|Saya pulang duluan."
+  ],
+  "時刻表": [
+    "時刻表",
+    "じこくひょう",
+    "jadwal (kereta/bus)",
+    "時刻 (jam) + 表 (tabel).",
+    "駅{えき}で時刻表{じこくひょう}を見{み}ます。|Saya melihat jadwal di stasiun."
+  ],
+  "番線": [
+    "番線",
+    "ばんせん",
+    "jalur (peron) nomor ...",
+    "番 (nomor) + 線 (garis, rel).",
+    "2番線{ばんせん}から電車{でんしゃ}が出{で}ます。|Kereta berangkat dari jalur 2."
+  ],
+  "乗り換え": [
+    "乗り換え",
+    "のりかえ",
+    "pindah kendaraan/kereta",
+    "乗る (naik) + 換える (mengganti).",
+    "次{つぎ}の駅{えき}で乗{の}り換{か}えです。|Pindah kereta di stasiun berikutnya."
+  ],
+  "各駅停車": [
+    "各駅停車",
+    "かくえきていしゃ",
+    "kereta yang berhenti di semua stasiun",
+    "各駅 (tiap stasiun) + 停車 (berhenti).",
+    "各駅停車{かくえきていしゃ}に乗{の}ってください。|Naik kereta yang berhenti di semua stasiun."
+  ],
+  "終電": [
+    "終電",
+    "しゅうでん",
+    "kereta terakhir",
+    "終 (akhir) + 電 (kereta listrik).",
+    "終電{しゅうでん}に間{ま}に合{あ}いました。|Saya sempat naik kereta terakhir."
+  ],
+  "食後": [
+    "食後",
+    "しょくご",
+    "setelah makan",
+    "食 (makan) + 後 (sesudah).",
+    "薬{くすり}は食後{しょくご}に飲{の}みます。|Obat diminum setelah makan."
+  ],
+  "食前": [
+    "食前",
+    "しょくぜん",
+    "sebelum makan",
+    "食 (makan) + 前 (sebelum).",
+    "食前{しょくぜん}に手{て}を洗{あら}います。|Cuci tangan sebelum makan."
+  ],
+  "錠": [
+    "錠",
+    "じょう",
+    "butir (tablet obat)",
+    "Kanji 錠 = 金 (logam) + 定: benda kecil padat.",
+    "1回{かい}2錠{じょう}飲{の}んでください。|Minum 2 butir sekali minum."
+  ],
+  "保険証": [
+    "保険証",
+    "ほけんしょう",
+    "kartu asuransi kesehatan",
+    "保険 (asuransi) + 証 (bukti, kartu).",
+    "病院{びょういん}に保険証{ほけんしょう}を持{も}って行{い}きます。|Bawa kartu asuransi ke rumah sakit."
+  ],
+  "診察": [
+    "診察",
+    "しんさつ",
+    "pemeriksaan dokter",
+    "診 (memeriksa pasien) + 察 (mengamati).",
+    "診察{しんさつ}は10時{じ}からです。|Pemeriksaan mulai jam 10."
+  ],
+  "信号": [
+    "信号",
+    "しんごう",
+    "lampu lalu lintas",
+    "信 (tanda) + 号 (nomor, isyarat).",
+    "信号{しんごう}が青{あお}になったら渡{わた}ります。|Menyeberang kalau lampu hijau."
+  ],
+  "向かい": [
+    "向かい",
+    "むかい",
+    "seberang (berhadapan)",
+    "Dari 向かう (menghadap).",
+    "駅{えき}の向{む}かいにコンビニがあります。|Di seberang stasiun ada minimarket."
+  ],
+  "入場料": [
+    "入場料",
+    "にゅうじょうりょう",
+    "biaya masuk",
+    "入場 (masuk tempat) + 料 (biaya).",
+    "入場料{にゅうじょうりょう}は500円{えん}です。|Biaya masuknya 500 yen."
+  ],
+  "燃えるごみ": [
+    "燃えるごみ",
+    "もえるごみ",
+    "sampah yang bisa dibakar",
+    "燃える (terbakar) + ごみ (sampah).",
+    "生{なま}ごみは燃{も}えるごみです。|Sisa makanan termasuk sampah bakar."
+  ],
+  "資源ごみ": [
+    "資源ごみ",
+    "しげんごみ",
+    "sampah daur ulang",
+    "資源 (sumber daya) + ごみ (sampah).",
+    "缶{かん}は資源{しげん}ごみの日{ひ}に出{だ}します。|Kaleng dibuang di hari sampah daur ulang."
+  ],
+  "粗大ごみ": [
+    "粗大ごみ",
+    "そだいごみ",
+    "sampah besar (perabot)",
+    "粗大 (kasar dan besar) + ごみ (sampah).",
+    "古{ふる}い机{つくえ}は粗大{そだい}ごみです。|Meja lama termasuk sampah besar."
+  ],
+  "分別": [
+    "分別",
+    "ぶんべつ",
+    "memilah (sampah)",
+    "分 (membagi) + 別 (memisah).",
+    "ごみを分別{ぶんべつ}してください。|Tolong pilah sampahnya."
+  ],
+  "収集日": [
+    "収集日",
+    "しゅうしゅうび",
+    "hari pengangkutan (sampah)",
+    "収集 (mengumpulkan) + 日 (hari).",
+    "今日{きょう}は燃{も}えるごみの収集日{しゅうしゅうび}です。|Hari ini hari angkut sampah bakar."
+  ],
+  "騒音": [
+    "騒音",
+    "そうおん",
+    "suara bising",
+    "騒 (ribut) + 音 (suara).",
+    "夜{よる}の騒音{そうおん}に注意{ちゅうい}してください。|Hati-hati dengan suara bising di malam hari."
+  ],
+  "降水確率": [
+    "降水確率",
+    "こうすいかくりつ",
+    "peluang hujan (%)",
+    "降水 (curah hujan) + 確率 (peluang).",
+    "明日{あした}の降水確率{こうすいかくりつ}は60%です。|Peluang hujan besok 60%."
+  ],
+  "警報": [
+    "警報",
+    "けいほう",
+    "peringatan (cuaca/bencana)",
+    "警 (memperingatkan) + 報 (memberitahu).",
+    "大雨{おおあめ}警報{けいほう}が出{で}ました。|Peringatan hujan lebat dikeluarkan."
+  ],
+  "避難所": [
+    "避難所",
+    "ひなんじょ",
+    "tempat mengungsi",
+    "避難 (mengungsi) + 所 (tempat).",
+    "避難所{ひなんじょ}は小学校{しょうがっこう}です。|Tempat mengungsinya SD."
+  ],
+  "時給": [
+    "時給",
+    "じきゅう",
+    "gaji per jam",
+    "時 (jam) + 給 (gaji).",
+    "時給{じきゅう}は1,200円{えん}です。|Gaji per jamnya 1.200 yen."
+  ],
+  "勤務": [
+    "勤務",
+    "きんむ",
+    "bekerja (dinas)",
+    "勤 (rajin bekerja) + 務 (tugas).",
+    "勤務{きんむ}時間{じかん}は8時間{じかん}です。|Jam kerjanya 8 jam."
+  ],
+  "応募": [
+    "応募",
+    "おうぼ",
+    "melamar (kerja), mendaftar",
+    "応 (menanggapi) + 募 (mengumpulkan, merekrut).",
+    "アルバイトに応募{おうぼ}しました。|Saya melamar kerja paruh waktu."
+  ],
+  "交通費": [
+    "交通費",
+    "こうつうひ",
+    "ongkos transportasi",
+    "交通 (lalu lintas) + 費 (biaya).",
+    "交通費{こうつうひ}は会社{かいしゃ}が払{はら}います。|Ongkos transport dibayar perusahaan."
+  ],
+  "面接": [
+    "面接",
+    "めんせつ",
+    "wawancara (mensetsu)",
+    "面 (wajah) + 接 (bertemu): bertemu muka.",
+    "明日{あした}、面接{めんせつ}があります。|Besok ada wawancara."
+  ],
+  "少々": [
+    "少々",
+    "しょうしょう",
+    "sebentar, sedikit (sopan)",
+    "少 (sedikit) diulang: 々 = tanda ulang.",
+    "少々{しょうしょう}お待{ま}ちください。|Mohon tunggu sebentar."
+  ],
+  "伝言": [
+    "伝言",
+    "でんごん",
+    "pesan titipan",
+    "伝 (menyampaikan) + 言 (kata).",
+    "伝言{でんごん}をお願{ねが}いできますか。|Bisa titip pesan?"
+  ],
+  "折り返し": [
+    "折り返し",
+    "おりかえし",
+    "(menelepon) balik",
+    "折る (melipat) + 返す (mengembalikan).",
+    "折{お}り返{かえ}し電話{でんわ}します。|Nanti saya telepon balik."
   ]
 }

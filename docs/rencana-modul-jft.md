@@ -1,12 +1,12 @@
 # Rancangan Modul JFT-Basic A2
 
-Dibuat 25 Nov 2026. Data: `konten/jft/jft-modul.json` (44 bab, 176 cek cepat) dan `konten/jft/jft-istilah.js` (321 kata, dibuat `node tools/jft-istilah.mjs`). Contoh gratis di web: Buku 1 · Bab 1 (`web/assets/kosakata-modul-jft.js`, variabel `VK_MODUL_JFT`). Modul JFT tampil paling atas di menu Modul.
+Dibuat 25 Nov 2026. Data: `konten/jft/jft-modul.json` (52 bab, 216 cek cepat) dan `konten/jft/jft-istilah.js` (362 kata, dibuat `node tools/jft-istilah.mjs`). Contoh gratis di web: Buku 1 · Bab 1 (`web/assets/kosakata-modul-jft.js`, variabel `VK_MODUL_JFT`). Modul JFT tampil paling atas di menu Modul.
 
 ## Susunan 3 buku (keputusan pemilik 25 Nov 2026)
 
 - **Buku 1 · Perubahan bentuk kata (10 bab):** golongan kata kerja + ます, bentuk kamus, ない, て, た, bentuk biasa, kata sifat, bentuk bisa, ajakan/perintah, pasif dan ば/たら. Tiap bab menyebut pola Buku 2 yang memakai bentuk itu.
 - **Buku 2 · Pola kalimat (26 bab):** urutan topik dan pola mengikuti Irodori; Penjelasan memakai kartu pola (rumus, arti, 2 contoh, Awas). Tiap bab punya `perlu` (bab Buku 1 yang dipakai).
-- **Buku 3 · Membaca dan percakapan (8 bab):** tanda, pengumuman, pesan, menu/harga, petunjuk kerja, formulir, ungkapan kerja, strategi membaca teks panjang.
+- **Buku 3 · Membaca dan percakapan (16 bab, sampai level A2):** tanda, pengumuman, pesan, menu/harga, petunjuk kerja, formulir, ungkapan kerja, strategi teks panjang, jadwal kereta, obat/rumah sakit, peta dan brosur, aturan sampah, cuaca/bencana, lowongan kerja, minta izin/tolong/menolak, telepon. Bab 9–16 berisi 2 teks (Situasi + teks di Cek cepat) dan 5 soal.
 - **Tidak dibaca buku per buku.** Urutan belajar (`urut`) bergantian: bentuk dulu, lalu pola yang memakainya, lalu bacaan topiknya (mastery learning + interleaving). Web menampilkan kartu **"Mulai dari sini / Lanjutkan"** ke bab berikutnya di urutan ini (berlaku juga untuk modul lain, memakai urutan bab), penanda **"Berikutnya"** di daftar bab, dan **"Pelajari dulu"** di langkah Tujuan.
 
 ## Sumber (Drive `modul/jft/materi`, ±100 PDF)
@@ -18,7 +18,7 @@ Dibuat 25 Nov 2026. Data: `konten/jft/jft-modul.json` (44 bab, 176 cek cepat) da
 
 ## Bab dan tujuan
 
-**Urutan belajar yang disarankan (kolom urut):** A1 → B1 → B2 → B5 → B6 → C1 → A7 → B3 → B7 → C4 → B8 → A2 → A4 → B4 → B9 → B11 → B12 → C2 → B13 → B14 → A3 → A6 → B10 → B15 → C3 → C7 → B17 → C6 → A5 → B16 → B18 → B19 → C5 → B22 → B23 → B24 → A8 → B20 → A10 → B21 → A9 → B25 → B26 → C8
+**Urutan belajar yang disarankan (kolom urut):** A1 → B1 → B2 → B5 → B6 → C9 → C1 → A7 → B3 → B7 → C4 → B8 → A2 → A4 → B4 → B9 → B11 → C11 → B12 → C2 → B13 → B14 → A3 → A6 → B10 → B15 → C15 → C16 → C14 → C3 → C7 → B17 → C6 → A5 → B16 → C10 → B18 → B19 → C5 → B22 → C12 → B23 → B24 → A8 → B20 → A10 → B21 → A9 → B25 → C13 → B26 → C8
 
 **Buku 1 · 活用 Perubahan bentuk kata**
 
@@ -78,3 +78,11 @@ Dibuat 25 Nov 2026. Data: `konten/jft/jft-modul.json` (44 bab, 176 cek cepat) da
 | C6 | Formulir dan data diri |  | Kamu bisa mengisi kolom formulir umum dalam bahasa Jepang. |
 | C7 | Percakapan sopan di tempat kerja |  | Kamu bisa memilih ungkapan sopan yang tepat untuk 6 situasi kerja. |
 | C8 | Membaca teks yang lebih panjang |  | Kamu bisa menemukan inti teks 5–6 kalimat dengan strategi baca soal dulu. |
+| C9 | Jadwal kereta dan pindah jalur |  | Kamu bisa membaca jadwal kereta dan papan stasiun untuk menentukan kereta, jalur, dan tempat pindah. |
+| C10 | Obat dan rumah sakit |  | Kamu bisa membaca aturan minum obat dan papan di rumah sakit. |
+| C11 | Peta, arah, dan brosur acara |  | Kamu bisa menemukan tempat dari peta sederhana dan informasi penting di brosur acara. |
+| C12 | Aturan sampah dan tempat tinggal |  | Kamu bisa membaca jadwal sampah dan aturan apartemen. |
+| C13 | Cuaca dan info bencana |  | Kamu bisa memahami ramalan cuaca dan peringatan bencana sederhana. |
+| C14 | Lowongan kerja dan syarat |  | Kamu bisa membaca iklan lowongan: gaji, jam kerja, syarat, cara melamar. |
+| C15 | Minta izin, minta tolong, dan menolak |  | Kamu bisa memilih ungkapan yang tepat untuk minta izin, minta tolong, dan menolak dengan sopan. |
+| C16 | Telepon dan bertanya ulang |  | Kamu bisa menelepon dengan ungkapan dasar dan meminta lawan bicara mengulang. |

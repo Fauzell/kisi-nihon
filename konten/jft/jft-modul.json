@@ -4850,6 +4850,876 @@
      ]
     }
    ]
+  },
+  {
+   "kode": "C9",
+   "judul": "Jadwal kereta dan pindah jalur",
+   "tujuan": "Kamu bisa membaca jadwal kereta dan papan stasiun untuk menentukan kereta, jalur, dan tempat pindah.",
+   "pelajaran": [
+    {
+     "judul": "Kereta jam berapa, dari jalur mana?",
+     "tujuan": "Kamu bisa memilih kereta yang tepat dari jadwal dan papan dengan 4 informasi: jam, tujuan, jalur, jenis kereta.",
+     "istilah": [
+      "時刻表",
+      "番線",
+      "乗り換え",
+      "各駅停車",
+      "急行",
+      "終電"
+     ],
+     "poin": [
+      "Papan stasiun: jam berangkat, jenis kereta, tujuan, jalur.",
+      "急行{きゅうこう} tidak berhenti di semua stasiun; 各駅停車{かくえきていしゃ} berhenti di semua.",
+      "乗{の}り換{か}え = pindah kereta."
+     ],
+     "pola": [
+      {
+       "r": "時刻表{じこくひょう} · 発{はつ} · 着{ちゃく}",
+       "a": "Jadwal. 発{はつ} = berangkat, 着{ちゃく} = tiba.",
+       "c": [
+        [
+         "8:15発{はつ} 東京{とうきょう}行{ゆ}き",
+         "Berangkat 8.15, tujuan Tokyo"
+        ],
+        [
+         "9:02着{ちゃく}",
+         "Tiba 9.02"
+        ]
+       ],
+       "w": "〜行{ゆ}き = menuju ...; bukan nama stasiun sekarang."
+      },
+      {
+       "r": "〜番線{ばんせん} · 各駅停車{かくえきていしゃ} · 急行{きゅうこう}",
+       "a": "Nomor jalur; kereta berhenti semua stasiun; kereta cepat.",
+       "c": [
+        [
+         "3番線{ばんせん}から急行{きゅうこう}が出{で}ます。",
+         "Dari jalur 3 berangkat kereta cepat."
+        ],
+        [
+         "この駅{えき}は急行{きゅうこう}が止{と}まりません。",
+         "Kereta cepat tidak berhenti di stasiun ini."
+        ]
+       ],
+       "w": "Kalau stasiun tujuan kecil, pilih 各駅停車{かくえきていしゃ}."
+      },
+      {
+       "r": "〜で乗{の}り換{か}えます · 終電{しゅうでん}",
+       "a": "Pindah kereta di ... ; kereta terakhir.",
+       "c": [
+        [
+         "新宿{しんじゅく}で山手線{やまのてせん}に乗{の}り換{か}えます。",
+         "Pindah ke Yamanote Line di Shinjuku."
+        ],
+        [
+         "終電{しゅうでん}は0時{じ}10分{じゅっぷん}です。",
+         "Kereta terakhir 00.10."
+        ]
+       ],
+       "w": "乗{の}り換{か}え memakai に untuk kereta baru."
+      }
+     ],
+     "situasi": {
+      "tanya": "Papan: 「8:05 各駅停車{かくえきていしゃ} 大宮{おおみや}行{ゆ}き 2番線{ばんせん}」「8:10 急行{きゅうこう} 大宮{おおみや}行{ゆ}き 4番線{ばんせん}　※中浦和{なかうらわ}には止{と}まりません」. Kamu mau turun di Naka-Urawa. Naik yang mana?",
+      "jawab": "Kereta 8.05 (各駅停車{かくえきていしゃ}) dari jalur 2.",
+      "alasan": "Kereta cepat 8.10 tidak berhenti di Naka-Urawa."
+     },
+     "perintah": "Baca: 「【お知{し}らせ】工事{こうじ}のため、明日{あした}の終電{しゅうでん}は23時{じ}30分{ぷん}です。急行{きゅうこう}は5番線{ばんせん}から出{で}ます。空港{くうこう}へ行{い}く方{かた}は、次{つぎ}の駅{えき}で乗{の}り換{か}えてください。」 Lalu nilai pernyataannya.",
+     "cek": [
+      {
+       "q": "明日{あした}は、夜{よる}12時{じ}の電車{でんしゃ}に乗{の}れる。",
+       "a": false,
+       "why": "終電{しゅうでん} 23.30."
+      },
+      {
+       "q": "急行{きゅうこう}は5番線{ばんせん}から出{で}る。",
+       "a": true,
+       "why": "5番線{ばんせん}から."
+      },
+      {
+       "q": "空港{くうこう}へ行{い}く人{ひと}は、この電車{でんしゃ}で空港{くうこう}まで行{い}ける。",
+       "a": false,
+       "why": "Harus pindah di stasiun berikutnya."
+      },
+      {
+       "q": "終電{しゅうでん}が早{はや}いのは、工事{こうじ}があるからだ。",
+       "a": true,
+       "why": "工事{こうじ}のため."
+      },
+      {
+       "q": "「各駅停車{かくえきていしゃ}」は、全部{ぜんぶ}の駅{えき}に止{と}まる電車{でんしゃ}だ。",
+       "a": true,
+       "why": "Berhenti di semua stasiun."
+      }
+     ],
+     "ringkas": [
+      "発{はつ} berangkat, 着{ちゃく} tiba, 〜行{ゆ}き menuju.",
+      "急行{きゅうこう} tidak berhenti di semua stasiun.",
+      "乗{の}り換{か}え = pindah; 終電{しゅうでん} = kereta terakhir."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C10",
+   "judul": "Obat dan rumah sakit",
+   "tujuan": "Kamu bisa membaca aturan minum obat dan papan di rumah sakit.",
+   "pelajaran": [
+    {
+     "judul": "Diminum kapan, berapa?",
+     "tujuan": "Kamu bisa menentukan waktu dan jumlah minum obat dari kantong obat.",
+     "istilah": [
+      "食後",
+      "食前",
+      "錠",
+      "受付",
+      "保険証",
+      "診察"
+     ],
+     "poin": [
+      "Kantong obat menulis: berapa kali, kapan, berapa butir.",
+      "食後{しょくご} = setelah makan; 食前{しょくぜん} = sebelum makan; 寝{ね}る前{まえ} = sebelum tidur.",
+      "Rumah sakit: 受付{うけつけ} → 診察{しんさつ} → 会計{かいけい} → obat."
+     ],
+     "pola": [
+      {
+       "r": "1日{にち}〜回{かい} · 1回{かい}〜錠{じょう}",
+       "a": "Berapa kali sehari; berapa butir sekali minum.",
+       "c": [
+        [
+         "1日{にち}3回{かい} 1回{かい}2錠{じょう}",
+         "3 kali sehari, sekali 2 butir"
+        ],
+        [
+         "1日{にち}1回{かい} 寝{ね}る前{まえ}",
+         "1 kali sehari, sebelum tidur"
+        ]
+       ],
+       "w": "錠{じょう} = butir tablet; 包{ほう} = bungkus serbuk."
+      },
+      {
+       "r": "食後{しょくご} · 食前{しょくぜん} · 食間{しょっかん}",
+       "a": "Setelah makan · sebelum makan · di antara waktu makan (±2 jam setelah makan).",
+       "c": [
+        [
+         "毎食後{まいしょくご}に飲{の}んでください。",
+         "Minum setiap selesai makan."
+        ],
+        [
+         "食前{しょくぜん}30分{ぷん}",
+         "30 menit sebelum makan"
+        ]
+       ],
+       "w": "食間{しょっかん} bukan \"sambil makan\"."
+      },
+      {
+       "r": "受付{うけつけ} · 保険証{ほけんしょう} · 診察{しんさつ} · 会計{かいけい}",
+       "a": "Pendaftaran · kartu asuransi · pemeriksaan · kasir.",
+       "c": [
+        [
+         "受付{うけつけ}で保険証{ほけんしょう}を出{だ}してください。",
+         "Serahkan kartu asuransi di pendaftaran."
+        ],
+        [
+         "診察{しんさつ}のあとで、会計{かいけい}をします。",
+         "Setelah diperiksa, bayar di kasir."
+        ]
+       ],
+       "w": "初診{しょしん} = pertama kali datang."
+      }
+     ],
+     "situasi": {
+      "tanya": "Kantong obat: 「1日{にち}2回{かい}　朝{あさ}・夕{ゆう}　食後{しょくご}　1回{かい}1錠{じょう}　5日分{かぶん}」. Kapan dan berapa?",
+      "jawab": "2 kali sehari, setelah sarapan dan setelah makan malam, sekali 1 butir, selama 5 hari.",
+      "alasan": "朝{あさ}・夕{ゆう} + 食後{しょくご}; 5日分{かぶん} = untuk 5 hari."
+     },
+     "perintah": "Baca: 「この薬{くすり}は、痛{いた}いときだけ飲{の}んでください。1回{かい}1錠{じょう}です。次{つぎ}に飲{の}むときは、6時間{じかん}以上{いじょう}あけてください。1日{にち}3回{かい}までです。」 Lalu nilai pernyataannya.",
+     "cek": [
+      {
+       "q": "この薬{くすり}は、毎日{まいにち}決{き}まった時間{じかん}に飲{の}む。",
+       "a": false,
+       "why": "Hanya saat sakit."
+      },
+      {
+       "q": "1回{かい}に2錠{じょう}飲{の}んでもいい。",
+       "a": false,
+       "why": "1回{かい}1錠{じょう}."
+      },
+      {
+       "q": "朝{あさ}8時{じ}に飲{の}んだら、次{つぎ}は午後{ごご}2時{じ}から飲{の}める。",
+       "a": true,
+       "why": "6 jam atau lebih."
+      },
+      {
+       "q": "1日{にち}に4回{かい}飲{の}んでもいい。",
+       "a": false,
+       "why": "Maksimal 3 kali."
+      },
+      {
+       "q": "「食後{しょくご}」は、ご飯{はん}を食{た}べたあとという意味{いみ}だ。",
+       "a": true,
+       "why": "Setelah makan."
+      }
+     ],
+     "ringkas": [
+      "1日{にち}〜回{かい}, 1回{かい}〜錠{じょう}.",
+      "食後{しょくご} setelah, 食前{しょくぜん} sebelum makan.",
+      "受付{うけつけ} → 診察{しんさつ} → 会計{かいけい}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C11",
+   "judul": "Peta, arah, dan brosur acara",
+   "tujuan": "Kamu bisa menemukan tempat dari peta sederhana dan informasi penting di brosur acara.",
+   "pelajaran": [
+    {
+     "judul": "Lewat mana, mulai kapan?",
+     "tujuan": "Kamu bisa mengikuti petunjuk arah 3 langkah dan mencari biaya/syarat di brosur.",
+     "istilah": [
+      "角",
+      "信号",
+      "向かい",
+      "隣",
+      "入場料",
+      "無料"
+     ],
+     "poin": [
+      "Kata letak: 隣{となり} (sebelah), 向{む}かい (seberang), 角{かど} (sudut).",
+      "Petunjuk arah memakai bentuk て berurutan.",
+      "Brosur: 日時{にちじ}, 場所{ばしょ}, 入場料{にゅうじょうりょう}, 申{もう}し込{こ}み."
+     ],
+     "pola": [
+      {
+       "r": "隣{となり} · 向{む}かい · 角{かど} · 〜の間{あいだ}",
+       "a": "Sebelah · seberang · sudut · di antara.",
+       "c": [
+        [
+         "銀行{ぎんこう}の隣{となり}にパン屋{や}があります。",
+         "Di sebelah bank ada toko roti."
+        ],
+        [
+         "駅{えき}の向{む}かいに交番{こうばん}があります。",
+         "Di seberang stasiun ada pos polisi."
+        ]
+       ],
+       "w": "向{む}かい = berhadapan (menyeberang jalan)."
+      },
+      {
+       "r": "〜を渡{わた}る · 〜を通{とお}る · 〜つ目{め}の角{かど}",
+       "a": "Menyeberang · melewati · sudut ke-... .",
+       "c": [
+        [
+         "橋{はし}を渡{わた}って、右{みぎ}に曲{ま}がります。",
+         "Seberangi jembatan, lalu belok kanan."
+        ],
+        [
+         "2つ目{め}の角{かど}を左{ひだり}です。",
+         "Belok kiri di sudut kedua."
+        ]
+       ],
+       "w": "Tempat yang dilalui ditandai を."
+      },
+      {
+       "r": "入場料{にゅうじょうりょう} · 無料{むりょう} · 先着{せんちゃく}〜名{めい}",
+       "a": "Biaya masuk · gratis · untuk ... orang pertama.",
+       "c": [
+        [
+         "入場料{にゅうじょうりょう}：大人{おとな}500円{えん}、子{こ}ども無料{むりょう}",
+         "Masuk: dewasa 500 yen, anak gratis"
+        ],
+        [
+         "先着{せんちゃく}30名{めい}にプレゼント",
+         "Hadiah untuk 30 orang pertama"
+        ]
+       ],
+       "w": "要予約{ようよやく} = harus pesan dulu."
+      }
+     ],
+     "situasi": {
+      "tanya": "Petunjuk: 「駅{えき}を出{で}て、まっすぐ行{い}ってください。信号{しんごう}を渡{わた}って、1つ目{め}の角{かど}を右{みぎ}に曲{ま}がると、郵便局{ゆうびんきょく}の隣{となり}にあります。」 Tempatnya di sebelah apa?",
+      "jawab": "Di sebelah kantor pos.",
+      "alasan": "郵便局{ゆうびんきょく}の隣{となり}にあります."
+     },
+     "perintah": "Baca: 「国際{こくさい}交流{こうりゅう}フェスティバル　日時{にちじ}：6月{がつ}8日{ようか}（日{にち}）10時{じ}〜15時{じ}　場所{ばしょ}：中央{ちゅうおう}公園{こうえん}　入場料{にゅうじょうりょう}：無料{むりょう}　※料理{りょうり}教室{きょうしつ}は要予約{ようよやく}（先着{せんちゃく}20名{めい}）」 Lalu nilai pernyataannya.",
+     "cek": [
+      {
+       "q": "フェスティバルに入{はい}るのに、お金{かね}はいらない。",
+       "a": true,
+       "why": "入場料{にゅうじょうりょう} 無料{むりょう}."
+      },
+      {
+       "q": "料理{りょうり}教室{きょうしつ}は、当日{とうじつ}行{い}けばだれでも参加{さんか}できる。",
+       "a": false,
+       "why": "要予約{ようよやく}, 20 orang pertama."
+      },
+      {
+       "q": "フェスティバルは土曜日{どようび}だ。",
+       "a": false,
+       "why": "（日{にち}） = Minggu."
+      },
+      {
+       "q": "フェスティバルは公園{こうえん}で行{おこな}われる。",
+       "a": true,
+       "why": "中央{ちゅうおう}公園{こうえん}."
+      },
+      {
+       "q": "午後{ごご}4時{じ}に行{い}っても、まだやっている。",
+       "a": false,
+       "why": "Sampai jam 15.00."
+      }
+     ],
+     "ringkas": [
+      "隣{となり}, 向{む}かい, 角{かど}.",
+      "Tempat dilalui: を (渡{わた}る, 通{とお}る).",
+      "要予約{ようよやく}, 先着{せんちゃく}, 無料{むりょう}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C12",
+   "judul": "Aturan sampah dan tempat tinggal",
+   "tujuan": "Kamu bisa membaca jadwal sampah dan aturan apartemen.",
+   "pelajaran": [
+    {
+     "judul": "Buang apa, hari apa?",
+     "tujuan": "Kamu bisa menentukan jenis sampah dan hari buangnya dari kalender sampah.",
+     "istilah": [
+      "燃えるごみ",
+      "資源ごみ",
+      "粗大ごみ",
+      "分別",
+      "収集日",
+      "騒音"
+     ],
+     "poin": [
+      "Sampah dipilah: 燃{も}えるごみ, 燃{も}えないごみ, 資源{しげん}ごみ, 粗大{そだい}ごみ.",
+      "Tiap jenis punya 収集日{しゅうしゅうび} (hari angkut).",
+      "Aturan apartemen sering tentang suara (騒音{そうおん}) dan sampah."
+     ],
+     "pola": [
+      {
+       "r": "燃{も}えるごみ · 燃{も}えないごみ · 資源{しげん}ごみ · 粗大{そだい}ごみ",
+       "a": "Sampah bakar (makanan, kertas kotor) · tidak bisa dibakar (kaca, logam kecil) · daur ulang (botol, kaleng, kertas) · sampah besar (perabot).",
+       "c": [
+        [
+         "生{なま}ごみは燃{も}えるごみです。",
+         "Sisa makanan = sampah bakar."
+        ],
+        [
+         "ペットボトルは資源{しげん}ごみです。",
+         "Botol plastik = sampah daur ulang."
+        ]
+       ],
+       "w": "粗大{そだい}ごみ biasanya harus daftar dan bayar."
+      },
+      {
+       "r": "毎週{まいしゅう}〜曜日{ようび} · 第{だい}〜〜曜日{ようび}",
+       "a": "Setiap ... / ... ke-n dalam bulan.",
+       "c": [
+        [
+         "燃{も}えるごみ：毎週{まいしゅう}月{げつ}・木{もく}",
+         "Sampah bakar: tiap Senin dan Kamis"
+        ],
+        [
+         "燃{も}えないごみ：第{だい}2水曜日{すいようび}",
+         "Sampah tak bakar: Rabu kedua tiap bulan"
+        ]
+       ],
+       "w": "第{だい}2 = minggu kedua, bukan tanggal 2."
+      },
+      {
+       "r": "〜ないでください · 〜ように注意{ちゅうい}してください",
+       "a": "Larangan dan himbauan di aturan apartemen.",
+       "c": [
+        [
+         "夜{よる}10時{じ}以降{いこう}は洗濯機{せんたくき}を使{つか}わないでください。",
+         "Jangan pakai mesin cuci setelah jam 22."
+        ],
+        [
+         "前{まえ}の日{ひ}の夜{よる}に出{だ}さないでください。",
+         "Jangan buang malam sebelumnya."
+        ]
+       ],
+       "w": "以降{いこう} = sesudah (termasuk jam itu)."
+      }
+     ],
+     "situasi": {
+      "tanya": "Kalender: 「燃{も}えるごみ：火{か}・金{きん}　資源{しげん}ごみ：水{すい}　燃{も}えないごみ：第{だい}1月曜日{げつようび}」. Kamu punya kaleng minuman. Hari apa dibuang?",
+      "jawab": "Hari Rabu (資源{しげん}ごみ).",
+      "alasan": "Kaleng termasuk sampah daur ulang."
+     },
+     "perintah": "Baca: 「ごみは、収集日{しゅうしゅうび}の朝{あさ}8時{じ}までに出{だ}してください。前{まえ}の日{ひ}の夜{よる}に出{だ}してはいけません。分別{ぶんべつ}していないごみは、持{も}って行{い}きません。」 Lalu nilai pernyataannya.",
+     "cek": [
+      {
+       "q": "ごみは、前{まえ}の日{ひ}の夜{よる}に出{だ}すといい。",
+       "a": false,
+       "why": "Dilarang malam sebelumnya."
+      },
+      {
+       "q": "収集日{しゅうしゅうび}の朝{あさ}7時{じ}半{はん}に出{だ}すのはいい。",
+       "a": true,
+       "why": "Sebelum jam 8."
+      },
+      {
+       "q": "分{わ}けていないごみも、持{も}って行{い}ってくれる。",
+       "a": false,
+       "why": "持{も}って行{い}きません."
+      },
+      {
+       "q": "「分別{ぶんべつ}」は、ごみを種類{しゅるい}ごとに分{わ}けることだ。",
+       "a": true,
+       "why": "Memilah."
+      },
+      {
+       "q": "「第{だい}2水曜日{すいようび}」は、毎月{まいつき}2日{ふつか}のことだ。",
+       "a": false,
+       "why": "Rabu kedua tiap bulan."
+      }
+     ],
+     "ringkas": [
+      "Pilah: 燃{も}える/燃{も}えない/資源{しげん}/粗大{そだい}.",
+      "第{だい}2〜曜日{ようび} = hari ... kedua.",
+      "Buang pagi hari angkut, bukan malam sebelumnya."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C13",
+   "judul": "Cuaca dan info bencana",
+   "tujuan": "Kamu bisa memahami ramalan cuaca dan peringatan bencana sederhana.",
+   "pelajaran": [
+    {
+     "judul": "Besok hujan? Harus mengungsi?",
+     "tujuan": "Kamu bisa membaca 3 jenis info: ramalan cuaca, peringatan (警報{けいほう}), dan tempat mengungsi.",
+     "istilah": [
+      "天気予報",
+      "降水確率",
+      "警報",
+      "避難所",
+      "台風",
+      "晴れ"
+     ],
+     "poin": [
+      "Ramalan: 晴{は}れ, 曇{くも}り, 雨{あめ}, 降水確率{こうすいかくりつ} (peluang hujan %).",
+      "注意報{ちゅういほう} < 警報{けいほう} < 特別警報{とくべつけいほう}.",
+      "避難所{ひなんじょ} = tempat mengungsi (biasanya sekolah)."
+     ],
+     "pola": [
+      {
+       "r": "晴{は}れのち雨{あめ} · 曇{くも}り時々{ときどき}雨{あめ} · 降水確率{こうすいかくりつ}〜%",
+       "a": "のち = lalu berubah; 時々{ときどき} = sesekali.",
+       "c": [
+        [
+         "晴{は}れのち雨{あめ}",
+         "Cerah, lalu hujan"
+        ],
+        [
+         "降水確率{こうすいかくりつ}80%",
+         "Peluang hujan 80%"
+        ]
+       ],
+       "w": "Angka % = peluang, bukan jumlah hujan."
+      },
+      {
+       "r": "注意報{ちゅういほう} · 警報{けいほう} · 特別警報{とくべつけいほう}",
+       "a": "Waspada · siaga · awas (paling bahaya).",
+       "c": [
+        [
+         "大雨{おおあめ}警報{けいほう}が出{で}ています。",
+         "Ada peringatan hujan lebat."
+        ],
+        [
+         "台風{たいふう}が近{ちか}づいています。",
+         "Topan mendekat."
+        ]
+       ],
+       "w": "Kalau 特別警報{とくべつけいほう}, segera lindungi nyawa."
+      },
+      {
+       "r": "避難所{ひなんじょ} · 避難{ひなん}してください",
+       "a": "Tempat mengungsi · tolong mengungsi.",
+       "c": [
+        [
+         "近{ちか}くの小学校{しょうがっこう}に避難{ひなん}してください。",
+         "Mengungsilah ke SD terdekat."
+        ],
+        [
+         "避難所{ひなんじょ}は市民{しみん}センターです。",
+         "Tempat mengungsi: balai warga."
+        ]
+       ],
+       "w": "Bawa air, obat, dan paspor/kartu identitas."
+      }
+     ],
+     "situasi": {
+      "tanya": "Ramalan besok: 「曇{くも}りのち雨{あめ}　降水確率{こうすいかくりつ}　午前{ごぜん}20%　午後{ごご}70%」. Kapan sebaiknya bawa payung?",
+      "jawab": "Sore/siang (午後{ごご}), peluang hujan 70%.",
+      "alasan": "Pagi 20%, sore 70%; のち雨{あめ} = lalu hujan."
+     },
+     "perintah": "Baca: 「台風{たいふう}10号{ごう}が近{ちか}づいています。今夜{こんや}、大雨{おおあめ}警報{けいほう}が出{で}る可能性{かのうせい}があります。川{かわ}の近{ちか}くに住{す}んでいる方{かた}は、早{はや}めに避難所{ひなんじょ}の場所{ばしょ}を確認{かくにん}してください。」 Lalu nilai pernyataannya.",
+     "cek": [
+      {
+       "q": "もう台風{たいふう}は通{とお}り過{す}ぎた。",
+       "a": false,
+       "why": "近{ちか}づいています = sedang mendekat."
+      },
+      {
+       "q": "今夜{こんや}、警報{けいほう}が出{で}るかもしれない。",
+       "a": true,
+       "why": "可能性{かのうせい}があります."
+      },
+      {
+       "q": "川{かわ}の近{ちか}くの人{ひと}は、避難所{ひなんじょ}の場所{ばしょ}を調{しら}べておいたほうがいい。",
+       "a": true,
+       "why": "確認{かくにん}してください."
+      },
+      {
+       "q": "この文{ぶん}は、今{いま}すぐ全員{ぜんいん}避難{ひなん}するように言{い}っている。",
+       "a": false,
+       "why": "Hanya diminta mengecek lokasi."
+      },
+      {
+       "q": "「降水確率{こうすいかくりつ}」は、雨{あめ}が降{ふ}る可能性{かのうせい}のことだ。",
+       "a": true,
+       "why": "Peluang hujan."
+      }
+     ],
+     "ringkas": [
+      "のち = lalu; 時々{ときどき} = sesekali.",
+      "注意報{ちゅういほう} < 警報{けいほう} < 特別警報{とくべつけいほう}.",
+      "避難所{ひなんじょ} = tempat mengungsi."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C14",
+   "judul": "Lowongan kerja dan syarat",
+   "tujuan": "Kamu bisa membaca iklan lowongan: gaji, jam kerja, syarat, cara melamar.",
+   "pelajaran": [
+    {
+     "judul": "Gaji berapa, syaratnya apa?",
+     "tujuan": "Kamu bisa menemukan 4 info dari iklan lowongan: 時給{じきゅう}, 勤務時間{きんむじかん}, 条件{じょうけん}, 応募{おうぼ}.",
+     "istilah": [
+      "時給",
+      "勤務",
+      "経験",
+      "応募",
+      "交通費",
+      "面接"
+     ],
+     "poin": [
+      "時給{じきゅう} = gaji per jam; 交通費{こうつうひ}支給{しきゅう} = ongkos transport dibayar.",
+      "経験{けいけん}不問{ふもん} = tidak perlu pengalaman.",
+      "応募{おうぼ} = melamar; 面接{めんせつ} = wawancara."
+     ],
+     "pola": [
+      {
+       "r": "時給{じきゅう}〜円{えん} · 交通費{こうつうひ}支給{しきゅう}",
+       "a": "Gaji per jam; transport ditanggung.",
+       "c": [
+        [
+         "時給{じきゅう}1,200円{えん}〜",
+         "Gaji per jam mulai 1.200 yen"
+        ],
+        [
+         "交通費{こうつうひ}全額{ぜんがく}支給{しきゅう}",
+         "Transport dibayar penuh"
+        ]
+       ],
+       "w": "〜 setelah angka = mulai dari."
+      },
+      {
+       "r": "勤務{きんむ}時間{じかん} · 週{しゅう}〜日{にち}以上{いじょう}",
+       "a": "Jam kerja; minimal ... hari per minggu.",
+       "c": [
+        [
+         "勤務{きんむ}時間{じかん}：9:00〜17:00（休憩{きゅうけい}1時間{じかん}）",
+         "Jam kerja 9–17 (istirahat 1 jam)"
+        ],
+        [
+         "週{しゅう}3日{みっか}以上{いじょう}",
+         "Minimal 3 hari seminggu"
+        ]
+       ],
+       "w": "以上{いじょう} = ke atas (termasuk angkanya)."
+      },
+      {
+       "r": "経験{けいけん}不問{ふもん} · 〜歓迎{かんげい} · 応募{おうぼ}方法{ほうほう}",
+       "a": "Tanpa pengalaman · ... disambut · cara melamar.",
+       "c": [
+        [
+         "未経験{みけいけん}歓迎{かんげい}",
+         "Belum berpengalaman disambut"
+        ],
+        [
+         "お電話{でんわ}で応募{おうぼ}してください。",
+         "Melamar lewat telepon."
+        ]
+       ],
+       "w": "日本語{にほんご}日常{にちじょう}会話{かいわ}レベル = bisa percakapan sehari-hari."
+      }
+     ],
+     "situasi": {
+      "tanya": "Iklan: 「弁当{べんとう}工場{こうじょう}スタッフ　時給{じきゅう}1,100円{えん}　交通費{こうつうひ}支給{しきゅう}　週{しゅう}4日{よっか}以上{いじょう}　経験{けいけん}不問{ふもん}」. Kamu belum pernah kerja di pabrik dan bisa 3 hari seminggu. Bisa melamar?",
+      "jawab": "Tidak cocok: minimal 4 hari seminggu (pengalaman tidak masalah).",
+      "alasan": "週{しゅう}4日{よっか}以上{いじょう}; 経験{けいけん}不問{ふもん} = pengalaman tidak dilihat."
+     },
+     "perintah": "Baca: 「ホテル清掃{せいそう}スタッフ募集{ぼしゅう}　時給{じきゅう}1,150円{えん}（土日{どにち}は1,250円{えん}）　勤務{きんむ}：10時{じ}〜15時{じ}　日本語{にほんご}：簡単{かんたん}な会話{かいわ}ができる方{かた}　応募{おうぼ}：履歴書{りれきしょ}をメールで送{おく}ってください。面接{めんせつ}は1回{かい}です。」 Lalu nilai pernyataannya.",
+     "cek": [
+      {
+       "q": "日曜日{にちようび}は、時給{じきゅう}が高{たか}い。",
+       "a": true,
+       "why": "土日{どにち} 1.250 yen."
+      },
+      {
+       "q": "仕事{しごと}は朝{あさ}早{はや}くから夜{よる}までだ。",
+       "a": false,
+       "why": "10.00–15.00."
+      },
+      {
+       "q": "日本語{にほんご}が全然{ぜんぜん}話{はな}せなくてもいい。",
+       "a": false,
+       "why": "Harus bisa percakapan sederhana."
+      },
+      {
+       "q": "応募{おうぼ}するときは、電話{でんわ}をかける。",
+       "a": false,
+       "why": "Kirim CV lewat email."
+      },
+      {
+       "q": "面接{めんせつ}は1回{かい}だけだ。",
+       "a": true,
+       "why": "面接{めんせつ}は1回{かい}."
+      }
+     ],
+     "ringkas": [
+      "時給{じきゅう} per jam; 交通費{こうつうひ}支給{しきゅう}.",
+      "以上{いじょう} = minimal.",
+      "応募{おうぼ} melamar; 面接{めんせつ} wawancara."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C15",
+   "judul": "Minta izin, minta tolong, dan menolak",
+   "tujuan": "Kamu bisa memilih ungkapan yang tepat untuk minta izin, minta tolong, dan menolak dengan sopan.",
+   "pelajaran": [
+    {
+     "judul": "Sopan tapi jelas",
+     "tujuan": "Kamu bisa memilih jawaban percakapan yang tepat untuk 5 situasi meminta dan menolak.",
+     "istilah": [
+      "都合",
+      "遠慮",
+      "残念",
+      "手伝う",
+      "大丈夫"
+     ],
+     "poin": [
+      "Minta izin: 〜てもいいですか / 〜てもよろしいでしょうか.",
+      "Minta tolong: 〜てもらえませんか / 〜ていただけませんか.",
+      "Menolak halus: すみません、ちょっと…。 + alasan, tanpa kata \"tidak\" langsung."
+     ],
+     "pola": [
+      {
+       "r": "〜てもいいですか · 〜てもよろしいでしょうか",
+       "a": "Minta izin; yang kedua lebih sopan (ke atasan/pelanggan).",
+       "c": [
+        [
+         "窓{まど}を開{あ}けてもいいですか？",
+         "Boleh buka jendela?"
+        ],
+        [
+         "明日{あした}、休{やす}ませていただいてもよろしいでしょうか。",
+         "Bolehkah saya izin libur besok?"
+        ]
+       ],
+       "w": "Jawaban setuju: どうぞ / いいですよ."
+      },
+      {
+       "r": "〜てもらえませんか · 〜ていただけませんか",
+       "a": "Minta tolong dengan sopan.",
+       "c": [
+        [
+         "もう少{すこ}しゆっくり話{はな}してもらえませんか。",
+         "Bisa bicara sedikit lebih pelan?"
+        ],
+        [
+         "これを見{み}ていただけませんか。",
+         "Bisakah Anda melihat ini?"
+        ]
+       ],
+       "w": "〜てください terdengar seperti perintah ke atasan."
+      },
+      {
+       "r": "すみません、ちょっと… · 残念{ざんねん}ですが · また今度{こんど}",
+       "a": "Menolak halus: kalimat sengaja tidak diselesaikan, beri alasan singkat.",
+       "c": [
+        [
+         "すみません、その日{ひ}はちょっと…。",
+         "Maaf, hari itu agak... (tidak bisa)."
+        ],
+        [
+         "残念{ざんねん}ですが、また今度{こんど}お願{ねが}いします。",
+         "Sayang sekali, lain kali ya."
+        ]
+       ],
+       "w": "いいです bisa berarti \"tidak usah\"; perhatikan nada dan situasi."
+      }
+     ],
+     "situasi": {
+      "tanya": "Rekan kerja: 「今晩{こんばん}、飲{の}みに行{い}きませんか？」 Kamu ada janji lain. Jawab menolak dengan sopan.",
+      "jawab": "すみません、今晩{こんばん}はちょっと約束{やくそく}があって…。また今度{こんど}お願{ねが}いします。",
+      "alasan": "ちょっと… + alasan singkat + また今度{こんど} = menolak tanpa menyakiti."
+     },
+     "perintah": "Pilih: apakah jawaban B tepat untuk ucapan A? ○ = tepat, × = keliru.",
+     "cek": [
+      {
+       "q": "A「このペン、借{か}りてもいいですか。」B「はい、どうぞ。」",
+       "a": true,
+       "why": "Mengizinkan: どうぞ."
+      },
+      {
+       "q": "A「手伝{てつだ}いましょうか。」B「はい、手伝{てつだ}ってもいいです。」",
+       "a": false,
+       "why": "Menerima tawaran: ありがとうございます、お願{ねが}いします."
+      },
+      {
+       "q": "A「明日{あした}、残業{ざんぎょう}できますか。」B「すみません、明日{あした}はちょっと…。」",
+       "a": true,
+       "why": "Menolak halus."
+      },
+      {
+       "q": "A（店長{てんちょう}に）「この書類{しょるい}、見{み}てください。」 は、とても丁寧{ていねい}な言{い}い方{かた}だ。",
+       "a": false,
+       "why": "Ke atasan lebih baik 見{み}ていただけませんか."
+      },
+      {
+       "q": "A「いっしょに行{い}きませんか。」B「残念{ざんねん}ですが、また今度{こんど}。」",
+       "a": true,
+       "why": "Menolak sopan."
+      }
+     ],
+     "ringkas": [
+      "Izin: 〜てもいいですか / よろしいでしょうか.",
+      "Tolong: 〜てもらえませんか / いただけませんか.",
+      "Tolak: ちょっと… + alasan + また今度{こんど}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C16",
+   "judul": "Telepon dan bertanya ulang",
+   "tujuan": "Kamu bisa menelepon dengan ungkapan dasar dan meminta lawan bicara mengulang.",
+   "pelajaran": [
+    {
+     "judul": "もしもし、〜と申します",
+     "tujuan": "Kamu bisa mengurutkan percakapan telepon dan memilih ungkapan bertanya ulang.",
+     "istilah": [
+      "申す",
+      "少々",
+      "伝言",
+      "折り返し",
+      "もう一度"
+     ],
+     "poin": [
+      "Pembuka: もしもし、〜と申{もう}します.",
+      "Lawan bicara: 少々{しょうしょう}お待{ま}ちください (mohon tunggu).",
+      "Tidak dengar: すみません、もう一度{いちど}お願{ねが}いします."
+     ],
+     "pola": [
+      {
+       "r": "〜と申{もう}します · 〜さんはいらっしゃいますか",
+       "a": "Memperkenalkan diri dengan sopan; menanyakan orang yang dicari.",
+       "c": [
+        [
+         "もしもし、ABC工場{こうじょう}のリナと申{もう}します。",
+         "Halo, saya Rina dari pabrik ABC."
+        ],
+        [
+         "田中{たなか}さんはいらっしゃいますか。",
+         "Apakah Pak Tanaka ada?"
+        ]
+       ],
+       "w": "Untuk diri sendiri pakai 申{もう}します, bukan おっしゃいます."
+      },
+      {
+       "r": "少々{しょうしょう}お待{ま}ちください · 伝言{でんごん} · 折{お}り返{かえ}し",
+       "a": "Tunggu sebentar · pesan titipan · menelepon balik.",
+       "c": [
+        [
+         "田中{たなか}は今{いま}、席{せき}を外{はず}しております。",
+         "Tanaka sedang tidak di tempat."
+        ],
+        [
+         "折{お}り返{かえ}しお電話{でんわ}します。",
+         "Nanti saya telepon balik."
+        ]
+       ],
+       "w": "Perusahaan menyebut rekannya tanpa さん (田中{たなか}は〜)."
+      },
+      {
+       "r": "もう一度{いちど}お願{ねが}いします · ゆっくりお願{ねが}いします",
+       "a": "Minta diulang / diperlambat; jangan pura-pura mengerti.",
+       "c": [
+        [
+         "すみません、もう一度{いちど}お願{ねが}いします。",
+         "Maaf, tolong diulang."
+        ],
+        [
+         "電話番号{でんわばんごう}をゆっくりお願{ねが}いします。",
+         "Tolong nomor teleponnya pelan-pelan."
+        ]
+       ],
+       "w": "Ulangi angka untuk memastikan: 090-…ですね."
+      }
+     ],
+     "situasi": {
+      "tanya": "Kamu menelepon kantor, yang mengangkat bilang: 「山田{やまだ}は今{いま}、会議中{かいぎちゅう}です。」 Kamu ingin dia menelepon balik. Apa yang kamu katakan?",
+      "jawab": "では、折{お}り返{かえ}しお電話{でんわ}をお願{ねが}いできますか。",
+      "alasan": "折{お}り返{かえ}し = menelepon balik; お願{ねが}いできますか = permintaan sopan."
+     },
+     "perintah": "Baca percakapan: A「もしもし、さくら会社{がいしゃ}でございます。」B「ジャヤ工業{こうぎょう}のアディと申{もう}します。佐藤{さとう}さんはいらっしゃいますか。」A「申{もう}し訳{わけ}ありません。佐藤{さとう}は外出{がいしゅつ}しております。3時{じ}に戻{もど}ります。」B「では、3時{じ}すぎにもう一度{いちど}お電話{でんわ}します。」 Lalu nilai pernyataannya.",
+     "cek": [
+      {
+       "q": "電話{でんわ}をかけたのは、アディさんだ。",
+       "a": true,
+       "why": "B memperkenalkan diri dan mencari Sato."
+      },
+      {
+       "q": "佐藤{さとう}さんは今{いま}、会社{かいしゃ}にいる。",
+       "a": false,
+       "why": "外出{がいしゅつ} = sedang keluar."
+      },
+      {
+       "q": "佐藤{さとう}さんは3時{じ}ごろ戻{もど}る。",
+       "a": true,
+       "why": "3時{じ}に戻{もど}ります."
+      },
+      {
+       "q": "アディさんは伝言{でんごん}を頼{たの}んだ。",
+       "a": false,
+       "why": "Dia akan menelepon lagi."
+      },
+      {
+       "q": "「〜と申{もう}します」は、自分{じぶん}の名前{なまえ}を言{い}うときの丁寧{ていねい}な言{い}い方{かた}だ。",
+       "a": true,
+       "why": "Bentuk merendah."
+      }
+     ],
+     "ringkas": [
+      "〜と申{もう}します / 〜さんはいらっしゃいますか.",
+      "少々{しょうしょう}お待{ま}ちください; 折{お}り返{かえ}し.",
+      "Tidak dengar: もう一度{いちど}お願{ねが}いします."
+     ]
+    }
+   ]
   }
  ],
  "urut": [
@@ -4858,6 +5728,7 @@
   "B2",
   "B5",
   "B6",
+  "C9",
   "C1",
   "A7",
   "B3",
@@ -4869,6 +5740,7 @@
   "B4",
   "B9",
   "B11",
+  "C11",
   "B12",
   "C2",
   "B13",
@@ -4877,16 +5749,21 @@
   "A6",
   "B10",
   "B15",
+  "C15",
+  "C16",
+  "C14",
   "C3",
   "C7",
   "B17",
   "C6",
   "A5",
   "B16",
+  "C10",
   "B18",
   "B19",
   "C5",
   "B22",
+  "C12",
   "B23",
   "B24",
   "A8",
@@ -4895,6 +5772,7 @@
   "B21",
   "A9",
   "B25",
+  "C13",
   "B26",
   "C8"
  ]
