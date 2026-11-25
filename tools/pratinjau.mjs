@@ -41,6 +41,7 @@ let h = baca('index.html');
 for (const re of [/<!DOCTYPE html>\s*/i, /<html[^>]*>\s*/i, /<head>\s*/i, /<\/head>\s*/i, /<body[^>]*>\s*/i, /<\/body>\s*/i, /<\/html>\s*/i, /<meta charset="utf-8">\s*/i, /<meta name="viewport"[^>]*>\s*/i]) h = h.replace(re, '');
 h = h.replace(/<title>.*?<\/title>/, '<title>KISI NIHON</title>' + BENDERA);
 h = ganti(h, "var VK_FREE = 20,", "var VK_FREE = window.KISI_PENUH ? 1e9 : 20,", 'index.html');
+h = ganti(h, "    var s = 'Sisa latihan gratis hari ini: ' +", "    if (window.KISI_PENUH){ el.textContent = 'Pratinjau akses penuh: latihan tanpa batas.'; return; }\n    var s = 'Sisa latihan gratis hari ini: ' +", 'index.html');
 h = ganti(h, `'<option value="s:' + esc(s[1]) + '" disabled>'`, `'<option value="s:' + esc(s[1]) + '"' + (window.KISI_PENUH ? '' : ' disabled') + '>'`, 'index.html');
 h = ganti(h, `' (' + esc(T('Berbayar')) + ')</option>'`, `' (' + (window.KISI_PENUH ? 'akses penuh' : esc(T('Berbayar'))) + ')</option>'`, 'index.html');
 h = ganti(h, "vkHub.setPool(a, v.indexOf('s:') === 0);", "vkHub.setPool(a, v.indexOf('s:') === 0 && !window.KISI_PENUH);", 'index.html');
