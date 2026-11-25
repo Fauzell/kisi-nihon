@@ -2217,9 +2217,9 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     list.forEach(function(b){ var g = grup[grup.length - 1], hr = mdNo(b.kode).huruf; if (!g || g.huruf !== hr) grup.push(g = { huruf: hr, bab: [] }); g.bab.push(b); });
     return grup.map(function(g){
       var n = mdNo(g.bab[0].kode), bk = (VK_MODUL.buku || {})[g.huruf] || ['', ''], jml = 0;
-      g.bab.forEach(function(b){ jml += satuan === 'istilah' ? b.kata.length : b.nPel; });
+      g.bab.forEach(function(b){ jml += b.kata ? b.kata.length : 0; });
       return '<details class="md-kset md-kbk"><summary class="md-khead"><span class="t"><b><span>Buku ' + n.buku + '</span><span class="md-id">' + esc(bk[1]) + '</span></b>'
-        + '<small><span lang="ja">' + esc(bk[0]) + '</span> · <span>' + g.bab.length + ' bab · ' + jml + ' ' + satuan + '</span></small></span>' + CHEV + '</summary>'
+        + '<small><span lang="ja">' + esc(bk[0]) + '</span> · <span>' + g.bab.length + ' bab' + (satuan === 'istilah' ? ' · ' + jml + ' istilah' : '') + '</span></small></span>' + CHEV + '</summary>'
         + isi(g.bab) + '</details>';
     }).join('');
   }
@@ -2237,8 +2237,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   /* #mg: pilih Bacaan materi atau Kosakata */
   function mdGhPaint(){
     var M = window.VK_MODUL; if (!M) return;
-    var nPel = 0, nKata = 0; M.bab.forEach(function(b){ nPel += b.nPel; nKata += b.nIstilah; });
-    document.getElementById('mg-info').textContent = md.tab === 'baca' ? M.bab.length + ' bab · ' + nPel + ' pelajaran' : M.bab.length + ' bab · ' + nKata + ' istilah';
+    var nKata = 0; M.bab.forEach(function(b){ nKata += b.nIstilah; });
+    document.getElementById('mg-info').textContent = md.tab === 'baca' ? M.bab.length + ' bab' : M.bab.length + ' bab · ' + nKata + ' istilah';
     document.getElementById('mg-baca').setAttribute('aria-pressed', md.tab === 'baca');
     document.getElementById('mg-kata').setAttribute('aria-pressed', md.tab === 'kata');
     var prog = mdProg(), h = '';
@@ -2247,27 +2247,26 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     /* Bacaan materi dan Kosakata memakai pola yang sama: bab terbuka = satu kartu dengan satu tombol utama,
        semua bab terkunci digabung jadi satu kartu yang dilipat di awal (progressive disclosure). */
     function mdTutup(n, satuan){
-      return '<details class="md-kset md-klock"><summary class="md-khead"><span class="md-kcode">' + MD_LOCK + '</span><span class="t"><b>' + tutup.length + ' bab lainnya</b><small>' + n + ' ' + satuan + '</small></span><span class="pill">Terkunci</span>' + CHEV + '</summary>'
-        + '<ul class="md-kbab">' + (function(){ var kb = mdPerBuku(tutup, function(x){ return x ? '<li class="md-kbuku">' + x + '</li>' : ''; }); return tutup.map(function(b, i){ return kb[i] + '<li><b>' + esc(mdNo(b.kode).bab) + '</b><span data-no-i18n>' + esc(b.judul) + '</span><small>' + (satuan === 'istilah' ? b.nIstilah : b.nPel) + '</small></li>'; }).join(''); })() + '</ul></details>';
+      return '<details class="md-kset md-klock"><summary class="md-khead"><span class="md-kcode">' + MD_LOCK + '</span><span class="t"><b>' + tutup.length + ' bab lainnya</b>' + (satuan === 'istilah' ? '<small>' + n + ' istilah</small>' : '') + '</span><span class="pill">Terkunci</span>' + CHEV + '</summary>'
+        + '<ul class="md-kbab">' + (function(){ var kb = mdPerBuku(tutup, function(x){ return x ? '<li class="md-kbuku">' + x + '</li>' : ''; }); return tutup.map(function(b, i){ return kb[i] + '<li><b>' + esc(mdNo(b.kode).bab) + '</b><span data-no-i18n>' + esc(b.judul) + '</span>' + (satuan === 'istilah' ? '<small>' + b.nIstilah + '</small>' : '') + '</li>'; }).join(''); })() + '</ul></details>';
     }
     var buka = M.bab.filter(function(b){ return b.buka; });
     if (md.tab === 'baca' && buka.length > 1){
       /* banyak bab terbuka (pembeli): satu kartu per buku (dilipat), satu baris per bab, status di kanan */
       h += mdKartuBuku(buka, 'pelajaran', function(bab){ return '<ul class="md-blist">' + bab.map(function(b){
         var pr = prog[b.kode];
-        return '<li><button type="button" data-bab="' + esc(b.kode) + '"><span class="md-kcode">' + esc(mdNo(b.kode).bab) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b><small>' + b.nPel + ' pelajaran</small></span>'
+        return '<li><button type="button" data-bab="' + esc(b.kode) + '"><span class="md-kcode">' + esc(mdNo(b.kode).bab) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b></span>'
           + (pr && pr.tuntas ? '<span class="pill on">Selesai</span>' : '') + '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></li>';
       }).join('') + '</ul>'; });
-      if (tutup.length){ var nP = 0; tutup.forEach(function(b){ nP += b.nPel; }); h += mdTutup(nP, 'pelajaran'); }
+      if (tutup.length) h += mdTutup(0, 'pelajaran');
     } else if (md.tab === 'baca'){
-      var nPelTutup = 0; tutup.forEach(function(b){ nPelTutup += b.nPel; });
       buka.forEach(function(b){
         var pr = prog[b.kode];
-        h += '<section class="md-kset"><div class="md-khead"><span class="md-kcode">' + esc(mdNo(b.kode).bab) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b><small>' + mdBuku(b.kode) + ' · ' + b.nPel + ' pelajaran</small></span><span class="pill on">' + (pr && pr.tuntas ? 'Selesai' : 'Contoh gratis') + '</span></div>'
+        h += '<section class="md-kset"><div class="md-khead"><span class="md-kcode">' + esc(mdNo(b.kode).bab) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b><small>' + mdBuku(b.kode) + '</small></span><span class="pill on">' + (pr && pr.tuntas ? 'Selesai' : 'Contoh gratis') + '</span></div>'
           + '<p class="md-tujuan" data-no-i18n>' + esc(b.tujuan) + '</p>'
-          + '<button type="button" class="btn md-latih" data-bab="' + esc(b.kode) + '">' + (pr ? 'Ulangi pelajaran' : 'Mulai pelajaran') + '</button></section>';
+          + '<button type="button" class="btn md-latih" data-bab="' + esc(b.kode) + '">' + (pr ? 'Ulangi' : 'Mulai') + '</button></section>';
       });
-      if (tutup.length) h += mdTutup(nPelTutup, 'pelajaran');
+      if (tutup.length) h += mdTutup(0, 'pelajaran');
     } else {
       /* Kosakata: baris ringkas istilah + arti; asal kata dan contoh dibuka saat diketuk; ajakan utama "Latihan" di atas daftar. */
       var nTutup = 0;
@@ -2316,11 +2315,11 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   function mdStepPaint(){
     var b = mdBab(md.bab), p = mdPel();
     if (!b || !p){ location.replace('#mg'); return; }
-    document.getElementById('mb-kicker').textContent = mdBuku(b.kode) + ' · Bab ' + mdNo(b.kode).bab + ' · Pelajaran ' + (md.pel + 1) + ' dari ' + b.pelajaran.length;
+    document.getElementById('mb-kicker').textContent = mdBuku(b.kode) + ' · Bab ' + mdNo(b.kode).bab;
     document.getElementById('mb-judul').textContent = p.judul;
-    document.getElementById('mb-langkah').textContent = 'Langkah ' + (md.step + 1) + ' dari ' + MD_STEP.length;
+    document.getElementById('mb-langkah').textContent = 'Langkah ' + (md.pel * MD_STEP.length + md.step + 1) + ' dari ' + b.pelajaran.length * MD_STEP.length;
     document.getElementById('mb-nama').textContent = MD_STEP[md.step];
-    document.getElementById('mb-bar').style.width = (100 * (md.step + 1) / MD_STEP.length) + '%';
+    document.getElementById('mb-bar').style.width = (100 * (md.pel * MD_STEP.length + md.step + 1) / (b.pelajaran.length * MD_STEP.length)) + '%';
     var h = '';
     if (md.step === 0){
       h = '<p class="md-lead" data-no-i18n>' + esc(p.tujuan) + '</p><p class="md-muted">Bab ini</p><p data-no-i18n>' + esc(b.tujuan) + '</p>';
@@ -2344,14 +2343,14 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       var benar = p.cek.filter(function(c, i){ return md.jawab[i] === c.a; }).length, n = p.cek.length, ok = benar / n >= 0.8;
       h = '<ul data-no-i18n>' + p.ringkas.map(function(t){ return '<li>' + mdBold(t) + '</li>'; }).join('') + '</ul>'
         + '<p class="md-muted">Hasil cek cepat</p><p class="md-score">' + benar + '/' + n + ' benar</p>'
-        + '<p>' + (ok ? 'Tuntas! Lanjut ke bab berikutnya.' : 'Belum tuntas (target 80%). Ulangi cek cepat besok.') + '</p>';
+        + '<p>' + (ok ? (md.pel < b.pelajaran.length - 1 ? 'Tuntas! Tekan Lanjut.' : 'Tuntas! Lanjut ke bab berikutnya.') : 'Belum tuntas (target 80%). Ulangi cek cepat besok.') + '</p>';
       var pr = mdProg()[b.kode] || {};
       if (md.pel === b.pelajaran.length - 1) mdProgSet(b.kode, { tuntas: ok || !!pr.tuntas, skor: benar + '/' + n });
     }
     document.getElementById('mb-step').innerHTML = h;
     document.getElementById('mb-prev').disabled = md.step === 0 && md.pel === 0;
     var nx = document.getElementById('mb-next');
-    nx.textContent = md.step < MD_STEP.length - 1 ? 'Lanjut' : md.pel < b.pelajaran.length - 1 ? 'Pelajaran berikutnya' : 'Selesai';
+    nx.textContent = md.step < MD_STEP.length - 1 ? 'Lanjut' : md.pel < b.pelajaran.length - 1 ? 'Lanjut' : 'Selesai';
     nx.disabled = md.step === 4 && md.jawab.filter(function(v){ return v !== undefined; }).length < p.cek.length;
     nx.title = nx.disabled ? 'Jawab dulu semua soal cek cepat.' : '';
   }
