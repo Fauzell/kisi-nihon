@@ -3,7 +3,8 @@
   "private": true,
   "description": "Build KISI NIHON: salin web/ ke dist/, acak kode JS dan sandikan data soal sebelum deploy.",
   "scripts": {
-    "build": "node tools/build.mjs"
+    "build": "node tools/build.mjs",
+    "serve": "node tools/serve.mjs"
   },
   "devDependencies": {
     "javascript-obfuscator": "4.1.1"

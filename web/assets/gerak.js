@@ -157,7 +157,7 @@
     });
     parts.forEach(function(li, i){
       pt.fromTo(li, { '--p': 0 }, { '--p': 1, duration: 1 }, i)
-        .from(li.querySelector('.l'), { opacity: 0.45, duration: 0.6 }, i);
+        .from(li.querySelector('.l'), { opacity: 0.7, duration: 0.6 }, i);   /* 0.7: tetap lolos kontras WCAG sebelum di-scroll */
     });
   }
 

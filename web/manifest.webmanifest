@@ -1,0 +1,16 @@
+{
+  "name": "KISI NIHON · Latihan JFT dan SSW",
+  "short_name": "KISI NIHON",
+  "description": "Latihan JFT-Basic A2 dan SSW dengan furigana dan pembahasan bahasa Indonesia.",
+  "lang": "id",
+  "start_url": "/#beranda",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F3EFE6",
+  "theme_color": "#171717",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

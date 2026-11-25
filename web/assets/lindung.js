@@ -36,6 +36,8 @@
 (function(){
   var root = document.documentElement;
   root.classList.add('lindung');
+  /* tema tersimpan (kisi-theme) berlaku juga di halaman tanpa skrip tema sendiri, mis. 404 */
+  try { var th = localStorage.getItem('kisi-theme'); if ((th === 'dark' || th === 'light') && !root.getAttribute('data-theme')) root.setAttribute('data-theme', th); } catch(e){}
 
   function isField(t){
     return t && t.closest && t.closest('input, textarea, select, [contenteditable="true"]');

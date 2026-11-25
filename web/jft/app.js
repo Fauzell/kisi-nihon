@@ -166,8 +166,10 @@ function res(){
  document.getElementById("rv").onclick=review;
  (()=>{const pb=document.getElementById("png");
   pb.onclick=async()=>{const t=pb.textContent,msg=m=>{pb.textContent=m;setTimeout(()=>pb.textContent=t,2500)};
-   if(!window.html2canvas){msg("Gagal: tidak ada internet");return}
    pb.disabled=true;pb.textContent="Menyimpan…";
+   /* html2canvas (±46 KB) baru dimuat saat tombol ini ditekan, dari server sendiri (bukan CDN) */
+   try{await new Promise((ok,no)=>{if(window.html2canvas)return ok();const s=document.createElement("script");s.src="../assets/vendor/html2canvas.min.js";s.onload=ok;s.onerror=no;document.head.append(s)})}
+   catch(e){pb.disabled=false;msg("Gagal: tidak ada internet");return}
    try{const c=await html2canvas(document.querySelector(".cert"),{scale:2,useCORS:true,backgroundColor:getComputedStyle(document.querySelector(".cert")).backgroundColor,onclone:d=>{const e=d.querySelector(".cert");e.style.zoom=1;e.style.borderRadius="0";e.style.border="0";e.style.boxShadow="none"}});
     const bl=await new Promise(r=>c.toBlob(r,"image/png"));
     if(!bl)throw new Error("toBlob");

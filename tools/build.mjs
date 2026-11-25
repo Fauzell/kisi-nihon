@@ -26,7 +26,9 @@ const enc = (obj) => JSON.stringify(xs(obj));
 const OBF = {
   compact: true, simplify: true, target: 'browser',
   identifierNamesGenerator: 'hexadecimal', renameGlobals: false,
-  stringArray: true, stringArrayEncoding: ['base64'], stringArrayThreshold: 0.75,
+  /* Tanpa sandi base64 pada string: diukur di HP lambat (CPU 4x lebih pelan) base64 menambah
+     ±120 ms kerja skrip per buka halaman. Nama dan string tetap diacak; data soal/kosakata tetap tersandi. */
+  stringArray: true, stringArrayEncoding: [], stringArrayThreshold: 0.75,
   stringArrayRotate: true, stringArrayShuffle: true,
   controlFlowFlattening: false, deadCodeInjection: false, selfDefending: false,
   unicodeEscapeSequence: false, transformObjectKeys: false, numbersToExpressions: false,
@@ -65,10 +67,19 @@ for (const f of walk(OUT).filter((f) => f.endsWith('.js') && !f.includes(path.se
   report.push('acak   ' + rel(f) + ' ' + before + ' → ' + fs.statSync(f).size + ' B');
 }
 
-/* 3b + 4. HTML: acak skrip di dalam halaman, buang komentar */
+/* 3b + 4. HTML: skrip di dalam halaman diacak lalu DIPINDAH ke file terpisah
+   (assets/halaman-<hash>.js), supaya CSP bisa melarang semua skrip sisipan (tanpa 'unsafe-inline').
+   Nama file memakai hash isi, jadi aman di-cache lama (lihat netlify.toml). Buang komentar HTML. */
 for (const f of walk(OUT).filter((f) => f.endsWith('.html'))) {
   let h = fs.readFileSync(f, 'utf8');
-  h = h.replace(/<script>([\s\S]*?)<\/script>/g, (m, code) => '<script>' + obf(code) + '</script>');
+  h = h.replace(/<script>([\s\S]*?)<\/script>/g, (m, code) => {
+    const js = obf(code), hash = crypto.createHash('sha256').update(js).digest('hex').slice(0, 10);
+    const file = path.join(OUT, 'assets', 'halaman-' + hash + '.js');
+    fs.writeFileSync(file, js);
+    report.push('pisah  ' + rel(f) + ' → ' + rel(file));
+    return '<script src="' + path.relative(path.dirname(f), file).split(path.sep).join('/') + '"></script>';
+  });
+  if (/<script>/.test(h) || /\son[a-z]+\s*=\s*["']/i.test(h)) throw new Error('masih ada skrip sisipan di ' + rel(f) + ' (CSP akan memblokirnya)');
   h = h.replace(/<!--(?!\[if)[\s\S]*?-->/g, '');
   fs.writeFileSync(f, h);
   report.push('html   ' + rel(f));
