@@ -412,12 +412,18 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
 .md-kmore .ex span:last-child{color:var(--muted)}
 .md-klock{background:transparent;border-style:dashed;border-color:var(--line3)}
 .md-klock .md-kcode{background:var(--line);color:var(--muted)}
+summary.md-khead{min-height:var(--tap);cursor:pointer;list-style:none}
+summary.md-khead::-webkit-details-marker{display:none}
+summary.md-khead:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:var(--r-1)}
+.md-klock .chev{flex:none;color:var(--muted);transition:transform .15s ease-out}
+.md-klock[open] .chev{transform:rotate(180deg)}
+.md-klock:not([open]){gap:0}
 .md-kbab{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-1) var(--s-4)}
 .md-kbab li{display:grid;grid-template-columns:2.6em minmax(0,1fr) auto;gap:var(--s-2);align-items:baseline;padding:2px 0;font-size:var(--t-xs);color:var(--muted)}
 .md-kbab b{font:800 var(--t-xs)/1.4 var(--f-head);color:var(--ink);letter-spacing:.03em}
 .md-kbab small{font-variant-numeric:tabular-nums}
 @media (max-width:420px){.md-kbab{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){.md-klist .chev{transition:none}}
+@media (prefers-reduced-motion:reduce){.md-klist .chev,.md-klock .chev{transition:none}}
 .md-kw{display:grid;gap:2px;padding:var(--s-3);border:1px solid var(--line);border-radius:var(--r-1);background:var(--card)}
 .md-kw .w{font:600 var(--t-lg)/1.7 var(--f-jp)}
 .md-kw .m{font-weight:700}
@@ -2216,8 +2222,9 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
                 + '<div class="md-kmore"><p class="x">' + esc(x[3]) + '</p>' + (ex[0] ? '<p class="ex"><span lang="ja">' + vkFuri(ex[0]) + '</span><span>' + esc(ex[1] || '') + '</span></p>' : '') + '</div></details></li>';
             }).join('') + '</ul></section>';
       });
-      h += '<section class="md-kset md-klock"><div class="md-khead"><span class="md-kcode">' + MD_LOCK + '</span><span class="t"><b>' + tutup.length + ' bab lainnya</b><small>' + nTutup + ' istilah</small></span><span class="pill">Terkunci</span></div>'
-        + '<ul class="md-kbab">' + tutup.map(function(b){ return '<li><b>' + esc(b.kode) + '</b><span data-no-i18n>' + esc(b.judul) + '</span><small>' + b.nIstilah + '</small></li>'; }).join('') + '</ul></section>';
+      /* bab terkunci: dilipat di awal (keputusan pemilik), dibuka saat diketuk */
+      h += '<details class="md-kset md-klock"><summary class="md-khead"><span class="md-kcode">' + MD_LOCK + '</span><span class="t"><b>' + tutup.length + ' bab lainnya</b><small>' + nTutup + ' istilah</small></span><span class="pill">Terkunci</span>' + CHEV + '</summary>'
+        + '<ul class="md-kbab">' + tutup.map(function(b){ return '<li><b>' + esc(b.kode) + '</b><span data-no-i18n>' + esc(b.judul) + '</span><small>' + b.nIstilah + '</small></li>'; }).join('') + '</ul></details>';
     }
     document.getElementById('mg-list').innerHTML = h;
   }
