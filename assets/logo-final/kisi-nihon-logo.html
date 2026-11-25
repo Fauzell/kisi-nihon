@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logo KISI NIHON · komponen</title>
+<!-- Ikon tab: favicon.svg (ikut mode gelap). Ikon layar utama HP: icon-180/192/512.png -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<!-- Font web TIDAK berubah. Archivo dimuat hanya untuk huruf logo (subset K I S N H O).
+     Jika subset gagal dimuat, hapus "&text=KISNHO". -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&text=KISNHO&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500&display=swap" rel="stylesheet">
+<style>
+/* ===== Komponen logo KISI NIHON =====
+   --s = ukuran huruf wordmark. Semua ukuran lain turunan dari --s (lihat claude/logo-kisi-nihon.md).
+   Bertumpuk : simbol tinggi 1,64s, lebar 1,25s, jarak ¼ lebar simbol, tagline ¼s dibagi rata selebar NIHON.
+   Satu baris: simbol tinggi ≈1,5 × tinggi huruf kapital (1,05s), jarak ⅓s, tanpa tagline.
+   Tagline hanya jika ¼s ≥ 10px (s ≥ 40px). */
+.kn-logo{--s:72px;display:inline-grid;grid-template-columns:auto auto;column-gap:calc(var(--s)*.3125);row-gap:calc(var(--s)*.2);align-items:center;color:#171717;text-decoration:none}
+.kn-mark{display:block;width:calc(var(--s)*1.25);height:calc(var(--s)*1.64)}
+.kn-mark .kn-sun{fill:#A52A32}
+.kn-word{font-family:"Archivo",sans-serif;font-stretch:125%;font-weight:800;font-size:var(--s);line-height:.94;letter-spacing:.01em;white-space:nowrap}
+.kn-word span{display:block}
+.kn-tag{grid-column:2;font-family:"Noto Sans JP",sans-serif;font-weight:500;font-size:calc(var(--s)*.25);line-height:1;text-align:justify;text-align-last:justify}
+.kn-logo--line{column-gap:calc(var(--s)/3);row-gap:0}
+.kn-logo--line .kn-mark{width:calc(var(--s)*.8);height:calc(var(--s)*1.05)}
+.kn-logo--line .kn-word{line-height:1;letter-spacing:.02em}
+.kn-logo--line .kn-word span{display:inline}
+.kn-logo--line .kn-tag,.kn-logo--notag .kn-tag{display:none}
+.kn-logo--neg{color:#F3EFE6}
+/* ===== akhir komponen ===== */
+
+body{margin:0;font-family:"Plus Jakarta Sans","Noto Sans JP",sans-serif;background:#F3EFE6;color:#171717}
+.demo{display:flex;flex-direction:column;gap:32px;padding:32px 16px;max-width:720px;margin:0 auto}
+.demo .dark{background:#171717;padding:24px;border-radius:14px}
+</style>
+</head>
+<body>
+<div class="demo">
+
+<!-- 1. Bertumpuk + tagline (hero, halaman depan). Ubah ukuran lewat --s. -->
+<a class="kn-logo" href="/" aria-label="KISI NIHON, ke beranda" style="--s:72px">
+  <svg class="kn-mark" viewBox="18 8 64 84" aria-hidden="true">
+    <path fill="currentColor" fill-rule="evenodd" d="M18 8H82V92H18Z M27 16H73V44H27Z M27 52H73V84H27Z"/>
+    <path class="kn-sun" d="M36 42A14 14 0 0 1 64 42Z"/>
+  </svg>
+  <span class="kn-word"><span>KISI</span> <span>NIHON</span></span>
+  <span class="kn-tag" lang="ja">日本語学習・試験対策</span>
+</a>
+
+<!-- 2. Satu baris (header website, HP). -->
+<a class="kn-logo kn-logo--line" href="/" aria-label="KISI NIHON, ke beranda" style="--s:22px">
+  <svg class="kn-mark" viewBox="18 8 64 84" aria-hidden="true">
+    <path fill="currentColor" fill-rule="evenodd" d="M18 8H82V92H18Z M27 16H73V44H27Z M27 52H73V84H27Z"/>
+    <path class="kn-sun" d="M36 42A14 14 0 0 1 64 42Z"/>
+  </svg>
+  <span class="kn-word"><span>KISI</span> <span>NIHON</span></span>
+  <span class="kn-tag" lang="ja">日本語学習・試験対策</span>
+</a>
+
+<!-- 3. Negatif (latar gelap / mode gelap). -->
+<div class="dark">
+<a class="kn-logo kn-logo--neg" href="/" aria-label="KISI NIHON, ke beranda" style="--s:44px">
+  <svg class="kn-mark" viewBox="18 8 64 84" aria-hidden="true">
+    <path fill="currentColor" fill-rule="evenodd" d="M18 8H82V92H18Z M27 16H73V44H27Z M27 52H73V84H27Z"/>
+    <path class="kn-sun" d="M36 42A14 14 0 0 1 64 42Z"/>
+  </svg>
+  <span class="kn-word"><span>KISI</span> <span>NIHON</span></span>
+  <span class="kn-tag" lang="ja">日本語学習・試験対策</span>
+</a>
+</div>
+
+</div>
+</body>
+</html>
