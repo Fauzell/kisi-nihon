@@ -1,14 +1,13 @@
 # Rancangan Modul JFT-Basic A2
 
-Dibuat 25 Nov 2026. Data: `konten/jft/jft-modul.json` (26 bab, 104 cek cepat) dan `konten/jft/jft-istilah.js` (250 kata, dibuat `node tools/jft-istilah.mjs`). Contoh gratis di web: Buku 1 · Bab 1 (`web/assets/kosakata-modul-jft.js`, variabel `VK_MODUL_JFT`). Modul JFT tampil paling atas di menu Modul.
+Dibuat 25 Nov 2026. Data: `konten/jft/jft-modul.json` (44 bab, 176 cek cepat) dan `konten/jft/jft-istilah.js` (321 kata, dibuat `node tools/jft-istilah.mjs`). Contoh gratis di web: Buku 1 · Bab 1 (`web/assets/kosakata-modul-jft.js`, variabel `VK_MODUL_JFT`). Modul JFT tampil paling atas di menu Modul.
 
-## Cara menyusun urutan bab (gabungan, keputusan pemilik)
+## Susunan 3 buku (keputusan pemilik 25 Nov 2026)
 
-1. **Urutan topik dan tata bahasa mengikuti Irodori** (Japan Foundation, dibuat khusus untuk JFT-Basic): pola kalimat naik bertahap, jadi bab berikutnya selalu memakai pola bab sebelumnya. Peta pola: `Daftar-Tata-Bahasa-Bahasa-Jepang.pdf` (Irodori 入門, 初級1, 初級2 × 18 課, dicocokkan dengan Marugoto).
-2. **1 bab = 1 topik Irodori (2 課)**, supaya jumlah bab masuk akal (26, bukan 54).
-3. **Isi tiap bab melatih bagian ujian JFT:** kosakata/kanji topik (文字と語彙), pola kalimat dan ungkapan (会話と表現), teks/percakapan pendek di langkah Situasi (読解/会話). 聴解 menyusul setelah ada audio.
-4. **Cek cepat = koreksi kalimat ○×** (kesalahan umum: partikel, bentuk kata sifat, bentuk kata kerja) + baca kanji, dengan perintah "Apakah kalimat Jepang ini benar?".
-5. **Kosakata bab** diambil dari data kosakata web yang sudah ada (arti, asal, contoh sama di seluruh situs); 41 kata yang belum ada ditulis di `konten/jft/kata-tambahan.json`.
+- **Buku 1 · Perubahan bentuk kata (10 bab):** golongan kata kerja + ます, bentuk kamus, ない, て, た, bentuk biasa, kata sifat, bentuk bisa, ajakan/perintah, pasif dan ば/たら. Tiap bab menyebut pola Buku 2 yang memakai bentuk itu.
+- **Buku 2 · Pola kalimat (26 bab):** urutan topik dan pola mengikuti Irodori; Penjelasan memakai kartu pola (rumus, arti, 2 contoh, Awas). Tiap bab punya `perlu` (bab Buku 1 yang dipakai).
+- **Buku 3 · Membaca dan percakapan (8 bab):** tanda, pengumuman, pesan, menu/harga, petunjuk kerja, formulir, ungkapan kerja, strategi membaca teks panjang.
+- **Tidak dibaca buku per buku.** Urutan belajar (`urut`) bergantian: bentuk dulu, lalu pola yang memakainya, lalu bacaan topiknya (mastery learning + interleaving). Web menampilkan kartu **"Mulai dari sini / Lanjutkan"** ke bab berikutnya di urutan ini (berlaku juga untuk modul lain, memakai urutan bab), penanda **"Berikutnya"** di daftar bab, dan **"Pelajari dulu"** di langkah Tujuan.
 
 ## Sumber (Drive `modul/jft/materi`, ±100 PDF)
 
@@ -19,43 +18,63 @@ Dibuat 25 Nov 2026. Data: `konten/jft/jft-modul.json` (26 bab, 104 cek cepat) da
 
 ## Bab dan tujuan
 
-**Buku 1 · 入門 Pemula (A1)**
+**Urutan belajar yang disarankan (kolom urut):** A1 → B1 → B2 → B5 → B6 → C1 → A7 → B3 → B7 → C4 → B8 → A2 → A4 → B4 → B9 → B11 → B12 → C2 → B13 → B14 → A3 → A6 → B10 → B15 → C3 → C7 → B17 → C6 → A5 → B16 → B18 → B19 → C5 → B22 → B23 → B24 → A8 → B20 → A10 → B21 → A9 → B25 → B26 → C8
 
-| Kode | Bab | Tujuan |
-| --- | --- | --- |
-| A1 | Kenalan dan asal | Kamu bisa memperkenalkan nama, asal, dan pekerjaan dengan pola N は N です. |
-| A2 | Makanan dan memesan | Kamu bisa menyatakan suka/tidak suka makanan dan memesan di warung. |
-| A3 | Rumah dan tempat kerja | Kamu bisa menjelaskan ada apa di suatu tempat dan menunjukkan letak benda. |
-| A4 | Kegiatan harian dan minta tolong | Kamu bisa menyebut jam kegiatan dan meminta tolong atau meminjam dengan sopan. |
-| A5 | Hobi dan ajakan | Kamu bisa menceritakan hobi dan seberapa sering, lalu mengajak orang pergi bersama. |
-| A6 | Jalan dan transportasi | Kamu bisa bertanya arah, menyebut kendaraan, dan berapa lama perjalanan. |
-| A7 | Belanja | Kamu bisa menanyakan harga, memberi komentar barang, dan menyebut barang yang dicari. |
-| A8 | Cerita hari libur | Kamu bisa menceritakan kegiatan dan kesan di masa lampau serta keinginan. |
+**Buku 1 · 活用 Perubahan bentuk kata**
 
-**Buku 2 · 初級1 Dasar 1 (A2)**
+| Kode | Bab | Pelajari dulu | Tujuan |
+| --- | --- | --- | --- |
+| A1 | Golongan kata kerja dan bentuk ます |  | Kamu bisa menentukan golongan kata kerja dan mengubahnya ke ます, ません, ました, ませんでした. |
+| A2 | Bentuk kamus (辞書形) |  | Kamu bisa mengubah bentuk ます ke bentuk kamus dan tahu di mana bentuk ini dipakai. |
+| A3 | Bentuk ない |  | Kamu bisa membuat bentuk ない dari semua golongan dan mengenali pola yang memakainya. |
+| A4 | Bentuk て |  | Kamu bisa membuat bentuk て dari semua golongan memakai aturan akhiran. |
+| A5 | Bentuk た |  | Kamu bisa membuat bentuk た (lampau biasa) dari bentuk て. |
+| A6 | Bentuk biasa (普通形) |  | Kamu bisa mengubah kalimat sopan ke bentuk biasa untuk kata kerja, kata sifat, dan kata benda. |
+| A7 | Perubahan kata sifat |  | Kamu bisa mengubah kata sifat い dan な ke sangkal, lampau, sambung, dan bentuk keterangan. |
+| A8 | Bentuk bisa (可能形) |  | Kamu bisa membuat bentuk bisa untuk 3 golongan dan memakai partikel が dengannya. |
+| A9 | Bentuk ajakan dan perintah |  | Kamu bisa membuat bentuk ajakan (意向形), perintah, dan larangan keras. |
+| A10 | Bentuk pasif dan kalau (ば・たら) |  | Kamu bisa membuat bentuk pasif dan dua bentuk "kalau" yang sering keluar di soal. |
 
-| Kode | Bab | Tujuan |
-| --- | --- | --- |
-| B1 | Diri sendiri dan kemampuan | Kamu bisa menceritakan pekerjaan, lama tinggal, hobi, dan kemampuan dengan pola A2. |
-| B2 | Musim dan cuaca | Kamu bisa menjelaskan perubahan cuaca, memberi alasan, dan memperkirakan cuaca besok. |
-| B3 | Kotaku dan petunjuk jalan | Kamu bisa mendeskripsikan kota dan memberi petunjuk arah sederhana. |
-| B4 | Janjian dan terlambat | Kamu bisa mengatur waktu janji dan memberi kabar terlambat dengan alasan. |
-| B5 | Belajar bahasa Jepang | Kamu bisa menjelaskan bagian yang sulit, minta tolong dengan sopan, dan bertanya arti kata. |
-| B6 | Masakan dan rasa | Kamu bisa membandingkan pilihan makanan, mengomentari rasa, dan menawarkan mencoba. |
-| B7 | Kabar di tempat kerja | Kamu bisa melapor masalah, minta izin, dan menjelaskan kewajiban di tempat kerja. |
-| B8 | Sakit dan hidup sehat | Kamu bisa menjelaskan gejala sakit, memahami petunjuk minum obat, dan memberi saran sehat. |
-| B9 | Hadiah dan cerita orang | Kamu bisa memakai kata memberi/menerima, menerangkan benda dengan kalimat, dan menyampaikan kabar. |
+**Buku 2 · 文型 Pola kalimat**
 
-**Buku 3 · 初級2 Dasar 2 (A2)**
+| Kode | Bab | Pelajari dulu | Tujuan |
+| --- | --- | --- | --- |
+| B1 | Kenalan dan asal | A1 | Kamu bisa memperkenalkan nama, asal, dan pekerjaan dengan pola N は N です. |
+| B2 | Makanan dan memesan | A1 | Kamu bisa menyatakan suka/tidak suka makanan dan memesan di warung. |
+| B3 | Rumah dan tempat kerja | A1, A7 | Kamu bisa menjelaskan ada apa di suatu tempat dan menunjukkan letak benda. |
+| B4 | Kegiatan harian dan minta tolong | A4 | Kamu bisa menyebut jam kegiatan dan meminta tolong atau meminjam dengan sopan. |
+| B5 | Hobi dan ajakan | A1 | Kamu bisa menceritakan hobi dan seberapa sering, lalu mengajak orang pergi bersama. |
+| B6 | Jalan dan transportasi | A1 | Kamu bisa bertanya arah, menyebut kendaraan, dan berapa lama perjalanan. |
+| B7 | Belanja | A7 | Kamu bisa menanyakan harga, memberi komentar barang, dan menyebut barang yang dicari. |
+| B8 | Cerita hari libur | A1, A7 | Kamu bisa menceritakan kegiatan dan kesan di masa lampau serta keinginan. |
+| B9 | Diri sendiri dan kemampuan | A2, A4 | Kamu bisa menceritakan pekerjaan, lama tinggal, hobi, dan kemampuan dengan pola A2. |
+| B10 | Musim dan cuaca | A6, A7 | Kamu bisa menjelaskan perubahan cuaca, memberi alasan, dan memperkirakan cuaca besok. |
+| B11 | Kotaku dan petunjuk jalan | A4, A7 | Kamu bisa mendeskripsikan kota dan memberi petunjuk arah sederhana. |
+| B12 | Janjian dan terlambat | A4 | Kamu bisa mengatur waktu janji dan memberi kabar terlambat dengan alasan. |
+| B13 | Belajar bahasa Jepang | A4 | Kamu bisa menjelaskan bagian yang sulit, minta tolong dengan sopan, dan bertanya arti kata. |
+| B14 | Masakan dan rasa | A4, A7 | Kamu bisa membandingkan pilihan makanan, mengomentari rasa, dan menawarkan mencoba. |
+| B15 | Kabar di tempat kerja | A3, A6 | Kamu bisa melapor masalah, minta izin, dan menjelaskan kewajiban di tempat kerja. |
+| B16 | Sakit dan hidup sehat | A2, A3, A5 | Kamu bisa menjelaskan gejala sakit, memahami petunjuk minum obat, dan memberi saran sehat. |
+| B17 | Hadiah dan cerita orang | A6 | Kamu bisa memakai kata memberi/menerima, menerangkan benda dengan kalimat, dan menyampaikan kabar. |
+| B18 | Orang-orang di sekitarku | A5 | Kamu bisa menjelaskan arti nama, pengalaman lampau, dan ciri orang lain. |
+| B19 | Di restoran | A3, A4 | Kamu bisa menyampaikan alergi, bertanya cara makan, dan memahami larangan. |
+| B20 | Rencana jalan-jalan | A5, A8 | Kamu bisa minta dan memberi saran perjalanan serta menceritakan hasilnya. |
+| B21 | Acara di lingkungan | A10 | Kamu bisa memahami pengumuman acara, syarat cuaca, dan status acara. |
+| B22 | Adat dan aturan | A3, A4 | Kamu bisa memahami aturan, larangan, dan kebiasaan di Jepang. |
+| B23 | Belanja cerdas | A4 | Kamu bisa membandingkan barang, minta mencoba, dan melaporkan kehilangan. |
+| B24 | Layanan umum | A4, A7 | Kamu bisa memahami info layanan (perpustakaan, salon, kantor kota) dan menyampaikan permintaan. |
+| B25 | Alam, lingkungan, dan bencana | A5, A9 | Kamu bisa memahami instruksi saat gempa dan kebiasaan ramah lingkungan. |
+| B26 | Hidupku dan masa depan | A8, A9 | Kamu bisa menceritakan perkembangan diri, rencana, dan berterima kasih atas bantuan orang. |
 
-| Kode | Bab | Tujuan |
-| --- | --- | --- |
-| C1 | Orang-orang di sekitarku | Kamu bisa menjelaskan arti nama, pengalaman lampau, dan ciri orang lain. |
-| C2 | Di restoran | Kamu bisa menyampaikan alergi, bertanya cara makan, dan memahami larangan. |
-| C3 | Rencana jalan-jalan | Kamu bisa minta dan memberi saran perjalanan serta menceritakan hasilnya. |
-| C4 | Acara di lingkungan | Kamu bisa memahami pengumuman acara, syarat cuaca, dan status acara. |
-| C5 | Adat dan aturan | Kamu bisa memahami aturan, larangan, dan kebiasaan di Jepang. |
-| C6 | Belanja cerdas | Kamu bisa membandingkan barang, minta mencoba, dan melaporkan kehilangan. |
-| C7 | Layanan umum | Kamu bisa memahami info layanan (perpustakaan, salon, kantor kota) dan menyampaikan permintaan. |
-| C8 | Alam, lingkungan, dan bencana | Kamu bisa memahami instruksi saat gempa dan kebiasaan ramah lingkungan. |
-| C9 | Hidupku dan masa depan | Kamu bisa menceritakan perkembangan diri, rencana, dan berterima kasih atas bantuan orang. |
+**Buku 3 · 読解・会話 Membaca dan percakapan**
+
+| Kode | Bab | Pelajari dulu | Tujuan |
+| --- | --- | --- | --- |
+| C1 | Papan tanda dan label |  | Kamu bisa memahami 10 tanda umum di tempat kerja, stasiun, dan toko. |
+| C2 | Jadwal dan pengumuman |  | Kamu bisa menemukan hari, jam, tempat, dan perubahan di pengumuman pendek. |
+| C3 | Pesan dan email singkat |  | Kamu bisa menangkap maksud utama pesan singkat dan membalas dengan sopan. |
+| C4 | Menu, harga, dan belanja |  | Kamu bisa membaca menu dan label harga, termasuk pajak dan diskon. |
+| C5 | Petunjuk kerja dan aturan |  | Kamu bisa memahami urutan langkah dan larangan di petunjuk kerja. |
+| C6 | Formulir dan data diri |  | Kamu bisa mengisi kolom formulir umum dalam bahasa Jepang. |
+| C7 | Percakapan sopan di tempat kerja |  | Kamu bisa memilih ungkapan sopan yang tepat untuk 6 situasi kerja. |
+| C8 | Membaca teks yang lebih panjang |  | Kamu bisa menemukan inti teks 5–6 kalimat dengan strategi baca soal dulu. |

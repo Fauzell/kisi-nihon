@@ -58,11 +58,12 @@ for (const b of M.bab) {
 }
 const pilot = new Set(M.pilot || []);
 const web = {
-  bidang: M.bidang, nama: M.nama, buku: M.buku,
+  bidang: M.bidang, nama: M.nama, buku: M.buku, urut: M.urut,
   bab: M.bab.map((b) => {
     /* kosakata bab = istilah kunci pelajaran + semua istilah yang kode babnya sama (untuk kartu latihan) */
     const n = (b.pelajaran || []).length, kata = [...new Set([...(b.pelajaran || []).flatMap((p) => p.istilah || []), ...(perBab[b.kode] || [])])];
     const o = { kode: b.kode, judul: b.judul, tujuan: b.tujuan, nPel: n, nIstilah: kata.length, buka: pilot.has(b.kode) };
+    if (b.perlu) o.perlu = b.perlu;
     if (o.buka) {
       o.pelajaran = b.pelajaran;
       o.kata = kata.map((k) => istilah.get(k));

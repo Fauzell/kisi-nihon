@@ -286,5 +286,201 @@
     "memberi (aku/kami kepada orang lain)",
     "Kanjinya 上げる (menaikkan): barang \"dinaikkan\" ke orang lain sebagai hadiah.",
     "友{とも}だちに誕生日{たんじょうび}のプレゼントをあげました。|Saya memberi teman hadiah ulang tahun."
+  ],
+  "止める": [
+    "止める",
+    "とめる",
+    "menghentikan, mematikan (mesin)",
+    "Kanji 止 = kaki yang berhenti.",
+    "機械{きかい}を止{と}めてください。|Tolong matikan mesinnya."
+  ],
+  "叱る": [
+    "叱る",
+    "しかる",
+    "memarahi, menegur",
+    "Kanji 叱 = 口 (mulut) + 七: menegur dengan suara keras.",
+    "遅刻{ちこく}して、店長{てんちょう}に叱{しか}られました。|Saya ditegur manajer karena terlambat."
+  ],
+  "褒める": [
+    "褒める",
+    "ほめる",
+    "memuji",
+    "Kanji 褒 = 衣 (pakaian) + 保: memberi penghargaan.",
+    "先生{せんせい}に褒{ほ}められました。|Saya dipuji guru."
+  ],
+  "非常口": [
+    "非常口",
+    "ひじょうぐち",
+    "pintu darurat",
+    "非常 (darurat) + 口 (pintu, lubang).",
+    "非常口{ひじょうぐち}はあちらです。|Pintu darurat di sana."
+  ],
+  "禁止": [
+    "禁止",
+    "きんし",
+    "dilarang",
+    "禁 (larangan) + 止 (berhenti).",
+    "ここは駐車{ちゅうしゃ}禁止{きんし}です。|Di sini dilarang parkir."
+  ],
+  "お知らせ": [
+    "お知らせ",
+    "おしらせ",
+    "pengumuman",
+    "お (sopan) + 知らせ (memberi tahu).",
+    "掲示板{けいじばん}にお知{し}らせがあります。|Ada pengumuman di papan."
+  ],
+  "日時": [
+    "日時",
+    "にちじ",
+    "tanggal dan jam",
+    "日 (hari) + 時 (jam).",
+    "日時{にちじ}を確認{かくにん}してください。|Tolong cek tanggal dan jamnya."
+  ],
+  "変更": [
+    "変更",
+    "へんこう",
+    "perubahan",
+    "変 (berubah) + 更 (mengganti).",
+    "予定{よてい}が変更{へんこう}になりました。|Jadwalnya berubah."
+  ],
+  "締め切り": [
+    "締め切り",
+    "しめきり",
+    "batas waktu",
+    "締める (menutup) + 切る (memotong): ditutup.",
+    "締{し}め切{き}りは金曜日{きんようび}です。|Batas waktunya hari Jumat."
+  ],
+  "件": [
+    "件",
+    "けん",
+    "perihal, urusan",
+    "Kanji 件 = 人 (orang) + 牛: urusan yang dihitung.",
+    "明日{あした}の会議{かいぎ}の件{けん}です。|Ini soal rapat besok."
+  ],
+  "お願い": [
+    "お願い",
+    "おねがい",
+    "permintaan, mohon",
+    "お (sopan) + 願い (harapan).",
+    "一{ひと}つお願{ねが}いがあります。|Saya punya satu permintaan."
+  ],
+  "確認": [
+    "確認",
+    "かくにん",
+    "memastikan, mengecek",
+    "確 (pasti) + 認 (mengakui).",
+    "時間{じかん}を確認{かくにん}します。|Saya cek jamnya."
+  ],
+  "税込": [
+    "税込",
+    "ぜいこみ",
+    "sudah termasuk pajak",
+    "税 (pajak) + 込 (termasuk).",
+    "この値段{ねだん}は税込{ぜいこみ}です。|Harga ini sudah termasuk pajak."
+  ],
+  "割引": [
+    "割引",
+    "わりびき",
+    "diskon",
+    "割 (membagi) + 引 (menarik, mengurangi).",
+    "今日{きょう}は2割引{わりびき}です。|Hari ini diskon 20%."
+  ],
+  "半額": [
+    "半額",
+    "はんがく",
+    "setengah harga",
+    "半 (setengah) + 額 (jumlah uang).",
+    "お弁当{べんとう}が半額{はんがく}になりました。|Bekalnya jadi setengah harga."
+  ],
+  "手順": [
+    "手順",
+    "てじゅん",
+    "urutan kerja, prosedur",
+    "手 (tangan, cara) + 順 (urutan).",
+    "手順{てじゅん}を守{まも}ってください。|Tolong ikuti urutan kerjanya."
+  ],
+  "前に": [
+    "前に",
+    "まえに",
+    "sebelum",
+    "前 (depan, sebelum) + に.",
+    "寝{ね}る前{まえ}に、薬{くすり}を飲{の}みます。|Sebelum tidur saya minum obat."
+  ],
+  "後で": [
+    "後で",
+    "あとで",
+    "nanti, setelah itu",
+    "後 (belakang, sesudah) + で.",
+    "後{あと}で電話{でんわ}します。|Nanti saya telepon."
+  ],
+  "次に": [
+    "次に",
+    "つぎに",
+    "selanjutnya, lalu",
+    "次 (berikutnya) + に.",
+    "次{つぎ}に、ボタンを押{お}します。|Selanjutnya, tekan tombolnya."
+  ],
+  "氏名": [
+    "氏名",
+    "しめい",
+    "nama lengkap (di formulir)",
+    "氏 (marga) + 名 (nama).",
+    "ここに氏名{しめい}を書{か}いてください。|Tolong tulis nama lengkap di sini."
+  ],
+  "生年月日": [
+    "生年月日",
+    "せいねんがっぴ",
+    "tanggal lahir",
+    "生 (lahir) + 年月日 (tahun, bulan, hari).",
+    "生年月日{せいねんがっぴ}を記入{きにゅう}してください。|Tolong isi tanggal lahir."
+  ],
+  "性別": [
+    "性別",
+    "せいべつ",
+    "jenis kelamin",
+    "性 (sifat, jenis) + 別 (membedakan).",
+    "性別{せいべつ}の欄{らん}に丸{まる}をつけます。|Lingkari kolom jenis kelamin."
+  ],
+  "国籍": [
+    "国籍",
+    "こくせき",
+    "kewarganegaraan",
+    "国 (negara) + 籍 (daftar, catatan).",
+    "国籍{こくせき}はインドネシアです。|Kewarganegaraan saya Indonesia."
+  ],
+  "電話番号": [
+    "電話番号",
+    "でんわばんごう",
+    "nomor telepon",
+    "電話 (telepon) + 番号 (nomor).",
+    "電話番号{でんわばんごう}を教{おし}えてください。|Tolong beri tahu nomor teleponmu."
+  ],
+  "お疲れ様": [
+    "お疲れ様",
+    "おつかれさま",
+    "salam kerja (terima kasih atas kerja kerasnya)",
+    "お + 疲れ (lelah) + 様 (hormat): menghargai lelahnya orang.",
+    "お疲{つか}れさまです。|(Salam ke rekan kerja)"
+  ],
+  "失礼": [
+    "失礼",
+    "しつれい",
+    "permisi, maaf (tidak sopan)",
+    "失 (kehilangan) + 礼 (sopan santun).",
+    "失礼{しつれい}します。|Permisi."
+  ],
+  "申し訳": [
+    "申し訳",
+    "もうしわけ",
+    "(申し訳ありません) mohon maaf",
+    "申す (menyampaikan) + 訳 (alasan): tidak ada alasan yang bisa disampaikan.",
+    "申{もう}し訳{わけ}ありません。|Saya mohon maaf."
+  ],
+  "お先に": [
+    "お先に",
+    "おさきに",
+    "duluan",
+    "お (sopan) + 先 (depan, lebih dulu) + に.",
+    "お先{さき}に失礼{しつれい}します。|Saya pulang duluan."
   ]
 }

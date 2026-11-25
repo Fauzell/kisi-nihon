@@ -12,7 +12,7 @@ window.KN_DATA = function(tr){
     ['Bacaan materi dan kosakata kerja tiap bidang SSW.','特定技能の各分野の読み物と仕事の語彙。','Readings and work vocabulary for each SSW field.'],
     ['Coba gratis','無料で試す','Try for free'], ['1 bab gratis','1章無料','1 free chapter'],
     ['Bacaan materi','読み物','Reading material'], ['Penjelasan, situasi kerja, cek cepat','解説・仕事の場面・確認テスト','Explanations, work situations, quick checks'],
-    ['Kosakata','語彙','Vocabulary'], ['Istilah kerja per bab','章ごとの仕事の用語','Work terms by chapter'], ['Kosakata per bab','章ごとの語彙','Vocabulary by chapter'], ['Maksud:','意味：','Meaning:'], ['Awas:','注意：','Watch out:'],
+    ['Kosakata','語彙','Vocabulary'], ['Istilah kerja per bab','章ごとの仕事の用語','Work terms by chapter'], ['Kosakata per bab','章ごとの語彙','Vocabulary by chapter'], ['Maksud:','意味：','Meaning:'], ['Mulai dari sini','ここから始める','Start here'], ['Pelajari dulu','先に学ぶ','Learn first'], ['Awas:','注意：','Watch out:'],
     ['Contoh gratis','無料サンプル','Free sample'], ['Terkunci','ロック中','Locked'],
     ['Bab lain terbuka setelah beli Paket Materi','ほかの章は教材パックの購入後に開きます','Other chapters unlock after buying the Material Pack'],
     ['Sekali bayar, akses selamanya. Pembelian segera hadir.','一回払いでずっと使えます。購入は近日公開。','One-time payment, lifetime access. Purchase coming soon.'],

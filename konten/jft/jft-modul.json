@@ -1,19 +1,19 @@
 {
- "_catatan": "Modul JFT-Basic A2. Materi berbayar: SENGAJA di luar web/. Urutan topik dan pola kalimat mengikuti kurikulum Irodori (Japan Foundation, dibuat untuk JFT-Basic): 1 bab = 1 topik (2 課); isi tiap bab melatih bagian ujian (文字と語彙, 会話と表現, 読解). Semua kalimat, contoh, dan soal ditulis sendiri oleh Tim KISI NIHON; buku Irodori/Marugoto/Himawari di Drive modul/jft/materi hanya acuan topik. Rancangan: docs/rencana-modul-jft.md. Kosakata: konten/jft/jft-istilah.js (tools/jft-istilah.mjs). Furigana: 漢字{かな}. PERLU DICEK.",
+ "_catatan": "Modul JFT-Basic A2. Materi berbayar: SENGAJA di luar web/. Urutan topik dan pola kalimat mengikuti kurikulum Irodori (Japan Foundation, dibuat untuk JFT-Basic): 3 buku (keputusan pemilik 25 Nov 2026): A = perubahan bentuk kata (10 bab), B = pola kalimat (26 bab, urutan topik Irodori), C = membaca dan percakapan (8 bab). Kolom urut = urutan belajar yang disarankan (bergantian A/B/C); perlu = bab yang sebaiknya dipelajari dulu. Semua kalimat, contoh, dan soal ditulis sendiri oleh Tim KISI NIHON; buku Irodori/Marugoto/Himawari di Drive modul/jft/materi hanya acuan topik. Rancangan: docs/rencana-modul-jft.md. Kosakata: konten/jft/jft-istilah.js (tools/jft-istilah.mjs). Furigana: 漢字{かな}. PERLU DICEK.",
  "bidang": "JFT",
  "nama": "JFT-Basic A2",
  "buku": {
   "A": [
-   "入門",
-   "Pemula (A1)"
+   "活用",
+   "Perubahan bentuk kata"
   ],
   "B": [
-   "初級1",
-   "Dasar 1 (A2)"
+   "文型",
+   "Pola kalimat"
   ],
   "C": [
-   "初級2",
-   "Dasar 2 (A2)"
+   "読解・会話",
+   "Membaca dan percakapan"
   ]
  },
  "pilot": [
@@ -22,6 +22,1071 @@
  "bab": [
   {
    "kode": "A1",
+   "judul": "Golongan kata kerja dan bentuk ます",
+   "tujuan": "Kamu bisa menentukan golongan kata kerja dan mengubahnya ke ます, ません, ました, ませんでした.",
+   "pelajaran": [
+    {
+     "judul": "Tiga golongan kata kerja",
+     "tujuan": "Kamu bisa mengelompokkan 8 kata kerja ke golongan 1, 2, 3 dan membuat 4 bentuk sopannya.",
+     "istilah": [
+      "食べる",
+      "飲む",
+      "見る",
+      "起きる",
+      "寝る",
+      "来る",
+      "する"
+     ],
+     "poin": [
+      "Kata kerja dibagi 3 golongan; tiap golongan berubah dengan aturan sendiri.",
+      "Bentuk ます = sopan sekarang/nanti; ません = tidak; ました = sudah; ませんでした = tidak (lampau).",
+      "Semua bentuk lain di Buku 1 dibuat dari golongan ini."
+     ],
+     "pola": [
+      {
+       "r": "Golongan 1 · 2 · 3",
+       "a": "Golongan 2: akhiran -iru/-eru (食{た}べる, 見{み}る, 起{お}きる). Golongan 3: hanya する dan 来{く}る. Sisanya golongan 1 (飲{の}む, 行{い}く, 帰{かえ}る).",
+       "c": [
+        [
+         "食{た}べる (taberu) → golongan 2",
+         "akhiran -eru"
+        ],
+        [
+         "飲{の}む (nomu) → golongan 1",
+         "tidak berakhiran -iru/-eru"
+        ]
+       ],
+       "w": "Beberapa kata berakhiran -iru/-eru tapi golongan 1: 帰{かえ}る, 入{はい}る, 走{はし}る, 知{し}る. Hafalkan."
+      },
+      {
+       "r": "Golongan 1: u → i + ます",
+       "a": "Bunyi akhir u diganti i, lalu tambah ます.",
+       "c": [
+        [
+         "飲{の}む → 飲{の}みます",
+         "minum"
+        ],
+        [
+         "行{い}く → 行{い}きます",
+         "pergi"
+        ]
+       ],
+       "w": "買{か}う → 買{か}います (う → い)."
+      },
+      {
+       "r": "Golongan 2: buang る + ます · Golongan 3: します / 来{き}ます",
+       "a": "Golongan 2 cukup buang る. Golongan 3 dihafal.",
+       "c": [
+        [
+         "食{た}べる → 食{た}べます",
+         "makan"
+        ],
+        [
+         "する → します / 来{く}る → 来{き}ます",
+         "melakukan / datang"
+        ]
+       ],
+       "w": "来{く}る dibaca く, tapi 来{き}ます dibaca き."
+      },
+      {
+       "r": "ます → ません / ました / ませんでした",
+       "a": "Empat bentuk sopan untuk sekarang, tidak, sudah, dan tidak (lampau).",
+       "c": [
+        [
+         "食{た}べません。",
+         "Tidak makan."
+        ],
+        [
+         "食{た}べませんでした。",
+         "Tidak makan (kemarin)."
+        ]
+       ],
+       "w": "Lampau sangkal = ませんでした, bukan ましたません."
+      }
+     ],
+     "situasi": {
+      "tanya": "Ubah 3 kata ini ke bentuk ます: 書{か}く (menulis), 見{み}る (melihat), する (melakukan).",
+      "jawab": "書{か}きます、見{み}ます、します。",
+      "alasan": "書{か}く golongan 1 (く → き); 見{み}る golongan 2 (buang る); する golongan 3."
+     },
+     "perintah": "Apakah perubahan bentuk ini benar? ○ = benar, × = salah.",
+     "cek": [
+      {
+       "q": "「飲{の}む」の ます形{けい}は「飲{の}みます」。",
+       "a": true,
+       "why": "Golongan 1: む → み + ます."
+      },
+      {
+       "q": "「食{た}べる」の ます形{けい}は「食{た}べります」。",
+       "a": false,
+       "why": "Golongan 2: buang る → 食{た}べます."
+      },
+      {
+       "q": "「来{く}る」の ます形{けい}は「来{き}ます」。",
+       "a": true,
+       "why": "Golongan 3 dihafal: 来{き}ます."
+      },
+      {
+       "q": "「帰{かえ}る」は 2グループだ。",
+       "a": false,
+       "why": "帰{かえ}る golongan 1 (pengecualian): 帰{かえ}ります."
+      }
+     ],
+     "ringkas": [
+      "Golongan 2: -iru/-eru; golongan 3: する, 来{く}る; sisanya golongan 1.",
+      "Gol 1: u → i + ます; gol 2: buang る + ます.",
+      "ます / ません / ました / ませんでした."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A2",
+   "judul": "Bentuk kamus (辞書形)",
+   "tujuan": "Kamu bisa mengubah bentuk ます ke bentuk kamus dan tahu di mana bentuk ini dipakai.",
+   "pelajaran": [
+    {
+     "judul": "Bentuk yang ada di kamus",
+     "tujuan": "Kamu bisa mengubah 6 kata kerja dari ます ke bentuk kamus tanpa salah.",
+     "istilah": [
+      "行く",
+      "書く",
+      "読む",
+      "話す",
+      "待つ",
+      "買う",
+      "帰る"
+     ],
+     "poin": [
+      "Bentuk kamus = bentuk dasar yang tertulis di kamus.",
+      "Dipakai di banyak pola: ことができる, 前{まえ}に, つもり.",
+      "Kebalikan dari aturan ます."
+     ],
+     "pola": [
+      {
+       "r": "Golongan 1: i + ます → u",
+       "a": "Buang ます, bunyi i diganti u.",
+       "c": [
+        [
+         "書{か}きます → 書{か}く",
+         "menulis"
+        ],
+        [
+         "待{ま}ちます → 待{ま}つ",
+         "menunggu"
+        ]
+       ],
+       "w": "買{か}います → 買{か}う (bukan 買{か}いう)."
+      },
+      {
+       "r": "Golongan 2: buang ます + る · Golongan 3: する / 来{く}る",
+       "a": "Golongan 2 tinggal tambah る.",
+       "c": [
+        [
+         "食{た}べます → 食{た}べる",
+         "makan"
+        ],
+        [
+         "来{き}ます → 来{く}る",
+         "datang"
+        ]
+       ],
+       "w": "来{き}ます → 来{く}る (bacaan berubah)."
+      },
+      {
+       "r": "Dipakai di: V-ることができます · V-る前{まえ}に · V-るつもりです",
+       "a": "Pola-pola di Buku 2 yang memakai bentuk kamus.",
+       "c": [
+        [
+         "日本語{にほんご}を話{はな}すことができます。",
+         "Saya bisa berbicara bahasa Jepang."
+        ],
+        [
+         "寝{ね}る前{まえ}に、歯{は}をみがきます。",
+         "Sebelum tidur, saya sikat gigi."
+        ]
+       ],
+       "w": "Bentuk kamus juga dipakai dengan teman (bentuk biasa): 何{なに}、飲{の}む？"
+      }
+     ],
+     "situasi": {
+      "tanya": "Atasan menulis memo: 「明日{あした}、9時{じ}に来{く}ること。」 Kata 来{く}る ini bentuk apa, dan artinya?",
+      "jawab": "Bentuk kamus dari 来{き}ます. Artinya: besok datang jam 9.",
+      "alasan": "Memo dan aturan sering memakai bentuk kamus + こと sebagai perintah singkat."
+     },
+     "perintah": "Apakah perubahan bentuk ini benar? ○ = benar, × = salah.",
+     "cek": [
+      {
+       "q": "「話{はな}します」の 辞書形{じしょけい}は「話{はな}す」。",
+       "a": true,
+       "why": "し → す."
+      },
+      {
+       "q": "「待{ま}ちます」の 辞書形{じしょけい}は「待{ま}ちる」。",
+       "a": false,
+       "why": "Golongan 1: ち → つ: 待{ま}つ."
+      },
+      {
+       "q": "「見{み}ます」の 辞書形{じしょけい}は「見{み}る」。",
+       "a": true,
+       "why": "Golongan 2: tambah る."
+      },
+      {
+       "q": "「買{か}います」の 辞書形{じしょけい}は「買{か}いう」。",
+       "a": false,
+       "why": "い → う: 買{か}う."
+      }
+     ],
+     "ringkas": [
+      "Gol 1: i → u.",
+      "Gol 2: + る; する, 来{く}る.",
+      "Dipakai: ことができる, 前{まえ}に, つもり."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A3",
+   "judul": "Bentuk ない",
+   "tujuan": "Kamu bisa membuat bentuk ない dari semua golongan dan mengenali pola yang memakainya.",
+   "pelajaran": [
+    {
+     "judul": "Tidak ... (bentuk biasa)",
+     "tujuan": "Kamu bisa mengubah 6 kata kerja ke bentuk ない, termasuk pengecualian う → わない.",
+     "istilah": [
+      "使う",
+      "休む",
+      "作る",
+      "入る",
+      "遊ぶ",
+      "泳ぐ"
+     ],
+     "poin": [
+      "Bentuk ない = \"tidak ...\" versi biasa.",
+      "Dipakai di: ないでください, なければならない, ないほうがいい.",
+      "Golongan 1 berakhiran う → わない."
+     ],
+     "pola": [
+      {
+       "r": "Golongan 1: u → a + ない",
+       "a": "Bunyi u diganti a, lalu tambah ない.",
+       "c": [
+        [
+         "行{い}く → 行{い}かない",
+         "tidak pergi"
+        ],
+        [
+         "休{やす}む → 休{やす}まない",
+         "tidak libur"
+        ]
+       ],
+       "w": "Akhiran う jadi わ: 使{つか}う → 使{つか}わない (bukan 使{つか}あない)."
+      },
+      {
+       "r": "Golongan 2: buang る + ない · Golongan 3: しない / 来{こ}ない",
+       "a": "Golongan 2 mudah; golongan 3 dihafal.",
+       "c": [
+        [
+         "食{た}べる → 食{た}べない",
+         "tidak makan"
+        ],
+        [
+         "来{く}る → 来{こ}ない",
+         "tidak datang"
+        ]
+       ],
+       "w": "ある → ない (bukan あらない)."
+      },
+      {
+       "r": "Dipakai di: V-ないでください · V-なければなりません · V-ないほうがいいです",
+       "a": "Larangan halus, kewajiban, dan saran untuk tidak melakukan.",
+       "c": [
+        [
+         "ここで写真{しゃしん}を撮{と}らないでください。",
+         "Tolong jangan memotret di sini."
+        ],
+        [
+         "明日{あした}は早{はや}く起{お}きなければなりません。",
+         "Besok saya harus bangun pagi."
+        ]
+       ],
+       "w": "なければ: buang い dari ない lalu + ければ."
+      }
+     ],
+     "situasi": {
+      "tanya": "Papan di kolam renang: 「ここで泳{およ}がないでください。」 Apa artinya?",
+      "jawab": "Tolong jangan berenang di sini.",
+      "alasan": "泳{およ}ぐ → 泳{およ}がない (ぐ → が) + でください = jangan."
+     },
+     "perintah": "Apakah perubahan bentuk ini benar? ○ = benar, × = salah.",
+     "cek": [
+      {
+       "q": "「使{つか}う」の ない形{けい}は「使{つか}わない」。",
+       "a": true,
+       "why": "う → わない."
+      },
+      {
+       "q": "「作{つく}る」の ない形{けい}は「作{つく}ない」。",
+       "a": false,
+       "why": "Golongan 1: る → ら: 作{つく}らない."
+      },
+      {
+       "q": "「する」の ない形{けい}は「しない」。",
+       "a": true,
+       "why": "Golongan 3 dihafal."
+      },
+      {
+       "q": "「ある」の ない形{けい}は「あらない」。",
+       "a": false,
+       "why": "Pengecualian: ある → ない."
+      }
+     ],
+     "ringkas": [
+      "Gol 1: u → a + ない (う → わ).",
+      "Gol 2: buang る + ない; しない, 来{こ}ない.",
+      "Dipakai: ないで, なければ, ないほうがいい."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A4",
+   "judul": "Bentuk て",
+   "tujuan": "Kamu bisa membuat bentuk て dari semua golongan memakai aturan akhiran.",
+   "pelajaran": [
+    {
+     "judul": "Aturan lagu bentuk て",
+     "tujuan": "Kamu bisa mengubah 8 kata kerja golongan 1 ke bentuk て sesuai akhirannya.",
+     "istilah": [
+      "聞く",
+      "急ぐ",
+      "貸す",
+      "立つ",
+      "呼ぶ",
+      "洗う",
+      "歩く"
+     ],
+     "poin": [
+      "Bentuk て paling sering dipakai: minta tolong, sedang, izin, larangan, urutan.",
+      "Golongan 1 berubah menurut akhirannya.",
+      "行{い}く adalah pengecualian: 行{い}って."
+     ],
+     "pola": [
+      {
+       "r": "う・つ・る → って",
+       "a": "Akhiran u, tsu, ru jadi って.",
+       "c": [
+        [
+         "買{か}う → 買{か}って",
+         "membeli"
+        ],
+        [
+         "待{ま}つ → 待{ま}って / 帰{かえ}る → 帰{かえ}って",
+         "menunggu / pulang"
+        ]
+       ],
+       "w": "Golongan 2 berakhiran る tidak ikut aturan ini: 食{た}べる → 食{た}べて."
+      },
+      {
+       "r": "む・ぶ・ぬ → んで · く → いて · ぐ → いで · す → して",
+       "a": "Hafalkan per akhiran.",
+       "c": [
+        [
+         "読{よ}む → 読{よ}んで / 呼{よ}ぶ → 呼{よ}んで",
+         "membaca / memanggil"
+        ],
+        [
+         "書{か}く → 書{か}いて / 急{いそ}ぐ → 急{いそ}いで / 話{はな}す → 話{はな}して",
+         "menulis / bergegas / berbicara"
+        ]
+       ],
+       "w": "Pengecualian: 行{い}く → 行{い}って (bukan 行{い}いて)."
+      },
+      {
+       "r": "Golongan 2: buang る + て · Golongan 3: して / 来{き}て",
+       "a": "Paling mudah.",
+       "c": [
+        [
+         "見{み}る → 見{み}て",
+         "melihat"
+        ],
+        [
+         "来{く}る → 来{き}て",
+         "datang"
+        ]
+       ],
+       "w": "Bentuk た mengikuti aturan yang sama: て → た, で → だ (Bab 5)."
+      },
+      {
+       "r": "Dipakai di: てください · ています · てもいい · てはいけない · てから · てみる",
+       "a": "Satu bentuk, banyak pola. Kuasai bentuk て dulu sebelum pola-pola ini di Buku 2.",
+       "c": [
+        [
+         "ちょっと待{ま}ってください。",
+         "Tolong tunggu sebentar."
+        ],
+        [
+         "手{て}を洗{あら}ってから、食{た}べます。",
+         "Makan setelah cuci tangan."
+        ]
+       ],
+       "w": "Salah bentuk て = semua pola ini ikut salah."
+      }
+     ],
+     "situasi": {
+      "tanya": "Kamu mau minta rekan berbicara lebih pelan: 話{はな}す (berbicara) + ゆっくり (pelan). Susun kalimatnya.",
+      "jawab": "ゆっくり話{はな}してください。",
+      "alasan": "話{はな}す → 話{はな}して (す → して) + ください."
+     },
+     "perintah": "Apakah perubahan bentuk ini benar? ○ = benar, × = salah.",
+     "cek": [
+      {
+       "q": "「読{よ}む」の て形{けい}は「読{よ}んで」。",
+       "a": true,
+       "why": "む → んで."
+      },
+      {
+       "q": "「行{い}く」の て形{けい}は「行{い}いて」。",
+       "a": false,
+       "why": "Pengecualian: 行{い}って."
+      },
+      {
+       "q": "「急{いそ}ぐ」の て形{けい}は「急{いそ}いで」。",
+       "a": true,
+       "why": "ぐ → いで."
+      },
+      {
+       "q": "「待{ま}つ」の て形{けい}は「待{ま}ちて」。",
+       "a": false,
+       "why": "つ → って: 待{ま}って."
+      }
+     ],
+     "ringkas": [
+      "う・つ・る → って; む・ぶ・ぬ → んで.",
+      "く → いて, ぐ → いで, す → して; 行{い}く → 行{い}って.",
+      "Gol 2: + て; して, 来{き}て."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A5",
+   "judul": "Bentuk た",
+   "tujuan": "Kamu bisa membuat bentuk た (lampau biasa) dari bentuk て.",
+   "pelajaran": [
+    {
+     "judul": "Sudah ... (bentuk biasa)",
+     "tujuan": "Kamu bisa mengubah 6 kata kerja ke bentuk た dan た sangkal (なかった).",
+     "istilah": [
+      "忘れる",
+      "着る",
+      "出る",
+      "終わる",
+      "会う"
+     ],
+     "poin": [
+      "Bentuk た = lampau versi biasa.",
+      "Caranya: bentuk て, ganti て → た dan で → だ.",
+      "Sangkal lampau: ない → なかった."
+     ],
+     "pola": [
+      {
+       "r": "て → た · で → だ",
+       "a": "Kalau sudah bisa bentuk て, bentuk た tinggal ganti satu huruf.",
+       "c": [
+        [
+         "会{あ}って → 会{あ}った",
+         "bertemu (sudah)"
+        ],
+        [
+         "読{よ}んで → 読{よ}んだ",
+         "membaca (sudah)"
+        ]
+       ],
+       "w": "行{い}く → 行{い}った (ikut pengecualian bentuk て)."
+      },
+      {
+       "r": "ない → なかった",
+       "a": "Lampau sangkal versi biasa.",
+       "c": [
+        [
+         "行{い}かない → 行{い}かなかった",
+         "tidak pergi (lampau)"
+        ],
+        [
+         "食{た}べない → 食{た}べなかった",
+         "tidak makan (lampau)"
+        ]
+       ],
+       "w": "Sopannya: ませんでした."
+      },
+      {
+       "r": "Dipakai di: たことがある · たほうがいい · たら · たあと · たばかり · たまま",
+       "a": "Pola-pola di Buku 2 yang memakai bentuk た.",
+       "c": [
+        [
+         "日本{にほん}に行{い}ったことがあります。",
+         "Saya pernah ke Jepang."
+        ],
+        [
+         "仕事{しごと}が終{お}わったら、電話{でんわ}します。",
+         "Setelah kerja selesai, saya telepon."
+        ]
+       ],
+       "w": "たほうがいい memakai た walau sarannya untuk nanti."
+      }
+     ],
+     "situasi": {
+      "tanya": "Temanmu bertanya: 昨日{きのう}、何{なに}した？ Kamu bertemu teman dan menonton film. Jawab dengan bentuk biasa.",
+      "jawab": "友{とも}だちに会{あ}って、映画{えいが}を見{み}た。",
+      "alasan": "Dengan teman pakai bentuk biasa: 会{あ}った, 見{み}た. Kegiatan berurutan disambung bentuk て."
+     },
+     "perintah": "Apakah perubahan bentuk ini benar? ○ = benar, × = salah.",
+     "cek": [
+      {
+       "q": "「書{か}く」の た形{けい}は「書{か}いた」。",
+       "a": true,
+       "why": "書{か}いて → 書{か}いた."
+      },
+      {
+       "q": "「飲{の}む」の た形{けい}は「飲{の}んた」。",
+       "a": false,
+       "why": "で → だ: 飲{の}んだ."
+      },
+      {
+       "q": "「行{い}かない」の 過去{かこ}は「行{い}かなかった」。",
+       "a": true,
+       "why": "ない → なかった."
+      },
+      {
+       "q": "「来{く}る」の た形{けい}は「来{く}た」。",
+       "a": false,
+       "why": "来{き}て → 来{き}た."
+      }
+     ],
+     "ringkas": [
+      "Bentuk た = bentuk て dengan て → た, で → だ.",
+      "Sangkal lampau: なかった.",
+      "Dipakai: たことがある, たら, たほうがいい."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A6",
+   "judul": "Bentuk biasa (普通形)",
+   "tujuan": "Kamu bisa mengubah kalimat sopan ke bentuk biasa untuk kata kerja, kata sifat, dan kata benda.",
+   "pelajaran": [
+    {
+     "judul": "Gaya bicara dengan teman",
+     "tujuan": "Kamu bisa membuat 4 bentuk biasa (sekarang, tidak, lampau, tidak-lampau) untuk 3 jenis kata.",
+     "istilah": [
+      "言う",
+      "分かる",
+      "知る",
+      "元気"
+     ],
+     "poin": [
+      "Bentuk biasa dipakai dengan teman dan di dalam pola (と思{おも}う, そうです, んです).",
+      "Kata kerja: kamus/ない/た/なかった.",
+      "Kata benda dan な-adj memakai だ."
+     ],
+     "pola": [
+      {
+       "r": "Kata kerja: 行{い}く · 行{い}かない · 行{い}った · 行{い}かなかった",
+       "a": "Empat bentuk dari Bab 2–5.",
+       "c": [
+        [
+         "明日{あした}、行{い}く？",
+         "Besok pergi?"
+        ],
+        [
+         "昨日{きのう}は行{い}かなかった。",
+         "Kemarin tidak pergi."
+        ]
+       ],
+       "w": "Bentuk biasa tidak memakai です/ます."
+      },
+      {
+       "r": "い-adj: 高{たか}い · 高{たか}くない · 高{たか}かった · 高{たか}くなかった",
+       "a": "い-adj cukup buang です.",
+       "c": [
+        [
+         "この店{みせ}、高{たか}いね。",
+         "Toko ini mahal, ya."
+        ],
+        [
+         "テスト、難{むずか}しくなかった。",
+         "Ujiannya tidak sulit."
+        ]
+       ],
+       "w": "い-adj tidak memakai だ: 高{たか}いだ salah."
+      },
+      {
+       "r": "N・な-adj: 学生{がくせい}だ · じゃない · だった · じゃなかった",
+       "a": "Kata benda dan な-adj memakai だ.",
+       "c": [
+        [
+         "今日{きょう}は休{やす}みだ。",
+         "Hari ini libur."
+        ],
+        [
+         "昨日{きのう}は元気{げんき}じゃなかった。",
+         "Kemarin tidak sehat."
+        ]
+       ],
+       "w": "Di dalam pola, だ kadang berubah: 休{やす}みなので, 休{やす}みだと思{おも}う."
+      }
+     ],
+     "situasi": {
+      "tanya": "Ubah ke bentuk biasa: 「田中{たなか}さんは、明日{あした}来{き}ません。」 Lalu tambah と思{おも}います.",
+      "jawab": "田中{たなか}さんは、明日{あした}来{こ}ないと思{おも}います。",
+      "alasan": "と思{おも}います butuh bentuk biasa: 来{き}ません → 来{こ}ない."
+     },
+     "perintah": "Apakah bentuk biasa ini benar? ○ = benar, × = salah.",
+     "cek": [
+      {
+       "q": "「静{しず}かです」の 普通形{ふつうけい}は「静{しず}かだ」。",
+       "a": true,
+       "why": "な-adj + だ."
+      },
+      {
+       "q": "「高{たか}いです」の 普通形{ふつうけい}は「高{たか}いだ」。",
+       "a": false,
+       "why": "い-adj cukup 高{たか}い."
+      },
+      {
+       "q": "「分{わ}かりませんでした」の 普通形{ふつうけい}は「分{わ}からなかった」。",
+       "a": true,
+       "why": "ない → なかった."
+      },
+      {
+       "q": "「学生{がくせい}じゃありません」の 普通形{ふつうけい}は「学生{がくせい}じゃない」。",
+       "a": true,
+       "why": "Benda sangkal: じゃない."
+      }
+     ],
+     "ringkas": [
+      "Kata kerja: kamus/ない/た/なかった.",
+      "い-adj: tanpa だ.",
+      "N/な-adj: だ/じゃない/だった/じゃなかった."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A7",
+   "judul": "Perubahan kata sifat",
+   "tujuan": "Kamu bisa mengubah kata sifat い dan な ke sangkal, lampau, sambung, dan bentuk keterangan.",
+   "pelajaran": [
+    {
+     "judul": "い-adj dan な-adj",
+     "tujuan": "Kamu bisa membedakan 2 jenis kata sifat dan membuat 4 perubahannya.",
+     "istilah": [
+      "新しい",
+      "古い",
+      "大きい",
+      "小さい",
+      "きれい",
+      "有名"
+     ],
+     "poin": [
+      "い-adj berakhiran い; な-adj tidak (kecuali きれい, 有名{ゆうめい} yang tetap な).",
+      "Sangkal, lampau, sambung beda aturan.",
+      "Keterangan: い → く, な → に."
+     ],
+     "pola": [
+      {
+       "r": "い-adj: くない · かった · くて · く + V",
+       "a": "Semua perubahan mengganti い.",
+       "c": [
+        [
+         "新{あたら}しくないです。/ 新{あたら}しかったです。",
+         "Tidak baru. / Dulu baru."
+        ],
+        [
+         "安{やす}くて、おいしい。/ 早{はや}く起{お}きる。",
+         "Murah dan enak. / Bangun pagi."
+        ]
+       ],
+       "w": "いい → よくない, よかった (pengecualian)."
+      },
+      {
+       "r": "な-adj: じゃない · でした · で · に + V",
+       "a": "な-adj tidak berubah bentuknya; tambah kata di belakang.",
+       "c": [
+        [
+         "静{しず}かじゃないです。/ 静{しず}かでした。",
+         "Tidak tenang. / Dulu tenang."
+        ],
+        [
+         "有名{ゆうめい}で、きれいな町{まち}。/ きれいに書{か}く。",
+         "Kota terkenal dan indah. / Menulis dengan rapi."
+        ]
+       ],
+       "w": "きれい dan 有名{ゆうめい} adalah な-adj walau terdengar berakhiran i."
+      },
+      {
+       "r": "Di depan benda: い-adj + N · な-adj + な + N",
+       "a": "Menerangkan benda.",
+       "c": [
+        [
+         "大{おお}きい部屋{へや}",
+         "kamar besar"
+        ],
+        [
+         "静{しず}かな部屋{へや}",
+         "kamar tenang"
+        ]
+       ],
+       "w": "静{しず}か部屋{へや} salah: butuh な."
+      }
+     ],
+     "situasi": {
+      "tanya": "Ceritakan apartemen lamamu dengan 1 kalimat: kecil (小{ちい}さい) tapi bersih (きれい), bentuk lampau.",
+      "jawab": "前{まえ}のアパートは小{ちい}さかったですが、きれいでした。",
+      "alasan": "い-adj lampau: 小{ちい}さかった; な-adj lampau: きれいでした."
+     },
+     "perintah": "Apakah perubahan bentuk ini benar? ○ = benar, × = salah.",
+     "cek": [
+      {
+       "q": "「古{ふる}い」の 過去形{かこけい}は「古{ふる}かった」。",
+       "a": true,
+       "why": "い → かった."
+      },
+      {
+       "q": "「きれい」の 否定{ひてい}は「きれくない」。",
+       "a": false,
+       "why": "な-adj: きれいじゃない."
+      },
+      {
+       "q": "「いい」の 過去形{かこけい}は「よかった」。",
+       "a": true,
+       "why": "Pengecualian いい → よかった."
+      },
+      {
+       "q": "「有名{ゆうめい}人{ひと}」は正{ただ}しい。",
+       "a": false,
+       "why": "な-adj + な + N: 有名{ゆうめい}な人{ひと}."
+      }
+     ],
+     "ringkas": [
+      "い-adj: くない, かった, くて, く.",
+      "な-adj: じゃない, でした, で, に, な + N.",
+      "いい → よくない, よかった."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A8",
+   "judul": "Bentuk bisa (可能形)",
+   "tujuan": "Kamu bisa membuat bentuk bisa untuk 3 golongan dan memakai partikel が dengannya.",
+   "pelajaran": [
+    {
+     "judul": "Bisa melakukan ...",
+     "tujuan": "Kamu bisa mengubah 6 kata kerja ke bentuk bisa dan memilih partikel yang benar.",
+     "istilah": [
+      "運転",
+      "泳ぐ",
+      "弾く",
+      "見える",
+      "聞こえる"
+     ],
+     "poin": [
+      "Bentuk bisa = kemampuan atau kemungkinan.",
+      "Gol 1: u → e + る; gol 2: られる; する → できる.",
+      "Objek biasanya pakai が."
+     ],
+     "pola": [
+      {
+       "r": "Golongan 1: u → e + る",
+       "a": "Bunyi u diganti e, lalu る. Hasilnya berubah jadi golongan 2.",
+       "c": [
+        [
+         "泳{およ}ぐ → 泳{およ}げる",
+         "bisa berenang"
+        ],
+        [
+         "話{はな}す → 話{はな}せる",
+         "bisa berbicara"
+        ]
+       ],
+       "w": "行{い}く → 行{い}ける; 入{はい}る → 入{はい}れる."
+      },
+      {
+       "r": "Golongan 2: buang る + られる · Golongan 3: できる / 来{こ}られる",
+       "a": "Golongan 2 dan 3 dihafal polanya.",
+       "c": [
+        [
+         "食{た}べる → 食{た}べられる",
+         "bisa makan"
+        ],
+        [
+         "運転{うんてん}する → 運転{うんてん}できる",
+         "bisa menyetir"
+        ]
+       ],
+       "w": "Dalam percakapan sering 見{み}れる (tanpa ら), tapi di ujian pakai 見{み}られる."
+      },
+      {
+       "r": "N が + bentuk bisa",
+       "a": "Benda yang bisa dilakukan ditandai が.",
+       "c": [
+        [
+         "私{わたし}は漢字{かんじ}が読{よ}めます。",
+         "Saya bisa membaca kanji."
+        ],
+        [
+         "ここから富士山{ふじさん}が見{み}えます。",
+         "Dari sini Gunung Fuji kelihatan."
+        ]
+       ],
+       "w": "見{み}える/聞{き}こえる = kelihatan/terdengar sendiri; 見{み}られる = bisa melihat (ada kesempatan)."
+      }
+     ],
+     "situasi": {
+      "tanya": "Mensetsu: 車{くるま}の運転{うんてん}ができますか？ Kamu bisa menyetir mobil. Jawab dengan bentuk bisa lain.",
+      "jawab": "はい、運転{うんてん}できます。",
+      "alasan": "運転{うんてん}する → 運転{うんてん}できる."
+     },
+     "perintah": "Apakah perubahan bentuk ini benar? ○ = benar, × = salah.",
+     "cek": [
+      {
+       "q": "「書{か}く」の 可能形{かのうけい}は「書{か}ける」。",
+       "a": true,
+       "why": "く → け + る."
+      },
+      {
+       "q": "「食{た}べる」の 可能形{かのうけい}は「食{た}べれる」だけが正{ただ}しい。",
+       "a": false,
+       "why": "Bentuk baku: 食{た}べられる."
+      },
+      {
+       "q": "「する」の 可能形{かのうけい}は「できる」。",
+       "a": true,
+       "why": "Golongan 3 dihafal."
+      },
+      {
+       "q": "日本語{にほんご}を話{はな}せます。→ 日本語{にほんご}が話{はな}せます。 も正{ただ}しい。",
+       "a": true,
+       "why": "Bentuk bisa lebih wajar dengan が, tapi を juga dipakai."
+      }
+     ],
+     "ringkas": [
+      "Gol 1: u → e + る.",
+      "Gol 2: られる; できる; 来{こ}られる.",
+      "Objek: が."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A9",
+   "judul": "Bentuk ajakan dan perintah",
+   "tujuan": "Kamu bisa membuat bentuk ajakan (意向形), perintah, dan larangan keras.",
+   "pelajaran": [
+    {
+     "judul": "Ayo ... / Lakukan! / Jangan!",
+     "tujuan": "Kamu bisa membuat 3 bentuk ini dan memahami papan peringatan.",
+     "istilah": [
+      "頑張る",
+      "止める",
+      "開ける",
+      "閉める"
+     ],
+     "poin": [
+      "Ajakan biasa: 行{い}こう (= 行{い}きましょう).",
+      "Perintah keras: 行{け}け; larangan keras: 行{い}くな.",
+      "Perintah keras dipakai di darurat dan papan, bukan ke atasan."
+     ],
+     "pola": [
+      {
+       "r": "Ajakan: gol 1 u → o + う · gol 2 よう · しよう / 来{こ}よう",
+       "a": "Dengan teman = V-ましょう. Dipakai juga di V-ようと思{おも}う (niat).",
+       "c": [
+        [
+         "いっしょに行{い}こう。",
+         "Ayo pergi bersama."
+        ],
+        [
+         "明日{あした}から頑張{がんば}ろう。",
+         "Mulai besok ayo berusaha."
+        ]
+       ],
+       "w": "食{た}べる → 食{た}べよう (bukan 食{た}べろう)."
+      },
+      {
+       "r": "Perintah keras: gol 1 u → e · gol 2 ろ · しろ / 来{こ}い",
+       "a": "Muncul di keadaan darurat, olahraga, atau tanda.",
+       "c": [
+        [
+         "逃{に}げろ！",
+         "Lari!"
+        ],
+        [
+         "止{と}まれ",
+         "Berhenti (rambu)"
+        ]
+       ],
+       "w": "Jangan dipakai ke orang lain dalam keadaan biasa: sangat kasar."
+      },
+      {
+       "r": "Larangan keras: bentuk kamus + な",
+       "a": "Jangan ... (keras).",
+       "c": [
+        [
+         "走{はし}るな！",
+         "Jangan lari!"
+        ],
+        [
+         "さわるな",
+         "Jangan sentuh"
+        ]
+       ],
+       "w": "Halusnya: V-ないでください."
+      }
+     ],
+     "situasi": {
+      "tanya": "Di pabrik ada tanda: 「機械{きかい}にさわるな」. Apa artinya?",
+      "jawab": "Jangan sentuh mesin.",
+      "alasan": "さわる (bentuk kamus) + な = larangan keras."
+     },
+     "perintah": "Apakah perubahan bentuk ini benar? ○ = benar, × = salah.",
+     "cek": [
+      {
+       "q": "「飲{の}む」の 意向形{いこうけい}は「飲{の}もう」。",
+       "a": true,
+       "why": "む → も + う."
+      },
+      {
+       "q": "「見{み}る」の 意向形{いこうけい}は「見{み}ろう」。",
+       "a": false,
+       "why": "Golongan 2: 見{み}よう."
+      },
+      {
+       "q": "「走{はし}るな」は「走{はし}ってください」という意味{いみ}だ。",
+       "a": false,
+       "why": "走{はし}るな = jangan lari."
+      },
+      {
+       "q": "「止{と}まれ」は 止{と}まる の 命令形{めいれいけい}だ。",
+       "a": true,
+       "why": "る → れ."
+      }
+     ],
+     "ringkas": [
+      "Ajakan: 〜おう/〜よう.",
+      "Perintah keras: 〜え/〜ろ.",
+      "Larangan keras: kamus + な."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A10",
+   "judul": "Bentuk pasif dan kalau (ば・たら)",
+   "tujuan": "Kamu bisa membuat bentuk pasif dan dua bentuk \"kalau\" yang sering keluar di soal.",
+   "pelajaran": [
+    {
+     "judul": "Di-... dan kalau ...",
+     "tujuan": "Kamu bisa mengubah 5 kata kerja ke bentuk pasif dan bentuk ば/たら.",
+     "istilah": [
+      "呼ぶ",
+      "叱る",
+      "褒める",
+      "押す"
+     ],
+     "poin": [
+      "Pasif: gol 1 u → a + れる; gol 2 られる; される; 来{こ}られる.",
+      "ば: gol 1 u → e + ば; gol 2 れば.",
+      "たら: bentuk た + ら."
+     ],
+     "pola": [
+      {
+       "r": "Pasif: gol 1 u → a + れる · gol 2 られる · される / 来{こ}られる",
+       "a": "Di-/ter-/kena. Pelaku ditandai に.",
+       "c": [
+        [
+         "先生{せんせい}に褒{ほ}められました。",
+         "Saya dipuji guru."
+        ],
+        [
+         "店長{てんちょう}に呼{よ}ばれました。",
+         "Saya dipanggil manajer toko."
+        ]
+       ],
+       "w": "う → わ: 言{い}う → 言{い}われる."
+      },
+      {
+       "r": "ば: gol 1 u → e + ば · gol 2 れば · すれば / 来{く}れば",
+       "a": "Kalau ... (syarat). い-adj: い → ければ.",
+       "c": [
+        [
+         "このボタンを押{お}せば、開{あ}きます。",
+         "Kalau tombol ini ditekan, terbuka."
+        ],
+        [
+         "安{やす}ければ、買{か}います。",
+         "Kalau murah, saya beli."
+        ]
+       ],
+       "w": "Sangkal: ない → なければ."
+      },
+      {
+       "r": "たら: bentuk た + ら",
+       "a": "Kalau/setelah. Paling serbaguna, aman dipakai di percakapan.",
+       "c": [
+        [
+         "雨{あめ}が降{ふ}ったら、中止{ちゅうし}です。",
+         "Kalau hujan, dibatalkan."
+        ],
+        [
+         "家{いえ}に帰{かえ}ったら、電話{でんわ}します。",
+         "Setelah sampai rumah, saya telepon."
+        ]
+       ],
+       "w": "N/な-adj: 雨{あめ}だったら, 暇{ひま}だったら."
+      }
+     ],
+     "situasi": {
+      "tanya": "Baca petunjuk: 「わからなければ、近{ちか}くの係員{かかりいん}に聞{き}いてください。」 Kapan harus bertanya?",
+      "jawab": "Kalau tidak mengerti, tanya petugas terdekat.",
+      "alasan": "わからない → わからなければ = kalau tidak mengerti."
+     },
+     "perintah": "Apakah perubahan bentuk ini benar? ○ = benar, × = salah.",
+     "cek": [
+      {
+       "q": "「呼{よ}ぶ」の 受身形{うけみけい}は「呼{よ}ばれる」。",
+       "a": true,
+       "why": "ぶ → ば + れる."
+      },
+      {
+       "q": "「行{い}く」の ば形{けい}は「行{い}けば」。",
+       "a": true,
+       "why": "く → け + ば."
+      },
+      {
+       "q": "「食{た}べる」の 受身形{うけみけい}は「食{た}べれる」。",
+       "a": false,
+       "why": "Golongan 2: 食{た}べられる."
+      },
+      {
+       "q": "「見{み}る」の たら形{けい}は「見{み}るたら」。",
+       "a": false,
+       "why": "Bentuk た + ら: 見{み}たら."
+      }
+     ],
+     "ringkas": [
+      "Pasif: 〜あれる/〜られる; pelaku に.",
+      "ば: 〜えば/〜れば; ない → なければ.",
+      "たら: bentuk た + ら."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B1",
    "judul": "Kenalan dan asal",
    "tujuan": "Kamu bisa memperkenalkan nama, asal, dan pekerjaan dengan pola N は N です.",
    "pelajaran": [
@@ -128,10 +1193,13 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A1"
    ]
   },
   {
-   "kode": "A2",
+   "kode": "B2",
    "judul": "Makanan dan memesan",
    "tujuan": "Kamu bisa menyatakan suka/tidak suka makanan dan memesan di warung.",
    "pelajaran": [
@@ -238,10 +1306,13 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A1"
    ]
   },
   {
-   "kode": "A3",
+   "kode": "B3",
    "judul": "Rumah dan tempat kerja",
    "tujuan": "Kamu bisa menjelaskan ada apa di suatu tempat dan menunjukkan letak benda.",
    "pelajaran": [
@@ -348,10 +1419,14 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A1",
+    "A7"
    ]
   },
   {
-   "kode": "A4",
+   "kode": "B4",
    "judul": "Kegiatan harian dan minta tolong",
    "tujuan": "Kamu bisa menyebut jam kegiatan dan meminta tolong atau meminjam dengan sopan.",
    "pelajaran": [
@@ -458,10 +1533,13 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A4"
    ]
   },
   {
-   "kode": "A5",
+   "kode": "B5",
    "judul": "Hobi dan ajakan",
    "tujuan": "Kamu bisa menceritakan hobi dan seberapa sering, lalu mengajak orang pergi bersama.",
    "pelajaran": [
@@ -568,10 +1646,13 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A1"
    ]
   },
   {
-   "kode": "A6",
+   "kode": "B6",
    "judul": "Jalan dan transportasi",
    "tujuan": "Kamu bisa bertanya arah, menyebut kendaraan, dan berapa lama perjalanan.",
    "pelajaran": [
@@ -678,10 +1759,13 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A1"
    ]
   },
   {
-   "kode": "A7",
+   "kode": "B7",
    "judul": "Belanja",
    "tujuan": "Kamu bisa menanyakan harga, memberi komentar barang, dan menyebut barang yang dicari.",
    "pelajaran": [
@@ -788,10 +1872,13 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A7"
    ]
   },
   {
-   "kode": "A8",
+   "kode": "B8",
    "judul": "Cerita hari libur",
    "tujuan": "Kamu bisa menceritakan kegiatan dan kesan di masa lampau serta keinginan.",
    "pelajaran": [
@@ -898,10 +1985,14 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A1",
+    "A7"
    ]
   },
   {
-   "kode": "B1",
+   "kode": "B9",
    "judul": "Diri sendiri dan kemampuan",
    "tujuan": "Kamu bisa menceritakan pekerjaan, lama tinggal, hobi, dan kemampuan dengan pola A2.",
    "pelajaran": [
@@ -1006,10 +2097,14 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A2",
+    "A4"
    ]
   },
   {
-   "kode": "B2",
+   "kode": "B10",
    "judul": "Musim dan cuaca",
    "tujuan": "Kamu bisa menjelaskan perubahan cuaca, memberi alasan, dan memperkirakan cuaca besok.",
    "pelajaran": [
@@ -1115,10 +2210,14 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A6",
+    "A7"
    ]
   },
   {
-   "kode": "B3",
+   "kode": "B11",
    "judul": "Kotaku dan petunjuk jalan",
    "tujuan": "Kamu bisa mendeskripsikan kota dan memberi petunjuk arah sederhana.",
    "pelajaran": [
@@ -1225,10 +2324,14 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A4",
+    "A7"
    ]
   },
   {
-   "kode": "B4",
+   "kode": "B12",
    "judul": "Janjian dan terlambat",
    "tujuan": "Kamu bisa mengatur waktu janji dan memberi kabar terlambat dengan alasan.",
    "pelajaran": [
@@ -1332,10 +2435,13 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A4"
    ]
   },
   {
-   "kode": "B5",
+   "kode": "B13",
    "judul": "Belajar bahasa Jepang",
    "tujuan": "Kamu bisa menjelaskan bagian yang sulit, minta tolong dengan sopan, dan bertanya arti kata.",
    "pelajaran": [
@@ -1441,10 +2547,13 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A4"
    ]
   },
   {
-   "kode": "B6",
+   "kode": "B14",
    "judul": "Masakan dan rasa",
    "tujuan": "Kamu bisa membandingkan pilihan makanan, mengomentari rasa, dan menawarkan mencoba.",
    "pelajaran": [
@@ -1551,10 +2660,14 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A4",
+    "A7"
    ]
   },
   {
-   "kode": "B7",
+   "kode": "B15",
    "judul": "Kabar di tempat kerja",
    "tujuan": "Kamu bisa melapor masalah, minta izin, dan menjelaskan kewajiban di tempat kerja.",
    "pelajaran": [
@@ -1660,10 +2773,14 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A3",
+    "A6"
    ]
   },
   {
-   "kode": "B8",
+   "kode": "B16",
    "judul": "Sakit dan hidup sehat",
    "tujuan": "Kamu bisa menjelaskan gejala sakit, memahami petunjuk minum obat, dan memberi saran sehat.",
    "pelajaran": [
@@ -1770,10 +2887,15 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A2",
+    "A3",
+    "A5"
    ]
   },
   {
-   "kode": "B9",
+   "kode": "B17",
    "judul": "Hadiah dan cerita orang",
    "tujuan": "Kamu bisa memakai kata memberi/menerima, menerangkan benda dengan kalimat, dan menyampaikan kabar.",
    "pelajaran": [
@@ -1879,10 +3001,13 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A6"
    ]
   },
   {
-   "kode": "C1",
+   "kode": "B18",
    "judul": "Orang-orang di sekitarku",
    "tujuan": "Kamu bisa menjelaskan arti nama, pengalaman lampau, dan ciri orang lain.",
    "pelajaran": [
@@ -1988,10 +3113,13 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A5"
    ]
   },
   {
-   "kode": "C2",
+   "kode": "B19",
    "judul": "Di restoran",
    "tujuan": "Kamu bisa menyampaikan alergi, bertanya cara makan, dan memahami larangan.",
    "pelajaran": [
@@ -2098,10 +3226,14 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A3",
+    "A4"
    ]
   },
   {
-   "kode": "C3",
+   "kode": "B20",
    "judul": "Rencana jalan-jalan",
    "tujuan": "Kamu bisa minta dan memberi saran perjalanan serta menceritakan hasilnya.",
    "pelajaran": [
@@ -2208,10 +3340,14 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A5",
+    "A8"
    ]
   },
   {
-   "kode": "C4",
+   "kode": "B21",
    "judul": "Acara di lingkungan",
    "tujuan": "Kamu bisa memahami pengumuman acara, syarat cuaca, dan status acara.",
    "pelajaran": [
@@ -2317,10 +3453,13 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A10"
    ]
   },
   {
-   "kode": "C5",
+   "kode": "B22",
    "judul": "Adat dan aturan",
    "tujuan": "Kamu bisa memahami aturan, larangan, dan kebiasaan di Jepang.",
    "pelajaran": [
@@ -2427,10 +3566,14 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A3",
+    "A4"
    ]
   },
   {
-   "kode": "C6",
+   "kode": "B23",
    "judul": "Belanja cerdas",
    "tujuan": "Kamu bisa membandingkan barang, minta mencoba, dan melaporkan kehilangan.",
    "pelajaran": [
@@ -2537,10 +3680,13 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A4"
    ]
   },
   {
-   "kode": "C7",
+   "kode": "B24",
    "judul": "Layanan umum",
    "tujuan": "Kamu bisa memahami info layanan (perpustakaan, salon, kantor kota) dan menyampaikan permintaan.",
    "pelajaran": [
@@ -2646,10 +3792,14 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A4",
+    "A7"
    ]
   },
   {
-   "kode": "C8",
+   "kode": "B25",
    "judul": "Alam, lingkungan, dan bencana",
    "tujuan": "Kamu bisa memahami instruksi saat gempa dan kebiasaan ramah lingkungan.",
    "pelajaran": [
@@ -2755,10 +3905,14 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A5",
+    "A9"
    ]
   },
   {
-   "kode": "C9",
+   "kode": "B26",
    "judul": "Hidupku dan masa depan",
    "tujuan": "Kamu bisa menceritakan perkembangan diri, rencana, dan berterima kasih atas bantuan orang.",
    "pelajaran": [
@@ -2865,7 +4019,883 @@
       }
      ]
     }
+   ],
+   "perlu": [
+    "A8",
+    "A9"
+   ]
+  },
+  {
+   "kode": "C1",
+   "judul": "Papan tanda dan label",
+   "tujuan": "Kamu bisa memahami 10 tanda umum di tempat kerja, stasiun, dan toko.",
+   "pelajaran": [
+    {
+     "judul": "Baca tanda dalam 3 detik",
+     "tujuan": "Kamu bisa menebak arti tanda dari kanji kuncinya: 禁止, 入口, 出口, 非常.",
+     "istilah": [
+      "入口",
+      "出口",
+      "非常口",
+      "禁止",
+      "危険",
+      "故障"
+     ],
+     "poin": [
+      "Tanda memakai kata benda pendek, tanpa です.",
+      "Kanji kunci: 禁止 (dilarang), 注意 (hati-hati), 危険 (bahaya).",
+      "Cari kata kerja + 禁止 atau 〜ないでください."
+     ],
+     "pola": [
+      {
+       "r": "〜禁止{きんし}",
+       "a": "Dilarang ... . Kata di depannya = yang dilarang.",
+       "c": [
+        [
+         "駐車{ちゅうしゃ}禁止{きんし}",
+         "Dilarang parkir"
+        ],
+        [
+         "撮影{さつえい}禁止{きんし}",
+         "Dilarang memotret"
+        ]
+       ],
+       "w": "禁煙{きんえん} = dilarang merokok (tanpa 禁止)."
+      },
+      {
+       "r": "入口{いりぐち} · 出口{でぐち} · 非常口{ひじょうぐち}",
+       "a": "Pintu masuk, keluar, darurat.",
+       "c": [
+        [
+         "非常口{ひじょうぐち}はこちら",
+         "Pintu darurat di sini"
+        ],
+        [
+         "出口{でぐち}専用{せんよう}",
+         "Khusus keluar"
+        ]
+       ],
+       "w": "専用{せんよう} = khusus; 関係者以外{かんけいしゃいがい}立入禁止{たちいりきんし} = selain yang berkepentingan dilarang masuk."
+      },
+      {
+       "r": "故障中{こしょうちゅう} · 準備中{じゅんびちゅう} · 営業中{えいぎょうちゅう}",
+       "a": "〜中{ちゅう} = sedang ... .",
+       "c": [
+        [
+         "エレベーター故障中{こしょうちゅう}",
+         "Lift sedang rusak"
+        ],
+        [
+         "準備中{じゅんびちゅう}",
+         "Sedang persiapan (belum buka)"
+        ]
+       ],
+       "w": "営業中{えいぎょうちゅう} = buka; 準備中{じゅんびちゅう} = belum buka."
+      }
+     ],
+     "situasi": {
+      "tanya": "Di depan toko ada papan 「準備中{じゅんびちゅう}」. Boleh masuk sekarang?",
+      "jawab": "Belum. Toko sedang bersiap dan belum buka.",
+      "alasan": "準備中{じゅんびちゅう} = sedang persiapan; buka ditulis 営業中{えいぎょうちゅう}."
+     },
+     "perintah": "Pernyataan tentang arti tanda. ○ = benar, × = salah.",
+     "cek": [
+      {
+       "q": "「駐車{ちゅうしゃ}禁止{きんし}」は、車{くるま}を止{と}めてはいけないという意味{いみ}だ。",
+       "a": true,
+       "why": "Dilarang parkir."
+      },
+      {
+       "q": "「営業中{えいぎょうちゅう}」の店{みせ}は、今{いま}閉{し}まっている。",
+       "a": false,
+       "why": "営業中{えいぎょうちゅう} = sedang buka."
+      },
+      {
+       "q": "「非常口{ひじょうぐち}」は、地震{じしん}や火事{かじ}のときに使{つか}う出口{でぐち}だ。",
+       "a": true,
+       "why": "Pintu darurat."
+      },
+      {
+       "q": "「故障中{こしょうちゅう}」のエレベーターは使{つか}える。",
+       "a": false,
+       "why": "Sedang rusak, tidak bisa dipakai."
+      }
+     ],
+     "ringkas": [
+      "〜禁止{きんし} = dilarang.",
+      "入口{いりぐち}/出口{でぐち}/非常口{ひじょうぐち}.",
+      "〜中{ちゅう} = sedang."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C2",
+   "judul": "Jadwal dan pengumuman",
+   "tujuan": "Kamu bisa menemukan hari, jam, tempat, dan perubahan di pengumuman pendek.",
+   "pelajaran": [
+    {
+     "judul": "Cari kapan, di mana, apa yang berubah",
+     "tujuan": "Kamu bisa menjawab 3 pertanyaan (kapan, di mana, apa) dari pengumuman 3–4 baris.",
+     "istilah": [
+      "お知らせ",
+      "日時",
+      "場所",
+      "変更",
+      "締め切り",
+      "中止"
+     ],
+     "poin": [
+      "Pengumuman Jepang punya pola: 日時{にちじ}, 場所{ばしょ}, 内容{ないよう}.",
+      "Kata penting: 変更{へんこう} (berubah), 中止{ちゅうし} (batal), 締{し}め切{き}り (batas waktu).",
+      "Baca pertanyaan dulu, lalu cari angkanya."
+     ],
+     "pola": [
+      {
+       "r": "日時{にちじ}: 〜月〜日（曜日）〜時〜",
+       "a": "Tanggal dan jam. Hari ditulis dalam kurung: (月) Senin, (火) Selasa, (水) Rabu, (木) Kamis, (金) Jumat, (土) Sabtu, (日) Minggu.",
+       "c": [
+        [
+         "日時{にちじ}：5月{がつ}10日{とおか}（土{ど}）14時{じ}〜16時{じ}",
+         "Waktu: 10 Mei (Sabtu) 14.00–16.00"
+        ],
+        [
+         "場所{ばしょ}：2階{かい} 会議室{かいぎしつ}",
+         "Tempat: lantai 2, ruang rapat"
+        ]
+       ],
+       "w": "14時{じ} = jam 2 siang (format 24 jam)."
+      },
+      {
+       "r": "変更{へんこう}になりました · 中止{ちゅうし}です",
+       "a": "Berubah / dibatalkan. Biasanya informasi baru ada sesudah kata ini.",
+       "c": [
+        [
+         "場所{ばしょ}が3階{かい}に変更{へんこう}になりました。",
+         "Tempat berubah ke lantai 3."
+        ],
+        [
+         "雨{あめ}の場合{ばあい}は中止{ちゅうし}です。",
+         "Kalau hujan, dibatalkan."
+        ]
+       ],
+       "w": "〜の場合{ばあい} = kalau/dalam hal ... ."
+      },
+      {
+       "r": "締{し}め切{き}り · までに",
+       "a": "Batas waktu. までに = paling lambat (sebelum).",
+       "c": [
+        [
+         "申{もう}し込{こ}みは5日{いつか}までにお願{ねが}いします。",
+         "Daftar paling lambat tanggal 5."
+        ],
+        [
+         "締{し}め切{き}り：3月{がつ}31日{にち}",
+         "Batas: 31 Maret"
+        ]
+       ],
+       "w": "まで = sampai (selama); までに = paling lambat (sekali sebelum)."
+      }
+     ],
+     "situasi": {
+      "tanya": "「【お知{し}らせ】日本語{にほんご}教室{きょうしつ}　日時{にちじ}：毎週{まいしゅう}水曜日{すいようび}19時{じ}〜20時{じ}　場所{ばしょ}：市民{しみん}センター　※7月{がつ}は、場所{ばしょ}が図書館{としょかん}に変更{へんこう}になります。」 Bulan Juli, kelas di mana?",
+      "jawab": "Di perpustakaan (図書館{としょかん}), Rabu jam 19.00–20.00.",
+      "alasan": "Tanda ※ berisi perubahan: 7月{がつ}は図書館{としょかん}に変更{へんこう}."
+     },
+     "perintah": "Baca: 「社員{しゃいん}旅行{りょこう}のお知{し}らせ　日時{にちじ}：10月{がつ}5日{いつか}（土{ど}）8時{じ}集合{しゅうごう}　場所{ばしょ}：会社{かいしゃ}の前{まえ}　申{もう}し込{こ}み：9月{がつ}20日{はつか}までに山田{やまだ}さんへ　※雨{あめ}の場合{ばあい}は中止{ちゅうし}」 Lalu nilai pernyataannya.",
+     "cek": [
+      {
+       "q": "旅行{りょこう}は日曜日{にちようび}だ。",
+       "a": false,
+       "why": "（土{ど}） = Sabtu."
+      },
+      {
+       "q": "8時{じ}に会社{かいしゃ}の前{まえ}に集{あつ}まる。",
+       "a": true,
+       "why": "8時{じ}集合{しゅうごう}、会社{かいしゃ}の前{まえ}."
+      },
+      {
+       "q": "9月{がつ}25日{にち}に申{もう}し込{こ}んでも大丈夫{だいじょうぶ}だ。",
+       "a": false,
+       "why": "Paling lambat 20 September."
+      },
+      {
+       "q": "雨{あめ}が降{ふ}ったら、旅行{りょこう}はない。",
+       "a": true,
+       "why": "雨{あめ}の場合{ばあい}は中止{ちゅうし}."
+      }
+     ],
+     "ringkas": [
+      "Cari 日時{にちじ}, 場所{ばしょ}, 変更{へんこう}.",
+      "(土{ど}) Sabtu, (日{にち}) Minggu.",
+      "までに = paling lambat."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C3",
+   "judul": "Pesan dan email singkat",
+   "tujuan": "Kamu bisa menangkap maksud utama pesan singkat dan membalas dengan sopan.",
+   "pelajaran": [
+    {
+     "judul": "Siapa, minta apa, kapan",
+     "tujuan": "Kamu bisa menemukan permintaan utama di pesan 3–4 kalimat.",
+     "istilah": [
+      "連絡",
+      "返事",
+      "件",
+      "お願い",
+      "確認"
+     ],
+     "poin": [
+      "Pesan sopan dibuka salam, isi utama di tengah, ditutup よろしくお願{ねが}いします.",
+      "Permintaan biasanya berbentuk 〜てください / 〜てもらえませんか.",
+      "Cari kata kerja di akhir kalimat permintaan."
+     ],
+     "pola": [
+      {
+       "r": "Pembuka · isi · penutup",
+       "a": "お疲{つか}れさまです (salam kerja) → isi → よろしくお願{ねが}いします.",
+       "c": [
+        [
+         "お疲{つか}れさまです。明日{あした}のシフトの件{けん}です。",
+         "Selamat bekerja. Ini soal shift besok."
+        ],
+        [
+         "よろしくお願{ねが}いします。",
+         "Mohon bantuannya."
+        ]
+       ],
+       "w": "〜の件{けん} = perihal ... (topik pesan)."
+      },
+      {
+       "r": "Permintaan: 〜ていただけますか · 〜てもらえませんか",
+       "a": "Bentuk sopan untuk minta tolong. Jawaban yang diminta ada di sini.",
+       "c": [
+        [
+         "明日{あした}、早{はや}く来{き}ていただけますか？",
+         "Besok bisa datang lebih awal?"
+        ],
+        [
+         "お返事{へんじ}をもらえませんか。",
+         "Bisa minta balasannya?"
+        ]
+       ],
+       "w": "いただけますか lebih sopan dari もらえますか."
+      },
+      {
+       "r": "Membalas: 承知{しょうち}しました · わかりました",
+       "a": "Menyatakan mengerti/menerima permintaan.",
+       "c": [
+        [
+         "承知{しょうち}しました。",
+         "Baik, saya mengerti."
+        ],
+        [
+         "すみません、明日{あした}は都合{つごう}が悪{わる}いです。",
+         "Maaf, besok saya tidak bisa."
+        ]
+       ],
+       "w": "Ke atasan: 承知{しょうち}しました lebih baik dari わかった."
+      }
+     ],
+     "situasi": {
+      "tanya": "Pesan dari atasan: 「お疲{つか}れさまです。明日{あした}、田中{たなか}さんが休{やす}みなので、10時{じ}からではなく、9時{じ}から来{き}ていただけますか。よろしくお願{ねが}いします。」 Apa yang diminta?",
+      "jawab": "Besok datang jam 9, bukan jam 10, karena Tanaka libur.",
+      "alasan": "〜ではなく、〜 = bukan ..., tapi ... ; 来{き}ていただけますか = permintaan."
+     },
+     "perintah": "Baca: 「お疲{つか}れさまです。来週{らいしゅう}の会議{かいぎ}の件{けん}です。月曜日{げつようび}ではなく、火曜日{かようび}の午後{ごご}2時{じ}になりました。資料{しりょう}を3部{ぶ}、コピーしておいてください。」 Lalu nilai pernyataannya.",
+     "cek": [
+      {
+       "q": "会議{かいぎ}は月曜日{げつようび}だ。",
+       "a": false,
+       "why": "月曜日{げつようび}ではなく、火曜日{かようび}."
+      },
+      {
+       "q": "会議{かいぎ}は午後{ごご}2時{じ}からだ。",
+       "a": true,
+       "why": "午後{ごご}2時{じ}."
+      },
+      {
+       "q": "資料{しりょう}を3部{ぶ}コピーしなければならない。",
+       "a": true,
+       "why": "コピーしておいてください = permintaan."
+      },
+      {
+       "q": "この人{ひと}は会議{かいぎ}を中止{ちゅうし}すると言{い}っている。",
+       "a": false,
+       "why": "Hanya berubah hari, tidak dibatalkan."
+      }
+     ],
+     "ringkas": [
+      "〜の件{けん} = topik pesan.",
+      "Permintaan: 〜ていただけますか.",
+      "〜ではなく、〜 = bukan ... tapi ... ."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C4",
+   "judul": "Menu, harga, dan belanja",
+   "tujuan": "Kamu bisa membaca menu dan label harga, termasuk pajak dan diskon.",
+   "pelajaran": [
+    {
+     "judul": "Berapa yang harus dibayar?",
+     "tujuan": "Kamu bisa menghitung harga dari label dengan 税込{ぜいこみ}, 税抜{ぜいぬき}, 割引{わりびき}.",
+     "istilah": [
+      "税込",
+      "割引",
+      "半額",
+      "値段",
+      "円"
+     ],
+     "poin": [
+      "税込{ぜいこみ} = sudah termasuk pajak; 税抜{ぜいぬき} = belum.",
+      "〜割引{わりびき}: 1割{わり} = 10%. 半額{はんがく} = setengah harga.",
+      "Menu: 〜定食{ていしょく} = paket nasi, おかわり自由{じゆう} = boleh tambah."
+     ],
+     "pola": [
+      {
+       "r": "税込{ぜいこみ} · 税抜{ぜいぬき}",
+       "a": "Termasuk pajak / belum termasuk pajak.",
+       "c": [
+        [
+         "500円{えん}（税込{ぜいこみ}）",
+         "500 yen sudah termasuk pajak"
+        ],
+        [
+         "500円{えん}（税抜{ぜいぬき}）",
+         "500 yen belum termasuk pajak"
+        ]
+       ],
+       "w": "Harga 税抜{ぜいぬき} di kasir jadi lebih mahal."
+      },
+      {
+       "r": "〜割引{わりびき} · 〜% OFF · 半額{はんがく}",
+       "a": "2割引{わりびき} = diskon 20%. 半額{はんがく} = 50%.",
+       "c": [
+        [
+         "全品{ぜんぴん}2割引{わりびき}",
+         "Semua barang diskon 20%"
+        ],
+        [
+         "お弁当{べんとう}半額{はんがく}",
+         "Bekal setengah harga"
+        ]
+       ],
+       "w": "2割{わり} ≠ 2%. 1割{わり} = 10%."
+      },
+      {
+       "r": "〜定食{ていしょく} · セット · おかわり自由{じゆう}",
+       "a": "Kata di menu restoran.",
+       "c": [
+        [
+         "焼{や}き魚{ざかな}定食{ていしょく} 800円{えん}",
+         "Paket ikan bakar 800 yen"
+        ],
+        [
+         "ご飯{はん}おかわり自由{じゆう}",
+         "Nasi boleh tambah gratis"
+        ]
+       ],
+       "w": "お一人様{ひとりさま}一{ひと}つまで = maksimal 1 per orang."
+      }
+     ],
+     "situasi": {
+      "tanya": "Label: 「お弁当{べんとう}　600円{えん}（税込{ぜいこみ}）　20時{じ}から半額{はんがく}」. Kamu datang jam 20.30. Berapa harganya?",
+      "jawab": "300 yen.",
+      "alasan": "税込{ぜいこみ} sudah termasuk pajak; setelah jam 20 半額{はんがく} (setengah)."
+     },
+     "perintah": "Baca: 「ランチセット　900円{えん}（税込{ぜいこみ}）　コーヒーまたは紅茶{こうちゃ}付{つ}き　ご飯{はん}おかわり自由{じゆう}　※11時{じ}〜14時{じ}」 Lalu nilai pernyataannya.",
+     "cek": [
+      {
+       "q": "ランチセットは、税金{ぜいきん}を入{い}れて900円{えん}だ。",
+       "a": true,
+       "why": "税込{ぜいこみ} = sudah termasuk pajak."
+      },
+      {
+       "q": "コーヒーと紅茶{こうちゃ}、両方{りょうほう}飲{の}める。",
+       "a": false,
+       "why": "または = salah satu."
+      },
+      {
+       "q": "ご飯{はん}をもう一杯{いっぱい}食{た}べても、お金{かね}はいらない。",
+       "a": true,
+       "why": "おかわり自由{じゆう}."
+      },
+      {
+       "q": "夜{よる}7時{じ}にも、ランチセットがある。",
+       "a": false,
+       "why": "Hanya 11.00–14.00."
+      }
+     ],
+     "ringkas": [
+      "税込{ぜいこみ} sudah pajak; 税抜{ぜいぬき} belum.",
+      "1割{わり} = 10%; 半額{はんがく} = 50%.",
+      "または = salah satu."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C5",
+   "judul": "Petunjuk kerja dan aturan",
+   "tujuan": "Kamu bisa memahami urutan langkah dan larangan di petunjuk kerja.",
+   "pelajaran": [
+    {
+     "judul": "Urutan dan larangan",
+     "tujuan": "Kamu bisa mengurutkan 3–4 langkah kerja dari teks petunjuk.",
+     "istilah": [
+      "手順",
+      "必ず",
+      "前に",
+      "後で",
+      "次に"
+     ],
+     "poin": [
+      "Petunjuk memakai kata urutan: まず, 次{つぎ}に, 最後{さいご}に.",
+      "必{かなら}ず = wajib; 〜てはいけません = dilarang.",
+      "Perhatikan 〜前{まえ}に dan 〜後{あと}で: urutannya bisa dibalik dari urutan kalimat."
+     ],
+     "pola": [
+      {
+       "r": "まず → 次{つぎ}に → 最後{さいご}に",
+       "a": "Pertama → lalu → terakhir.",
+       "c": [
+        [
+         "まず、手{て}を洗{あら}います。",
+         "Pertama, cuci tangan."
+        ],
+        [
+         "最後{さいご}に、電気{でんき}を消{け}します。",
+         "Terakhir, matikan lampu."
+        ]
+       ],
+       "w": "それから juga berarti \"lalu\"."
+      },
+      {
+       "r": "A 前{まえ}に B · A 後{あと}で B",
+       "a": "B dilakukan sebelum A / sesudah A. Urutan kerja tidak selalu sama dengan urutan kalimat.",
+       "c": [
+        [
+         "作業{さぎょう}の前{まえ}に、手袋{てぶくろ}をします。",
+         "Sebelum kerja, pakai sarung tangan."
+        ],
+        [
+         "使{つか}った後{あと}で、元{もと}の場所{ばしょ}に戻{もど}します。",
+         "Setelah dipakai, kembalikan ke tempat semula."
+        ]
+       ],
+       "w": "「Aの前{まえ}にB」: B dikerjakan lebih dulu."
+      },
+      {
+       "r": "必{かなら}ず〜 · 〜てはいけません · 〜こと",
+       "a": "Wajib / dilarang / instruksi singkat (bentuk kamus + こと).",
+       "c": [
+        [
+         "必{かなら}ずヘルメットをかぶること。",
+         "Wajib memakai helm."
+        ],
+        [
+         "機械{きかい}を止{と}めないで掃除{そうじ}してはいけません。",
+         "Jangan membersihkan mesin tanpa mematikannya."
+        ]
+       ],
+       "w": "〜こと di akhir memo = perintah, bukan \"hal\"."
+      }
+     ],
+     "situasi": {
+      "tanya": "Petunjuk: 「掃除{そうじ}の前{まえ}に、必{かなら}ず機械{きかい}を止{と}めること。掃除{そうじ}が終{お}わった後{あと}で、リーダーに報告{ほうこく}すること。」 Urutkan: lapor, bersihkan, matikan mesin.",
+      "jawab": "Matikan mesin → bersihkan → lapor ke leader.",
+      "alasan": "掃除{そうじ}の前{まえ}に = sebelum bersih-bersih; 終{お}わった後{あと}で = sesudahnya."
+     },
+     "perintah": "Baca: 「ごみの出{だ}し方{かた}　まず、ごみを3つに分{わ}けます。次{つぎ}に、袋{ふくろ}に名前{なまえ}を書{か}きます。朝{あさ}8時{じ}までに出{だ}してください。夜{よる}出{だ}してはいけません。」 Lalu nilai pernyataannya.",
+     "cek": [
+      {
+       "q": "最初{さいしょ}に、袋{ふくろ}に名前{なまえ}を書{か}く。",
+       "a": false,
+       "why": "まず = memilah sampah dulu."
+      },
+      {
+       "q": "ごみは朝{あさ}8時{じ}より前{まえ}に出{だ}す。",
+       "a": true,
+       "why": "8時{じ}までに."
+      },
+      {
+       "q": "夜{よる}にごみを出{だ}してもいい。",
+       "a": false,
+       "why": "夜{よる}出{だ}してはいけません."
+      },
+      {
+       "q": "ごみを3種類{しゅるい}に分{わ}ける。",
+       "a": true,
+       "why": "3つに分{わ}けます."
+      }
+     ],
+     "ringkas": [
+      "まず → 次{つぎ}に → 最後{さいご}に.",
+      "Aの前{まえ}にB = B dulu.",
+      "〜こと = instruksi; 〜てはいけない = dilarang."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C6",
+   "judul": "Formulir dan data diri",
+   "tujuan": "Kamu bisa mengisi kolom formulir umum dalam bahasa Jepang.",
+   "pelajaran": [
+    {
+     "judul": "Isi kolom yang benar",
+     "tujuan": "Kamu bisa mencocokkan 8 judul kolom formulir dengan data yang diminta.",
+     "istilah": [
+      "氏名",
+      "住所",
+      "生年月日",
+      "性別",
+      "国籍",
+      "電話番号"
+     ],
+     "poin": [
+      "Formulir memakai kanji singkat: 氏名{しめい}, 住所{じゅうしょ}, 生年月日{せいねんがっぴ}.",
+      "フリガナ = tulis cara baca dengan katakana.",
+      "Tanggal Jepang: tahun/bulan/hari."
+     ],
+     "pola": [
+      {
+       "r": "氏名{しめい} · フリガナ · 国籍{こくせき} · 性別{せいべつ}",
+       "a": "Nama lengkap, cara baca (katakana), kewarganegaraan, jenis kelamin.",
+       "c": [
+        [
+         "氏名{しめい}：SITI AMINAH",
+         "Nama: Siti Aminah"
+        ],
+        [
+         "フリガナ：シティ　アミナ",
+         "Cara baca dalam katakana"
+        ]
+       ],
+       "w": "性別{せいべつ}: 男{おとこ} = laki-laki, 女{おんな} = perempuan."
+      },
+      {
+       "r": "生年月日{せいねんがっぴ} · 年{ねん}・月{がつ}・日{にち}",
+       "a": "Tanggal lahir ditulis tahun-bulan-hari.",
+       "c": [
+        [
+         "生年月日{せいねんがっぴ}：2001年{ねん}4月{がつ}15日{にち}",
+         "Lahir 15 April 2001"
+        ],
+        [
+         "2001/04/15",
+         "Format angka"
+        ]
+       ],
+       "w": "Kadang memakai tahun Jepang (令和{れいわ}, 平成{へいせい}); periksa kolomnya."
+      },
+      {
+       "r": "住所{じゅうしょ} · 電話番号{でんわばんごう} · 署名{しょめい}・印{いん}",
+       "a": "Alamat, nomor telepon, tanda tangan/cap.",
+       "c": [
+        [
+         "電話番号{でんわばんごう}：090-1234-5678",
+         "Nomor telepon"
+        ],
+        [
+         "署名{しょめい}：（サイン）",
+         "Tanda tangan"
+        ]
+       ],
+       "w": "記入{きにゅう}しないでください = jangan diisi (kolom petugas)."
+      }
+     ],
+     "situasi": {
+      "tanya": "Di formulir ada kolom 「※この欄{らん}は記入{きにゅう}しないでください」. Apa yang kamu lakukan dengan kolom itu?",
+      "jawab": "Dibiarkan kosong; kolom itu untuk petugas.",
+      "alasan": "記入{きにゅう}しないでください = tolong jangan diisi."
+     },
+     "perintah": "Pernyataan tentang kolom formulir. ○ = benar, × = salah.",
+     "cek": [
+      {
+       "q": "「氏名{しめい}」には、名前{なまえ}を書{か}く。",
+       "a": true,
+       "why": "氏名{しめい} = nama lengkap."
+      },
+      {
+       "q": "「生年月日{せいねんがっぴ}」には、今日{きょう}の日付{ひづけ}を書{か}く。",
+       "a": false,
+       "why": "Tanggal lahir."
+      },
+      {
+       "q": "「フリガナ」は、カタカナで読{よ}み方{かた}を書{か}く欄{らん}だ。",
+       "a": true,
+       "why": "Cara baca (katakana)."
+      },
+      {
+       "q": "「国籍{こくせき}」には、住{す}んでいる町{まち}を書{か}く。",
+       "a": false,
+       "why": "Kewarganegaraan, bukan kota tinggal."
+      }
+     ],
+     "ringkas": [
+      "氏名{しめい} nama; 住所{じゅうしょ} alamat; 生年月日{せいねんがっぴ} tanggal lahir.",
+      "フリガナ = katakana cara baca.",
+      "記入{きにゅう}しない = jangan diisi."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C7",
+   "judul": "Percakapan sopan di tempat kerja",
+   "tujuan": "Kamu bisa memilih ungkapan sopan yang tepat untuk 6 situasi kerja.",
+   "pelajaran": [
+    {
+     "judul": "Salam dan ungkapan kerja",
+     "tujuan": "Kamu bisa memilih ungkapan yang tepat saat datang, pulang, minta maaf, dan meminta izin.",
+     "istilah": [
+      "お疲れ様",
+      "失礼",
+      "申し訳",
+      "お先に"
+     ],
+     "poin": [
+      "Soal 会話{かいわ}と表現{ひょうげん} sering menguji ungkapan untuk situasi.",
+      "Tentukan dulu: bicara ke siapa (atasan/teman) dan situasinya.",
+      "Ungkapan tetap: hafalkan sebagai satu kesatuan."
+     ],
+     "pola": [
+      {
+       "r": "お疲{つか}れさまです · お先{さき}に失礼{しつれい}します",
+       "a": "Salam ke rekan kerja / pamit pulang lebih dulu.",
+       "c": [
+        [
+         "お疲{つか}れさまです。",
+         "(Salam ke rekan kerja)"
+        ],
+        [
+         "お先{さき}に失礼{しつれい}します。",
+         "Saya pulang duluan."
+        ]
+       ],
+       "w": "Dijawab: お疲{つか}れさまでした."
+      },
+      {
+       "r": "申{もう}し訳{わけ}ありません · すみません",
+       "a": "Minta maaf resmi (ke atasan/pelanggan) / biasa.",
+       "c": [
+        [
+         "遅{おく}れて、申{もう}し訳{わけ}ありません。",
+         "Maaf atas keterlambatan saya."
+        ],
+        [
+         "すみません、もう一度{いちど}お願{ねが}いします。",
+         "Maaf, tolong sekali lagi."
+        ]
+       ],
+       "w": "ごめん hanya untuk teman."
+      },
+      {
+       "r": "失礼{しつれい}します · よろしいですか",
+       "a": "Masuk/keluar ruangan dengan sopan; minta izin sopan.",
+       "c": [
+        [
+         "失礼{しつれい}します。",
+         "Permisi (masuk ruangan)."
+        ],
+        [
+         "今{いま}、よろしいですか？",
+         "Apakah sekarang ada waktu?"
+        ]
+       ],
+       "w": "いただきます/ごちそうさまでした untuk makan, bukan kerja."
+      }
+     ],
+     "situasi": {
+      "tanya": "Jam kerja selesai, rekan-rekan masih bekerja. Kamu mau pulang. Apa yang kamu ucapkan?",
+      "jawab": "お先{さき}に失礼{しつれい}します。",
+      "alasan": "Pamit pulang lebih dulu dari orang lain."
+     },
+     "perintah": "Apakah ungkapan ini tepat untuk situasinya? ○ = tepat, × = keliru.",
+     "cek": [
+      {
+       "q": "部屋{へや}に入{はい}るとき、「失礼{しつれい}します」と言{い}う。",
+       "a": true,
+       "why": "Permisi saat masuk ruangan."
+      },
+      {
+       "q": "店長{てんちょう}に遅刻{ちこく}を謝{あやま}るとき、「ごめんね」と言{い}う。",
+       "a": false,
+       "why": "Ke atasan: 申{もう}し訳{わけ}ありません."
+      },
+      {
+       "q": "先{さき}に帰{かえ}るとき、「お先{さき}に失礼{しつれい}します」と言{い}う。",
+       "a": true,
+       "why": "Pamit pulang lebih dulu."
+      },
+      {
+       "q": "仕事{しごと}を始{はじ}めるとき、「ごちそうさまでした」と言{い}う。",
+       "a": false,
+       "why": "ごちそうさまでした untuk selesai makan."
+      }
+     ],
+     "ringkas": [
+      "Pulang duluan: お先{さき}に失礼{しつれい}します.",
+      "Maaf ke atasan: 申{もう}し訳{わけ}ありません.",
+      "Masuk ruangan: 失礼{しつれい}します."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C8",
+   "judul": "Membaca teks yang lebih panjang",
+   "tujuan": "Kamu bisa menemukan inti teks 5–6 kalimat dengan strategi baca soal dulu.",
+   "pelajaran": [
+    {
+     "judul": "Strategi 読解{どっかい}",
+     "tujuan": "Kamu bisa memakai 3 langkah membaca untuk menjawab soal isi teks dalam waktu singkat.",
+     "istilah": [
+      "理由",
+      "気持ち",
+      "意見",
+      "最初",
+      "最後"
+     ],
+     "poin": [
+      "Baca pertanyaan dulu, baru teks.",
+      "Cari kata penyambung: でも (tapi), だから (jadi), それで (karena itu).",
+      "Perasaan/pendapat biasanya di kalimat terakhir."
+     ],
+     "pola": [
+      {
+       "r": "Langkah 1 · Baca soal dulu",
+       "a": "Tahu yang dicari (siapa, kapan, kenapa) sebelum membaca.",
+       "c": [
+        [
+         "なぜ〜か → cari 〜から / 〜ので",
+         "Kenapa → cari alasan"
+        ],
+        [
+         "何{なに}をしましたか → cari kata kerja ました",
+         "Melakukan apa → cari kata kerja lampau"
+        ]
+       ],
+       "w": "Jangan menerjemahkan seluruh teks kata per kata."
+      },
+      {
+       "r": "Langkah 2 · Kata penyambung",
+       "a": "でも/しかし = tapi (yang penting sesudahnya). だから/それで = jadi.",
+       "c": [
+        [
+         "高{たか}いです。でも、とても便利{べんり}です。",
+         "Mahal. Tapi sangat praktis. (inti: praktis)"
+        ],
+        [
+         "雨{あめ}でした。それで、家{いえ}にいました。",
+         "Hujan. Karena itu di rumah."
+        ]
+       ],
+       "w": "Isi setelah でも biasanya pendapat penulis."
+      },
+      {
+       "r": "Langkah 3 · Kalimat terakhir",
+       "a": "Perasaan dan kesimpulan penulis sering di akhir: 〜と思{おも}います, 〜たいです.",
+       "c": [
+        [
+         "また行{い}きたいと思{おも}います。",
+         "Saya ingin pergi lagi."
+        ],
+        [
+         "もっと頑張{がんば}ろうと思{おも}いました。",
+         "Saya jadi ingin berusaha lebih keras."
+        ]
+       ],
+       "w": "Soal 気持{きも}ち (perasaan) → cari kata sifat dan 〜たい di akhir."
+      }
+     ],
+     "situasi": {
+      "tanya": "「先月{せんげつ}、初{はじ}めて一人{ひとり}で病院{びょういん}に行{い}きました。日本語{にほんご}がよくわからなくて、とても心配{しんぱい}でした。でも、受付{うけつけ}の人{ひと}がゆっくり話{はな}してくれました。今{いま}は、一人{ひとり}でも大丈夫{だいじょうぶ}だと思{おも}います。」 Bagaimana perasaan penulis sekarang?",
+      "jawab": "Merasa sudah bisa sendiri (tidak khawatir lagi).",
+      "alasan": "でも mengubah arah; kalimat terakhir: 大丈夫{だいじょうぶ}だと思{おも}います."
+     },
+     "perintah": "Baca teks di langkah Situasi lagi bila perlu, lalu nilai pernyataannya.",
+     "cek": [
+      {
+       "q": "この人{ひと}は、病院{びょういん}に友{とも}だちと行{い}った。",
+       "a": false,
+       "why": "一人{ひとり}で = sendirian."
+      },
+      {
+       "q": "病院{びょういん}に行{い}く前{まえ}、この人{ひと}は心配{しんぱい}だった。",
+       "a": true,
+       "why": "とても心配{しんぱい}でした."
+      },
+      {
+       "q": "受付{うけつけ}の人{ひと}は、ゆっくり話{はな}してくれた。",
+       "a": true,
+       "why": "ゆっくり話{はな}してくれました."
+      },
+      {
+       "q": "今{いま}も、一人{ひとり}で病院{びょういん}に行{い}くのが心配{しんぱい}だ。",
+       "a": false,
+       "why": "Sekarang: 大丈夫{だいじょうぶ}だと思{おも}います."
+      }
+     ],
+     "ringkas": [
+      "Baca soal dulu.",
+      "Inti sering setelah でも.",
+      "Perasaan/kesimpulan di akhir."
+     ]
+    }
    ]
   }
+ ],
+ "urut": [
+  "A1",
+  "B1",
+  "B2",
+  "B5",
+  "B6",
+  "C1",
+  "A7",
+  "B3",
+  "B7",
+  "C4",
+  "B8",
+  "A2",
+  "A4",
+  "B4",
+  "B9",
+  "B11",
+  "B12",
+  "C2",
+  "B13",
+  "B14",
+  "A3",
+  "A6",
+  "B10",
+  "B15",
+  "C3",
+  "C7",
+  "B17",
+  "C6",
+  "A5",
+  "B16",
+  "B18",
+  "B19",
+  "C5",
+  "B22",
+  "B23",
+  "B24",
+  "A8",
+  "B20",
+  "A10",
+  "B21",
+  "A9",
+  "B25",
+  "B26",
+  "C8"
  ]
 }
