@@ -130,10 +130,13 @@ Jujur dulu: **isi yang bisa dibaca di layar selalu bisa disalin**, minimal difot
 
 ## 8. Isi yang sudah dibuat
 
-- `konten/ssw/koukuu-gh-istilah.js`: istilah kerja bab A2 dan A3 (pilot). Formatnya sama dengan `web/assets/kosakata-ssw.js`, ditambah kode bab di kolom ke-6. Dipindah ke server di Tahap 2.
+- `konten/ssw/koukuu-gh-istilah.js`: **170 istilah kerja untuk 14 bab** (A1:9 A2:12 A3:6 A4:15 A5:9 A6:16 A7:12 B1:14 B2:12 B3:16 B4:12 B5:11 B6:14 B7:12). Format sama dengan `web/assets/kosakata-ssw.js`, plus kode bab di kolom ke-6. Ukuran ±14 KB setelah dikompres. Semua PERLU DICEK.
+- Penulisan istilah dalam katakana mengikuti kebiasaan umum (マーシャラー, ドーリー, ローダー). Teks resmi menulis tanpa ー di akhir (マーシャラ, ドーリ); ini dicatat di kolom asal kata.
+- Istilah yang sering salah arti diberi peringatan, misalnya 天地無用 (artinya JANGAN dibalik) dan 旅客機 (pesawat penumpang, bukan "penumpang").
+- `tools/cek-istilah.mjs`: cek otomatis untuk semua data istilah. Yang dicek: format, kolom kosong, bacaan harus kana, furigana di setiap kanji contoh, duplikat, panjang teks (arti ≤ 80 huruf, asal kata ≤ 140 huruf), dan kode bab. Jalankan `node tools/cek-istilah.mjs` setiap kali menambah istilah.
 
 ## 9. Urutan kerja berikutnya
 
-1. Istilah kerja bab A1, A4–A7, B1–B7 (target ±150 istilah).
+1. Pemilik mengecek istilah (mulai dari A2 dan A3).
 2. Soal ○× 10 per bab, plus ujian latihan campuran 40 soal.
 3. Halaman Modul dengan pilot bab A3.
