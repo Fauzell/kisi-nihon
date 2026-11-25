@@ -327,7 +327,7 @@ window.KN_DATA = function(tr){
     ["Bisa latihan gratis?", "無料で練習できる？", "Can I practise for free?"],
     ["Bisa. Daftar gratis, dapat 20 soal kosakata per hari dan 2 demo Simulasi JFT.", "できます。無料登録で、語彙問題が1日20問、JFT模擬試験のデモが2回分使えます。", "Yes. Sign up for free to get 20 vocabulary questions a day and 2 JFT mock test demos."],
     ["Bayarnya langganan?", "支払いは月額制？", "Is it a subscription?"],
-    ["Nggak. Sekali bayar, akses selamanya, mulai Rp35.000.", "いいえ。一度の支払いでずっと使えます。35,000ルピアから。", "No. Pay once, keep access forever, from Rp35,000."],
+    ["Nggak. Sekali bayar, akses selamanya. Harga lengkapnya ada di halaman Paket.", "いいえ。一度の支払いでずっと使えます。料金はパックのページで確認できます。", "No. Pay once, keep access forever. See the Packages page for prices."],
     ["Ada latihan buat ujian skill SSW?", "特定技能の技能試験の練習はある？", "Is there practice for the SSW skills test?"],
     ["Ada Paket Materi per bidang SSW. Istilah kerja Kaigo (介護) sudah siap, bidang lain menyusul.", "分野別の教材パックがあります。介護の仕事用語は準備済み、ほかの分野は順次追加します。", "Yes, a Materials Package for each SSW field. Kaigo (介護) work terms are ready, other fields are coming."],
     ["Bisa dipakai di laptop?", "パソコンでも使える？", "Can I use it on a laptop?"],
