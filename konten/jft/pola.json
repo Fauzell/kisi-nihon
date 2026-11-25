@@ -2,8 +2,8 @@
  "_catatan": "Kartu pola untuk langkah Penjelasan modul JFT. Per pola: r = rumus, a = arti sederhana, c = contoh [Jepang, Indonesia], w = awas (kesalahan umum). Dasar: worked examples (Sweller), segmenting/signaling (Mayer), contoh kontras. PERLU DICEK.",
  "B1": [
   {
-   "r": "N1 は N2 です",
-   "a": "N1 adalah N2. は (dibaca \"wa\") menandai topik: \"soal N1, ...\". です menutup kalimat dengan sopan.",
+   "r": "[benda 1] は [benda 2] です",
+   "a": "[benda 1] adalah [benda 2]. は (dibaca \"wa\") menandai topik: \"soal [benda 1], ...\". です menutup kalimat dengan sopan.",
    "c": [
     [
      "私{わたし}はリナです。",
@@ -17,7 +17,7 @@
    "w": "は ditulis dengan huruf は tapi dibaca \"wa\" kalau jadi partikel."
   },
   {
-   "r": "N じゃないです / N ですか",
+   "r": "[benda] じゃないです / [benda] ですか",
    "a": "Sangkal: ganti です jadi じゃないです. Bertanya: tambah か di akhir, tanpa mengubah urutan kata.",
    "c": [
     [
@@ -49,8 +49,8 @@
  ],
  "B2": [
   {
-   "r": "N が好{す}きです",
-   "a": "Suka N. Hal yang disukai ditandai が. Tidak suka: N は好{す}きじゃないです.",
+   "r": "[benda] が好{す}きです",
+   "a": "Suka [benda]. Hal yang disukai ditandai が. Tidak suka: [benda] は好{す}きじゃないです.",
    "c": [
     [
      "私{わたし}は魚{さかな}が好{す}きです。",
@@ -64,7 +64,7 @@
    "w": "Bukan 肉{にく}を好{す}きです. 好{す}き adalah kata sifat, jadi pakai が."
   },
   {
-   "r": "N を V-ます / V-ません",
+   "r": "[benda] を [kata kerja]ます / [kata kerja]ません",
    "a": "を menandai benda yang dikenai kerja (objek). Sangkal: ます → ません. あまり + ません = jarang.",
    "c": [
     [
@@ -79,7 +79,7 @@
    "w": "を dibaca \"o\"."
   },
   {
-   "r": "N(、jumlah) ください / N にします",
+   "r": "[benda](、jumlah) ください / [benda] にします",
    "a": "Memesan: ください = tolong beri. Memilih menu: にします = saya pilih.",
    "c": [
     [
@@ -96,8 +96,8 @@
  ],
  "B3": [
   {
-   "r": "[tempat] に N があります / います",
-   "a": "Di [tempat] ada N. あります untuk benda mati dan tumbuhan, います untuk orang dan hewan.",
+   "r": "[tempat] に [benda] があります / います",
+   "a": "Di [tempat] ada [benda]. あります untuk benda mati dan tumbuhan, います untuk orang dan hewan.",
    "c": [
     [
      "部屋{へや}に机{つくえ}があります。",
@@ -111,8 +111,8 @@
    "w": "Orang tidak memakai あります."
   },
   {
-   "r": "N は [N] の 中{なか}/上{うえ}/前{まえ} に あります",
-   "a": "Menunjukkan letak: N ada di dalam/atas/depan ...",
+   "r": "[benda] は [N] の 中{なか}/上{うえ}/前{まえ} に あります",
+   "a": "Menunjukkan letak: [benda] ada di dalam/atas/depan ...",
    "c": [
     [
      "はさみは引{ひ}き出{だ}しの中{なか}にあります。",
@@ -126,8 +126,8 @@
    "w": "Urutannya: benda patokan + の + posisi + に."
   },
   {
-   "r": "い-adj / な-adj",
-   "a": "Kata sifat ada dua jenis. い-adj berakhiran い (広{ひろ}い); な-adj tidak (静{しず}か). Sangkalnya beda.",
+   "r": "kata sifat-い / kata sifat-な",
+   "a": "Kata sifat ada dua jenis. kata sifat-い berakhiran い (広{ひろ}い); kata sifat-な tidak (静{しず}か). Sangkalnya beda.",
    "c": [
     [
      "寮{りょう}は広{ひろ}くないです。",
@@ -138,12 +138,12 @@
      "Kamarnya tidak tenang."
     ]
    ],
-   "w": "い-adj: い → くない. な-adj: + じゃない. Jangan 静{しず}かくない."
+   "w": "kata sifat-い: い → くない. kata sifat-な: + じゃない. Jangan 静{しず}かくない."
   }
  ],
  "B4": [
   {
-   "r": "[jam] に V-ます / ごろ",
+   "r": "[jam] に [kata kerja]ます / ごろ",
    "a": "に = pada (jam tertentu). ごろ = sekitar.",
    "c": [
     [
@@ -173,8 +173,8 @@
    "w": "Pasangannya から〜まで, bukan から〜に."
   },
   {
-   "r": "V-てください / 借{か}りてもいいですか",
-   "a": "Minta tolong: V-てください. Minta izin meminjam: 借{か}りてもいいですか. 貸{か}す = meminjamkan (dia yang memberi), 借{か}りる = meminjam (kamu yang menerima).",
+   "r": "[kata kerja-て]ください / 借{か}りてもいいですか",
+   "a": "Minta tolong: [kata kerja-て]ください. Minta izin meminjam: 借{か}りてもいいですか. 貸{か}す = meminjamkan (dia yang memberi), 借{か}りる = meminjam (kamu yang menerima).",
    "c": [
     [
      "ちょっと手伝{てつだ}ってください。",
@@ -205,7 +205,7 @@
    "w": "あまり dan 全然{ぜんぜん} wajib dengan bentuk sangkal (ません)."
   },
   {
-   "r": "[orang] と [tempat] で V-ます",
+   "r": "[orang] と [tempat] で [kata kerja]ます",
    "a": "と = bersama (orang). で = di (tempat terjadinya kegiatan).",
    "c": [
     [
@@ -220,8 +220,8 @@
    "w": "Tempat kegiatan pakai で; tempat keberadaan (ada/tinggal) pakai に."
   },
   {
-   "r": "V-ませんか / V-ましょう / V(ます)に行{い}きます",
-   "a": "Mengajak dengan sopan: V-ませんか. Menyetujui atau ajak bersama: V-ましょう. Pergi untuk melakukan: buang ます + に行{い}きます.",
+   "r": "[kata kerja]ませんか / [kata kerja]ましょう / [kata kerja tanpa ます]に行{い}きます",
+   "a": "Mengajak dengan sopan: [kata kerja]ませんか. Menyetujui atau ajak bersama: [kata kerja]ましょう. Pergi untuk melakukan: buang ます + に行{い}きます.",
    "c": [
     [
      "いっしょに映画{えいが}を見{み}に行{い}きませんか？",
@@ -232,12 +232,12 @@
      "Ya, ayo pergi."
     ]
    ],
-   "w": "V-ませんか bentuknya sangkal tapi artinya ajakan, bukan larangan."
+   "w": "[kata kerja]ませんか bentuknya sangkal tapi artinya ajakan, bukan larangan."
   }
  ],
  "B6": [
   {
-   "r": "N で 行{い}きます / 来{き}ます",
+   "r": "[benda] で 行{い}きます / 来{き}ます",
    "a": "で = dengan/naik (alat transportasi).",
    "c": [
     [
@@ -252,7 +252,7 @@
    "w": "Jalan kaki: 歩{ある}いて行{い}きます (bukan 足{あし}で)."
   },
   {
-   "r": "N に 乗{の}ります / N を 降{お}ります",
+   "r": "[benda] に 乗{の}ります / [benda] を 降{お}ります",
    "a": "Naik ke kendaraan pakai に; turun dari kendaraan pakai を.",
    "c": [
     [
@@ -267,7 +267,7 @@
    "w": "Bukan バスを乗{の}ります."
   },
   {
-   "r": "[waktu] かかります / この N は [tempat] に行{い}きますか",
+   "r": "[waktu] かかります / この [benda] は [tempat] に行{い}きますか",
    "a": "かかります = butuh (waktu/biaya). Memastikan tujuan kendaraan: この〜は〜に行{い}きますか.",
    "c": [
     [
@@ -284,7 +284,7 @@
  ],
  "B7": [
   {
-   "r": "これ / この + N",
+   "r": "これ / この + [benda]",
    "a": "これ, それ, あれ berdiri sendiri (ini, itu). この, その, あの harus diikuti benda (... ini).",
    "c": [
     [
@@ -299,8 +299,8 @@
    "w": "このはいくらですか salah: この harus diikuti benda."
   },
   {
-   "r": "N がほしいんですが…",
-   "a": "Saya mencari/perlu N. んですが membuat kalimat lembut, mengundang bantuan.",
+   "r": "[benda] がほしいんですが…",
+   "a": "Saya mencari/perlu [benda]. んですが membuat kalimat lembut, mengundang bantuan.",
    "c": [
     [
      "電池{でんち}がほしいんですが…。",
@@ -314,7 +314,7 @@
    "w": "Yang diinginkan ditandai が, bukan を."
   },
   {
-   "r": "adj + ですね / N ずつ",
+   "r": "kata sifat + ですね / [benda] ずつ",
    "a": "Memberi komentar: すてきですね (bagus, ya). ずつ = masing-masing.",
    "c": [
     [
@@ -326,12 +326,12 @@
      "Minta masing-masing 2."
     ]
    ],
-   "w": "い-adj sangkal: 高{たか}くないです (bukan 高{たか}いじゃないです)."
+   "w": "kata sifat-い sangkal: 高{たか}くないです (bukan 高{たか}いじゃないです)."
   }
  ],
  "B8": [
   {
-   "r": "V-ました / V-ませんでした",
+   "r": "[kata kerja]ました / [kata kerja]ませんでした",
    "a": "Bentuk lampau kata kerja. どこにも/何{なに}も + sangkal = tidak ke mana pun/tidak apa pun.",
    "c": [
     [
@@ -346,8 +346,8 @@
    "w": "Lampau sangkal: ませんでした."
   },
   {
-   "r": "い-adj かったです / な-adj・N でした",
-   "a": "Kesan masa lalu. い-adj: buang い + かったです. な-adj dan benda: + でした.",
+   "r": "kata sifat-い かったです / kata sifat-な・[benda] でした",
+   "a": "Kesan masa lalu. kata sifat-い: buang い + かったです. kata sifat-な dan benda: + でした.",
    "c": [
     [
      "旅行{りょこう}は楽{たの}しかったです。",
@@ -361,7 +361,7 @@
    "w": "楽{たの}しいでした salah. Pengecualian: いい → よかったです."
   },
   {
-   "r": "V(ます)たいです + それから / でも",
+   "r": "[kata kerja tanpa ます]たいです + それから / でも",
    "a": "Ingin: buang ます + たいです. Sambung cerita: それから (lalu), それに (selain itu), でも (tapi).",
    "c": [
     [
@@ -378,7 +378,7 @@
  ],
  "B9": [
   {
-   "r": "V-ています (kebiasaan/pekerjaan)",
+   "r": "[kata kerja-て]います (kebiasaan/pekerjaan)",
    "a": "Bentuk て + います untuk pekerjaan atau kebiasaan sekarang.",
    "c": [
     [
@@ -393,8 +393,8 @@
    "w": "Bentuk て: 働{はたら}く → 働{はたら}いて, 習{なら}う → 習{なら}って."
   },
   {
-   "r": "V-て [lama] になります",
-   "a": "Sudah [lama] sejak melakukan V.",
+   "r": "[kata kerja-て] [lama] になります",
+   "a": "Sudah [lama] sejak melakukan kata kerja.",
    "c": [
     [
      "日本{にほん}に来{き}て1年{ねん}になります。",
@@ -408,8 +408,8 @@
    "w": "Lamanya diletakkan sebelum になります."
   },
   {
-   "r": "V-ることです / V-るのが好{す}きです / N ができます",
-   "a": "Kata kerja jadi benda: bentuk kamus + こと/の. Bisa (bahasa/olahraga): N ができます.",
+   "r": "[kata kerja bentuk kamus]ことです / [kata kerja bentuk kamus]のが好{す}きです / [benda] ができます",
+   "a": "Kata kerja jadi benda: bentuk kamus + こと/の. Bisa (bahasa/olahraga): [benda] ができます.",
    "c": [
     [
      "趣味{しゅみ}は映画{えいが}を見{み}ることです。",
@@ -425,8 +425,8 @@
  ],
  "B10": [
   {
-   "r": "い-adj くなります / な-adj・N になります",
-   "a": "Menjadi. い-adj: い → く + なります. な-adj dan benda: + になります.",
+   "r": "kata sifat-い くなります / kata sifat-な・[benda] になります",
+   "a": "Menjadi. kata sifat-い: い → く + なります. kata sifat-な dan benda: + になります.",
    "c": [
     [
      "冬{ふゆ}はとても寒{さむ}くなります。",
@@ -437,10 +437,10 @@
      "Kamarnya jadi bersih."
     ]
    ],
-   "w": "きれい adalah な-adj walau berakhiran い: きれいになる."
+   "w": "きれい adalah kata sifat-な walau berakhiran い: きれいになる."
   },
   {
-   "r": "S1 から、S2 / いちばん",
+   "r": "[kalimat 1] から、[kalimat 2] / いちばん",
    "a": "から = karena (alasan di depan). いちばん = paling.",
    "c": [
     [
@@ -455,8 +455,8 @@
    "w": "Urutan: alasan dulu, baru akibat."
   },
   {
-   "r": "V-ています (sedang) / 〜でしょう",
-   "a": "V-ています juga berarti sedang terjadi. でしょう = mungkin/perkiraan (ramalan cuaca).",
+   "r": "[kata kerja-て]います (sedang) / 〜でしょう",
+   "a": "[kata kerja-て]います juga berarti sedang terjadi. でしょう = mungkin/perkiraan (ramalan cuaca).",
    "c": [
     [
      "雨{あめ}が降{ふ}っています。",
@@ -472,7 +472,7 @@
  ],
  "B11": [
   {
-   "r": "い-adj くて、〜 / な-adj・N で、〜",
+   "r": "kata sifat-い くて、〜 / kata sifat-な・[benda] で、〜",
    "a": "Menyambung dua sifat: \"... dan ...\".",
    "c": [
     [
@@ -484,11 +484,11 @@
      "Kota ini ramai dan praktis."
     ]
    ],
-   "w": "安{やす}いで salah. い-adj: い → くて."
+   "w": "安{やす}いで salah. kata sifat-い: い → くて."
   },
   {
-   "r": "〜けど、〜 / V-ることができます",
-   "a": "けど = tapi. V-ることができます = bisa melakukan V.",
+   "r": "〜けど、〜 / [kata kerja bentuk kamus]ことができます",
+   "a": "けど = tapi. [kata kerja bentuk kamus]ことができます = bisa melakukan kata kerja.",
    "c": [
     [
      "駅{えき}は遠{とお}いけど、便利{べんり}です。",
@@ -499,10 +499,10 @@
      "Bisa melihat bunga."
     ]
    ],
-   "w": "な-adj/N + だけど: 不便{ふべん}だけど."
+   "w": "kata sifat-な/[benda] + だけど: 不便{ふべん}だけど."
   },
   {
-   "r": "V-て、V-てください (arah)",
+   "r": "[kata kerja-て]、[kata kerja-て]ください (arah)",
    "a": "Langkah demi langkah disambung bentuk て. Belok: [tempat] を [arah] に曲{ま}がる.",
    "c": [
     [
@@ -519,8 +519,8 @@
  ],
  "B12": [
   {
-   "r": "N はどうですか / N でもいいですか",
-   "a": "Mengusulkan waktu: N はどうですか. Minta alternatif dengan sopan: N でもいいですか.",
+   "r": "[benda] はどうですか / [benda] でもいいですか",
+   "a": "Mengusulkan waktu: [benda] はどうですか. Minta alternatif dengan sopan: [benda] でもいいですか.",
    "c": [
     [
      "6時{じ}はどうですか？",
@@ -534,7 +534,7 @@
    "w": "でも di sini artinya \"juga boleh\", bukan \"tapi\"."
   },
   {
-   "r": "N で、〜 (alasan)",
+   "r": "[benda] で、〜 (alasan)",
    "a": "Benda penyebab + で.",
    "c": [
     [
@@ -549,7 +549,7 @@
    "w": "Hanya untuk penyebab berupa benda/kejadian."
   },
   {
-   "r": "V-て、〜 (alasan)",
+   "r": "[kata kerja-て]、〜 (alasan)",
    "a": "Kejadian penyebab disambung bentuk て.",
    "c": [
     [
@@ -566,8 +566,8 @@
  ],
  "B13": [
   {
-   "r": "N1 は N2 が + adj",
-   "a": "Soal N1, bagian N2-nya bersifat ... (menjelaskan bagian dari sesuatu).",
+   "r": "[benda 1] は [benda 2] が + kata sifat",
+   "a": "Soal [benda 1], bagian [benda 2]-nya bersifat ... (menjelaskan bagian dari sesuatu).",
    "c": [
     [
      "日本語{にほんご}は漢字{かんじ}が難{むずか}しいです。",
@@ -581,8 +581,8 @@
    "w": "は untuk topik besar, が untuk bagian yang dinilai."
   },
   {
-   "r": "V(ます)方{かた} / V-てもらえませんか",
-   "a": "Cara melakukan: buang ます + 方{かた}. Minta tolong sangat sopan: V-てもらえませんか.",
+   "r": "[kata kerja tanpa ます]方{かた} / [kata kerja-て]もらえませんか",
+   "a": "Cara melakukan: buang ます + 方{かた}. Minta tolong sangat sopan: [kata kerja-て]もらえませんか.",
    "c": [
     [
      "読{よ}み方{かた}を教{おし}えてもらえませんか？",
@@ -596,7 +596,7 @@
    "w": "書{か}く方{かた} salah; yang benar 書{か}き方{かた}."
   },
   {
-   "r": "N の / い-adj / な-adj な + とき",
+   "r": "[benda] の / kata sifat-い / kata sifat-な な + とき",
    "a": "Waktu ... (saat).",
    "c": [
     [
@@ -608,12 +608,12 @@
      "Saat senggang saya masak."
     ]
    ],
-   "w": "な-adj butuh な: 暇{ひま}なとき."
+   "w": "kata sifat-な butuh な: 暇{ひま}なとき."
   }
  ],
  "B14": [
   {
-   "r": "N1 と N2、どっちがいいですか / N のほうがいいです",
+   "r": "[benda 1] と [benda 2]、どっちがいいですか / [benda] のほうがいいです",
    "a": "Memilih dari dua: どっち = yang mana. のほう = pihak/yang ... .",
    "c": [
     [
@@ -628,7 +628,7 @@
    "w": "Kalau bebas: 何{なん}でもいいです."
   },
   {
-   "r": "adj (tanpa い / な) + そうです",
+   "r": "kata sifat (tanpa い / な) + そうです",
    "a": "Kelihatannya ... (dari penglihatan, belum dicoba).",
    "c": [
     [
@@ -643,7 +643,7 @@
    "w": "い dibuang: おいしいそう salah. いい → よさそう."
   },
   {
-   "r": "V-てみます",
+   "r": "[kata kerja-て]みます",
    "a": "Mencoba melakukan.",
    "c": [
     [
@@ -660,7 +660,7 @@
  ],
  "B15": [
   {
-   "r": "S + んですが…",
+   "r": "[kalimat] + んですが…",
    "a": "Melapor masalah atau memulai permintaan dengan lembut.",
    "c": [
     [
@@ -675,7 +675,7 @@
    "w": "Sebelum んです pakai bentuk biasa: つかない (bukan つきません)."
   },
   {
-   "r": "V-てもいいでしょうか / V-なければなりません",
+   "r": "[kata kerja-て]もいいでしょうか / [kata kerja]なければなりません",
    "a": "Minta izin sangat sopan. Wajib: bentuk ない, buang い + ければなりません.",
    "c": [
     [
@@ -690,8 +690,8 @@
    "w": "行{い}く → 行{い}かない → 行{い}かなければ."
   },
   {
-   "r": "V-ると、〜",
-   "a": "Kalau melakukan V, pasti terjadi ... (sebab-akibat tetap, misal mesin).",
+   "r": "[kata kerja bentuk kamus]と、〜",
+   "a": "Kalau melakukan kata kerja, pasti terjadi ... (sebab-akibat tetap, misal mesin).",
    "c": [
     [
      "このボタンを押{お}すと、コピーが始{はじ}まります。",
@@ -722,7 +722,7 @@
    "w": "Bagian tubuh yang sakit ditandai が."
   },
   {
-   "r": "V-る前{まえ}に / V-たあと(で) / V-ないでください",
+   "r": "[kata kerja bentuk kamus]前{まえ}に / [kata kerja-た]あと(で) / [kata kerja-ない]でください",
    "a": "Sebelum: bentuk kamus + 前{まえ}に. Sesudah: bentuk た + あと. Jangan: bentuk ない + でください.",
    "c": [
     [
@@ -737,7 +737,7 @@
    "w": "寝{ね}た前{まえ}に salah: \"sebelum\" selalu bentuk kamus."
   },
   {
-   "r": "V-るようにしています / V-すぎます",
+   "r": "[kata kerja bentuk kamus]ようにしています / [kata kerja tanpa ます]すぎます",
    "a": "Membiasakan diri. すぎます = terlalu.",
    "c": [
     [
@@ -749,7 +749,7 @@
      "Kemarin saya makan terlalu banyak."
     ]
    ],
-   "w": "Tidak melakukan: V-ないようにしています."
+   "w": "Tidak melakukan: [kata kerja-ない]ようにしています."
   }
  ],
  "B17": [
@@ -769,7 +769,7 @@
    "w": "Orang lain memberi aku: くれる, bukan あげる."
   },
   {
-   "r": "Bentuk biasa + N",
+   "r": "Bentuk biasa + [benda]",
    "a": "Kalimat menerangkan benda, diletakkan di depan benda.",
    "c": [
     [
@@ -784,7 +784,7 @@
    "w": "Pakai bentuk biasa (くれた), bukan くれました."
   },
   {
-   "r": "S + そうです / と思{おも}います / と言{い}っていました",
+   "r": "[kalimat] + そうです / と思{おも}います / と言{い}っていました",
    "a": "Kabarnya ... / Saya pikir ... / (Dia) bilang ... .",
    "c": [
     [
@@ -801,8 +801,8 @@
  ],
  "B18": [
   {
-   "r": "N1 という N2 / V-たばかりです",
-   "a": "N2 yang bernama N1. Baru saja melakukan: bentuk た + ばかりです.",
+   "r": "[benda 1] という [benda 2] / [kata kerja-た]ばかりです",
+   "a": "[benda 2] yang bernama [benda 1]. Baru saja melakukan: bentuk た + ばかりです.",
    "c": [
     [
      "ウォノソボという町{まち}です。",
@@ -816,7 +816,7 @@
    "w": "ばかり menempel pada bentuk た: 来{き}た, bukan 来{く}る."
   },
   {
-   "r": "V-ている + 人{ひと} / N1 は N2 が〜",
+   "r": "[kata kerja-て]いる + 人{ひと} / [benda 1] は [benda 2] が〜",
    "a": "Menunjuk orang dari kegiatan atau cirinya.",
    "c": [
     [
@@ -831,8 +831,8 @@
    "w": "Memakai: 帽子{ぼうし}をかぶる, 眼鏡{めがね}をかける, 服{ふく}を着{き}る."
   },
   {
-   "r": "S し、S / V-ていました",
-   "a": "し = menderetkan alasan. V-ていました = dulu (sedang) melakukan.",
+   "r": "[kalimat] し、[kalimat] / [kata kerja-て]いました",
+   "a": "し = menderetkan alasan. [kata kerja-て]いました = dulu (sedang) melakukan.",
    "c": [
     [
      "優{やさ}しいし、まじめだし、いい人{ひと}です。",
@@ -843,12 +843,12 @@
      "Dulu saya bekerja di hotel."
     ]
    ],
-   "w": "な-adj/N + だし: まじめだし."
+   "w": "kata sifat-な/[benda] + だし: まじめだし."
   }
  ],
  "B19": [
   {
-   "r": "S1 ので、S2",
+   "r": "[kalimat 1] ので、[kalimat 2]",
    "a": "Karena ... (lebih sopan dan lembut dari から).",
    "c": [
     [
@@ -860,11 +860,11 @@
      "Karena naik mobil, saya tidak bisa minum."
     ]
    ],
-   "w": "な-adj/N + なので: 休{やす}みなので."
+   "w": "kata sifat-な/[benda] + なので: 休{やす}みなので."
   },
   {
-   "r": "V-て / V-ないで (cara) / V-てから",
-   "a": "V-て = dengan cara; V-ないで = tanpa; V-てから = setelah.",
+   "r": "[kata kerja-て] / [kata kerja-ない]で (cara) / [kata kerja-て]から",
+   "a": "[kata kerja-て] = dengan cara; [kata kerja-ない]で = tanpa; [kata kerja-て]から = setelah.",
    "c": [
     [
      "つゆにつけて食{た}べてください。",
@@ -878,8 +878,8 @@
    "w": "洗{あら}う → 洗{あら}って (bukan 洗{あら}うて)."
   },
   {
-   "r": "V-ちゃだめです / Sよね",
-   "a": "Larangan santai (= V-てはいけません). よね = memastikan.",
+   "r": "[kata kerja]ちゃだめです / [kalimat]よね",
+   "a": "Larangan santai (= [kata kerja-て]はいけません). よね = memastikan.",
    "c": [
     [
      "ここで吸{す}っちゃだめです。",
@@ -895,8 +895,8 @@
  ],
  "B20": [
   {
-   "r": "N なら、〜がおすすめです",
-   "a": "Kalau soal N, yang direkomendasikan ... .",
+   "r": "[benda] なら、〜がおすすめです",
+   "a": "Kalau soal [benda], yang direkomendasikan ... .",
    "c": [
     [
      "この近{ちか}くなら、あの店{みせ}がおすすめです。",
@@ -925,7 +925,7 @@
    "w": "入{はい}る adalah grup 1: 入{はい}れる (bukan 入{はい}れられる)."
   },
   {
-   "r": "V-たほうがいいです / V-るつもりです",
+   "r": "[kata kerja-た]ほうがいいです / [kata kerja bentuk kamus]つもりです",
    "a": "Saran: bentuk た + ほうがいい. Jangan: bentuk ない + ほうがいい. Rencana: bentuk kamus + つもりです.",
    "c": [
     [
@@ -942,7 +942,7 @@
  ],
  "B21": [
   {
-   "r": "V-たら、〜",
+   "r": "[kata kerja-た]ら、〜",
    "a": "Kalau/setelah ... (bentuk た + ら).",
    "c": [
     [
@@ -957,7 +957,7 @@
    "w": "Bentuk た dulu: 降{ふ}る → 降{ふ}った → 降{ふ}ったら."
   },
   {
-   "r": "もう V-ました / まだ V-ていません",
+   "r": "もう [kata kerja]ました / まだ [kata kerja-て]いません",
    "a": "Sudah / belum.",
    "c": [
     [
@@ -989,7 +989,7 @@
  ],
  "B22": [
   {
-   "r": "V-てはいけません / V-なくちゃ",
+   "r": "[kata kerja-て]はいけません / [kata kerja]なくちゃ",
    "a": "Tidak boleh. Harus (santai): bentuk ない, buang い + くちゃ.",
    "c": [
     [
@@ -1001,10 +1001,10 @@
      "Harus buang sampah."
     ]
    ],
-   "w": "Boleh = V-てもいいです; tidak boleh = V-てはいけません."
+   "w": "Boleh = [kata kerja-て]もいいです; tidak boleh = [kata kerja-て]はいけません."
   },
   {
-   "r": "V-るように / V-ないように",
+   "r": "[kata kerja bentuk kamus]ように / [kata kerja-ない]ように",
    "a": "Supaya (tidak) ... .",
    "c": [
     [
@@ -1019,7 +1019,7 @@
    "w": "Sebelum ように biasanya kata kerja yang tidak disengaja (bisa, tidak mampet)."
   },
   {
-   "r": "N しか + sangkal / V(ます)ながら",
+   "r": "[benda] しか + sangkal / [kata kerja tanpa ます]ながら",
    "a": "しか〜ない = hanya (terasa sedikit). ながら = sambil.",
    "c": [
     [
@@ -1036,7 +1036,7 @@
  ],
  "B23": [
   {
-   "r": "〜すぎます / V(ます)やすい・にくい",
+   "r": "〜すぎます / [kata kerja tanpa ます]やすい・にくい",
    "a": "Terlalu ... . Mudah/sulit dilakukan.",
    "c": [
     [
@@ -1066,7 +1066,7 @@
    "w": "のほう menempel pada yang \"lebih\"."
   },
   {
-   "r": "V-てしまいました / pasif kena",
+   "r": "[kata kerja-て]しまいました / pasif kena",
    "a": "Tidak sengaja/menyesal. Pasif \"kena\": 盗{ぬす}まれました = kecurian.",
    "c": [
     [
@@ -1078,12 +1078,12 @@
      "Sepeda saya dicuri."
     ]
    ],
-   "w": "Pasif kena: (私{わたし}は) N を V-られました."
+   "w": "Pasif kena: (私{わたし}は) [benda] を [kata kerja]られました."
   }
  ],
  "B24": [
   {
-   "r": "V-てあります",
+   "r": "[kata kerja-て]あります",
    "a": "Sudah disiapkan/dalam keadaan hasil perbuatan orang.",
    "c": [
     [
@@ -1098,7 +1098,7 @@
    "w": "Bedakan: 開{あ}いています (terbuka sendiri) vs 開{あ}けてあります (sengaja dibuka)."
   },
   {
-   "r": "A だけじゃなくて、B も / [kata tanya] V-ても",
+   "r": "A だけじゃなくて、B も / [kata tanya] [kata kerja-て]も",
    "a": "Bukan hanya A, B juga. Di mana pun/kapan pun ... boleh.",
    "c": [
     [
@@ -1113,8 +1113,8 @@
    "w": "も menggantikan を/が."
   },
   {
-   "r": "adj く/に + V / V-てもらえますか",
-   "a": "Kata sifat menerangkan kata kerja: い→く, な→に. Minta layanan: V-てもらえますか.",
+   "r": "kata sifat く/に + kata kerja / [kata kerja-て]もらえますか",
+   "a": "Kata sifat menerangkan kata kerja: い→く, な→に. Minta layanan: [kata kerja-て]もらえますか.",
    "c": [
     [
      "短{みじか}く切{き}ってもらえますか？",
@@ -1130,7 +1130,7 @@
  ],
  "B25": [
   {
-   "r": "V-たまま",
+   "r": "[kata kerja-た]まま",
    "a": "Dibiarkan dalam keadaan ... .",
    "c": [
     [
@@ -1160,7 +1160,7 @@
    "w": "〜な = jangan; berbeda dengan 〜なさい (perintah halus)."
   },
   {
-   "r": "S ても / S かどうか",
+   "r": "[kalimat] ても / [kalimat] かどうか",
    "a": "Walaupun ... . Apakah ... atau tidak.",
    "c": [
     [
@@ -1172,12 +1172,12 @@
      "Tidak tahu apakah buka atau tidak."
     ]
    ],
-   "w": "い-adj: 高{たか}くても; N/な-adj: 雨{あめ}でも."
+   "w": "kata sifat-い: 高{たか}くても; [benda]/kata sifat-な: 雨{あめ}でも."
   }
  ],
  "B26": [
   {
-   "r": "V(bentuk bisa)ようになりました",
+   "r": "[kata kerja bentuk bisa]ようになりました",
    "a": "Sekarang jadi bisa (perubahan kemampuan).",
    "c": [
     [
@@ -1192,8 +1192,8 @@
    "w": "Pakai bentuk bisa: 読{よ}める, bukan 読{よ}む."
   },
   {
-   "r": "V(ajakan)うと思{おも}います / V-るために",
-   "a": "Niat: bentuk ajakan (〜よう/〜おう) + と思{おも}います. Demi/untuk: bentuk kamus/N の + ために.",
+   "r": "[kata kerja bentuk ajakan]うと思{おも}います / [kata kerja bentuk kamus]ために",
+   "a": "Niat: bentuk ajakan (〜よう/〜おう) + と思{おも}います. Demi/untuk: bentuk kamus/[benda] の + ために.",
    "c": [
     [
      "自分{じぶん}の店{みせ}を開{ひら}こうと思{おも}います。",
@@ -1207,7 +1207,7 @@
    "w": "開{ひら}くと思{おも}います = \"saya pikir (dia) akan membuka\", bukan niat."
   },
   {
-   "r": "V-てくれました / V-てもらいました / V-てあげます",
+   "r": "[kata kerja-て]くれました / [kata kerja-て]もらいました / [kata kerja-て]あげます",
    "a": "Kebaikan: orang lain melakukan untukku (くれる), aku menerima kebaikan (もらう), aku melakukan untuk orang (あげる).",
    "c": [
     [
