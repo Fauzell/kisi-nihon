@@ -1,0 +1,1552 @@
+{
+ "_catatan": "Modul JFT-Basic A2. Materi berbayar: SENGAJA di luar web/. Urutan topik dan pola kalimat mengikuti kurikulum Irodori (Japan Foundation, dibuat untuk JFT-Basic): 1 bab = 1 topik (2 課); isi tiap bab melatih bagian ujian (文字と語彙, 会話と表現, 読解). Semua kalimat, contoh, dan soal ditulis sendiri oleh Tim KISI NIHON; buku Irodori/Marugoto/Himawari di Drive modul/jft/materi hanya acuan topik. Rancangan: docs/rencana-modul-jft.md. Kosakata: konten/jft/jft-istilah.js (tools/jft-istilah.mjs). Furigana: 漢字{かな}. PERLU DICEK.",
+ "bidang": "JFT",
+ "nama": "JFT-Basic A2",
+ "buku": {
+  "A": [
+   "入門",
+   "Pemula (A1)"
+  ],
+  "B": [
+   "初級1",
+   "Dasar 1 (A2)"
+  ],
+  "C": [
+   "初級2",
+   "Dasar 2 (A2)"
+  ]
+ },
+ "pilot": [
+  "A1"
+ ],
+ "bab": [
+  {
+   "kode": "A1",
+   "judul": "Kenalan dan asal",
+   "tujuan": "Kamu bisa memperkenalkan nama, asal, dan pekerjaan dengan pola N は N です.",
+   "pelajaran": [
+    {
+     "judul": "Saya ..., dari ...",
+     "tujuan": "Kamu bisa menyusun 3 kalimat perkenalan dan memilih bentuk sangkal じゃないです dengan benar.",
+     "istilah": [
+      "名前",
+      "国",
+      "仕事",
+      "学生",
+      "会社員",
+      "来る",
+      "住む",
+      "よろしく"
+     ],
+     "poin": [
+      "**N1 は N2 です** = N1 adalah N2. Contoh: 私{わたし}は会社員{かいしゃいん}です。 Untuk bertanya, tambah か di akhir: 学生{がくせい}ですか？",
+      "**Bentuk sangkal: N じゃないです.** 学生{がくせい}じゃないです。 = Bukan pelajar. **も** = juga: 私{わたし}もインドネシアから来{き}ました。",
+      "**Asal: [tempat] から来{き}ました. Tinggal: [tempat] に住{す}んでいます.** Tutup perkenalan dengan よろしくお願{ねが}いします。"
+     ],
+     "situasi": {
+      "tanya": "Di hari pertama kerja kamu harus memperkenalkan diri: nama Rina, dari Indonesia, tinggal di Osaka. Susun 3 kalimatnya.",
+      "jawab": "リナです。インドネシアから来{き}ました。大阪{おおさか}に住{す}んでいます。よろしくお願{ねが}いします。",
+      "alasan": "Nama dengan です, asal dengan から来{き}ました, tempat tinggal dengan に住{す}んでいます, lalu salam penutup."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "私{わたし}は学生{がくせい}です。",
+       "a": true,
+       "why": "Pola N は N です sudah benar."
+      },
+      {
+       "q": "私{わたし}はインドネシアに来{き}ました。",
+       "a": false,
+       "why": "Asal memakai から: インドネシアから来{き}ました."
+      },
+      {
+       "q": "会社員{かいしゃいん}じゃないです。",
+       "a": true,
+       "why": "Bentuk sangkal N じゃないです."
+      },
+      {
+       "q": "東京{とうきょう}を住{す}んでいます。",
+       "a": false,
+       "why": "Tempat tinggal memakai に: 東京{とうきょう}に住{す}んでいます."
+      }
+     ],
+     "ringkas": [
+      "N は N です = N adalah N.",
+      "Asal: から来{き}ました; tinggal: に住{す}んでいます.",
+      "Sangkal: じゃないです; juga: も."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A2",
+   "judul": "Makanan dan memesan",
+   "tujuan": "Kamu bisa menyatakan suka/tidak suka makanan dan memesan di warung.",
+   "pelajaran": [
+    {
+     "judul": "Suka, tidak suka, dan pesan",
+     "tujuan": "Kamu bisa memakai が好{す}きです, を + kata kerja, dan ください/にします saat memesan.",
+     "istilah": [
+      "好き",
+      "肉",
+      "魚",
+      "野菜",
+      "飲む",
+      "食べる",
+      "お茶",
+      "ください"
+     ],
+     "poin": [
+      "**N が好{す}きです** = suka N. Tidak suka: N は好{す}きじゃないです。 Halus: わさびは、ちょっと…。",
+      "**Objek memakai を: N を V-ます.** 肉{にく}を食{た}べます。 Sangkal: 食{た}べません. Jarang: あまり食{た}べません.",
+      "**Memesan: N、ください / N、お願{ねが}いします.** Memilih menu: 私{わたし}はうどんにします。 Bertanya stok: N、ありますか？"
+     ],
+     "situasi": {
+      "tanya": "Di kedai, temanmu memesan ramen. Kamu mau udon dan 2 teh. Apa yang kamu katakan ke pelayan?",
+      "jawab": "うどんにします。それから、お茶{ちゃ}を2つください。",
+      "alasan": "Memilih menu pakai にします; jumlah ditaruh sebelum ください (お茶{ちゃ}を2つください)."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "私{わたし}は魚{さかな}が好{す}きです。",
+       "a": true,
+       "why": "Yang disukai ditandai が."
+      },
+      {
+       "q": "私{わたし}は肉{にく}を好{す}きです。",
+       "a": false,
+       "why": "好{す}き memakai が, bukan を."
+      },
+      {
+       "q": "朝{あさ}ご飯{はん}は、あまり食{た}べません。",
+       "a": true,
+       "why": "あまり + bentuk ません = jarang."
+      },
+      {
+       "q": "お茶{ちゃ}をください2つ。",
+       "a": false,
+       "why": "Jumlah sebelum ください: お茶{ちゃ}を2つください."
+      }
+     ],
+     "ringkas": [
+      "Suka: N が好{す}きです.",
+      "Objek: N を V-ます.",
+      "Pesan: N、ください / N にします."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A3",
+   "judul": "Rumah dan tempat kerja",
+   "tujuan": "Kamu bisa menjelaskan ada apa di suatu tempat dan menunjukkan letak benda.",
+   "pelajaran": [
+    {
+     "judul": "Ada di mana?",
+     "tujuan": "Kamu bisa membedakan あります/います dan memakai pola [tempat]に N があります.",
+     "istilah": [
+      "部屋",
+      "台所",
+      "階段",
+      "広い",
+      "狭い",
+      "静か",
+      "寮",
+      "引き出し"
+     ],
+     "poin": [
+      "**[Tempat] に N があります** = di [tempat] ada N (benda). Makhluk hidup memakai **います**: 食堂{しょくどう}に山田{やまだ}さんがいます。",
+      "**Letak: N の中{なか}/上{うえ}/前{まえ} にあります.** はさみは引{ひ}き出{だ}しの中{なか}にあります。",
+      "**Kata sifat:** い-adj: 広{ひろ}いです → 広{ひろ}くないです. な-adj: 静{しず}かです → 静{しず}かじゃないです."
+     ],
+     "situasi": {
+      "tanya": "Rekan kerja bertanya: はさみはどこですか？ Gunting ada di dalam laci. Jawab dalam bahasa Jepang.",
+      "jawab": "引{ひ}き出{だ}しの中{なか}にあります。",
+      "alasan": "Gunting benda mati, jadi あります; letak memakai の中{なか}に."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "部屋{へや}に机{つくえ}があります。",
+       "a": true,
+       "why": "Benda mati memakai あります."
+      },
+      {
+       "q": "食堂{しょくどう}に田中{たなか}さんがあります。",
+       "a": false,
+       "why": "Orang memakai います."
+      },
+      {
+       "q": "寮{りょう}は広{ひろ}くないです。",
+       "a": true,
+       "why": "い-adj sangkal: 広{ひろ}い → 広{ひろ}くないです."
+      },
+      {
+       "q": "この部屋{へや}は静{しず}かくないです。",
+       "a": false,
+       "why": "静{しず}か adalah な-adj: 静{しず}かじゃないです."
+      }
+     ],
+     "ringkas": [
+      "Benda: あります; orang/hewan: います.",
+      "Letak: N の中{なか}/上{うえ}/前{まえ}.",
+      "い-adj → くない; な-adj → じゃない."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A4",
+   "judul": "Kegiatan harian dan minta tolong",
+   "tujuan": "Kamu bisa menyebut jam kegiatan dan meminta tolong atau meminjam dengan sopan.",
+   "pelajaran": [
+    {
+     "judul": "Jam berapa? Tolong ...",
+     "tujuan": "Kamu bisa memakai [jam]に, から〜まで, dan V-てください / 借{か}りてもいいですか.",
+     "istilah": [
+      "起きる",
+      "寝る",
+      "毎日",
+      "時",
+      "休み",
+      "手伝う",
+      "貸す",
+      "借りる"
+     ],
+     "poin": [
+      "**[Jam] に V-ます** = melakukan pada jam itu: 6時{じ}に起{お}きます。 Kira-kira: 11時{じ}ごろ寝{ね}ます。",
+      "**A から B まで** = dari A sampai B: 12時{じ}から1時{じ}まで昼休{ひるやす}みです。",
+      "**Minta tolong: V-てください.** 手伝{てつだ}ってください。 **Pinjam: N、貸{か}してください / 借{か}りてもいいですか？** 貸{か}す = meminjamkan, 借{か}りる = meminjam."
+     ],
+     "situasi": {
+      "tanya": "Kamu perlu stapler milik rekan kerja. Apa kalimat yang sopan?",
+      "jawab": "すみません、ホチキス、貸{か}してください。 (atau: ホチキス、借{か}りてもいいですか？)",
+      "alasan": "Yang meminjamkan adalah rekan, jadi kamu minta dia 貸{か}して. Kalau dari sisi kamu: 借{か}りてもいいですか."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "毎日{まいにち}、6時{じ}に起{お}きます。",
+       "a": true,
+       "why": "Jam memakai に."
+      },
+      {
+       "q": "9時{じ}から5時{じ}に働{はたら}きます。",
+       "a": false,
+       "why": "Rentang waktu: から〜まで (9時{じ}から5時{じ}まで)."
+      },
+      {
+       "q": "ちょっと手伝{てつだ}ってください。",
+       "a": true,
+       "why": "Minta tolong: V-てください."
+      },
+      {
+       "q": "ペンを貸{か}してもいいですか？",
+       "a": false,
+       "why": "Minta izin meminjam: 借{か}りてもいいですか. 貸{か}す = meminjamkan."
+      }
+     ],
+     "ringkas": [
+      "Jam: [jam]に; kira-kira: ごろ.",
+      "Rentang: から〜まで.",
+      "Tolong: V-てください; pinjam: 借{か}りてもいいですか."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A5",
+   "judul": "Hobi dan ajakan",
+   "tujuan": "Kamu bisa menceritakan hobi dan seberapa sering, lalu mengajak orang pergi bersama.",
+   "pelajaran": [
+    {
+     "judul": "Suka apa? Yuk pergi!",
+     "tujuan": "Kamu bisa memakai kata frekuensi dan pola ajakan V-ませんか / V-ましょう.",
+     "istilah": [
+      "趣味",
+      "映画",
+      "音楽",
+      "時々",
+      "全然",
+      "一緒",
+      "公園",
+      "週末"
+     ],
+     "poin": [
+      "**Frekuensi:** いつも (selalu) › よく (sering) › 時々{ときどき} (kadang) › あまり〜ません (jarang) › 全然{ぜんぜん}〜ません (sama sekali tidak).",
+      "**[Orang] と [tempat] で V-ます:** 友{とも}だちと公園{こうえん}でテニスをします。 Tanya jenis: どんな映画{えいが}が好{す}きですか？",
+      "**Mengajak: いっしょに V-ませんか？** Menyetujui/ajak: V-ましょう. Pergi untuk melakukan: 食{た}べに行{い}きませんか？"
+     ],
+     "situasi": {
+      "tanya": "Kamu ingin mengajak teman menonton film hari Minggu. Apa kalimatnya?",
+      "jawab": "日曜日{にちようび}、いっしょに映画{えいが}を見{み}に行{い}きませんか？",
+      "alasan": "Ajakan sopan memakai V-ませんか; tujuan pergi: V-ます→V に行{い}きます (見{み}に行{い}きます)."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "スポーツは全然{ぜんぜん}します。",
+       "a": false,
+       "why": "全然{ぜんぜん} dipakai dengan bentuk sangkal: 全然{ぜんぜん}しません."
+      },
+      {
+       "q": "週末{しゅうまつ}は時々{ときどき}映画{えいが}を見{み}ます。",
+       "a": true,
+       "why": "時々{ときどき} + bentuk positif."
+      },
+      {
+       "q": "いっしょに昼{ひる}ご飯{はん}を食{た}べに行{い}きませんか？",
+       "a": true,
+       "why": "Ajakan V-に行{い}きませんか."
+      },
+      {
+       "q": "友{とも}だちに公園{こうえん}でサッカーをします。",
+       "a": false,
+       "why": "Bersama orang memakai と: 友{とも}だちと."
+      }
+     ],
+     "ringkas": [
+      "Frekuensi: いつも › よく › 時々{ときどき} › あまり/全然{ぜんぜん}〜ません.",
+      "Bersama: と; tempat kegiatan: で.",
+      "Ajakan: V-ませんか / V-ましょう."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A6",
+   "judul": "Jalan dan transportasi",
+   "tujuan": "Kamu bisa bertanya arah, menyebut kendaraan, dan berapa lama perjalanan.",
+   "pelajaran": [
+    {
+     "judul": "Naik apa? Berapa lama?",
+     "tujuan": "Kamu bisa memakai partikel で (kendaraan), に乗{の}ります/を降{お}ります, dan 〜かかります.",
+     "istilah": [
+      "駅",
+      "バス",
+      "電車",
+      "乗る",
+      "降りる",
+      "近く",
+      "建物",
+      "かかる"
+     ],
+     "poin": [
+      "**Kendaraan: N で 来{き}ます/行{い}きます.** バイクで来{き}ます。 Bertanya rute: このバスは空港{くうこう}に行{い}きますか？",
+      "**Naik: N に乗{の}ります. Turun: N を降{お}ります.** ここで12番{ばん}のバスに乗{の}ります。",
+      "**Lama waktu: [waktu] かかります.** 1時間{じかん}かかります。 Mencari tempat: この近{ちか}くにコンビニはありますか？"
+     ],
+     "situasi": {
+      "tanya": "Kamu di halte dan ingin memastikan bus ini menuju stasiun. Apa pertanyaanmu ke sopir?",
+      "jawab": "すみません、このバスは駅{えき}に行{い}きますか？",
+      "alasan": "Pola この【kendaraan】は【tempat】に行{い}きますか dipakai untuk memastikan tujuan."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "電車{でんしゃ}で会社{かいしゃ}に行{い}きます。",
+       "a": true,
+       "why": "Kendaraan memakai で."
+      },
+      {
+       "q": "駅{えき}でバスを乗{の}ります。",
+       "a": false,
+       "why": "Naik memakai に: バスに乗{の}ります."
+      },
+      {
+       "q": "次{つぎ}の駅{えき}で電車{でんしゃ}を降{お}ります。",
+       "a": true,
+       "why": "Turun memakai を: 電車{でんしゃ}を降{お}ります."
+      },
+      {
+       "q": "家{いえ}から駅{えき}まで10分{じゅっぷん}かかります。",
+       "a": true,
+       "why": "Lama waktu: 〜かかります."
+      }
+     ],
+     "ringkas": [
+      "Kendaraan: で.",
+      "Naik: に乗{の}る; turun: を降{お}りる.",
+      "Lama: 〜かかります."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A7",
+   "judul": "Belanja",
+   "tujuan": "Kamu bisa menanyakan harga, memberi komentar barang, dan menyebut barang yang dicari.",
+   "pelajaran": [
+    {
+     "judul": "Ini berapa?",
+     "tujuan": "Kamu bisa memakai これ/この N, いくらですか, dan N がほしいんですが.",
+     "istilah": [
+      "買う",
+      "いくら",
+      "高い",
+      "安い",
+      "円",
+      "財布",
+      "欲しい",
+      "服"
+     ],
+     "poin": [
+      "**これ/それ/あれ** berdiri sendiri; **この/その/あの + N** harus diikuti benda: これはいくらですか？ / このかばんはいくらですか？",
+      "**Mencari barang: N がほしいんですが…** 電池{でんち}がほしいんですが、どこで買{か}えますか？",
+      "**Komentar: い-adj/な-adj + ですね.** このコート、すてきですね。 Jumlah masing-masing: 2個{こ}ずつ."
+     ],
+     "situasi": {
+      "tanya": "Kamu melihat dompet di etalase dan ingin tahu harganya. Dompet itu dekat penjual. Apa pertanyaanmu?",
+      "jawab": "その財布{さいふ}、いくらですか？",
+      "alasan": "Benda dekat lawan bicara memakai その; karena diikuti nama benda, pakai その, bukan それ."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "このはいくらですか？",
+       "a": false,
+       "why": "この harus diikuti benda. Tanpa benda pakai これ."
+      },
+      {
+       "q": "この服{ふく}は3000円{えん}です。",
+       "a": true,
+       "why": "この + N sudah benar."
+      },
+      {
+       "q": "新{あたら}しい財布{さいふ}がほしいんですが…。",
+       "a": true,
+       "why": "Mencari barang: N がほしいんですが."
+      },
+      {
+       "q": "この傘{かさ}は高{たか}いじゃないです。",
+       "a": false,
+       "why": "い-adj sangkal: 高{たか}くないです."
+      }
+     ],
+     "ringkas": [
+      "これ (sendiri) vs この + N.",
+      "Harga: いくらですか.",
+      "Mencari: N がほしいんですが."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A8",
+   "judul": "Cerita hari libur",
+   "tujuan": "Kamu bisa menceritakan kegiatan dan kesan di masa lampau serta keinginan.",
+   "pelajaran": [
+    {
+     "judul": "Kemarin aku ...",
+     "tujuan": "Kamu bisa mengubah kata kerja dan kata sifat ke bentuk lampau dan memakai V-たいです.",
+     "istilah": [
+      "旅行",
+      "温泉",
+      "山",
+      "海",
+      "楽しい",
+      "写真",
+      "昨日",
+      "天気"
+     ],
+     "poin": [
+      "**Kata kerja lampau: V-ました / V-ませんでした.** 週末{しゅうまつ}は何{なに}もしませんでした。 = Tidak melakukan apa pun.",
+      "**Kata sifat lampau:** い-adj: 楽{たの}しかったです (bukan 楽{たの}しいでした). な-adj/N: 静{しず}かでした, いい天気{てんき}でした.",
+      "**Ingin: V-たいです.** 温泉{おんせん}に入{はい}りたいです。 Sambung cerita: それから (lalu), それに (selain itu), でも (tapi)."
+     ],
+     "situasi": {
+      "tanya": "Temanmu bertanya: 週末{しゅうまつ}、どうでしたか？ Kamu pergi ke laut, sangat menyenangkan, tapi agak ramai. Jawab dalam 2 kalimat.",
+      "jawab": "海{うみ}に行{い}きました。とても楽{たの}しかったです。でも、ちょっと人{ひと}が多{おお}かったです。",
+      "alasan": "Kegiatan: V-ました; kesan い-adj lampau: 〜かったです; kontras: でも."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "旅行{りょこう}はとても楽{たの}しいでした。",
+       "a": false,
+       "why": "い-adj lampau: 楽{たの}しかったです."
+      },
+      {
+       "q": "昨日{きのう}はいい天気{てんき}でした。",
+       "a": true,
+       "why": "N lampau: でした."
+      },
+      {
+       "q": "どこにも行{い}きませんでした。",
+       "a": true,
+       "why": "どこにも + sangkal = tidak ke mana pun."
+      },
+      {
+       "q": "山{やま}に登{のぼ}るたいです。",
+       "a": false,
+       "why": "たい menempel pada bentuk ます: 登{のぼ}りたいです."
+      }
+     ],
+     "ringkas": [
+      "Lampau: V-ました / ませんでした.",
+      "い-adj lampau: 〜かったです.",
+      "Ingin: V(ます)たいです."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B1",
+   "judul": "Diri sendiri dan kemampuan",
+   "tujuan": "Kamu bisa menceritakan pekerjaan, lama tinggal, hobi, dan kemampuan dengan pola A2.",
+   "pelajaran": [
+    {
+     "judul": "Sudah 1 tahun di Jepang",
+     "tujuan": "Kamu bisa memakai V-ています (kebiasaan), V-て〜になります, V-ることです, dan N ができます.",
+     "istilah": [
+      "働く",
+      "去年",
+      "年",
+      "家族",
+      "話す",
+      "できる"
+     ],
+     "poin": [
+      "**Pekerjaan/kebiasaan: V-ています.** レストランで働{はたら}いています。 Lama: 日本{にほん}に来{き}て1年{ねん}になります。",
+      "**Hobi: 趣味{しゅみ}は V-る ことです.** 趣味{しゅみ}は映画{えいが}を見{み}ることです。 Suka melakukan: V-る のが好{す}きです.",
+      "**Bisa (bahasa/olahraga): N ができます.** 日本語{にほんご}と英語{えいご}ができます。 Bentuk santai teman: 元気{げんき}？ = お元気{げんき}ですか？"
+     ],
+     "situasi": {
+      "tanya": "Saat mensetsu kamu ditanya: 趣味{しゅみ}は何{なん}ですか？ Hobimu memasak. Jawab dengan pola V-ることです.",
+      "jawab": "趣味{しゅみ}は料理{りょうり}を作{つく}ることです。",
+      "alasan": "Kata kerja harus jadi benda dulu: bentuk kamus + こと."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "工場{こうじょう}で働{はたら}いています。",
+       "a": true,
+       "why": "Pekerjaan sekarang: V-ています."
+      },
+      {
+       "q": "趣味{しゅみ}は歌{うた}を歌{うた}いますことです。",
+       "a": false,
+       "why": "こと menempel pada bentuk kamus: 歌{うた}うことです."
+      },
+      {
+       "q": "日本{にほん}に来{き}て、2年{ねん}になります。",
+       "a": true,
+       "why": "Lama sejak datang: V-て〜になります."
+      },
+      {
+       "q": "私{わたし}は英語{えいご}をできます。",
+       "a": false,
+       "why": "できます memakai が: 英語{えいご}ができます."
+      }
+     ],
+     "ringkas": [
+      "Kebiasaan/pekerjaan: V-ています.",
+      "Hobi: V-ることです.",
+      "Bisa: N ができます."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B2",
+   "judul": "Musim dan cuaca",
+   "tujuan": "Kamu bisa menjelaskan perubahan cuaca, memberi alasan, dan memperkirakan cuaca besok.",
+   "pelajaran": [
+    {
+     "judul": "Jadi dingin, karena ...",
+     "tujuan": "Kamu bisa memakai 〜くなります/〜になります, 〜から (alasan), V-ています (sedang), dan でしょう.",
+     "istilah": [
+      "春",
+      "夏",
+      "冬",
+      "暑い",
+      "寒い",
+      "雨",
+      "雪",
+      "降る"
+     ],
+     "poin": [
+      "**Perubahan: い-adj → 〜くなります, な-adj/N → 〜になります.** 冬{ふゆ}はとても寒{さむ}くなります。 静{しず}かになります。",
+      "**Alasan: S1 から、S2.** 暑{あつ}いのが好{す}きですから、夏{なつ}が好{す}きです。 Paling: 秋{あき}がいちばん好{す}きです。",
+      "**Sedang terjadi: V-ています** (雨{あめ}が降{ふ}っています). **Perkiraan: 〜でしょう** (明日{あした}は晴{は}れるでしょう)."
+     ],
+     "situasi": {
+      "tanya": "Baca ramalan: 明日{あした}は、雨{あめ}が降{ふ}るでしょう。午後{ごご}から寒{さむ}くなるでしょう。 Apa yang sebaiknya kamu bawa besok sore?",
+      "jawab": "Payung dan jaket.",
+      "alasan": "降{ふ}るでしょう = mungkin hujan; 寒{さむ}くなる = jadi dingin."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "春{はる}になると、暖{あたた}かくなります。",
+       "a": true,
+       "why": "い-adj berubah: 〜くなります."
+      },
+      {
+       "q": "部屋{へや}がきれくなりました。",
+       "a": false,
+       "why": "きれい adalah な-adj: きれいになりました."
+      },
+      {
+       "q": "今{いま}、雪{ゆき}が降{ふ}っています。",
+       "a": true,
+       "why": "Sedang terjadi: V-ています."
+      },
+      {
+       "q": "「雪{ゆき}」は「あめ」と読{よ}む。",
+       "a": false,
+       "why": "雪{ゆき} dibaca ゆき; あめ = 雨{あめ}."
+      }
+     ],
+     "ringkas": [
+      "Berubah: 〜くなる / 〜になる.",
+      "Alasan: から.",
+      "Perkiraan: でしょう."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B3",
+   "judul": "Kotaku dan petunjuk jalan",
+   "tujuan": "Kamu bisa mendeskripsikan kota dan memberi petunjuk arah sederhana.",
+   "pelajaran": [
+    {
+     "judul": "Ramai dan praktis",
+     "tujuan": "Kamu bisa menyambung kata sifat dengan 〜くて/〜で, memakai けど, dan memberi arah dengan V-て.",
+     "istilah": [
+      "町",
+      "便利",
+      "不便",
+      "有名",
+      "病院",
+      "郵便局",
+      "まっすぐ",
+      "曲がる"
+     ],
+     "poin": [
+      "**Menyambung sifat: い-adj → 〜くて, な-adj/N → 〜で.** この町{まち}はにぎやかで、便利{べんり}です。 安{やす}くて、おいしいです。",
+      "**Kontras: 〜けど.** 不便{ふべん}だけど、きれいです。 Bisa melakukan: V-る ことができます.",
+      "**Arah: V-て、V-てください.** まっすぐ行{い}って、2つ目{め}の信号{しんごう}を左{ひだり}に曲{ま}がってください。 Koreksi: 1つ目{め}じゃなくて、2つ目{め}です。"
+     ],
+     "situasi": {
+      "tanya": "Orang bertanya jalan ke kantor pos: lurus, lalu belok kanan di lampu lalu lintas pertama. Apa yang kamu katakan?",
+      "jawab": "まっすぐ行{い}って、1つ目{め}の信号{しんごう}を右{みぎ}に曲{ま}がってください。",
+      "alasan": "Urutan langkah disambung V-て; belok memakai を〜に曲{ま}がる."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "この町{まち}は静{しず}かで、きれいです。",
+       "a": true,
+       "why": "な-adj disambung dengan で."
+      },
+      {
+       "q": "この店{みせ}は安{やす}いで、おいしいです。",
+       "a": false,
+       "why": "い-adj disambung 〜くて: 安{やす}くて."
+      },
+      {
+       "q": "駅{えき}は遠{とお}いけど、便利{べんり}です。",
+       "a": true,
+       "why": "けど untuk kontras."
+      },
+      {
+       "q": "次{つぎ}の角{かど}で右{みぎ}を曲{ま}がってください。",
+       "a": false,
+       "why": "Arah belok memakai に: 右{みぎ}に曲{ま}がって."
+      }
+     ],
+     "ringkas": [
+      "Sambung sifat: 〜くて / 〜で.",
+      "Kontras: けど.",
+      "Arah: V-て、V-てください."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B4",
+   "judul": "Janjian dan terlambat",
+   "tujuan": "Kamu bisa mengatur waktu janji dan memberi kabar terlambat dengan alasan.",
+   "pelajaran": [
+    {
+     "judul": "Maaf, saya telat",
+     "tujuan": "Kamu bisa memakai N はどうですか, N でもいいですか, dan alasan N で / V-て.",
+     "istilah": [
+      "約束",
+      "待つ",
+      "遅れる",
+      "事故",
+      "止まる",
+      "大丈夫"
+     ],
+     "poin": [
+      "**Usul waktu: N はどうですか？** 6時{じ}はどうですか？ Minta alternatif: 6時{じ}半{はん}でもいいですか？",
+      "**Alasan dengan N で:** 事故{じこ}で電車{でんしゃ}が止{と}まりました。 **dengan V-て:** 寝坊{ねぼう}して、今{いま}起{お}きました。",
+      "**Kabar terlambat:** 道{みち}に迷{まよ}って、ちょっと遅{おく}れます。すみません。"
+     ],
+     "situasi": {
+      "tanya": "Kamu janji jam 6 dengan teman, tapi kereta berhenti karena kecelakaan. Kirim pesan singkat.",
+      "jawab": "すみません。事故{じこ}で電車{でんしゃ}が止{と}まって、30分{さんじゅっぷん}ぐらい遅{おく}れます。",
+      "alasan": "Penyebab: 事故{じこ}で; akibat disambung V-て; tutup dengan perkiraan waktu."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "雨{あめ}で試合{しあい}が中止{ちゅうし}になりました。",
+       "a": true,
+       "why": "Penyebab berupa benda: N で."
+      },
+      {
+       "q": "7時{じ}でもいいですか？",
+       "a": true,
+       "why": "Minta alternatif: N でもいいですか."
+      },
+      {
+       "q": "寝坊{ねぼう}するて、遅{おく}れました。",
+       "a": false,
+       "why": "Bentuk て dari する adalah して: 寝坊{ねぼう}して."
+      },
+      {
+       "q": "「約束{やくそく}」は「やくそく」と読{よ}む。",
+       "a": true,
+       "why": "約束{やくそく} = janji."
+      }
+     ],
+     "ringkas": [
+      "Usul: N はどうですか.",
+      "Alternatif: N でもいいですか.",
+      "Alasan: N で / V-て."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B5",
+   "judul": "Belajar bahasa Jepang",
+   "tujuan": "Kamu bisa menjelaskan bagian yang sulit, minta tolong dengan sopan, dan bertanya arti kata.",
+   "pelajaran": [
+    {
+     "judul": "Tolong ajari cara bacanya",
+     "tujuan": "Kamu bisa memakai N1 は N2 が〜, V-方{かた}, V-てもらえませんか, dan 〜とき.",
+     "istilah": [
+      "勉強",
+      "教える",
+      "意味",
+      "漢字",
+      "難しい",
+      "練習",
+      "質問"
+     ],
+     "poin": [
+      "**N1 は N2 が + sifat:** 日本語{にほんご}は漢字{かんじ}が難{むずか}しいです。 Kontras: 読{よ}むのは難{むずか}しいです。でも、会話{かいわ}は得意{とくい}です。",
+      "**Cara: V(ます)方{かた}** (読{よ}み方{かた}, 書{か}き方{かた}). **Minta sopan: V-てもらえませんか？** 読{よ}み方{かた}を教{おし}えてもらえませんか？",
+      "**Arti: 「〜」は、どういう意味{いみ}ですか？ Waktu: Nのとき / い-adj とき / な-adj なとき.** 高校{こうこう}のとき、日本語{にほんご}を勉強{べんきょう}しました。"
+     ],
+     "situasi": {
+      "tanya": "Kamu tidak tahu cara membaca kanji di formulir. Minta tolong ke atasan dengan sopan.",
+      "jawab": "すみません。この漢字{かんじ}の読{よ}み方{かた}を教{おし}えてもらえませんか？",
+      "alasan": "Cara membaca = 読{よ}み方{かた}; minta sopan = V-てもらえませんか."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "日本語{にほんご}は文字{もじ}が難{むずか}しいです。",
+       "a": true,
+       "why": "Pola N1 は N2 が + sifat."
+      },
+      {
+       "q": "この字{じ}の書{か}く方{かた}がわかりません。",
+       "a": false,
+       "why": "Cara menulis: 書{か}き方{かた} (bentuk ます + 方{かた})."
+      },
+      {
+       "q": "ちょっと教{おし}えてもらえませんか？",
+       "a": true,
+       "why": "Permintaan sopan."
+      },
+      {
+       "q": "暇{ひま}のとき、本{ほん}を読{よ}みます。",
+       "a": false,
+       "why": "暇{ひま} adalah な-adj: 暇{ひま}なとき."
+      }
+     ],
+     "ringkas": [
+      "N1 は N2 が + sifat.",
+      "Cara: V(ます)方{かた}.",
+      "Sopan: V-てもらえませんか."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B6",
+   "judul": "Masakan dan rasa",
+   "tujuan": "Kamu bisa membandingkan pilihan makanan, mengomentari rasa, dan menawarkan mencoba.",
+   "pelajaran": [
+    {
+     "judul": "Kelihatannya enak!",
+     "tujuan": "Kamu bisa memakai どっちがいいですか, Nのほうがいい, 〜そうです (kelihatan), dan V-てみます.",
+     "istilah": [
+      "料理",
+      "作る",
+      "甘い",
+      "辛い",
+      "塩",
+      "味",
+      "持つ",
+      "おいしい"
+     ],
+     "poin": [
+      "**Pilih dua: N1 と N2、どっちがいいですか？ Jawab: N のほうがいいです.** Bebas: 何{なん}でもいいです。",
+      "**Kelihatan: い-adj (tanpa い) / な-adj + そうです.** おいしそうですね。 辛{から}そうな料理{りょうり}. Rasa: 甘{あま}くて、おいしいです。",
+      "**Mencoba: V-てみます.** よかったら、食{た}べてみてください。 Membawa: 私{わたし}が買{か}って行{い}きます。"
+     ],
+     "situasi": {
+      "tanya": "Rekan kerja membuka bekal yang terlihat enak. Apa komentar yang pas?",
+      "jawab": "そのお弁当{べんとう}、おいしそうですね。",
+      "alasan": "Belum mencicipi, jadi pakai 〜そう (kelihatannya), bukan おいしいです."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "このケーキ、おいしいそうですね。",
+       "a": false,
+       "why": "い dihapus: おいしそうです."
+      },
+      {
+       "q": "塩{しお}のほうがいいです。",
+       "a": true,
+       "why": "Memilih: N のほうがいいです."
+      },
+      {
+       "q": "この料理{りょうり}、食{た}べてみてください。",
+       "a": true,
+       "why": "Mencoba: V-てみます."
+      },
+      {
+       "q": "この卵焼{たまごや}きは、甘{あま}いて、おいしいです。",
+       "a": false,
+       "why": "い-adj disambung 〜くて: 甘{あま}くて."
+      }
+     ],
+     "ringkas": [
+      "Memilih: Nのほうがいいです.",
+      "Kelihatan: 〜そうです.",
+      "Mencoba: V-てみます."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B7",
+   "judul": "Kabar di tempat kerja",
+   "tujuan": "Kamu bisa melapor masalah, minta izin, dan menjelaskan kewajiban di tempat kerja.",
+   "pelajaran": [
+    {
+     "judul": "Boleh saya pulang cepat?",
+     "tujuan": "Kamu bisa memakai 〜んですが, V-てもいいでしょうか, V-なければなりません, dan V-ると.",
+     "istilah": [
+      "連絡",
+      "電話",
+      "遅刻",
+      "早退",
+      "休む",
+      "終わる",
+      "押す",
+      "壊れる"
+     ],
+     "poin": [
+      "**Melapor masalah: S(biasa) + んですが…** 会議室{かいぎしつ}の電気{でんき}がつかないんですが…。",
+      "**Minta izin sopan: V-てもいいでしょうか？** 明日{あした}、早退{そうたい}してもいいでしょうか？ **Wajib: V-なければなりません.** 役所{やくしょ}に行{い}かなければなりません。",
+      "**Jika/setiap: V-ると〜.** このボタンを押{お}すと、コピーが始{はじ}まります。 Perkiraan: あと10分{じゅっぷん}で終{お}わりそうです。"
+     ],
+     "situasi": {
+      "tanya": "Besok sore kamu harus ke kantor kota. Minta izin pulang lebih awal ke atasan.",
+      "jawab": "すみません。明日{あした}、役所{やくしょ}に行{い}かなければならないんです。午後{ごご}、早退{そうたい}してもいいでしょうか？",
+      "alasan": "Alasan dengan 〜なければならないんです, lalu minta izin sopan 〜てもいいでしょうか."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "コピー機{き}が動{うご}かないんですが…。",
+       "a": true,
+       "why": "Melapor masalah: 〜んですが."
+      },
+      {
+       "q": "明日{あした}、休{やす}んでもいいでしょうか？",
+       "a": true,
+       "why": "Minta izin sopan."
+      },
+      {
+       "q": "病院{びょういん}に行{い}くなければなりません。",
+       "a": false,
+       "why": "Bentuk ない: 行{い}かなければなりません."
+      },
+      {
+       "q": "「遅刻{ちこく}」は「ちこく」と読{よ}む。",
+       "a": true,
+       "why": "遅刻{ちこく} = terlambat."
+      }
+     ],
+     "ringkas": [
+      "Lapor: 〜んですが.",
+      "Izin: V-てもいいでしょうか.",
+      "Wajib: V-なければなりません."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B8",
+   "judul": "Sakit dan hidup sehat",
+   "tujuan": "Kamu bisa menjelaskan gejala sakit, memahami petunjuk minum obat, dan memberi saran sehat.",
+   "pelajaran": [
+    {
+     "judul": "Saya demam dan sakit tenggorokan",
+     "tujuan": "Kamu bisa memakai 〜んです (menjelaskan), V-ないでください, V-る前{まえ}に/V-たあと, dan V-るようにしています.",
+     "istilah": [
+      "病気",
+      "熱",
+      "痛い",
+      "薬",
+      "医者",
+      "風邪",
+      "喉",
+      "健康"
+     ],
+     "poin": [
+      "**Gejala: 〜があって、〜が痛{いた}いんです.** 昨日{きのう}から熱{ねつ}があって、喉{のど}が痛{いた}いんです。",
+      "**Petunjuk obat:** 寝{ね}る前{まえ}に飲{の}んでください。 飲{の}んだあと、運転{うんてん}しないでください。 (V-ないでください = jangan)",
+      "**Kebiasaan sehat: V-るようにしています / V-ないようにしています.** 野菜{やさい}をたくさん食{た}べるようにしています。 Terlalu: 食{た}べすぎました。"
+     ],
+     "situasi": {
+      "tanya": "Petunjuk di obat: 1日{にち}3回{かい}、食事{しょくじ}のあとに飲{の}んでください。眠{ねむ}くなるので、運転{うんてん}しないでください。 Kapan diminum dan apa yang dilarang?",
+      "jawab": "3 kali sehari setelah makan. Dilarang menyetir.",
+      "alasan": "食事{しょくじ}のあとに = setelah makan; しないでください = jangan lakukan."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "熱{ねつ}があって、頭{あたま}が痛{いた}いんです。",
+       "a": true,
+       "why": "Gejala disambung て + 〜んです."
+      },
+      {
+       "q": "この薬{くすり}は寝{ね}た前{まえ}に飲{の}んでください。",
+       "a": false,
+       "why": "Sebelum memakai bentuk kamus: 寝{ね}る前{まえ}に."
+      },
+      {
+       "q": "お酒{さけ}を飲{の}まないでください。",
+       "a": true,
+       "why": "Larangan: V-ないでください."
+      },
+      {
+       "q": "毎日{まいにち}歩{ある}くようにしています。",
+       "a": true,
+       "why": "Usaha jadi kebiasaan: V-るようにしています."
+      }
+     ],
+     "ringkas": [
+      "Gejala: 〜があって、〜が痛{いた}いんです.",
+      "Sebelum: V-る前{まえ}に; sesudah: V-たあと.",
+      "Jangan: V-ないでください."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B9",
+   "judul": "Hadiah dan cerita orang",
+   "tujuan": "Kamu bisa memakai kata memberi/menerima, menerangkan benda dengan kalimat, dan menyampaikan kabar.",
+   "pelajaran": [
+    {
+     "judul": "Ini jimat dari kakakku",
+     "tujuan": "Kamu bisa membedakan あげる/くれる/もらう dan memakai 〜そうです (kabarnya) serta 〜と思{おも}います.",
+     "istilah": [
+      "誕生日",
+      "贈り物",
+      "あげる",
+      "もらう",
+      "くれる",
+      "思う",
+      "兄"
+     ],
+     "poin": [
+      "**Memberi/menerima:** 私{わたし}は友{とも}だちにあげます (aku memberi). 兄{あに}が(私{わたし}に)くれました (dia memberi aku). 友{とも}だちにもらいました (aku menerima dari).",
+      "**Menerangkan benda dengan kalimat (bentuk biasa + N):** 兄{あに}がくれたお守{まも}りです。 国{くに}から持{も}って来{き}た飾{かざ}りです。",
+      "**Kabar: S(biasa) + そうです** (お子{こ}さんが生{う}まれたそうですね). **Pendapat: 〜と思{おも}います. Ucapan orang: 〜と言{い}っていました.**"
+     ],
+     "situasi": {
+      "tanya": "Teman bertanya tentang mug-mu. Mug itu hadiah ulang tahun dari temanmu. Jawab dengan もらう.",
+      "jawab": "誕生日{たんじょうび}に、友{とも}だちにもらったんです。",
+      "alasan": "Kamu penerima, jadi もらう dengan pemberi ditandai に."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "姉{あね}が私{わたし}に本{ほん}をくれました。",
+       "a": true,
+       "why": "Orang lain memberi kepada saya: くれる."
+      },
+      {
+       "q": "私{わたし}は先生{せんせい}に花{はな}をくれました。",
+       "a": false,
+       "why": "Saya memberi orang lain: あげました."
+      },
+      {
+       "q": "田中{たなか}さんは来月{らいげつ}結婚{けっこん}するそうです。",
+       "a": true,
+       "why": "Kabar: bentuk biasa + そうです."
+      },
+      {
+       "q": "これは母{はは}が作{つく}りましたケーキです。",
+       "a": false,
+       "why": "Penerang benda memakai bentuk biasa: 作{つく}ったケーキ."
+      }
+     ],
+     "ringkas": [
+      "あげる (aku→orang), くれる (orang→aku), もらう (aku terima).",
+      "Penerang benda: bentuk biasa + N.",
+      "Kabar: 〜そうです; pendapat: 〜と思{おも}います."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C1",
+   "judul": "Orang-orang di sekitarku",
+   "tujuan": "Kamu bisa menjelaskan arti nama, pengalaman lampau, dan ciri orang lain.",
+   "pelajaran": [
+    {
+     "judul": "Orang yang pakai topi itu",
+     "tujuan": "Kamu bisa memakai N1 という N2, V-たばかりです, V-ている + 人, dan 〜し.",
+     "istilah": [
+      "同僚",
+      "優しい",
+      "真面目",
+      "髪",
+      "短い",
+      "帽子",
+      "眼鏡",
+      "都会"
+     ],
+     "poin": [
+      "**Arti/nama: N1 という N2** (ジョグジャカルタという町{まち}). **Baru saja: V-たばかりです** (先週{せんしゅう}、日本{にほん}に来{き}たばかりです).",
+      "**Ciri orang: N1 は N2 が〜** (江口{えぐち}さんは髪{かみ}が短{みじか}いです). **V-ている + 人**: 帽子{ぼうし}をかぶっている人{ひと}です。",
+      "**Alasan berderet: 〜し、〜し.** 優{やさ}しいし、まじめだし、いい同僚{どうりょう}です。 Dulu: ホテルで働{はたら}いていました。"
+     ],
+     "situasi": {
+      "tanya": "Atasan bertanya: 加藤{かとう}さんはどの人{ひと}ですか？ Kato sedang fotokopi di sana. Jawab.",
+      "jawab": "あそこでコピーをしている人{ひと}です。",
+      "alasan": "Menunjuk orang dari kegiatannya: V-ている + 人{ひと}."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "眼鏡{めがね}をかけている人{ひと}が田中{たなか}さんです。",
+       "a": true,
+       "why": "V-ている + 人{ひと} menerangkan orang."
+      },
+      {
+       "q": "昨日{きのう}、日本{にほん}に来{く}るばかりです。",
+       "a": false,
+       "why": "Baru saja: bentuk た + ばかり (来{き}たばかり)."
+      },
+      {
+       "q": "山田{やまだ}さんは優{やさ}しいし、おもしろいです。",
+       "a": true,
+       "why": "〜し untuk menderetkan alasan."
+      },
+      {
+       "q": "「髪{かみ}」は「くち」と読{よ}む。",
+       "a": false,
+       "why": "髪{かみ} = rambut, dibaca かみ."
+      }
+     ],
+     "ringkas": [
+      "N1 という N2 = N2 bernama N1.",
+      "Baru saja: V-たばかりです.",
+      "Ciri: V-ている + 人{ひと}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C2",
+   "judul": "Di restoran",
+   "tujuan": "Kamu bisa menyampaikan alergi, bertanya cara makan, dan memahami larangan.",
+   "pelajaran": [
+    {
+     "judul": "Saya alergi, jadi tidak bisa makan",
+     "tujuan": "Kamu bisa memakai 〜ので, V-て/V-ないで (cara), V-てから, dan V-ちゃだめです.",
+     "istilah": [
+      "注文",
+      "席",
+      "飲み物",
+      "お腹",
+      "アレルギー",
+      "つける",
+      "箸",
+      "皿"
+     ],
+     "poin": [
+      "**Alasan sopan: S1 ので、S2.** えびのアレルギーがあるので、食{た}べられないんです。",
+      "**Cara makan: V-て (dengan) / V-ないで (tanpa).** つゆにつけて食{た}べてください。 しょうゆをつけないで食{た}べてください。 Urutan: 野菜{やさい}を食{た}べてから、うどんを入{い}れます。",
+      "**Larangan santai: V-ちゃだめです** (= V-てはいけません). 一度{いちど}にたくさん入{い}れちゃだめですよ。 Konfirmasi: わさび、入{はい}ってますよね？"
+     ],
+     "situasi": {
+      "tanya": "Pelayan berkata: こちらは、しょうゆをつけないで、塩{しお}で食{た}べてください。 Bagaimana kamu memakannya?",
+      "jawab": "Tanpa kecap, dimakan dengan garam.",
+      "alasan": "V-ないで = tanpa melakukan; 塩{しお}で = dengan garam."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "車{くるま}で来{き}たので、お酒{さけ}は飲{の}めません。",
+       "a": true,
+       "why": "Alasan sopan: 〜ので."
+      },
+      {
+       "q": "箸{はし}を使{つか}わないで、手{て}で食{た}べます。",
+       "a": true,
+       "why": "V-ないで = tanpa."
+      },
+      {
+       "q": "手{て}を洗{あら}うてから、食{た}べます。",
+       "a": false,
+       "why": "Bentuk て dari 洗{あら}う adalah 洗{あら}って."
+      },
+      {
+       "q": "ここでたばこを吸{す}っちゃだめです。",
+       "a": true,
+       "why": "Larangan santai: V-ちゃだめです."
+      }
+     ],
+     "ringkas": [
+      "Alasan: 〜ので.",
+      "Dengan: V-て; tanpa: V-ないで.",
+      "Larangan: V-ちゃだめ / V-てはいけません."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C3",
+   "judul": "Rencana jalan-jalan",
+   "tujuan": "Kamu bisa minta dan memberi saran perjalanan serta menceritakan hasilnya.",
+   "pelajaran": [
+    {
+     "judul": "Sebaiknya pesan lebih awal",
+     "tujuan": "Kamu bisa memakai Nなら, bentuk bisa (可能形), V-たほうがいいです, dan V-るつもりです.",
+     "istilah": [
+      "旅館",
+      "予定",
+      "切符",
+      "空港",
+      "おすすめ",
+      "泊まる",
+      "景色",
+      "船"
+     ],
+     "poin": [
+      "**Rekomendasi: N なら、〜がおすすめです.** この近{ちか}くなら、あの店{みせ}がおすすめです。",
+      "**Bisa: bentuk 可能{かのう}** (食{た}べる→食{た}べられる, 行{い}く→行{い}ける, する→できる). 新鮮{しんせん}な魚{さかな}が食{た}べられますよ。",
+      "**Saran: V-たほうがいいです / V-ないほうがいいです. Rencana: V-るつもりです.** 早{はや}く予約{よやく}したほうがいいですよ。 明日{あした}は湖{みずうみ}に行{い}くつもりです。"
+     ],
+     "situasi": {
+      "tanya": "Teman mau ke gunung bulan November. Di sana sudah dingin. Beri saran dalam 1 kalimat.",
+      "jawab": "厚{あつ}い上着{うわぎ}を持{も}って行{い}ったほうがいいですよ。",
+      "alasan": "Saran memakai bentuk た + ほうがいいです."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "早{はや}く切符{きっぷ}を買{か}ったほうがいいです。",
+       "a": true,
+       "why": "Saran: V-たほうがいいです."
+      },
+      {
+       "q": "日曜日{にちようび}は混{こ}むので、行{い}かないほうがいいです。",
+       "a": true,
+       "why": "Saran tidak melakukan: V-ないほうがいいです."
+      },
+      {
+       "q": "この旅館{りょかん}は温泉{おんせん}が入{はい}れられます。",
+       "a": false,
+       "why": "Bentuk bisa 入{はい}る adalah 入{はい}れる: 温泉{おんせん}に入{はい}れます."
+      },
+      {
+       "q": "来週{らいしゅう}、京都{きょうと}に行{い}くつもりです。",
+       "a": true,
+       "why": "Rencana: V-るつもりです."
+      }
+     ],
+     "ringkas": [
+      "Rekomendasi: Nなら〜.",
+      "Saran: V-たほうがいい / V-ないほうがいい.",
+      "Rencana: V-るつもりです."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C4",
+   "judul": "Acara di lingkungan",
+   "tujuan": "Kamu bisa memahami pengumuman acara, syarat cuaca, dan status acara.",
+   "pelajaran": [
+    {
+     "judul": "Kalau hujan, pindah ke aula",
+     "tujuan": "Kamu bisa memakai 〜たら, bentuk pasif pengumuman, もう/まだ, dan 〜か、わかりますか.",
+     "istilah": [
+      "祭り",
+      "踊る",
+      "会場",
+      "中止",
+      "参加",
+      "花火",
+      "知る",
+      "知らせる"
+     ],
+     "poin": [
+      "**Kalau/setelah: V-たら.** 雨{あめ}が降{ふ}ったら、ホールでやります。 終{お}わったら、居酒屋{いざかや}に行{い}きましょう。",
+      "**Pengumuman memakai pasif:** コンサートが開催{かいさい}されます (akan diadakan). Bisa siapa saja: だれでも踊{おど}れますよ。",
+      "**Sudah/belum: もう始{はじ}まりましたか？ — まだ始{はじ}まっていません.** Tanya info: 何時{なんじ}からか、わかりますか？"
+     ],
+     "situasi": {
+      "tanya": "Pengumuman: 7月{がつ}20日{はつか}、夏祭{なつまつ}り。雨{あめ}が降{ふ}ったら、公民館{こうみんかん}で行{おこな}います。 Kalau hujan, apa yang terjadi?",
+      "jawab": "Festival tetap ada, tapi dipindah ke balai warga (公民館{こうみんかん}).",
+      "alasan": "雨{あめ}が降{ふ}ったら = kalau hujan; 公民館{こうみんかん}で行{おこな}います = diadakan di balai warga, bukan dibatalkan."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "仕事{しごと}が終{お}わったら、電話{でんわ}します。",
+       "a": true,
+       "why": "Setelah/kalau: V-たら."
+      },
+      {
+       "q": "試合{しあい}はもう始{はじ}まりましたか？—いいえ、まだ始{はじ}まりました。",
+       "a": false,
+       "why": "Belum: まだ始{はじ}まっていません."
+      },
+      {
+       "q": "祭{まつ}りは何時{なんじ}からか、わかりますか？",
+       "a": true,
+       "why": "Kata tanya + bentuk biasa + か、わかりますか."
+      },
+      {
+       "q": "「中止{ちゅうし}」は「ちゅうし」と読{よ}む。",
+       "a": true,
+       "why": "中止{ちゅうし} = dibatalkan."
+      }
+     ],
+     "ringkas": [
+      "Kalau/setelah: V-たら.",
+      "Belum: まだ V-ていません.",
+      "Tanya info: 〜か、わかりますか."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C5",
+   "judul": "Adat dan aturan",
+   "tujuan": "Kamu bisa memahami aturan, larangan, dan kebiasaan di Jepang.",
+   "pelajaran": [
+    {
+     "judul": "Apa yang harus dibawa?",
+     "tujuan": "Kamu bisa memakai V-てはいけません, V-なくちゃ, V-るように, しか〜ない, dan V-ながら.",
+     "istilah": [
+      "正月",
+      "習慣",
+      "規則",
+      "ごみ",
+      "捨てる",
+      "払う",
+      "並ぶ",
+      "守る"
+     ],
+     "poin": [
+      "**Larangan: V-てはいけません** (赤{あか}のとき、渡{わた}ってはいけません). **Harus (santai): V-なくちゃ / V-なきゃ** (お金{かね}を払{はら}わなきゃ).",
+      "**Supaya: V-るように / V-ないように.** トイレがつまらないように、紙{かみ}はごみ箱{ばこ}に捨{す}てます。 Ditegur (pasif): 店長{てんちょう}に注意{ちゅうい}されました。",
+      "**Hanya: Nしか + sangkal** (3つしか乗{の}れませんでした) **/ Nだけ. Sambil: V-ながら** (歩{ある}きながら、水{みず}をかけます)."
+     ],
+     "situasi": {
+      "tanya": "Papan di stasiun: 「ここでは、たばこを吸{す}ってはいけません。」 Apa artinya?",
+      "jawab": "Dilarang merokok di sini.",
+      "alasan": "V-てはいけません = tidak boleh/dilarang."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "ごみは決{き}まった日{ひ}に捨{す}てなくちゃ。",
+       "a": true,
+       "why": "Harus (santai): V-なくちゃ."
+      },
+      {
+       "q": "1日{にち}しか休{やす}みました。",
+       "a": false,
+       "why": "しか wajib dengan sangkal: 1日{にち}しか休{やす}みませんでした."
+      },
+      {
+       "q": "音楽{おんがく}を聞{き}きながら、勉強{べんきょう}します。",
+       "a": true,
+       "why": "Sambil: V(ます)ながら."
+      },
+      {
+       "q": "電車{でんしゃ}の中{なか}で電話{でんわ}してはいいです。",
+       "a": false,
+       "why": "Larangan: してはいけません. Boleh: してもいいです."
+      }
+     ],
+     "ringkas": [
+      "Dilarang: V-てはいけません.",
+      "Harus: V-なければ/なくちゃ.",
+      "Hanya: しか + sangkal."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C6",
+   "judul": "Belanja cerdas",
+   "tujuan": "Kamu bisa membandingkan barang, minta mencoba, dan melaporkan kehilangan.",
+   "pelajaran": [
+    {
+     "judul": "Yang ini lebih ringan",
+     "tujuan": "Kamu bisa memakai 〜すぎます, V-やすい/にくい, (N1より)N2のほうが, dan V-てしまいました.",
+     "istilah": [
+      "値段",
+      "軽い",
+      "重い",
+      "使う",
+      "比べる",
+      "盗む",
+      "忘れる",
+      "店員"
+     ],
+     "poin": [
+      "**Terlalu: adj/V + すぎます** (高{たか}すぎます, 派手{はで}すぎます). **Coba pakai: 着{き}てみてもいいですか？**",
+      "**Mudah/sulit: V(ます)やすい / にくい** (使{つか}いやすい, 使{つか}いにくい). **Banding: A より B のほうが軽{かる}いです.** どっちが使{つか}いやすいですか？",
+      "**Tidak sengaja/menyesal: V-てしまいました** (ポイントカード、忘{わす}れてしまいました). Kena (pasif): 自転車{じてんしゃ}を盗{ぬす}まれました。 Mungkin: 〜かもしれません."
+     ],
+     "situasi": {
+      "tanya": "Di kasir kamu sadar kartu poin tertinggal di rumah. Apa yang kamu katakan?",
+      "jawab": "すみません、ポイントカードを忘{わす}れてしまいました。",
+      "alasan": "Kejadian tidak sengaja yang disesali memakai V-てしまいました."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "このかばんは重{おも}すぎます。",
+       "a": true,
+       "why": "い-adj tanpa い + すぎます."
+      },
+      {
+       "q": "この掃除機{そうじき}は使{つか}うやすいです。",
+       "a": false,
+       "why": "やすい menempel pada bentuk ます: 使{つか}いやすい."
+      },
+      {
+       "q": "AよりBのほうが安{やす}いです。",
+       "a": true,
+       "why": "Pola banding: AよりBのほうが."
+      },
+      {
+       "q": "財布{さいふ}を電車{でんしゃ}に忘{わす}れてしまいました。",
+       "a": true,
+       "why": "Tidak sengaja: V-てしまいました."
+      }
+     ],
+     "ringkas": [
+      "Terlalu: 〜すぎます.",
+      "Mudah/sulit: V-やすい / V-にくい.",
+      "Banding: AよりBのほうが."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C7",
+   "judul": "Layanan umum",
+   "tujuan": "Kamu bisa memahami info layanan (perpustakaan, salon, kantor kota) dan menyampaikan permintaan.",
+   "pelajaran": [
+    {
+     "judul": "Bisa pinjam gratis",
+     "tujuan": "Kamu bisa memakai V-てあります, N だけじゃなくて N も, 疑問詞 + V-ても, dan V-てもらえますか.",
+     "istilah": [
+      "図書館",
+      "返す",
+      "届く",
+      "美容院",
+      "切る",
+      "役所",
+      "申し込む",
+      "無料"
+     ],
+     "poin": [
+      "**Sudah disiapkan/dipajang: V-てあります** (資料{しりょう}が展示{てんじ}してあります). Dibangun (pasif): 2年{ねん}前{まえ}に建{た}てられました。",
+      "**Bukan hanya A tapi juga B: A だけじゃなくて、B も.** 本{ほん}だけじゃなくて、DVDも無料{むりょう}で借{か}りられます。 Di mana saja: どこに返{かえ}してもいいです。",
+      "**Minta di salon/layanan: V-てもらえますか？** 前髪{まえがみ}は短{みじか}く切{き}ってもらえますか？ Sampai: 届{とど}くまで2日{ふつか}かかりました。"
+     ],
+     "situasi": {
+      "tanya": "Info perpustakaan: 「本{ほん}は2週間{しゅうかん}借{か}りられます。市内{しない}の図書館{としょかん}なら、どこに返{かえ}してもいいです。」 Boleh mengembalikan di perpustakaan lain di kota itu?",
+      "jawab": "Boleh. Di perpustakaan mana saja dalam kota.",
+      "alasan": "どこに返{かえ}してもいいです = boleh dikembalikan di mana saja; syaratnya 市内{しない}の図書館{としょかん}なら."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "壁{かべ}に地図{ちず}がはってあります。",
+       "a": true,
+       "why": "Keadaan hasil disiapkan orang: V-てあります."
+      },
+      {
+       "q": "本{ほん}だけじゃなくて、雑誌{ざっし}も借{か}りられます。",
+       "a": true,
+       "why": "Bukan hanya ... tapi juga."
+      },
+      {
+       "q": "髪{かみ}を短{みじか}い切{き}ってください。",
+       "a": false,
+       "why": "Kata sifat menerangkan kata kerja: 短{みじか}く切{き}って."
+      },
+      {
+       "q": "「無料{むりょう}」は「むりょう」と読{よ}む。",
+       "a": true,
+       "why": "無料{むりょう} = gratis."
+      }
+     ],
+     "ringkas": [
+      "Disiapkan: V-てあります.",
+      "Bukan hanya: 〜だけじゃなくて〜も.",
+      "Minta: V-てもらえますか."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C8",
+   "judul": "Alam, lingkungan, dan bencana",
+   "tujuan": "Kamu bisa memahami instruksi saat gempa dan kebiasaan ramah lingkungan.",
+   "pelajaran": [
+    {
+     "judul": "Kalau gempa, jangan panik",
+     "tujuan": "Kamu bisa memakai V-たまま, bentuk perintah/larangan keras, Sても, dan 〜かどうか.",
+     "istilah": [
+      "地震",
+      "火事",
+      "逃げる",
+      "危ない",
+      "電気",
+      "消す",
+      "減らす",
+      "自然"
+     ],
+     "poin": [
+      "**Dibiarkan begitu: V-たまま.** 会議室{かいぎしつ}の電気{でんき}がついたままでした。 Baik untuk: ごみを減{へ}らすのにいいです。",
+      "**Perintah keras (darurat): 急{いそ}げ！ 集{あつ}まれ！ Larangan keras: 走{はし}るな！** Sopan: 煙{けむり}を吸{す}わないようにしてください。",
+      "**Walaupun: Sても.** 地震{じしん}が来{き}ても、あわてて動{うご}かないでください。 Apakah atau tidak: 開{あ}いているかどうか、わかりません。"
+     ],
+     "situasi": {
+      "tanya": "Saat latihan gempa, petugas berteriak: 「走{はし}るな！ 階段{かいだん}で逃{に}げろ！」 Apa yang harus kamu lakukan?",
+      "jawab": "Jangan lari; turun/evakuasi lewat tangga.",
+      "alasan": "走{はし}るな = jangan lari (larangan keras); 逃{に}げろ = larilah/evakuasi (perintah)."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "窓{まど}を開{あ}けたまま、出{で}かけました。",
+       "a": true,
+       "why": "Dibiarkan terbuka: V-たまま."
+      },
+      {
+       "q": "「走{はし}るな」は「走{はし}ってください」という意味{いみ}だ。",
+       "a": false,
+       "why": "走{はし}るな = jangan lari."
+      },
+      {
+       "q": "雨{あめ}が降{ふ}っても、試合{しあい}をします。",
+       "a": true,
+       "why": "Walaupun: V-ても."
+      },
+      {
+       "q": "店{みせ}が開{あ}いているかどうか、わかりません。",
+       "a": true,
+       "why": "Apakah atau tidak: 〜かどうか."
+      }
+     ],
+     "ringkas": [
+      "Dibiarkan: V-たまま.",
+      "Perintah keras: 〜ろ/〜え; larangan keras: 〜な.",
+      "Walaupun: 〜ても."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C9",
+   "judul": "Hidupku dan masa depan",
+   "tujuan": "Kamu bisa menceritakan perkembangan diri, rencana, dan berterima kasih atas bantuan orang.",
+   "pelajaran": [
+    {
+     "judul": "Sekarang aku bisa ...",
+     "tujuan": "Kamu bisa memakai V-(られ)るようになりました, V-(よ)うと思{おも}います, V-るために, dan V-てくれました/もらいました.",
+     "istilah": [
+      "将来",
+      "夢",
+      "帰国",
+      "頑張る",
+      "成長",
+      "親切",
+      "世話",
+      "両親"
+     ],
+     "poin": [
+      "**Perubahan kemampuan: V-(られ)るようになりました.** 日本語{にほんご}が前{まえ}より話{はな}せるようになりました。",
+      "**Niat: V-(よ)うと思{おも}います** (自分{じぶん}の会社{かいしゃ}を作{つく}ろうと思{おも}います). **Tujuan: V-るために** (日本{にほん}に住{す}むために、頑張{がんば}ります).",
+      "**Terima kasih atas bantuan: (人{ひと}が) V-てくれました / (人{ひと}に) V-てもらいました.** 山内{やまうち}さんが日本語{にほんご}を教{おし}えてくれました。 両親{りょうしん}に家{いえ}を建{た}ててあげるつもりです。"
+     ],
+     "situasi": {
+      "tanya": "Di pesta perpisahan kamu ingin berterima kasih: rekan-rekan sangat baik kepadamu. Pakai V-てもらいました.",
+      "jawab": "みなさんには、とても親切{しんせつ}にしてもらいました。ありがとうございました。",
+      "alasan": "Kamu penerima kebaikan: (人{ひと}に) V-てもらいました."
+     },
+     "perintah": "Apakah kalimat Jepang ini benar? Pilih ○ (benar) atau × (salah).",
+     "cek": [
+      {
+       "q": "漢字{かんじ}が読{よ}めるようになりました。",
+       "a": true,
+       "why": "Perubahan kemampuan: bentuk bisa + ようになりました."
+      },
+      {
+       "q": "将来{しょうらい}、店{みせ}を開{ひら}くと思{おも}います。",
+       "a": false,
+       "why": "Niat sendiri: bentuk ajakan + と思{おも}います (開{ひら}こうと思{おも}います)."
+      },
+      {
+       "q": "家族{かぞく}のために、頑張{がんば}ります。",
+       "a": true,
+       "why": "Tujuan/demi: Nのために."
+      },
+      {
+       "q": "先輩{せんぱい}が仕事{しごと}を教{おし}えてもらいました。",
+       "a": false,
+       "why": "Senior yang memberi: 先輩{せんぱい}が教{おし}えてくれました, atau 先輩{せんぱい}に教{おし}えてもらいました."
+      }
+     ],
+     "ringkas": [
+      "Sekarang bisa: 〜ようになりました.",
+      "Niat: V-(よ)うと思{おも}います.",
+      "Dibantu: 〜てくれました / 〜てもらいました."
+     ]
+    }
+   ]
+  }
+ ]
+}

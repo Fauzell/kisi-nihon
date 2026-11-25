@@ -12,6 +12,7 @@ import vm from 'node:vm';
 const files = process.argv.slice(2).length ? process.argv.slice(2) : [
   'web/assets/kosakata-ssw.js',
   ...fs.readdirSync('konten/ssw').filter((f) => f.endsWith('.js')).map((f) => path.join('konten/ssw', f)),
+  ...fs.readdirSync('konten/jft').filter((f) => f.endsWith('.js')).map((f) => path.join('konten/jft', f)),
 ];
 const KANA = /^[ぁ-ゟ゠-ヿー・A-Za-z ]+$/;
 const KANJI = /[\u4e00-\u9fff\u3005]+(\{)?/g;

@@ -1409,7 +1409,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     </section>
     <div class="md-pick" role="group" aria-label="Pilih isi">
       <button type="button" class="md-opt" id="mg-baca" aria-pressed="true"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></span><span class="t"><b>Bacaan materi</b><small>Penjelasan, situasi kerja, cek cepat</small></span></button>
-      <button type="button" class="md-opt" id="mg-kata" aria-pressed="false"><span class="vk-ico"><span class="glyph" lang="ja">語</span></span><span class="t"><b>Kosakata</b><small>Istilah kerja per bab</small></span></button>
+      <button type="button" class="md-opt" id="mg-kata" aria-pressed="false"><span class="vk-ico"><span class="glyph" lang="ja">語</span></span><span class="t"><b>Kosakata</b><small id="mg-kata-sub">Istilah kerja per bab</small></span></button>
     </div>
     <div class="vk-list" id="mg-list" aria-live="polite"></div>
     <div class="vk-lock">
@@ -1950,8 +1950,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
      ditambah satu contoh kalimat. Data (±60 KB setelah dikompres) baru dimuat saat kartu pertama kali dijawab.
      Data di assets/kosakata-asal.js dan assets/kosakata-contoh.js (PERLU DICEK). Kata seru tanpa penjelasan. */
   /* Modul per bidang: [file data, nama variabel global] (tools/modul-pilot.mjs) dan judul halaman [Indonesia, sub]. */
-  var MD_FILES = { '航空': ['assets/kosakata-modul-gh.js', 'VK_MODUL'], '自動車整備': ['assets/kosakata-modul-jidousha.js', 'VK_MODUL_JD'] };
-  var MD_JUDUL = { '航空': ['Penerbangan', 'Ground Handling'], '自動車整備': ['Perawatan Mobil', ''] };
+  var MD_FILES = { 'JFT': ['assets/kosakata-modul-jft.js', 'VK_MODUL_JFT'], '航空': ['assets/kosakata-modul-gh.js', 'VK_MODUL'], '自動車整備': ['assets/kosakata-modul-jidousha.js', 'VK_MODUL_JD'] };
+  var MD_JUDUL = { 'JFT': ['JFT-Basic A2', 'Bahasa Jepang'], '航空': ['Penerbangan', 'Ground Handling'], '自動車整備': ['Perawatan Mobil', ''] };
   function mdData1(k){ return MD_FILES[k] ? window[MD_FILES[k][1]] : null; }
   var vkDataState = 0, vkDataWait = [];
   function vkLoadData(cb){
@@ -2197,7 +2197,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   /* penanda bab (permintaan pemilik): Selesai = tuntas, Belum tuntas = sudah sampai ringkasan, Dibuka = pernah dibuka */
   function mdStatusT(pr){ return !pr ? '' : pr.tuntas ? 'Selesai' : pr.skor ? 'Belum tuntas' : pr.buka ? 'Dibuka' : ''; }
   function mdStatus(pr){ var t = mdStatusT(pr); return t ? '<span class="pill' + (pr.tuntas ? ' on' : '') + '">' + t + '</span>' : ''; }
-  function mdBold(t){ return esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'); }
+  /* **tebal** + furigana 漢字{かな} (dipakai modul JFT) */
+  function mdBold(t){ return vkFuri(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'); }
   function mdWord(x){ return x[0] && /[一-鿿]/.test(x[0]) ? '<ruby>' + esc(x[0]) + '<rt>' + esc(x[1]) + '</rt></ruby>' : esc(x[0] || x[1]); }
   function mdBab(kode){ return (mdM() ? mdM().bab : []).filter(function(b){ return b.kode === kode; })[0]; }
   /* kode bab di data (A3) tetap; yang tampil "Buku 1 · Bab 3" (huruf = buku teks resmi, A = buku 1, B = buku 2) */
@@ -2225,7 +2226,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 
   /* #m: bidang yang punya modul = "Coba gratis" (1 bab contoh); daftar terkunci urutannya sama dengan menu Latihan */
   var MD_TAS = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>';
-  document.getElementById('md-gratis').innerHTML = vkSswUrut.filter(function(sw){ return MD_FILES[sw[1]]; }).map(function(sw){
+  /* Modul JFT-Basic A2 selalu paling atas (keputusan pemilik), lalu bidang SSW */
+  document.getElementById('md-gratis').innerHTML = [['JFT-Basic A2', 'JFT']].concat(vkSswUrut.filter(function(sw){ return MD_FILES[sw[1]]; })).map(function(sw){
     return '<a href="#mg" class="vk-item" data-md="' + esc(sw[1]) + '"><span class="vk-ico">' + MD_TAS + '</span><span class="t"><b>' + esc(sw[0]) + '</b><small lang="ja">' + esc(sw[1]) + '</small></span><span class="pill on">1 bab gratis</span></a>';
   }).join('');
   mdList.addEventListener('click', function(e){
@@ -2246,6 +2248,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     var J = MD_JUDUL[md.bidang] || [M.nama, ''];
     document.getElementById('mg-kicker').innerHTML = '<span lang="ja">' + esc(md.bidang) + '</span>' + (J[1] ? ' · ' + esc(J[1]) : '');
     document.getElementById('mg-h1').textContent = J[0];
+    document.getElementById('mg-kata-sub').textContent = M.bidang === 'JFT' ? 'Kosakata per bab' : 'Istilah kerja per bab';
     var nKata = 0; M.bab.forEach(function(b){ nKata += b.nIstilah; });
     document.getElementById('mg-info').textContent = md.tab === 'baca' ? M.bab.length + ' bab' : M.bab.length + ' bab · ' + nKata + ' istilah';
     document.getElementById('mg-baca').setAttribute('aria-pressed', md.tab === 'baca');
@@ -2282,7 +2285,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       tutup.forEach(function(b){ nTutup += b.nIstilah; });
       var banyak = buka.length > 1, nBuka = 0;
       buka.forEach(function(b){ nBuka += b.kata.length; });
-      if (banyak) h += '<button type="button" class="btn md-latih" data-latih="s:' + esc(M.bidang) + '">Latihan semua istilah</button><p class="md-hint">Ketuk bab untuk melihat istilahnya.</p>';
+      if (banyak) h += (M.bidang === 'JFT' ? '' : '<button type="button" class="btn md-latih" data-latih="s:' + esc(M.bidang) + '">Latihan semua istilah</button>') + '<p class="md-hint">Ketuk bab untuk melihat istilahnya.</p>';
       function mdKataBab(b){
         var kepala = '<span class="md-kcode">' + esc(mdNo(b.kode).bab) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b><small>' + (banyak ? '' : mdBuku(b.kode) + ' · ') + b.kata.length + ' istilah</small></span>';
         return (banyak ? '<details class="md-kbuka"><summary class="md-khead">' + kepala + CHEV + '</summary>'
@@ -2338,18 +2341,18 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     } else if (md.step === 2){
       h = '<ul data-no-i18n>' + p.poin.map(function(t){ return '<li>' + mdBold(t) + '</li>'; }).join('') + '</ul>';
     } else if (md.step === 3){
-      h = '<p data-no-i18n>' + esc(p.situasi.tanya) + '</p>' + (md.lihat
-        ? '<div class="md-ans"><b>Jawaban</b><span data-no-i18n>' + esc(p.situasi.jawab) + '</span><b>Alasannya</b><span data-no-i18n>' + esc(p.situasi.alasan) + '</span></div>'
+      h = '<p data-no-i18n>' + mdBold(p.situasi.tanya) + '</p>' + (md.lihat
+        ? '<div class="md-ans"><b>Jawaban</b><span data-no-i18n>' + mdBold(p.situasi.jawab) + '</span><b>Alasannya</b><span data-no-i18n>' + mdBold(p.situasi.alasan) + '</span></div>'
         : '<button type="button" class="btn ghost" id="mb-lihat">Lihat jawaban</button>');
     } else if (md.step === 4){
-      h = p.cek.map(function(c, i){
+      h = (p.perintah ? '<p class="md-hint" data-no-i18n>' + esc(p.perintah) + '</p>' : '') + p.cek.map(function(c, i){
         var j = md.jawab[i], done = j !== undefined;
         var bt = function(v, lbl){ var cls = done && v === c.a ? ' class="right"' : done && v === j ? ' class="wrong"' : ''; return '<button type="button" data-i="' + i + '" data-v="' + v + '"' + cls + (done ? ' disabled' : '') + ' aria-label="' + (v ? 'Benar (○)' : 'Salah (×)') + '">' + lbl + '</button>'; };
         return '<div class="md-q"><p class="md-jp" lang="ja" data-no-i18n>' + vkFuri(c.q) + '</p><div class="md-ox">' + bt(true, '○') + bt(false, '×') + '</div>'
           /* umpan balik tanpa "benar/salah" ganda (komentar pemilik): hasil memakai kata Tepat/Belum tepat, kunci memakai simbol,
              saat keliru pilihan pengguna disebut berdampingan dengan kunci (error flagging + correct response), lalu alasan singkat */
           + (done ? '<p class="md-fb"><b class="' + (j === c.a ? 'ok">' + 'Tepat! Jawabannya ' + (c.a ? '○' : '×') + '.' : 'ng">' + 'Kamu pilih ' + (j ? '○' : '×') + ', jawabannya ' + (c.a ? '○' : '×') + '.') + '</b>'
-            + '<span data-no-i18n>' + esc(c.why) + '</span></p>' : '') + '</div>';
+            + '<span data-no-i18n>' + mdBold(c.why) + '</span></p>' : '') + '</div>';
       }).join('');
     } else {
       var benar = p.cek.filter(function(c, i){ return md.jawab[i] === c.a; }).length, n = p.cek.length, ok = benar / n >= 0.8;

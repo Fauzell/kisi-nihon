@@ -1,0 +1,290 @@
+{
+  "_catatan": "Kata modul JFT yang belum ada di daftar kosakata web (VK_DATA). Format: [tulisan, bacaan, arti, asal kata, contoh|terjemahan]. Ditulis sendiri oleh Tim KISI NIHON. PERLU DICEK.",
+  "会社員": [
+    "会社員",
+    "かいしゃいん",
+    "karyawan perusahaan",
+    "会社 (perusahaan) + 員 (anggota): anggota perusahaan.",
+    "私{わたし}は会社員{かいしゃいん}です。|Saya karyawan perusahaan."
+  ],
+  "よろしく": [
+    "",
+    "よろしく",
+    "mohon bantuannya (salam kenal)",
+    "Dari よろしい (baik): semoga semuanya baik.",
+    "どうぞよろしくお願{ねが}いします。|Mohon bantuannya, ya."
+  ],
+  "朝ご飯": [
+    "朝ご飯",
+    "あさごはん",
+    "sarapan",
+    "朝 (pagi) + ご飯 (nasi, makan): makan pagi.",
+    "朝{あさ}ご飯{はん}はパンを食{た}べます。|Sarapannya saya makan roti."
+  ],
+  "寮": [
+    "寮",
+    "りょう",
+    "asrama, mes karyawan",
+    "Kanji 寮 = rumah bersama untuk pelajar atau pekerja.",
+    "会社{かいしゃ}の寮{りょう}に住{す}んでいます。|Saya tinggal di mes perusahaan."
+  ],
+  "時": [
+    "時",
+    "じ",
+    "pukul (jam)",
+    "Kanji 時 = waktu; setelah angka berarti pukul.",
+    "毎朝{まいあさ}6時{じ}に起{お}きます。|Tiap pagi saya bangun pukul 6."
+  ],
+  "全然": [
+    "全然",
+    "ぜんぜん",
+    "sama sekali (tidak)",
+    "全 (semua) + 然 (keadaan): dipakai dengan kalimat negatif.",
+    "お酒{さけ}は全然{ぜんぜん}飲{の}みません。|Saya sama sekali tidak minum alkohol."
+  ],
+  "週末": [
+    "週末",
+    "しゅうまつ",
+    "akhir pekan",
+    "週 (minggu) + 末 (ujung): ujung minggu.",
+    "週末{しゅうまつ}は何{なに}をしますか？|Akhir pekan kamu ngapain?"
+  ],
+  "円": [
+    "円",
+    "えん",
+    "yen (mata uang Jepang)",
+    "Kanji 円 = bulat; uang logam bulat jadi nama mata uang.",
+    "このパンは200円{えん}です。|Roti ini 200 yen."
+  ],
+  "温泉": [
+    "温泉",
+    "おんせん",
+    "pemandian air panas (onsen)",
+    "温 (hangat) + 泉 (mata air): mata air hangat.",
+    "週末{しゅうまつ}、温泉{おんせん}に入{はい}りました。|Akhir pekan saya berendam di onsen."
+  ],
+  "遅刻": [
+    "遅刻",
+    "ちこく",
+    "terlambat (datang)",
+    "遅 (lambat) + 刻 (waktu yang ditentukan).",
+    "電車{でんしゃ}が止{と}まって、遅刻{ちこく}しました。|Kereta berhenti, jadi saya terlambat."
+  ],
+  "早退": [
+    "早退",
+    "そうたい",
+    "pulang lebih awal (dari kerja/sekolah)",
+    "早 (cepat) + 退 (mundur, pergi).",
+    "熱{ねつ}があるので、早退{そうたい}してもいいですか？|Saya demam, boleh pulang lebih awal?"
+  ],
+  "喉": [
+    "喉",
+    "のど",
+    "tenggorokan",
+    "Kanji 喉 = 口 (mulut) + 侯; bagian di belakang mulut.",
+    "喉{のど}が痛{いた}いです。|Tenggorokan saya sakit."
+  ],
+  "健康": [
+    "健康",
+    "けんこう",
+    "kesehatan, sehat",
+    "健 (kuat) + 康 (tenang, sehat).",
+    "健康{けんこう}のために、毎日{まいにち}歩{ある}きます。|Demi kesehatan, saya jalan kaki tiap hari."
+  ],
+  "同僚": [
+    "同僚",
+    "どうりょう",
+    "rekan kerja",
+    "同 (sama) + 僚 (kawan kerja).",
+    "同僚{どうりょう}といっしょに昼{ひる}ご飯{はん}を食{た}べます。|Saya makan siang bersama rekan kerja."
+  ],
+  "真面目": [
+    "真面目",
+    "まじめ",
+    "serius, rajin",
+    "Kanjinya 真 (sungguh) + 面目 (wajah): berwajah sungguh-sungguh.",
+    "田中{たなか}さんはまじめな人{ひと}です。|Tanaka orang yang rajin."
+  ],
+  "都会": [
+    "都会",
+    "とかい",
+    "kota besar",
+    "都 (ibu kota) + 会 (berkumpul): tempat orang berkumpul.",
+    "東京{とうきょう}は大{おお}きい都会{とかい}です。|Tokyo kota besar."
+  ],
+  "注文": [
+    "注文",
+    "ちゅうもん",
+    "pesanan, memesan",
+    "注 (menuang, fokus) + 文 (tulisan): menulis pesanan.",
+    "コーヒーを注文{ちゅうもん}しました。|Saya memesan kopi."
+  ],
+  "お腹": [
+    "お腹",
+    "おなか",
+    "perut",
+    "お (sopan) + 腹 (perut).",
+    "お腹{なか}がすきました。|Saya lapar."
+  ],
+  "アレルギー": [
+    "",
+    "アレルギー",
+    "alergi",
+    "Jerman: Allergie.",
+    "えびのアレルギーがあります。|Saya alergi udang."
+  ],
+  "箸": [
+    "箸",
+    "はし",
+    "sumpit",
+    "Kanji 箸 = 竹 (bambu) + 者: alat makan dari bambu.",
+    "箸{はし}で食{た}べます。|Makan pakai sumpit."
+  ],
+  "皿": [
+    "皿",
+    "さら",
+    "piring",
+    "Kanji 皿 bergambar wadah datar.",
+    "お皿{さら}を洗{あら}います。|Saya mencuci piring."
+  ],
+  "おすすめ": [
+    "",
+    "おすすめ",
+    "rekomendasi",
+    "お (sopan) + 勧め (anjuran).",
+    "この店{みせ}のおすすめは何{なん}ですか？|Menu rekomendasi toko ini apa?"
+  ],
+  "船": [
+    "船",
+    "ふね",
+    "kapal",
+    "Kanji 船 = 舟 (perahu) + 㕣: perahu besar.",
+    "島{しま}まで船{ふね}で行{い}きます。|Ke pulau naik kapal."
+  ],
+  "祭り": [
+    "祭り",
+    "まつり",
+    "festival",
+    "Dari 祭る (memuja dewa): perayaan untuk dewa.",
+    "夏{なつ}に町{まち}のお祭{まつ}りがあります。|Musim panas ada festival kota."
+  ],
+  "中止": [
+    "中止",
+    "ちゅうし",
+    "dibatalkan",
+    "中 (tengah) + 止 (berhenti): berhenti di tengah jalan.",
+    "雨{あめ}で、試合{しあい}は中止{ちゅうし}です。|Karena hujan, pertandingan dibatalkan."
+  ],
+  "参加": [
+    "参加",
+    "さんか",
+    "ikut serta",
+    "参 (datang, ikut) + 加 (menambah).",
+    "日本語{にほんご}教室{きょうしつ}に参加{さんか}したいです。|Saya ingin ikut kelas bahasa Jepang."
+  ],
+  "花火": [
+    "花火",
+    "はなび",
+    "kembang api",
+    "花 (bunga) + 火 (api): api yang mekar seperti bunga.",
+    "川{かわ}で花火{はなび}を見{み}ました。|Saya melihat kembang api di sungai."
+  ],
+  "正月": [
+    "正月",
+    "しょうがつ",
+    "tahun baru",
+    "正 (benar, awal) + 月 (bulan): bulan pertama.",
+    "正月{しょうがつ}は家族{かぞく}と過{す}ごします。|Tahun baru saya habiskan bersama keluarga."
+  ],
+  "守る": [
+    "守る",
+    "まもる",
+    "menjaga, mematuhi",
+    "Kanji 守 = 宀 (atap) + 寸 (tangan): menjaga di bawah atap.",
+    "時間{じかん}を守{まも}ってください。|Tolong tepat waktu."
+  ],
+  "値段": [
+    "値段",
+    "ねだん",
+    "harga",
+    "値 (nilai) + 段 (tingkat).",
+    "このかばんの値段{ねだん}は高{たか}いです。|Harga tas ini mahal."
+  ],
+  "届く": [
+    "届く",
+    "とどく",
+    "sampai (kiriman)",
+    "Kanji 届 = sampai ke tujuan.",
+    "荷物{にもつ}が届{とど}きました。|Paketnya sudah sampai."
+  ],
+  "美容院": [
+    "美容院",
+    "びよういん",
+    "salon rambut",
+    "美容 (kecantikan) + 院 (tempat).",
+    "美容院{びよういん}で髪{かみ}を切{き}りました。|Saya potong rambut di salon."
+  ],
+  "役所": [
+    "役所",
+    "やくしょ",
+    "kantor pemerintah (kelurahan/kota)",
+    "役 (tugas) + 所 (tempat): tempat orang bertugas untuk umum.",
+    "役所{やくしょ}で住所{じゅうしょ}を届{とど}けます。|Saya melapor alamat di kantor kota."
+  ],
+  "申し込む": [
+    "申し込む",
+    "もうしこむ",
+    "mendaftar",
+    "申す (menyampaikan) + 込む (masuk).",
+    "日本語{にほんご}の試験{しけん}に申{もう}し込{こ}みました。|Saya mendaftar ujian bahasa Jepang."
+  ],
+  "無料": [
+    "無料",
+    "むりょう",
+    "gratis",
+    "無 (tidak ada) + 料 (biaya).",
+    "この本{ほん}は無料{むりょう}で借{か}りられます。|Buku ini bisa dipinjam gratis."
+  ],
+  "減らす": [
+    "減らす",
+    "へらす",
+    "mengurangi",
+    "Kanji 減 = 氵 (air) + 咸: air yang berkurang.",
+    "ごみを減{へ}らしましょう。|Ayo kurangi sampah."
+  ],
+  "自然": [
+    "自然",
+    "しぜん",
+    "alam",
+    "自 (sendiri) + 然 (keadaan): keadaan yang ada dengan sendirinya.",
+    "この町{まち}は自然{しぜん}が多{おお}いです。|Kota ini banyak alamnya."
+  ],
+  "帰国": [
+    "帰国",
+    "きこく",
+    "pulang ke negara asal",
+    "帰 (pulang) + 国 (negara).",
+    "来年{らいねん}、帰国{きこく}します。|Tahun depan saya pulang ke negara asal."
+  ],
+  "頑張る": [
+    "頑張る",
+    "がんばる",
+    "berusaha keras",
+    "Kanjinya 頑 (keras kepala) + 張る (menegang).",
+    "仕事{しごと}を頑張{がんば}ります。|Saya akan bekerja keras."
+  ],
+  "成長": [
+    "成長",
+    "せいちょう",
+    "tumbuh, berkembang",
+    "成 (menjadi) + 長 (panjang, besar).",
+    "仕事{しごと}で成長{せいちょう}したいです。|Saya ingin berkembang dalam pekerjaan."
+  ],
+  "あげる": [
+    "",
+    "あげる",
+    "memberi (aku/kami kepada orang lain)",
+    "Kanjinya 上げる (menaikkan): barang \"dinaikkan\" ke orang lain sebagai hadiah.",
+    "友{とも}だちに誕生日{たんじょうび}のプレゼントをあげました。|Saya memberi teman hadiah ulang tahun."
+  ]
+}
