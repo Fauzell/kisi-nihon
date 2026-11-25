@@ -2350,7 +2350,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       if (md.pel === b.pelajaran.length - 1) mdProgSet(mdPK(b.kode), { tuntas: ok || !!pr.tuntas, skor: benar + '/' + n });
     }
     document.getElementById('mb-step').innerHTML = h;
-    document.getElementById('mb-prev').disabled = md.step === 0 && md.pel === 0;
+    /* langkah pertama: hanya satu tombol Lanjut selebar penuh (keputusan pemilik) */
+    document.getElementById('mb-prev').hidden = md.step === 0 && md.pel === 0;
     var nx = document.getElementById('mb-next');
     nx.textContent = md.step < MD_STEP.length - 1 ? 'Lanjut' : md.pel < b.pelajaran.length - 1 ? 'Lanjut' : 'Selesai';
     nx.disabled = md.step === 4 && md.jawab.filter(function(v){ return v !== undefined; }).length < p.cek.length;
