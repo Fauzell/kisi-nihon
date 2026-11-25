@@ -11,9 +11,9 @@ const SN=["Moji","Kaiwa","Chōkai","Dokkai"];
 const L=["Sesi 1 · 文字と語彙 / Moji to Goi","Sesi 2 · 会話と表現 / Kaiwa to Hyōgen","Sesi 3 · 聴解 / Chōkai","Sesi 4 · 読解 / Dokkai"];
 const app=document.getElementById("app");
 const rt=document.documentElement;
-function setTheme(t){rt.dataset.theme=t;try{localStorage.setItem("kisi-theme",t)}catch(e){}}
+function setTheme(t){window.kisiTemaSimpan?kisiTemaSimpan(t):(rt.dataset.theme=t)}
 function flipTheme(e){const b=e&&e.currentTarget;const go=()=>{const dk=rt.dataset.theme?rt.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;setTheme(dk?"light":"dark")};window.kisiFlip?kisiFlip(b,go):go()}
-try{const t=localStorage.getItem("kisi-theme");if(t)rt.dataset.theme=t}catch(e){}
+/* tema awal: lindung.js (kisiTema) */
 document.getElementById("thg").onclick=flipTheme;
 const cnt=p=>(p.s||[]).reduce((a,b)=>a+(b?b.length:0),0);
 let cur,set,name,S={};

@@ -36,8 +36,36 @@
 (function(){
   var root = document.documentElement;
   root.classList.add('lindung');
-  /* tema tersimpan (kisi-theme) berlaku juga di halaman tanpa skrip tema sendiri, mis. 404 */
-  try { var th = localStorage.getItem('kisi-theme'); if ((th === 'dark' || th === 'light') && !root.getAttribute('data-theme')) root.setAttribute('data-theme', th); } catch(e){}
+  /* Tema (permintaan pemilik 25 Nov 2026): otomatis ikut waktu perangkat, malam 18.00–05.59 gelap, siang terang
+     (kecuali perangkat disetel gelap). Pilihan manual (kisi-theme) hanya berlaku sampai pergantian siang/malam
+     berikutnya (kisi-theme-s = batas waktu), supaya pilihan "terang" siang hari tidak menyilaukan saat malam.
+     Dicek saat halaman dibuka dan saat tab kembali dilihat, tidak berganti tiba-tiba di tengah belajar. */
+  function malam(d){ var h = d.getHours(); return h >= 18 || h < 6; }
+  function batasBerikut(d){ var b = new Date(d); if (malam(d)){ if (d.getHours() >= 18) b.setDate(b.getDate() + 1); b.setHours(6, 0, 0, 0); } else b.setHours(18, 0, 0, 0); return b.getTime(); }
+  function temaOtomatis(){
+    var d = new Date();
+    if (malam(d)) return 'dark';
+    try { if (matchMedia('(prefers-color-scheme: dark)').matches) return 'dark'; } catch(e){}
+    return 'light';
+  }
+  function kisiTema(){
+    var t = null;
+    try {
+      var m = localStorage.getItem('kisi-theme'), s = +localStorage.getItem('kisi-theme-s') || 0;
+      if ((m === 'dark' || m === 'light') && Date.now() < s) t = m;
+      else { localStorage.removeItem('kisi-theme'); localStorage.removeItem('kisi-theme-s'); }
+    } catch(e){}
+    t = t || temaOtomatis();
+    if (root.getAttribute('data-theme') !== t) root.setAttribute('data-theme', t);
+    return t;
+  }
+  window.kisiTema = kisiTema;
+  window.kisiTemaSimpan = function(t){
+    root.setAttribute('data-theme', t);
+    try { localStorage.setItem('kisi-theme', t); localStorage.setItem('kisi-theme-s', String(batasBerikut(new Date()))); } catch(e){}
+  };
+  kisiTema();
+  document.addEventListener('visibilitychange', function(){ if (!document.hidden) kisiTema(); });
 
   function isField(t){
     return t && t.closest && t.closest('input, textarea, select, [contenteditable="true"]');

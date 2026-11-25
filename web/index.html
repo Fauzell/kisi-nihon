@@ -1535,9 +1535,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   var root = document.documentElement;
 
   /* ---------- tema ---------- */
-  var saved = null;
-  try { saved = localStorage.getItem('kisi-theme'); } catch(e){}
-  if (saved === 'dark' || saved === 'light') root.setAttribute('data-theme', saved);
+  /* tema awal dipasang lindung.js (kisiTema: ikut waktu + pilihan manual sementara) */
   function isDark(){
     var t = root.getAttribute('data-theme');
     if (t) return t === 'dark';
@@ -1563,8 +1561,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   }
   function toggleTheme(){
     var nd = isDark() ? 'light' : 'dark';
-    root.setAttribute('data-theme', nd);
-    try { localStorage.setItem('kisi-theme', nd); } catch(e){}
+    window.kisiTemaSimpan(nd);
     paintTheme();
   }
   [tb, tba, tbl, tbh, document.getElementById('pf-dark')].forEach(function(b){
@@ -1790,7 +1787,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     toast.hidden = false;
     clearTimeout(toastT); toastT = setTimeout(function(){ toast.hidden = true; }, 2200);
   });
-  try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', paintTheme); } catch(e){}
+  try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function(){ window.kisiTema && kisiTema(); paintTheme(); }); } catch(e){}
   new MutationObserver(paintTheme).observe(root, {attributes:true, attributeFilter:['data-theme']});
   paintTheme();
 

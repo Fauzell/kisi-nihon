@@ -51,7 +51,7 @@ Semua halaman memakai satu file gaya bersama: `web/assets/kisi.css`. Halaman bar
 
 **Ikon (satu arti, satu ikon, di semua halaman).** Ujian/latihan soal = papan klip bercentang · kosakata = huruf 語 dalam kotak (`.glyph`) · kanji = huruf 字 dalam kotak · modul SSW = tas kerja · paket = kotak · beranda = rumah · profil = orang · terkunci = gembok. Ikon garis 24×24, stroke 1.8–2, warna `currentColor`.
 
-**Mode gelap.** Satu kunci untuk semua halaman: localStorage `kisi-theme`. Jika belum ada, ikuti `prefers-color-scheme`. Semua warna sudah punya versi gelap di `kisi.css`. Ikon tombol tema: **bulan saat terang, matahari saat gelap** (keputusan pemilik). Ganti tema lewat `kisiFlip(tombol, ganti)` di `lindung.js`: cukup ikon berputar masuk; tanpa efek halaman penuh demi kinerja (keputusan pemilik); reduced motion langsung ganti.
+**Mode gelap.** Diatur di satu tempat: `kisiTema()` di `lindung.js` (keputusan pemilik 25 Nov 2026): **otomatis ikut jam perangkat**, malam 18.00–05.59 gelap, siang terang kecuali perangkat disetel gelap (`prefers-color-scheme`). Pilihan manual (`kisiTemaSimpan`, localStorage `kisi-theme` + batas `kisi-theme-s`) hanya berlaku sampai pergantian siang/malam berikutnya; dicek saat halaman dibuka dan tab kembali dilihat. Semua warna sudah punya versi gelap di `kisi.css`. Ikon tombol tema: **bulan saat terang, matahari saat gelap** (keputusan pemilik). Ganti tema lewat `kisiFlip(tombol, ganti)` di `lindung.js`: cukup ikon berputar masuk; tanpa efek halaman penuh demi kinerja (keputusan pemilik); reduced motion langsung ganti.
 
 **Sentuhan.** Semua tombol dan tautan minimal 44 × 44 px (`--tap`). Atribut `hidden` selalu menyembunyikan elemen.
 
@@ -89,7 +89,7 @@ Bagian, berurutan:
 6b. FAQ "Yang sering ditanya" (`#tanya`, 6 pertanyaan buka-tutup `<details>`, sebelum ajakan akhir); desktop 2 kolom (judul menempel di kiri, daftar di kanan); **jangan menulis angka harga di FAQ** (keputusan pemilik: arahkan ke halaman Paket): untuk SEO dan menjawab keraguan calon pembeli. Jawaban harus tetap jujur dan sesuai keputusan konten (bukan soal resmi, kuota gratis, harga, status bidang). Perbarui bila keputusan berubah.
 7. Ajakan akhir (latar merah, "Mau latihan lebih banyak?", tombol "Daftar gratis") + footer (logo versi gelap, tautan FAQ, Syarat dan privasi, Masuk).
 
-Mode gelap: pilihan disimpan di localStorage (`kisi-theme`); jika belum ada, ikuti `prefers-color-scheme`.
+Mode gelap: otomatis ikut jam (malam gelap), pilihan manual sementara; lihat bagian Mode gelap di Sistem desain.
 
 ## Keputusan konten
 
