@@ -5,6 +5,7 @@ window.KN_DATA = function(tr){
   var KN = window.KN;
   var KAMUS = [
     // --- Modul SSW ---
+    ['Mulai pelajaran','レッスンを始める','Start lesson'], ['Ulangi pelajaran','レッスンをもう一度','Repeat lesson'],
     ['Ketuk istilah untuk melihat asal kata dan contoh.','用語をタップすると語源と例文が見られます。','Tap a term to see its origin and an example.'],
     ['istilah kerja contoh gratis dari Modul.','語（モジュールの無料サンプルの仕事用語）','free sample work terms from the Module.'],
     ['Modul belajar per bidang','分野別の学習モジュール','Study modules by field'],
