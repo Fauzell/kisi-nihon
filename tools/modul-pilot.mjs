@@ -64,6 +64,10 @@ const web = {
     const n = (b.pelajaran || []).length, kata = [...new Set([...(b.pelajaran || []).flatMap((p) => p.istilah || []), ...(perBab[b.kode] || [])])];
     const o = { kode: b.kode, judul: b.judul, tujuan: b.tujuan, nPel: n, nIstilah: kata.length, buka: pilot.has(b.kode) };
     if (b.perlu) o.perlu = b.perlu;
+    if (b.topik) o.topik = b.topik;
+    /* nama pola (rumus saja, bukan isi) untuk indeks "Cari pola kalimat" di semua bab, termasuk yang terkunci */
+    const pr = (b.pelajaran || []).flatMap((p) => (p.pola || []).map((x) => x.r));
+    if (pr.length) o.pr = pr;
     if (o.buka) {
       o.pelajaran = b.pelajaran;
       o.kata = kata.map((k) => istilah.get(k));

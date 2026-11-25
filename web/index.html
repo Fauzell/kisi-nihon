@@ -467,6 +467,15 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .md-ox button.right{border-color:var(--good);background:var(--good-bg);color:var(--good)}
 .md-ox button.wrong{border-color:var(--bad);background:var(--bad-bg);color:var(--bad)}
 .md-fb{font-size:var(--t-sm)}
+.md-idx-q{width:100%;min-height:var(--tap);padding:0 var(--s-3);border:1px solid var(--line);border-radius:var(--r-1);background:var(--bg);color:var(--ink);font:inherit}
+.md-idx-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--s-1);max-height:360px;overflow:auto}
+.md-idx-list button,.md-idx-kunci{display:flex;align-items:center;justify-content:space-between;gap:var(--s-2);width:100%;min-height:var(--tap);padding:var(--s-1) var(--s-2);border:0;border-radius:var(--r-1);background:transparent;color:var(--ink);font:inherit;text-align:left}
+.md-idx-list button{cursor:pointer}
+.md-idx-list button:hover{background:var(--bg)}
+.md-idx-list .r{flex:1;font-family:var(--f-jp)}
+.md-idx-list small{color:var(--muted);white-space:nowrap}
+.md-idx-kunci{color:var(--muted)}
+.md-idx-kunci svg{flex:none}
 .md-next{border-color:var(--red)}
 .md-next-k{color:var(--acc);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
 .md-perlu{margin:0;padding-left:var(--s-5)}
@@ -2217,6 +2226,35 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     for (var i = 0; i < urut.length; i++){ var b = mdBab(urut[i]); if (b && b.buka && !(prog[mdPK(b.kode)] || {}).tuntas) return b; }
     return null;
   }
+  /* Indeks "Cari pola kalimat" (permintaan pemilik): judul bab Buku 2 = pola, indeks memakai prinsip information scent
+     (label memakai kata yang dicari) dan recognition over recall. Bisa dicari dengan kana atau romaji (teiru, tekudasai). */
+  var MD_KANA = {a:'あ',i:'い',u:'う',e:'え',o:'お',ka:'か',ki:'き',ku:'く',ke:'け',ko:'こ',ga:'が',gi:'ぎ',gu:'ぐ',ge:'げ',go:'ご',sa:'さ',shi:'し',si:'し',su:'す',se:'せ',so:'そ',za:'ざ',ji:'じ',zi:'じ',zu:'ず',ze:'ぜ',zo:'ぞ',ta:'た',chi:'ち',ti:'ち',tsu:'つ',tu:'つ',te:'て',to:'と',da:'だ',de:'で',do:'ど',na:'な',ni:'に',nu:'ぬ',ne:'ね',no:'の',ha:'は',hi:'ひ',fu:'ふ',hu:'ふ',he:'へ',ho:'ほ',ba:'ば',bi:'び',bu:'ぶ',be:'べ',bo:'ぼ',pa:'ぱ',pi:'ぴ',pu:'ぷ',pe:'ぺ',po:'ぽ',ma:'ま',mi:'み',mu:'む',me:'め',mo:'も',ya:'や',yu:'ゆ',yo:'よ',ra:'ら',ri:'り',ru:'る',re:'れ',ro:'ろ',wa:'わ',wo:'を',nn:'ん',kya:'きゃ',kyu:'きゅ',kyo:'きょ',sha:'しゃ',shu:'しゅ',sho:'しょ',cha:'ちゃ',chu:'ちゅ',cho:'ちょ',ja:'じゃ',ju:'じゅ',jo:'じょ',nya:'にゃ',nyu:'にゅ',nyo:'にょ',rya:'りゃ',ryu:'りゅ',ryo:'りょ',gya:'ぎゃ',gyu:'ぎゅ',gyo:'ぎょ',hya:'ひゃ',hyo:'ひょ',bya:'びゃ',pyo:'ぴょ',mya:'みゃ'};
+  function mdHira(q){
+    q = q.toLowerCase().replace(/[^a-z]/g, ''); var out = '', i = 0;
+    while (i < q.length){
+      if (q[i] === q[i + 1] && q[i] !== 'n' && /[bcdfghjkmprstwyz]/.test(q[i])){ out += 'っ'; i++; continue; }
+      var hit = '';
+      for (var L = 3; L > 0; L--){ var k = q.substr(i, L); if (MD_KANA[k]){ hit = k; break; } }
+      if (hit){ out += MD_KANA[hit]; i += hit.length; }
+      else if (q[i] === 'n'){ out += 'ん'; i++; }
+      else i++;
+    }
+    return out;
+  }
+  function mdPolaKunci(r){
+    return r.replace(/\{[^}]*\}/g, '').replace(/\[kata kerja-(て|た|ない)\]/g, '$1').replace(/\[kata kerja bentuk kamus\]/g, 'る').replace(/\[[^\]]*\]/g, '').replace(/[〜~\s·\/()（）]/g, '');
+  }
+  function mdIndeks(M){
+    var rows = [];
+    M.bab.forEach(function(b){ (b.pr || []).forEach(function(r){ rows.push({ b: b, r: r, k: mdPolaKunci(r) }); }); });
+    if (!rows.length) return '';
+    return '<details class="md-kset md-klock md-idx"><summary class="md-khead"><span class="md-kcode"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><span class="t"><b>Cari pola kalimat</b><small>' + rows.length + ' pola</small></span>' + '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>'
+      + '<input type="search" class="md-idx-q" placeholder="Ketik pola, mis. teiru / てください" aria-label="Cari pola kalimat">'
+      + '<ul class="md-idx-list" data-no-i18n>' + rows.map(function(x){
+        var lbl = '<span class="r" lang="ja">' + mdBold(x.r) + '</span><small>' + esc(mdBuku(x.b.kode) + ' · Bab ' + mdNo(x.b.kode).bab) + '</small>';
+        return '<li data-k="' + esc(x.k) + '">' + (x.b.buka ? '<button type="button" data-bab="' + esc(x.b.kode) + '">' + lbl + '</button>' : '<span class="md-idx-kunci">' + lbl + MD_LOCK + '</span>') + '</li>';
+      }).join('') + '</ul><p class="md-hint md-idx-kosong" hidden>Pola tidak ketemu. Coba kata lain.</p></details>';
+  }
   function mdStatusT(pr){ return !pr ? '' : pr.tuntas ? 'Selesai' : pr.skor ? 'Belum tuntas' : pr.buka ? 'Dibuka' : ''; }
   function mdStatus(pr){ var t = mdStatusT(pr); return t ? '<span class="pill' + (pr.tuntas ? ' on' : '') + '">' + t + '</span>' : ''; }
   /* **tebal** + furigana 漢字{かな} (dipakai modul JFT) */
@@ -2288,15 +2326,17 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     var nx = mdNext(M, prog), adaKemajuan = buka.some(function(b){ return prog[mdPK(b.kode)]; });
     if (md.tab === 'baca' && buka.length > 1){
       /* banyak bab terbuka (pembeli): kartu "Mulai dari sini / Lanjutkan" di atas, lalu satu kartu per buku (dilipat) */
+      h += mdIndeks(M);
       if (nx) h += '<section class="md-kset md-next"><div class="md-khead"><span class="md-kcode">' + esc(mdNo(nx.kode).bab) + '</span><span class="t"><small class="md-next-k">' + (adaKemajuan ? 'Lanjutkan' : 'Mulai dari sini') + '</small><b data-no-i18n>' + esc(nx.judul) + '</b><small>' + mdBuku(nx.kode) + '</small></span></div>'
         + '<button type="button" class="btn md-latih" data-bab="' + esc(nx.kode) + '">' + (adaKemajuan ? 'Lanjutkan' : 'Mulai') + '</button></section>';
       h += mdKartuBuku(buka, 'pelajaran', function(bab){ return '<ul class="md-blist">' + bab.map(function(b){
         var pr = prog[mdPK(b.kode)];
-        return '<li><button type="button" data-bab="' + esc(b.kode) + '"><span class="md-kcode">' + esc(mdNo(b.kode).bab) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b></span>'
+        return '<li><button type="button" data-bab="' + esc(b.kode) + '"><span class="md-kcode">' + esc(mdNo(b.kode).bab) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b>' + (b.topik ? '<small data-no-i18n>' + esc(b.topik) + '</small>' : '') + '</span>'
           + (nx && nx.kode === b.kode ? '<span class="pill on">Berikutnya</span>' : mdStatus(pr)) + '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></li>';
       }).join('') + '</ul>'; });
       if (tutup.length) h += mdTutup(0, 'pelajaran');
     } else if (md.tab === 'baca'){
+      h += mdIndeks(M);
       buka.forEach(function(b){
         var pr = prog[mdPK(b.kode)];
         h += '<section class="md-kset"><div class="md-khead"><span class="md-kcode">' + esc(mdNo(b.kode).bab) + '</span><span class="t">' + (nx && nx.kode === b.kode && !pr ? '<small class="md-next-k">Mulai dari sini</small>' : '') + '<b data-no-i18n>' + esc(b.judul) + '</b><small>' + mdBuku(b.kode) + '</small>' + (mdStatusT(pr) ? '<small>' + mdStatusT(pr) + '</small>' : '') + '</span><span class="pill on">Contoh gratis</span></div>'
@@ -2330,6 +2370,15 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   }
   document.getElementById('mg-baca').addEventListener('click', function(){ md.tab = 'baca'; mdGhPaint(); });
   document.getElementById('mg-kata').addEventListener('click', function(){ md.tab = 'kata'; mdGhPaint(); });
+  document.getElementById('mg-list').addEventListener('input', function(e){
+    if (!e.target.classList.contains('md-idx-q')) return;
+    var v = e.target.value.trim(), q = /[a-z]/i.test(v) ? (mdHira(v) || '\u0000') : v.replace(/[〜~\s]/g, ''), q2 = q.length > 2 ? q.replace(/る$/, '') : q, n = 0;
+    e.target.parentNode.querySelectorAll('.md-idx-list li').forEach(function(li){
+      var k = li.getAttribute('data-k'), ok = !q || k.indexOf(q) > -1 || k.indexOf(q2) > -1;
+      li.hidden = !ok; if (ok) n++;
+    });
+    e.target.parentNode.querySelector('.md-idx-kosong').hidden = n > 0;
+  });
   document.getElementById('mg-list').addEventListener('click', function(e){
     var l = e.target.closest('[data-latih]');
     if (l){

@@ -1087,7 +1087,7 @@
   },
   {
    "kode": "B1",
-   "judul": "Kenalan dan asal",
+   "judul": "は〜です · じゃないです · から来ました",
    "tujuan": "Kamu bisa memperkenalkan nama, asal, dan pekerjaan dengan pola [benda] は [benda] です.",
    "pelajaran": [
     {
@@ -1196,11 +1196,12 @@
    ],
    "perlu": [
     "A1"
-   ]
+   ],
+   "topik": "Kenalan dan asal"
   },
   {
    "kode": "B2",
-   "judul": "Makanan dan memesan",
+   "judul": "が好きです · を〜ます · ください",
    "tujuan": "Kamu bisa menyatakan suka/tidak suka makanan dan memesan di warung.",
    "pelajaran": [
     {
@@ -1309,11 +1310,12 @@
    ],
    "perlu": [
     "A1"
-   ]
+   ],
+   "topik": "Makanan dan memesan"
   },
   {
    "kode": "B3",
-   "judul": "Rumah dan tempat kerja",
+   "judul": "があります / います · kata sifat",
    "tujuan": "Kamu bisa menjelaskan ada apa di suatu tempat dan menunjukkan letak benda.",
    "pelajaran": [
     {
@@ -1423,11 +1425,12 @@
    "perlu": [
     "A1",
     "A7"
-   ]
+   ],
+   "topik": "Rumah dan tempat kerja"
   },
   {
    "kode": "B4",
-   "judul": "Kegiatan harian dan minta tolong",
+   "judul": "〜時に · から〜まで · 〜てください",
    "tujuan": "Kamu bisa menyebut jam kegiatan dan meminta tolong atau meminjam dengan sopan.",
    "pelajaran": [
     {
@@ -1536,11 +1539,12 @@
    ],
    "perlu": [
     "A4"
-   ]
+   ],
+   "topik": "Kegiatan harian dan minta tolong"
   },
   {
    "kode": "B5",
-   "judul": "Hobi dan ajakan",
+   "judul": "よく / 時々 · 〜ませんか · 〜ましょう",
    "tujuan": "Kamu bisa menceritakan hobi dan seberapa sering, lalu mengajak orang pergi bersama.",
    "pelajaran": [
     {
@@ -1649,11 +1653,12 @@
    ],
    "perlu": [
     "A1"
-   ]
+   ],
+   "topik": "Hobi dan ajakan"
   },
   {
    "kode": "B6",
-   "judul": "Jalan dan transportasi",
+   "judul": "で (kendaraan) · に乗ります · かかります",
    "tujuan": "Kamu bisa bertanya arah, menyebut kendaraan, dan berapa lama perjalanan.",
    "pelajaran": [
     {
@@ -1762,11 +1767,12 @@
    ],
    "perlu": [
     "A1"
-   ]
+   ],
+   "topik": "Jalan dan transportasi"
   },
   {
    "kode": "B7",
-   "judul": "Belanja",
+   "judul": "これ / この · がほしいんですが",
    "tujuan": "Kamu bisa menanyakan harga, memberi komentar barang, dan menyebut barang yang dicari.",
    "pelajaran": [
     {
@@ -1875,11 +1881,12 @@
    ],
    "perlu": [
     "A7"
-   ]
+   ],
+   "topik": "Belanja"
   },
   {
    "kode": "B8",
-   "judul": "Cerita hari libur",
+   "judul": "〜ました · 〜かったです · 〜たいです",
    "tujuan": "Kamu bisa menceritakan kegiatan dan kesan di masa lampau serta keinginan.",
    "pelajaran": [
     {
@@ -1989,11 +1996,12 @@
    "perlu": [
     "A1",
     "A7"
-   ]
+   ],
+   "topik": "Cerita hari libur"
   },
   {
    "kode": "B9",
-   "judul": "Diri sendiri dan kemampuan",
+   "judul": "〜ています · 〜ることです · ができます",
    "tujuan": "Kamu bisa menceritakan pekerjaan, lama tinggal, hobi, dan kemampuan dengan pola A2.",
    "pelajaran": [
     {
@@ -2101,11 +2109,12 @@
    "perlu": [
     "A2",
     "A4"
-   ]
+   ],
+   "topik": "Diri sendiri dan kemampuan"
   },
   {
    "kode": "B10",
-   "judul": "Musim dan cuaca",
+   "judul": "〜くなります · から (alasan) · でしょう",
    "tujuan": "Kamu bisa menjelaskan perubahan cuaca, memberi alasan, dan memperkirakan cuaca besok.",
    "pelajaran": [
     {
@@ -2214,11 +2223,12 @@
    "perlu": [
     "A6",
     "A7"
-   ]
+   ],
+   "topik": "Musim dan cuaca"
   },
   {
    "kode": "B11",
-   "judul": "Kotaku dan petunjuk jalan",
+   "judul": "〜くて / 〜で · けど · 〜て、〜てください",
    "tujuan": "Kamu bisa mendeskripsikan kota dan memberi petunjuk arah sederhana.",
    "pelajaran": [
     {
@@ -2328,11 +2338,12 @@
    "perlu": [
     "A4",
     "A7"
-   ]
+   ],
+   "topik": "Kotaku dan petunjuk jalan"
   },
   {
    "kode": "B12",
-   "judul": "Janjian dan terlambat",
+   "judul": "はどうですか · でもいいですか · で / て (alasan)",
    "tujuan": "Kamu bisa mengatur waktu janji dan memberi kabar terlambat dengan alasan.",
    "pelajaran": [
     {
@@ -2438,11 +2449,12 @@
    ],
    "perlu": [
     "A4"
-   ]
+   ],
+   "topik": "Janjian dan terlambat"
   },
   {
    "kode": "B13",
-   "judul": "Belajar bahasa Jepang",
+   "judul": "は〜が · 〜方 · 〜てもらえませんか · とき",
    "tujuan": "Kamu bisa menjelaskan bagian yang sulit, minta tolong dengan sopan, dan bertanya arti kata.",
    "pelajaran": [
     {
@@ -2550,11 +2562,12 @@
    ],
    "perlu": [
     "A4"
-   ]
+   ],
+   "topik": "Belajar bahasa Jepang"
   },
   {
    "kode": "B14",
-   "judul": "Masakan dan rasa",
+   "judul": "どっち · のほう · 〜そうです · 〜てみます",
    "tujuan": "Kamu bisa membandingkan pilihan makanan, mengomentari rasa, dan menawarkan mencoba.",
    "pelajaran": [
     {
@@ -2664,11 +2677,12 @@
    "perlu": [
     "A4",
     "A7"
-   ]
+   ],
+   "topik": "Masakan dan rasa"
   },
   {
    "kode": "B15",
-   "judul": "Kabar di tempat kerja",
+   "judul": "〜んですが · 〜てもいいでしょうか · 〜なければ · 〜と",
    "tujuan": "Kamu bisa melapor masalah, minta izin, dan menjelaskan kewajiban di tempat kerja.",
    "pelajaran": [
     {
@@ -2777,11 +2791,12 @@
    "perlu": [
     "A3",
     "A6"
-   ]
+   ],
+   "topik": "Kabar di tempat kerja"
   },
   {
    "kode": "B16",
-   "judul": "Sakit dan hidup sehat",
+   "judul": "〜前に · 〜たあと · 〜ないでください · 〜ようにする",
    "tujuan": "Kamu bisa menjelaskan gejala sakit, memahami petunjuk minum obat, dan memberi saran sehat.",
    "pelajaran": [
     {
@@ -2892,11 +2907,12 @@
     "A2",
     "A3",
     "A5"
-   ]
+   ],
+   "topik": "Sakit dan hidup sehat"
   },
   {
    "kode": "B17",
-   "judul": "Hadiah dan cerita orang",
+   "judul": "あげる / くれる / もらう · そうです · と思います",
    "tujuan": "Kamu bisa memakai kata memberi/menerima, menerangkan benda dengan kalimat, dan menyampaikan kabar.",
    "pelajaran": [
     {
@@ -3004,11 +3020,12 @@
    ],
    "perlu": [
     "A6"
-   ]
+   ],
+   "topik": "Hadiah dan cerita orang"
   },
   {
    "kode": "B18",
-   "judul": "Orang-orang di sekitarku",
+   "judul": "という · 〜たばかり · 〜ている人 · 〜し",
    "tujuan": "Kamu bisa menjelaskan arti nama, pengalaman lampau, dan ciri orang lain.",
    "pelajaran": [
     {
@@ -3116,11 +3133,12 @@
    ],
    "perlu": [
     "A5"
-   ]
+   ],
+   "topik": "Orang-orang di sekitarku"
   },
   {
    "kode": "B19",
-   "judul": "Di restoran",
+   "judul": "ので · 〜ないで · 〜てから · 〜ちゃだめ",
    "tujuan": "Kamu bisa menyampaikan alergi, bertanya cara makan, dan memahami larangan.",
    "pelajaran": [
     {
@@ -3230,11 +3248,12 @@
    "perlu": [
     "A3",
     "A4"
-   ]
+   ],
+   "topik": "Di restoran"
   },
   {
    "kode": "B20",
-   "judul": "Rencana jalan-jalan",
+   "judul": "なら · bentuk bisa · 〜たほうがいい · つもり",
    "tujuan": "Kamu bisa minta dan memberi saran perjalanan serta menceritakan hasilnya.",
    "pelajaran": [
     {
@@ -3344,11 +3363,12 @@
    "perlu": [
     "A5",
     "A8"
-   ]
+   ],
+   "topik": "Rencana jalan-jalan"
   },
   {
    "kode": "B21",
-   "judul": "Acara di lingkungan",
+   "judul": "〜たら · もう / まだ · 〜か、わかりますか",
    "tujuan": "Kamu bisa memahami pengumuman acara, syarat cuaca, dan status acara.",
    "pelajaran": [
     {
@@ -3456,11 +3476,12 @@
    ],
    "perlu": [
     "A10"
-   ]
+   ],
+   "topik": "Acara di lingkungan"
   },
   {
    "kode": "B22",
-   "judul": "Adat dan aturan",
+   "judul": "〜てはいけません · 〜ように · しか · ながら",
    "tujuan": "Kamu bisa memahami aturan, larangan, dan kebiasaan di Jepang.",
    "pelajaran": [
     {
@@ -3570,11 +3591,12 @@
    "perlu": [
     "A3",
     "A4"
-   ]
+   ],
+   "topik": "Adat dan aturan"
   },
   {
    "kode": "B23",
-   "judul": "Belanja cerdas",
+   "judul": "〜すぎます · 〜やすい · より / ほう · 〜てしまいました",
    "tujuan": "Kamu bisa membandingkan barang, minta mencoba, dan melaporkan kehilangan.",
    "pelajaran": [
     {
@@ -3683,11 +3705,12 @@
    ],
    "perlu": [
     "A4"
-   ]
+   ],
+   "topik": "Belanja cerdas"
   },
   {
    "kode": "B24",
-   "judul": "Layanan umum",
+   "judul": "〜てあります · だけじゃなくて · 〜てもらえますか",
    "tujuan": "Kamu bisa memahami info layanan (perpustakaan, salon, kantor kota) dan menyampaikan permintaan.",
    "pelajaran": [
     {
@@ -3796,11 +3819,12 @@
    "perlu": [
     "A4",
     "A7"
-   ]
+   ],
+   "topik": "Layanan umum"
   },
   {
    "kode": "B25",
-   "judul": "Alam, lingkungan, dan bencana",
+   "judul": "〜たまま · perintah keras · 〜ても · かどうか",
    "tujuan": "Kamu bisa memahami instruksi saat gempa dan kebiasaan ramah lingkungan.",
    "pelajaran": [
     {
@@ -3909,11 +3933,12 @@
    "perlu": [
     "A5",
     "A9"
-   ]
+   ],
+   "topik": "Alam, lingkungan, dan bencana"
   },
   {
    "kode": "B26",
-   "judul": "Hidupku dan masa depan",
+   "judul": "〜ようになりました · 〜うと思います · ために · 〜てくれる",
    "tujuan": "Kamu bisa menceritakan perkembangan diri, rencana, dan berterima kasih atas bantuan orang.",
    "pelajaran": [
     {
@@ -4023,7 +4048,8 @@
    "perlu": [
     "A8",
     "A9"
-   ]
+   ],
+   "topik": "Hidupku dan masa depan"
   },
   {
    "kode": "C1",
