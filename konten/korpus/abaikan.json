@@ -1,0 +1,23 @@
+{
+  "abaikan": {
+    "他": "pecahan その他 / 他の; dibaca ほか, kata N4",
+    "抜粋": "kata kepala buku (kutipan), bukan isi pelajaran",
+    "搭": "pecahan 搭降載 (pemotong kata gagal)",
+    "込": "pecahan 積み込む",
+    "名": "penghitung orang (1名), dibahas di tata bahasa",
+    "残": "pecahan 残量 / 積み残し",
+    "止": "pecahan 車輪止め / 停止",
+    "券": "pecahan 航空券 / 引換券, sudah ada sebagai kata majemuk",
+    "トーイング・トラクター・ドライバー": "gabungan istilah yang sudah ada (トーイング・トラクター + ドライバー)",
+    "コンベヤー": "bagian dari ベルトコンベヤー (sudah ada)"
+  },
+  "pertahankan": {
+    "巻き込まれる": "buku memakai 巻き込み; bentuk pasif ini yang dipakai di kalimat keselamatan",
+    "凍る": "buku memakai 凍り付く; alasan wajib tutup katup air",
+    "上積制限": "ada di gambar ケアマーク (tidak terbaca sebagai teks)",
+    "シートベルト": "tugas pembersihan kursi (B7)",
+    "収納棚": "titik cek barang tertinggal di kabin (B7)",
+    "引換券": "buku menulis 引換 + 券 terpisah",
+    "フィルター": "buku menulis フィルタ (tanpa ー)"
+  }
+}

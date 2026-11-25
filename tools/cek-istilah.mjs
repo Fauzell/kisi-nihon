@@ -15,7 +15,7 @@ const files = process.argv.slice(2).length ? process.argv.slice(2) : [
 ];
 const KANA = /^[ぁ-ゟ゠-ヿー・A-Za-z ]+$/;
 const KANJI = /[\u4e00-\u9fff\u3005]+(\{)?/g;
-const BAB = /^[A-Z]\d{1,2}$/;
+const BAB = /^([A-Z]\d{1,2}|U)$/; // U = kata umum SSW
 let salah = 0;
 const lapor = (f, b, i, x, m) => { salah++; console.log(`✗ ${f} · ${b} #${i + 1} ${x[0] || x[1]}: ${m}`); };
 

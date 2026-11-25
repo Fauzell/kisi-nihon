@@ -92,6 +92,11 @@ Sitasi di atas ditulis dari ingatan. Verifikasi dulu sebelum dikutip di halaman 
 | B5 Bagasi | tag bagasi, alur berangkat dan tiba | 航空手荷物 |
 | B6 Kargo | tag dan label kargo, forklift, bea cukai | 航空貨物 |
 | B7 Pembersihan kabin | antar-penerbangan, setelah penerbangan, internasional | 客室内清掃 |
+| B8 Perlengkapan kabin | memuat dan menurunkan perlengkapan kabin, kendaraan katering | 客室内清掃 |
+| B9 Pengisian bahan bakar | truk tangki, hidran, listrik statis, urutan pengisian | ランプ安全 |
+| B10 Layanan penumpang | check-in, boarding, transit, penumpang berkebutuhan khusus, gangguan | 航空保安 |
+
+B8–B10 baru ada di edisi REV2.1 (bab 9–11 buku Ground Handling). Kategori ujian untuk B9–B10 PERLU DICEK ke penyelenggara.
 
 Celah: kategori 航空機構造 hanya sedikit dibahas di acuan ini. Cari acuan resmi tambahan.
 
@@ -130,10 +135,19 @@ Jujur dulu: **isi yang bisa dibaca di layar selalu bisa disalin**, minimal difot
 
 ## 8. Isi yang sudah dibuat
 
-- `konten/ssw/koukuu-gh-istilah.js`: **170 istilah kerja untuk 14 bab** (A1:9 A2:12 A3:6 A4:15 A5:9 A6:16 A7:12 B1:14 B2:12 B3:16 B4:12 B5:11 B6:14 B7:12). Format sama dengan `web/assets/kosakata-ssw.js`, plus kode bab di kolom ke-6. Ukuran ±14 KB setelah dikompres. Semua PERLU DICEK.
-- Penulisan istilah dalam katakana mengikuti kebiasaan umum (マーシャラー, ドーリー, ローダー). Teks resmi menulis tanpa ー di akhir (マーシャラ, ドーリ); ini dicatat di kolom asal kata.
-- Istilah yang sering salah arti diberi peringatan, misalnya 天地無用 (artinya JANGAN dibalik) dan 旅客機 (pesawat penumpang, bukan "penumpang").
-- `tools/cek-istilah.mjs`: cek otomatis untuk semua data istilah. Yang dicek: format, kolom kosong, bacaan harus kana, furigana di setiap kanji contoh, duplikat, panjang teks (arti ≤ 80 huruf, asal kata ≤ 140 huruf), dan kode bab. Jalankan `node tools/cek-istilah.mjs` setiap kali menambah istilah.
+Disusun ulang mengikuti `docs/sop-istilah-kerja.md` (25 Nov 2026), dari korpus dua buku resmi edisi terbaru (安全・品質 Rev.2, グランドハンドリング REV2.1).
+
+| | Sebelum (perkiraan) | Sesudah (SOP) |
+| --- | --- | --- |
+| Istilah kerja 航空 | 170 | **316** (17 bab) |
+| Kata umum SSW (dipakai semua bidang) | – | **214** |
+| Cakupan kata di buku resmi | 54% | **86%** (bersama daftar N5–N4) |
+| Kata Inti yang belum ada | 309 | **0** |
+
+- `konten/ssw/koukuu-gh-istilah.js` dan `konten/ssw/umum-istilah.js`: kartu hafalan, semua PERLU DICEK.
+- Sisa 14% adalah kata yang muncul 1–2 kali. Kata-kata ini diberi arti langsung di teks modul (glosarium), tidak dijadikan kartu. Daftarnya ada di `konten/korpus/laporan-航空.md`.
+- Kata yang diabaikan dan entri yang dipertahankan, beserta alasannya: `konten/korpus/abaikan.json`.
+- Ukuran: 23 KB + 14 KB setelah dikompres.
 
 ## 9. Urutan kerja berikutnya
 
