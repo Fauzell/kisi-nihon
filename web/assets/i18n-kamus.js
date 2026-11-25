@@ -5,6 +5,8 @@ window.KN_DATA = function(tr){
   var KN = window.KN;
   var KAMUS = [
     // --- Modul SSW ---
+    ['Ketuk istilah untuk melihat asal kata dan contoh.','用語をタップすると語源と例文が見られます。','Tap a term to see its origin and an example.'],
+    ['istilah kerja contoh gratis dari Modul.','語（モジュールの無料サンプルの仕事用語）','free sample work terms from the Module.'],
     ['Modul belajar per bidang','分野別の学習モジュール','Study modules by field'],
     ['Bacaan materi dan kosakata kerja tiap bidang SSW.','特定技能の各分野の読み物と仕事の語彙。','Readings and work vocabulary for each SSW field.'],
     ['Coba gratis','無料で試す','Try for free'], ['1 bab gratis','1章無料','1 free chapter'],
@@ -398,6 +400,9 @@ window.KN_DATA = function(tr){
   ];
   /* Teks yang mengandung angka/nama: [pola, 日本語, English] ($1, $2 ... = bagian yang ditangkap) */
   var POLA = [
+    [/^(\d+) bab · (\d+) istilah$/, '$1章・用語$2語', '$1 chapters · $2 terms'],
+    [/^(\d+) bab lainnya$/, 'ほか$1章', '$1 more chapters'],
+    [/^Latihan (\d+) istilah ini$/, 'この$1語を練習する', 'Practice these $1 terms'],
     [/^(\d+) bab · (\d+) pelajaran$/, '$1章・$2レッスン', '$1 chapters · $2 lessons'],
     [/^(\d+) pelajaran$/, '$1レッスン', '$1 lessons'],
     [/^(\d+) istilah$/, '用語$1語', '$1 terms'],

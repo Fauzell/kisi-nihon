@@ -383,7 +383,41 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
 .md-opt .glyph{font-size:15px}
 .md-bab .vk-ico{font:800 var(--t-sm)/1 var(--f-head);letter-spacing:.03em}
 .md-bab .t small{white-space:normal}
-.md-kh{display:flex;align-items:center;gap:var(--s-2);font:800 var(--t-sm)/1.3 var(--f-head);letter-spacing:.03em;color:var(--acc);margin:var(--s-3) 0 0}
+/* Modul -> Kosakata: satu kartu per bab (kesamaan wadah), baris ringkas yang mudah dipindai,
+   detail dibuka saat diketuk (progressive disclosure), bab terkunci diringkas jadi satu kartu */
+.md-kset{display:grid;gap:var(--s-3);padding:var(--s-4);border:1px solid var(--line);border-radius:var(--r-2);background:var(--card)}
+.md-khead{display:flex;align-items:center;gap:var(--s-3)}
+.md-khead .t{flex:1;min-width:0}
+.md-khead .t b{display:block;font-size:var(--t-md);line-height:1.3}
+.md-khead .t small{display:block;color:var(--muted);font-size:var(--t-xs)}
+.md-kcode{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:var(--r-1);background:var(--ink);color:var(--bg);font:800 var(--t-sm)/1 var(--f-head);letter-spacing:.03em}
+.md-latih{width:100%}
+.md-hint{margin:0;font-size:var(--t-xs);color:var(--muted)}
+.md-klist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.md-klist li{border-bottom:1px solid var(--line)}
+.md-klist li:last-child{border-bottom:0}
+.md-klist summary{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr) auto;align-items:center;gap:var(--s-3);min-height:var(--tap);padding:var(--s-2) 0;cursor:pointer;list-style:none}
+.md-klist summary::-webkit-details-marker{display:none}
+.md-klist summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:var(--r-1)}
+.md-klist .w{font:600 var(--t-lg)/1.6 var(--f-jp);overflow-wrap:anywhere}
+.md-klist .w rt{font-size:.5em;color:var(--muted);font-weight:400}
+.md-klist .m{font-size:var(--t-sm);line-height:1.4}
+.md-klist .chev{color:var(--muted);transition:transform .15s ease-out}
+.md-klist details[open] .chev{transform:rotate(180deg)}
+.md-kmore{display:grid;gap:var(--s-2);padding:0 0 var(--s-3)}
+.md-kmore .x{margin:0;font-size:var(--t-sm);color:var(--ink2)}
+.md-kmore .ex{margin:0;display:grid;gap:2px;padding:var(--s-2) var(--s-3);border-radius:var(--r-1);background:var(--sunken);font-size:var(--t-sm)}
+.md-kmore .ex span:first-child{font:500 var(--t-md)/1.9 var(--f-jp)}
+.md-kmore .ex rt{font-size:.5em;color:var(--muted)}
+.md-kmore .ex span:last-child{color:var(--muted)}
+.md-klock{background:transparent;border-style:dashed;border-color:var(--line3)}
+.md-klock .md-kcode{background:var(--line);color:var(--muted)}
+.md-kbab{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-1) var(--s-4)}
+.md-kbab li{display:grid;grid-template-columns:2.6em minmax(0,1fr) auto;gap:var(--s-2);align-items:baseline;padding:2px 0;font-size:var(--t-xs);color:var(--muted)}
+.md-kbab b{font:800 var(--t-xs)/1.4 var(--f-head);color:var(--ink);letter-spacing:.03em}
+.md-kbab small{font-variant-numeric:tabular-nums}
+@media (max-width:420px){.md-kbab{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.md-klist .chev{transition:none}}
 .md-kw{display:grid;gap:2px;padding:var(--s-3);border:1px solid var(--line);border-radius:var(--r-1);background:var(--card)}
 .md-kw .w{font:600 var(--t-lg)/1.7 var(--f-jp)}
 .md-kw .m{font-weight:700}
@@ -1873,7 +1907,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
   function vkWord(it){ return it.k ? '<ruby>'+esc(it.kf)+'<rt>'+esc(it.rf)+'</rt></ruby>' : esc(it.rf); }
   function vkPickMode(it){ var m = ['meaning','word']; if (it.k) m.push('reading'); return m[Math.floor(Math.random()*m.length)]; }
   function vkOptions(it, mode, pool){
-    var c = (pool && pool.length >= 12 ? pool : VK_JLPT).filter(function(d){ return d.id !== it.id; });
+    var c = (pool && pool.length >= 8 ? pool : VK_JLPT).filter(function(d){ return d.id !== it.id; });
     if (mode === 'reading') c = c.filter(function(d){ return d.k && d.rf !== it.rf; });
     if (mode === 'meaning') c = c.filter(function(d){ return d.m !== it.m; });
     if (mode === 'word') c = c.filter(function(d){ return d.kf+d.rf !== it.kf+it.rf; });
@@ -1893,9 +1927,11 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
     vkDataWait.push(cb);
     if (vkDataState === 1) return;
     vkDataState = 1;
-    var left = 3;
-    function done(){ if (--left) return; vkSswMerge(); vkDataState = 2; var w = vkDataWait; vkDataWait = []; w.forEach(function(f){ f(); }); }
-    ['assets/kosakata-asal.js', 'assets/kosakata-contoh.js', 'assets/kosakata-ssw.js'].forEach(function(src){
+    var files = ['assets/kosakata-asal.js', 'assets/kosakata-contoh.js', 'assets/kosakata-ssw.js'];
+    if (!window.VK_MODUL) files.push('assets/kosakata-modul-gh.js');
+    var left = files.length;
+    function done(){ if (--left) return; vkSswMerge(); vkModulMerge(); vkDataState = 2; var w = vkDataWait; vkDataWait = []; w.forEach(function(f){ f(); }); }
+    files.forEach(function(src){
       var s = document.createElement('script'); s.src = src; s.onload = done;
       s.onerror = function(){ vkDataState = 0; vkDataWait = []; };
       document.head.appendChild(s);
@@ -1907,6 +1943,15 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
       VK_SSWDATA[f].forEach(function(x){
         VK.push({ id: VK.length, l: f, k: x[0], r: x[1], m: x[2], kf: x[0], rf: x[1], x: x[3], ex: x[4] });
       });
+    });
+  }
+  /* istilah bab contoh gratis dari Modul (assets/kosakata-modul-gh.js) -> materi "m:<bidang>" di kartu Latihan.
+     Ikut jatah gratis harian (bukan materi berbayar); isi lengkap bidang tetap terkunci. */
+  function vkModulMerge(){
+    if (!window.VK_MODUL) return;
+    VK_MODUL.bab.forEach(function(b){
+      if (!b.buka) return;
+      b.kata.forEach(function(x){ VK.push({ id: VK.length, l: 'm:' + VK_MODUL.bidang, k: x[0], r: x[1], m: x[2], kf: x[0], rf: x[1], x: x[3], ex: x[4] }); });
     });
   }
   function vkFuri(s){
@@ -2049,6 +2094,10 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
   function vkSrcBuild(){
     var T = function(s){ return window.KN ? KN.t(s) : s; }, h = '', cur = vkSrc.value || 'all';
     h += '<optgroup label="' + esc(T('Level JLPT')) + '"><option value="all">' + esc(T('N5 + N4 (semua)')) + '</option><option value="5">' + esc(T('N5 saja')) + '</option><option value="4">' + esc(T('N4 saja')) + '</option></optgroup>';
+    if (vkDataState === 2 && window.VK_MODUL){
+      var nm = VK.filter(function(d){ return d.l === 'm:' + VK_MODUL.bidang; }).length;
+      h += '<optgroup label="' + esc(T('Contoh gratis')) + '"><option value="m:' + esc(VK_MODUL.bidang) + '">' + esc(VK_MODUL.bidang) + (window.KN && KN.lang === 'ja' ? '' : ' · ' + esc(T('Penerbangan'))) + ' (' + esc(T(nm + ' istilah')) + ')</option></optgroup>';
+    }
     if (vkDataState === 2){
       var siap = VK_SSW.filter(function(s){ return VK_SSWDATA[s[1]]; }), belum = VK_SSW.length - siap.length;
       h += '<optgroup label="' + esc(T('Istilah kerja SSW')) + '">' + siap.map(function(s){
@@ -2061,6 +2110,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
   function vkSrcPool(v){
     if (v === '5' || v === '4') return VK_JLPT.filter(function(d){ return d.l === +v; });
     if (v.indexOf('s:') === 0){ var f = v.slice(2); return VK.filter(function(d){ return d.l === f; }); }
+    if (v.indexOf('m:') === 0) return VK.filter(function(d){ return d.l === v; });
     return VK_JLPT;
   }
   function vkSrcApply(v){
@@ -2071,7 +2121,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
     document.getElementById('vk-count').textContent = a.length.toLocaleString('id-ID');
     document.getElementById('vk-note').textContent = v === 'all' ? 'kata N5–N4 dari daftar kosakata JLPT tidak resmi.'
       : v === '5' ? 'kata N5 dari daftar kosakata JLPT tidak resmi.' : v === '4' ? 'kata N4 dari daftar kosakata JLPT tidak resmi.'
-      : 'istilah kerja bidang SSW ini.';
+      : v.indexOf('m:') === 0 ? 'istilah kerja contoh gratis dari Modul.' : 'istilah kerja bidang SSW ini.';
     try { localStorage.setItem(VK_SRC_KEY, v); } catch(e){}
     vkHub.setPool(a, v.indexOf('s:') === 0);
   }
@@ -2138,31 +2188,51 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
   function mdGhPaint(){
     var M = window.VK_MODUL; if (!M) return;
     var nPel = 0, nKata = 0; M.bab.forEach(function(b){ nPel += b.nPel; nKata += b.nIstilah; });
-    document.getElementById('mg-info').textContent = M.bab.length + ' bab · ' + nPel + ' pelajaran';
+    document.getElementById('mg-info').textContent = md.tab === 'baca' ? M.bab.length + ' bab · ' + nPel + ' pelajaran' : M.bab.length + ' bab · ' + nKata + ' istilah';
     document.getElementById('mg-baca').setAttribute('aria-pressed', md.tab === 'baca');
     document.getElementById('mg-kata').setAttribute('aria-pressed', md.tab === 'kata');
     var prog = mdProg(), h = '';
-    M.bab.forEach(function(b){
-      var ico = '<span class="vk-ico">' + (b.buka ? esc(b.kode) : MD_LOCK) + '</span>';
-      if (md.tab === 'baca'){
+    if (md.tab === 'baca'){
+      M.bab.forEach(function(b){
+        var ico = '<span class="vk-ico">' + (b.buka ? esc(b.kode) : MD_LOCK) + '</span>';
         var t = '<span class="t"><b data-no-i18n>' + esc(b.kode) + ' · ' + esc(b.judul) + '</b><small>' + b.nPel + ' pelajaran</small></span>';
         h += b.buka
           ? '<button type="button" class="vk-item md-bab" data-bab="' + esc(b.kode) + '">' + ico + t + '<span class="pill on">' + (prog[b.kode] && prog[b.kode].tuntas ? 'Selesai' : 'Contoh gratis') + '</span></button>'
           : '<a href="#p" class="vk-item locked md-bab">' + ico + t + '<span class="pill">Terkunci</span></a>';
-      } else if (b.buka){
-        h += '<h3 class="md-kh"><span data-no-i18n>' + esc(b.kode) + ' · ' + esc(b.judul) + '</span><span class="pill on">Contoh gratis</span></h3>';
-        h += b.kata.map(function(x){
-          return '<div class="md-kw" data-no-i18n><span class="w" lang="ja">' + mdWord(x) + '</span><span class="m">' + esc(x[2]) + '</span><p class="x">' + esc(x[3]) + '</p></div>';
-        }).join('');
-      } else {
-        h += '<a href="#p" class="vk-item locked md-bab">' + ico + '<span class="t"><b data-no-i18n>' + esc(b.kode) + ' · ' + esc(b.judul) + '</b><small>' + b.nIstilah + ' istilah</small></span><span class="pill">Terkunci</span></a>';
-      }
-    });
+      });
+    } else {
+      /* Kosakata: bab terbuka = satu kartu (baris ringkas: istilah + arti; asal kata dan contoh dibuka saat diketuk),
+         ajakan utama "Latihan" di atas daftar; semua bab terkunci digabung jadi satu ringkasan. */
+      var CHEV = '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+      var tutup = M.bab.filter(function(b){ return !b.buka; }), nTutup = 0;
+      tutup.forEach(function(b){ nTutup += b.nIstilah; });
+      M.bab.filter(function(b){ return b.buka; }).forEach(function(b){
+        h += '<section class="md-kset"><div class="md-khead"><span class="md-kcode">' + esc(b.kode) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b><small>' + b.kata.length + ' istilah</small></span><span class="pill on">Contoh gratis</span></div>'
+          + '<button type="button" class="btn md-latih" data-latih="m:' + esc(M.bidang) + '">Latihan ' + b.kata.length + ' istilah ini</button>'
+          + '<p class="md-hint">Ketuk istilah untuk melihat asal kata dan contoh.</p>'
+          + '<ul class="md-klist" data-no-i18n>' + b.kata.map(function(x){
+              var ex = String(x[4] || '').split('|');
+              return '<li><details><summary><span class="w" lang="ja">' + mdWord(x) + '</span><span class="m">' + esc(x[2]) + '</span>' + CHEV + '</summary>'
+                + '<div class="md-kmore"><p class="x">' + esc(x[3]) + '</p>' + (ex[0] ? '<p class="ex"><span lang="ja">' + vkFuri(ex[0]) + '</span><span>' + esc(ex[1] || '') + '</span></p>' : '') + '</div></details></li>';
+            }).join('') + '</ul></section>';
+      });
+      h += '<section class="md-kset md-klock"><div class="md-khead"><span class="md-kcode">' + MD_LOCK + '</span><span class="t"><b>' + tutup.length + ' bab lainnya</b><small>' + nTutup + ' istilah</small></span><span class="pill">Terkunci</span></div>'
+        + '<ul class="md-kbab">' + tutup.map(function(b){ return '<li><b>' + esc(b.kode) + '</b><span data-no-i18n>' + esc(b.judul) + '</span><small>' + b.nIstilah + '</small></li>'; }).join('') + '</ul></section>';
+    }
     document.getElementById('mg-list').innerHTML = h;
   }
   document.getElementById('mg-baca').addEventListener('click', function(){ md.tab = 'baca'; mdGhPaint(); });
   document.getElementById('mg-kata').addEventListener('click', function(){ md.tab = 'kata'; mdGhPaint(); });
   document.getElementById('mg-list').addEventListener('click', function(e){
+    var l = e.target.closest('[data-latih]');
+    if (l){
+      /* ke kartu Latihan kosakata dengan materi contoh gratis bidang ini */
+      var v = l.getAttribute('data-latih');
+      try { localStorage.setItem(VK_SRC_KEY, v); } catch(err){}
+      location.hash = '#l';
+      vkLoadData(function(){ vkSrcBuild(); vkSrcApply(v); setTimeout(function(){ document.getElementById('vk-card').scrollIntoView({ block: 'center' }); }, 60); });
+      return;
+    }
     var b = e.target.closest('button[data-bab]'); if (!b) return;
     md.bab = b.getAttribute('data-bab'); md.pel = 0; md.step = 0; md.jawab = []; md.lihat = false;
     try { sessionStorage.setItem('kisi-modul-bab', md.bab); } catch(err){}

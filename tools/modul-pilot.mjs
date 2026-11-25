@@ -18,6 +18,9 @@ for (const f of istilahArg.split(',')) {
   vm.runInContext(fs.readFileSync(f, 'utf8') + ';window.__D=VK_SSWDATA;', ctx);
   for (const d of Object.values(ctx.window.__D)) for (const x of d) istilah.set(x[0] || x[1], x);
 }
+/* istilah per bab (kolom ke-6 daftar istilah bidang) */
+const perBab = {};
+for (const [k, x] of istilah) if (x[5] && x[5] !== 'U') (perBab[x[5]] = perBab[x[5]] || []).push(k);
 let salah = 0;
 const lapor = (w, m) => { salah++; console.log(`✗ ${w}: ${m}`); };
 const KANJI = /[一-鿿々]+(\{)?/g;
@@ -45,7 +48,8 @@ const pilot = new Set(M.pilot || []);
 const web = {
   bidang: M.bidang, nama: M.nama,
   bab: M.bab.map((b) => {
-    const n = (b.pelajaran || []).length, kata = [...new Set((b.pelajaran || []).flatMap((p) => p.istilah || []))];
+    /* kosakata bab = istilah kunci pelajaran + semua istilah yang kode babnya sama (untuk kartu latihan) */
+    const n = (b.pelajaran || []).length, kata = [...new Set([...(b.pelajaran || []).flatMap((p) => p.istilah || []), ...(perBab[b.kode] || [])])];
     const o = { kode: b.kode, judul: b.judul, tujuan: b.tujuan, nPel: n, nIstilah: kata.length, buka: pilot.has(b.kode) };
     if (o.buka) {
       o.pelajaran = b.pelajaran;
