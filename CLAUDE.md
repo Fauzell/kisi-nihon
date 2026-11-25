@@ -22,11 +22,9 @@ Web latihan JFT-Basic A2 dan SSW (soal latihan, modul per bidang, bank kosakata,
 | Font judul | Outfit 700/800, disimpan sendiri di `web/assets/fonts/` (bukan Google Fonts) |
 | Font isi dan teks Jepang | Font sistem perangkat: iPhone SF + Hiragino Sans, Android Roboto + Noto Sans CJK, Windows Segoe UI + Meiryo |
 
-Logo: matahari merah + Fuji + buku terbuka, versi sederhana (tanpa awan). File di `assets/`:
-- `logo-simbol.svg` — untuk latar terang
-- `logo-simbol-gelap.svg` — untuk latar gelap
+Logo (diganti 25 Nov 2026): simbol jendela 日 (bingkai kisi + matahari merah terbit di panel atas) + tulisan KISI NIHON Archivo Expanded ExtraBold yang sudah diubah jadi **gambar SVG** (outline), jadi situs tidak memuat font Archivo. Spesifikasi: `docs/logo-kisi-nihon.md`; file sumber: `assets/logo-final/`. Di halaman: `<symbol id="logo-on-light">`, `logo-on-dark`, `logo-wm` di `web/index.html`, dipakai lewat `.kn-mark` dan `.kn-wm` (ukuran dari variabel `--c` = tinggi huruf kapital; simbol 1,5 × `--c`, jarak ½ × `--c`). Versi satu baris tanpa tagline (tagline di bawah 10 px dilarang). Matahari selalu merah #A52A32 dan tetap di panel atas. Jangan menarik, memutar, atau memberi efek. Logo lama (Fuji + buku) di `assets/logo-simbol*.svg` tidak dipakai lagi.
 
-Tulisan "KISI NIHON" memakai Outfit 800, letter-spacing 0.03em.
+Tulisan "KISI NIHON" di logo adalah gambar Archivo. Teks judul lain di halaman tetap Outfit 800, letter-spacing 0.03em.
 
 Ikon dan pratinjau link (dibuat dari simbol + Outfit, di `web/`): `favicon.ico` (16/32/48), `favicon.svg` (ikut mode gelap), `apple-touch-icon.png` 180, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `manifest.webmanifest` (bisa "Tambahkan ke layar utama"), dan `og-image.png` 1200×630 untuk pratinjau WhatsApp/Facebook/X (meta `og:*` di `index.html`). Kalau logo berubah, buat ulang semuanya.
 

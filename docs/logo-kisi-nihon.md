@@ -1,12 +1,6 @@
 # Logo KISI NIHON: spesifikasi final (usulan)
 
-Status: aset ada di `assets/logo-final/`, BELUM dipasang di situs. Logo lama (`assets/logo-simbol*.svg`) masih dipakai.
-
-Catatan bentrok dengan `CLAUDE.md` yang perlu diputuskan pemilik sebelum dipasang:
-- Logo lama: matahari + Fuji + buku. Logo final: simbol jendela 日 + matahari terbit.
-- Tulisan logo final memakai Archivo Expanded 800, bukan Outfit 800.
-- `kisi-nihon-logo.html` memuat Archivo dari Google Fonts. Ini dilarang `CLAUDE.md` dan akan diblokir CSP di `netlify.toml`. Solusi: simpan font sendiri di `web/assets/fonts/`, atau ubah tulisan jadi outline SVG.
-- Tagline logo final: 日本語学習・試験対策. Tagline di `CLAUDE.md`: LEARN · PRACTICE · ACHIEVE.
+Status: sudah dipasang di situs (25 Nov 2026). Tulisan logo = gambar SVG (`assets/logo-final/kisi-nihon-tulisan.svg`), bukan font, jadi tidak ada font Archivo di situs. Logo lama sudah tidak dipakai.
 
 ## Makna
 - 日: huruf pertama 日本, aslinya gambar matahari.
@@ -30,4 +24,4 @@ Lihat `assets/logo-final/kisi-nihon-simbol.svg`. Modul u = 4: palang 2u, tiang 2
 
 ## Belum dicek
 - Penyelarasan tinggi simbol dan wordmark (metrik perkiraan).
-- Pemuatan font Archivo; CMYK perkiraan; cek merek di DJKI.
+- CMYK perkiraan; cek merek di DJKI.
