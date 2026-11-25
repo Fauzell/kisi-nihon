@@ -8,7 +8,7 @@ for(const line of TOML.split('\n')){const l=line.trim();
   let m;if(cur&&(m=l.match(/^for\s*=\s*"(.*)"$/)))cur.for=m[1];
   else if(cur&&(m=l.match(/^([A-Za-z-]+)\s*=\s*"(.*)"$/)))cur.h[m[1]]=m[2];}
 const re=g=>new RegExp('^'+g.replace(/[.+?^${}()|[\]\\]/g,'\\$&').replace(/\*/g,'.*')+'$');
-const T={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.png':'image/png','.svg':'image/svg+xml','.ico':'image/x-icon','.woff2':'font/woff2','.json':'application/json','.webmanifest':'application/manifest+json','.dat':'text/plain; charset=utf-8','.txt':'text/plain'};
+const T={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.png':'image/png','.svg':'image/svg+xml','.ico':'image/x-icon','.woff2':'font/woff2','.json':'application/json','.webmanifest':'application/manifest+json','.dat':'text/plain; charset=utf-8','.txt':'text/plain','.xml':'application/xml'};
 http.createServer((q,r)=>{let u=decodeURIComponent(q.url.split('?')[0]);let f=path.join(ROOT,u);
   if(fs.existsSync(f)&&fs.statSync(f).isDirectory())f=path.join(f,'index.html');
   if(q.method==='POST'){r.writeHead(200);return r.end('ok')}

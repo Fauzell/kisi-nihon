@@ -23,3 +23,5 @@ Disallow: /
 User-agent: *
 Disallow: /jft/data/
 Allow: /
+
+Sitemap: https://kisinihon.my.id/sitemap.xml
