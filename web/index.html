@@ -2185,7 +2185,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   function mdPK(kode){ return md.bidang === '航空' ? kode : md.bidang + ':' + kode; }
   var MD_LOCK = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
   function mdProg(){ try { return JSON.parse(localStorage.getItem(MD_KEY)) || {}; } catch(e){ return {}; } }
-  function mdProgSet(k, v){ var p = mdProg(); p[k] = v; try { localStorage.setItem(MD_KEY, JSON.stringify(p)); } catch(e){} }
+  /* kemajuan per bab: buka (pernah dibuka), skor (selesai sampai ringkasan), tuntas (cek >= 80%); nilai baru digabung */
+  function mdProgSet(k, v){ var p = mdProg(); p[k] = Object.assign({}, p[k], v); try { localStorage.setItem(MD_KEY, JSON.stringify(p)); } catch(e){} }
   function mdData(cb){
     if (mdM()) return cb();
     var sc = document.createElement('script'); sc.src = MD_FILES[md.bidang][0];
@@ -2193,6 +2194,9 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     sc.onerror = function(){ document.getElementById('mg-list').innerHTML = '<p class="md-muted">Materi gagal dimuat. Periksa koneksi, lalu muat ulang halaman.</p>'; };
     document.head.appendChild(sc);
   }
+  /* penanda bab (permintaan pemilik): Selesai = tuntas, Belum tuntas = sudah sampai ringkasan, Dibuka = pernah dibuka */
+  function mdStatusT(pr){ return !pr ? '' : pr.tuntas ? 'Selesai' : pr.skor ? 'Belum tuntas' : pr.buka ? 'Dibuka' : ''; }
+  function mdStatus(pr){ var t = mdStatusT(pr); return t ? '<span class="pill' + (pr.tuntas ? ' on' : '') + '">' + t + '</span>' : ''; }
   function mdBold(t){ return esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'); }
   function mdWord(x){ return x[0] && /[一-鿿]/.test(x[0]) ? '<ruby>' + esc(x[0]) + '<rt>' + esc(x[1]) + '</rt></ruby>' : esc(x[0] || x[1]); }
   function mdBab(kode){ return (mdM() ? mdM().bab : []).filter(function(b){ return b.kode === kode; })[0]; }
@@ -2209,9 +2213,10 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     list.forEach(function(b){ var g = grup[grup.length - 1], hr = mdNo(b.kode).huruf; if (!g || g.huruf !== hr) grup.push(g = { huruf: hr, bab: [] }); g.bab.push(b); });
     return grup.map(function(g){
       var n = mdNo(g.bab[0].kode), bk = (mdM().buku || {})[g.huruf] || ['', ''], jml = 0;
-      g.bab.forEach(function(b){ jml += b.kata ? b.kata.length : 0; });
+      var prog = mdProg(), nBuka = 0;
+      g.bab.forEach(function(b){ jml += b.kata ? b.kata.length : 0; if (prog[mdPK(b.kode)]) nBuka++; });
       return '<details class="md-kset md-kbk"><summary class="md-khead"><span class="t"><b><span>Buku ' + n.buku + '</span><span class="md-id">' + esc(bk[1]) + '</span></b>'
-        + '<small><span lang="ja">' + esc(bk[0]) + '</span> · <span>' + g.bab.length + ' bab' + (satuan === 'istilah' ? ' · ' + jml + ' istilah' : '') + '</span></small></span>' + CHEV + '</summary>'
+        + '<small><span lang="ja">' + esc(bk[0]) + '</span> · <span>' + g.bab.length + ' bab' + (satuan === 'istilah' ? ' · ' + jml + ' istilah' : nBuka ? ' · ' + nBuka + ' dibuka' : '') + '</span></small></span>' + CHEV + '</summary>'
         + isi(g.bab) + '</details>';
     }).join('');
   }
@@ -2260,15 +2265,15 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       h += mdKartuBuku(buka, 'pelajaran', function(bab){ return '<ul class="md-blist">' + bab.map(function(b){
         var pr = prog[mdPK(b.kode)];
         return '<li><button type="button" data-bab="' + esc(b.kode) + '"><span class="md-kcode">' + esc(mdNo(b.kode).bab) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b></span>'
-          + (pr && pr.tuntas ? '<span class="pill on">Selesai</span>' : '') + '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></li>';
+          + mdStatus(pr) + '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></li>';
       }).join('') + '</ul>'; });
       if (tutup.length) h += mdTutup(0, 'pelajaran');
     } else if (md.tab === 'baca'){
       buka.forEach(function(b){
         var pr = prog[mdPK(b.kode)];
-        h += '<section class="md-kset"><div class="md-khead"><span class="md-kcode">' + esc(mdNo(b.kode).bab) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b><small>' + mdBuku(b.kode) + '</small></span><span class="pill on">' + (pr && pr.tuntas ? 'Selesai' : 'Contoh gratis') + '</span></div>'
+        h += '<section class="md-kset"><div class="md-khead"><span class="md-kcode">' + esc(mdNo(b.kode).bab) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b><small>' + mdBuku(b.kode) + '</small>' + (mdStatusT(pr) ? '<small>' + mdStatusT(pr) + '</small>' : '') + '</span><span class="pill on">Contoh gratis</span></div>'
           + '<p class="md-tujuan" data-no-i18n>' + esc(b.tujuan) + '</p>'
-          + '<button type="button" class="btn md-latih" data-bab="' + esc(b.kode) + '">' + (pr ? 'Ulangi' : 'Mulai') + '</button></section>';
+          + '<button type="button" class="btn md-latih" data-bab="' + esc(b.kode) + '">' + (pr && pr.skor ? 'Ulangi' : 'Mulai') + '</button></section>';
       });
       if (tutup.length) h += mdTutup(0, 'pelajaran');
     } else {
@@ -2309,6 +2314,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     }
     var b = e.target.closest('button[data-bab]'); if (!b) return;
     md.bab = b.getAttribute('data-bab'); md.pel = 0; md.step = 0; md.jawab = []; md.lihat = false;
+    mdProgSet(mdPK(md.bab), { buka: 1 });
     try { sessionStorage.setItem('kisi-modul-bab', md.bab); } catch(err){}
     location.hash = '#mb';
   });

@@ -18,7 +18,7 @@ window.KN_DATA = function(tr){
     ['Sekali bayar, akses selamanya. Pembelian segera hadir.','一回払いでずっと使えます。購入は近日公開。','One-time payment, lifetime access. Purchase coming soon.'],
     ['Tujuan','目標','Goal'], ['Istilah kunci','キーワード','Key terms'], ['Penjelasan','解説','Explanation'],
     ['Situasi kerja','仕事の場面','Work situation'], ['Cek cepat','確認テスト','Quick check'], ['Ringkasan','まとめ','Summary'],
-    ['Bab ini','この章','This chapter'], ['Keselamatan dan mutu','','Safety and quality'], ['Pekerjaan ground handling','','Ground handling work'], ['Lihat jawaban','答えを見る','Show answer'], ['Jawaban','答え','Answer'], ['Alasannya','理由','Why'],
+    ['Bab ini','この章','This chapter'], ['Dibuka','開いた','Opened'], ['Belum tuntas','未達成','Not passed yet'], ['Keselamatan dan mutu','','Safety and quality'], ['Pekerjaan ground handling','','Ground handling work'], ['Lihat jawaban','答えを見る','Show answer'], ['Jawaban','答え','Answer'], ['Alasannya','理由','Why'],
     ['Lanjut','次へ','Next'], ['Pelajaran berikutnya','次のレッスン','Next lesson'], ['Hasil cek cepat','確認テストの結果','Quick check result'],
     ['Tuntas! Lanjut ke bab berikutnya.','合格！次の章へ進もう。','Passed! Move on to the next chapter.'], ['Tuntas! Tekan Lanjut.','合格！「次へ」を押そう。','Passed! Tap Next.'],
     ['Belum tuntas (target 80%). Ulangi cek cepat besok.','まだ合格ではありません（目標80%）。明日もう一度挑戦しよう。','Not passed yet (target 80%). Retry the quick check tomorrow.'],
@@ -404,6 +404,7 @@ window.KN_DATA = function(tr){
   var POLA = [
     [/^(\d+) bab · (\d+) istilah$/, '$1章・用語$2語', '$1 chapters · $2 terms'],
     [/^(\d+) bab lainnya$/, 'ほか$1章', '$1 more chapters'],
+    [/^(\d+) bab · (\d+) dibuka$/, '$1章・$2章開いた', '$1 chapters · $2 opened'],
     [/^(\d+) bab$/, '$1章', '$1 chapters'],
     [/^(\d+) bab · (\d+) pelajaran$/, '$1章・$2レッスン', '$1 chapters · $2 lessons'],
     [/^(\d+) pelajaran$/, '$1レッスン', '$1 lessons'],
