@@ -467,6 +467,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .md-ox button.right{border-color:var(--good);background:var(--good-bg);color:var(--good)}
 .md-ox button.wrong{border-color:var(--bad);background:var(--bad-bg);color:var(--bad)}
 .md-fb{font-size:var(--t-sm)}
+.md-maksud{margin:0;font-size:var(--t-sm);color:var(--muted)}
+.md-maksud span:first-child{font-weight:600;color:var(--ink)}
 .md-fb b,.md-fb span{display:block}
 .md-fb .ok{color:var(--good)}
 .md-fb .ng{color:var(--bad)}
@@ -2348,7 +2350,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       h = (p.perintah ? '<p class="md-hint" data-no-i18n>' + esc(p.perintah) + '</p>' : '') + p.cek.map(function(c, i){
         var j = md.jawab[i], done = j !== undefined;
         var bt = function(v, lbl){ var cls = done && v === c.a ? ' class="right"' : done && v === j ? ' class="wrong"' : ''; return '<button type="button" data-i="' + i + '" data-v="' + v + '"' + cls + (done ? ' disabled' : '') + ' aria-label="' + (v ? 'Benar (○)' : 'Salah (×)') + '">' + lbl + '</button>'; };
-        return '<div class="md-q"><p class="md-jp" lang="ja" data-no-i18n>' + vkFuri(c.q) + '</p><div class="md-ox">' + bt(true, '○') + bt(false, '×') + '</div>'
+        return '<div class="md-q"><p class="md-jp" lang="ja" data-no-i18n>' + vkFuri(c.q) + '</p>' + (c.maksud ? '<p class="md-maksud"><span>Maksud:</span> <span data-no-i18n>' + esc(c.maksud) + '</span></p>' : '') + '<div class="md-ox">' + bt(true, '○') + bt(false, '×') + '</div>'
           /* umpan balik tanpa "benar/salah" ganda (komentar pemilik): hasil memakai kata Tepat/Belum tepat, kunci memakai simbol,
              saat keliru pilihan pengguna disebut berdampingan dengan kunci (error flagging + correct response), lalu alasan singkat */
           + (done ? '<p class="md-fb"><b class="' + (j === c.a ? 'ok">' + 'Tepat! Jawabannya ' + (c.a ? '○' : '×') + '.' : 'ng">' + 'Kamu pilih ' + (j ? '○' : '×') + ', jawabannya ' + (c.a ? '○' : '×') + '.') + '</b>'

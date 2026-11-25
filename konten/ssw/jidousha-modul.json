@@ -182,7 +182,7 @@
           { "q": "クラッチ・フェーシングにオイルが付{つ}くと、クラッチが滑{すべ}る原因{げんいん}になる。", "a": true, "why": "Oli membuat permukaan licin, kopling selip." },
           { "q": "シンクロメッシュ機構{きこう}は、変速{へんそく}をスムーズにするための仕組{しく}みである。", "a": true, "why": "Sinkromes menyamakan putaran gigi sebelum masuk." },
           { "q": "トルク・コンバータは、歯車{はぐるま}だけで力{ちから}を伝{つた}える。", "a": false, "why": "Torque converter menyalurkan tenaga lewat oli (fluida)." },
-          { "q": "低{ひく}いギヤほど、車{くるま}の速度{そくど}は速{はや}くなる。", "a": false, "why": "Gigi rendah = torsi besar, kecepatan rendah." }
+          { "q": "エンジンの回転{かいてん}が同{おな}じなら、低{ひく}いギヤほど車{くるま}は速{はや}く走{はし}る。", "a": false, "why": "Gigi rendah = torsi besar, kecepatan rendah." }
         ],
         "ringkas": ["Kopling selip: plat aus atau kena oli.", "Sinkromes = pindah gigi halus.", "AT pakai torque converter berisi oli."]
       }]
@@ -389,7 +389,7 @@
         },
         "cek": [
           { "q": "12Vの回路{かいろ}で抵抗{ていこう}が4Ωなら、電流{でんりゅう}は3Aである。", "a": true, "why": "I = V ÷ R = 12 ÷ 4 = 3 A." },
-          { "q": "抵抗{ていこう}が大{おお}きくなると、電流{でんりゅう}も大{おお}きくなる。", "a": false, "why": "Tegangan sama, hambatan naik → arus turun." },
+          { "q": "電圧{でんあつ}が同{おな}じとき、抵抗{ていこう}が大{おお}きくなると、電流{でんりゅう}も大{おお}きくなる。", "a": false, "why": "Tegangan sama, hambatan naik → arus turun." },
           { "q": "シリンダ・ヘッド・ボルトは、中央{ちゅうおう}から外側{そとがわ}へ順番{じゅんばん}に締{し}める。", "a": true, "why": "Dari tengah ke luar supaya kepala silinder tertekan rata." },
           { "q": "組{く}み立{た}ては、分解{ぶんかい}と同{おな}じ順番{じゅんばん}で行{おこな}う。", "a": false, "why": "Rakit dengan urutan kebalikan dari membongkar." }
         ],
