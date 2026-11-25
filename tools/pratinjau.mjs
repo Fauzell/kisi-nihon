@@ -45,7 +45,6 @@ h = ganti(h, "    var s = 'Sisa latihan gratis hari ini: ' +", "    if (window.K
 h = ganti(h, `'<option value="s:' + esc(s[1]) + '" disabled>'`, `'<option value="s:' + esc(s[1]) + '"' + (window.KISI_PENUH ? '' : ' disabled') + '>'`, 'index.html');
 h = ganti(h, `' (' + esc(T('Berbayar')) + ')</option>'`, `' (' + (window.KISI_PENUH ? 'akses penuh' : esc(T('Berbayar'))) + ')</option>'`, 'index.html');
 h = ganti(h, "vkHub.setPool(a, v.indexOf('s:') === 0);", "vkHub.setPool(a, v.indexOf('s:') === 0 && !window.KISI_PENUH);", 'index.html');
-h = ganti(h, "        if (!b.buka) return;\n        b.kata.forEach", "        if (!b.pilot) return;\n        b.kata.forEach", 'index.html');
 h = h.replace(/(\s*)$/, '\n' + SAKELAR);
 tulis('index.html', h);
 

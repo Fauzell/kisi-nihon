@@ -1959,9 +1959,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     if (vkDataState === 1) return;
     vkDataState = 1;
     var files = ['assets/kosakata-asal.js', 'assets/kosakata-contoh.js', 'assets/kosakata-ssw.js'];
-    Object.keys(MD_FILES).forEach(function(k){ if (!mdData1(k)) files.push(MD_FILES[k][0]); });
     var left = files.length;
-    function done(){ if (--left) return; vkSswMerge(); vkModulMerge(); vkDataState = 2; var w = vkDataWait; vkDataWait = []; w.forEach(function(f){ f(); }); }
+    function done(){ if (--left) return; vkSswMerge(); vkDataState = 2; var w = vkDataWait; vkDataWait = []; w.forEach(function(f){ f(); }); }
     files.forEach(function(src){
       var s = document.createElement('script'); s.src = src; s.onload = done;
       s.onerror = function(){ vkDataState = 0; vkDataWait = []; };
@@ -1973,17 +1972,6 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     Object.keys(VK_SSWDATA).forEach(function(f){
       VK_SSWDATA[f].forEach(function(x){
         VK.push({ id: VK.length, l: f, k: x[0], r: x[1], m: x[2], kf: x[0], rf: x[1], x: x[3], ex: x[4] });
-      });
-    });
-  }
-  /* istilah bab contoh gratis dari Modul (assets/kosakata-modul-*.js) -> materi "m:<bidang>" di kartu Latihan.
-     Ikut jatah gratis harian (bukan materi berbayar); isi lengkap bidang tetap terkunci. */
-  function vkModulMerge(){
-    Object.keys(MD_FILES).forEach(function(k){
-      var M = mdData1(k); if (!M) return;
-      M.bab.forEach(function(b){
-        if (!b.buka) return;
-        b.kata.forEach(function(x){ VK.push({ id: VK.length, l: 'm:' + M.bidang, k: x[0], r: x[1], m: x[2], kf: x[0], rf: x[1], x: x[3], ex: x[4] }); });
       });
     });
   }
@@ -2128,13 +2116,6 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     var T = function(s){ return window.KN ? KN.t(s) : s; }, h = '', cur = vkSrc.value || 'all';
     h += '<optgroup label="' + esc(T('Level JLPT')) + '"><option value="all">' + esc(T('N5 + N4 (semua)')) + '</option><option value="5">' + esc(T('N5 saja')) + '</option><option value="4">' + esc(T('N4 saja')) + '</option></optgroup>';
     if (vkDataState === 2){
-      var og = Object.keys(MD_FILES).map(function(k){
-        var nm = VK.filter(function(d){ return d.l === 'm:' + k; }).length;
-        return nm ? '<option value="m:' + esc(k) + '">' + esc(k) + (window.KN && KN.lang === 'ja' ? '' : ' · ' + esc(T(MD_JUDUL[k][0]))) + ' (' + esc(T(nm + ' istilah')) + ')</option>' : '';
-      }).join('');
-      if (og) h += '<optgroup label="' + esc(T('Contoh gratis')) + '">' + og + '</optgroup>';
-    }
-    if (vkDataState === 2){
       var siap = VK_SSW.filter(function(s){ return VK_SSWDATA[s[1]]; }), belum = VK_SSW.length - siap.length;
       h += '<optgroup label="' + esc(T('Istilah kerja SSW')) + '">' + siap.map(function(s){
         /* SSW yang belum dibeli: terlihat di pilihan tapi tidak bisa dipilih (keputusan pemilik) */
@@ -2146,7 +2127,6 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   function vkSrcPool(v){
     if (v === '5' || v === '4') return VK_JLPT.filter(function(d){ return d.l === +v; });
     if (v.indexOf('s:') === 0){ var f = v.slice(2); return VK.filter(function(d){ return d.l === f; }); }
-    if (v.indexOf('m:') === 0) return VK.filter(function(d){ return d.l === v; });
     return VK_JLPT;
   }
   function vkSrcApply(v){
@@ -2157,7 +2137,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     document.getElementById('vk-count').textContent = a.length.toLocaleString('id-ID');
     document.getElementById('vk-note').textContent = v === 'all' ? 'kata N5–N4 dari daftar kosakata JLPT tidak resmi.'
       : v === '5' ? 'kata N5 dari daftar kosakata JLPT tidak resmi.' : v === '4' ? 'kata N4 dari daftar kosakata JLPT tidak resmi.'
-      : v.indexOf('m:') === 0 ? 'istilah kerja contoh gratis dari Modul.' : 'istilah kerja bidang SSW ini.';
+      : 'istilah kerja bidang SSW ini.';
     try { localStorage.setItem(VK_SRC_KEY, v); } catch(e){}
     vkHub.setPool(a, v.indexOf('s:') === 0);
   }
@@ -2300,8 +2280,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       function mdKataBab(b){
         var kepala = '<span class="md-kcode">' + esc(mdNo(b.kode).bab) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b><small>' + (banyak ? '' : mdBuku(b.kode) + ' · ') + b.kata.length + ' istilah</small></span>';
         return (banyak ? '<details class="md-kbuka"><summary class="md-khead">' + kepala + CHEV + '</summary>'
-          : '<section class="md-kset"><div class="md-khead">' + kepala + '<span class="pill on">Contoh gratis</span></div>'
-          + '<button type="button" class="btn md-latih" data-latih="m:' + esc(M.bidang) + '">Latihan ' + b.kata.length + ' istilah ini</button>')
+          : '<section class="md-kset"><div class="md-khead">' + kepala + '<span class="pill on">Contoh gratis</span></div>')
           + '<p class="md-hint">Ketuk istilah untuk melihat asal kata dan contoh.</p>'
           + '<ul class="md-klist" data-no-i18n>' + b.kata.map(function(x){
               var ex = String(x[4] || '').split('|');
