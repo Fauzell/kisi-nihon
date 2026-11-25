@@ -101,11 +101,24 @@ Satu pelajaran (6 langkah): tujuan → istilah kunci → penjelasan (≤ 3 poin 
 
 | File | Dipakai? |
 | --- | --- |
-| `1.安全・品質-REV1.pdf`, `2.グランドハンドリング-REV1.pdf` (JAEC) | Acuan topik dan fakta saja. Kalimatnya tidak disalin. |
+| `Modul Safety and Quality Rev 2.pdf`, `Modul Airport Ground Handling REV2.1.pdf` | **Teks resmi JAEC edisi ke-2 (terbaru)**, walau nama filenya "Modul". Jadi acuan utama. |
+| `1.安全・品質-REV1.pdf`, `2.グランドハンドリング-REV1.pdf` | Teks resmi JAEC edisi ke-1 (lama). Hanya untuk pembanding. |
 | `GH_Sample Questions (1).pdf` | Acuan bentuk soal. Tidak disalin, supaya tidak berkesan bocoran. |
-| Terjemahan tidak resmi (`... B Indonesia.pdf`), modul LPK, daftar kotoba pihak lain (Day 01–07, `kotoba aviasi`, `kotoba safety & quality.docx`) | Tidak disalin. Banyak salah arti, misalnya 旅客機 "Passenger", 機長 "Pilot", 排水車 "Sewage Cart". |
+| Terjemahan tidak resmi (`... B Indonesia.pdf`), `Airport ground handling Tg 2.pdf`, daftar kotoba pihak lain (Day 01–07, `kotoba aviasi`, `kotoba safety & quality.docx`) | Tidak disalin. Banyak salah arti, misalnya 旅客機 "Passenger", 機長 "Pilot", 排水車 "Sewage Cart". |
 | `materi kotoba ground handling_unlocked.pdf` | Tidak dipakai sama sekali (kunci PDF dibuka paksa). Sebaiknya dihapus dari Drive. |
 | `Hasil Ujian.pdf`, `Dokumen tanpa judul.docx` | Tidak dibuka (bisa berisi data pribadi). |
+
+### Aturan pakai teks JAEC (dicek 25 Nov 2026, sama di edisi 1 dan 2)
+
+Bunyi aturannya di halaman "注意 ～ 利用時のルール" pada setiap teks:
+
+- Boleh disalin, diterjemahkan, dan diedit dengan bebas (複製、翻訳、編集等、自由に利用).
+- Wajib menulis sumber: 「出典：公益社団法人日本航空技術協会」.
+- Kalau diedit, wajib menulis bahwa pengeditan dilakukan pemakai, bukan JAEC.
+- **Dilarang menjual teks asli apa adanya** (原本そのままの状態での有償販売). Pengecualiannya terjemahan atau buku pendamping (副読本), asalkan isi asli ≤ setengah dari keseluruhan.
+- JAEC boleh melarang pemakaian yang mereka anggap tidak pantas (その他当協会が不適切と判断する利用), dan aturannya bisa berubah tanpa pemberitahuan.
+
+Kesimpulan: menyalin mentah-mentah untuk dijual **dilarang**. Tulis ulang total (keputusan pemilik) adalah pilihan paling aman. File lain di folder ini tidak punya izin tertulis, jadi otomatis dilindungi hak cipta (UU 28/2014) dan tidak boleh disalin.
 
 ## 7. Perlindungan isi
 
