@@ -126,10 +126,10 @@ rt{font:400 .5em var(--f-card);color:var(--muted)}
 .th-go .ic-sun:not([hidden]),.th-go .th-sun{animation:th-sun .45s cubic-bezier(.3,1.4,.5,1)}
 .th-go .ic-moon:not([hidden]),.th-go .th-moon{animation:th-moon .45s cubic-bezier(.3,1.4,.5,1)}
 /* ikon tema yang diatur CSS (halaman Simulasi JFT) */
-.th-sun{display:none}
-:root[data-theme="dark"] .th-sun{display:inline}
-:root[data-theme="dark"] .th-moon{display:none}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .th-sun{display:inline}:root:not([data-theme="light"]) .th-moon{display:none}}
+/* hanya aturan sembunyi + !important (seperti [hidden]) supaya aturan tombol lain, mis. .ib svg{display:block}, tidak memunculkan dua ikon bertumpuk */
+:root[data-theme="light"] .th-sun,:root[data-theme="dark"] .th-moon{display:none!important}
+@media (prefers-color-scheme:light){:root:not([data-theme]) .th-sun{display:none!important}}
+@media (prefers-color-scheme:dark){:root:not([data-theme]) .th-moon{display:none!important}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 /* ---------- 3. Kerangka aplikasi ---------- */

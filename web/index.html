@@ -1285,11 +1285,12 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
   var tb = document.getElementById('theme-btn'), tba = document.getElementById('theme-btn-app'), tbl = document.getElementById('theme-btn-lx'), tbh = document.getElementById('theme-btn-hub');
   function paintTheme(){
     var d = isDark();
-    document.getElementById('ic-moon').hidden = d;
-    document.getElementById('ic-sun').hidden = !d;
+    /* ikon SVG tidak punya properti .hidden (hanya elemen HTML), jadi atributnya diatur langsung */
+    document.getElementById('ic-moon').toggleAttribute('hidden', d);
+    document.getElementById('ic-sun').toggleAttribute('hidden', !d);
     [tba, tbl, tbh].forEach(function(b){
-      b.querySelector('.ic-moon').hidden = d;
-      b.querySelector('.ic-sun').hidden = !d;
+      b.querySelector('.ic-moon').toggleAttribute('hidden', d);
+      b.querySelector('.ic-sun').toggleAttribute('hidden', !d);
     });
     document.getElementById('theme-text').textContent = d ? 'Mode terang' : 'Mode gelap';
     var lbl = d ? 'Ganti ke mode terang' : 'Ganti ke mode gelap';
