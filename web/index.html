@@ -342,6 +342,45 @@ button.vk-item.locked:hover{border-color:var(--line3);color:var(--ink)}
 .vk-item.locked .t small{font-family:var(--f-jp)}
 
 html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terkunci button.vk-item.locked .t small{display:none}
+/* ---------- Modul SSW (#m, #mg, #mb) ---------- */
+.md-pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-2)}
+.md-opt{display:flex;align-items:center;gap:var(--s-3);min-width:0;min-height:var(--tap);padding:var(--s-3);border:1.5px solid var(--line);border-radius:var(--r-2);background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.md-opt .t{min-width:0}
+.md-opt .t b{display:block;font-size:var(--t-md);line-height:1.3}
+.md-opt .t small{display:block;color:var(--muted);font-size:var(--t-xs);line-height:1.4}
+.md-opt[aria-pressed="true"]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+.md-opt .glyph{font-size:15px}
+.md-bab .vk-ico{font:800 var(--t-sm)/1 var(--f-head);letter-spacing:.03em}
+.md-bab .t small{white-space:normal}
+.md-kh{display:flex;align-items:center;gap:var(--s-2);font:800 var(--t-sm)/1.3 var(--f-head);letter-spacing:.03em;color:var(--acc);margin:var(--s-3) 0 0}
+.md-kw{display:grid;gap:2px;padding:var(--s-3);border:1px solid var(--line);border-radius:var(--r-1);background:var(--card)}
+.md-kw .w{font:600 var(--t-lg)/1.7 var(--f-jp)}
+.md-kw .m{font-weight:700}
+.md-kw .x{margin:0;font-size:var(--t-sm);color:var(--ink2)}
+.md-kw rt,.md-jp rt{font-size:.5em;color:var(--muted);font-weight:400}
+.md-bar{height:4px;border-radius:var(--r-pill);background:var(--line);overflow:hidden}
+.md-bar i{display:block;height:100%;width:0;background:var(--red);transition:width .2s ease-out}
+.md-step{display:grid;gap:var(--s-3)}
+.md-step ul{margin:0;padding-left:1.2em;display:grid;gap:var(--s-2)}
+.md-step p{margin:0}
+.md-lead{font-size:var(--t-lg);font-weight:700;line-height:1.4}
+.md-muted{color:var(--muted);font-size:var(--t-sm)}
+.md-jp{font:500 var(--t-lg)/2 var(--f-q)}
+.md-q{display:grid;gap:var(--s-2);padding:var(--s-3);border-radius:var(--r-1);background:var(--sunken)}
+.md-ox{display:flex;gap:var(--s-2)}
+.md-ox button{flex:1;min-height:var(--tap);border:1.5px solid var(--line3);border-radius:var(--r-1);background:var(--card);color:var(--ink);font:700 var(--t-lg) var(--f-body);cursor:pointer}
+.md-ox button:disabled{cursor:default}
+.md-ox button.right{border-color:var(--good);background:var(--good-bg);color:var(--good)}
+.md-ox button.wrong{border-color:var(--bad);background:var(--bad-bg);color:var(--bad)}
+.md-fb{font-size:var(--t-sm)}
+.md-fb .ok{color:var(--good)}
+.md-fb .ng{color:var(--bad)}
+.md-ans{display:grid;gap:var(--s-1);padding:var(--s-3);border-radius:var(--r-1);background:var(--good-bg)}
+.md-ans b{color:var(--good)}
+.md-score{font:800 var(--t-2xl)/1.1 var(--f-head);font-variant-numeric:tabular-nums}
+.md-nav{display:flex;gap:var(--s-2)}
+.md-nav .btn{flex:1;min-height:var(--tap)}
+.md-nav .btn:disabled{opacity:.45;cursor:default}
 /* ---------- Profil ---------- */
 .pf-card{display:flex;align-items:center;gap:var(--s-3)}
 .pf-avatar{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--on-dark);font:800 var(--t-lg)/1 var(--f-head);border:2px solid var(--red)}
@@ -699,7 +738,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
           <span class="ico"><span class="glyph" lang="ja" aria-hidden="true">語</span></span>
           <span class="t"><small lang="ja">語彙・漢字</small><b>Bank Kosakata</b></span>
         </button>
-        <button type="button" class="tile tile-sm" data-soon="Modul SSW">
+        <button type="button" class="tile tile-sm" data-go="#m">
           <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></span>
           <span class="t"><small lang="ja">教材</small><b>Akses Modul</b></span>
         </button>
@@ -771,7 +810,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
       <a href="#b" class="tab" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Beranda</a>
       <button type="button" class="tab" data-go="#l"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Latihan</button>
       <a href="#p" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>Paket</a>
-      <button type="button" class="tab" data-soon="Modul"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>Modul</button>
+      <a href="#m" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>Modul</a>
       <button type="button" class="tab" data-go="#u"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</button>
     </div>
   </nav>
@@ -883,7 +922,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
       <a href="#b" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Beranda</a>
       <a href="#l" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Latihan</a>
       <a href="#p" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>Paket</a>
-      <button type="button" class="tab" data-soon="Modul"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>Modul</button>
+      <a href="#m" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>Modul</a>
       <a href="#u" class="tab" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</a>
     </div>
   </nav>
@@ -964,7 +1003,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
       <a href="#b" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Beranda</a>
       <a href="#l" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Latihan</a>
       <a href="#p" class="tab" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>Paket</a>
-      <button type="button" class="tab" data-soon="Modul"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>Modul</button>
+      <a href="#m" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>Modul</a>
       <a href="#u" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</a>
     </div>
   </nav>
@@ -1195,10 +1234,105 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
       <a href="#b" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Beranda</a>
       <a href="#l" class="tab" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Latihan</a>
       <a href="#p" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>Paket</a>
-      <button type="button" class="tab" data-soon="Modul"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>Modul</button>
+      <a href="#m" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>Modul</a>
       <button type="button" class="tab" data-go="#u"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</button>
     </div>
   </nav>
+</div>
+
+<!-- ================= MODUL SSW (#m daftar bidang · #mg bidang 航空 · #mb baca pelajaran) =================
+     Isi dari assets/kosakata-modul-gh.js (tools/modul-pilot.mjs): semua bab tampil, isi hanya bab pilot. -->
+<div id="modul" class="app-shell" hidden>
+  <header class="app-head">
+    <div class="in">
+      <a href="#b" class="brand" aria-label="KISI NIHON, ke beranda">
+        <svg class="kn-mark" viewBox="0 0 64 84" aria-hidden="true"><use href="#logo-on-dark"/></svg>
+        <svg class="kn-wm" viewBox="0 0 4221 1652" aria-hidden="true"><use href="#logo-wm2"/></svg>
+      </a>
+    </div>
+  </header>
+  <main class="app-main">
+    <section class="page-title">
+      <span class="kicker">Modul SSW</span>
+      <h1>Modul belajar per bidang</h1>
+      <p>Bacaan materi dan kosakata kerja tiap bidang SSW.</p>
+    </section>
+    <section class="pf-sec" aria-labelledby="md-s1">
+      <h2 class="section-title" id="md-s1">Coba gratis</h2>
+      <div class="vk-list">
+        <a href="#mg" class="vk-item"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></span><span class="t"><b>Penerbangan</b><small lang="ja">航空</small></span><span class="pill on">1 bab gratis</span></a>
+      </div>
+    </section>
+    <section class="pf-sec" aria-labelledby="md-s2">
+      <h2 class="section-title" id="md-s2">Akses terkunci</h2>
+      <div class="vk-list" id="md-terkunci"></div>
+    </section>
+    <div class="app-copy">© KISI NIHON · <span lang="ja">日本語学習・試験対策</span></div>
+  </main>
+
+  <nav class="tabbar" aria-label="Navigasi aplikasi">
+    <div class="in">
+      <a href="#b" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Beranda</a>
+      <a href="#l" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>Latihan</a>
+      <a href="#p" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg>Paket</a>
+      <a href="#m" class="tab" aria-current="page"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>Modul</a>
+      <button type="button" class="tab" data-go="#u"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Profil</button>
+    </div>
+  </nav>
+</div>
+
+<div id="modulgh" class="app-shell" hidden>
+  <header class="app-head">
+    <div class="in">
+      <a href="#m" class="round-btn" aria-label="Kembali ke modul"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+      <span class="brand">
+        <svg class="kn-mark" viewBox="0 0 64 84" aria-hidden="true"><use href="#logo-on-dark"/></svg>
+        <svg class="kn-wm" viewBox="0 0 4221 1652" aria-hidden="true"><use href="#logo-wm2"/></svg>
+      </span>
+    </div>
+  </header>
+  <main class="app-main">
+    <section class="page-title">
+      <span class="kicker"><span lang="ja">航空</span> · Ground Handling</span>
+      <h1>Penerbangan</h1>
+      <p id="mg-info"></p>
+    </section>
+    <div class="md-pick" role="group" aria-label="Pilih isi">
+      <button type="button" class="md-opt" id="mg-baca" aria-pressed="true"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></span><span class="t"><b>Bacaan materi</b><small>Penjelasan, situasi kerja, cek cepat</small></span></button>
+      <button type="button" class="md-opt" id="mg-kata" aria-pressed="false"><span class="vk-ico"><span class="glyph" lang="ja">語</span></span><span class="t"><b>Kosakata</b><small>Istilah kerja per bab</small></span></button>
+    </div>
+    <div class="vk-list" id="mg-list" aria-live="polite"></div>
+    <div class="vk-lock">
+      <b>Bab lain terbuka setelah beli Paket Materi</b>
+      <p>Sekali bayar, akses selamanya. Pembelian segera hadir.</p>
+      <a href="#p" class="vk-lock-btn">Lihat paket</a>
+    </div>
+  </main>
+</div>
+
+<div id="modulbaca" class="app-shell" hidden>
+  <header class="app-head">
+    <div class="in">
+      <a href="#mg" class="round-btn" aria-label="Kembali ke daftar bab"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+      <span class="brand">
+        <svg class="kn-mark" viewBox="0 0 64 84" aria-hidden="true"><use href="#logo-on-dark"/></svg>
+        <svg class="kn-wm" viewBox="0 0 4221 1652" aria-hidden="true"><use href="#logo-wm2"/></svg>
+      </span>
+    </div>
+  </header>
+  <main class="app-main md-main">
+    <section class="page-title">
+      <span class="kicker" id="mb-kicker"></span>
+      <h1 id="mb-judul" data-no-i18n></h1>
+      <p><span id="mb-langkah"></span> · <b id="mb-nama"></b></p>
+    </section>
+    <div class="md-bar" aria-hidden="true"><i id="mb-bar"></i></div>
+    <section class="panel md-step" id="mb-step" aria-live="polite"></section>
+    <div class="md-nav">
+      <button type="button" class="btn ghost" id="mb-prev">Kembali</button>
+      <button type="button" class="btn" id="mb-next">Lanjut</button>
+    </div>
+  </main>
 </div>
 
 <!-- ================= LATIHAN JFT ================= -->
@@ -1358,7 +1492,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
      Tanda masuk "kisi-sesi" (waktu terakhir dibuka) di localStorage lewat kisiSesi di lindung.js:
      tetap masuk walau browser ditutup, hangus setelah 7 hari tidak dibuka, hilang saat Keluar.
      Tanpa nama/email/kata sandi. Di Tahap 2 diganti sesi login Google dari server. */
-  var AU_LOCK = ['#b', '#l', '#s', '#u', '#e', '#p'];
+  var AU_LOCK = ['#b', '#l', '#s', '#u', '#e', '#p', '#m', '#mg', '#mb'];
   function auIn(){ return window.kisiSesi ? kisiSesi.ok() : false; }
   function auSet(on){ if (window.kisiSesi){ if (on) kisiSesi.on(); else kisiSesi.off(); } }
   var auGated = false;
@@ -1370,14 +1504,16 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
     if (AU_LOCK.indexOf(h) >= 0 && !auIn()){ auGated = true; history.replaceState(null, '', '#daftar'); h = '#daftar'; }
     else if (h !== '#daftar' && h !== '#masuk') auGated = false;
     var gate = document.getElementById('au-gate'); if (gate) gate.hidden = !auGated;
-    var view = h === '#b' ? 'beranda' : h === '#l' ? 'hub' : h === '#s' ? 'latihan' : (h === '#masuk' || h === '#daftar') ? 'masuk' : h === '#u' ? 'profil' : h === '#e' ? 'ubah' : h === '#syarat' ? 'syarat' : h === '#p' ? 'paket' : 'landing';
+    var view = h === '#b' ? 'beranda' : h === '#l' ? 'hub' : h === '#s' ? 'latihan' : (h === '#masuk' || h === '#daftar') ? 'masuk' : h === '#u' ? 'profil' : h === '#e' ? 'ubah' : h === '#syarat' ? 'syarat' : h === '#p' ? 'paket' : h === '#m' ? 'modul' : h === '#mg' ? 'modulgh' : h === '#mb' ? 'modulbaca' : 'landing';
     if (view === curView) return;
     var from = curView; curView = view;
     landing.hidden = view !== 'landing'; beranda.hidden = view !== 'beranda';
     hub.hidden = view !== 'hub'; latihan.hidden = view !== 'latihan'; masuk.hidden = view !== 'masuk'; profil.hidden = view !== 'profil'; ubahprofil.hidden = view !== 'ubah'; syarat.hidden = view !== 'syarat'; paket.hidden = view !== 'paket';
+    mdList.hidden = view !== 'modul'; mdGh.hidden = view !== 'modulgh'; mdBaca.hidden = view !== 'modulbaca';
     if (view === 'profil' || view === 'ubah') pfPaint();
-    document.body.classList.toggle('app', view === 'beranda' || view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat' || view === 'paket');
-    if (view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat' || view === 'paket') window.scrollTo({ top: 0, behavior: 'instant' });
+    document.body.classList.toggle('app', view === 'beranda' || view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat' || view === 'paket' || view.indexOf('modul') === 0);
+    if (view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat' || view === 'paket' || view.indexOf('modul') === 0) window.scrollTo({ top: 0, behavior: 'instant' });
+    if (view.indexOf('modul') === 0) mdEnter(view);
     if (view === 'hub' && typeof vkSrcInit === 'function') vkSrcInit();
     if (view === 'beranda'){
       greet(); khPaint();
@@ -1918,6 +2054,145 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
     if (k.length === 1 && i >= 0 && !vkHub.locked()) vkHub.choose(i);
     else if ((e.key === 'Enter' || e.key === 'ArrowRight') && vkHub.locked() && e.target.tagName !== 'BUTTON'){ e.preventDefault(); vkHub.next(); }
   });
+
+  /* ---------- Modul SSW: #m daftar bidang, #mg bidang 航空 (Bacaan materi / Kosakata), #mb baca pelajaran ----------
+     Data: assets/kosakata-modul-gh.js (VK_MODUL, dibuat tools/modul-pilot.mjs dari konten/). Semua bab tampil,
+     tapi isinya hanya bab pilot; bab lain terkunci (materi berbayar, Tahap 2 dikirim per langkah dari server).
+     Satu pelajaran = 6 langkah (docs/rencana-modul.html): tujuan, istilah kunci, penjelasan, situasi kerja
+     (contoh yang sudah dikerjakan), cek cepat ○×, ringkasan. Tuntas bila cek cepat >= 80%.
+     Kemajuan hanya disimpan di perangkat ini (localStorage kisi-modul); Tahap 2 pindah ke akun. */
+  var mdList = document.getElementById('modul'), mdGh = document.getElementById('modulgh'), mdBaca = document.getElementById('modulbaca');
+  var MD_STEP = ['Tujuan', 'Istilah kunci', 'Penjelasan', 'Situasi kerja', 'Cek cepat', 'Ringkasan'];
+  var MD_KEY = 'kisi-modul', md = { tab: 'baca', bab: null, pel: 0, step: 0, jawab: [], lihat: false };
+  var MD_LOCK = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
+  function mdProg(){ try { return JSON.parse(localStorage.getItem(MD_KEY)) || {}; } catch(e){ return {}; } }
+  function mdProgSet(k, v){ var p = mdProg(); p[k] = v; try { localStorage.setItem(MD_KEY, JSON.stringify(p)); } catch(e){} }
+  function mdData(cb){
+    if (window.VK_MODUL) return cb();
+    var sc = document.createElement('script'); sc.src = 'assets/kosakata-modul-gh.js';
+    sc.onload = cb;
+    sc.onerror = function(){ document.getElementById('mg-list').innerHTML = '<p class="md-muted">Materi gagal dimuat. Periksa koneksi, lalu muat ulang halaman.</p>'; };
+    document.head.appendChild(sc);
+  }
+  function mdBold(t){ return esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'); }
+  function mdWord(x){ return x[0] && /[一-鿿]/.test(x[0]) ? '<ruby>' + esc(x[0]) + '<rt>' + esc(x[1]) + '</rt></ruby>' : esc(x[0] || x[1]); }
+  function mdBab(kode){ return (window.VK_MODUL ? VK_MODUL.bab : []).filter(function(b){ return b.kode === kode; })[0]; }
+
+  /* #m: daftar bidang, urutan sama dengan Akses terkunci di menu Latihan */
+  document.getElementById('md-terkunci').innerHTML = vkSswUrut.map(function(sw){
+    var t = '<span class="t"><b>' + esc(sw[0]) + '</b><small lang="ja">' + esc(sw[1]) + '</small></span>';
+    return sw[1] === '航空'
+      ? '<a href="#mg" class="vk-item locked"><span class="vk-ico">' + MD_LOCK + '</span>' + t + '<span class="pill">Berbayar</span></a>'
+      : '<button type="button" class="vk-item locked" data-soon="' + esc(sw[0]) + '"><span class="vk-ico">' + MD_LOCK + '</span>' + t + '<span class="pill">Segera</span></button>';
+  }).join('');
+
+  /* #mg: pilih Bacaan materi atau Kosakata */
+  function mdGhPaint(){
+    var M = window.VK_MODUL; if (!M) return;
+    var nPel = 0, nKata = 0; M.bab.forEach(function(b){ nPel += b.nPel; nKata += b.nIstilah; });
+    document.getElementById('mg-info').textContent = M.bab.length + ' bab · ' + nPel + ' pelajaran';
+    document.getElementById('mg-baca').setAttribute('aria-pressed', md.tab === 'baca');
+    document.getElementById('mg-kata').setAttribute('aria-pressed', md.tab === 'kata');
+    var prog = mdProg(), h = '';
+    M.bab.forEach(function(b){
+      var ico = '<span class="vk-ico">' + (b.buka ? esc(b.kode) : MD_LOCK) + '</span>';
+      if (md.tab === 'baca'){
+        var t = '<span class="t"><b data-no-i18n>' + esc(b.kode) + ' · ' + esc(b.judul) + '</b><small>' + b.nPel + ' pelajaran</small></span>';
+        h += b.buka
+          ? '<button type="button" class="vk-item md-bab" data-bab="' + esc(b.kode) + '">' + ico + t + '<span class="pill on">' + (prog[b.kode] && prog[b.kode].tuntas ? 'Selesai' : 'Contoh gratis') + '</span></button>'
+          : '<a href="#p" class="vk-item locked md-bab">' + ico + t + '<span class="pill">Terkunci</span></a>';
+      } else if (b.buka){
+        h += '<h3 class="md-kh"><span data-no-i18n>' + esc(b.kode) + ' · ' + esc(b.judul) + '</span><span class="pill on">Contoh gratis</span></h3>';
+        h += b.kata.map(function(x){
+          return '<div class="md-kw" data-no-i18n><span class="w" lang="ja">' + mdWord(x) + '</span><span class="m">' + esc(x[2]) + '</span><p class="x">' + esc(x[3]) + '</p></div>';
+        }).join('');
+      } else {
+        h += '<a href="#p" class="vk-item locked md-bab">' + ico + '<span class="t"><b data-no-i18n>' + esc(b.kode) + ' · ' + esc(b.judul) + '</b><small>' + b.nIstilah + ' istilah</small></span><span class="pill">Terkunci</span></a>';
+      }
+    });
+    document.getElementById('mg-list').innerHTML = h;
+  }
+  document.getElementById('mg-baca').addEventListener('click', function(){ md.tab = 'baca'; mdGhPaint(); });
+  document.getElementById('mg-kata').addEventListener('click', function(){ md.tab = 'kata'; mdGhPaint(); });
+  document.getElementById('mg-list').addEventListener('click', function(e){
+    var b = e.target.closest('button[data-bab]'); if (!b) return;
+    md.bab = b.getAttribute('data-bab'); md.pel = 0; md.step = 0; md.jawab = []; md.lihat = false;
+    try { sessionStorage.setItem('kisi-modul-bab', md.bab); } catch(err){}
+    location.hash = '#mb';
+  });
+
+  /* #mb: pelajaran 6 langkah */
+  function mdPel(){ var b = mdBab(md.bab); return b && b.pelajaran ? b.pelajaran[md.pel] : null; }
+  function mdStepPaint(){
+    var b = mdBab(md.bab), p = mdPel();
+    if (!b || !p){ location.replace('#mg'); return; }
+    document.getElementById('mb-kicker').textContent = 'Bab ' + b.kode + ' · Pelajaran ' + (md.pel + 1) + ' dari ' + b.pelajaran.length;
+    document.getElementById('mb-judul').textContent = p.judul;
+    document.getElementById('mb-langkah').textContent = 'Langkah ' + (md.step + 1) + ' dari ' + MD_STEP.length;
+    document.getElementById('mb-nama').textContent = MD_STEP[md.step];
+    document.getElementById('mb-bar').style.width = (100 * (md.step + 1) / MD_STEP.length) + '%';
+    var h = '';
+    if (md.step === 0){
+      h = '<p class="md-lead" data-no-i18n>' + esc(p.tujuan) + '</p><p class="md-muted">Bab ini</p><p data-no-i18n>' + esc(b.tujuan) + '</p>';
+    } else if (md.step === 1){
+      var kata = b.kata.filter(function(x){ return p.istilah.indexOf(x[0] || x[1]) >= 0; });
+      h = kata.map(function(x){ return '<div class="md-kw" data-no-i18n><span class="w" lang="ja">' + mdWord(x) + '</span><span class="m">' + esc(x[2]) + '</span><p class="x">' + esc(x[3]) + '</p></div>'; }).join('');
+    } else if (md.step === 2){
+      h = '<ul data-no-i18n>' + p.poin.map(function(t){ return '<li>' + mdBold(t) + '</li>'; }).join('') + '</ul>';
+    } else if (md.step === 3){
+      h = '<p data-no-i18n>' + esc(p.situasi.tanya) + '</p>' + (md.lihat
+        ? '<div class="md-ans"><b>Jawaban</b><span data-no-i18n>' + esc(p.situasi.jawab) + '</span><b>Alasannya</b><span data-no-i18n>' + esc(p.situasi.alasan) + '</span></div>'
+        : '<button type="button" class="btn ghost" id="mb-lihat">Lihat jawaban</button>');
+    } else if (md.step === 4){
+      h = p.cek.map(function(c, i){
+        var j = md.jawab[i], done = j !== undefined;
+        var bt = function(v, lbl){ var cls = done && v === c.a ? ' class="right"' : done && v === j ? ' class="wrong"' : ''; return '<button type="button" data-i="' + i + '" data-v="' + v + '"' + cls + (done ? ' disabled' : '') + ' aria-label="' + (v ? 'Benar (○)' : 'Salah (×)') + '">' + lbl + '</button>'; };
+        return '<div class="md-q"><p class="md-jp" lang="ja" data-no-i18n>' + vkFuri(c.q) + '</p><div class="md-ox">' + bt(true, '○') + bt(false, '×') + '</div>'
+          + (done ? '<p class="md-fb"><b class="' + (j === c.a ? 'ok">Benar' : 'ng">Salah') + '</b> · <span data-no-i18n>' + esc(c.why) + '</span></p>' : '') + '</div>';
+      }).join('');
+    } else {
+      var benar = p.cek.filter(function(c, i){ return md.jawab[i] === c.a; }).length, n = p.cek.length, ok = benar / n >= 0.8;
+      h = '<ul data-no-i18n>' + p.ringkas.map(function(t){ return '<li>' + mdBold(t) + '</li>'; }).join('') + '</ul>'
+        + '<p class="md-muted">Hasil cek cepat</p><p class="md-score">' + benar + '/' + n + ' benar</p>'
+        + '<p>' + (ok ? 'Tuntas! Lanjut ke bab berikutnya.' : 'Belum tuntas (target 80%). Ulangi cek cepat besok.') + '</p>';
+      var pr = mdProg()[b.kode] || {};
+      if (md.pel === b.pelajaran.length - 1) mdProgSet(b.kode, { tuntas: ok || !!pr.tuntas, skor: benar + '/' + n });
+    }
+    document.getElementById('mb-step').innerHTML = h;
+    document.getElementById('mb-prev').disabled = md.step === 0 && md.pel === 0;
+    var nx = document.getElementById('mb-next');
+    nx.textContent = md.step < MD_STEP.length - 1 ? 'Lanjut' : md.pel < b.pelajaran.length - 1 ? 'Pelajaran berikutnya' : 'Selesai';
+    nx.disabled = md.step === 4 && md.jawab.filter(function(v){ return v !== undefined; }).length < p.cek.length;
+    nx.title = nx.disabled ? 'Jawab dulu semua soal cek cepat.' : '';
+  }
+  document.getElementById('mb-step').addEventListener('click', function(e){
+    if (e.target.closest('#mb-lihat')){ md.lihat = true; mdStepPaint(); return; }
+    var o = e.target.closest('.md-ox button'); if (!o || o.disabled) return;
+    md.jawab[+o.getAttribute('data-i')] = o.getAttribute('data-v') === 'true';
+    mdStepPaint();
+  });
+  document.getElementById('mb-next').addEventListener('click', function(){
+    var b = mdBab(md.bab);
+    if (md.step < MD_STEP.length - 1) md.step++;
+    else if (md.pel < b.pelajaran.length - 1){ md.pel++; md.step = 0; md.jawab = []; md.lihat = false; }
+    else { location.hash = '#mg'; return; }
+    mdStepPaint(); window.scrollTo({ top: 0, behavior: 'instant' });
+  });
+  document.getElementById('mb-prev').addEventListener('click', function(){
+    if (md.step > 0) md.step--;
+    else if (md.pel > 0){ md.pel--; md.step = MD_STEP.length - 1; }
+    mdStepPaint(); window.scrollTo({ top: 0, behavior: 'instant' });
+  });
+  function mdEnter(view){
+    if (view === 'modul') return;
+    mdData(function(){
+      if (view === 'modulgh') mdGhPaint();
+      else {
+        if (!md.bab){ try { md.bab = sessionStorage.getItem('kisi-modul-bab'); } catch(e){} }
+        mdStepPaint();
+      }
+    });
+  }
 
   route();
 })();

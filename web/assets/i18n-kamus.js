@@ -4,6 +4,23 @@
 window.KN_DATA = function(tr){
   var KN = window.KN;
   var KAMUS = [
+    // --- Modul SSW ---
+    ['Modul belajar per bidang','分野別の学習モジュール','Study modules by field'],
+    ['Bacaan materi dan kosakata kerja tiap bidang SSW.','特定技能の各分野の読み物と仕事の語彙。','Readings and work vocabulary for each SSW field.'],
+    ['Coba gratis','無料で試す','Try for free'], ['1 bab gratis','1章無料','1 free chapter'],
+    ['Bacaan materi','読み物','Reading material'], ['Penjelasan, situasi kerja, cek cepat','解説・仕事の場面・確認テスト','Explanations, work situations, quick checks'],
+    ['Kosakata','語彙','Vocabulary'], ['Istilah kerja per bab','章ごとの仕事の用語','Work terms by chapter'],
+    ['Contoh gratis','無料サンプル','Free sample'], ['Terkunci','ロック中','Locked'],
+    ['Bab lain terbuka setelah beli Paket Materi','ほかの章は教材パックの購入後に開きます','Other chapters unlock after buying the Material Pack'],
+    ['Sekali bayar, akses selamanya. Pembelian segera hadir.','一回払いでずっと使えます。購入は近日公開。','One-time payment, lifetime access. Purchase coming soon.'],
+    ['Tujuan','目標','Goal'], ['Istilah kunci','キーワード','Key terms'], ['Penjelasan','解説','Explanation'],
+    ['Situasi kerja','仕事の場面','Work situation'], ['Cek cepat','確認テスト','Quick check'], ['Ringkasan','まとめ','Summary'],
+    ['Bab ini','この章','This chapter'], ['Lihat jawaban','答えを見る','Show answer'], ['Jawaban','答え','Answer'], ['Alasannya','理由','Why'],
+    ['Lanjut','次へ','Next'], ['Pelajaran berikutnya','次のレッスン','Next lesson'], ['Hasil cek cepat','確認テストの結果','Quick check result'],
+    ['Tuntas! Lanjut ke bab berikutnya.','合格！次の章へ進もう。','Passed! Move on to the next chapter.'],
+    ['Belum tuntas (target 80%). Ulangi cek cepat besok.','まだ合格ではありません（目標80%）。明日もう一度挑戦しよう。','Not passed yet (target 80%). Retry the quick check tomorrow.'],
+    ['Jawab dulu semua soal cek cepat.','先に確認テストにすべて答えてください。','Answer all quick-check questions first.'],
+    ['Materi gagal dimuat. Periksa koneksi, lalu muat ulang halaman.','教材を読み込めませんでした。接続を確認して再読み込みしてください。','Could not load the material. Check your connection and reload the page.'],
     // --- umum & navigasi ---
     ['Beranda','ホーム','Home'], ['Latihan','練習','Practice'], ['Paket','パック','Packages'], ['Modul','モジュール','Modules'], ['Profil','プロフィール','Profile'],
     ['Simulasi JFT','JFT模擬試験','JFT Mock Test'], ['Kosakata & Kanji','語彙・漢字','Vocabulary & Kanji'], ['Modul SSW','特定技能モジュール','SSW Modules'],
@@ -367,6 +384,11 @@ window.KN_DATA = function(tr){
   ];
   /* Teks yang mengandung angka/nama: [pola, 日本語, English] ($1, $2 ... = bagian yang ditangkap) */
   var POLA = [
+    [/^(\d+) bab · (\d+) pelajaran$/, '$1章・$2レッスン', '$1 chapters · $2 lessons'],
+    [/^(\d+) pelajaran$/, '$1レッスン', '$1 lessons'],
+    [/^(\d+) istilah$/, '用語$1語', '$1 terms'],
+    [/^Bab ([A-Z]\d+) · Pelajaran (\d+) dari (\d+)$/, '$1章・レッスン $2/$3', 'Chapter $1 · Lesson $2 of $3'],
+    [/^Langkah (\d+) dari (\d+)$/, 'ステップ $1/$2', 'Step $1 of $2'],
     [/^(\d+) soal$/, '$1問', '$1 questions'],
     [/^\+ (\d+) bidang lainnya$/, '+ ほか$1分野', '+ $1 more fields'],
     [/^\+ (\d+) bidang lain segera hadir$/, '+ ほか$1分野（近日公開）', '+ $1 more fields coming soon'],

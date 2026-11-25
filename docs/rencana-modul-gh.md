@@ -149,8 +149,13 @@ Disusun ulang mengikuti `docs/sop-istilah-kerja.md` (25 Nov 2026), dari korpus d
 - Kata yang diabaikan dan entri yang dipertahankan, beserta alasannya: `konten/korpus/abaikan.json`.
 - Ukuran: 23 KB + 14 KB setelah dikompres.
 
-## 9. Urutan kerja berikutnya
+## 9. Modul (selesai 25 Nov 2026)
 
-1. Pemilik mengecek istilah (mulai dari A2 dan A3).
-2. Soal ○× 10 per bab, plus ujian latihan campuran 40 soal.
-3. Halaman Modul dengan pilot bab A3.
+- `konten/ssw/koukuu-gh-modul.json`: **17 bab, 21 pelajaran, 67 soal cek cepat**, semua memakai template 6 langkah dan tujuan terukur. Ditulis ulang total; fakta dari buku resmi edisi terbaru. PERLU DICEK.
+- Tayang di web: menu Modul → Penerbangan → Bacaan materi / Kosakata. Hanya bab **A3** yang terbuka sebagai contoh; bab lain terkunci sampai Tahap 2 (server + pembelian).
+
+## 10. Urutan kerja berikutnya
+
+1. Pemilik mengecek isi modul dan istilah (artifact Cek Istilah untuk istilah).
+2. Soal latihan SSW 航空 format ujian (○× dan soal gambar tag) per bab + ujian latihan campuran 40 soal.
+3. Gambar garis sederhana per pelajaran (dual coding), mulai dari A3 (daerah bahaya mesin).
