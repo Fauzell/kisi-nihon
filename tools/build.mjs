@@ -1,7 +1,7 @@
 /* KISI NIHON · build untuk deploy (Netlify menjalankan `npm run build`, lalu menayangkan dist/).
    Folder web/ tetap jadi sumber yang dibaca dan diedit. Build ini:
    1. Menyalin web/ ke dist/.
-   2. Menyandikan data soal (jft/data/*.json → *.dat) dan data kosakata (assets/kosakata-*.js).
+   2. Menyandikan data soal (x/data/*.json → *.dat) dan data kosakata (assets/kosakata-*.js).
    3. Mengacak (obfuscate) kode JS milik sendiri, termasuk skrip di dalam HTML.
       Pustaka pihak ketiga di assets/vendor/ tidak diubah.
    4. Membuang komentar dari HTML dan CSS.
@@ -40,7 +40,7 @@ const rel = (f) => path.relative(OUT, f);
 const report = [];
 
 /* 2a. data soal JSON → .dat (file .json dihapus dari hasil deploy) */
-for (const f of walk(path.join(OUT, 'jft', 'data')).filter((f) => f.endsWith('.json'))) {
+for (const f of walk(path.join(OUT, 'x', 'data')).filter((f) => f.endsWith('.json'))) {
   fs.writeFileSync(f.replace(/\.json$/, '.dat'), xs(JSON.parse(fs.readFileSync(f, 'utf8'))));
   fs.rmSync(f);
   report.push('sandi  ' + rel(f));

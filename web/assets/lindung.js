@@ -10,7 +10,7 @@
      hanya ke pembeli, 1 akun 1 perangkat, watermark, dan batas laju.
    ========================================================================== */
 /* ---------- data tersandi ----------
-   Saat deploy (tools/build.mjs), data soal (jft/data/*.json → *.dat) dan data kosakata
+   Saat deploy (tools/build.mjs), data soal (x/data/*.json → *.dat) dan data kosakata
    (assets/kosakata-*.js) disandikan supaya tidak terbaca sebagai teks biasa.
    KD(teks) membuka sandi; KD.json(alamat) memuat file data (.dat bila tersandi, .json bila belum).
    ENC dan KEY diisi oleh skrip build; di folder web/ (pengembangan) ENC = false. */

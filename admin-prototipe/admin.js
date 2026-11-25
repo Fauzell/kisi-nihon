@@ -1,5 +1,5 @@
 /* Dashboard admin KISI NIHON · prototipe Tahap 1 (baca saja).
-   Sumber data: ../jft/data/index.json dan ../jft/data/<paket>.json.
+   Sumber data: ../x/data/index.json dan ../x/data/<paket>.json.
    Tambah/ubah/hapus soal, login admin, pengguna, dan hasil peserta aktif di Tahap 2 (butuh database). */
 (function(){
   'use strict';
@@ -20,13 +20,13 @@
   function needsCheck(q){ return /perlu dicek|perlu dicek ulang|PERLU DICEK|saya buat/i.test(q.e || ''); }
 
   async function load(){
-    var r = await fetch('../jft/data/index.json', { cache: 'no-cache' });
+    var r = await fetch('../x/data/index.json', { cache: 'no-cache' });
     if (!r.ok) throw new Error('index ' + r.status);
     /* paket demo (Demo 1, Demo 2) berisi salinan soal paket lain: tidak dihitung dua kali di bank soal */
     DATA.index = (await r.json()).filter(function(p){ return !p.demo; });
     var files = DATA.index.filter(function(p){ return p.file; });
     DATA.packs = await Promise.all(files.map(function(p){
-      return fetch('../jft/data/' + p.file, { cache: 'no-cache' }).then(function(x){ if (!x.ok) throw new Error(p.file); return x.json(); })
+      return fetch('../x/data/' + p.file, { cache: 'no-cache' }).then(function(x){ if (!x.ok) throw new Error(p.file); return x.json(); })
         .then(function(d){ d.on = p.on; return d; });
     }));
     DATA.packs.forEach(function(p){
