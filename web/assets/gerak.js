@@ -107,7 +107,7 @@
     }); });
   }).observe(document.body, { childList: true, subtree: true });
 
-  /* 7. Latihan Soal (#latihan-jft, mode latihan dengan umpan balik):
+  /* 7. Latihan Soal (#s, mode latihan dengan umpan balik):
         pilih = pilihan "ditekan", periksa = benar mengangguk / salah menggeleng + penjelasan membuka,
         pindah soal = isi kartu masuk dari arah yang dituju. Layar ujian Simulasi JFT tetap tanpa gerak. */
   document.addEventListener('kisi:lx', function(e){
@@ -177,7 +177,7 @@
   gsap.ticker.lagSmoothing(0);
 
   /* tautan di dalam landing (#ujian, #ssw, #mulai, #top) digulir lewat Lenis;
-     tautan halaman aplikasi (#beranda, #daftar, ...) tetap lewat router biasa */
+     tautan halaman aplikasi (#b, #daftar, ...) tetap lewat router biasa */
   document.addEventListener('click', function(e){
     var a = e.target.closest && e.target.closest('a[href^="#"]');
     if (!a || !lenis) return;

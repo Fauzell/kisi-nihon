@@ -34,7 +34,7 @@
 
 # Data soal: jangan diindeks mesin pencari
 [[headers]]
-  for = "/jft/data/*"
+  for = "/x/data/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow, noai"
     Cache-Control = "no-cache"
@@ -60,3 +60,10 @@
   for = "/*.png"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+# Alamat lama Simulasi JFT (/jft/...) dialihkan ke alamat baru (/x/...).
+# Parameter lama (?demo, ?paket=) ikut terbawa dan tetap dipahami x/app.js.
+[[redirects]]
+  from = "/jft/*"
+  to = "/x/:splat"
+  status = 301

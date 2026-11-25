@@ -1,7 +1,7 @@
 /* KISI NIHON · simulasi JFT-Basic A2
    Soal tidak lagi ditulis di file ini: daftar paket ada di data/index.json,
    isi tiap paket ada di data/<nama-paket>.json. */
-const DEMO=new URLSearchParams(location.search).has("demo");  // jft/index.html?demo = hanya paket demo
+const Q=new URLSearchParams(location.search),DEMO=Q.has("d")||Q.has("demo");  // x/?d = hanya paket demo (?demo = alamat lama)
 const MENIT=p=>p.menit||60;
 let P=[];                 // daftar paket dari data/index.json
 const PK={};              // cache paket yang sudah dimuat
@@ -42,7 +42,7 @@ const LK="kisi-lembar",ACCOUNT=Object.assign({nama:"",email:"",foto:"",negara:""
 async function go(p){if(!p.s){try{p=await loadPack(p)}catch(e){alertLoad();return}}cur=p;rules()}
 function locked(p){
  const o=document.getElementById("paid");if(o)o.remove();
- app.querySelector(".page-title").insertAdjacentHTML("afterend",`<div class="rsm" id="paid" role="status"><b>Paket ${p.n} berbayar</b><small>Simulasi lengkap termasuk Akses JFT-Basic A2: Rp35.000 sekali bayar, akses selamanya. Pembelian segera hadir. Coba gratis dulu lewat Demo.</small><div class="cb"><a class="btn" href="?demo">Coba Demo</a><a class="btn ghost" href="../#paket">Lihat paket</a></div></div>`);
+ app.querySelector(".page-title").insertAdjacentHTML("afterend",`<div class="rsm" id="paid" role="status"><b>Paket ${p.n} berbayar</b><small>Simulasi lengkap termasuk Akses JFT-Basic A2: Rp35.000 sekali bayar, akses selamanya. Pembelian segera hadir. Coba gratis dulu lewat Demo.</small><div class="cb"><a class="btn" href="?d">Coba Demo</a><a class="btn ghost" href="../#p">Lihat paket</a></div></div>`);
  document.getElementById("paid").scrollIntoView({behavior:"smooth",block:"center"})}
 function alertLoad(){app.insertAdjacentHTML("afterbegin",`<div class="rsm"><b>Paket soal gagal dimuat</b><small>Periksa koneksi internet, lalu muat ulang halaman.</small></div>`)}
 function rules(){
@@ -252,11 +252,12 @@ function focus(queue,st){
 const res2=()=>{const R=S.R,k=S.kor;res();S.R=R;S.kor=k};
 /* gerbang akun (prototipe, sama dengan halaman utama): tanpa tanda sesi, arahkan ke Daftar */
 const AKUN=window.kisiSesi?kisiSesi.ok():true;   /* tanda masuk 7 hari, lihat lindung.js */
-if(!AKUN)location.replace("../#latihan");   /* #latihan terkunci → halaman utama mengarahkan ke Daftar dengan pesan */
+if(!AKUN)location.replace("../#l");   /* #l (Latihan) terkunci → halaman utama mengarahkan ke Daftar dengan pesan */
 else loadIndex().then(()=>{
- /* ?paket=Nama: langsung ke aturan ujian paket itu (mis. dari slider Beranda), tanpa daftar pilihan paket */
- const want=new URLSearchParams(location.search).get("paket"),p=want&&P.find(x=>x.n===want&&!!x.demo===DEMO&&x.on);
+ /* ?d=1: langsung ke aturan Demo ke-1 (urutan di index.json), tanpa daftar pilihan paket.
+    ?paket=Nama: alamat lama, tetap didukung */
+ const dn=+Q.get("d"),want=Q.get("paket"),p=dn>0?P.filter(x=>x.demo&&x.on)[dn-1]:want&&P.find(x=>x.n===want&&!!x.demo===DEMO&&x.on);
  if(p)go(p);else home()}).catch(()=>{app.innerHTML=`<div class="page-title"><span class="kicker">JFT-Basic A2 · <span lang="ja">模擬試験</span></span><h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p></div><div class="rsm"><b>Daftar paket soal gagal dimuat</b><small>Buka lewat alamat web (http/https), bukan langsung dari file. Lalu muat ulang halaman.</small></div>`});
 
-/* tombol kembali di kepala halaman: selalu ke menu Latihan (../#latihan) */
-(()=>{const b=document.getElementById("knback");if(!b)return;b.onclick=()=>{location.href="../#latihan"}})();
+/* tombol kembali di kepala halaman: selalu ke menu Latihan (../#l) */
+(()=>{const b=document.getElementById("knback");if(!b)return;b.onclick=()=>{location.href="../#l"}})();

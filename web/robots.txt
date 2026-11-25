@@ -21,7 +21,7 @@ User-agent: Timpibot
 Disallow: /
 
 User-agent: *
-Disallow: /jft/data/
+Disallow: /x/data/
 Allow: /
 
 Sitemap: https://kisinihon.my.id/sitemap.xml
