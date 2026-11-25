@@ -467,6 +467,16 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .md-ox button.right{border-color:var(--good);background:var(--good-bg);color:var(--good)}
 .md-ox button.wrong{border-color:var(--bad);background:var(--bad-bg);color:var(--bad)}
 .md-fb{font-size:var(--t-sm)}
+.md-pola{display:grid;gap:var(--s-2);padding:var(--s-3) var(--s-4);border:1px solid var(--line);border-radius:var(--r-2);background:var(--bg)}
+.md-pola+.md-pola{margin-top:var(--s-3)}
+.md-pola p{margin:0}
+.md-pola-r{font:700 var(--t-lg)/1.6 var(--f-jp);color:var(--acc)}
+.md-pola ul{list-style:none;margin:0;padding:0;display:grid;gap:var(--s-2)}
+.md-pola li{display:grid;gap:2px;padding:var(--s-2) var(--s-3);border-radius:var(--r-1);background:var(--card)}
+.md-pola li span{font:500 var(--t-md)/1.9 var(--f-jp)}
+.md-pola li small{color:var(--muted);font-size:var(--t-sm)}
+.md-pola-w{font-size:var(--t-sm)}
+.md-pola-w b{color:var(--bad)}
 .md-maksud{margin:0;font-size:var(--t-sm);color:var(--muted)}
 .md-maksud span:first-child{font-weight:600;color:var(--ink)}
 .md-fb b,.md-fb span{display:block}
@@ -2341,7 +2351,12 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       var kata = b.kata.filter(function(x){ return p.istilah.indexOf(x[0] || x[1]) >= 0; });
       h = kata.map(function(x){ return '<div class="md-kw" data-no-i18n><span class="w" lang="ja">' + mdWord(x) + '</span><span class="m">' + esc(x[2]) + '</span><p class="x">' + esc(x[3]) + '</p></div>'; }).join('');
     } else if (md.step === 2){
-      h = '<ul data-no-i18n>' + p.poin.map(function(t){ return '<li>' + mdBold(t) + '</li>'; }).join('') + '</ul>';
+      /* modul JFT: satu kartu per pola (rumus, arti, 2 contoh terselesaikan, kesalahan umum); modul lain: daftar poin */
+      h = p.pola ? p.pola.map(function(o){
+        return '<section class="md-pola" data-no-i18n><p class="md-pola-r" lang="ja">' + mdBold(o.r) + '</p><p>' + mdBold(o.a) + '</p>'
+          + '<ul>' + o.c.map(function(x){ return '<li><span lang="ja">' + vkFuri(x[0]) + '</span><small>' + esc(x[1]) + '</small></li>'; }).join('') + '</ul>'
+          + (o.w ? '<p class="md-pola-w"><b>Awas:</b> ' + mdBold(o.w) + '</p>' : '') + '</section>';
+      }).join('') : '<ul data-no-i18n>' + p.poin.map(function(t){ return '<li>' + mdBold(t) + '</li>'; }).join('') + '</ul>';
     } else if (md.step === 3){
       h = '<p data-no-i18n>' + mdBold(p.situasi.tanya) + '</p>' + (md.lihat
         ? '<div class="md-ans"><b>Jawaban</b><span data-no-i18n>' + mdBold(p.situasi.jawab) + '</span><b>Alasannya</b><span data-no-i18n>' + mdBold(p.situasi.alasan) + '</span></div>'

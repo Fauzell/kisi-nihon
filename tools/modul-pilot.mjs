@@ -39,6 +39,15 @@ for (const b of M.bab) {
     if (!p.cek || p.cek.length < 3) lapor(w, 'cek cepat kurang dari 3');
     if (!p.ringkas || p.ringkas.length !== 3) lapor(w, 'ringkasan harus 3 poin');
     for (const k of p.istilah || []) if (!istilah.has(k)) lapor(w, `istilah kunci tidak ada di daftar: ${k}`);
+    /* kartu pola (modul JFT): rumus, arti, >= 2 contoh ber-furigana */
+    for (const o of p.pola || []) {
+      if (!o.r || !o.a || !(o.c || []).length) lapor(w, `kartu pola belum lengkap: ${o.r || '?'}`);
+      for (const [jp, id] of o.c || []) {
+        if (!id) lapor(w, `contoh tanpa terjemahan: ${jp}`);
+        const tanpa = [...jp.matchAll(KANJI)].filter((m) => !m[1]).map((m) => m[0]);
+        if (tanpa.length) lapor(w, `kanji tanpa furigana di contoh pola: ${tanpa.join(' ')}`);
+      }
+    }
     for (const c of p.cek || []) {
       nCek++;
       if (typeof c.a !== 'boolean' || !c.why) lapor(w, `cek tanpa jawaban/alasan: ${c.q}`);
