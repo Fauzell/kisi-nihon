@@ -438,6 +438,12 @@ summary.md-khead:focus-visible{outline:2px solid var(--acc);outline-offset:2px;b
 .md-kbab li{display:grid;grid-template-columns:2.6em minmax(0,1fr) auto;gap:var(--s-2);align-items:baseline;padding:2px 0;font-size:var(--t-xs);color:var(--muted)}
 .md-kbab b{font:800 var(--t-xs)/1.4 var(--f-head);color:var(--ink);letter-spacing:.03em}
 .md-kbab small{font-variant-numeric:tabular-nums}
+.md-buku{margin:0;font-size:var(--t-xs);color:var(--muted)}
+.md-buku b{font:800 var(--t-xs)/1.4 var(--f-head);letter-spacing:.03em;color:var(--acc);text-transform:uppercase;margin-right:var(--s-1)}
+.md-kbab .md-kbuku{grid-column:1/-1;display:block;padding:var(--s-2) 0 0}
+.md-blist .md-kbuku{border-top:0;padding:var(--s-3) 0 var(--s-1)}
+.md-blist .md-kbuku+li{border-top:0}
+.md-kgrp>.md-buku:not(:first-child){padding-top:var(--s-2)}
 @media (max-width:420px){.md-kbab{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.md-klist .chev,.md-klock .chev,.md-kbuka .chev{transition:none}}
 .md-kw{display:grid;gap:2px;padding:var(--s-3);border:1px solid var(--line);border-radius:var(--r-1);background:var(--card)}
@@ -2197,6 +2203,15 @@ summary.md-khead:focus-visible{outline:2px solid var(--acc);outline-offset:2px;b
   function mdBold(t){ return esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>'); }
   function mdWord(x){ return x[0] && /[一-鿿]/.test(x[0]) ? '<ruby>' + esc(x[0]) + '<rt>' + esc(x[1]) + '</rt></ruby>' : esc(x[0] || x[1]); }
   function mdBab(kode){ return (window.VK_MODUL ? VK_MODUL.bab : []).filter(function(b){ return b.kode === kode; })[0]; }
+  /* kode bab di data (A3) tetap; yang tampil "Buku 1 · Bab 3" (huruf = buku teks resmi, A = buku 1, B = buku 2) */
+  function mdNo(kode){ var m = /^([A-Z])(\d+)$/.exec(kode); return m ? { huruf: m[1], buku: m[1].charCodeAt(0) - 64, bab: m[2] } : { huruf: '', buku: 0, bab: kode }; }
+  function mdBuku(kode){ var n = mdNo(kode); return n.buku ? 'Buku ' + n.buku : ''; }
+  function mdKepalaBuku(kode){
+    var n = mdNo(kode), bk = (window.VK_MODUL && VK_MODUL.buku || {})[n.huruf];
+    return n.buku ? '<p class="md-buku"><b>Buku ' + n.buku + '</b>' + (bk ? ' <span lang="ja">' + esc(bk[0]) + '</span> <span>' + esc(bk[1]) + '</span>' : '') + '</p>' : '';
+  }
+  /* sisipkan judul buku setiap kali buku berganti dalam daftar */
+  function mdPerBuku(list, satu){ var kini = null; return list.map(function(b){ var n = mdNo(b.kode).huruf, h = n !== kini ? satu(mdKepalaBuku(b.kode)) : ''; kini = n; return h; }); }
 
   /* #m: daftar bidang, urutan sama dengan Akses terkunci di menu Latihan */
   document.getElementById('md-terkunci').innerHTML = vkSswUrut.map(function(sw){
@@ -2220,14 +2235,15 @@ summary.md-khead:focus-visible{outline:2px solid var(--acc);outline-offset:2px;b
        semua bab terkunci digabung jadi satu kartu yang dilipat di awal (progressive disclosure). */
     function mdTutup(n, satuan){
       return '<details class="md-kset md-klock"><summary class="md-khead"><span class="md-kcode">' + MD_LOCK + '</span><span class="t"><b>' + tutup.length + ' bab lainnya</b><small>' + n + ' ' + satuan + '</small></span><span class="pill">Terkunci</span>' + CHEV + '</summary>'
-        + '<ul class="md-kbab">' + tutup.map(function(b){ return '<li><b>' + esc(b.kode) + '</b><span data-no-i18n>' + esc(b.judul) + '</span><small>' + (satuan === 'istilah' ? b.nIstilah : b.nPel) + '</small></li>'; }).join('') + '</ul></details>';
+        + '<ul class="md-kbab">' + (function(){ var kb = mdPerBuku(tutup, function(x){ return x ? '<li class="md-kbuku">' + x + '</li>' : ''; }); return tutup.map(function(b, i){ return kb[i] + '<li><b>' + esc(mdNo(b.kode).bab) + '</b><span data-no-i18n>' + esc(b.judul) + '</span><small>' + (satuan === 'istilah' ? b.nIstilah : b.nPel) + '</small></li>'; }).join(''); })() + '</ul></details>';
     }
     var buka = M.bab.filter(function(b){ return b.buka; });
     if (md.tab === 'baca' && buka.length > 1){
       /* banyak bab terbuka (pembeli): satu kartu, satu baris per bab, status di kanan */
-      h += '<section class="md-kset"><ul class="md-blist">' + buka.map(function(b){
+      var kbB = mdPerBuku(buka, function(x){ return x ? '<li class="md-kbuku">' + x + '</li>' : ''; });
+      h += '<section class="md-kset"><ul class="md-blist">' + buka.map(function(b, i){
         var pr = prog[b.kode];
-        return '<li><button type="button" data-bab="' + esc(b.kode) + '"><span class="md-kcode">' + esc(b.kode) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b><small>' + b.nPel + ' pelajaran</small></span>'
+        return kbB[i] + '<li><button type="button" data-bab="' + esc(b.kode) + '"><span class="md-kcode">' + esc(mdNo(b.kode).bab) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b><small>' + b.nPel + ' pelajaran</small></span>'
           + (pr && pr.tuntas ? '<span class="pill on">Selesai</span>' : '') + '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></li>';
       }).join('') + '</ul></section>';
       if (tutup.length){ var nP = 0; tutup.forEach(function(b){ nP += b.nPel; }); h += mdTutup(nP, 'pelajaran'); }
@@ -2235,7 +2251,7 @@ summary.md-khead:focus-visible{outline:2px solid var(--acc);outline-offset:2px;b
       var nPelTutup = 0; tutup.forEach(function(b){ nPelTutup += b.nPel; });
       buka.forEach(function(b){
         var pr = prog[b.kode];
-        h += '<section class="md-kset"><div class="md-khead"><span class="md-kcode">' + esc(b.kode) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b><small>' + b.nPel + ' pelajaran</small></span><span class="pill on">' + (pr && pr.tuntas ? 'Selesai' : 'Contoh gratis') + '</span></div>'
+        h += '<section class="md-kset"><div class="md-khead"><span class="md-kcode">' + esc(mdNo(b.kode).bab) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b><small>' + mdBuku(b.kode) + ' · ' + b.nPel + ' pelajaran</small></span><span class="pill on">' + (pr && pr.tuntas ? 'Selesai' : 'Contoh gratis') + '</span></div>'
           + '<p class="md-tujuan" data-no-i18n>' + esc(b.tujuan) + '</p>'
           + '<button type="button" class="btn md-latih" data-bab="' + esc(b.kode) + '">' + (pr ? 'Ulangi pelajaran' : 'Mulai pelajaran') + '</button></section>';
       });
@@ -2247,9 +2263,10 @@ summary.md-khead:focus-visible{outline:2px solid var(--acc);outline-offset:2px;b
       var banyak = buka.length > 1, nBuka = 0;
       buka.forEach(function(b){ nBuka += b.kata.length; });
       if (banyak) h += '<button type="button" class="btn md-latih" data-latih="s:' + esc(M.bidang) + '">Latihan semua istilah</button><p class="md-hint">Ketuk bab untuk melihat istilahnya.</p><section class="md-kset md-kgrp">';
-      buka.forEach(function(b){
-        var kepala = '<span class="md-kcode">' + esc(b.kode) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b><small>' + b.kata.length + ' istilah</small></span>';
-        h += (banyak ? '<details class="md-kbuka"><summary class="md-khead">' + kepala + CHEV + '</summary>'
+      var kbK = mdPerBuku(buka, function(x){ return x; });
+      buka.forEach(function(b, i){
+        var kepala = '<span class="md-kcode">' + esc(mdNo(b.kode).bab) + '</span><span class="t"><b data-no-i18n>' + esc(b.judul) + '</b><small>' + (banyak ? '' : mdBuku(b.kode) + ' · ') + b.kata.length + ' istilah</small></span>';
+        h += (banyak ? kbK[i] + '<details class="md-kbuka"><summary class="md-khead">' + kepala + CHEV + '</summary>'
           : '<section class="md-kset"><div class="md-khead">' + kepala + '<span class="pill on">Contoh gratis</span></div>'
           + '<button type="button" class="btn md-latih" data-latih="m:' + esc(M.bidang) + '">Latihan ' + b.kata.length + ' istilah ini</button>')
           + '<p class="md-hint">Ketuk istilah untuk melihat asal kata dan contoh.</p>'
@@ -2288,7 +2305,7 @@ summary.md-khead:focus-visible{outline:2px solid var(--acc);outline-offset:2px;b
   function mdStepPaint(){
     var b = mdBab(md.bab), p = mdPel();
     if (!b || !p){ location.replace('#mg'); return; }
-    document.getElementById('mb-kicker').textContent = 'Bab ' + b.kode + ' · Pelajaran ' + (md.pel + 1) + ' dari ' + b.pelajaran.length;
+    document.getElementById('mb-kicker').textContent = mdBuku(b.kode) + ' · Bab ' + mdNo(b.kode).bab + ' · Pelajaran ' + (md.pel + 1) + ' dari ' + b.pelajaran.length;
     document.getElementById('mb-judul').textContent = p.judul;
     document.getElementById('mb-langkah').textContent = 'Langkah ' + (md.step + 1) + ' dari ' + MD_STEP.length;
     document.getElementById('mb-nama').textContent = MD_STEP[md.step];
