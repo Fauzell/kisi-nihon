@@ -467,6 +467,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .md-ox button.right{border-color:var(--good);background:var(--good-bg);color:var(--good)}
 .md-ox button.wrong{border-color:var(--bad);background:var(--bad-bg);color:var(--bad)}
 .md-fb{font-size:var(--t-sm)}
+.md-fb b,.md-fb span{display:block}
+.md-fb .kunci{font-weight:600}
 .md-fb .ok{color:var(--good)}
 .md-fb .ng{color:var(--bad)}
 .md-ans{display:grid;gap:var(--s-1);padding:var(--s-3);border-radius:var(--r-1);background:var(--good-bg)}
@@ -2339,7 +2341,10 @@ html[lang="ja"] .md-kbk .md-id{display:none}
         var j = md.jawab[i], done = j !== undefined;
         var bt = function(v, lbl){ var cls = done && v === c.a ? ' class="right"' : done && v === j ? ' class="wrong"' : ''; return '<button type="button" data-i="' + i + '" data-v="' + v + '"' + cls + (done ? ' disabled' : '') + ' aria-label="' + (v ? 'Benar (○)' : 'Salah (×)') + '">' + lbl + '</button>'; };
         return '<div class="md-q"><p class="md-jp" lang="ja" data-no-i18n>' + vkFuri(c.q) + '</p><div class="md-ox">' + bt(true, '○') + bt(false, '×') + '</div>'
-          + (done ? '<p class="md-fb"><b class="' + (j === c.a ? 'ok">Benar' : 'ng">Salah') + '</b> · <span data-no-i18n>' + esc(c.why) + '</span></p>' : '') + '</div>';
+          /* umpan balik dipisah jelas: penilaian jawaban pengguna, lalu kunci pernyataan, lalu alasan (komentar pemilik) */
+          + (done ? '<p class="md-fb"><b class="' + (j === c.a ? 'ok">Jawabanmu benar' : 'ng">Jawabanmu salah') + '</b>'
+            + '<span class="kunci">' + (c.a ? 'Pernyataan ini benar (○).' : 'Pernyataan ini salah (×).') + '</span>'
+            + '<span data-no-i18n>' + esc(c.why) + '</span></p>' : '') + '</div>';
       }).join('');
     } else {
       var benar = p.cek.filter(function(c, i){ return md.jawab[i] === c.a; }).length, n = p.cek.length, ok = benar / n >= 0.8;

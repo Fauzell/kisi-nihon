@@ -328,6 +328,7 @@ window.KN_DATA = function(tr){
     ['Kembali ke hasil','結果へ戻る','Back to results'], ['Semua soal','すべての問題','All questions'], ['Salah & kosong saja','不正解と未解答のみ','Wrong & blank only'],
     ['Tampilkan','表示','Show'], ['Ulangi','もう一度','Retry'], ['Pilih paket soal ','問題パックを選ぶ ','Choose a question package '],
     ['Benar','正解','Correct'], ['Salah','不正解','Wrong'], ['Tidak dijawab','未解答','Not answered'],
+    ['Jawabanmu benar','あなたの答えは正解','Your answer is correct'], ['Jawabanmu salah','あなたの答えは不正解','Your answer is wrong'], ['Pernyataan ini benar (○).','この文は正しい（○）。','This statement is true (○).'], ['Pernyataan ini salah (×).','この文は間違い（×）。','This statement is false (×).'],
     ['Jawaban kamu','あなたの解答','Your answer'], ['Jawaban kamu · benar','あなたの解答・正解','Your answer · correct'], ['Jawaban benar','正しい答え','Correct answer'],
     ['Pembahasan','解説','Explanation'], ['Petunjuk dan arti','指示と意味','Instructions and meaning'], ['Tata bahasa ·','文法 ·','Grammar ·'],
     ['Langkah 1 dari 2 · Coba jawab lagi tanpa melihat pembahasan','ステップ1/2・解説を見ずにもう一度答える','Step 1 of 2 · Try again without looking at the explanation'],
