@@ -146,7 +146,8 @@
   var VIEWS = {
     ringkasan: ringkasan, soal: soal, paket: paket,
     pengguna: function(){ empty('pengguna', 'Pengguna', 'Daftar peserta dan admin, peran, dan status akun tampil di sini setelah login dan database tersambung.'); },
-    hasil: function(){ empty('hasil peserta', 'Hasil peserta', 'Riwayat ujian dan statistik semua peserta tampil di sini setelah hasil ujian disimpan di database.'); }
+    hasil: function(){ empty('hasil peserta', 'Hasil peserta', 'Riwayat ujian dan statistik semua peserta tampil di sini setelah hasil ujian disimpan di database.'); },
+    aktivitas: function(){ empty('aktivitas', 'Aktivitas pengguna', 'Pengguna aktif harian, soal paling sering salah, jatah gratis yang habis, simulasi yang selesai, pembelian, dan tanda mencurigakan tampil di sini setelah login dan database tersambung.'); }
   };
   function route(){
     var v = (location.hash || '#ringkasan').slice(1); if (!VIEWS[v]) v = 'ringkasan';
