@@ -6,7 +6,7 @@ Dibuat 25 Nov 2026, disusun ulang 26 Nov 2026. Data: `konten/jft/jft-modul.json`
 
 - **Pemilik meminta alur perubahan bentuk kata dan tata bahasa mengikuti Minna no Nihongo Shokyu I/II edisi 2** (buku Terjemahan & Keterangan Tata Bahasa versi Indonesia, diunggah pemilik). Yang diambil hanya **urutan pola dan cara menjelaskan**: semua bentuk kata dibuat dari **bentuk ます**, kata kerja dibagi **Kelompok I / II / III** menurut bunyi sebelum ます (I = kolom い, II = kolom え + sedikit kolom い yang dihafal, III = します/来ます). Semua kalimat, contoh, dan soal ditulis sendiri (buku itu berhak cipta). Kolom `topik` = pelajaran Minna yang setara (tampil kecil di daftar bab sebagai jembatan bagi pelajar LPK yang memakai Minna).
 - **Buku 1 · Perubahan bentuk kata (11 bab):** urutan munculnya bentuk di Minna: ます (Pel. 4) → kata sifat (8, 12) → て (14) → ない (17) → kamus (18) → た (19) → biasa (20) → bisa (27) → maksud/perintah (31, 33) → ば/pasif (35, 37) → suruh (48).
-- **Buku 2 · Pola kalimat (34 bab, 12 kelompok per bentuk kata kerja; komentar pemilik 26 Nov 2026):** target pasar sudah pernah belajar dan mau ujian, jadi pola dikumpulkan per bentuk yang dipakainya (bentuk ます, kata sifat, て, ない, kamus, た, biasa, bisa, maksud/perintah, ば, pasif, suruh/hormat) untuk mengulang dan mencari. Kelompok dibuka dengan penjelasan bentuknya (kolom `kelompok` di file modul) dan tombol ke bab Buku 1. Bab yang dulu mencampur beberapa bentuk dipecah. Judul bab = kalimat "bisa apa" bahasa awam, pola tampil kecil (`topik`). Kartu pola, cek, dan soal terjemahan diambil dari bab lama; yang kurang ditulis baru.
+- **Buku 2 · Pola kalimat (41 bab, 12 kelompok per bentuk kata kerja; komentar pemilik 26 Nov 2026):** target pasar sudah pernah belajar dan mau ujian, jadi pola dikumpulkan per bentuk yang dipakainya (bentuk ます, kata sifat, て, ない, kamus, た, biasa, bisa, maksud/perintah, ば, pasif, suruh/hormat) untuk mengulang dan mencari. Kelompok dibuka dengan penjelasan bentuknya (kolom `kelompok` di file modul) dan tombol ke bab Buku 1. Bab yang dulu mencampur beberapa bentuk dipecah. Judul bab = kalimat "bisa apa" bahasa awam, pola tampil kecil (`topik`). Kartu pola, cek, dan soal terjemahan diambil dari bab lama; yang kurang ditulis baru. **Cakupan (komentar pemilik 26 Nov 2026: Buku 2 = kumpulan bunpou dari semua sumber):** dicocokkan dengan Keterangan Tata Bahasa Minna Pel. 1–50 dan daftar pola Irodori yang dipakai sebelumnya; pola yang belum ada ditambah (〜にします, だけ, ずつ, だけじゃなくて, に乗ります/を降ります, かかります, kata frekuensi, それから/でも/けど, 何か/だれか, [benda]で sebab, く/に + kata kerja, くします, 〜さ, 〜てもらえませんか, まだ〜ていません, 〜てきます, 〜て[lama]になります, 〜たまま, [kata tanya]〜ても, どうすれば, から/で作られます, という, って, ちゃだめ, なくちゃ, よね, いただきます/くださいます/やります).
 - **Buku 3 · Membaca dan percakapan (16 bab, sampai level A2):** tetap seperti sebelumnya.
 - **Urutan belajar (`urut`)** bergantian: bentuk kata dipelajari tepat sebelum pola Buku 2 yang memakainya, bab Buku 3 disisipkan setelah polanya cukup.
 
@@ -18,7 +18,7 @@ Dibuat 25 Nov 2026, disusun ulang 26 Nov 2026. Data: `konten/jft/jft-modul.json`
 
 ## Bab dan tujuan
 
-**Urutan belajar yang disarankan (kolom urut):** A1 → B1 → B2 → B3 → B4 → B5 → B6 → B7 → B8 → C1 → C4 → A2 → B9 → B10 → B11 → C9 → A3 → B12 → B13 → B14 → B15 → B16 → B17 → C11 → C2 → A4 → B18 → C12 → A5 → B19 → B20 → B21 → A6 → B22 → B23 → B24 → C3 → A7 → B25 → B26 → B27 → B28 → B29 → C7 → C15 → C16 → A8 → B30 → C6 → C5 → A9 → B31 → C10 → C13 → A10 → B32 → B33 → C14 → C8 → A11 → B34
+**Urutan belajar yang disarankan (kolom urut):** A1 → B1 → B2 → B3 → B4 → B5 → B6 → B7 → B8 → B9 → B10 → B11 → C1 → C4 → A2 → B12 → B13 → B14 → B15 → C9 → A3 → B16 → B17 → B18 → B19 → B20 → B21 → B22 → C11 → C2 → A4 → B23 → C12 → A5 → B24 → B25 → B26 → A6 → B27 → B28 → B29 → C3 → A7 → B30 → B31 → B32 → B33 → B34 → B35 → C7 → C15 → C16 → A8 → B36 → C6 → C5 → A9 → B37 → C10 → C13 → A10 → B38 → B39 → C14 → C8 → A11 → B40 → B41
 
 **Buku 1 · 活用 Perubahan bentuk kata**
 
@@ -50,87 +50,94 @@ Dibuat 25 Nov 2026, disusun ulang 26 Nov 2026. Data: `konten/jft/jft-modul.json`
 | B6 | Bilang ada di mana dan berapa | 〜に〜があります / がいます · 〜は〜にあります · 〜を〜 · 〜に〜回 | Kamu bisa menyebut ada/tidaknya benda dan orang, letaknya, dan jumlahnya. |
 | B7 | Bilang hal yang kamu inginkan | 〜がほしいです · 〜たいです · 〜へ〜に行きます | Kamu bisa menyebut barang yang diinginkan, kegiatan yang ingin dilakukan, dan tujuan pergi. |
 | B8 | Bilang "sambil", "kelihatannya", dan "terlalu" | 〜ながら、〜 · 〜そうです (kelihatannya) · 〜 / kata sifat tanpa い / な + すぎます · 〜やすい / にくい | Kamu bisa memakai 〜ながら, 〜そうです (kelihatannya), 〜すぎます, dan 〜やすい / にくい dari bentuk ます. |
+| B9 | Memesan, memilih, dan "cuma" | 〜を〜ください · 〜にします · 〜だけ · 〜ずつ · AだけじゃなくてBも | Kamu bisa memesan dengan 〜ください / 〜にします dan memakai だけ, ずつ, だけじゃなくて. |
+| B10 | Naik kendaraan, lama waktu, dan seberapa sering | 〜に乗ります · 〜を降ります · 〜かかります · いつも · よく · 時々 · あまり〜ない · 全然〜ない | Kamu bisa memakai 〜に乗ります / 〜を降ります, かかります, dan kata seberapa sering (よく, 時々, 全然). |
+| B11 | Menyambung cerita dan "sesuatu" | それから · でも · 〜けど · 何か · どこか · だれか · いつか · 〜で、〜 (sebab) | Kamu bisa menyambung cerita dengan それから / でも / けど, memakai 何か / だれか, dan menyebut sebab dengan [benda]で. |
 
 *Kata sifat* (bentuknya: A2)
 
 | Kode | Bab | Pola | Tujuan |
 | --- | --- | --- | --- |
-| B9 | Jelaskan sifat, kesukaan, dan alasan | 〜はkata sifatです · あまり + sangkal · どんな〜 · どう · 〜が好きです / 上手です / 分かります · 〜から、〜 · どうして | Kamu bisa menjelaskan benda dengan kata sifat, menyebut suka/paham, dan memberi alasan dengan から. |
-| B10 | Cerita masa lalu dan membandingkan | kata sifat lampau: 〜かったです / 〜でした · AはBより〜です · AとBとどちらが〜ですか · Aのほうが〜です · 〜の中で〜が一番〜です | Kamu bisa bercerita dengan kata sifat lampau dan membandingkan dua atau lebih benda. |
-| B11 | Menyambung sifat dan menyebut perubahan | kata sifat-い くて · kata sifat-な / 〜 で · AはBが〜です · kata sifat-い くなります · kata sifat-な / 〜 に… | Kamu bisa menyambung kata sifat dengan くて / で, menyebut ciri dengan AはBが, dan perubahan dengan くなります / になります. |
+| B12 | Jelaskan sifat, kesukaan, dan alasan | 〜はkata sifatです · あまり + sangkal · どんな〜 · どう · 〜が好きです / 上手です / 分かります · 〜から、〜 · どうして | Kamu bisa menjelaskan benda dengan kata sifat, menyebut suka/paham, dan memberi alasan dengan から. |
+| B13 | Cerita masa lalu dan membandingkan | kata sifat lampau: 〜かったです / 〜でした · AはBより〜です · AとBとどちらが〜ですか · Aのほうが〜です · 〜の中で〜が一番〜です | Kamu bisa bercerita dengan kata sifat lampau dan membandingkan dua atau lebih benda. |
+| B14 | Menyambung sifat dan menyebut perubahan | kata sifat-い くて · kata sifat-な / 〜 で · AはBが〜です · kata sifat-い くなります · kata sifat-な / 〜 に… | Kamu bisa menyambung kata sifat dengan くて / で, menyebut ciri dengan AはBが, dan perubahan dengan くなります / になります. |
+| B15 | Kata sifat jadi keterangan dan ukuran | kata sifat-い く · kata sifat-な に + 〜 · kata sifat-い くします · kata sifat-な / 〜 にします · kata s… | Kamu bisa memakai kata sifat sebagai keterangan (早く, きれいに), membuat jadi (〜くします), dan ukuran (〜さ). |
 
 *Bentuk て* (bentuknya: A3)
 
 | Kode | Bab | Pola | Tujuan |
 | --- | --- | --- | --- |
-| B12 | Minta tolong dan menawarkan bantuan | 〜てください · 〜ています · 〜ましょうか | Kamu bisa minta tolong, menyebut kegiatan yang sedang dilakukan, dan menawarkan bantuan. |
-| B13 | Minta izin dan menyebut larangan | 〜てもいいですか · 〜てはいけません · 〜ています (keadaan) | Kamu bisa minta izin, menyebut larangan, dan menjelaskan keadaanmu (tinggal di, bekerja di, tahu). |
-| B14 | Urutan kegiatan, cara, dan perasaan | 〜て、〜て、〜 · 〜てから、〜 · 〜て / 〜ないで、〜 · 〜て / くて / で、〜 | Kamu bisa menyambung urutan kegiatan dengan 〜て / 〜てから, menyebut cara dengan 〜て / 〜ないで, dan sebab perasaan dengan 〜て. |
-| B15 | Memberi dan menerima bantuan | 〜は私に〜をくれます · 〜てあげます · 〜に〜てもらいます · 〜が〜てくれます | Kamu bisa menyebut siapa memberi atau melakukan kebaikan untuk siapa. |
-| B16 | Keadaan barang dan persiapan | 〜が〜ています (keadaan) · 〜てしまいました · 〜が〜てあります · 〜ておきます | Kamu bisa menjelaskan keadaan benda, kejadian yang tidak disengaja, dan persiapan. |
-| B17 | Walaupun, minta tolong sopan, dan mencoba | 〜ても · kata sifat-い くても · kata sifat-な / 〜 でも · 〜ていただけませんか · 〜てみます | Kamu bisa memakai 〜ても (walaupun), 〜ていただけませんか (minta tolong sangat sopan), dan 〜てみます (mencoba). |
+| B16 | Minta tolong dan menawarkan bantuan | 〜てください · 〜ています · 〜ましょうか | Kamu bisa minta tolong, menyebut kegiatan yang sedang dilakukan, dan menawarkan bantuan. |
+| B17 | Minta izin dan menyebut larangan | 〜てもいいですか · 〜てはいけません · 〜ています (keadaan) | Kamu bisa minta izin, menyebut larangan, dan menjelaskan keadaanmu (tinggal di, bekerja di, tahu). |
+| B18 | Urutan kegiatan, cara, dan perasaan | 〜て、〜て、〜 · 〜てから、〜 · 〜て / 〜ないで、〜 · 〜て / くて / で、〜 | Kamu bisa menyambung urutan kegiatan dengan 〜て / 〜てから, menyebut cara dengan 〜て / 〜ないで, dan sebab perasaan dengan 〜て. |
+| B19 | Memberi dan menerima bantuan | 〜は私に〜をくれます · 〜てあげます · 〜に〜てもらいます · 〜が〜てくれます | Kamu bisa menyebut siapa memberi atau melakukan kebaikan untuk siapa. |
+| B20 | Keadaan barang dan persiapan | 〜が〜ています (keadaan) · 〜てしまいました · 〜が〜てあります · 〜ておきます | Kamu bisa menjelaskan keadaan benda, kejadian yang tidak disengaja, dan persiapan. |
+| B21 | Walaupun, minta tolong sopan, dan mencoba | 〜ても · kata sifat-い くても · kata sifat-な / 〜 でも · 〜ていただけませんか · 〜てみます · 〜 + 〜ても | Kamu bisa memakai 〜ても (walaupun), 〜ていただけませんか (minta tolong sangat sopan), dan 〜てみます (mencoba). |
+| B22 | Minta tolong halus, "belum", dan "sudah lama" | 〜てもらえませんか / もらえますか · まだ〜ていません · 〜てきます · 〜て〜になります | Kamu bisa memakai 〜てもらえませんか, まだ〜ていません, 〜てきます, dan 〜て[lama]になります. |
 
 *Bentuk ない* (bentuknya: A4)
 
 | Kode | Bab | Pola | Tujuan |
 | --- | --- | --- | --- |
-| B18 | Bilang jangan, wajib, dan tidak perlu | 〜ないでください · 〜ない → なければなりません · 〜ない → なくてもいいです | Kamu bisa meminta orang tidak melakukan sesuatu, menyebut kewajiban, dan menyebut hal yang tidak wajib. |
+| B23 | Bilang jangan, wajib, dan tidak perlu | 〜ないでください · 〜ない → なければなりません · 〜ない → なくてもいいです | Kamu bisa meminta orang tidak melakukan sesuatu, menyebut kewajiban, dan menyebut hal yang tidak wajib. |
 
 *Bentuk kamus* (bentuknya: A5)
 
 | Kode | Bab | Pola | Tujuan |
 | --- | --- | --- | --- |
-| B19 | Kemampuan, hobi, dan "sebelum" | 〜こと が できます · 趣味は〜ことです · 〜の 前に | Kamu bisa menyebut kemampuan, hobi, dan kegiatan yang dilakukan sebelum hal lain. |
-| B20 | Bilang "pasti terjadi", niat, dan tujuan | 〜と、〜 · 〜つもりです · 〜予定です · 〜の ために · 〜のに | Kamu bisa memakai 〜と (kalau ..., pasti ...), 〜つもりです / 〜予定です, dan 〜ために dengan bentuk kamus. |
-| B21 | Supaya, jadi bisa, dan "baru mau" | 〜ように、〜 · 〜ようになりました · 〜ようにしています · 〜のは / のが / のを · 〜ところです | Kamu bisa memakai 〜ように, 〜ようになりました, 〜のは / のが / のを, dan 〜ところです. |
+| B24 | Kemampuan, hobi, dan "sebelum" | 〜こと が できます · 趣味は〜ことです · 〜の 前に | Kamu bisa menyebut kemampuan, hobi, dan kegiatan yang dilakukan sebelum hal lain. |
+| B25 | Bilang "pasti terjadi", niat, dan tujuan | 〜と、〜 · 〜つもりです · 〜予定です · 〜の ために · 〜のに | Kamu bisa memakai 〜と (kalau ..., pasti ...), 〜つもりです / 〜予定です, dan 〜ために dengan bentuk kamus. |
+| B26 | Supaya, jadi bisa, dan "baru mau" | 〜ように、〜 · 〜ようになりました · 〜ようにしています · 〜のは / のが / のを · 〜ところです | Kamu bisa memakai 〜ように, 〜ようになりました, 〜のは / のが / のを, dan 〜ところです. |
 
 *Bentuk た* (bentuknya: A6)
 
 | Kode | Bab | Pola | Tujuan |
 | --- | --- | --- | --- |
-| B22 | Cerita pengalaman | 〜たことがあります · 〜たり、〜たりします | Kamu bisa menyebut pengalaman dengan 〜たことがあります dan memberi contoh kegiatan dengan 〜たり〜たりします. |
-| B23 | Kalau, saran, dan "baru saja" | 〜たら、〜 · 〜たらいいですか · 〜た / 〜ないほうがいいです · 〜たばかりです | Kamu bisa memakai 〜たら, 〜たらいいですか, 〜たほうがいいです, dan 〜たばかりです. |
-| B24 | Sesuai petunjuk dan "setelah" | 〜た / 〜の とおりに · 〜た / 〜の あとで | Kamu bisa mengikuti petunjuk dengan 〜とおりに dan menyebut urutan dengan 〜たあとで. |
+| B27 | Cerita pengalaman | 〜たことがあります · 〜たり、〜たりします | Kamu bisa menyebut pengalaman dengan 〜たことがあります dan memberi contoh kegiatan dengan 〜たり〜たりします. |
+| B28 | Kalau, saran, dan "baru saja" | 〜たら、〜 · 〜たらいいですか · 〜た / 〜ないほうがいいです · 〜たばかりです | Kamu bisa memakai 〜たら, 〜たらいいですか, 〜たほうがいいです, dan 〜たばかりです. |
+| B29 | Sesuai petunjuk dan "setelah" | 〜た / 〜の とおりに · 〜た / 〜の あとで · 〜たまま、〜 | Kamu bisa mengikuti petunjuk dengan 〜とおりに dan menyebut urutan dengan 〜たあとで. |
 
 *Bentuk biasa* (bentuknya: A7)
 
 | Kode | Bab | Pola | Tujuan |
 | --- | --- | --- | --- |
-| B25 | Ngobrol santai dan berpendapat | Percakapan santai: bentuk biasa · 〜と思います · 「…」/ 〜 と言いました · 〜でしょう？ | Kamu bisa bicara santai dengan teman, menyampaikan pendapat, dan mengutip ucapan orang. |
-| B26 | Menerangkan orang dan "ketika" | 〜 + 〜 · 〜とき、〜 · 〜を〜 | Kamu bisa menerangkan orang atau benda dengan kalimat dan menyebut waktu kejadian dengan 〜とき. |
-| B27 | Menjelaskan alasan dengan sopan | 〜んです / んですか · 〜ので、〜 · 〜し、〜し、〜 | Kamu bisa menjelaskan alasan dengan 〜んです, 〜ので, dan 〜し、〜し. |
-| B28 | Bertanya tidak langsung dan "mungkin" | 〜 … 〜か、〜 · 〜かどうか、〜 · 〜かもしれません | Kamu bisa menyelipkan pertanyaan dengan 〜か / 〜かどうか dan menyebut kemungkinan dengan 〜かもしれません. |
-| B29 | Seharusnya, katanya, dan sepertinya | 〜はずです · 〜そうです (katanya) · 〜ようです · 〜場合は · 〜のに | Kamu bisa memakai 〜はずです, 〜そうです (katanya), 〜ようです, 〜場合は, dan 〜のに. |
+| B30 | Ngobrol santai dan berpendapat | Percakapan santai: bentuk biasa · 〜と思います · 「…」/ 〜 と言いました · 〜でしょう？ | Kamu bisa bicara santai dengan teman, menyampaikan pendapat, dan mengutip ucapan orang. |
+| B31 | Menerangkan orang dan "ketika" | 〜 + 〜 · 〜とき、〜 · 〜を〜 | Kamu bisa menerangkan orang atau benda dengan kalimat dan menyebut waktu kejadian dengan 〜とき. |
+| B32 | Menjelaskan alasan dengan sopan | 〜んです / んですか · 〜ので、〜 · 〜し、〜し、〜 | Kamu bisa menjelaskan alasan dengan 〜んです, 〜ので, dan 〜し、〜し. |
+| B33 | Bertanya tidak langsung dan "mungkin" | 〜 … 〜か、〜 · 〜かどうか、〜 · 〜かもしれません | Kamu bisa menyelipkan pertanyaan dengan 〜か / 〜かどうか dan menyebut kemungkinan dengan 〜かもしれません. |
+| B34 | Seharusnya, katanya, dan sepertinya | 〜はずです · 〜そうです (katanya) · 〜ようです · 〜場合は · 〜のに | Kamu bisa memakai 〜はずです, 〜そうです (katanya), 〜ようです, 〜場合は, dan 〜のに. |
+| B35 | Bahasa santai sehari-hari | 〜という〜 · 〜って (santai dari 〜と / 〜という) · 〜ちゃだめ · 〜なくちゃ · 〜よね · 〜けど… | Kamu bisa memahami bahasa santai: 〜という, 〜って, 〜ちゃだめ, 〜なくちゃ, よね, けど. |
 
 *Bentuk bisa* (bentuknya: A8)
 
 | Kode | Bab | Pola | Tujuan |
 | --- | --- | --- | --- |
-| B30 | Bisa, terlihat, dan "cuma" | 〜が〜 · 見えます · 聞こえます · 〜しか + sangkal | Kamu bisa memakai bentuk bisa, 見えます / 聞こえます, dan しか + sangkal. |
+| B36 | Bisa, terlihat, dan "cuma" | 〜が〜 · 見えます · 聞こえます · 〜しか + sangkal | Kamu bisa memakai bentuk bisa, 見えます / 聞こえます, dan しか + sangkal. |
 
 *Bentuk maksud dan perintah* (bentuknya: A9)
 
 | Kode | Bab | Pola | Tujuan |
 | --- | --- | --- | --- |
-| B31 | Niat, tanda perintah, dan arti tulisan | 〜と思っています · Bentuk perintah dan larangan di tanda · 「…」と書いてあります · Xは Yという意味です | Kamu bisa menyebut niat dengan 〜(よ)うと思っています, membaca tanda perintah/larangan, dan menanyakan arti tulisan. |
+| B37 | Niat, tanda perintah, dan arti tulisan | 〜と思っています · Bentuk perintah dan larangan di tanda · 「…」と書いてあります · Xは Yという意味です | Kamu bisa menyebut niat dengan 〜(よ)うと思っています, membaca tanda perintah/larangan, dan menanyakan arti tulisan. |
 
 *Bentuk ば* (bentuknya: A10)
 
 | Kode | Bab | Pola | Tujuan |
 | --- | --- | --- | --- |
-| B32 | Bilang syarat: "kalau ..." | 〜ば、〜 · 〜なら、〜 | Kamu bisa menyebut syarat dengan bentuk ば dan menanggapi topik dengan [benda]なら. |
+| B38 | Bilang syarat: "kalau ..." | 〜ば、〜 · 〜なら、〜 · どうすれば いいですか | Kamu bisa menyebut syarat dengan bentuk ば dan menanggapi topik dengan [benda]なら. |
 
 *Bentuk pasif* (bentuknya: A10)
 
 | Kode | Bab | Pola | Tujuan |
 | --- | --- | --- | --- |
-| B33 | Kena tindakan orang ("di-") | 〜に〜 · 〜が〜 | Kamu bisa bercerita dengan bentuk pasif: [orang]に〜られました dan [benda]が〜られました. |
+| B39 | Kena tindakan orang ("di-") | 〜に〜 · 〜が〜 · 〜は〜から / で 作られます | Kamu bisa bercerita dengan bentuk pasif: [orang]に〜られました dan [benda]が〜られました. |
 
 *Bentuk suruh dan bahasa hormat* (bentuknya: A11)
 
 | Kode | Bab | Pola | Tujuan |
 | --- | --- | --- | --- |
-| B34 | Minta izin dan bahasa hormat di kerja | 〜ください · 尊敬語: いらっしゃいます · 召し上がります · ご覧になります · お〜になります · 〜られます · 謙譲語: 参ります · おります · お〜します | Kamu bisa minta izin dengan bentuk suruh, mengenali kata hormat (尊敬語), dan merendahkan diri (謙譲語) di tempat kerja. |
+| B40 | Minta izin dan bahasa hormat di kerja | 〜ください · 尊敬語: いらっしゃいます · 召し上がります · ご覧になります · お〜になります · 〜られます · 謙譲語: 参ります · おります · お〜します | Kamu bisa minta izin dengan bentuk suruh, mengenali kata hormat (尊敬語), dan merendahkan diri (謙譲語) di tempat kerja. |
+| B41 | Memberi dan menerima dengan hormat | 〜に いただきます · 〜が くださいます · 〜ていただきます · 〜てくださいます · 〜に やります | Kamu bisa memakai いただきます, くださいます, 〜ていただきます, 〜てくださいます, dan やります. |
 
 **Buku 3 · 読解・会話 Membaca dan percakapan**
 
