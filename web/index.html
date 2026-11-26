@@ -494,6 +494,11 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .md-fb b,.md-fb span{display:block}
 .md-fb .ok{color:var(--good)}
 .md-fb .ng{color:var(--bad)}
+.md-tr{display:grid;gap:var(--s-2)}
+.md-tr p{margin:0}
+.md-tr-s{padding:var(--s-3) var(--s-4);border-radius:var(--r-2);background:var(--bg);font-size:var(--t-lg);font-weight:600;line-height:1.5}
+.md-tr-k{font-size:var(--t-sm);color:var(--muted)}
+.md-tr-k b{color:var(--ink)}
 .md-ans{display:grid;gap:var(--s-1);padding:var(--s-3);border-radius:var(--r-1);background:var(--good-bg)}
 .md-ans b{color:var(--good)}
 .md-score{font:800 var(--t-2xl)/1.1 var(--f-head);font-variant-numeric:tabular-nums}
@@ -2418,7 +2423,10 @@ html[lang="ja"] .md-kbk .md-id{display:none}
           + (o.w ? '<p class="md-pola-w"><b>Awas:</b> ' + mdBold(o.w) + '</p>' : '') + '</section>';
       }).join('') : '<ul data-no-i18n>' + p.poin.map(function(t){ return '<li>' + mdBold(t) + '</li>'; }).join('') + '</ul>';
     } else if (md.step === 3){
-      h = '<p data-no-i18n>' + mdBold(p.situasi.tanya) + '</p>' + (md.lihat
+      var su = p.situasi;
+      h = (su.kalimat
+        ? '<div class="md-tr"><p class="md-hint">Terjemahkan ke bahasa Jepang</p>' + (su.konteks ? '<p class="md-tr-k"><b>Situasi:</b> <span data-no-i18n>' + mdBold(su.konteks) + '</span></p>' : '') + '<p class="md-tr-s" data-no-i18n>' + mdBold(su.kalimat) + '</p>' + (su.petunjuk ? '<p class="md-tr-k"><b>Petunjuk:</b> pakai <span data-no-i18n>' + mdBold(su.petunjuk) + '</span></p>' : '') + '</div>'
+        : '<p data-no-i18n>' + mdBold(su.tanya) + '</p>') + (md.lihat
         ? '<div class="md-ans"><b>Jawaban</b><span data-no-i18n>' + mdBold(p.situasi.jawab) + '</span><b>Alasannya</b><span data-no-i18n>' + mdBold(p.situasi.alasan) + '</span></div>'
         : '<button type="button" class="btn ghost" id="mb-lihat">Lihat jawaban</button>');
     } else if (md.step === 4){

@@ -109,7 +109,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Kemarin saya tidak bekerja. Hari ini saya belajar.\" Pakai: ませんでした · します.",
       "jawab": "昨日{きのう}は働{はたら}きませんでした。今日{きょう}は勉強{べんきょう}します。",
       "alasan": "Lampau sangkal: ませんでした. 勉強{べんきょう}します = Kelompok III.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Kemarin saya tidak bekerja. Hari ini saya belajar.",
+      "petunjuk": "ませんでした · します"
      },
      "perintah": "Apakah pernyataan ini benar? ○ = benar, × = salah.",
      "cek": [
@@ -230,7 +232,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Kamar saya tidak besar, tapi bersih.\" Pakai: kata sifat-い sangkal.",
       "jawab": "部屋{へや}は大{おお}きくないですが、きれいです。",
       "alasan": "大{おお}きい → 大{おお}きくない. きれい kata sifat-な, tidak berubah.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Kamar saya tidak besar, tapi bersih.",
+      "petunjuk": "bentuk tidak dari kata sifat-い (〜くない)"
      },
      "perintah": "Apakah pernyataan ini benar? ○ = benar, × = salah.",
      "cek": [
@@ -355,7 +359,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Tolong tunggu di sini. Tolong cepat.\" Pakai: [kata kerja-て]ください.",
       "jawab": "ここで待{ま}ってください。急{いそ}いでください。",
       "alasan": "待{ま}ちます: ち → って. 急{いそ}ぎます: ぎ → いで.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Tolong tunggu di sini. Tolong cepat.",
+      "petunjuk": "[kata kerja-て]ください"
      },
      "perintah": "Apakah pernyataan ini benar? ○ = benar, × = salah.",
      "cek": [
@@ -484,7 +490,10 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Ke teman) Besok aku nggak masuk kerja. Nggak ada waktu.\" Pakai: bentuk ない.",
       "jawab": "明日{あした}は仕事{しごと}に行{い}かない。時間{じかん}がない。",
       "alasan": "行{い}きます: き → か + ない. あります → ない.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Besok aku nggak masuk kerja. Nggak ada waktu.",
+      "konteks": "Ke teman",
+      "petunjuk": "bentuk ない"
      },
      "perintah": "Apakah pernyataan ini benar? ○ = benar, × = salah.",
      "cek": [
@@ -609,7 +618,10 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Ke teman) Aku pulang jam 7. Besok aku nunggu di stasiun.\" Pakai: bentuk kamus.",
       "jawab": "7時{しちじ}に帰{かえ}る。明日{あした}、駅{えき}で待{ま}つ。",
       "alasan": "帰{かえ}ります → 帰{かえ}る, 待{ま}ちます → 待{ま}つ (kolom い → う).",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Aku pulang jam 7. Besok aku nunggu di stasiun.",
+      "konteks": "Ke teman",
+      "petunjuk": "bentuk kamus"
      },
      "perintah": "Apakah pernyataan ini benar? ○ = benar, × = salah.",
      "cek": [
@@ -731,7 +743,10 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Ke teman) Tadi aku ketemu manajer. Payungku ketinggalan.\" Pakai: bentuk た.",
       "jawab": "部長{ぶちょう}に会{あ}った。傘{かさ}を忘{わす}れた。",
       "alasan": "会{あ}います: い → って → った. 忘{わす}れます (II): ます → た.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Tadi aku ketemu manajer. Payungku ketinggalan.",
+      "konteks": "Ke teman",
+      "petunjuk": "bentuk た"
      },
      "perintah": "Apakah pernyataan ini benar? ○ = benar, × = salah.",
      "cek": [
@@ -856,7 +871,10 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Chat ke teman) Hari ini aku sibuk. Besok aku senggang.\" Pakai: bentuk biasa.",
       "jawab": "今日{きょう}は忙{いそが}しい。明日{あした}は暇{ひま}だ。",
       "alasan": "kata sifat-い cukup buang です; kata sifat-な: です → だ.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Hari ini aku sibuk. Besok aku senggang.",
+      "konteks": "Chat ke teman",
+      "petunjuk": "bentuk biasa"
      },
      "perintah": "Apakah pernyataan ini benar? ○ = benar, × = salah.",
      "cek": [
@@ -979,7 +997,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Saya bisa berbahasa Jepang. Saya juga bisa menyetir mobil.\" Pakai: bentuk bisa.",
       "jawab": "日本語{にほんご}が話{はな}せます。車{くるま}の運転{うんてん}ができます。",
       "alasan": "し → せ + ます; します → できます; objek pakai が.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Saya bisa berbahasa Jepang. Saya juga bisa menyetir mobil.",
+      "petunjuk": "bentuk bisa"
      },
      "perintah": "Apakah pernyataan ini benar? ○ = benar, × = salah.",
      "cek": [
@@ -1102,7 +1122,10 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Ke teman) Ayo pulang. Ayo makan bareng.\" Pakai: bentuk maksud.",
       "jawab": "帰{かえ}ろう。一緒{いっしょ}に食{た}べよう。",
       "alasan": "帰{かえ}ります: り → ろ + う. 食{た}べます (II): ます → よう.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Ayo pulang. Ayo makan bareng.",
+      "konteks": "Ke teman",
+      "petunjuk": "bentuk maksud"
      },
      "perintah": "Apakah pernyataan ini benar? ○ = benar, × = salah.",
      "cek": [
@@ -1224,7 +1247,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Kalau tombol ini ditekan, pintunya terbuka. Saya dimarahi manajer.\" Pakai: bentuk ば · pasif.",
       "jawab": "このボタンを押{お}せば、ドアが開{あ}きます。部長{ぶちょう}に叱{しか}られました。",
       "alasan": "押{お}します: し → せ + ば. 叱{しか}ります: り → ら + れます; pelaku ditandai に.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Kalau tombol ini ditekan, pintunya terbuka. Saya dimarahi manajer.",
+      "petunjuk": "bentuk ば · pasif"
      },
      "perintah": "Apakah pernyataan ini benar? ○ = benar, × = salah.",
      "cek": [
@@ -1347,7 +1372,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Saya demam, jadi izinkan saya pulang cepat hari ini.\" Pakai: 〜させてください.",
       "jawab": "熱{ねつ}があるので、今日{きょう}は早{はや}く帰{かえ}らせてください。",
       "alasan": "帰{かえ}ります (I): り → ら + せます → 帰{かえ}らせて + ください.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Saya demam, jadi izinkan saya pulang cepat hari ini.",
+      "petunjuk": "〜させてください"
      },
      "perintah": "Apakah pernyataan ini benar? ○ = benar, × = salah.",
      "cek": [
@@ -1468,7 +1495,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Salam kenal. Saya Budi, orang Indonesia. Saya bukan pelajar, saya karyawan. Mohon bantuannya.\" Pakai: は〜です · じゃありません.",
       "jawab": "はじめまして。ブディです。インドネシア人{じん}です。学生{がくせい}じゃありません。会社員{かいしゃいん}です。よろしくお願{ねが}いします。",
       "alasan": "は〜です untuk nama dan pekerjaan, じゃありません untuk menyangkal.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Salam kenal. Saya Budi, orang Indonesia. Saya bukan pelajar, saya karyawan. Mohon bantuannya.",
+      "petunjuk": "は〜です · じゃありません"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -1596,7 +1625,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Permisi, kantinnya di mana? Buka dari jam berapa sampai jam berapa?\" Pakai: どこ · から〜まで.",
       "jawab": "すみません、食堂{しょくどう}はどこですか。何時{なんじ}から何時{なんじ}までですか。",
       "alasan": "どこですか untuk tempat; 何時{なんじ}から何時{なんじ}まで untuk jam buka.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Permisi, kantinnya di mana? Buka dari jam berapa sampai jam berapa?",
+      "petunjuk": "どこ · から〜まで"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -1724,7 +1755,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Hari Minggu saya pergi ke Kyoto naik bus bersama teman.\" Pakai: と · で · へ.",
       "jawab": "日曜日{にちようび}、友達{ともだち}とバスで京都{きょうと}へ行{い}きます。",
       "alasan": "と = bersama, で = naik, へ = ke.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Hari Minggu saya pergi ke Kyoto naik bus bersama teman.",
+      "petunjuk": "と · で · へ"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -1851,7 +1884,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Mau makan siang bersama di kantin?\" Pakai: で · を · ませんか.",
       "jawab": "一緒{いっしょ}に食堂{しょくどう}で昼{ひる}ご飯{はん}を食{た}べませんか。",
       "alasan": "で = tempat kegiatan, を = objek, ませんか = ajakan halus.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Mau makan siang bersama di kantin?",
+      "petunjuk": "で · を · ませんか"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -1978,7 +2013,10 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Atasan bertanya: 「もう報告書{ほうこくしょ}を送{おく}りましたか。」) Belum. Maaf.\" Pakai: まだです.",
       "jawab": "いいえ、まだです。すみません。",
       "alasan": "まだです = belum. 送{おく}りませんでした berarti \"tidak mengirim\", terdengar seperti menolak.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Belum. Maaf.",
+      "konteks": "Atasan bertanya: 「もう報告書{ほうこくしょ}を送{おく}りましたか。」",
+      "petunjuk": "まだです"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -2104,7 +2142,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Saya suka kota ini karena tenang.\" Pakai: から · が好きです.",
       "jawab": "この町{まち}は静{しず}かですから、好{す}きです。",
       "alasan": "Alasan + から, lalu akibat.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Saya suka kota ini karena tenang.",
+      "petunjuk": "から · が好きです"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -2230,7 +2270,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Kunci gudang ada di dalam laci meja.\" Pakai: [benda]は[tempat]にあります.",
       "jawab": "倉庫{そうこ}の鍵{かぎ}は机{つくえ}の引{ひ}き出{だ}しの中{なか}にあります。",
       "alasan": "Benda yang sudah diketahui: [benda]は[tempat]にあります.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Kunci gudang ada di dalam laci meja.",
+      "petunjuk": "〜は〜にあります"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -2358,7 +2400,10 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Liburan ke Hokkaido) Dingin, tapi menyenangkan.\" Pakai: 〜かったです.",
       "jawab": "寒{さむ}かったですが、楽{たの}しかったです。",
       "alasan": "kata sifat-い lampau: い → かったです.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Dingin, tapi menyenangkan.",
+      "konteks": "Liburan ke Hokkaido",
+      "petunjuk": "〜かったです"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -2471,7 +2516,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Saya ingin pergi ke gunung untuk memotret.\" Pakai: 〜に行きます · 〜たい.",
       "jawab": "山{やま}へ写真{しゃしん}を撮{と}りに行{い}きたいです。",
       "alasan": "撮{と}りに行{い}きます (tujuan) + たい → 行{い}きたいです.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Saya ingin pergi ke gunung untuk memotret.",
+      "petunjuk": "〜に行きます · 〜たい"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -2582,7 +2629,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Mau saya bantu? Tolong tunggu sebentar.\" Pakai: 〜ましょうか · 〜てください.",
       "jawab": "手伝{てつだ}いましょうか。ちょっと待{ま}ってください。",
       "alasan": "ましょうか = menawarkan; 待{ま}って + ください = minta tolong.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Mau saya bantu? Tolong tunggu sebentar.",
+      "petunjuk": "〜ましょうか · 〜てください"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -2694,7 +2743,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Permisi, boleh saya pakai telepon ini?\" Pakai: 〜てもいいですか.",
       "jawab": "すみません、この電話{でんわ}を使{つか}ってもいいですか。",
       "alasan": "使{つか}います → 使{つか}って + もいいですか.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Permisi, boleh saya pakai telepon ini?",
+      "petunjuk": "〜てもいいですか"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -2820,7 +2871,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Saya bangun jam 6, sarapan, lalu berangkat ke kantor.\" Pakai: 〜て、〜て.",
       "jawab": "6時{ろくじ}に起{お}きて、朝{あさ}ご飯{はん}を食{た}べて、会社{かいしゃ}へ行{い}きます。",
       "alasan": "Kegiatan disambung bentuk て; yang terakhir ます.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Saya bangun jam 6, sarapan, lalu berangkat ke kantor.",
+      "petunjuk": "〜て、〜て"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -2932,7 +2985,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Saya harus minum obat, tapi tidak perlu dirawat inap.\" Pakai: なければなりません · なくてもいいです.",
       "jawab": "薬{くすり}を飲{の}まなければなりませんが、入院{にゅういん}しなくてもいいです。",
       "alasan": "Wajib: なければなりません. Tidak perlu: なくてもいいです.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Saya harus minum obat, tapi tidak perlu dirawat inap.",
+      "petunjuk": "なければなりません · なくてもいいです"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -3043,7 +3098,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Saya bisa menyetir forklift. Hobi saya berolahraga.\" Pakai: ができます · 趣味は〜ことです.",
       "jawab": "フォークリフトの運転{うんてん}ができます。趣味{しゅみ}はスポーツをすることです。",
       "alasan": "[benda]ができます; hobi: 〜ことです.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Saya bisa menyetir forklift. Hobi saya berolahraga.",
+      "petunjuk": "ができます · 趣味は〜ことです"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -3157,7 +3214,10 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Ditanya: pernah ke Kyoto?) Ya, pernah. Saya melihat kuil, makan makanan enak, dan lain-lain.\" Pakai: 〜たり〜たりしました.",
       "jawab": "はい、あります。お寺{てら}を見{み}たり、おいしい物{もの}を食{た}べたりしました。",
       "alasan": "Pernah: あります. Contoh kegiatan: 〜たり〜たりしました.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Ya, pernah. Saya melihat kuil, makan makanan enak, dan lain-lain.",
+      "konteks": "Ditanya: pernah ke Kyoto?",
+      "petunjuk": "〜たり〜たりしました"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -3282,7 +3342,10 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Ke atasan, soal jadwal baru) Menurut saya bagus, tapi agak sibuk.\" Pakai: 〜と思います.",
       "jawab": "いいと思{おも}いますが、少{すこ}し忙{いそが}しいと思{おも}います。",
       "alasan": "Pendapat: [bentuk biasa]と思{おも}います.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Menurut saya bagus, tapi agak sibuk.",
+      "konteks": "Ke atasan, soal jadwal baru",
+      "petunjuk": "〜と思います"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -3409,7 +3472,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Jalan lurus, lalu belok kiri di tikungan kedua. Bank ada di sebelah kanan.\" Pakai: を曲がる · 〜と.",
       "jawab": "まっすぐ行{い}って、2{ふた}つ目{め}の角{かど}を左{ひだり}へ曲{ま}がると、右{みぎ}に銀行{ぎんこう}があります。",
       "alasan": "を = melewati tikungan; と = kalau ..., pasti ....",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Jalan lurus, lalu belok kiri di tikungan kedua. Bank ada di sebelah kanan.",
+      "petunjuk": "を曲がる · 〜と"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -3536,7 +3601,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Kemarin senior (baik hati) mengajari saya cara memakai mesin.\" Pakai: 〜てくれました.",
       "jawab": "昨日{きのう}、先輩{せんぱい}が機械{きかい}の使{つか}い方{かた}を教{おし}えてくれました。",
       "alasan": "Orang lain → saya + rasa terima kasih: 〜てくれました.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Kemarin senior (baik hati) mengajari saya cara memakai mesin.",
+      "petunjuk": "〜てくれました"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -3663,7 +3730,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Permisi, mesinnya rusak. Sebaiknya bagaimana?\" Pakai: 〜んですが · どうしたらいいですか.",
       "jawab": "すみません、機械{きかい}が壊{こわ}れたんですが、どうしたらいいですか。",
       "alasan": "んですが = menjelaskan keadaan; どうしたらいいですか = minta saran.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Permisi, mesinnya rusak. Sebaiknya bagaimana?",
+      "petunjuk": "〜んですが · どうしたらいいですか"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -3789,7 +3858,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Gajinya bagus, stasiunnya juga dekat. Perusahaan yang bagus.\" Pakai: 〜し、〜し.",
       "jawab": "給料{きゅうりょう}もいいし、駅{えき}も近{ちか}いし、いい会社{かいしゃ}です。",
       "alasan": "〜し、〜し untuk beberapa alasan.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Gajinya bagus, stasiunnya juga dekat. Perusahaan yang bagus.",
+      "petunjuk": "〜し、〜し"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -3915,7 +3986,10 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Soal ruang rapat) Ya. Kursi sudah ditata. AC juga sudah dinyalakan.\" Pakai: 〜てあります.",
       "jawab": "はい。いすが並{なら}べてあります。エアコンもつけてあります。",
       "alasan": "Persiapan sengaja: 〜てあります.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Ya. Kursi sudah ditata. AC juga sudah dinyalakan.",
+      "konteks": "Soal ruang rapat",
+      "petunjuk": "〜てあります"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -4042,7 +4116,10 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Ke rekan yang batuk) Mungkin flu ya. Sebaiknya ke rumah sakit.\" Pakai: かもしれません · 〜たほうがいい.",
       "jawab": "風邪{かぜ}かもしれませんね。病院{びょういん}へ行{い}ったほうがいいですよ。",
       "alasan": "Kemungkinan: かもしれません; saran: 〜たほうがいい.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Mungkin flu ya. Sebaiknya ke rumah sakit.",
+      "konteks": "Ke rekan yang batuk",
+      "petunjuk": "かもしれません · 〜たほうがいい"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -4169,7 +4246,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"\"立入禁止\" artinya tidak boleh masuk.\" Pakai: 〜という意味です.",
       "jawab": "「立入禁止{たちいりきんし}」は入{はい}ってはいけないという意味{いみ}です。",
       "alasan": "Xは Yという意味{いみ}です.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "\"立入禁止\" artinya tidak boleh masuk.",
+      "petunjuk": "〜という意味です"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -4294,7 +4373,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Saya berusaha tidak makan larut malam. Saya juga berusaha jalan kaki setiap hari.\" Pakai: 〜ようにしています.",
       "jawab": "夜{よる}遅{おそ}く食{た}べないようにしています。それから、毎日{まいにち}歩{ある}くようにしています。",
       "alasan": "Berusaha (kebiasaan): 〜ようにしています.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Saya berusaha tidak makan larut malam. Saya juga berusaha jalan kaki setiap hari.",
+      "petunjuk": "〜ようにしています"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -4421,7 +4502,10 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Ke atasan) Maaf. Karena ada kecelakaan, saya terlambat.\" Pakai: 〜ので.",
       "jawab": "すみません。事故{じこ}があったので、遅{おく}れました。",
       "alasan": "ので = sebab, sopan untuk minta maaf.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Maaf. Karena ada kecelakaan, saya terlambat.",
+      "konteks": "Ke atasan",
+      "petunjuk": "〜ので"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -4547,7 +4631,9 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"Permisi, tahu nggak formulir pendaftarannya sudah dikirim atau belum?\" Pakai: 〜かどうか.",
       "jawab": "すみません、申込書{もうしこみしょ}を送{おく}ったかどうか、わかりますか。",
       "alasan": "Pertanyaan ya/tidak di dalam kalimat: 〜かどうか.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Permisi, tahu nggak formulir pendaftarannya sudah dikirim atau belum?",
+      "petunjuk": "〜かどうか"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -4674,7 +4760,10 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Ke tamu) Jika terjadi gempa, jangan pakai lift, pakai tangga.\" Pakai: 〜場合は · 〜ないで.",
       "jawab": "地震{じしん}の場合{ばあい}は、エレベーターを使{つか}わないで、階段{かいだん}を使{つか}ってください。",
       "alasan": "[benda]の場合{ばあい}は = jika terjadi ...; 〜ないで = tanpa / bukan ....",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Jika terjadi gempa, jangan pakai lift, pakai tangga.",
+      "konteks": "Ke tamu",
+      "petunjuk": "〜場合は · 〜ないで"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -4800,7 +4889,10 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Ke rekan) Kata manajer, Tanaka pergi ke kantor cabang.\" Pakai: 〜そうです (katanya).",
       "jawab": "部長{ぶちょう}の話{はなし}では、田中{たなか}さんは支店{してん}へ行{い}ったそうです。",
       "alasan": "Kabar dari orang lain: [bentuk biasa]そうです.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Kata manajer, Tanaka pergi ke kantor cabang.",
+      "konteks": "Ke rekan",
+      "petunjuk": "〜そうです (katanya)"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
@@ -4925,7 +5017,10 @@
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Ke pelanggan) Saya bawakan barang Anda. Manajer segera datang.\" Pakai: 謙譲語 (お〜します · 参ります).",
       "jawab": "お荷物{にもつ}をお持{も}ちします。部長{ぶちょう}はすぐ参{まい}ります。",
       "alasan": "Ke pelanggan, tindakan saya dan orang perusahaan sendiri pakai 謙譲語{けんじょうご}.",
-      "terjemah": true
+      "terjemah": true,
+      "kalimat": "Saya bawakan barang Anda. Manajer segera datang.",
+      "konteks": "Ke pelanggan",
+      "petunjuk": "bahasa merendah untuk diri sendiri: お〜します, 参{まい}ります"
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
