@@ -499,6 +499,14 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .md-tr-s{padding:var(--s-3) var(--s-4);border-radius:var(--r-2);background:var(--bg);font-size:var(--t-lg);font-weight:600;line-height:1.5}
 .md-tr-k{font-size:var(--t-sm);color:var(--muted)}
 .md-tr-k b{color:var(--ink)}
+.md-step .md-tr-kata{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:var(--s-1)}
+.md-tr-kata li{display:grid;padding:var(--s-1) var(--s-2);border:1px solid var(--line);border-radius:var(--r-1)}
+.md-tr-kata span{font:500 var(--t-md)/1.9 var(--f-jp)}
+.md-tr-kata small{color:var(--muted);font-size:var(--t-xs)}
+.md-tr-pas{list-style:none;margin:0;padding:0;display:grid;gap:var(--s-2)}
+.md-tr-pas li{display:grid}
+.md-tr-pas small{color:var(--muted);font-size:var(--t-sm)}
+.md-tr-pas span{font:500 var(--t-md)/1.9 var(--f-jp)}
 .md-ans{display:grid;gap:var(--s-1);padding:var(--s-3);border-radius:var(--r-1);background:var(--good-bg)}
 .md-ans b{color:var(--good)}
 .md-score{font:800 var(--t-2xl)/1.1 var(--f-head);font-variant-numeric:tabular-nums}
@@ -2400,6 +2408,14 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 
   /* #mb: pelajaran 6 langkah */
   function mdPel(){ var b = mdBab(md.bab); return b && b.pelajaran ? b.pelajaran[md.pel] : null; }
+  /* jawaban terjemahan dipasangkan per kalimat (Indonesia ↔ Jepang) bila jumlah kalimatnya sama: spatial contiguity (Mayer) */
+  function mdJawab(su){
+    if (su.kalimat){
+      var id = su.kalimat.match(/[^.?!]+[.?!]+/g) || [], jp = su.jawab.match(/[^。？]+[。？]/g) || [];
+      if (id.length > 1 && id.length === jp.length) return '<ol class="md-tr-pas" data-no-i18n>' + id.map(function(t, i){ return '<li><small>' + esc(t.trim()) + '</small><span lang="ja">' + mdBold(jp[i]) + '</span></li>'; }).join('') + '</ol>';
+    }
+    return '<span data-no-i18n>' + mdBold(su.jawab) + '</span>';
+  }
   function mdStepPaint(){
     var b = mdBab(md.bab), p = mdPel();
     if (!b || !p){ location.replace('#mg'); return; }
@@ -2425,9 +2441,9 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     } else if (md.step === 3){
       var su = p.situasi;
       h = (su.kalimat
-        ? '<div class="md-tr"><p class="md-hint">Terjemahkan ke bahasa Jepang</p>' + (su.konteks ? '<p class="md-tr-k"><b>Situasi:</b> <span data-no-i18n>' + mdBold(su.konteks) + '</span></p>' : '') + '<p class="md-tr-s" data-no-i18n>' + mdBold(su.kalimat) + '</p>' + (su.petunjuk ? '<p class="md-tr-k"><b>Petunjuk:</b> pakai <span data-no-i18n>' + mdBold(su.petunjuk) + '</span></p>' : '') + '</div>'
+        ? '<div class="md-tr"><p class="md-hint">Terjemahkan ke bahasa Jepang</p>' + (su.konteks ? '<p class="md-tr-k"><b>Situasi:</b> <span data-no-i18n>' + mdBold(su.konteks) + '</span></p>' : '') + '<p class="md-tr-s" data-no-i18n>' + mdBold(su.kalimat) + '</p>' + (su.kata ? '<p class="md-tr-k"><b>Kata yang bisa dipakai</b></p><ul class="md-tr-kata" data-no-i18n>' + su.kata.map(function(k){ return '<li><span lang="ja">' + vkFuri(k[0]) + '</span><small>' + esc(k[1]) + '</small></li>'; }).join('') + '</ul>' : '') + (su.petunjuk ? '<p class="md-tr-k"><b>Petunjuk:</b> pakai <span data-no-i18n>' + mdBold(su.petunjuk) + '</span></p>' : '') + (md.lihat ? '' : '<p class="md-hint">Susun kalimatnya di kepala atau tulis di kertas, lalu cocokkan.</p>') + '</div>'
         : '<p data-no-i18n>' + mdBold(su.tanya) + '</p>') + (md.lihat
-        ? '<div class="md-ans"><b>Jawaban</b><span data-no-i18n>' + mdBold(p.situasi.jawab) + '</span><b>Alasannya</b><span data-no-i18n>' + mdBold(p.situasi.alasan) + '</span></div>'
+        ? '<div class="md-ans"><b>Jawaban</b>' + mdJawab(su) + '<b>Alasannya</b><span data-no-i18n>' + mdBold(p.situasi.alasan) + '</span></div>'
         : '<button type="button" class="btn ghost" id="mb-lihat">Lihat jawaban</button>');
     } else if (md.step === 4){
       h = (p.perintah ? '<p class="md-hint" data-no-i18n>' + mdBold(p.perintah) + '</p>' : '') + p.cek.map(function(c, i){
