@@ -508,6 +508,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .md-daftar small{color:var(--muted);font-size:var(--t-sm)}
 .md-fungsi{display:grid;gap:var(--s-1);padding:var(--s-3);border-radius:var(--r-1);background:var(--bg)}
 .md-fungsi p{margin:0;line-height:1.8}
+.md-step .md-fungsi ul{margin:0;padding-left:1.2em;display:grid;gap:var(--s-1);line-height:1.8}
 .md-kk{margin:var(--s-2) 0 0;font-family:var(--f-head);font-weight:800;letter-spacing:.03em;color:var(--acc);font-size:var(--t-sm)}
 .md-tr{display:grid;gap:var(--s-2)}
 .md-tr p{margin:0}
@@ -2454,7 +2455,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     var h = '';
     if (md.step === 0){
       h = '<p class="md-lead" data-no-i18n>' + esc(p.tujuan) + '</p>'
-        + (b.fungsi ? '<div class="md-fungsi"><p class="md-muted">Untuk apa bentuk ini?</p><p data-no-i18n>' + mdBold(b.fungsi) + '</p></div>' : '')
+        + (b.fungsi ? '<div class="md-fungsi"><p class="md-muted">Untuk apa bentuk ini?</p><p data-no-i18n><b>' + mdBold(b.fungsi[0]) + '</b></p><ul data-no-i18n>' + b.fungsi[1].map(function(t){ return '<li>' + mdBold(t) + '</li>'; }).join('') + '</ul></div>' : '')
         + (b.daftar ? '<p class="md-muted">Perubahan bentuk di bab ini</p><ul class="md-daftar" data-no-i18n>' + b.daftar.map(function(x){ return '<li><span lang="ja">' + vkFuri(x[0]) + '</span><small>' + esc(x[1]) + '</small></li>'; }).join('') + '</ul><p class="md-hint">Cara mengubahnya dijelaskan di langkah 3.</p>' : '')
         + (b.tujuan !== p.tujuan ? '<p class="md-muted">Bab ini</p><p data-no-i18n>' + esc(b.tujuan) + '</p>' : '')
         + (b.perlu && b.perlu.length ? '<p class="md-muted">Pelajari dulu</p><ul class="md-perlu" data-no-i18n>' + b.perlu.map(function(k){ var x = mdBab(k), pr = mdProg()[mdPK(k)] || {}; return x ? '<li>' + esc(mdBuku(k) + ' · Bab ' + mdNo(k).bab + ' · ' + x.judul) + (pr.tuntas ? ' ✓' : '') + '</li>' : ''; }).join('') + '</ul>' : '');
