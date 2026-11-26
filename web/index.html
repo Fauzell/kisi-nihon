@@ -501,6 +501,9 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .md-fb b,.md-fb span{display:block}
 .md-fb .ok{color:var(--good)}
 .md-fb .ng{color:var(--bad)}
+.md-fungsi{display:grid;gap:var(--s-1);padding:var(--s-3);border-radius:var(--r-1);background:var(--bg)}
+.md-fungsi p{margin:0;line-height:1.8}
+.md-kk{margin:var(--s-2) 0 0;font-family:var(--f-head);font-weight:800;letter-spacing:.03em;color:var(--acc);font-size:var(--t-sm)}
 .md-tr{display:grid;gap:var(--s-2)}
 .md-tr p{margin:0}
 .md-tr-s{padding:var(--s-3) var(--s-4);border-radius:var(--r-2);background:var(--bg);font-size:var(--t-lg);font-weight:600;line-height:1.5}
@@ -2445,11 +2448,18 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     document.getElementById('mb-bar').style.width = (100 * (md.pel * MD_STEP.length + md.step + 1) / (b.pelajaran.length * MD_STEP.length)) + '%';
     var h = '';
     if (md.step === 0){
-      h = '<p class="md-lead" data-no-i18n>' + esc(p.tujuan) + '</p><p class="md-muted">Bab ini</p><p data-no-i18n>' + esc(b.tujuan) + '</p>'
+      h = '<p class="md-lead" data-no-i18n>' + esc(p.tujuan) + '</p>'
+        + (b.fungsi ? '<div class="md-fungsi"><p class="md-muted">Untuk apa bentuk ini?</p><p data-no-i18n>' + mdBold(b.fungsi) + '</p></div>' : '')
+        + (b.tujuan !== p.tujuan ? '<p class="md-muted">Bab ini</p><p data-no-i18n>' + esc(b.tujuan) + '</p>' : '')
         + (b.perlu && b.perlu.length ? '<p class="md-muted">Pelajari dulu</p><ul class="md-perlu" data-no-i18n>' + b.perlu.map(function(k){ var x = mdBab(k), pr = mdProg()[mdPK(k)] || {}; return x ? '<li>' + esc(mdBuku(k) + ' · Bab ' + mdNo(k).bab + ' · ' + x.judul) + (pr.tuntas ? ' ✓' : '') + '</li>' : ''; }).join('') + '</ul>' : '');
     } else if (md.step === 1){
       var kata = b.kata.filter(function(x){ return p.istilah.indexOf(x[0] || x[1]) >= 0; });
-      h = kata.map(function(x){ return '<div class="md-kw" data-no-i18n><span class="w" lang="ja">' + mdWord(x) + '</span><span class="m">' + esc(x[2]) + '</span><p class="x">' + esc(x[3]) + '</p></div>'; }).join('');
+      var kw = function(x){ var k = p.kk && p.kk[x[0] || x[1]]; return '<div class="md-kw" data-no-i18n><span class="w" lang="ja">' + mdWord(x) + '</span><span class="m">' + esc(x[2]) + '</span>' + (k && k[1] ? '<p class="x" lang="ja">' + vkFuri(k[1]) + '</p>' : '') + '<p class="x">' + esc(x[3]) + '</p></div>'; };
+      /* Buku 1 JFT: kata dikelompokkan Kelompok I/II/III (menurut bentuk ます) dan kata sifat-い/-な (komentar pemilik 26 Nov 2026) */
+      h = p.kk ? [['I', 'Kelompok I'], ['II', 'Kelompok II'], ['III', 'Kelompok III'], ['い', 'Kata sifat-い'], ['な', 'Kata sifat-な']].map(function(g){
+        var isi = kata.filter(function(x){ var k = p.kk[x[0] || x[1]]; return k && k[0] === g[0]; });
+        return isi.length ? '<p class="md-kk">' + g[1] + '</p>' + isi.map(kw).join('') : '';
+      }).join('') : kata.map(kw).join('');
     } else if (md.step === 2){
       /* modul JFT: satu kartu per pola (rumus, arti, 2 contoh terselesaikan, kesalahan umum); modul lain: daftar poin */
       h = p.pola ? p.pola.map(function(o){

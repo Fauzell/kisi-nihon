@@ -71,6 +71,7 @@ const web = {
     if (pr.length) o.pr = pr;
     if (o.buka) {
       o.pelajaran = b.pelajaran;
+      if (b.fungsi) o.fungsi = b.fungsi;
       o.kata = kata.map((k) => istilah.get(k));
     }
     return o;

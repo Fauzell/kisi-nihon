@@ -158,9 +158,40 @@
       "Lihat bunyi sebelum ます: kolom い → I, kolom え → II.",
       "Sedikit kolom い ikut II (見{み}ます, 起{お}きます, 借{か}ります). III = します, 来{き}ます.",
       "ます · ません · ました · ませんでした."
-     ]
+     ],
+     "kk": {
+      "食べる": [
+       "II",
+       "食{た}べます"
+      ],
+      "飲む": [
+       "I",
+       "飲{の}みます"
+      ],
+      "見る": [
+       "II",
+       "見{み}ます"
+      ],
+      "起きる": [
+       "II",
+       "起{お}きます"
+      ],
+      "寝る": [
+       "II",
+       "寝{ね}ます"
+      ],
+      "来る": [
+       "III",
+       "来{き}ます"
+      ],
+      "する": [
+       "III",
+       "します"
+      ]
+     }
     }
-   ]
+   ],
+   "fungsi": "Bentuk ます adalah \"mode sopan\" kata kerja. Bahasa Jepang membedakan cara bicara ke orang yang dihormati dan ke teman; bentuk ます dipakai ke atasan, pelanggan, orang yang baru dikenal, dan hampir semua kalimat di ujian JFT memakainya. Bentuk ini juga jadi akar untuk membuat semua bentuk lain di Buku 1, karena itu cara menentukan kelompok kata kerja dipelajari di sini."
   },
   {
    "kode": "A2",
@@ -299,9 +330,30 @@
       "kata sifat-い: くない · かった · くなかった (いい → よ…).",
       "kata sifat-な: じゃありません · でした; di depan benda + な.",
       "くて / で = dan; くなります / になります = menjadi."
-     ]
+     ],
+     "kk": {
+      "新しい": [
+       "い"
+      ],
+      "古い": [
+       "い"
+      ],
+      "大きい": [
+       "い"
+      ],
+      "小さい": [
+       "い"
+      ],
+      "きれい": [
+       "な"
+      ],
+      "有名": [
+       "な"
+      ]
+     }
     }
-   ]
+   ],
+   "fungsi": "Kata sifat menjelaskan keadaan benda atau orang (mahal, tenang, bersih). Dalam bahasa Jepang, kata sifat ikut berubah waktu seperti kata kerja: 高{たか}い (mahal) → 高{たか}かった (dulu mahal). Ada dua jenis dengan cara berubah yang berbeda: kata sifat-い berubah di ujungnya, kata sifat-な tetap dan dibantu kata di belakangnya."
   },
   {
    "kode": "A3",
@@ -445,9 +497,40 @@
       "Mulai dari bentuk ます.",
       "I: い・ち・り → って; み・び・に → んで; き → いて; ぎ → いで; し → して; 行{い}って.",
       "II: ます → て. III: して, 来{き}て."
-     ]
+     ],
+     "kk": {
+      "聞く": [
+       "I",
+       "聞{き}きます"
+      ],
+      "急ぐ": [
+       "I",
+       "急{いそ}ぎます"
+      ],
+      "貸す": [
+       "I",
+       "貸{か}します"
+      ],
+      "立つ": [
+       "I",
+       "立{た}ちます"
+      ],
+      "呼ぶ": [
+       "I",
+       "呼{よ}びます"
+      ],
+      "洗う": [
+       "I",
+       "洗{あら}います"
+      ],
+      "歩く": [
+       "I",
+       "歩{ある}きます"
+      ]
+     }
     }
-   ]
+   ],
+   "fungsi": "Bentuk て berfungsi seperti kata sambung \"lalu / terus\". 起{お}きて、食{た}べます = bangun, terus makan. Selain menyambung, bentuk て jadi colokan untuk banyak pola: + ください jadi permintaan (tolong ...), + います jadi \"sedang ...\", + もいいですか jadi minta izin. Karena dipakai di banyak pola, bentuk て sering disebut bentuk terpenting di tingkat dasar."
   },
   {
    "kode": "A4",
@@ -590,9 +673,36 @@
       "I: kolom い → kolom あ + ない (い → わ).",
       "II: ます → ない. III: しない, 来{こ}ない.",
       "あります → ない."
-     ]
+     ],
+     "kk": {
+      "使う": [
+       "I",
+       "使{つか}います"
+      ],
+      "休む": [
+       "I",
+       "休{やす}みます"
+      ],
+      "作る": [
+       "I",
+       "作{つく}ります"
+      ],
+      "入る": [
+       "I",
+       "入{はい}ります"
+      ],
+      "遊ぶ": [
+       "I",
+       "遊{あそ}びます"
+      ],
+      "泳ぐ": [
+       "I",
+       "泳{およ}ぎます"
+      ]
+     }
     }
-   ]
+   ],
+   "fungsi": "Bentuk ない berarti \"tidak\" dalam gaya santai: 行{い}かない = nggak pergi. Fungsinya untuk menyangkal saat bicara dengan teman, dan jadi dasar pola larangan (〜ないでください = jangan ...), kewajiban (〜なければなりません = harus ...), dan \"tidak perlu\" (〜なくてもいいです)."
   },
   {
    "kode": "A5",
@@ -736,9 +846,40 @@
       "I: kolom い → kolom う.",
       "II: ます → る. III: する, 来{く}る.",
       "Dipakai di ことができます, 前{まえ}に, つもりです."
-     ]
+     ],
+     "kk": {
+      "行く": [
+       "I",
+       "行{い}きます"
+      ],
+      "書く": [
+       "I",
+       "書{か}きます"
+      ],
+      "読む": [
+       "I",
+       "読{よ}みます"
+      ],
+      "話す": [
+       "I",
+       "話{はな}します"
+      ],
+      "待つ": [
+       "I",
+       "待{ま}ちます"
+      ],
+      "買う": [
+       "I",
+       "買{か}います"
+      ],
+      "帰る": [
+       "I",
+       "帰{かえ}ります"
+      ]
+     }
     }
-   ]
+   ],
+   "fungsi": "Bentuk kamus adalah bentuk asli kata kerja yang tercantum di kamus. Artinya sama dengan ます, hanya tanpa nada sopan. Fungsinya: dipakai dengan teman, dan dipakai di tengah kalimat sebelum kata seperti こと (bisa ...), 前{まえ}に (sebelum ...), つもり (berniat ...). Kalau mencari arti kata di kamus atau aplikasi, yang dicari adalah bentuk ini."
   },
   {
    "kode": "A6",
@@ -879,9 +1020,32 @@
       "Bentuk た = bentuk て dengan て → た, で → だ.",
       "行{い}った, 来{き}た, した.",
       "ない → なかった."
-     ]
+     ],
+     "kk": {
+      "忘れる": [
+       "II",
+       "忘{わす}れます"
+      ],
+      "着る": [
+       "II",
+       "着{き}ます"
+      ],
+      "出る": [
+       "II",
+       "出{で}ます"
+      ],
+      "終わる": [
+       "I",
+       "終{お}わります"
+      ],
+      "会う": [
+       "I",
+       "会{あ}います"
+      ]
+     }
     }
-   ]
+   ],
+   "fungsi": "Bentuk た berarti \"sudah / dulu\" dalam gaya santai: 食{た}べた = udah makan. Fungsinya untuk bercerita kejadian lampau dengan teman, dan dipakai di pola pengalaman (〜たことがあります = pernah ...), saran (〜たほうがいい = sebaiknya ...), dan \"kalau / setelah\" (〜たら)."
   },
   {
    "kode": "A7",
@@ -1025,9 +1189,27 @@
       "Kata kerja: kamus · ない · た · なかった.",
       "kata sifat-い: buang です.",
       "kata sifat-な / [benda]: だ · じゃない · だった · じゃなかった."
-     ]
+     ],
+     "kk": {
+      "言う": [
+       "I",
+       "言{い}います"
+      ],
+      "分かる": [
+       "I",
+       "分{わ}かります"
+      ],
+      "知る": [
+       "I",
+       "知{し}ります"
+      ],
+      "元気": [
+       "な"
+      ]
+     }
     }
-   ]
+   ],
+   "fungsi": "Bentuk biasa adalah gaya bicara santai untuk semua jenis kata, seperti beda \"Saya sudah makan\" dan \"Aku udah makan\". Selain untuk teman, bentuk biasa wajib dipakai di dalam banyak pola walaupun kalimatnya sopan, misalnya 〜と思{おも}います (saya pikir ...) dan 〜かもしれません (mungkin ...)."
   },
   {
    "kode": "A8",
@@ -1168,9 +1350,32 @@
       "I: kolom い → kolom え + ます.",
       "II: ます → られます. III: できます, 来{こ}られます.",
       "Objeknya biasanya が."
-     ]
+     ],
+     "kk": {
+      "運転": [
+       "III",
+       "運転{うんてん}します"
+      ],
+      "泳ぐ": [
+       "I",
+       "泳{およ}ぎます"
+      ],
+      "弾く": [
+       "I",
+       "弾{ひ}きます"
+      ],
+      "見える": [
+       "II",
+       "見{み}えます"
+      ],
+      "聞こえる": [
+       "II",
+       "聞{き}こえます"
+      ]
+     }
     }
-   ]
+   ],
+   "fungsi": "Bentuk bisa menyatakan kemampuan atau kemungkinan: \"bisa / dapat ...\". 話{はな}せます = bisa berbicara. Artinya sama dengan 〜ことができます, tapi lebih pendek dan lebih sering dipakai sehari-hari, termasuk saat wawancara kerja untuk menyebut keahlian."
   },
   {
    "kode": "A9",
@@ -1308,9 +1513,28 @@
       "Maksud: I kolom い → お + う; II よう; III しよう, 来{こ}よう.",
       "Perintah: I kolom い → え; II ろ; III しろ, 来{こ}い.",
       "Larangan: bentuk kamus + な."
-     ]
+     ],
+     "kk": {
+      "頑張る": [
+       "I",
+       "頑張{がんば}ります"
+      ],
+      "止める": [
+       "II",
+       "止{と}めます"
+      ],
+      "開ける": [
+       "II",
+       "開{あ}けます"
+      ],
+      "閉める": [
+       "II",
+       "閉{し}めます"
+      ]
+     }
     }
-   ]
+   ],
+   "fungsi": "Bentuk maksud menyatakan ajakan atau niat: \"ayo ...\" ke teman (行{い}こう) dan \"aku berniat ...\" (行{い}こうと思{おも}っています). Bentuk perintah dan larangan adalah bentuk paling tegas; jarang dipakai ke orang, tapi sering ada di tanda: 止{と}まれ (berhenti), 入{はい}るな (dilarang masuk). Di ujian JFT, kamu perlu mengenali artinya saat membaca."
   },
   {
    "kode": "A10",
@@ -1458,9 +1682,28 @@
       "ば: I kolom い → え + ば; II れば; III すれば, 来{く}れば.",
       "kata sifat-い ければ; kata sifat-な / [benda] なら.",
       "Pasif: I kolom い → あ + れます; II られます; III されます, 来{こ}られます."
-     ]
+     ],
+     "kk": {
+      "呼ぶ": [
+       "I",
+       "呼{よ}びます"
+      ],
+      "叱る": [
+       "I",
+       "叱{しか}ります"
+      ],
+      "褒める": [
+       "II",
+       "褒{ほ}めます"
+      ],
+      "押す": [
+       "I",
+       "押{お}します"
+      ]
+     }
     }
-   ]
+   ],
+   "fungsi": "Bentuk ば menyatakan syarat: \"kalau ..., (maka) ...\". 押{お}せば、開{あ}きます = kalau ditekan, terbuka. Bentuk pasif menyatakan \"di- / kena ...\", yaitu kejadian dilihat dari sisi yang mengalami: 叱{しか}られました = dimarahi. Keduanya sering muncul di petunjuk mesin, aturan kerja, dan cerita kejadian."
   },
   {
    "kode": "A11",
@@ -1601,9 +1844,32 @@
       "I: kolom い → あ + せます (い → わ).",
       "II: させます. III: させます, 来{こ}させます.",
       "〜させてください = izinkan saya ...."
-     ]
+     ],
+     "kk": {
+      "手伝う": [
+       "I",
+       "手伝{てつだ}います"
+      ],
+      "休む": [
+       "I",
+       "休{やす}みます"
+      ],
+      "待つ": [
+       "I",
+       "待{ま}ちます"
+      ],
+      "行く": [
+       "I",
+       "行{い}きます"
+      ],
+      "練習": [
+       "III",
+       "練習{れんしゅう}します"
+      ]
+     }
     }
-   ]
+   ],
+   "fungsi": "Bentuk suruh menyatakan \"menyuruh / membiarkan orang lain ...\": 部長{ぶちょう}は私{わたし}に残業{ざんぎょう}させました = manajer menyuruh saya lembur. Di tempat kerja, bentuk ini paling sering dipakai dalam ungkapan sopan 〜させてください = izinkan saya ... (休{やす}ませてください = izinkan saya libur)."
   },
   {
    "kode": "B1",
