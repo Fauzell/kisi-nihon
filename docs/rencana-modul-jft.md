@@ -5,8 +5,8 @@ Dibuat 25 Nov 2026, disusun ulang 26 Nov 2026. Data: `konten/jft/jft-modul.json`
 ## Susunan 3 buku (keputusan pemilik 25 Nov 2026; sumber diganti 26 Nov 2026)
 
 - **Pemilik meminta alur perubahan bentuk kata dan tata bahasa mengikuti Minna no Nihongo Shokyu I/II edisi 2** (buku Terjemahan & Keterangan Tata Bahasa versi Indonesia, diunggah pemilik). Yang diambil hanya **urutan pola dan cara menjelaskan**: semua bentuk kata dibuat dari **bentuk ます**, kata kerja dibagi **Kelompok I / II / III** menurut bunyi sebelum ます (I = kolom い, II = kolom え + sedikit kolom い yang dihafal, III = します/来ます). Semua kalimat, contoh, dan soal ditulis sendiri (buku itu berhak cipta). Kolom `topik` = pelajaran Minna yang setara (tampil kecil di daftar bab sebagai jembatan bagi pelajar LPK yang memakai Minna).
-- **Buku 1 · Perubahan bentuk kata (11 bab):** urutan munculnya bentuk di Minna: ます (Pel. 4) → kata sifat (8, 12) → て (14) → ない (17) → kamus (18) → た (19) → biasa (20) → bisa (27) → maksud/perintah (31, 33) → ば/pasif (35, 37) → suruh (48).
-- **Buku 2 · Pola kalimat (41 bab, 12 kelompok per bentuk kata kerja; komentar pemilik 26 Nov 2026):** target pasar sudah pernah belajar dan mau ujian, jadi pola dikumpulkan per bentuk yang dipakainya (bentuk ます, kata sifat, て, ない, kamus, た, biasa, bisa, maksud/perintah, ば, pasif, suruh/hormat) untuk mengulang dan mencari. Kelompok dibuka dengan penjelasan bentuknya (kolom `kelompok` di file modul) dan tombol ke bab Buku 1. Bab yang dulu mencampur beberapa bentuk dipecah. Judul bab = kalimat "bisa apa" bahasa awam, pola tampil kecil (`topik`). Kartu pola, cek, dan soal terjemahan diambil dari bab lama; yang kurang ditulis baru. **Cakupan (komentar pemilik 26 Nov 2026: Buku 2 = kumpulan bunpou dari semua sumber):** dicocokkan dengan Keterangan Tata Bahasa Minna Pel. 1–50 dan daftar pola Irodori yang dipakai sebelumnya; pola yang belum ada ditambah (〜にします, だけ, ずつ, だけじゃなくて, に乗ります/を降ります, かかります, kata frekuensi, それから/でも/けど, 何か/だれか, [benda]で sebab, く/に + kata kerja, くします, 〜さ, 〜てもらえませんか, まだ〜ていません, 〜てきます, 〜て[lama]になります, 〜たまま, [kata tanya]〜ても, どうすれば, から/で作られます, という, って, ちゃだめ, なくちゃ, よね, いただきます/くださいます/やります).
+- **Buku 1 · Perubahan bentuk kata (11 bab):** urutan munculnya bentuk di Minna: ます (Pel. 4) → kata sifat (8, 12) → て (14) → ない (17) → kamus (18) → た (19) → biasa (20) → bisa (27) → maksud/perintah (31, 33) → ば/bentuk られます (35, 37) → suruh (48).
+- **Buku 2 · Pola kalimat (41 bab, 12 kelompok per bentuk kata kerja; komentar pemilik 26 Nov 2026):** target pasar sudah pernah belajar dan mau ujian, jadi pola dikumpulkan per bentuk yang dipakainya (bentuk ます, kata sifat, て, ない, kamus, た, biasa, bisa, maksud/perintah, ば, bentuk られます, suruh/hormat) untuk mengulang dan mencari. Kelompok dibuka dengan penjelasan bentuknya (kolom `kelompok` di file modul) dan tombol ke bab Buku 1. Bab yang dulu mencampur beberapa bentuk dipecah. Judul bab = kalimat "bisa apa" bahasa awam, pola tampil kecil (`topik`). Kartu pola, cek, dan soal terjemahan diambil dari bab lama; yang kurang ditulis baru. **Cakupan (komentar pemilik 26 Nov 2026: Buku 2 = kumpulan bunpou dari semua sumber):** dicocokkan dengan Keterangan Tata Bahasa Minna Pel. 1–50 dan daftar pola Irodori yang dipakai sebelumnya; pola yang belum ada ditambah (〜にします, だけ, ずつ, だけじゃなくて, に乗ります/を降ります, かかります, kata frekuensi, それから/でも/けど, 何か/だれか, [benda]で sebab, く/に + kata kerja, くします, 〜さ, 〜てもらえませんか, まだ〜ていません, 〜てきます, 〜て[lama]になります, 〜たまま, [kata tanya]〜ても, どうすれば, から/で作られます, という, って, ちゃだめ, なくちゃ, よね, いただきます/くださいます/やります).
 - **Buku 3 · Membaca dan percakapan (16 bab, sampai level A2):** tetap seperti sebelumnya.
 - **Urutan belajar (`urut`)** bergantian: bentuk kata dipelajari tepat sebelum pola Buku 2 yang memakainya, bab Buku 3 disisipkan setelah polanya cukup.
 
@@ -30,11 +30,11 @@ Dibuat 25 Nov 2026, disusun ulang 26 Nov 2026. Data: `konten/jft/jft-modul.json`
 | A4 | Bentuk ない | 17 | A1 | Kamu bisa membuat bentuk ない dari bentuk ます untuk ketiga kelompok. |
 | A5 | Bentuk kamus (辞書形) | 18 | A1 | Kamu bisa mengubah bentuk ます ke bentuk kamus untuk ketiga kelompok. |
 | A6 | Bentuk た | 19 | A3 | Kamu bisa membuat bentuk た (lampau versi biasa) dari bentuk て. |
-| A7 | Bentuk biasa (普通形) | 20 | A2, A4, A5, A6 | Kamu bisa mengubah kalimat sopan ke bentuk biasa untuk kata kerja, kata sifat, dan kata benda. |
-| A8 | Bentuk bisa (可能形) | 27 | A1 | Kamu bisa membuat bentuk bisa dari bentuk ます untuk ketiga kelompok dan memakai が dengannya. |
-| A9 | Bentuk maksud, perintah, dan larangan | 31, 33 | A1, A5 | Kamu bisa membuat bentuk maksud (意向形), bentuk perintah, dan bentuk larangan dari bentuk ます. |
-| A10 | Bentuk ば dan bentuk pasif | 35, 37 | A1 | Kamu bisa membuat bentuk ば (kalau) dan bentuk pasif (di-) dari bentuk ます. |
-| A11 | Bentuk suruh (使役形) | 48 | A1, A3 | Kamu bisa membuat bentuk suruh dari bentuk ます dan memakainya di 〜させてください. |
+| A7 | Bentuk futsu (普通形) | 20 | A2, A4, A5, A6 | Kamu bisa mengubah kalimat sopan ke bentuk futsu untuk kata kerja, kata sifat, dan kata benda. |
+| A8 | Bentuk できます (可能形) | 27 | A1 | Kamu bisa membuat bentuk できます dari bentuk ます untuk ketiga kelompok dan memakai が dengannya. |
+| A9 | Bentuk よう, perintah, dan larangan | 31, 33 | A1, A5 | Kamu bisa membuat bentuk よう (意向形), bentuk perintah, dan bentuk larangan dari bentuk ます. |
+| A10 | Bentuk ば dan bentuk られます | 35, 37 | A1 | Kamu bisa membuat bentuk ば (kalau) dan bentuk られます (di-) dari bentuk ます. |
+| A11 | Bentuk させます (使役形) | 48 | A1, A3 | Kamu bisa membuat bentuk させます dari bentuk ます dan memakainya di 〜させてください. |
 
 **Buku 2 · 文型 Pola kalimat** (dikelompokkan per bentuk kata kerja; kelompok dibuka = penjelasan bentuk + tombol ke bab Buku 1)
 
@@ -97,24 +97,24 @@ Dibuat 25 Nov 2026, disusun ulang 26 Nov 2026. Data: `konten/jft/jft-modul.json`
 | B28 | Kalau, saran, dan "baru saja" | 〜たら、〜 · 〜たらいいですか · 〜た / 〜ないほうがいいです · 〜たばかりです | Kamu bisa memakai 〜たら, 〜たらいいですか, 〜たほうがいいです, dan 〜たばかりです. |
 | B29 | Sesuai petunjuk dan "setelah" | 〜た / 〜の とおりに · 〜た / 〜の あとで · 〜たまま、〜 | Kamu bisa mengikuti petunjuk dengan 〜とおりに dan menyebut urutan dengan 〜たあとで. |
 
-*Bentuk biasa* (bentuknya: A7)
+*Bentuk futsu* (bentuknya: A7)
 
 | Kode | Bab | Pola | Tujuan |
 | --- | --- | --- | --- |
-| B30 | Ngobrol santai dan berpendapat | Percakapan santai: bentuk biasa · 〜と思います · 「…」/ 〜 と言いました · 〜でしょう？ | Kamu bisa bicara santai dengan teman, menyampaikan pendapat, dan mengutip ucapan orang. |
+| B30 | Ngobrol santai dan berpendapat | Percakapan santai: bentuk futsu · 〜と思います · 「…」/ 〜 と言いました · 〜でしょう？ | Kamu bisa bicara santai dengan teman, menyampaikan pendapat, dan mengutip ucapan orang. |
 | B31 | Menerangkan orang dan "ketika" | 〜 + 〜 · 〜とき、〜 · 〜を〜 | Kamu bisa menerangkan orang atau benda dengan kalimat dan menyebut waktu kejadian dengan 〜とき. |
 | B32 | Menjelaskan alasan dengan sopan | 〜んです / んですか · 〜ので、〜 · 〜し、〜し、〜 | Kamu bisa menjelaskan alasan dengan 〜んです, 〜ので, dan 〜し、〜し. |
 | B33 | Bertanya tidak langsung dan "mungkin" | 〜 … 〜か、〜 · 〜かどうか、〜 · 〜かもしれません | Kamu bisa menyelipkan pertanyaan dengan 〜か / 〜かどうか dan menyebut kemungkinan dengan 〜かもしれません. |
 | B34 | Seharusnya, katanya, dan sepertinya | 〜はずです · 〜そうです (katanya) · 〜ようです · 〜場合は · 〜のに | Kamu bisa memakai 〜はずです, 〜そうです (katanya), 〜ようです, 〜場合は, dan 〜のに. |
 | B35 | Bahasa santai sehari-hari | 〜という〜 · 〜って (santai dari 〜と / 〜という) · 〜ちゃだめ · 〜なくちゃ · 〜よね · 〜けど… | Kamu bisa memahami bahasa santai: 〜という, 〜って, 〜ちゃだめ, 〜なくちゃ, よね, けど. |
 
-*Bentuk bisa* (bentuknya: A8)
+*Bentuk できます* (bentuknya: A8)
 
 | Kode | Bab | Pola | Tujuan |
 | --- | --- | --- | --- |
-| B36 | Bisa, terlihat, dan "cuma" | 〜が〜 · 見えます · 聞こえます · 〜しか + sangkal | Kamu bisa memakai bentuk bisa, 見えます / 聞こえます, dan しか + sangkal. |
+| B36 | Bisa, terlihat, dan "cuma" | 〜が〜 · 見えます · 聞こえます · 〜しか + sangkal | Kamu bisa memakai bentuk できます, 見えます / 聞こえます, dan しか + sangkal. |
 
-*Bentuk maksud dan perintah* (bentuknya: A9)
+*Bentuk よう dan perintah* (bentuknya: A9)
 
 | Kode | Bab | Pola | Tujuan |
 | --- | --- | --- | --- |
@@ -126,17 +126,17 @@ Dibuat 25 Nov 2026, disusun ulang 26 Nov 2026. Data: `konten/jft/jft-modul.json`
 | --- | --- | --- | --- |
 | B38 | Bilang syarat: "kalau ..." | 〜ば、〜 · 〜なら、〜 · どうすれば いいですか | Kamu bisa menyebut syarat dengan bentuk ば dan menanggapi topik dengan [benda]なら. |
 
-*Bentuk pasif* (bentuknya: A10)
+*Bentuk られます* (bentuknya: A10)
 
 | Kode | Bab | Pola | Tujuan |
 | --- | --- | --- | --- |
-| B39 | Kena tindakan orang ("di-") | 〜に〜 · 〜が〜 · 〜は〜から / で 作られます | Kamu bisa bercerita dengan bentuk pasif: [orang]に〜られました dan [benda]が〜られました. |
+| B39 | Kena tindakan orang ("di-") | 〜に〜 · 〜が〜 · 〜は〜から / で 作られます | Kamu bisa bercerita dengan bentuk られます: [orang]に〜られました dan [benda]が〜られました. |
 
-*Bentuk suruh dan bahasa hormat* (bentuknya: A11)
+*Bentuk させます dan bahasa hormat* (bentuknya: A11)
 
 | Kode | Bab | Pola | Tujuan |
 | --- | --- | --- | --- |
-| B40 | Minta izin dan bahasa hormat di kerja | 〜ください · 尊敬語: いらっしゃいます · 召し上がります · ご覧になります · お〜になります · 〜られます · 謙譲語: 参ります · おります · お〜します | Kamu bisa minta izin dengan bentuk suruh, mengenali kata hormat (尊敬語), dan merendahkan diri (謙譲語) di tempat kerja. |
+| B40 | Minta izin dan bahasa hormat di kerja | 〜ください · 尊敬語: いらっしゃいます · 召し上がります · ご覧になります · お〜になります · 〜られます · 謙譲語: 参ります · おります · お〜します | Kamu bisa minta izin dengan bentuk させます, mengenali kata hormat (尊敬語), dan merendahkan diri (謙譲語) di tempat kerja. |
 | B41 | Memberi dan menerima dengan hormat | 〜に いただきます · 〜が くださいます · 〜ていただきます · 〜てくださいます · 〜に やります | Kamu bisa memakai いただきます, くださいます, 〜ていただきます, 〜てくださいます, dan やります. |
 
 **Buku 3 · 読解・会話 Membaca dan percakapan**

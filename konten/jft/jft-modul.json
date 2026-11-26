@@ -1357,8 +1357,8 @@
   },
   {
    "kode": "A7",
-   "judul": "Bentuk biasa (普通形)",
-   "tujuan": "Kamu bisa mengubah kalimat sopan ke bentuk biasa untuk kata kerja, kata sifat, dan kata benda.",
+   "judul": "Bentuk futsu (普通形)",
+   "tujuan": "Kamu bisa mengubah kalimat sopan ke bentuk futsu untuk kata kerja, kata sifat, dan kata benda.",
    "perlu": [
     "A2",
     "A4",
@@ -1368,8 +1368,8 @@
    "topik": "Minna Pel. 20",
    "pelajaran": [
     {
-     "judul": "Bentuk biasa (普通形)",
-     "tujuan": "Kamu bisa mengubah kalimat sopan ke bentuk biasa untuk kata kerja, kata sifat, dan kata benda.",
+     "judul": "Bentuk futsu (普通形)",
+     "tujuan": "Kamu bisa mengubah kalimat sopan ke bentuk futsu untuk kata kerja, kata sifat, dan kata benda.",
      "istilah": [
       "言う",
       "分かる",
@@ -1387,7 +1387,7 @@
      "pola": [
       {
        "r": "Kata kerja: 行{い}く · 行{い}かない · 行{い}った · 行{い}かなかった",
-       "a": "Bentuk biasa dari ます · ません · ました · ませんでした.",
+       "a": "Bentuk futsu dari ます · ません · ました · ませんでした.",
        "c": [
         [
          "明日{あした}、行{い}く？",
@@ -1432,7 +1432,7 @@
       },
       {
        "r": "Dipakai dengan teman dan di depan と思{おも}います · でしょう",
-       "a": "Bentuk biasa = gaya santai + dasar banyak pola Buku 2.",
+       "a": "Bentuk futsu = gaya santai + dasar banyak pola Buku 2.",
        "c": [
         [
          "明日{あした}は雨{あめ}だと思{おも}います。",
@@ -1447,13 +1447,13 @@
       }
      ],
      "situasi": {
-      "tanya": "Terjemahkan ke bahasa Jepang: \"(Chat ke teman) Hari ini aku sibuk. Besok aku senggang.\" Pakai: bentuk biasa.",
+      "tanya": "Terjemahkan ke bahasa Jepang: \"(Chat ke teman) Hari ini aku sibuk. Besok aku senggang.\" Pakai: bentuk futsu.",
       "jawab": "今日{きょう}は忙{いそが}しい。明日{あした}は暇{ひま}だ。",
       "alasan": "kata sifat-い cukup buang です; kata sifat-な: です → だ.",
       "terjemah": true,
       "kalimat": "Hari ini aku sibuk. Besok aku senggang.",
       "konteks": "Chat ke teman",
-      "petunjuk": "bentuk biasa",
+      "petunjuk": "bentuk futsu",
       "kata": [
        [
         "今日{きょう}",
@@ -1560,16 +1560,16 @@
   },
   {
    "kode": "A8",
-   "judul": "Bentuk bisa (可能形)",
-   "tujuan": "Kamu bisa membuat bentuk bisa dari bentuk ます untuk ketiga kelompok dan memakai が dengannya.",
+   "judul": "Bentuk できます (可能形)",
+   "tujuan": "Kamu bisa membuat bentuk できます dari bentuk ます untuk ketiga kelompok dan memakai が dengannya.",
    "perlu": [
     "A1"
    ],
    "topik": "Minna Pel. 27",
    "pelajaran": [
     {
-     "judul": "Bentuk bisa (可能形)",
-     "tujuan": "Kamu bisa membuat bentuk bisa dari bentuk ます untuk ketiga kelompok dan memakai が dengannya.",
+     "judul": "Bentuk できます (可能形)",
+     "tujuan": "Kamu bisa membuat bentuk できます dari bentuk ます untuk ketiga kelompok dan memakai が dengannya.",
      "istilah": [
       "運転",
       "泳ぐ",
@@ -1631,7 +1631,7 @@
        "w": "来{こ}られます dibaca こ."
       },
       {
-       "r": "[benda]が + bentuk bisa",
+       "r": "[benda]が + bentuk できます",
        "a": "を biasanya berubah jadi が.",
        "c": [
         [
@@ -1647,12 +1647,12 @@
       }
      ],
      "situasi": {
-      "tanya": "Terjemahkan ke bahasa Jepang: \"Saya bisa berbahasa Jepang. Saya juga bisa menyetir mobil.\" Pakai: bentuk bisa.",
+      "tanya": "Terjemahkan ke bahasa Jepang: \"Saya bisa berbahasa Jepang. Saya juga bisa menyetir mobil.\" Pakai: bentuk できます.",
       "jawab": "日本語{にほんご}が話{はな}せます。車{くるま}の運転{うんてん}ができます。",
       "alasan": "し → せ + ます; します → できます; objek pakai が.",
       "terjemah": true,
       "kalimat": "Saya bisa berbahasa Jepang. Saya juga bisa menyetir mobil.",
-      "petunjuk": "bentuk bisa",
+      "petunjuk": "bentuk できます",
       "kata": [
        [
         "日本語{にほんご}",
@@ -1756,8 +1756,8 @@
   },
   {
    "kode": "A9",
-   "judul": "Bentuk maksud, perintah, dan larangan",
-   "tujuan": "Kamu bisa membuat bentuk maksud (意向形), bentuk perintah, dan bentuk larangan dari bentuk ます.",
+   "judul": "Bentuk よう, perintah, dan larangan",
+   "tujuan": "Kamu bisa membuat bentuk よう (意向形), bentuk perintah, dan bentuk larangan dari bentuk ます.",
    "perlu": [
     "A1",
     "A5"
@@ -1765,8 +1765,8 @@
    "topik": "Minna Pel. 31, 33",
    "pelajaran": [
     {
-     "judul": "Bentuk maksud, perintah, dan larangan",
-     "tujuan": "Kamu bisa membuat bentuk maksud (意向形), bentuk perintah, dan bentuk larangan dari bentuk ます.",
+     "judul": "Bentuk よう, perintah, dan larangan",
+     "tujuan": "Kamu bisa membuat bentuk よう (意向形), bentuk perintah, dan bentuk larangan dari bentuk ます.",
      "istilah": [
       "頑張る",
       "止める",
@@ -1778,13 +1778,13 @@
       "帰る"
      ],
      "poin": [
-      "**Bentuk maksud** (ayo / niat): I kolom い → kolom お + う (飲{の}みます → 飲{の}もう); II ます → よう; III しよう, 来{こ}よう.",
+      "**Bentuk よう** (ayo / niat): I kolom い → kolom お + う (飲{の}みます → 飲{の}もう); II ます → よう; III しよう, 来{こ}よう.",
       "**Perintah:** I kolom い → kolom え (行{い}きます → 行{い}け); II ます → ろ; III しろ, 来{こ}い.",
       "**Larangan:** bentuk kamus + な (入{はい}るな)."
      ],
      "pola": [
       {
-       "r": "Bentuk maksud I: kolom い → kolom お + う",
+       "r": "Bentuk よう I: kolom い → kolom お + う",
        "a": "Arti: ayo ... (dengan teman) / aku mau ....",
        "c": [
         [
@@ -1799,7 +1799,7 @@
        "w": "会{あ}います → 会{あ}おう (い → お)."
       },
       {
-       "r": "Bentuk maksud II: ます → よう · III: しよう / 来{こ}よう",
+       "r": "Bentuk よう II: ます → よう · III: しよう / 来{こ}よう",
        "a": "Dipakai juga di 〜と思{おも}っています (niat), dibahas di Buku 2.",
        "c": [
         [
@@ -1845,13 +1845,13 @@
       }
      ],
      "situasi": {
-      "tanya": "Terjemahkan ke bahasa Jepang: \"(Ke teman) Ayo pulang. Ayo makan bareng.\" Pakai: bentuk maksud.",
+      "tanya": "Terjemahkan ke bahasa Jepang: \"(Ke teman) Ayo pulang. Ayo makan bareng.\" Pakai: bentuk よう.",
       "jawab": "帰{かえ}ろう。一緒{いっしょ}に食{た}べよう。",
       "alasan": "帰{かえ}ります: り → ろ + う. 食{た}べます (II): ます → よう.",
       "terjemah": true,
       "kalimat": "Ayo pulang. Ayo makan bareng.",
       "konteks": "Ke teman",
-      "petunjuk": "bentuk maksud",
+      "petunjuk": "bentuk よう",
       "kata": [
        [
         "帰{かえ}ります",
@@ -1942,7 +1942,7 @@
    "daftar": [
     [
      "行{い}こう · 食{た}べよう · しよう · 来{こ}よう",
-     "ayo ... (bentuk maksud)"
+     "ayo ... (bentuk よう)"
     ],
     [
      "行{い}け · 食{た}べろ · しろ · 来{こ}い",
@@ -1956,16 +1956,16 @@
   },
   {
    "kode": "A10",
-   "judul": "Bentuk ば dan bentuk pasif",
-   "tujuan": "Kamu bisa membuat bentuk ば (kalau) dan bentuk pasif (di-) dari bentuk ます.",
+   "judul": "Bentuk ば dan bentuk られます",
+   "tujuan": "Kamu bisa membuat bentuk ば (kalau) dan bentuk られます (di-) dari bentuk ます.",
    "perlu": [
     "A1"
    ],
    "topik": "Minna Pel. 35, 37",
    "pelajaran": [
     {
-     "judul": "Bentuk ば dan bentuk pasif",
-     "tujuan": "Kamu bisa membuat bentuk ば (kalau) dan bentuk pasif (di-) dari bentuk ます.",
+     "judul": "Bentuk ば dan bentuk られます",
+     "tujuan": "Kamu bisa membuat bentuk ば (kalau) dan bentuk られます (di-) dari bentuk ます.",
      "istilah": [
       "呼ぶ",
       "叱る",
@@ -1978,7 +1978,7 @@
      "poin": [
       "**ば:** I kolom い → kolom え + ば (行{い}きます → 行{い}けば); II ます → れば; III すれば, 来{く}れば.",
       "kata sifat-い: い → ければ; kata sifat-な / [benda]: なら.",
-      "**Pasif:** I kolom い → kolom あ + れます (呼{よ}びます → 呼{よ}ばれます); II ます → られます; III されます, 来{こ}られます."
+      "**Bentuk られます:** I kolom い → kolom あ + れます (呼{よ}びます → 呼{よ}ばれます); II ます → られます; III されます, 来{こ}られます."
      ],
      "pola": [
       {
@@ -2012,7 +2012,7 @@
        "w": "いい → よければ."
       },
       {
-       "r": "Pasif I: kolom い → kolom あ + れます",
+       "r": "Bentuk られます I: kolom い → kolom あ + れます",
        "a": "Di-/kena .... Pelaku ditandai に.",
        "c": [
         [
@@ -2027,7 +2027,7 @@
        "w": "い → わ: 言{い}います → 言{い}われます."
       },
       {
-       "r": "Pasif II: ます → られます · III: されます / 来{こ}られます",
+       "r": "Bentuk られます II: ます → られます · III: されます / 来{こ}られます",
        "a": "Buang ます, tambah られます.",
        "c": [
         [
@@ -2039,16 +2039,16 @@
          "diundang"
         ]
        ],
-       "w": "Pasif II sama bentuknya dengan bentuk bisa (食{た}べられます); lihat konteks."
+       "w": "Bentuk られます II sama bentuknya dengan bentuk できます (食{た}べられます); lihat konteks."
       }
      ],
      "situasi": {
-      "tanya": "Terjemahkan ke bahasa Jepang: \"Kalau tombol ini ditekan, pintunya terbuka. Saya dimarahi manajer.\" Pakai: bentuk ば · pasif.",
+      "tanya": "Terjemahkan ke bahasa Jepang: \"Kalau tombol ini ditekan, pintunya terbuka. Saya dimarahi manajer.\" Pakai: bentuk ば · bentuk られます.",
       "jawab": "このボタンを押{お}せば、ドアが開{あ}きます。部長{ぶちょう}に叱{しか}られました。",
       "alasan": "押{お}します: し → せ + ば. 叱{しか}ります: り → ら + れます; pelaku ditandai に.",
       "terjemah": true,
       "kalimat": "Kalau tombol ini ditekan, pintunya terbuka. Saya dimarahi manajer.",
-      "petunjuk": "bentuk ば · pasif",
+      "petunjuk": "bentuk ば · bentuk られます",
       "kata": [
        [
         "ボタン",
@@ -2102,7 +2102,7 @@
      "ringkas": [
       "ば: I kolom い → え + ば; II れば; III すれば, 来{く}れば.",
       "kata sifat-い ければ; kata sifat-な / [benda] なら.",
-      "Pasif: I kolom い → あ + れます; II られます; III されます, 来{こ}られます."
+      "Bentuk られます: I kolom い → あ + れます; II られます; III されます, 来{こ}られます."
      ],
      "kk": {
       "呼ぶ": [
@@ -2137,7 +2137,7 @@
     }
    ],
    "fungsi": [
-    "ば = \"kalau ...\"; pasif = \"di- / kena ...\".",
+    "ば = \"kalau ...\"; bentuk られます = \"di- / kena ...\".",
     [
      "押{お}せば、開{あ}きます = kalau ditekan, terbuka",
      "叱{しか}られました = dimarahi",
@@ -2155,14 +2155,14 @@
     ],
     [
      "呼{よ}ばれます · 食{た}べられます · されます · 来{こ}られます",
-     "di- / kena ... (pasif)"
+     "di- / kena ... (bentuk られます)"
     ]
    ]
   },
   {
    "kode": "A11",
-   "judul": "Bentuk suruh (使役形)",
-   "tujuan": "Kamu bisa membuat bentuk suruh dari bentuk ます dan memakainya di 〜させてください.",
+   "judul": "Bentuk させます (使役形)",
+   "tujuan": "Kamu bisa membuat bentuk させます dari bentuk ます dan memakainya di 〜させてください.",
    "perlu": [
     "A1",
     "A3"
@@ -2170,8 +2170,8 @@
    "topik": "Minna Pel. 48",
    "pelajaran": [
     {
-     "judul": "Bentuk suruh (使役形)",
-     "tujuan": "Kamu bisa membuat bentuk suruh dari bentuk ます dan memakainya di 〜させてください.",
+     "judul": "Bentuk させます (使役形)",
+     "tujuan": "Kamu bisa membuat bentuk させます dari bentuk ます dan memakainya di 〜させてください.",
      "istilah": [
       "手伝う",
       "休む",
@@ -2184,7 +2184,7 @@
      "poin": [
       "**Kelompok I:** kolom い → kolom あ + せます (行{い}きます → 行{い}かせます).",
       "**Kelompok II:** ます → させます. **Kelompok III:** させます, 来{こ}させます.",
-      "Arti: menyuruh / membiarkan orang lain .... Paling berguna di kerja: **[kata kerja bentuk suruh-て]ください** = izinkan saya ...."
+      "Arti: menyuruh / membiarkan orang lain .... Paling berguna di kerja: **[bentuk させます-て]ください** = izinkan saya ...."
      ],
      "pola": [
       {
@@ -2218,7 +2218,7 @@
        "w": "来{き}ます → 来{こ}させます."
       },
       {
-       "r": "[orang]に[benda]を + bentuk suruh · [orang]を + bentuk suruh",
+       "r": "[orang]に[benda]を + bentuk させます · [orang]を + bentuk させます",
        "a": "Yang disuruh ditandai に (kalau ada を) atau を (kata kerja tanpa objek).",
        "c": [
         [
@@ -2232,7 +2232,7 @@
        ]
       },
       {
-       "r": "[kata kerja bentuk suruh-て]ください",
+       "r": "[bentuk させます-て]ください",
        "a": "Mohon izinkan saya .... Sopan untuk minta izin ke atasan.",
        "c": [
         [
@@ -5992,7 +5992,7 @@
      "situasi": {
       "tanya": "Terjemahkan ke bahasa Jepang: \"Saya mencatat supaya tidak lupa. Sekarang saya jadi bisa membaca kanji.\" Pakai: 〜ように · 〜ようになりました.",
       "jawab": "忘{わす}れないように、メモします。今{いま}は漢字{かんじ}が読{よ}めるようになりました。",
-      "alasan": "Supaya: bentuk ない + ように. Jadi bisa: bentuk bisa + ようになりました.",
+      "alasan": "Supaya: bentuk ない + ように. Jadi bisa: bentuk できます + ようになりました.",
       "terjemah": true,
       "kalimat": "Saya mencatat supaya tidak lupa. Sekarang saya jadi bisa membaca kanji.",
       "petunjuk": "〜ように · 〜ようになりました",
@@ -6030,7 +6030,7 @@
       {
        "q": "漢字{かんじ}が 読{よ}めるように なりました。",
        "a": true,
-       "why": "Bentuk bisa + ようになりました.",
+       "why": "Bentuk できます + ようになりました.",
        "maksud": "Saya jadi bisa membaca kanji."
       },
       {
@@ -6192,13 +6192,13 @@
       "帰国"
      ],
      "poin": [
-      "**[bentuk biasa lampau]ら、〜** Kalau ... / setelah .... kata sifat-い: かったら; [benda]: だったら.",
+      "**[bentuk futsu lampau]ら、〜** Kalau ... / setelah .... kata sifat-い: かったら; [benda]: だったら.",
       "**[kata tanya][kata kerja-た]らいいですか** Minta saran: sebaiknya ...?",
       "**[kata kerja-た / -ない]ほうがいいです** Saran."
      ],
      "pola": [
       {
-       "r": "[bentuk biasa lampau]ら、〜",
+       "r": "[bentuk futsu lampau]ら、〜",
        "a": "Kalau ... / setelah .... kata sifat-い: かったら; [benda]: だったら.",
        "c": [
         [
@@ -6306,7 +6306,7 @@
       }
      ],
      "ringkas": [
-      "[bentuk biasa lampau]ら、〜",
+      "[bentuk futsu lampau]ら、〜",
       "[kata tanya][kata kerja-た]らいいですか",
       "[kata kerja-た / -ない]ほうがいいです"
      ]
@@ -6454,7 +6454,7 @@
    "perlu": [
     "A7"
    ],
-   "topik": "Percakapan santai: bentuk biasa · 〜と思います · 「…」/ 〜 と言いました · 〜でしょう？",
+   "topik": "Percakapan santai: bentuk futsu · 〜と思います · 「…」/ 〜 と言いました · 〜でしょう？",
    "pelajaran": [
     {
      "judul": "Ngobrol santai dan berpendapat",
@@ -6466,13 +6466,13 @@
       "会議"
      ],
      "poin": [
-      "Dengan teman: **bentuk biasa** (行{い}く？ うん、行{い}く).",
-      "**[bentuk biasa]と思{おも}います** = saya kira / pikir ....",
-      "**「…」と言{い}いました** = (dia) bilang .... **[bentuk biasa]でしょう？** = ... kan?"
+      "Dengan teman: **bentuk futsu** (行{い}く？ うん、行{い}く).",
+      "**[bentuk futsu]と思{おも}います** = saya kira / pikir ....",
+      "**「…」と言{い}いました** = (dia) bilang .... **[bentuk futsu]でしょう？** = ... kan?"
      ],
      "pola": [
       {
-       "r": "Percakapan santai: bentuk biasa",
+       "r": "Percakapan santai: bentuk futsu",
        "a": "Untuk teman, keluarga, orang yang lebih muda.",
        "c": [
         [
@@ -6487,7 +6487,7 @@
        "w": "Jawaban santai: うん / ううん, bukan はい / いいえ."
       },
       {
-       "r": "[bentuk biasa]と思{おも}います",
+       "r": "[bentuk futsu]と思{おも}います",
        "a": "Pendapat atau perkiraan. [benda] / kata sifat-な pakai だ.",
        "c": [
         [
@@ -6502,7 +6502,7 @@
        "w": "大変{たいへん}だと思{おも}います, bukan 大変{たいへん}と思{おも}います."
       },
       {
-       "r": "「…」/ [bentuk biasa] と言{い}いました",
+       "r": "「…」/ [bentuk futsu] と言{い}いました",
        "a": "Mengutip ucapan.",
        "c": [
         [
@@ -6516,7 +6516,7 @@
        ]
       },
       {
-       "r": "[bentuk biasa]でしょう？",
+       "r": "[bentuk futsu]でしょう？",
        "a": "Minta persetujuan: ... kan?",
        "c": [
         [
@@ -6534,7 +6534,7 @@
      "situasi": {
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Ke atasan, soal jadwal baru) Menurut saya bagus, tapi agak sibuk.\" Pakai: 〜と思います.",
       "jawab": "いいと思{おも}いますが、少{すこ}し忙{いそが}しいと思{おも}います。",
-      "alasan": "Pendapat: [bentuk biasa]と思{おも}います.",
+      "alasan": "Pendapat: [bentuk futsu]と思{おも}います.",
       "terjemah": true,
       "kalimat": "Menurut saya bagus, tapi agak sibuk.",
       "konteks": "Ke atasan, soal jadwal baru",
@@ -6581,13 +6581,13 @@
       {
        "q": "彼{かれ}は 来{き}ますと 思{おも}います。",
        "a": false,
-       "why": "Bentuk biasa: 来{く}ると思{おも}います.",
+       "why": "Bentuk futsu: 来{く}ると思{おも}います.",
        "maksud": "Saya kira dia datang."
       }
      ],
      "ringkas": [
-      "Teman: bentuk biasa; うん / ううん.",
-      "[bentuk biasa]と思{おも}います; [benda]・kata sifat-な + だ.",
+      "Teman: bentuk futsu; うん / ううん.",
+      "[bentuk futsu]と思{おも}います; [benda]・kata sifat-な + だ.",
       "〜と言{い}いました; 〜でしょう？ = ... kan?"
      ]
     }
@@ -6615,13 +6615,13 @@
       "まっすぐ"
      ],
      "poin": [
-      "**[kalimat bentuk biasa] + [benda]** Kalimat langsung di depan benda, tanpa です.",
-      "**[bentuk biasa]とき、〜** Ketika .... kata sifat-な + な, [benda] + の.",
+      "**[kalimat bentuk futsu] + [benda]** Kalimat langsung di depan benda, tanpa です.",
+      "**[bentuk futsu]とき、〜** Ketika .... kata sifat-な + な, [benda] + の.",
       "**[tempat]を[kata kerja gerak]** を = melewati / menyeberangi."
      ],
      "pola": [
       {
-       "r": "[kalimat bentuk biasa] + [benda]",
+       "r": "[kalimat bentuk futsu] + [benda]",
        "a": "Kalimat langsung di depan benda, tanpa です.",
        "c": [
         [
@@ -6636,7 +6636,7 @@
        "w": "Pelaku di dalam kalimat pakai が: 私{わたし}が作{つく}った料理{りょうり}."
       },
       {
-       "r": "[bentuk biasa]とき、〜",
+       "r": "[bentuk futsu]とき、〜",
        "a": "Ketika .... kata sifat-な + な, [benda] + の.",
        "c": [
         [
@@ -6721,8 +6721,8 @@
       }
      ],
      "ringkas": [
-      "[kalimat bentuk biasa] + [benda]",
-      "[bentuk biasa]とき、〜",
+      "[kalimat bentuk futsu] + [benda]",
+      "[bentuk futsu]とき、〜",
       "[tempat]を[kata kerja gerak]"
      ]
     }
@@ -6744,13 +6744,13 @@
       "遅刻"
      ],
      "poin": [
-      "**[bentuk biasa]んです / んですか** Menjelaskan alasan atau minta penjelasan. [benda] / kata sifat-な: なんです.",
-      "**[bentuk biasa]ので、〜** Karena ... (lebih sopan dari から). [benda] / kata sifat-な: なので.",
-      "**[bentuk biasa]し、[bentuk biasa]し、〜** Menyebut beberapa alasan sekaligus (..., lagi pula ...)."
+      "**[bentuk futsu]んです / んですか** Menjelaskan alasan atau minta penjelasan. [benda] / kata sifat-な: なんです.",
+      "**[bentuk futsu]ので、〜** Karena ... (lebih sopan dari から). [benda] / kata sifat-な: なので.",
+      "**[bentuk futsu]し、[bentuk futsu]し、〜** Menyebut beberapa alasan sekaligus (..., lagi pula ...)."
      ],
      "pola": [
       {
-       "r": "[bentuk biasa]んです / んですか",
+       "r": "[bentuk futsu]んです / んですか",
        "a": "Menjelaskan alasan atau minta penjelasan. [benda] / kata sifat-な: なんです.",
        "c": [
         [
@@ -6765,7 +6765,7 @@
        "w": "雨{あめ}なんです, bukan 雨{あめ}だんです."
       },
       {
-       "r": "[bentuk biasa]ので、〜",
+       "r": "[bentuk futsu]ので、〜",
        "a": "Karena ... (lebih sopan dari から). [benda] / kata sifat-な: なので.",
        "c": [
         [
@@ -6780,7 +6780,7 @@
        "w": "[benda] + なので: 雨{あめ}なので."
       },
       {
-       "r": "[bentuk biasa]し、[bentuk biasa]し、〜",
+       "r": "[bentuk futsu]し、[bentuk futsu]し、〜",
        "a": "Menyebut beberapa alasan sekaligus (..., lagi pula ...).",
        "c": [
         [
@@ -6847,9 +6847,9 @@
       }
      ],
      "ringkas": [
-      "[bentuk biasa]んです / んですか",
-      "[bentuk biasa]ので、〜",
-      "[bentuk biasa]し、[bentuk biasa]し、〜"
+      "[bentuk futsu]んです / んですか",
+      "[bentuk futsu]ので、〜",
+      "[bentuk futsu]し、[bentuk futsu]し、〜"
      ]
     }
    ],
@@ -6874,13 +6874,13 @@
       "帰国"
      ],
      "poin": [
-      "**[kata tanya] … [bentuk biasa]か、〜** Pertanyaan di dalam kalimat.",
-      "**[bentuk biasa]かどうか、〜** Apakah ... atau tidak (tanpa kata tanya). [benda]: だ hilang.",
-      "**[bentuk biasa]かもしれません** Mungkin. [benda] / kata sifat-な tanpa だ."
+      "**[kata tanya] … [bentuk futsu]か、〜** Pertanyaan di dalam kalimat.",
+      "**[bentuk futsu]かどうか、〜** Apakah ... atau tidak (tanpa kata tanya). [benda]: だ hilang.",
+      "**[bentuk futsu]かもしれません** Mungkin. [benda] / kata sifat-な tanpa だ."
      ],
      "pola": [
       {
-       "r": "[kata tanya] … [bentuk biasa]か、〜",
+       "r": "[kata tanya] … [bentuk futsu]か、〜",
        "a": "Pertanyaan di dalam kalimat.",
        "c": [
         [
@@ -6894,7 +6894,7 @@
        ]
       },
       {
-       "r": "[bentuk biasa]かどうか、〜",
+       "r": "[bentuk futsu]かどうか、〜",
        "a": "Apakah ... atau tidak (tanpa kata tanya). [benda]: だ hilang.",
        "c": [
         [
@@ -6908,7 +6908,7 @@
        ]
       },
       {
-       "r": "[bentuk biasa]かもしれません",
+       "r": "[bentuk futsu]かもしれません",
        "a": "Mungkin. [benda] / kata sifat-な tanpa だ.",
        "c": [
         [
@@ -6971,9 +6971,9 @@
       }
      ],
      "ringkas": [
-      "[kata tanya] … [bentuk biasa]か、〜",
-      "[bentuk biasa]かどうか、〜",
-      "[bentuk biasa]かもしれません"
+      "[kata tanya] … [bentuk futsu]か、〜",
+      "[bentuk futsu]かどうか、〜",
+      "[bentuk futsu]かもしれません"
      ]
     }
    ],
@@ -6998,13 +6998,13 @@
       "結婚"
      ],
      "poin": [
-      "**[bentuk biasa]はずです** Seharusnya (yakin dari alasan). [benda]の; kata sifat-な + な.",
-      "**[bentuk biasa]そうです (katanya) · [bentuk biasa]ようです** そうです = mendengar dari orang / berita. ようです = menyimpulkan dari keadaan.",
-      "**〜場合{ばあい}は · [bentuk biasa]のに** 場合{ばあい}は = jika (keadaan khusus). のに = padahal (kecewa / heran). [benda]: の場合{ばあい}; [benda]なのに."
+      "**[bentuk futsu]はずです** Seharusnya (yakin dari alasan). [benda]の; kata sifat-な + な.",
+      "**[bentuk futsu]そうです (katanya) · [bentuk futsu]ようです** そうです = mendengar dari orang / berita. ようです = menyimpulkan dari keadaan.",
+      "**〜場合{ばあい}は · [bentuk futsu]のに** 場合{ばあい}は = jika (keadaan khusus). のに = padahal (kecewa / heran). [benda]: の場合{ばあい}; [benda]なのに."
      ],
      "pola": [
       {
-       "r": "[bentuk biasa]はずです",
+       "r": "[bentuk futsu]はずです",
        "a": "Seharusnya (yakin dari alasan). [benda]の; kata sifat-な + な.",
        "c": [
         [
@@ -7018,7 +7018,7 @@
        ]
       },
       {
-       "r": "[bentuk biasa]そうです (katanya) · [bentuk biasa]ようです",
+       "r": "[bentuk futsu]そうです (katanya) · [bentuk futsu]ようです",
        "a": "そうです = mendengar dari orang / berita. ようです = menyimpulkan dari keadaan.",
        "c": [
         [
@@ -7033,7 +7033,7 @@
        "w": "Katanya pakai だ: 雪{ゆき}だそうです. Kelihatannya (Bab 27): 降{ふ}りそうです."
       },
       {
-       "r": "〜場合{ばあい}は · [bentuk biasa]のに",
+       "r": "〜場合{ばあい}は · [bentuk futsu]のに",
        "a": "場合{ばあい}は = jika (keadaan khusus). のに = padahal (kecewa / heran). [benda]: の場合{ばあい}; [benda]なのに.",
        "c": [
         [
@@ -7051,7 +7051,7 @@
      "situasi": {
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Ke rekan) Kata manajer, Tanaka pergi ke kantor cabang.\" Pakai: 〜そうです (katanya).",
       "jawab": "部長{ぶちょう}の話{はなし}では、田中{たなか}さんは支店{してん}へ行{い}ったそうです。",
-      "alasan": "Kabar dari orang lain: [bentuk biasa]そうです.",
+      "alasan": "Kabar dari orang lain: [bentuk futsu]そうです.",
       "terjemah": true,
       "kalimat": "Kata manajer, Tanaka pergi ke kantor cabang.",
       "konteks": "Ke rekan",
@@ -7080,7 +7080,7 @@
       {
        "q": "ニュースに よると、 台風{たいふう}が 来{く}るそうです。",
        "a": true,
-       "why": "Katanya: [bentuk biasa]そうです.",
+       "why": "Katanya: [bentuk futsu]そうです.",
        "maksud": "Menurut berita, katanya topan akan datang."
       },
       {
@@ -7097,9 +7097,9 @@
       }
      ],
      "ringkas": [
-      "[bentuk biasa]はずです",
-      "[bentuk biasa]そうです (katanya) · [bentuk biasa]ようです",
-      "〜場合{ばあい}は · [bentuk biasa]のに"
+      "[bentuk futsu]はずです",
+      "[bentuk futsu]そうです (katanya) · [bentuk futsu]ようです",
+      "〜場合{ばあい}は · [bentuk futsu]のに"
      ]
     }
    ],
@@ -7172,7 +7172,7 @@
        "w": "て → ちゃ, で → じゃ: 飲{の}んじゃだめ."
       },
       {
-       "r": "[bentuk biasa]よね · [bentuk biasa]けど…",
+       "r": "[bentuk futsu]よね · [bentuk futsu]けど…",
        "a": "よね = ..., kan? (memastikan). けど di akhir = halus, menunggu tanggapan.",
        "c": [
         [
@@ -7189,7 +7189,7 @@
      "situasi": {
       "tanya": "Terjemahkan ke bahasa Jepang: \"(Chat ke teman) Kata Tanaka, besok dia libur. Aku harus kerja.\" Pakai: 〜って · 〜なくちゃ.",
       "jawab": "田中{たなか}さん、明日{あした}休{やす}むって。私{わたし}は働{はたら}かなくちゃ。",
-      "alasan": "Katanya (santai): bentuk biasa + って. Harus (santai): bentuk ない → なくちゃ.",
+      "alasan": "Katanya (santai): bentuk futsu + って. Harus (santai): bentuk ない → なくちゃ.",
       "terjemah": true,
       "kalimat": "Kata Tanaka, besok dia libur. Aku harus kerja.",
       "konteks": "Chat ke teman",
@@ -7256,7 +7256,7 @@
   {
    "kode": "B36",
    "judul": "Bisa, terlihat, dan \"cuma\"",
-   "tujuan": "Kamu bisa memakai bentuk bisa, 見えます / 聞こえます, dan しか + sangkal.",
+   "tujuan": "Kamu bisa memakai bentuk できます, 見えます / 聞こえます, dan しか + sangkal.",
    "perlu": [
     "A8"
    ],
@@ -7264,7 +7264,7 @@
    "pelajaran": [
     {
      "judul": "Bisa, terlihat, dan \"cuma\"",
-     "tujuan": "Kamu bisa memakai bentuk bisa, 見えます / 聞こえます, dan しか + sangkal.",
+     "tujuan": "Kamu bisa memakai bentuk できます, 見えます / 聞こえます, dan しか + sangkal.",
      "istilah": [
       "見える",
       "聞こえる",
@@ -7274,13 +7274,13 @@
       "便利"
      ],
      "poin": [
-      "**[benda]が[bentuk bisa]** Kemampuan atau kemungkinan.",
+      "**[benda]が[bentuk できます]** Kemampuan atau kemungkinan.",
       "**見{み}えます · 聞{き}こえます** Terlihat / terdengar tanpa sengaja. Beda dengan 見{み}られます (bisa menonton).",
       "**[benda]しか + sangkal** Hanya ... (terasa kurang)."
      ],
      "pola": [
       {
-       "r": "[benda]が[bentuk bisa]",
+       "r": "[benda]が[bentuk できます]",
        "a": "Kemampuan atau kemungkinan.",
        "c": [
         [
@@ -7324,12 +7324,12 @@
       }
      ],
      "situasi": {
-      "tanya": "Terjemahkan ke bahasa Jepang: \"Dari jendela terlihat Gunung Fuji. Saya cuma bisa membaca hiragana.\" Pakai: 見えます · しか + bentuk bisa.",
+      "tanya": "Terjemahkan ke bahasa Jepang: \"Dari jendela terlihat Gunung Fuji. Saya cuma bisa membaca hiragana.\" Pakai: 見えます · しか + bentuk できます.",
       "jawab": "窓{まど}から富士山{ふじさん}が見{み}えます。ひらがなしか読{よ}めません。",
-      "alasan": "Terlihat sendiri: 見{み}えます. Hanya: しか + sangkal; 読{よ}めません = bentuk bisa sangkal.",
+      "alasan": "Terlihat sendiri: 見{み}えます. Hanya: しか + sangkal; 読{よ}めません = bentuk できます sangkal.",
       "terjemah": true,
       "kalimat": "Dari jendela terlihat Gunung Fuji. Saya cuma bisa membaca hiragana.",
-      "petunjuk": "見えます · しか + bentuk bisa",
+      "petunjuk": "見えます · しか + bentuk できます",
       "kata": [
        [
         "窓{まど}",
@@ -7371,7 +7371,7 @@
       }
      ],
      "ringkas": [
-      "[benda]が[bentuk bisa]",
+      "[benda]が[bentuk できます]",
       "見{み}えます · 聞{き}こえます",
       "[benda]しか + sangkal"
      ]
@@ -7394,13 +7394,13 @@
       "意味"
      ],
      "poin": [
-      "**[kata kerja bentuk maksud]と思{おも}っています** Niat yang sudah dipikirkan.",
+      "**[bentuk よう]と思{おも}っています** Niat yang sudah dipikirkan.",
       "**Bentuk perintah dan larangan di tanda** Muncul di tanda lalu lintas, keadaan darurat, dan pabrik.",
       "**「…」と書{か}いてあります · Xは Yという意味{いみ}です** Menanyakan isi dan arti tulisan."
      ],
      "pola": [
       {
-       "r": "[kata kerja bentuk maksud]と思{おも}っています",
+       "r": "[bentuk よう]と思{おも}っています",
        "a": "Niat yang sudah dipikirkan.",
        "c": [
         [
@@ -7470,7 +7470,7 @@
       {
        "q": "来年{らいねん}、 国{くに}へ 帰{かえ}ろうと 思{おも}っています。",
        "a": true,
-       "why": "Niat: bentuk maksud + と思{おも}っています.",
+       "why": "Niat: bentuk よう + と思{おも}っています.",
        "maksud": "Tahun depan saya berniat pulang ke negara asal."
       },
       {
@@ -7487,7 +7487,7 @@
       }
      ],
      "ringkas": [
-      "[kata kerja bentuk maksud]と思{おも}っています",
+      "[bentuk よう]と思{おも}っています",
       "Bentuk perintah dan larangan di tanda",
       "「…」と書{か}いてあります · Xは Yという意味{いみ}です"
      ]
@@ -7634,11 +7634,11 @@
   {
    "kode": "B39",
    "judul": "Kena tindakan orang (\"di-\")",
-   "tujuan": "Kamu bisa bercerita dengan bentuk pasif: [orang]に〜られました dan [benda]が〜られました.",
+   "tujuan": "Kamu bisa bercerita dengan bentuk られます: [orang]に〜られました dan [benda]が〜られました.",
    "pelajaran": [
     {
      "judul": "Kena tindakan orang (\"di-\")",
-     "tujuan": "Kamu bisa bercerita dengan bentuk pasif: [orang]に〜られました dan [benda]が〜られました.",
+     "tujuan": "Kamu bisa bercerita dengan bentuk られます: [orang]に〜られました dan [benda]が〜られました.",
      "istilah": [
       "叱る",
       "褒める",
@@ -7646,12 +7646,12 @@
       "遅刻"
      ],
      "poin": [
-      "**[orang]に[kata kerja pasif]** Saya mengalami tindakan orang lain. Barang milik saya pakai を.",
-      "**[benda / acara]が[kata kerja pasif]** Kalau pelakunya tidak penting."
+      "**[orang]に[bentuk られます]** Saya mengalami tindakan orang lain. Barang milik saya pakai を.",
+      "**[benda / acara]が[bentuk られます]** Kalau pelakunya tidak penting."
      ],
      "pola": [
       {
-       "r": "[orang]に[kata kerja pasif]",
+       "r": "[orang]に[bentuk られます]",
        "a": "Saya mengalami tindakan orang lain. Barang milik saya pakai を.",
        "c": [
         [
@@ -7666,7 +7666,7 @@
        "w": "Dompet saya dicuri: 泥棒{どろぼう}に財布{さいふ}を盗{ぬす}まれました."
       },
       {
-       "r": "[benda / acara]が[kata kerja pasif]",
+       "r": "[benda / acara]が[bentuk られます]",
        "a": "Kalau pelakunya tidak penting.",
        "c": [
         [
@@ -7695,12 +7695,12 @@
       }
      ],
      "situasi": {
-      "tanya": "Terjemahkan ke bahasa Jepang: \"Saya dipuji manajer. Dompet saya dicuri.\" Pakai: bentuk pasif.",
+      "tanya": "Terjemahkan ke bahasa Jepang: \"Saya dipuji manajer. Dompet saya dicuri.\" Pakai: bentuk られます.",
       "jawab": "部長{ぶちょう}に褒{ほ}められました。財布{さいふ}を盗{ぬす}まれました。",
       "alasan": "Pelaku pakai に; barang milik saya pakai を.",
       "terjemah": true,
       "kalimat": "Saya dipuji manajer. Dompet saya dicuri.",
-      "petunjuk": "bentuk pasif",
+      "petunjuk": "bentuk られます",
       "kata": [
        [
         "部長{ぶちょう}",
@@ -7725,7 +7725,7 @@
       {
        "q": "先生{せんせい}に 褒{ほ}められました。",
        "a": true,
-       "why": "Pasif: [orang]に.",
+       "why": "Bentuk られます: [orang]に.",
        "maksud": "Saya dipuji guru."
       },
       {
@@ -7737,7 +7737,7 @@
       {
        "q": "この ビルは 去年{きょねん} 建{た}てられました。",
        "a": true,
-       "why": "Pasif tanpa pelaku: [benda]は〜られました.",
+       "why": "Bentuk られます tanpa pelaku: [benda]は〜られました.",
        "maksud": "Gedung ini dibangun tahun lalu."
       },
       {
@@ -7748,13 +7748,13 @@
       }
      ],
      "ringkas": [
-      "[orang]に[kata kerja pasif]",
-      "[benda / acara]が[kata kerja pasif]",
+      "[orang]に[bentuk られます]",
+      "[benda / acara]が[bentuk られます]",
       "Dompet saya dicuri: 泥棒{どろぼう}に財布{さいふ}を盗{ぬす}まれました."
      ]
     }
    ],
-   "kel": "pasif",
+   "kel": "bentuk られます",
    "perlu": [
     "A10"
    ],
@@ -7763,7 +7763,7 @@
   {
    "kode": "B40",
    "judul": "Minta izin dan bahasa hormat di kerja",
-   "tujuan": "Kamu bisa minta izin dengan bentuk suruh, mengenali kata hormat (尊敬語), dan merendahkan diri (謙譲語) di tempat kerja.",
+   "tujuan": "Kamu bisa minta izin dengan bentuk させます, mengenali kata hormat (尊敬語), dan merendahkan diri (謙譲語) di tempat kerja.",
    "perlu": [
     "A11"
    ],
@@ -7771,7 +7771,7 @@
    "pelajaran": [
     {
      "judul": "Minta izin dan bahasa hormat di kerja",
-     "tujuan": "Kamu bisa minta izin dengan bentuk suruh, mengenali kata hormat (尊敬語), dan merendahkan diri (謙譲語) di tempat kerja.",
+     "tujuan": "Kamu bisa minta izin dengan bentuk させます, mengenali kata hormat (尊敬語), dan merendahkan diri (謙譲語) di tempat kerja.",
      "istilah": [
       "店員",
       "予約",
@@ -7780,13 +7780,13 @@
       "迎える"
      ],
      "poin": [
-      "**[kata kerja bentuk suruh-て]ください** = izinkan saya ....",
+      "**[bentuk させます-て]ください** = izinkan saya ....",
       "**尊敬語{そんけいご}** (tindakan orang yang dihormati): いらっしゃいます (ada / datang / pergi), 召{め}し上{あ}がります (makan), **お[kata kerja bentuk ます tanpa ます]になります**.",
       "**謙譲語{けんじょうご}** (tindakan saya dan orang dalam perusahaan sendiri): 参{まい}ります (pergi / datang), おります (ada), **お[kata kerja bentuk ます tanpa ます]します**."
      ],
      "pola": [
       {
-       "r": "[kata kerja bentuk suruh-て]ください",
+       "r": "[bentuk させます-て]ください",
        "a": "Minta izin melakukan sesuatu.",
        "c": [
         [
@@ -9843,21 +9843,21 @@
   },
   {
    "id": "biasa",
-   "judul": "Bentuk biasa",
+   "judul": "Bentuk futsu",
    "bentuk": "A7",
-   "jelas": "Bentuk biasa (普通形{ふつうけい}) adalah versi santai dari です/ます untuk semua jenis kata: kata kerja (行{い}く · 行{い}かない · 行{い}った · 行{い}かなかった), kata sifat-い (高{たか}い · 高{たか}くない · 高{たか}かった), kata sifat-な dan kata benda (暇{ひま}だ · 暇{ひま}じゃない · 暇{ひま}だった). Dipakai dengan teman, dan wajib di dalam banyak pola: 〜と思{おも}います, 〜でしょう, 〜んです, 〜ので, 〜かもしれません, 〜そうです (katanya)."
+   "jelas": "Bentuk futsu (普通形{ふつうけい}) adalah versi santai dari です/ます untuk semua jenis kata: kata kerja (行{い}く · 行{い}かない · 行{い}った · 行{い}かなかった), kata sifat-い (高{たか}い · 高{たか}くない · 高{たか}かった), kata sifat-な dan kata benda (暇{ひま}だ · 暇{ひま}じゃない · 暇{ひま}だった). Dipakai dengan teman, dan wajib di dalam banyak pola: 〜と思{おも}います, 〜でしょう, 〜んです, 〜ので, 〜かもしれません, 〜そうです (katanya)."
   },
   {
    "id": "bisa",
-   "judul": "Bentuk bisa",
+   "judul": "Bentuk できます",
    "bentuk": "A8",
-   "jelas": "Bentuk bisa (可能形{かのうけい}) berarti \"bisa / dapat melakukan\": 話{はな}せます = bisa berbicara. Benda yang bisa dilakukan biasanya ditandai が: 日本語{にほんご}が話{はな}せます. Dibuat dari bentuk ます: Kelompok I kolom い → kolom え (書{か}きます → 書{か}けます), Kelompok II ます → られます, Kelompok III できます, 来{こ}られます."
+   "jelas": "Bentuk できます (可能形{かのうけい}) berarti \"bisa / dapat melakukan\": 話{はな}せます = bisa berbicara. Benda yang bisa dilakukan biasanya ditandai が: 日本語{にほんご}が話{はな}せます. Dibuat dari bentuk ます: Kelompok I kolom い → kolom え (書{か}きます → 書{か}けます), Kelompok II ます → られます, Kelompok III できます, 来{こ}られます."
   },
   {
    "id": "maksud",
-   "judul": "Bentuk maksud dan perintah",
+   "judul": "Bentuk よう dan perintah",
    "bentuk": "A9",
-   "jelas": "Bentuk maksud (意向形{いこうけい}) berarti \"ayo ...\" dengan teman (行{い}こう) atau \"aku mau ...\". Ditambah と思{おも}っています, artinya jadi niat yang sudah dipikirkan. Bentuk perintah (止{と}まれ) dan larangan (入{はい}るな) terdengar keras; kamu akan menemuinya di tanda jalan, pabrik, dan keadaan darurat, jadi penting dikenali saat membaca."
+   "jelas": "Bentuk よう (意向形{いこうけい}) berarti \"ayo ...\" dengan teman (行{い}こう) atau \"aku mau ...\". Ditambah と思{おも}っています, artinya jadi niat yang sudah dipikirkan. Bentuk perintah (止{と}まれ) dan larangan (入{はい}るな) terdengar keras; kamu akan menemuinya di tanda jalan, pabrik, dan keadaan darurat, jadi penting dikenali saat membaca."
   },
   {
    "id": "ba",
@@ -9866,16 +9866,16 @@
    "jelas": "Bentuk ば berarti \"kalau ..., (maka) ...\": syarat yang harus terpenuhi. 押{お}せば = kalau ditekan. Kelompok I kolom い → kolom え + ば (行{い}きます → 行{い}けば), Kelompok II ます → れば, Kelompok III すれば, 来{く}れば; kata sifat-い: い → ければ. Untuk kata benda dipakai なら, yang juga berarti \"kalau soal ...\"."
   },
   {
-   "id": "pasif",
-   "judul": "Bentuk pasif",
+   "id": "bentuk られます",
+   "judul": "Bentuk られます",
    "bentuk": "A10",
-   "jelas": "Bentuk pasif (受身形{うけみけい}) berarti \"di-\" atau \"kena ...\": 呼{よ}ばれます = dipanggil, 叱{しか}られます = dimarahi. Orang yang melakukan ditandai に. Dibuat dari bentuk ます: Kelompok I kolom い → kolom あ + れます (呼{よ}びます → 呼{よ}ばれます; い → わ: 言{い}われます), Kelompok II ます → られます, Kelompok III されます, 来{こ}られます."
+   "jelas": "Bentuk られます (受身形{うけみけい}) berarti \"di-\" atau \"kena ...\": 呼{よ}ばれます = dipanggil, 叱{しか}られます = dimarahi. Orang yang melakukan ditandai に. Dibuat dari bentuk ます: Kelompok I kolom い → kolom あ + れます (呼{よ}びます → 呼{よ}ばれます; い → わ: 言{い}われます), Kelompok II ます → られます, Kelompok III されます, 来{こ}られます."
   },
   {
    "id": "suruh",
-   "judul": "Bentuk suruh dan bahasa hormat",
+   "judul": "Bentuk させます dan bahasa hormat",
    "bentuk": "A11",
-   "jelas": "Bentuk suruh (使役形{しえきけい}) berarti \"menyuruh / membiarkan orang ...\". Di tempat kerja yang paling sering dipakai adalah 〜させてください = izinkan saya .... Kelompok ini juga membahas bahasa hormat: 尊敬語{そんけいご} untuk tindakan atasan dan pelanggan (いらっしゃいます), dan 謙譲語{けんじょうご} untuk merendahkan tindakan sendiri (参{まい}ります, お持{も}ちします)."
+   "jelas": "Bentuk させます (使役形{しえきけい}) berarti \"menyuruh / membiarkan orang ...\". Di tempat kerja yang paling sering dipakai adalah 〜させてください = izinkan saya .... Kelompok ini juga membahas bahasa hormat: 尊敬語{そんけいご} untuk tindakan atasan dan pelanggan (いらっしゃいます), dan 謙譲語{けんじょうご} untuk merendahkan tindakan sendiri (参{まい}ります, お持{も}ちします)."
   }
  ]
 }
