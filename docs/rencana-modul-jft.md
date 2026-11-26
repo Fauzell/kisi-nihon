@@ -40,35 +40,35 @@ Dibuat 25 Nov 2026, disusun ulang 26 Nov 2026. Data: `konten/jft/jft-modul.json`
 
 | Kode | Bab | Minna | Pelajari dulu | Tujuan |
 | --- | --- | --- | --- | --- |
-| B1 | は〜です · じゃありません · も · の · これ / この | 1–2 |  | Kamu bisa memperkenalkan diri dan menanyakan benda dengan は〜です, か, も, の, これ/この. |
-| B2 | ここ / どこ · 〜時〜分 · に (waktu) · から〜まで | 3–4 | A1 | Kamu bisa menanyakan letak tempat, jam, dan jam buka-tutup dengan ここ/どこ, 〜時, に, から〜まで. |
-| B3 | へ行きます · で (kendaraan) · と (orang) · いつ | 5 | A1 | Kamu bisa bercerita ke mana, naik apa, dan dengan siapa kamu pergi. |
-| B4 | を〜ます · で (tempat) · 〜ませんか · 〜ましょう | 6 | A1 | Kamu bisa menyebut kegiatan dan tempatnya, lalu mengajak orang dengan ませんか/ましょう. |
-| B5 | で (alat) · あげます · もらいます · もう〜ました | 7 | A1 | Kamu bisa menyebut alat, memberi dan menerima barang, dan berkata "sudah" atau "belum". |
-| B6 | kata sifat です · どんな · が好きです · から (alasan) | 8–9 | A2 | Kamu bisa menjelaskan benda dengan kata sifat, menyebut suka/paham, dan memberi alasan dengan から. |
-| B7 | があります / がいます · 上・下・中 · bilangan | 10–11 | A1 | Kamu bisa menyebut ada/tidaknya benda dan orang, letaknya, dan jumlahnya. |
-| B8 | 〜かったです · AはBより · どちらが · 一番 | 12 | A2 | Kamu bisa bercerita dengan kata sifat lampau dan membandingkan dua atau lebih benda. |
-| B9 | がほしいです · 〜たいです · 〜に行きます | 13 | A1 | Kamu bisa menyebut barang yang diinginkan, kegiatan yang ingin dilakukan, dan tujuan pergi. |
-| B10 | 〜てください · 〜ています · 〜ましょうか | 14 | A3 | Kamu bisa minta tolong, menyebut kegiatan yang sedang dilakukan, dan menawarkan bantuan. |
-| B11 | 〜てもいいですか · 〜てはいけません · 〜ています (keadaan) | 15 | A3 | Kamu bisa minta izin, menyebut larangan, dan menjelaskan keadaanmu (tinggal di, bekerja di, tahu). |
-| B12 | 〜て、〜て · 〜くて / 〜で · 〜てから · AはBが | 16 | A2, A3 | Kamu bisa menyambung beberapa kegiatan dan sifat dalam satu kalimat dan menjelaskan ciri orang atau benda. |
-| B13 | 〜ないでください · 〜なければなりません · 〜なくてもいいです | 17 | A4 | Kamu bisa meminta orang tidak melakukan sesuatu, menyebut kewajiban, dan menyebut hal yang tidak wajib. |
-| B14 | 〜ことができます · 趣味は〜ことです · 〜前に | 18 | A5 | Kamu bisa menyebut kemampuan, hobi, dan kegiatan yang dilakukan sebelum hal lain. |
-| B15 | 〜たことがあります · 〜たり〜たりします · 〜くなります | 19 | A2, A6 | Kamu bisa menyebut pengalaman, memberi contoh kegiatan, dan menyebut perubahan keadaan. |
-| B16 | bentuk biasa · 〜と思います · 〜と言いました · 〜でしょう？ | 20–21 | A7 | Kamu bisa bicara santai dengan teman, menyampaikan pendapat, dan mengutip ucapan orang. |
-| B17 | [kalimat] + benda · 〜とき · 〜と · を (melewati) | 22–23 | A7 | Kamu bisa menerangkan benda/orang dengan kalimat, menyebut waktu kejadian dengan とき, dan memberi petunjuk jalan dengan と. |
-| B18 | くれます · 〜てあげます · 〜てもらいます · 〜てくれます | 24 | A3 | Kamu bisa menyebut siapa memberi atau melakukan kebaikan untuk siapa. |
-| B19 | 〜たら · 〜ても · 〜んです · 〜ていただけませんか | 25–26 | A6, A7 | Kamu bisa menyebut syarat dengan たら, "walaupun" dengan ても, menjelaskan alasan dengan んです, dan minta tolong dengan sopan. |
-| B20 | bentuk bisa · 見えます / 聞こえます · しか · 〜ながら · 〜し | 27–28 | A8 | Kamu bisa menyebut kemampuan dengan bentuk bisa, hal yang terlihat/terdengar, dua kegiatan bersamaan, dan beberapa alasan. |
-| B21 | 〜ています (hasil) · 〜てしまいました · 〜てあります · 〜ておきます | 29–30 | A3 | Kamu bisa menjelaskan keadaan benda, kejadian yang tidak disengaja, dan persiapan. |
-| B22 | 〜うと思っています · つもり · 予定 · 〜たほうがいい · かもしれません | 31–32 | A9, A6 | Kamu bisa menyebut rencana dan niat, memberi saran, dan menyebut kemungkinan. |
-| B23 | perintah di tanda · 〜と書いてあります · 〜という意味 · 〜とおりに · 〜たあとで | 33–34 | A9, A6 | Kamu bisa membaca tanda perintah/larangan, menanyakan arti tulisan, dan mengikuti petunjuk urutan kerja. |
-| B24 | 〜ば · なら · 〜ように · 〜ようになりました · 〜ようにしています | 35–36 | A10, A8 | Kamu bisa menyebut syarat dengan ば/なら, tujuan dengan ように, dan perubahan kebiasaan. |
-| B25 | pasif · 〜のは / のが / のを · 〜て (sebab) · 〜ので | 37–39 | A10 | Kamu bisa bercerita dengan kalimat pasif, menjadikan kegiatan sebagai benda dengan の, dan menyebut sebab dengan て/ので. |
-| B26 | 〜か · 〜かどうか · 〜てみます · ために · 〜のに (kegunaan) | 40–42 | A7, A3, A5 | Kamu bisa menyelipkan pertanyaan di dalam kalimat, mencoba sesuatu, dan menyebut tujuan atau kegunaan. |
-| B27 | 〜そうです (kelihatannya) · 〜すぎます · 〜やすい / にくい · 〜場合は · 〜のに | 43–45 | A2, A7 | Kamu bisa menyebut kesan dari penampilan, "terlalu", "mudah/sulit", keadaan khusus dengan 場合 (ばあい), dan rasa kecewa dengan のに. |
-| B28 | 〜ところです · 〜たばかり · 〜はずです · 〜そうです (katanya) · 〜ようです | 46–47 | A6, A7 | Kamu bisa menyebut tahap kegiatan, perkiraan yang yakin, kabar yang didengar, dan kesimpulan dari keadaan. |
-| B29 | 〜させてください · 尊敬語 · 謙譲語 | 48–50 | A11 | Kamu bisa minta izin dengan bentuk suruh, mengenali kata hormat (尊敬語), dan merendahkan diri (謙譲語) di tempat kerja. |
+| B1 | Kenalan dan menunjuk benda (は〜です · じゃありません · も · の · これ / この) | 1–2 |  | Kamu bisa memperkenalkan diri dan menanyakan benda dengan は〜です, か, も, の, これ/この. |
+| B2 | Tanya tempat dan jam (ここ / どこ · 〜時〜分 · に (waktu) · から〜まで) | 3–4 | A1 | Kamu bisa menanyakan letak tempat, jam, dan jam buka-tutup dengan ここ/どこ, 〜時, に, から〜まで. |
+| B3 | Bilang pergi ke mana dan naik apa (へ行きます · で (kendaraan) · と (orang) · いつ) | 5 | A1 | Kamu bisa bercerita ke mana, naik apa, dan dengan siapa kamu pergi. |
+| B4 | Cerita kegiatan dan mengajak teman (を〜ます · で (tempat) · 〜ませんか · 〜ましょう) | 6 | A1 | Kamu bisa menyebut kegiatan dan tempatnya, lalu mengajak orang dengan ませんか/ましょう. |
+| B5 | Pakai alat, memberi, dan menerima (で (alat) · あげます · もらいます · もう〜ました) | 7 | A1 | Kamu bisa menyebut alat, memberi dan menerima barang, dan berkata "sudah" atau "belum". |
+| B6 | Jelaskan sifat, kesukaan, dan alasan (kata sifat です · どんな · が好きです · から (alasan)) | 8–9 | A2 | Kamu bisa menjelaskan benda dengan kata sifat, menyebut suka/paham, dan memberi alasan dengan から. |
+| B7 | Bilang ada di mana dan berapa (があります / がいます · 上・下・中 · bilangan) | 10–11 | A1 | Kamu bisa menyebut ada/tidaknya benda dan orang, letaknya, dan jumlahnya. |
+| B8 | Cerita masa lalu dan membandingkan (〜かったです · AはBより · どちらが · 一番) | 12 | A2 | Kamu bisa bercerita dengan kata sifat lampau dan membandingkan dua atau lebih benda. |
+| B9 | Bilang hal yang kamu inginkan (がほしいです · 〜たいです · 〜に行きます) | 13 | A1 | Kamu bisa menyebut barang yang diinginkan, kegiatan yang ingin dilakukan, dan tujuan pergi. |
+| B10 | Minta tolong dan menawarkan bantuan (〜てください · 〜ています · 〜ましょうか) | 14 | A3 | Kamu bisa minta tolong, menyebut kegiatan yang sedang dilakukan, dan menawarkan bantuan. |
+| B11 | Minta izin dan menyebut larangan (〜てもいいですか · 〜てはいけません · 〜ています (keadaan)) | 15 | A3 | Kamu bisa minta izin, menyebut larangan, dan menjelaskan keadaanmu (tinggal di, bekerja di, tahu). |
+| B12 | Menyambung kegiatan dan sifat (〜て、〜て · 〜くて / 〜で · 〜てから · AはBが) | 16 | A2, A3 | Kamu bisa menyambung beberapa kegiatan dan sifat dalam satu kalimat dan menjelaskan ciri orang atau benda. |
+| B13 | Bilang jangan, wajib, dan tidak perlu (〜ないでください · 〜なければなりません · 〜なくてもいいです) | 17 | A4 | Kamu bisa meminta orang tidak melakukan sesuatu, menyebut kewajiban, dan menyebut hal yang tidak wajib. |
+| B14 | Kemampuan, hobi, dan "sebelum" (〜ことができます · 趣味は〜ことです · 〜前に) | 18 | A5 | Kamu bisa menyebut kemampuan, hobi, dan kegiatan yang dilakukan sebelum hal lain. |
+| B15 | Cerita pengalaman dan perubahan (〜たことがあります · 〜たり〜たりします · 〜くなります) | 19 | A2, A6 | Kamu bisa menyebut pengalaman, memberi contoh kegiatan, dan menyebut perubahan keadaan. |
+| B16 | Ngobrol santai dan berpendapat (bentuk biasa · 〜と思います · 〜と言いました · 〜でしょう？) | 20–21 | A7 | Kamu bisa bicara santai dengan teman, menyampaikan pendapat, dan mengutip ucapan orang. |
+| B17 | Menerangkan orang dan memberi petunjuk jalan ([kalimat] + benda · 〜とき · 〜と · を (melewati)) | 22–23 | A7 | Kamu bisa menerangkan benda/orang dengan kalimat, menyebut waktu kejadian dengan とき, dan memberi petunjuk jalan dengan と. |
+| B18 | Memberi dan menerima bantuan (くれます · 〜てあげます · 〜てもらいます · 〜てくれます) | 24 | A3 | Kamu bisa menyebut siapa memberi atau melakukan kebaikan untuk siapa. |
+| B19 | Kalau, walaupun, dan minta tolong sopan (〜たら · 〜ても · 〜んです · 〜ていただけませんか) | 25–26 | A6, A7 | Kamu bisa menyebut syarat dengan たら, "walaupun" dengan ても, menjelaskan alasan dengan んです, dan minta tolong dengan sopan. |
+| B20 | Bisa, cuma, dan sambil (bentuk bisa · 見えます / 聞こえます · しか · 〜ながら · 〜し) | 27–28 | A8 | Kamu bisa menyebut kemampuan dengan bentuk bisa, hal yang terlihat/terdengar, dua kegiatan bersamaan, dan beberapa alasan. |
+| B21 | Keadaan barang dan persiapan (〜ています (hasil) · 〜てしまいました · 〜てあります · 〜ておきます) | 29–30 | A3 | Kamu bisa menjelaskan keadaan benda, kejadian yang tidak disengaja, dan persiapan. |
+| B22 | Rencana, saran, dan kemungkinan (〜うと思っています · つもり · 予定 · 〜たほうがいい · かもしれません) | 31–32 | A9, A6 | Kamu bisa menyebut rencana dan niat, memberi saran, dan menyebut kemungkinan. |
+| B23 | Membaca tanda dan mengikuti petunjuk (perintah di tanda · 〜と書いてあります · 〜という意味 · 〜とおりに · 〜たあとで) | 33–34 | A9, A6 | Kamu bisa membaca tanda perintah/larangan, menanyakan arti tulisan, dan mengikuti petunjuk urutan kerja. |
+| B24 | Syarat, tujuan, dan kebiasaan baru (〜ば · なら · 〜ように · 〜ようになりました · 〜ようにしています) | 35–36 | A10, A8 | Kamu bisa menyebut syarat dengan ば/なら, tujuan dengan ように, dan perubahan kebiasaan. |
+| B25 | Kena tindakan orang dan menyebut sebab (pasif · 〜のは / のが / のを · 〜て (sebab) · 〜ので) | 37–39 | A10 | Kamu bisa bercerita dengan kalimat pasif, menjadikan kegiatan sebagai benda dengan の, dan menyebut sebab dengan て/ので. |
+| B26 | Bertanya tidak langsung dan mencoba (〜か · 〜かどうか · 〜てみます · ために · 〜のに (kegunaan)) | 40–42 | A7, A3, A5 | Kamu bisa menyelipkan pertanyaan di dalam kalimat, mencoba sesuatu, dan menyebut tujuan atau kegunaan. |
+| B27 | Kesan, "terlalu", dan keadaan darurat (〜そうです (kelihatannya) · 〜すぎます · 〜やすい / にくい · 〜場合は · 〜のに) | 43–45 | A2, A7 | Kamu bisa menyebut kesan dari penampilan, "terlalu", "mudah/sulit", keadaan khusus dengan 場合 (ばあい), dan rasa kecewa dengan のに. |
+| B28 | Tahap kegiatan, kabar, dan dugaan (〜ところです · 〜たばかり · 〜はずです · 〜そうです (katanya) · 〜ようです) | 46–47 | A6, A7 | Kamu bisa menyebut tahap kegiatan, perkiraan yang yakin, kabar yang didengar, dan kesimpulan dari keadaan. |
+| B29 | Minta izin dan bahasa hormat di kerja (〜させてください · 尊敬語 · 謙譲語) | 48–50 | A11 | Kamu bisa minta izin dengan bentuk suruh, mengenali kata hormat (尊敬語), dan merendahkan diri (謙譲語) di tempat kerja. |
 
 **Buku 3 · Membaca dan percakapan (16 bab, sampai level A2):** tanda, pengumuman, pesan, menu/harga, petunjuk kerja, formulir, ungkapan kerja, strategi teks panjang, jadwal kereta, obat/rumah sakit, peta dan brosur, aturan sampah, cuaca/bencana, lowongan kerja, minta izin/tolong/menolak, telepon. Bab 9–16 berisi 2 teks (Situasi + teks di Cek cepat) dan 5 soal.
 - **Tidak dibaca buku per buku.** Urutan belajar (`urut`) bergantian: bentuk dulu, lalu pola yang memakainya, lalu bacaan topiknya (mastery learning + interleaving). Web menampilkan kartu **"Mulai dari sini / Lanjutkan"** ke bab berikutnya di urutan ini (berlaku juga untuk modul lain, memakai urutan bab), penanda **"Berikutnya"** di daftar bab, dan **"Pelajari dulu"** di langkah Tujuan.

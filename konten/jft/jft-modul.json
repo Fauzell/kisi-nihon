@@ -24,7 +24,7 @@
    "kode": "A1",
    "judul": "Kelompok kata kerja dan bentuk ます",
    "tujuan": "Kamu bisa menentukan kelompok kata kerja dari bentuk ます-nya dan membuat ます, ません, ました, ませんでした.",
-   "topik": "Setara Minna no Nihongo Pel. 4–5, 14",
+   "topik": "Minna Pel. 4–5, 14",
    "pelajaran": [
     {
      "judul": "Kelompok kata kerja dan bentuk ます",
@@ -166,7 +166,7 @@
    "kode": "A2",
    "judul": "Kata sifat い dan な",
    "tujuan": "Kamu bisa mengubah kata sifat い dan な ke bentuk sangkal, lampau, sambung (くて/で), dan くなります/になります.",
-   "topik": "Setara Minna no Nihongo Pel. 8, 12, 16, 19",
+   "topik": "Minna Pel. 8, 12, 16, 19",
    "pelajaran": [
     {
      "judul": "Kata sifat い dan な",
@@ -310,7 +310,7 @@
    "perlu": [
     "A1"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 14",
+   "topik": "Minna Pel. 14",
    "pelajaran": [
     {
      "judul": "Bentuk て",
@@ -456,7 +456,7 @@
    "perlu": [
     "A1"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 17",
+   "topik": "Minna Pel. 17",
    "pelajaran": [
     {
      "judul": "Bentuk ない",
@@ -601,7 +601,7 @@
    "perlu": [
     "A1"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 18",
+   "topik": "Minna Pel. 18",
    "pelajaran": [
     {
      "judul": "Bentuk kamus (辞書形)",
@@ -747,7 +747,7 @@
    "perlu": [
     "A3"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 19",
+   "topik": "Minna Pel. 19",
    "pelajaran": [
     {
      "judul": "Bentuk た",
@@ -893,7 +893,7 @@
     "A5",
     "A6"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 20",
+   "topik": "Minna Pel. 20",
    "pelajaran": [
     {
      "judul": "Bentuk biasa (普通形)",
@@ -1036,7 +1036,7 @@
    "perlu": [
     "A1"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 27",
+   "topik": "Minna Pel. 27",
    "pelajaran": [
     {
      "judul": "Bentuk bisa (可能形)",
@@ -1180,7 +1180,7 @@
     "A1",
     "A5"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 31, 33",
+   "topik": "Minna Pel. 31, 33",
    "pelajaran": [
     {
      "judul": "Bentuk maksud, perintah, dan larangan",
@@ -1319,7 +1319,7 @@
    "perlu": [
     "A1"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 35, 37",
+   "topik": "Minna Pel. 35, 37",
    "pelajaran": [
     {
      "judul": "Bentuk ば dan bentuk pasif",
@@ -1470,7 +1470,7 @@
     "A1",
     "A3"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 48",
+   "topik": "Minna Pel. 48",
    "pelajaran": [
     {
      "judul": "Bentuk suruh (使役形)",
@@ -1607,12 +1607,12 @@
   },
   {
    "kode": "B1",
-   "judul": "は〜です · じゃありません · も · の · これ / この",
+   "judul": "Kenalan dan menunjuk benda",
    "tujuan": "Kamu bisa memperkenalkan diri dan menanyakan benda dengan は〜です, か, も, の, これ/この.",
-   "topik": "Setara Minna no Nihongo Pel. 1–2",
+   "topik": "は〜です · じゃありません · も · の · これ / この · Minna Pel. 1–2",
    "pelajaran": [
     {
-     "judul": "は〜です · じゃありません · も · の · これ / この",
+     "judul": "Kenalan dan menunjuk benda",
      "tujuan": "Kamu bisa memperkenalkan diri dan menanyakan benda dengan は〜です, か, も, の, これ/この.",
      "istilah": [
       "名前",
@@ -1752,19 +1752,20 @@
       "これ sendiri; この + [benda]."
      ]
     }
-   ]
+   ],
+   "pola_judul": "は〜です · じゃありません · も · の · これ / この"
   },
   {
    "kode": "B2",
-   "judul": "ここ / どこ · 〜時〜分 · に (waktu) · から〜まで",
+   "judul": "Tanya tempat dan jam",
    "tujuan": "Kamu bisa menanyakan letak tempat, jam, dan jam buka-tutup dengan ここ/どこ, 〜時, に, から〜まで.",
    "perlu": [
     "A1"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 3–4",
+   "topik": "ここ / どこ · 〜時〜分 · に (waktu) · から〜まで · Minna Pel. 3–4",
    "pelajaran": [
     {
-     "judul": "ここ / どこ · 〜時〜分 · に (waktu) · から〜まで",
+     "judul": "Tanya tempat dan jam",
      "tujuan": "Kamu bisa menanyakan letak tempat, jam, dan jam buka-tutup dengan ここ/どこ, 〜時, に, から〜まで.",
      "istilah": [
       "部屋",
@@ -1900,19 +1901,20 @@
       "AからBまで."
      ]
     }
-   ]
+   ],
+   "pola_judul": "ここ / どこ · 〜時〜分 · に (waktu) · から〜まで"
   },
   {
    "kode": "B3",
-   "judul": "へ行きます · で (kendaraan) · と (orang) · いつ",
+   "judul": "Bilang pergi ke mana dan naik apa",
    "tujuan": "Kamu bisa bercerita ke mana, naik apa, dan dengan siapa kamu pergi.",
    "perlu": [
     "A1"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 5",
+   "topik": "へ行きます · で (kendaraan) · と (orang) · いつ · Minna Pel. 5",
    "pelajaran": [
     {
-     "judul": "へ行きます · で (kendaraan) · と (orang) · いつ",
+     "judul": "Bilang pergi ke mana dan naik apa",
      "tujuan": "Kamu bisa bercerita ke mana, naik apa, dan dengan siapa kamu pergi.",
      "istilah": [
       "駅",
@@ -2052,19 +2054,20 @@
       "[orang]と; いつ tanpa に."
      ]
     }
-   ]
+   ],
+   "pola_judul": "へ行きます · で (kendaraan) · と (orang) · いつ"
   },
   {
    "kode": "B4",
-   "judul": "を〜ます · で (tempat) · 〜ませんか · 〜ましょう",
+   "judul": "Cerita kegiatan dan mengajak teman",
    "tujuan": "Kamu bisa menyebut kegiatan dan tempatnya, lalu mengajak orang dengan ませんか/ましょう.",
    "perlu": [
     "A1"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 6",
+   "topik": "を〜ます · で (tempat) · 〜ませんか · 〜ましょう · Minna Pel. 6",
    "pelajaran": [
     {
-     "judul": "を〜ます · で (tempat) · 〜ませんか · 〜ましょう",
+     "judul": "Cerita kegiatan dan mengajak teman",
      "tujuan": "Kamu bisa menyebut kegiatan dan tempatnya, lalu mengajak orang dengan ませんか/ましょう.",
      "istilah": [
       "映画",
@@ -2199,19 +2202,20 @@
       "〜ませんか = mau ...?; 〜ましょう = ayo."
      ]
     }
-   ]
+   ],
+   "pola_judul": "を〜ます · で (tempat) · 〜ませんか · 〜ましょう"
   },
   {
    "kode": "B5",
-   "judul": "で (alat) · あげます · もらいます · もう〜ました",
+   "judul": "Pakai alat, memberi, dan menerima",
    "tujuan": "Kamu bisa menyebut alat, memberi dan menerima barang, dan berkata \"sudah\" atau \"belum\".",
    "perlu": [
     "A1"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 7",
+   "topik": "で (alat) · あげます · もらいます · もう〜ました · Minna Pel. 7",
    "pelajaran": [
     {
-     "judul": "で (alat) · あげます · もらいます · もう〜ました",
+     "judul": "Pakai alat, memberi, dan menerima",
      "tujuan": "Kamu bisa menyebut alat, memberi dan menerima barang, dan berkata \"sudah\" atau \"belum\".",
      "istilah": [
       "箸",
@@ -2343,19 +2347,20 @@
       "もう〜ました; belum = まだです."
      ]
     }
-   ]
+   ],
+   "pola_judul": "で (alat) · あげます · もらいます · もう〜ました"
   },
   {
    "kode": "B6",
-   "judul": "kata sifat です · どんな · が好きです · から (alasan)",
+   "judul": "Jelaskan sifat, kesukaan, dan alasan",
    "tujuan": "Kamu bisa menjelaskan benda dengan kata sifat, menyebut suka/paham, dan memberi alasan dengan から.",
    "perlu": [
     "A2"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 8–9",
+   "topik": "kata sifat です · どんな · が好きです · から (alasan) · Minna Pel. 8–9",
    "pelajaran": [
     {
-     "judul": "kata sifat です · どんな · が好きです · から (alasan)",
+     "judul": "Jelaskan sifat, kesukaan, dan alasan",
      "tujuan": "Kamu bisa menjelaskan benda dengan kata sifat, menyebut suka/paham, dan memberi alasan dengan から.",
      "istilah": [
       "静か",
@@ -2485,19 +2490,20 @@
       "[alasan]から、[akibat]; どうして = kenapa."
      ]
     }
-   ]
+   ],
+   "pola_judul": "kata sifat です · どんな · が好きです · から (alasan)"
   },
   {
    "kode": "B7",
-   "judul": "があります / がいます · 上・下・中 · bilangan",
+   "judul": "Bilang ada di mana dan berapa",
    "tujuan": "Kamu bisa menyebut ada/tidaknya benda dan orang, letaknya, dan jumlahnya.",
    "perlu": [
     "A1"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 10–11",
+   "topik": "があります / がいます · 上・下・中 · bilangan · Minna Pel. 10–11",
    "pelajaran": [
     {
-     "judul": "があります / がいます · 上・下・中 · bilangan",
+     "judul": "Bilang ada di mana dan berapa",
      "tujuan": "Kamu bisa menyebut ada/tidaknya benda dan orang, letaknya, dan jumlahnya.",
      "istilah": [
       "机",
@@ -2635,19 +2641,20 @@
       "Bilangan sebelum kata kerja; [periode]に〜回{かい}."
      ]
     }
-   ]
+   ],
+   "pola_judul": "があります / がいます · 上・下・中 · bilangan"
   },
   {
    "kode": "B8",
-   "judul": "〜かったです · AはBより · どちらが · 一番",
+   "judul": "Cerita masa lalu dan membandingkan",
    "tujuan": "Kamu bisa bercerita dengan kata sifat lampau dan membandingkan dua atau lebih benda.",
    "perlu": [
     "A2"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 12",
+   "topik": "〜かったです · AはBより · どちらが · 一番 · Minna Pel. 12",
    "pelajaran": [
     {
-     "judul": "〜かったです · AはBより · どちらが · 一番",
+     "judul": "Cerita masa lalu dan membandingkan",
      "tujuan": "Kamu bisa bercerita dengan kata sifat lampau dan membandingkan dua atau lebih benda.",
      "istilah": [
       "旅行",
@@ -2780,19 +2787,20 @@
       "〜の中{なか}で〜が一番{いちばん}."
      ]
     }
-   ]
+   ],
+   "pola_judul": "〜かったです · AはBより · どちらが · 一番"
   },
   {
    "kode": "B9",
-   "judul": "がほしいです · 〜たいです · 〜に行きます",
+   "judul": "Bilang hal yang kamu inginkan",
    "tujuan": "Kamu bisa menyebut barang yang diinginkan, kegiatan yang ingin dilakukan, dan tujuan pergi.",
    "perlu": [
     "A1"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 13",
+   "topik": "がほしいです · 〜たいです · 〜に行きます · Minna Pel. 13",
    "pelajaran": [
     {
-     "judul": "がほしいです · 〜たいです · 〜に行きます",
+     "judul": "Bilang hal yang kamu inginkan",
      "tujuan": "Kamu bisa menyebut barang yang diinginkan, kegiatan yang ingin dilakukan, dan tujuan pergi.",
      "istilah": [
       "欲しい",
@@ -2909,19 +2917,20 @@
       "[tempat]へ〜に行{い}きます = pergi untuk ...."
      ]
     }
-   ]
+   ],
+   "pola_judul": "がほしいです · 〜たいです · 〜に行きます"
   },
   {
    "kode": "B10",
-   "judul": "〜てください · 〜ています · 〜ましょうか",
+   "judul": "Minta tolong dan menawarkan bantuan",
    "tujuan": "Kamu bisa minta tolong, menyebut kegiatan yang sedang dilakukan, dan menawarkan bantuan.",
    "perlu": [
     "A3"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 14",
+   "topik": "〜てください · 〜ています · 〜ましょうか · Minna Pel. 14",
    "pelajaran": [
     {
-     "judul": "〜てください · 〜ています · 〜ましょうか",
+     "judul": "Minta tolong dan menawarkan bantuan",
      "tujuan": "Kamu bisa minta tolong, menyebut kegiatan yang sedang dilakukan, dan menawarkan bantuan.",
      "istilah": [
       "手伝う",
@@ -3036,19 +3045,20 @@
       "〜ましょうか = mau saya ...?"
      ]
     }
-   ]
+   ],
+   "pola_judul": "〜てください · 〜ています · 〜ましょうか"
   },
   {
    "kode": "B11",
-   "judul": "〜てもいいですか · 〜てはいけません · 〜ています (keadaan)",
+   "judul": "Minta izin dan menyebut larangan",
    "tujuan": "Kamu bisa minta izin, menyebut larangan, dan menjelaskan keadaanmu (tinggal di, bekerja di, tahu).",
    "perlu": [
     "A3"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 15",
+   "topik": "〜てもいいですか · 〜てはいけません · 〜ています (keadaan) · Minna Pel. 15",
    "pelajaran": [
     {
-     "judul": "〜てもいいですか · 〜てはいけません · 〜ています (keadaan)",
+     "judul": "Minta izin dan menyebut larangan",
      "tujuan": "Kamu bisa minta izin, menyebut larangan, dan menjelaskan keadaanmu (tinggal di, bekerja di, tahu).",
      "istilah": [
       "住む",
@@ -3164,20 +3174,21 @@
       "住{す}んでいます, 知{し}っています; tidak tahu = 知{し}りません."
      ]
     }
-   ]
+   ],
+   "pola_judul": "〜てもいいですか · 〜てはいけません · 〜ています (keadaan)"
   },
   {
    "kode": "B12",
-   "judul": "〜て、〜て · 〜くて / 〜で · 〜てから · AはBが",
+   "judul": "Menyambung kegiatan dan sifat",
    "tujuan": "Kamu bisa menyambung beberapa kegiatan dan sifat dalam satu kalimat dan menjelaskan ciri orang atau benda.",
    "perlu": [
     "A2",
     "A3"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 16",
+   "topik": "〜て、〜て · 〜くて / 〜で · 〜てから · AはBが · Minna Pel. 16",
    "pelajaran": [
     {
-     "judul": "〜て、〜て · 〜くて / 〜で · 〜てから · AはBが",
+     "judul": "Menyambung kegiatan dan sifat",
      "tujuan": "Kamu bisa menyambung beberapa kegiatan dan sifat dalam satu kalimat dan menjelaskan ciri orang atau benda.",
      "istilah": [
       "髪",
@@ -3314,19 +3325,20 @@
       "〜てから = setelah; AはBが = ciri."
      ]
     }
-   ]
+   ],
+   "pola_judul": "〜て、〜て · 〜くて / 〜で · 〜てから · AはBが"
   },
   {
    "kode": "B13",
-   "judul": "〜ないでください · 〜なければなりません · 〜なくてもいいです",
+   "judul": "Bilang jangan, wajib, dan tidak perlu",
    "tujuan": "Kamu bisa meminta orang tidak melakukan sesuatu, menyebut kewajiban, dan menyebut hal yang tidak wajib.",
    "perlu": [
     "A4"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 17",
+   "topik": "〜ないでください · 〜なければなりません · 〜なくてもいいです · Minna Pel. 17",
    "pelajaran": [
     {
-     "judul": "〜ないでください · 〜なければなりません · 〜なくてもいいです",
+     "judul": "Bilang jangan, wajib, dan tidak perlu",
      "tujuan": "Kamu bisa meminta orang tidak melakukan sesuatu, menyebut kewajiban, dan menyebut hal yang tidak wajib.",
      "istilah": [
       "薬",
@@ -3442,19 +3454,20 @@
       "〜なくてもいいです = tidak perlu."
      ]
     }
-   ]
+   ],
+   "pola_judul": "〜ないでください · 〜なければなりません · 〜なくてもいいです"
   },
   {
    "kode": "B14",
-   "judul": "〜ことができます · 趣味は〜ことです · 〜前に",
+   "judul": "Kemampuan, hobi, dan \"sebelum\"",
    "tujuan": "Kamu bisa menyebut kemampuan, hobi, dan kegiatan yang dilakukan sebelum hal lain.",
    "perlu": [
     "A5"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 18",
+   "topik": "〜ことができます · 趣味は〜ことです · 〜前に · Minna Pel. 18",
    "pelajaran": [
     {
-     "judul": "〜ことができます · 趣味は〜ことです · 〜前に",
+     "judul": "Kemampuan, hobi, dan \"sebelum\"",
      "tujuan": "Kamu bisa menyebut kemampuan, hobi, dan kegiatan yang dilakukan sebelum hal lain.",
      "istilah": [
       "趣味",
@@ -3573,20 +3586,21 @@
       "[bentuk kamus] / [benda]の 前{まえ}に."
      ]
     }
-   ]
+   ],
+   "pola_judul": "〜ことができます · 趣味は〜ことです · 〜前に"
   },
   {
    "kode": "B15",
-   "judul": "〜たことがあります · 〜たり〜たりします · 〜くなります",
+   "judul": "Cerita pengalaman dan perubahan",
    "tujuan": "Kamu bisa menyebut pengalaman, memberi contoh kegiatan, dan menyebut perubahan keadaan.",
    "perlu": [
     "A2",
     "A6"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 19",
+   "topik": "〜たことがあります · 〜たり〜たりします · 〜くなります · Minna Pel. 19",
    "pelajaran": [
     {
-     "judul": "〜たことがあります · 〜たり〜たりします · 〜くなります",
+     "judul": "Cerita pengalaman dan perubahan",
      "tujuan": "Kamu bisa menyebut pengalaman, memberi contoh kegiatan, dan menyebut perubahan keadaan.",
      "istilah": [
       "経験",
@@ -3712,19 +3726,20 @@
       "くなります / になります = menjadi."
      ]
     }
-   ]
+   ],
+   "pola_judul": "〜たことがあります · 〜たり〜たりします · 〜くなります"
   },
   {
    "kode": "B16",
-   "judul": "bentuk biasa · 〜と思います · 〜と言いました · 〜でしょう？",
+   "judul": "Ngobrol santai dan berpendapat",
    "tujuan": "Kamu bisa bicara santai dengan teman, menyampaikan pendapat, dan mengutip ucapan orang.",
    "perlu": [
     "A7"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 20–21",
+   "topik": "bentuk biasa · 〜と思います · 〜と言いました · 〜でしょう？ · Minna Pel. 20–21",
    "pelajaran": [
     {
-     "judul": "bentuk biasa · 〜と思います · 〜と言いました · 〜でしょう？",
+     "judul": "Ngobrol santai dan berpendapat",
      "tujuan": "Kamu bisa bicara santai dengan teman, menyampaikan pendapat, dan mengutip ucapan orang.",
      "istilah": [
       "思う",
@@ -3858,19 +3873,20 @@
       "〜と言{い}いました; 〜でしょう？ = ... kan?"
      ]
     }
-   ]
+   ],
+   "pola_judul": "bentuk biasa · 〜と思います · 〜と言いました · 〜でしょう？"
   },
   {
    "kode": "B17",
-   "judul": "[kalimat] + benda · 〜とき · 〜と · を (melewati)",
+   "judul": "Menerangkan orang dan memberi petunjuk jalan",
    "tujuan": "Kamu bisa menerangkan benda/orang dengan kalimat, menyebut waktu kejadian dengan とき, dan memberi petunjuk jalan dengan と.",
    "perlu": [
     "A7"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 22–23",
+   "topik": "[kalimat] + benda · 〜とき · 〜と · を (melewati) · Minna Pel. 22–23",
    "pelajaran": [
     {
-     "judul": "[kalimat] + benda · 〜とき · 〜と · を (melewati)",
+     "judul": "Menerangkan orang dan memberi petunjuk jalan",
      "tujuan": "Kamu bisa menerangkan benda/orang dengan kalimat, menyebut waktu kejadian dengan とき, dan memberi petunjuk jalan dengan と.",
      "istilah": [
       "帽子",
@@ -4013,19 +4029,20 @@
       "〜と = pasti terjadi; [tempat]を曲{ま}がる / 渡{わた}る."
      ]
     }
-   ]
+   ],
+   "pola_judul": "[kalimat] + benda · 〜とき · 〜と · を (melewati)"
   },
   {
    "kode": "B18",
-   "judul": "くれます · 〜てあげます · 〜てもらいます · 〜てくれます",
+   "judul": "Memberi dan menerima bantuan",
    "tujuan": "Kamu bisa menyebut siapa memberi atau melakukan kebaikan untuk siapa.",
    "perlu": [
     "A3"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 24",
+   "topik": "くれます · 〜てあげます · 〜てもらいます · 〜てくれます · Minna Pel. 24",
    "pelajaran": [
     {
-     "judul": "くれます · 〜てあげます · 〜てもらいます · 〜てくれます",
+     "judul": "Memberi dan menerima bantuan",
      "tujuan": "Kamu bisa menyebut siapa memberi atau melakukan kebaikan untuk siapa.",
      "istilah": [
       "くれる",
@@ -4164,20 +4181,21 @@
       "[orang]が〜てくれます = orang berbaik hati untuk saya."
      ]
     }
-   ]
+   ],
+   "pola_judul": "くれます · 〜てあげます · 〜てもらいます · 〜てくれます"
   },
   {
    "kode": "B19",
-   "judul": "〜たら · 〜ても · 〜んです · 〜ていただけませんか",
+   "judul": "Kalau, walaupun, dan minta tolong sopan",
    "tujuan": "Kamu bisa menyebut syarat dengan たら, \"walaupun\" dengan ても, menjelaskan alasan dengan んです, dan minta tolong dengan sopan.",
    "perlu": [
     "A6",
     "A7"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 25–26",
+   "topik": "〜たら · 〜ても · 〜んです · 〜ていただけませんか · Minna Pel. 25–26",
    "pelajaran": [
     {
-     "judul": "〜たら · 〜ても · 〜んです · 〜ていただけませんか",
+     "judul": "Kalau, walaupun, dan minta tolong sopan",
      "tujuan": "Kamu bisa menyebut syarat dengan たら, \"walaupun\" dengan ても, menjelaskan alasan dengan んです, dan minta tolong dengan sopan.",
      "istilah": [
       "都合",
@@ -4311,19 +4329,20 @@
       "〜ていただけませんか; どうしたらいいですか."
      ]
     }
-   ]
+   ],
+   "pola_judul": "〜たら · 〜ても · 〜んです · 〜ていただけませんか"
   },
   {
    "kode": "B20",
-   "judul": "bentuk bisa · 見えます / 聞こえます · しか · 〜ながら · 〜し",
+   "judul": "Bisa, cuma, dan sambil",
    "tujuan": "Kamu bisa menyebut kemampuan dengan bentuk bisa, hal yang terlihat/terdengar, dua kegiatan bersamaan, dan beberapa alasan.",
    "perlu": [
     "A8"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 27–28",
+   "topik": "bentuk bisa · 見えます / 聞こえます · しか · 〜ながら · 〜し · Minna Pel. 27–28",
    "pelajaran": [
     {
-     "judul": "bentuk bisa · 見えます / 聞こえます · しか · 〜ながら · 〜し",
+     "judul": "Bisa, cuma, dan sambil",
      "tujuan": "Kamu bisa menyebut kemampuan dengan bentuk bisa, hal yang terlihat/terdengar, dua kegiatan bersamaan, dan beberapa alasan.",
      "istilah": [
       "見える",
@@ -4461,19 +4480,20 @@
       "〜ながら = sambil; 〜し、〜し = beberapa alasan."
      ]
     }
-   ]
+   ],
+   "pola_judul": "bentuk bisa · 見えます / 聞こえます · しか · 〜ながら · 〜し"
   },
   {
    "kode": "B21",
-   "judul": "〜ています (hasil) · 〜てしまいました · 〜てあります · 〜ておきます",
+   "judul": "Keadaan barang dan persiapan",
    "tujuan": "Kamu bisa menjelaskan keadaan benda, kejadian yang tidak disengaja, dan persiapan.",
    "perlu": [
     "A3"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 29–30",
+   "topik": "〜ています (hasil) · 〜てしまいました · 〜てあります · 〜ておきます · Minna Pel. 29–30",
    "pelajaran": [
     {
-     "judul": "〜ています (hasil) · 〜てしまいました · 〜てあります · 〜ておきます",
+     "judul": "Keadaan barang dan persiapan",
      "tujuan": "Kamu bisa menjelaskan keadaan benda, kejadian yang tidak disengaja, dan persiapan.",
      "istilah": [
       "壊れる",
@@ -4608,20 +4628,21 @@
       "〜てあります = sudah disiapkan; 〜ておきます = ... dulu."
      ]
     }
-   ]
+   ],
+   "pola_judul": "〜ています (hasil) · 〜てしまいました · 〜てあります · 〜ておきます"
   },
   {
    "kode": "B22",
-   "judul": "〜うと思っています · つもり · 予定 · 〜たほうがいい · かもしれません",
+   "judul": "Rencana, saran, dan kemungkinan",
    "tujuan": "Kamu bisa menyebut rencana dan niat, memberi saran, dan menyebut kemungkinan.",
    "perlu": [
     "A9",
     "A6"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 31–32",
+   "topik": "〜うと思っています · つもり · 予定 · 〜たほうがいい · かもしれません · Minna Pel. 31–32",
    "pelajaran": [
     {
-     "judul": "〜うと思っています · つもり · 予定 · 〜たほうがいい · かもしれません",
+     "judul": "Rencana, saran, dan kemungkinan",
      "tujuan": "Kamu bisa menyebut rencana dan niat, memberi saran, dan menyebut kemungkinan.",
      "istilah": [
       "予定",
@@ -4752,20 +4773,21 @@
       "Mungkin: 〜かもしれません ([benda] tanpa だ)."
      ]
     }
-   ]
+   ],
+   "pola_judul": "〜うと思っています · つもり · 予定 · 〜たほうがいい · かもしれません"
   },
   {
    "kode": "B23",
-   "judul": "perintah di tanda · 〜と書いてあります · 〜という意味 · 〜とおりに · 〜たあとで",
+   "judul": "Membaca tanda dan mengikuti petunjuk",
    "tujuan": "Kamu bisa membaca tanda perintah/larangan, menanyakan arti tulisan, dan mengikuti petunjuk urutan kerja.",
    "perlu": [
     "A9",
     "A6"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 33–34",
+   "topik": "perintah di tanda · 〜と書いてあります · 〜という意味 · 〜とおりに · 〜たあとで · Minna Pel. 33–34",
    "pelajaran": [
     {
-     "judul": "perintah di tanda · 〜と書いてあります · 〜という意味 · 〜とおりに · 〜たあとで",
+     "judul": "Membaca tanda dan mengikuti petunjuk",
      "tujuan": "Kamu bisa membaca tanda perintah/larangan, menanyakan arti tulisan, dan mengikuti petunjuk urutan kerja.",
      "istilah": [
       "注意",
@@ -4895,20 +4917,21 @@
       "〜とおりに = sesuai; 〜たあとで = setelah; 〜ないで = tanpa."
      ]
     }
-   ]
+   ],
+   "pola_judul": "perintah di tanda · 〜と書いてあります · 〜という意味 · 〜とおりに · 〜たあとで"
   },
   {
    "kode": "B24",
-   "judul": "〜ば · なら · 〜ように · 〜ようになりました · 〜ようにしています",
+   "judul": "Syarat, tujuan, dan kebiasaan baru",
    "tujuan": "Kamu bisa menyebut syarat dengan ば/なら, tujuan dengan ように, dan perubahan kebiasaan.",
    "perlu": [
     "A10",
     "A8"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 35–36",
+   "topik": "〜ば · なら · 〜ように · 〜ようになりました · 〜ようにしています · Minna Pel. 35–36",
    "pelajaran": [
     {
-     "judul": "〜ば · なら · 〜ように · 〜ようになりました · 〜ようにしています",
+     "judul": "Syarat, tujuan, dan kebiasaan baru",
      "tujuan": "Kamu bisa menyebut syarat dengan ば/なら, tujuan dengan ように, dan perubahan kebiasaan.",
      "istilah": [
       "健康",
@@ -5044,19 +5067,20 @@
       "〜ようになりました = jadi bisa; 〜ようにしています = berusaha."
      ]
     }
-   ]
+   ],
+   "pola_judul": "〜ば · なら · 〜ように · 〜ようになりました · 〜ようにしています"
   },
   {
    "kode": "B25",
-   "judul": "pasif · 〜のは / のが / のを · 〜て (sebab) · 〜ので",
+   "judul": "Kena tindakan orang dan menyebut sebab",
    "tujuan": "Kamu bisa bercerita dengan kalimat pasif, menjadikan kegiatan sebagai benda dengan の, dan menyebut sebab dengan て/ので.",
    "perlu": [
     "A10"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 37–39",
+   "topik": "pasif · 〜のは / のが / のを · 〜て (sebab) · 〜ので · Minna Pel. 37–39",
    "pelajaran": [
     {
-     "judul": "pasif · 〜のは / のが / のを · 〜て (sebab) · 〜ので",
+     "judul": "Kena tindakan orang dan menyebut sebab",
      "tujuan": "Kamu bisa bercerita dengan kalimat pasif, menjadikan kegiatan sebagai benda dengan の, dan menyebut sebab dengan て/ので.",
      "istilah": [
       "叱る",
@@ -5192,21 +5216,22 @@
       "Sebab: 〜て (perasaan) / 〜ので (sopan; なので)."
      ]
     }
-   ]
+   ],
+   "pola_judul": "pasif · 〜のは / のが / のを · 〜て (sebab) · 〜ので"
   },
   {
    "kode": "B26",
-   "judul": "〜か · 〜かどうか · 〜てみます · ために · 〜のに (kegunaan)",
+   "judul": "Bertanya tidak langsung dan mencoba",
    "tujuan": "Kamu bisa menyelipkan pertanyaan di dalam kalimat, mencoba sesuatu, dan menyebut tujuan atau kegunaan.",
    "perlu": [
     "A7",
     "A3",
     "A5"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 40–42",
+   "topik": "〜か · 〜かどうか · 〜てみます · ために · 〜のに (kegunaan) · Minna Pel. 40–42",
    "pelajaran": [
     {
-     "judul": "〜か · 〜かどうか · 〜てみます · ために · 〜のに (kegunaan)",
+     "judul": "Bertanya tidak langsung dan mencoba",
      "tujuan": "Kamu bisa menyelipkan pertanyaan di dalam kalimat, mencoba sesuatu, dan menyebut tujuan atau kegunaan.",
      "istilah": [
       "届く",
@@ -5338,20 +5363,21 @@
       "ために = untuk tujuan; 〜のに使{つか}います = kegunaan."
      ]
     }
-   ]
+   ],
+   "pola_judul": "〜か · 〜かどうか · 〜てみます · ために · 〜のに (kegunaan)"
   },
   {
    "kode": "B27",
-   "judul": "〜そうです (kelihatannya) · 〜すぎます · 〜やすい / にくい · 〜場合は · 〜のに",
+   "judul": "Kesan, \"terlalu\", dan keadaan darurat",
    "tujuan": "Kamu bisa menyebut kesan dari penampilan, \"terlalu\", \"mudah/sulit\", keadaan khusus dengan 場合 (ばあい), dan rasa kecewa dengan のに.",
    "perlu": [
     "A2",
     "A7"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 43–45",
+   "topik": "〜そうです (kelihatannya) · 〜すぎます · 〜やすい / にくい · 〜場合は · 〜のに · Minna Pel. 43–45",
    "pelajaran": [
     {
-     "judul": "〜そうです (kelihatannya) · 〜すぎます · 〜やすい / にくい · 〜場合は · 〜のに",
+     "judul": "Kesan, \"terlalu\", dan keadaan darurat",
      "tujuan": "Kamu bisa menyebut kesan dari penampilan, \"terlalu\", \"mudah/sulit\", keadaan khusus dengan 場合 (ばあい), dan rasa kecewa dengan のに.",
      "istilah": [
       "甘い",
@@ -5486,20 +5512,21 @@
       "〜場合{ばあい}は = jika terjadi; 〜のに = padahal."
      ]
     }
-   ]
+   ],
+   "pola_judul": "〜そうです (kelihatannya) · 〜すぎます · 〜やすい / にくい · 〜場合は · 〜のに"
   },
   {
    "kode": "B28",
-   "judul": "〜ところです · 〜たばかり · 〜はずです · 〜そうです (katanya) · 〜ようです",
+   "judul": "Tahap kegiatan, kabar, dan dugaan",
    "tujuan": "Kamu bisa menyebut tahap kegiatan, perkiraan yang yakin, kabar yang didengar, dan kesimpulan dari keadaan.",
    "perlu": [
     "A6",
     "A7"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 46–47",
+   "topik": "〜ところです · 〜たばかり · 〜はずです · 〜そうです (katanya) · 〜ようです · Minna Pel. 46–47",
    "pelajaran": [
     {
-     "judul": "〜ところです · 〜たばかり · 〜はずです · 〜そうです (katanya) · 〜ようです",
+     "judul": "Tahap kegiatan, kabar, dan dugaan",
      "tujuan": "Kamu bisa menyebut tahap kegiatan, perkiraan yang yakin, kabar yang didengar, dan kesimpulan dari keadaan.",
      "istilah": [
       "始まる",
@@ -5633,19 +5660,20 @@
       "〜そうです (だ) = katanya; 〜ようです = sepertinya."
      ]
     }
-   ]
+   ],
+   "pola_judul": "〜ところです · 〜たばかり · 〜はずです · 〜そうです (katanya) · 〜ようです"
   },
   {
    "kode": "B29",
-   "judul": "〜させてください · 尊敬語 · 謙譲語",
+   "judul": "Minta izin dan bahasa hormat di kerja",
    "tujuan": "Kamu bisa minta izin dengan bentuk suruh, mengenali kata hormat (尊敬語), dan merendahkan diri (謙譲語) di tempat kerja.",
    "perlu": [
     "A11"
    ],
-   "topik": "Setara Minna no Nihongo Pel. 48–50",
+   "topik": "〜させてください · 尊敬語 · 謙譲語 · Minna Pel. 48–50",
    "pelajaran": [
     {
-     "judul": "〜させてください · 尊敬語 · 謙譲語",
+     "judul": "Minta izin dan bahasa hormat di kerja",
      "tujuan": "Kamu bisa minta izin dengan bentuk suruh, mengenali kata hormat (尊敬語), dan merendahkan diri (謙譲語) di tempat kerja.",
      "istilah": [
       "店員",
@@ -5783,7 +5811,8 @@
       "謙譲語{けんじょうご}: 参{まい}ります, お〜します (diri sendiri)."
      ]
     }
-   ]
+   ],
+   "pola_judul": "〜させてください · 尊敬語 · 謙譲語"
   },
   {
    "kode": "C1",
