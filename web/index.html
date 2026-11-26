@@ -2401,7 +2401,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     document.getElementById('mb-kicker').textContent = mdBuku(b.kode) + ' · Bab ' + mdNo(b.kode).bab;
     document.getElementById('mb-judul').textContent = p.judul;
     document.getElementById('mb-langkah').textContent = 'Langkah ' + (md.pel * MD_STEP.length + md.step + 1) + ' dari ' + b.pelajaran.length * MD_STEP.length;
-    document.getElementById('mb-nama').textContent = MD_STEP[md.step];
+    document.getElementById('mb-nama').textContent = md.step === 3 && p.situasi && p.situasi.terjemah ? 'Terjemahkan' : MD_STEP[md.step];
     document.getElementById('mb-bar').style.width = (100 * (md.pel * MD_STEP.length + md.step + 1) / (b.pelajaran.length * MD_STEP.length)) + '%';
     var h = '';
     if (md.step === 0){
