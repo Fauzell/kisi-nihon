@@ -1560,16 +1560,16 @@
   },
   {
    "kode": "A8",
-   "judul": "Bentuk できます (可能形)",
-   "tujuan": "Kamu bisa membuat bentuk できます dari bentuk ます untuk ketiga kelompok dan memakai が dengannya.",
+   "judul": "Bentuk できます dan bentuk られます",
+   "tujuan": "Kamu bisa membuat bentuk できます (bisa) dan bentuk られます (di-) dari bentuk ます, lalu membedakan keduanya.",
    "perlu": [
     "A1"
    ],
    "topik": "Minna Pel. 27",
    "pelajaran": [
     {
-     "judul": "Bentuk できます (可能形)",
-     "tujuan": "Kamu bisa membuat bentuk できます dari bentuk ます untuk ketiga kelompok dan memakai が dengannya.",
+     "judul": "Bentuk できます dan bentuk られます",
+     "tujuan": "Kamu bisa membuat bentuk できます (bisa) dan bentuk られます (di-) dari bentuk ます, lalu membedakan keduanya.",
      "istilah": [
       "運転",
       "泳ぐ",
@@ -1577,12 +1577,15 @@
       "見える",
       "聞こえる",
       "食べる",
-      "来る"
+      "来る",
+      "呼ぶ",
+      "叱る",
+      "褒める"
      ],
      "poin": [
-      "**Kelompok I:** kolom い → kolom え + ます (書{か}きます → 書{か}けます).",
-      "**Kelompok II:** ます → られます. **Kelompok III:** できます, 来{こ}られます.",
-      "Benda yang bisa dilakukan biasanya ditandai **が**: 日本語{にほんご}が話{はな}せます."
+      "**Kelompok I: kolom い → kolom え + ます** Hasilnya kata kerja Kelompok II yang baru.",
+      "**Kelompok II: ます → られます** Buang ます, tambah られます.",
+      "**Kelompok III: します → できます · 来{き}ます → 来{こ}られます** Dihafal."
      ],
      "pola": [
       {
@@ -1644,15 +1647,60 @@
         ]
        ],
        "w": "見{み}えます / 聞{き}こえます = terlihat / terdengar (sendiri), dibahas di Buku 2."
+      },
+      {
+       "r": "Bentuk られます I: kolom い → kolom あ + れます",
+       "a": "Di-/kena .... Pelaku ditandai に.",
+       "c": [
+        [
+         "呼{よ}びます → 呼{よ}ばれます",
+         "dipanggil"
+        ],
+        [
+         "叱{しか}ります → 叱{しか}られます",
+         "dimarahi"
+        ]
+       ],
+       "w": "い → わ: 言{い}います → 言{い}われます."
+      },
+      {
+       "r": "Bentuk られます II: ます → られます · III: されます / 来{こ}られます",
+       "a": "Buang ます, tambah られます.",
+       "c": [
+        [
+         "褒{ほ}めます → 褒{ほ}められます",
+         "dipuji"
+        ],
+        [
+         "招待{しょうたい}します → 招待{しょうたい}されます",
+         "diundang"
+        ]
+       ],
+       "w": "Bentuk られます II sama bentuknya dengan bentuk できます (食{た}べられます); lihat konteks."
+      },
+      {
+       "r": "Beda bentuk できます dan bentuk られます",
+       "a": "Kelompok II bentuknya sama: 食{た}べられます bisa \"bisa makan\" (できます) atau \"dimakan\" (られます). Lihat partikelnya: [orang]に + られます = di-; が + kemampuan = できます.",
+       "c": [
+        [
+         "私{わたし}は刺身{さしみ}が食{た}べられます。",
+         "Saya bisa makan sashimi. (できます)"
+        ],
+        [
+         "ケーキを弟{おとうと}に食{た}べられました。",
+         "Kue saya dimakan adik. (られます)"
+        ]
+       ],
+       "w": "Kelompok I jelas berbeda: 書{か}けます (bisa menulis) vs 書{か}かれます (ditulis)."
       }
      ],
      "situasi": {
-      "tanya": "Terjemahkan ke bahasa Jepang: \"Saya bisa berbahasa Jepang. Saya juga bisa menyetir mobil.\" Pakai: bentuk できます.",
-      "jawab": "日本語{にほんご}が話{はな}せます。車{くるま}の運転{うんてん}ができます。",
-      "alasan": "し → せ + ます; します → できます; objek pakai が.",
+      "tanya": "Terjemahkan ke bahasa Jepang: \"Saya bisa berbahasa Jepang. Kemarin saya dimarahi manajer.\" Pakai: bentuk できます · bentuk られます.",
+      "jawab": "日本語{にほんご}が話{はな}せます。昨日{きのう}、部長{ぶちょう}に叱{しか}られました。",
+      "alasan": "話{はな}します: し → せ + ます. 叱{しか}ります: り → ら + れます; pelaku ditandai に.",
       "terjemah": true,
-      "kalimat": "Saya bisa berbahasa Jepang. Saya juga bisa menyetir mobil.",
-      "petunjuk": "bentuk できます",
+      "kalimat": "Saya bisa berbahasa Jepang. Kemarin saya dimarahi manajer.",
+      "petunjuk": "bentuk できます · bentuk られます",
       "kata": [
        [
         "日本語{にほんご}",
@@ -1663,12 +1711,16 @@
         "berbicara"
        ],
        [
-        "車{くるま}",
-        "mobil"
+        "昨日{きのう}",
+        "kemarin"
        ],
        [
-        "運転{うんてん}します",
-        "menyetir"
+        "部長{ぶちょう}",
+        "manajer"
+       ],
+       [
+        "叱{しか}ります",
+        "memarahi"
        ]
       ]
      },
@@ -1693,12 +1745,27 @@
        "q": "「泳{およ}ぎます」の 可能形{かのうけい}は「泳{およ}ぎられます」。",
        "a": false,
        "why": "Kelompok I: ぎ → げ: 泳{およ}げます."
+      },
+      {
+       "q": "「呼{よ}びます」の 受身形{うけみけい}は「呼{よ}ばれます」。",
+       "a": true,
+       "why": "び → ば + れます."
+      },
+      {
+       "q": "「言{い}います」の 受身形{うけみけい}は「言{い}あれます」。",
+       "a": false,
+       "why": "い → わ: 言{い}われます."
+      },
+      {
+       "q": "「ケーキを 弟{おとうと}に 食{た}べられました」の 食{た}べられました は「bisa makan」の 意味{いみ}。",
+       "a": false,
+       "why": "Ada [orang]に: artinya \"dimakan\" (bentuk られます), bukan \"bisa\"."
       }
      ],
      "ringkas": [
-      "I: kolom い → kolom え + ます.",
-      "II: ます → られます. III: できます, 来{こ}られます.",
-      "Objeknya biasanya が."
+      "Kelompok I: kolom い → kolom え + ます",
+      "Kelompok II: ます → られます",
+      "Kelompok III: します → できます · 来{き}ます → 来{こ}られます"
      ],
      "kk": {
       "運転": [
@@ -1728,36 +1795,45 @@
       "来る": [
        "III",
        "来{き}ます"
+      ],
+      "呼ぶ": [
+       "I",
+       "呼{よ}びます"
+      ],
+      "叱る": [
+       "I",
+       "叱{しか}ります"
+      ],
+      "褒める": [
+       "II",
+       "褒{ほ}めます"
       ]
      }
     }
    ],
    "fungsi": [
-    "\"Bisa / dapat ...\": 話{はな}せます = bisa berbicara.",
+    "Dua bentuk yang mirip: できます = bisa, られます = di- / kena.",
     [
-     "Menyebut keahlian, misalnya saat wawancara kerja",
-     "Lebih pendek dari 〜ことができます"
+     "話{はな}せます = bisa berbicara (menyebut keahlian)",
+     "叱{しか}られました = dimarahi",
+     "Kelompok II bentuknya sama (食{た}べられます): bedakan dari partikelnya"
     ]
    ],
    "daftar": [
     [
-     "書{か}けます · 書{か}けません",
-     "bisa menulis · tidak bisa menulis"
+     "書{か}けます · 食{た}べられます · できます · 来{こ}られます",
+     "bisa ... (bentuk できます)"
     ],
     [
-     "食{た}べられます",
-     "bisa makan"
-    ],
-    [
-     "できます · 来{こ}られます",
-     "bisa melakukan · bisa datang"
+     "書{か}かれます · 食{た}べられます · されます · 来{こ}られます",
+     "di- ... (bentuk られます)"
     ]
    ]
   },
   {
    "kode": "A9",
-   "judul": "Bentuk よう, perintah, dan larangan",
-   "tujuan": "Kamu bisa membuat bentuk よう (意向形), bentuk perintah, dan bentuk larangan dari bentuk ます.",
+   "judul": "Bentuk よう (意向形)",
+   "tujuan": "Kamu bisa membuat bentuk よう dari bentuk ます untuk mengajak dan menyatakan niat.",
    "perlu": [
     "A1",
     "A5"
@@ -1765,8 +1841,8 @@
    "topik": "Minna Pel. 31, 33",
    "pelajaran": [
     {
-     "judul": "Bentuk よう, perintah, dan larangan",
-     "tujuan": "Kamu bisa membuat bentuk よう (意向形), bentuk perintah, dan bentuk larangan dari bentuk ます.",
+     "judul": "Bentuk よう (意向形)",
+     "tujuan": "Kamu bisa membuat bentuk よう dari bentuk ます untuk mengajak dan menyatakan niat.",
      "istilah": [
       "頑張る",
       "止める",
@@ -1778,9 +1854,8 @@
       "帰る"
      ],
      "poin": [
-      "**Bentuk よう** (ayo / niat): I kolom い → kolom お + う (飲{の}みます → 飲{の}もう); II ます → よう; III しよう, 来{こ}よう.",
-      "**Perintah:** I kolom い → kolom え (行{い}きます → 行{い}け); II ます → ろ; III しろ, 来{こ}い.",
-      "**Larangan:** bentuk kamus + な (入{はい}るな)."
+      "**Bentuk よう I: kolom い → kolom お + う** Arti: ayo ... (dengan teman) / aku mau ....",
+      "**Bentuk よう II: ます → よう · III: しよう / 来{こ}よう** Dipakai juga di 〜と思{おも}っています (niat), dibahas di Buku 2."
      ],
      "pola": [
       {
@@ -1812,36 +1887,6 @@
         ]
        ],
        "w": "見{み}ます → 見{み}よう, bukan 見{み}ろう."
-      },
-      {
-       "r": "Perintah: I kolom い → kolom え · II ます → ろ · III しろ / 来{こ}い",
-       "a": "Keras. Muncul di tanda, keadaan darurat, olahraga.",
-       "c": [
-        [
-         "止{と}まります → 止{と}まれ",
-         "berhenti!"
-        ],
-        [
-         "逃{に}げます → 逃{に}げろ",
-         "lari!"
-        ]
-       ],
-       "w": "Ke orang sehari-hari pakai [kata kerja-て]ください."
-      },
-      {
-       "r": "Larangan: [kata kerja bentuk kamus] + な",
-       "a": "Jangan ... (keras).",
-       "c": [
-        [
-         "入{はい}るな",
-         "dilarang masuk"
-        ],
-        [
-         "触{さわ}るな",
-         "jangan sentuh"
-        ]
-       ],
-       "w": "走{はし}るな = jangan lari, bukan \"larilah\"."
       }
      ],
      "situasi": {
@@ -1880,20 +1925,20 @@
        "why": "Kelompok II: 見{み}よう."
       },
       {
-       "q": "「走{はし}るな」は「走{はし}ってください」という 意味{いみ}。",
-       "a": false,
-       "why": "Larangan: jangan lari."
+       "q": "「帰{かえ}ります」の 意向形{いこうけい}は「帰{かえ}ろう」。",
+       "a": true,
+       "why": "り → ろ + う."
       },
       {
-       "q": "「止{と}まれ」は「止{と}まります」の 命令形{めいれいけい}。",
-       "a": true,
-       "why": "り → れ."
+       "q": "「します」の 意向形{いこうけい}は「すよう」。",
+       "a": false,
+       "why": "Kelompok III: しよう."
       }
      ],
      "ringkas": [
-      "Maksud: I kolom い → お + う; II よう; III しよう, 来{こ}よう.",
-      "Perintah: I kolom い → え; II ろ; III しろ, 来{こ}い.",
-      "Larangan: bentuk kamus + な."
+      "Kelompok I: kolom い → kolom お + う (行{い}こう).",
+      "Kelompok II: ます → よう (食{た}べよう). Kelompok III: しよう, 来{こ}よう.",
+      "Niat: [bentuk よう]と思{おも}っています."
      ],
      "kk": {
       "頑張る": [
@@ -1932,53 +1977,50 @@
     }
    ],
    "fungsi": [
-    "Ajakan, niat, perintah, dan larangan.",
+    "Ajakan dan niat versi santai.",
     [
      "行{い}こう = ayo pergi (ke teman)",
      "行{い}こうと思{おも}っています = saya berniat pergi",
-     "止{と}まれ / 入{はい}るな = tanda: berhenti / dilarang masuk"
+     "Versi sopan: 行{い}きましょう"
     ]
    ],
    "daftar": [
     [
-     "行{い}こう · 食{た}べよう · しよう · 来{こ}よう",
-     "ayo ... (bentuk よう)"
+     "行{い}こう · 帰{かえ}ろう",
+     "Kelompok I: kolom い → kolom お + う"
     ],
     [
-     "行{い}け · 食{た}べろ · しろ · 来{こ}い",
-     "... ! (perintah keras)"
+     "食{た}べよう",
+     "Kelompok II: ます → よう"
     ],
     [
-     "行{い}くな",
-     "jangan ...! (larangan keras)"
+     "しよう · 来{こ}よう",
+     "Kelompok III"
     ]
    ]
   },
   {
    "kode": "A10",
-   "judul": "Bentuk ば dan bentuk られます",
-   "tujuan": "Kamu bisa membuat bentuk ば (kalau) dan bentuk られます (di-) dari bentuk ます.",
+   "judul": "Bentuk ば",
+   "tujuan": "Kamu bisa membuat bentuk ば (kalau) dari kata kerja, kata sifat, dan kata benda.",
    "perlu": [
     "A1"
    ],
    "topik": "Minna Pel. 35, 37",
    "pelajaran": [
     {
-     "judul": "Bentuk ば dan bentuk られます",
-     "tujuan": "Kamu bisa membuat bentuk ば (kalau) dan bentuk られます (di-) dari bentuk ます.",
+     "judul": "Bentuk ば",
+     "tujuan": "Kamu bisa membuat bentuk ば (kalau) dari kata kerja, kata sifat, dan kata benda.",
      "istilah": [
-      "呼ぶ",
-      "叱る",
-      "褒める",
       "押す",
       "食べる",
       "する",
-      "来る"
+      "来る",
+      "高い"
      ],
      "poin": [
-      "**ば:** I kolom い → kolom え + ば (行{い}きます → 行{い}けば); II ます → れば; III すれば, 来{く}れば.",
-      "kata sifat-い: い → ければ; kata sifat-な / [benda]: なら.",
-      "**Bentuk られます:** I kolom い → kolom あ + れます (呼{よ}びます → 呼{よ}ばれます); II ます → られます; III されます, 来{こ}られます."
+      "**ば: I kolom い → kolom え + ば · II ます → れば · III すれば / 来{く}れば** Kalau ... (syarat).",
+      "**ば untuk kata sifat dan kata benda** kata sifat-い: い → ければ. kata sifat-な / [benda]: なら."
      ],
      "pola": [
       {
@@ -2010,45 +2052,15 @@
         ]
        ],
        "w": "いい → よければ."
-      },
-      {
-       "r": "Bentuk られます I: kolom い → kolom あ + れます",
-       "a": "Di-/kena .... Pelaku ditandai に.",
-       "c": [
-        [
-         "呼{よ}びます → 呼{よ}ばれます",
-         "dipanggil"
-        ],
-        [
-         "叱{しか}ります → 叱{しか}られます",
-         "dimarahi"
-        ]
-       ],
-       "w": "い → わ: 言{い}います → 言{い}われます."
-      },
-      {
-       "r": "Bentuk られます II: ます → られます · III: されます / 来{こ}られます",
-       "a": "Buang ます, tambah られます.",
-       "c": [
-        [
-         "褒{ほ}めます → 褒{ほ}められます",
-         "dipuji"
-        ],
-        [
-         "招待{しょうたい}します → 招待{しょうたい}されます",
-         "diundang"
-        ]
-       ],
-       "w": "Bentuk られます II sama bentuknya dengan bentuk できます (食{た}べられます); lihat konteks."
       }
      ],
      "situasi": {
-      "tanya": "Terjemahkan ke bahasa Jepang: \"Kalau tombol ini ditekan, pintunya terbuka. Saya dimarahi manajer.\" Pakai: bentuk ば · bentuk られます.",
-      "jawab": "このボタンを押{お}せば、ドアが開{あ}きます。部長{ぶちょう}に叱{しか}られました。",
-      "alasan": "押{お}します: し → せ + ば. 叱{しか}ります: り → ら + れます; pelaku ditandai に.",
+      "tanya": "Terjemahkan ke bahasa Jepang: \"Kalau tombol ini ditekan, pintunya terbuka. Kalau murah, saya beli.\" Pakai: bentuk ば.",
+      "jawab": "このボタンを押{お}せば、ドアが開{あ}きます。安{やす}ければ、買{か}います。",
+      "alasan": "押{お}します: し → せ + ば. kata sifat-い: い → ければ.",
       "terjemah": true,
-      "kalimat": "Kalau tombol ini ditekan, pintunya terbuka. Saya dimarahi manajer.",
-      "petunjuk": "bentuk ば · bentuk られます",
+      "kalimat": "Kalau tombol ini ditekan, pintunya terbuka. Kalau murah, saya beli.",
+      "petunjuk": "bentuk ば",
       "kata": [
        [
         "ボタン",
@@ -2067,56 +2079,39 @@
         "terbuka"
        ],
        [
-        "部長{ぶちょう}",
-        "manajer"
+        "安{やす}い",
+        "murah"
        ],
        [
-        "叱{しか}ります",
-        "memarahi"
+        "買{か}います",
+        "membeli"
        ]
       ]
      },
      "perintah": "Apakah pernyataan ini benar? ○ = benar, × = salah.",
      "cek": [
       {
-       "q": "「呼{よ}びます」の 受身形{うけみけい}は「呼{よ}ばれます」。",
-       "a": true,
-       "why": "び → ば + れます."
-      },
-      {
        "q": "「行{い}きます」の ば形{けい}は「行{い}けば」。",
        "a": true,
        "why": "き → け + ば."
       },
       {
-       "q": "「言{い}います」の 受身形{うけみけい}は「言{い}あれます」。",
-       "a": false,
-       "why": "い → わ: 言{い}われます."
-      },
-      {
        "q": "「来{き}ます」の ば形{けい}は「来{き}れば」。",
        "a": false,
        "why": "来{く}れば."
+      },
+      {
+       "q": "「高{たか}い」の ば形{けい}は「高{たか}ければ」。",
+       "a": true,
+       "why": "kata sifat-い: い → ければ."
       }
      ],
      "ringkas": [
-      "ば: I kolom い → え + ば; II れば; III すれば, 来{く}れば.",
-      "kata sifat-い ければ; kata sifat-な / [benda] なら.",
-      "Bentuk られます: I kolom い → あ + れます; II られます; III されます, 来{こ}られます."
+      "Kelompok I: kolom い → kolom え + ば (行{い}けば).",
+      "Kelompok II: ます → れば. Kelompok III: すれば, 来{く}れば.",
+      "kata sifat-い: い → ければ; kata sifat-な / [benda]: なら."
      ],
      "kk": {
-      "呼ぶ": [
-       "I",
-       "呼{よ}びます"
-      ],
-      "叱る": [
-       "I",
-       "叱{しか}ります"
-      ],
-      "褒める": [
-       "II",
-       "褒{ほ}めます"
-      ],
       "押す": [
        "I",
        "押{お}します"
@@ -2132,37 +2127,36 @@
       "来る": [
        "III",
        "来{き}ます"
+      ],
+      "高い": [
+       "い"
       ]
      }
     }
    ],
    "fungsi": [
-    "ば = \"kalau ...\"; bentuk られます = \"di- / kena ...\".",
+    "\"Kalau ..., (maka) ...\": syarat.",
     [
      "押{お}せば、開{あ}きます = kalau ditekan, terbuka",
-     "叱{しか}られました = dimarahi",
+     "安{やす}ければ、買{か}います = kalau murah, saya beli",
      "Sering ada di petunjuk mesin dan aturan kerja"
     ]
    ],
    "daftar": [
     [
      "行{い}けば · 食{た}べれば · すれば · 来{く}れば",
-     "kalau ..."
+     "kalau ... (kata kerja)"
     ],
     [
      "高{たか}ければ · 暇{ひま}なら",
      "kalau mahal · kalau senggang"
-    ],
-    [
-     "呼{よ}ばれます · 食{た}べられます · されます · 来{こ}られます",
-     "di- / kena ... (bentuk られます)"
     ]
    ]
   },
   {
    "kode": "A11",
-   "judul": "Bentuk させます (使役形)",
-   "tujuan": "Kamu bisa membuat bentuk させます dari bentuk ます dan memakainya di 〜させてください.",
+   "judul": "Bentuk させます dan bentuk perintah",
+   "tujuan": "Kamu bisa membuat bentuk させます dan bentuk perintah / larangan, lalu membedakan keduanya.",
    "perlu": [
     "A1",
     "A3"
@@ -2170,8 +2164,8 @@
    "topik": "Minna Pel. 48",
    "pelajaran": [
     {
-     "judul": "Bentuk させます (使役形)",
-     "tujuan": "Kamu bisa membuat bentuk させます dari bentuk ます dan memakainya di 〜させてください.",
+     "judul": "Bentuk させます dan bentuk perintah",
+     "tujuan": "Kamu bisa membuat bentuk させます dan bentuk perintah / larangan, lalu membedakan keduanya.",
      "istilah": [
       "手伝う",
       "休む",
@@ -2182,9 +2176,9 @@
       "来る"
      ],
      "poin": [
-      "**Kelompok I:** kolom い → kolom あ + せます (行{い}きます → 行{い}かせます).",
-      "**Kelompok II:** ます → させます. **Kelompok III:** させます, 来{こ}させます.",
-      "Arti: menyuruh / membiarkan orang lain .... Paling berguna di kerja: **[bentuk させます-て]ください** = izinkan saya ...."
+      "**Kelompok I: kolom い → kolom あ + せます** Menyuruh / membiarkan.",
+      "**Kelompok II: ます → させます · III: させます / 来{こ}させます** Buang ます, tambah させます.",
+      "**[orang]に[benda]を + bentuk させます · [orang]を + bentuk させます** Yang disuruh ditandai に (kalau ada を) atau を (kata kerja tanpa objek)."
      ],
      "pola": [
       {
@@ -2245,6 +2239,51 @@
         ]
        ],
        "w": "帰{かえ}らせてください = izinkan SAYA pulang."
+      },
+      {
+       "r": "Perintah: I kolom い → kolom え · II ます → ろ · III しろ / 来{こ}い",
+       "a": "Keras. Muncul di tanda, keadaan darurat, olahraga.",
+       "c": [
+        [
+         "止{と}まります → 止{と}まれ",
+         "berhenti!"
+        ],
+        [
+         "逃{に}げます → 逃{に}げろ",
+         "lari!"
+        ]
+       ],
+       "w": "Ke orang sehari-hari pakai [kata kerja-て]ください."
+      },
+      {
+       "r": "Larangan: [kata kerja bentuk kamus] + な",
+       "a": "Jangan ... (keras).",
+       "c": [
+        [
+         "入{はい}るな",
+         "dilarang masuk"
+        ],
+        [
+         "触{さわ}るな",
+         "jangan sentuh"
+        ]
+       ],
+       "w": "走{はし}るな = jangan lari, bukan \"larilah\"."
+      },
+      {
+       "r": "Beda bentuk perintah dan bentuk させます",
+       "a": "Perintah (行{い}け) = orang yang diajak bicara disuruh melakukan, nadanya keras. させます (行{い}かせます) = seseorang menyuruh atau membiarkan ORANG LAIN melakukan.",
+       "c": [
+        [
+         "早{はや}く行{い}け！",
+         "Cepat pergi! (kamu yang pergi)"
+        ],
+        [
+         "部長{ぶちょう}は田中{たなか}さんを行{い}かせました。",
+         "Manajer menyuruh Tanaka pergi."
+        ]
+       ],
+       "w": "Bentuknya mirip (行{い}け / 行{い}かせます), tapi yang melakukan berbeda."
       }
      ],
      "situasi": {
@@ -2294,12 +2333,27 @@
        "q": "「少{すこ}し 休{やす}ませてください」は、自分{じぶん}が 休{やす}みたい ときに 言{い}う。",
        "a": true,
        "why": "Artinya: izinkan saya istirahat sebentar."
+      },
+      {
+       "q": "「走{はし}るな」は「走{はし}ってください」という 意味{いみ}。",
+       "a": false,
+       "why": "Larangan: jangan lari."
+      },
+      {
+       "q": "「止{と}まれ」は「止{と}まります」の 命令形{めいれいけい}。",
+       "a": true,
+       "why": "り → れ."
+      },
+      {
+       "q": "「部長{ぶちょう}は 田中{たなか}さんを 行{い}かせました」 → 行{い}ったのは 田中{たなか}さん。",
+       "a": true,
+       "why": "させます: orang lain (田中{たなか}さん) yang pergi."
       }
      ],
      "ringkas": [
-      "I: kolom い → あ + せます (い → わ).",
-      "II: させます. III: させます, 来{こ}させます.",
-      "〜させてください = izinkan saya ...."
+      "Kelompok I: kolom い → kolom あ + せます",
+      "Kelompok II: ます → させます · III: させます / 来{こ}させます",
+      "[orang]に[benda]を + bentuk させます · [orang]を + bentuk させます"
      ],
      "kk": {
       "手伝う": [
@@ -2334,10 +2388,11 @@
     }
    ],
    "fungsi": [
-    "\"Menyuruh / membiarkan orang ...\".",
+    "Dua cara \"menyuruh\" yang berbeda.",
     [
-     "部長{ぶちょう}は私{わたし}に残業{ざんぎょう}させました = manajer menyuruh saya lembur",
-     "休{やす}ませてください = izinkan saya libur (paling sering dipakai di kerja)"
+     "Perintah: 行{い}け = kamu, pergi! (keras, sering di tanda)",
+     "させます: 行{い}かせます = menyuruh orang lain pergi",
+     "休{やす}ませてください = izinkan saya libur (paling sering di kerja)"
     ]
    ],
    "daftar": [
@@ -2356,6 +2411,14 @@
     [
      "休{やす}ませてください",
      "izinkan saya libur"
+    ],
+    [
+     "行{い}け · 食{た}べろ · しろ · 来{こ}い",
+     "... ! (perintah keras)"
+    ],
+    [
+     "行{い}くな",
+     "jangan ...! (larangan keras)"
     ]
    ]
   },
@@ -7754,9 +7817,9 @@
      ]
     }
    ],
-   "kel": "bentuk られます",
+   "kel": "pasif",
    "perlu": [
-    "A10"
+    "A8"
    ],
    "topik": "〜に〜 · 〜が〜 · 〜は〜から / で 作られます"
   },
@@ -9866,9 +9929,9 @@
    "jelas": "Bentuk ば berarti \"kalau ..., (maka) ...\": syarat yang harus terpenuhi. 押{お}せば = kalau ditekan. Kelompok I kolom い → kolom え + ば (行{い}きます → 行{い}けば), Kelompok II ます → れば, Kelompok III すれば, 来{く}れば; kata sifat-い: い → ければ. Untuk kata benda dipakai なら, yang juga berarti \"kalau soal ...\"."
   },
   {
-   "id": "bentuk られます",
+   "id": "pasif",
    "judul": "Bentuk られます",
-   "bentuk": "A10",
+   "bentuk": "A8",
    "jelas": "Bentuk られます (受身形{うけみけい}) berarti \"di-\" atau \"kena ...\": 呼{よ}ばれます = dipanggil, 叱{しか}られます = dimarahi. Orang yang melakukan ditandai に. Dibuat dari bentuk ます: Kelompok I kolom い → kolom あ + れます (呼{よ}びます → 呼{よ}ばれます; い → わ: 言{い}われます), Kelompok II ます → られます, Kelompok III されます, 来{こ}られます."
   },
   {
