@@ -191,7 +191,25 @@
      }
     }
    ],
-   "fungsi": "Bentuk ます adalah \"mode sopan\" kata kerja. Bahasa Jepang membedakan cara bicara ke orang yang dihormati dan ke teman; bentuk ます dipakai ke atasan, pelanggan, orang yang baru dikenal, dan hampir semua kalimat di ujian JFT memakainya. Bentuk ini juga jadi akar untuk membuat semua bentuk lain di Buku 1, karena itu cara menentukan kelompok kata kerja dipelajari di sini."
+   "fungsi": "Bentuk ます adalah \"mode sopan\" kata kerja. Bahasa Jepang membedakan cara bicara ke orang yang dihormati dan ke teman; bentuk ます dipakai ke atasan, pelanggan, orang yang baru dikenal, dan hampir semua kalimat di ujian JFT memakainya. Bentuk ini juga jadi akar untuk membuat semua bentuk lain di Buku 1, karena itu cara menentukan kelompok kata kerja dipelajari di sini.",
+   "daftar": [
+    [
+     "書{か}きます",
+     "menulis (sekarang / nanti)"
+    ],
+    [
+     "書{か}きません",
+     "tidak menulis"
+    ],
+    [
+     "書{か}きました",
+     "sudah menulis"
+    ],
+    [
+     "書{か}きませんでした",
+     "tidak menulis (lampau)"
+    ]
+   ]
   },
   {
    "kode": "A2",
@@ -213,7 +231,7 @@
      "poin": [
       "**kata sifat-い:** 高{たか}いです → 高{たか}くないです → 高{たか}かったです → 高{たか}くなかったです.",
       "**kata sifat-な** dan [benda]: 静{しず}かです → 静{しず}かじゃありません → 静{しず}かでした → 静{しず}かじゃありませんでした.",
-      "**Sambung:** 高{たか}くて / 静{しず}かで. **Berubah:** 高{たか}くなります / 静{しず}かになります."
+      "**Sambung:** 高{たか}くて / 静{しず}かで. **Keterangan:** 高{たか}く / 静{しず}かに. **Berubah:** 高{たか}くなります / 静{しず}かになります."
      ],
      "pola": [
       {
@@ -232,8 +250,23 @@
        "w": "いい berubah dari よい: よくない, よかった. Bukan いくない."
       },
       {
-       "r": "kata sifat-な: じゃありません · でした · じゃありませんでした",
-       "a": "Kata sifatnya tetap; yang berubah bagian belakang, sama seperti kata benda.",
+       "r": "Bentuk sopan lengkap kata sifat-い",
+       "a": "Ada dua cara menyangkal yang artinya sama: 〜くないです (lebih sering diucapkan) dan 〜くありません (lebih formal).",
+       "c": [
+        [
+         "高{たか}くないです = 高{たか}くありません",
+         "tidak mahal"
+        ],
+        [
+         "高{たか}くなかったです = 高{たか}くありませんでした",
+         "dulu tidak mahal"
+        ]
+       ],
+       "w": "Lampau sangkal: くなかった, bukan くないでした."
+      },
+      {
+       "r": "kata sifat-な: じゃない · じゃありません · でした · じゃありませんでした",
+       "a": "Kata sifatnya tetap; yang berubah bagian belakang, sama seperti kata benda. じゃない = santai, じゃありません = sopan.",
        "c": [
         [
          "この町{まち}は静{しず}かじゃありません。",
@@ -275,6 +308,21 @@
         ]
        ],
        "w": "Kata benda juga: 春{はる}になりました (sudah musim semi)."
+      },
+      {
+       "r": "Bentuk lain: 〜ければ / 〜なら · 〜そう",
+       "a": "Kalau: 安{やす}ければ / 暇{ひま}なら (Buku 1 Bab 10). Kelihatannya: 高{たか}そう / 静{しず}かそう (Buku 2).",
+       "c": [
+        [
+         "安{やす}ければ、買{か}います。",
+         "Kalau murah, saya beli."
+        ],
+        [
+         "このかばんは高{たか}そうです。",
+         "Tas ini kelihatannya mahal."
+        ]
+       ],
+       "w": "いい → よければ, よさそう."
       }
      ],
      "situasi": {
@@ -324,12 +372,17 @@
        "q": "「暑{あつ}い」は「暑{あつ}いになります」に なる。",
        "a": false,
        "why": "kata sifat-い: 暑{あつ}くなります."
+      },
+      {
+       "q": "「高{たか}い」の 過去{かこ}の 否定{ひてい}は「高{たか}くないでした」。",
+       "a": false,
+       "why": "Lampau sangkal: 高{たか}くなかったです / 高{たか}くありませんでした."
       }
      ],
      "ringkas": [
-      "kata sifat-い: くない · かった · くなかった (いい → よ…).",
-      "kata sifat-な: じゃありません · でした; di depan benda + な.",
-      "くて / で = dan; くなります / になります = menjadi."
+      "kata sifat-い: くない(です) / くありません · かった · くなかった (いい → よ…).",
+      "kata sifat-な: じゃない / じゃありません · でした · じゃありませんでした; di depan benda + な.",
+      "くて / で = dan; く / に + kata kerja; くなります / になります = menjadi."
      ],
      "kk": {
       "新しい": [
@@ -353,7 +406,61 @@
      }
     }
    ],
-   "fungsi": "Kata sifat menjelaskan keadaan benda atau orang (mahal, tenang, bersih). Dalam bahasa Jepang, kata sifat ikut berubah waktu seperti kata kerja: 高{たか}い (mahal) → 高{たか}かった (dulu mahal). Ada dua jenis dengan cara berubah yang berbeda: kata sifat-い berubah di ujungnya, kata sifat-な tetap dan dibantu kata di belakangnya."
+   "fungsi": "Kata sifat menjelaskan keadaan benda atau orang (mahal, tenang, bersih). Dalam bahasa Jepang, kata sifat ikut berubah waktu seperti kata kerja: 高{たか}い (mahal) → 高{たか}かった (dulu mahal). Ada dua jenis dengan cara berubah yang berbeda: kata sifat-い berubah di ujungnya, kata sifat-な tetap dan dibantu kata di belakangnya.",
+   "daftar": [
+    [
+     "高{たか}い(です)",
+     "mahal"
+    ],
+    [
+     "高{たか}くない(です) / 高{たか}くありません",
+     "tidak mahal"
+    ],
+    [
+     "高{たか}かった(です)",
+     "dulu mahal"
+    ],
+    [
+     "高{たか}くなかった(です) / 高{たか}くありませんでした",
+     "dulu tidak mahal"
+    ],
+    [
+     "高{たか}くて",
+     "mahal, dan ..."
+    ],
+    [
+     "高{たか}く + kata kerja · 高{たか}くなります",
+     "dengan mahal · jadi mahal"
+    ],
+    [
+     "静{しず}かだ / 静{しず}かです",
+     "tenang"
+    ],
+    [
+     "静{しず}かじゃない / 静{しず}かじゃありません",
+     "tidak tenang"
+    ],
+    [
+     "静{しず}かだった / 静{しず}かでした",
+     "dulu tenang"
+    ],
+    [
+     "静{しず}かじゃなかった / 静{しず}かじゃありませんでした",
+     "dulu tidak tenang"
+    ],
+    [
+     "静{しず}かで",
+     "tenang, dan ..."
+    ],
+    [
+     "静{しず}かに + kata kerja · 静{しず}かになります",
+     "dengan tenang · jadi tenang"
+    ],
+    [
+     "静{しず}かな + [benda]",
+     "... yang tenang"
+    ]
+   ]
   },
   {
    "kode": "A3",
@@ -530,7 +637,29 @@
      }
     }
    ],
-   "fungsi": "Bentuk て berfungsi seperti kata sambung \"lalu / terus\". 起{お}きて、食{た}べます = bangun, terus makan. Selain menyambung, bentuk て jadi colokan untuk banyak pola: + ください jadi permintaan (tolong ...), + います jadi \"sedang ...\", + もいいですか jadi minta izin. Karena dipakai di banyak pola, bentuk て sering disebut bentuk terpenting di tingkat dasar."
+   "fungsi": "Bentuk て berfungsi seperti kata sambung \"lalu / terus\". 起{お}きて、食{た}べます = bangun, terus makan. Selain menyambung, bentuk て jadi colokan untuk banyak pola: + ください jadi permintaan (tolong ...), + います jadi \"sedang ...\", + もいいですか jadi minta izin. Karena dipakai di banyak pola, bentuk て sering disebut bentuk terpenting di tingkat dasar.",
+   "daftar": [
+    [
+     "書{か}いて · 急{いそ}いで",
+     "Kelompok I: き → いて, ぎ → いで"
+    ],
+    [
+     "飲{の}んで · 待{ま}って · 話{はな}して",
+     "Kelompok I: み・び・に → んで, い・ち・り → って, し → して"
+    ],
+    [
+     "行{い}って",
+     "pengecualian"
+    ],
+    [
+     "食{た}べて",
+     "Kelompok II"
+    ],
+    [
+     "して · 来{き}て",
+     "Kelompok III"
+    ]
+   ]
   },
   {
    "kode": "A4",
@@ -702,7 +831,25 @@
      }
     }
    ],
-   "fungsi": "Bentuk ない berarti \"tidak\" dalam gaya santai: 行{い}かない = nggak pergi. Fungsinya untuk menyangkal saat bicara dengan teman, dan jadi dasar pola larangan (〜ないでください = jangan ...), kewajiban (〜なければなりません = harus ...), dan \"tidak perlu\" (〜なくてもいいです)."
+   "fungsi": "Bentuk ない berarti \"tidak\" dalam gaya santai: 行{い}かない = nggak pergi. Fungsinya untuk menyangkal saat bicara dengan teman, dan jadi dasar pola larangan (〜ないでください = jangan ...), kewajiban (〜なければなりません = harus ...), dan \"tidak perlu\" (〜なくてもいいです).",
+   "daftar": [
+    [
+     "書{か}かない",
+     "tidak menulis (Kelompok I)"
+    ],
+    [
+     "食{た}べない",
+     "tidak makan (Kelompok II)"
+    ],
+    [
+     "しない · 来{こ}ない",
+     "tidak melakukan · tidak datang (Kelompok III)"
+    ],
+    [
+     "ない",
+     "tidak ada (dari あります)"
+    ]
+   ]
   },
   {
    "kode": "A5",
@@ -879,7 +1026,21 @@
      }
     }
    ],
-   "fungsi": "Bentuk kamus adalah bentuk asli kata kerja yang tercantum di kamus. Artinya sama dengan ます, hanya tanpa nada sopan. Fungsinya: dipakai dengan teman, dan dipakai di tengah kalimat sebelum kata seperti こと (bisa ...), 前{まえ}に (sebelum ...), つもり (berniat ...). Kalau mencari arti kata di kamus atau aplikasi, yang dicari adalah bentuk ini."
+   "fungsi": "Bentuk kamus adalah bentuk asli kata kerja yang tercantum di kamus. Artinya sama dengan ます, hanya tanpa nada sopan. Fungsinya: dipakai dengan teman, dan dipakai di tengah kalimat sebelum kata seperti こと (bisa ...), 前{まえ}に (sebelum ...), つもり (berniat ...). Kalau mencari arti kata di kamus atau aplikasi, yang dicari adalah bentuk ini.",
+   "daftar": [
+    [
+     "書{か}く",
+     "menulis (Kelompok I)"
+    ],
+    [
+     "食{た}べる",
+     "makan (Kelompok II)"
+    ],
+    [
+     "する · 来{く}る",
+     "melakukan · datang (Kelompok III)"
+    ]
+   ]
   },
   {
    "kode": "A6",
@@ -1045,7 +1206,29 @@
      }
     }
    ],
-   "fungsi": "Bentuk た berarti \"sudah / dulu\" dalam gaya santai: 食{た}べた = udah makan. Fungsinya untuk bercerita kejadian lampau dengan teman, dan dipakai di pola pengalaman (〜たことがあります = pernah ...), saran (〜たほうがいい = sebaiknya ...), dan \"kalau / setelah\" (〜たら)."
+   "fungsi": "Bentuk た berarti \"sudah / dulu\" dalam gaya santai: 食{た}べた = udah makan. Fungsinya untuk bercerita kejadian lampau dengan teman, dan dipakai di pola pengalaman (〜たことがあります = pernah ...), saran (〜たほうがいい = sebaiknya ...), dan \"kalau / setelah\" (〜たら).",
+   "daftar": [
+    [
+     "書{か}いた",
+     "sudah menulis"
+    ],
+    [
+     "飲{の}んだ",
+     "sudah minum"
+    ],
+    [
+     "食{た}べた",
+     "sudah makan"
+    ],
+    [
+     "した · 来{き}た",
+     "sudah melakukan · sudah datang"
+    ],
+    [
+     "書{か}かなかった",
+     "tidak menulis (lampau)"
+    ]
+   ]
   },
   {
    "kode": "A7",
@@ -1209,7 +1392,25 @@
      }
     }
    ],
-   "fungsi": "Bentuk biasa adalah gaya bicara santai untuk semua jenis kata, seperti beda \"Saya sudah makan\" dan \"Aku udah makan\". Selain untuk teman, bentuk biasa wajib dipakai di dalam banyak pola walaupun kalimatnya sopan, misalnya 〜と思{おも}います (saya pikir ...) dan 〜かもしれません (mungkin ...)."
+   "fungsi": "Bentuk biasa adalah gaya bicara santai untuk semua jenis kata, seperti beda \"Saya sudah makan\" dan \"Aku udah makan\". Selain untuk teman, bentuk biasa wajib dipakai di dalam banyak pola walaupun kalimatnya sopan, misalnya 〜と思{おも}います (saya pikir ...) dan 〜かもしれません (mungkin ...).",
+   "daftar": [
+    [
+     "行{い}く · 行{い}かない · 行{い}った · 行{い}かなかった",
+     "kata kerja"
+    ],
+    [
+     "高{たか}い · 高{たか}くない · 高{たか}かった · 高{たか}くなかった",
+     "kata sifat-い"
+    ],
+    [
+     "暇{ひま}だ · 暇{ひま}じゃない · 暇{ひま}だった · 暇{ひま}じゃなかった",
+     "kata sifat-な"
+    ],
+    [
+     "雨{あめ}だ · 雨{あめ}じゃない · 雨{あめ}だった · 雨{あめ}じゃなかった",
+     "kata benda"
+    ]
+   ]
   },
   {
    "kode": "A8",
@@ -1375,7 +1576,21 @@
      }
     }
    ],
-   "fungsi": "Bentuk bisa menyatakan kemampuan atau kemungkinan: \"bisa / dapat ...\". 話{はな}せます = bisa berbicara. Artinya sama dengan 〜ことができます, tapi lebih pendek dan lebih sering dipakai sehari-hari, termasuk saat wawancara kerja untuk menyebut keahlian."
+   "fungsi": "Bentuk bisa menyatakan kemampuan atau kemungkinan: \"bisa / dapat ...\". 話{はな}せます = bisa berbicara. Artinya sama dengan 〜ことができます, tapi lebih pendek dan lebih sering dipakai sehari-hari, termasuk saat wawancara kerja untuk menyebut keahlian.",
+   "daftar": [
+    [
+     "書{か}けます · 書{か}けません",
+     "bisa menulis · tidak bisa menulis"
+    ],
+    [
+     "食{た}べられます",
+     "bisa makan"
+    ],
+    [
+     "できます · 来{こ}られます",
+     "bisa melakukan · bisa datang"
+    ]
+   ]
   },
   {
    "kode": "A9",
@@ -1534,7 +1749,21 @@
      }
     }
    ],
-   "fungsi": "Bentuk maksud menyatakan ajakan atau niat: \"ayo ...\" ke teman (行{い}こう) dan \"aku berniat ...\" (行{い}こうと思{おも}っています). Bentuk perintah dan larangan adalah bentuk paling tegas; jarang dipakai ke orang, tapi sering ada di tanda: 止{と}まれ (berhenti), 入{はい}るな (dilarang masuk). Di ujian JFT, kamu perlu mengenali artinya saat membaca."
+   "fungsi": "Bentuk maksud menyatakan ajakan atau niat: \"ayo ...\" ke teman (行{い}こう) dan \"aku berniat ...\" (行{い}こうと思{おも}っています). Bentuk perintah dan larangan adalah bentuk paling tegas; jarang dipakai ke orang, tapi sering ada di tanda: 止{と}まれ (berhenti), 入{はい}るな (dilarang masuk). Di ujian JFT, kamu perlu mengenali artinya saat membaca.",
+   "daftar": [
+    [
+     "行{い}こう · 食{た}べよう · しよう · 来{こ}よう",
+     "ayo ... (bentuk maksud)"
+    ],
+    [
+     "行{い}け · 食{た}べろ · しろ · 来{こ}い",
+     "... ! (perintah keras)"
+    ],
+    [
+     "行{い}くな",
+     "jangan ...! (larangan keras)"
+    ]
+   ]
   },
   {
    "kode": "A10",
@@ -1703,7 +1932,21 @@
      }
     }
    ],
-   "fungsi": "Bentuk ば menyatakan syarat: \"kalau ..., (maka) ...\". 押{お}せば、開{あ}きます = kalau ditekan, terbuka. Bentuk pasif menyatakan \"di- / kena ...\", yaitu kejadian dilihat dari sisi yang mengalami: 叱{しか}られました = dimarahi. Keduanya sering muncul di petunjuk mesin, aturan kerja, dan cerita kejadian."
+   "fungsi": "Bentuk ば menyatakan syarat: \"kalau ..., (maka) ...\". 押{お}せば、開{あ}きます = kalau ditekan, terbuka. Bentuk pasif menyatakan \"di- / kena ...\", yaitu kejadian dilihat dari sisi yang mengalami: 叱{しか}られました = dimarahi. Keduanya sering muncul di petunjuk mesin, aturan kerja, dan cerita kejadian.",
+   "daftar": [
+    [
+     "行{い}けば · 食{た}べれば · すれば · 来{く}れば",
+     "kalau ..."
+    ],
+    [
+     "高{たか}ければ · 暇{ひま}なら",
+     "kalau mahal · kalau senggang"
+    ],
+    [
+     "呼{よ}ばれます · 食{た}べられます · されます · 来{こ}られます",
+     "di- / kena ... (pasif)"
+    ]
+   ]
   },
   {
    "kode": "A11",
@@ -1869,7 +2112,25 @@
      }
     }
    ],
-   "fungsi": "Bentuk suruh menyatakan \"menyuruh / membiarkan orang lain ...\": 部長{ぶちょう}は私{わたし}に残業{ざんぎょう}させました = manajer menyuruh saya lembur. Di tempat kerja, bentuk ini paling sering dipakai dalam ungkapan sopan 〜させてください = izinkan saya ... (休{やす}ませてください = izinkan saya libur)."
+   "fungsi": "Bentuk suruh menyatakan \"menyuruh / membiarkan orang lain ...\": 部長{ぶちょう}は私{わたし}に残業{ざんぎょう}させました = manajer menyuruh saya lembur. Di tempat kerja, bentuk ini paling sering dipakai dalam ungkapan sopan 〜させてください = izinkan saya ... (休{やす}ませてください = izinkan saya libur).",
+   "daftar": [
+    [
+     "行{い}かせます",
+     "menyuruh / membiarkan pergi"
+    ],
+    [
+     "食{た}べさせます",
+     "menyuruh makan"
+    ],
+    [
+     "させます · 来{こ}させます",
+     "menyuruh melakukan · menyuruh datang"
+    ],
+    [
+     "休{やす}ませてください",
+     "izinkan saya libur"
+    ]
+   ]
   },
   {
    "kode": "B1",

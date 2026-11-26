@@ -501,6 +501,11 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .md-fb b,.md-fb span{display:block}
 .md-fb .ok{color:var(--good)}
 .md-fb .ng{color:var(--bad)}
+.md-step .md-daftar{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.md-daftar li{display:grid;gap:2px;padding:var(--s-2) 0;border-top:1px solid var(--line)}
+.md-daftar li:first-child{border-top:0}
+.md-daftar span{font:500 var(--t-md)/1.9 var(--f-jp)}
+.md-daftar small{color:var(--muted);font-size:var(--t-sm)}
 .md-fungsi{display:grid;gap:var(--s-1);padding:var(--s-3);border-radius:var(--r-1);background:var(--bg)}
 .md-fungsi p{margin:0;line-height:1.8}
 .md-kk{margin:var(--s-2) 0 0;font-family:var(--f-head);font-weight:800;letter-spacing:.03em;color:var(--acc);font-size:var(--t-sm)}
@@ -2450,6 +2455,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     if (md.step === 0){
       h = '<p class="md-lead" data-no-i18n>' + esc(p.tujuan) + '</p>'
         + (b.fungsi ? '<div class="md-fungsi"><p class="md-muted">Untuk apa bentuk ini?</p><p data-no-i18n>' + mdBold(b.fungsi) + '</p></div>' : '')
+        + (b.daftar ? '<p class="md-muted">Perubahan bentuk di bab ini</p><ul class="md-daftar" data-no-i18n>' + b.daftar.map(function(x){ return '<li><span lang="ja">' + vkFuri(x[0]) + '</span><small>' + esc(x[1]) + '</small></li>'; }).join('') + '</ul><p class="md-hint">Cara mengubahnya dijelaskan di langkah 3.</p>' : '')
         + (b.tujuan !== p.tujuan ? '<p class="md-muted">Bab ini</p><p data-no-i18n>' + esc(b.tujuan) + '</p>' : '')
         + (b.perlu && b.perlu.length ? '<p class="md-muted">Pelajari dulu</p><ul class="md-perlu" data-no-i18n>' + b.perlu.map(function(k){ var x = mdBab(k), pr = mdProg()[mdPK(k)] || {}; return x ? '<li>' + esc(mdBuku(k) + ' · Bab ' + mdNo(k).bab + ' · ' + x.judul) + (pr.tuntas ? ' ✓' : '') + '</li>' : ''; }).join('') + '</ul>' : '');
     } else if (md.step === 1){

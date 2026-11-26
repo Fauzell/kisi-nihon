@@ -72,6 +72,7 @@ const web = {
     if (o.buka) {
       o.pelajaran = b.pelajaran;
       if (b.fungsi) o.fungsi = b.fungsi;
+      if (b.daftar) o.daftar = b.daftar;
       o.kata = kata.map((k) => istilah.get(k));
     }
     return o;
