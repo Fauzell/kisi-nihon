@@ -1,0 +1,151 @@
+{
+  "judul": "Perjalanan Pengembangan KISI NIHON",
+  "deskripsi": "Catatan terbuka mengenai perkembangan platform pembelajaran bahasa Jepang dan persiapan kerja ke Jepang.",
+  "diperbarui": "2026-11-29",
+  "status": {
+    "tersedia": "Sudah tersedia",
+    "perlu-audit": "Perlu pemeriksaan",
+    "prototipe": "Prototipe",
+    "direncanakan": "Direncanakan"
+  },
+  "kelompok": [
+    {
+      "id": "fondasi",
+      "nama": "Website dan fondasi",
+      "deskripsi": "Infrastruktur, tampilan, dan fondasi teknis KISI NIHON.",
+      "pekerjaan": [
+        {
+          "nama": "Website publik",
+          "status": "tersedia",
+          "catatan": "Website statis berbasis HTML, CSS, dan JavaScript sudah tersedia."
+        },
+        {
+          "nama": "Sistem desain",
+          "status": "tersedia",
+          "catatan": "Sistem desain bersama tersedia melalui kisi.css."
+        },
+        {
+          "nama": "Landing page",
+          "status": "perlu-audit",
+          "catatan": "Halaman utama sudah dibuat. Pengujian visual dan responsivitas masih perlu dilakukan."
+        },
+        {
+          "nama": "Proses build dan deploy",
+          "status": "perlu-audit",
+          "catatan": "Build lokal berhasil. Konsistensi lingkungan Node.js 22 dan pengujian hasil deploy masih perlu diverifikasi."
+        }
+      ]
+    },
+    {
+      "id": "pembelajaran",
+      "nama": "Materi pembelajaran",
+      "deskripsi": "Materi bahasa Jepang umum dan materi persiapan kerja bidang SSW.",
+      "pekerjaan": [
+        {
+          "nama": "Materi JFT-Basic A2",
+          "status": "tersedia",
+          "catatan": "Sumber materi dan struktur modul tersedia. Pemeriksaan isi dan kesesuaian dokumentasi masih diperlukan."
+        },
+        {
+          "nama": "Data kosakata",
+          "status": "tersedia",
+          "catatan": "Data kosakata tersedia untuk materi umum dan beberapa modul pembelajaran."
+        },
+        {
+          "nama": "Modul Ground Handling",
+          "status": "perlu-audit",
+          "catatan": "Rancangan dan modul pilot tersedia. Cakupan serta ketepatan istilah masih perlu diperiksa."
+        },
+        {
+          "nama": "Modul Perawatan Mobil",
+          "status": "perlu-audit",
+          "catatan": "Rancangan dan modul pilot tersedia. Pemeriksaan sumber dan istilah teknis masih diperlukan."
+        },
+        {
+          "nama": "Materi bidang SSW lainnya",
+          "status": "direncanakan",
+          "catatan": "Pengembangan dilakukan bertahap sesuai prioritas dan ketersediaan materi terverifikasi."
+        },
+        {
+          "nama": "Pemeriksaan kualitas materi Jepang",
+          "status": "perlu-audit",
+          "catatan": "Furigana, arti, istilah, fakta teknis, dan keaslian materi perlu diperiksa sebelum diterbitkan."
+        }
+      ]
+    },
+    {
+      "id": "simulasi",
+      "nama": "Simulasi dan latihan",
+      "deskripsi": "Fitur latihan dan simulasi ujian untuk membantu proses belajar.",
+      "pekerjaan": [
+        {
+          "nama": "Simulasi JFT-Basic A2",
+          "status": "perlu-audit",
+          "catatan": "Aplikasi simulasi CBT sudah tersedia. Alur ujian dan pengalaman pengguna masih perlu diuji."
+        },
+        {
+          "nama": "Bank soal latihan",
+          "status": "perlu-audit",
+          "catatan": "Data soal tersedia. Kualitas, ketepatan jawaban, dan pembahasan perlu diperiksa."
+        },
+        {
+          "nama": "Pencatatan progres belajar",
+          "status": "tersedia",
+          "catatan": "Sebagian progres latihan disimpan secara lokal pada perangkat pengguna."
+        }
+      ]
+    },
+    {
+      "id": "sistem",
+      "nama": "Sistem dan pengelolaan",
+      "deskripsi": "Pengembangan layanan akun, pengelolaan materi, dan infrastruktur platform.",
+      "pekerjaan": [
+        {
+          "nama": "Dashboard admin",
+          "status": "prototipe",
+          "catatan": "Prototipe tersedia dan belum ditayangkan. Fitur pengelolaan data dan autentikasi server belum tersedia."
+        },
+        {
+          "nama": "Login akun Google",
+          "status": "direncanakan",
+          "catatan": "Autentikasi server belum diimplementasikan."
+        },
+        {
+          "nama": "Database dan backend",
+          "status": "direncanakan",
+          "catatan": "Belum tersedia sebagai layanan backend terintegrasi."
+        },
+        {
+          "nama": "Pembatasan perangkat dan sesi pengguna",
+          "status": "direncanakan",
+          "catatan": "Memerlukan autentikasi dan pengelolaan sesi di sisi server."
+        },
+        {
+          "nama": "Pemantauan aktivitas pengguna",
+          "status": "direncanakan",
+          "catatan": "Memerlukan sistem pencatatan aktivitas dengan kebijakan privasi yang jelas."
+        },
+        {
+          "nama": "Pembayaran dan pengelolaan paket",
+          "status": "direncanakan",
+          "catatan": "Integrasi pembayaran dan validasi transaksi di sisi server belum tersedia."
+        },
+        {
+          "nama": "Perlindungan materi melalui server",
+          "status": "direncanakan",
+          "catatan": "Materi berbayar nantinya perlu dikendalikan melalui server, bukan hanya disembunyikan di browser."
+        },
+        {
+          "nama": "Module Builder",
+          "status": "direncanakan",
+          "catatan": "Sistem pembuatan modul terintegrasi belum tersedia."
+        },
+        {
+          "nama": "Alur pemeriksaan dan publikasi materi",
+          "status": "direncanakan",
+          "catatan": "Direncanakan sebagai proses semiotomatis dengan persetujuan admin sebelum materi diterbitkan."
+        }
+      ]
+    }
+  ]
+}

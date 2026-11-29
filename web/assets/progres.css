@@ -1,0 +1,46 @@
+/* Halaman progres pengembangan KISI NIHON */
+.progress-shell{max-width:var(--max-site)}
+.progress-main{width:100%;max-width:var(--max-site);margin:0 auto;padding-bottom:var(--s-7)}
+.progress-main .page-title{margin-bottom:var(--s-2)}
+.progress-home{min-height:var(--tap);display:inline-flex;align-items:center;padding-inline:var(--s-3);border:1px solid var(--dark-line);border-radius:var(--r-pill);color:var(--on-dark);font-size:var(--t-xs);font-weight:700;text-decoration:none;white-space:nowrap}
+.progress-home:hover{background:var(--dark2)}
+.progress-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:var(--s-2)}
+.progress-stat{min-width:0;padding:var(--s-3);border:1px solid var(--line);border-radius:var(--r-2);background:var(--card)}
+.progress-stat strong{display:block;font:800 var(--t-2xl)/1.15 var(--f-head);color:var(--ink);font-variant-numeric:tabular-nums}
+.progress-stat span{display:block;margin-top:var(--s-1);color:var(--muted);font-size:var(--t-xs);line-height:1.4}
+.progress-groups{display:grid;gap:var(--s-4)}
+.progress-group{overflow:hidden;border:1px solid var(--line);border-radius:var(--r-2);background:var(--card)}
+.progress-group-head{padding:var(--s-4);border-bottom:1px solid var(--line)}
+.progress-group-head h2{margin:0;color:var(--ink);font:800 var(--t-lg)/1.3 var(--f-head)}
+.progress-group-head p{margin:var(--s-1) 0 0;color:var(--muted);font-size:var(--t-xs)}
+.progress-items{display:grid}
+.progress-item{display:flex;align-items:flex-start;justify-content:space-between;gap:var(--s-3);padding:var(--s-3) var(--s-4)}
+.progress-item+.progress-item{border-top:1px solid var(--line)}
+.progress-item-copy{min-width:0}
+.progress-item h3{margin:0;color:var(--ink);font-size:var(--t-sm);font-weight:700;line-height:1.4}
+.progress-item p{margin:var(--s-1) 0 0;color:var(--muted);font-size:var(--t-xs);line-height:1.55}
+.progress-status{flex:none;max-width:46%;padding:var(--s-1) var(--s-2);border:1px solid var(--line);border-radius:var(--r-pill);background:var(--bg);color:var(--muted);font-size:10px;font-weight:700;line-height:1.35;text-align:center}
+.progress-status[data-status="tersedia"]{border-color:transparent;background:var(--good-bg);color:var(--good)}
+.progress-status[data-status="perlu-audit"]{border-color:transparent;background:var(--bad-bg);color:var(--bad)}
+.progress-status[data-status="prototipe"]{background:var(--sunken);color:var(--ink2)}
+.progress-status[data-status="direncanakan"]{border-style:dashed;background:transparent;color:var(--muted)}
+.progress-updated{margin:0;color:var(--muted);font-size:var(--t-xs);text-align:right}
+.progress-loading,.progress-error{margin:0;padding:var(--s-4);border:1px solid var(--line);border-radius:var(--r-2);background:var(--card);color:var(--muted);font-size:var(--t-sm)}
+.progress-error{border-color:var(--bad);color:var(--bad)}
+.progress-footer{display:flex;justify-content:space-between;gap:var(--s-3);padding:var(--s-4);border-top:1px solid var(--dark-line);background:var(--dark);color:var(--on-dark2);font-size:var(--t-xs)}
+.progress-footer a{color:var(--on-dark);font-weight:800;text-decoration:none}
+.progress-teaser{display:flex;flex-direction:column;gap:var(--s-4);padding-block:0 clamp(56px,9vw,96px)}
+.progress-teaser-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:var(--s-3)}
+.progress-teaser-link{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap);padding:0 var(--s-4);border:1px solid var(--line3);border-radius:var(--r-pill);color:var(--ink);font-size:var(--t-sm);font-weight:700;text-decoration:none}
+.progress-teaser-link:hover{background:var(--sunken)}
+@media(min-width:680px){
+  .progress-main{padding:var(--s-6) var(--s-5) var(--s-7)}
+  .progress-summary{gap:var(--s-3)}
+  .progress-stat{padding:var(--s-4)}
+  .progress-item{padding-inline:var(--s-5)}
+  .progress-footer{padding-inline:max(var(--s-5),calc((100% - var(--max-site))/2))}
+}
+@media(prefers-reduced-motion:no-preference){
+  .progress-stat,.progress-group{transition:border-color .18s ease}
+  .progress-stat:hover,.progress-group:hover{border-color:var(--line3)}
+}
