@@ -1032,7 +1032,6 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       <h2 class="section-title" id="pf-s8">Progres belajar</h2>
       <h3 class="pf-h3">Kosakata</h3>
       <div class="panel pf-list" id="pf-kata"></div>
-      <p class="pf-note">Dikuasai = dijawab benar di 3 hari berbeda berturut-turut. Salah mengulang dari awal.</p>
       <h3 class="pf-h3" id="pf-md-h" hidden>Modul</h3>
       <div class="panel pf-list" id="pf-modul" hidden></div>
     </section>
@@ -1781,13 +1780,13 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   });
   /* ---------- Profil: nama dan email nanti dari akun Google (Tahap 2); data lembar hasil dari perangkat ini ---------- */
   function pfProgres(){
-    var m = vkMap(), sec = document.getElementById('pf-kata-sec'), T = function(x){ return window.KN ? KN.t(x) : x; };
+    var m = vkMap(), sec = document.getElementById('pf-kata-sec');
     var idx = {}, tot = { 5: 0, 4: 0 }, dk = { 5: 0, 4: 0 }, n = Object.keys(m).length;
     VK.forEach(function(it){ idx[vkHash(it)] = it.l; if (it.l === 5 || it.l === 4) tot[it.l]++; });
     Object.keys(m).forEach(function(k){ if ((idx[k] === 5 || idx[k] === 4) && m[k][0] >= VK_KUASAI) dk[idx[k]]++; });
     function pct(a, b){ return b ? Math.min(100, Math.round(a / b * 100)) : 0; }
-    function baris(nama, ket, p){
-      return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + nama + '</span><small>' + ket + '</small><span class="pf-bar" aria-hidden="true"><i style="width:' + p + '%"></i></span></span><span class="pf-v pf-pct" data-no-i18n>' + p + '%</span></div>';
+    function baris(nama, p){
+      return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + nama + '</span><span class="pf-bar" aria-hidden="true"><i style="width:' + p + '%"></i></span></span><span class="pf-v pf-pct" data-no-i18n>' + p + '%</span></div>';
     }
     var P = mdProg(), own = akList(), rows = [];
     Object.keys(MD_JUMLAH).forEach(function(b){
@@ -1798,11 +1797,11 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       var milik = Object.keys(AK_BIDANG).filter(function(x){ return AK_BIDANG[x] === b && own.indexOf(x) >= 0; }).length;
       if (!ada && !milik) return;
       selesai = Math.min(selesai, jml);
-      rows.push(baris(esc(MD_JUDUL[b][0]), T(selesai + ' dari ' + jml + ' bab selesai'), pct(selesai, jml)));
+      rows.push(baris(esc(MD_JUDUL[b][0]), pct(selesai, jml)));
     });
     sec.hidden = !(n || rows.length);
     document.getElementById('pf-kata').innerHTML = [[5, 'JLPT N5'], [4, 'JLPT N4']].map(function(x){
-      return baris(x[1], T(dk[x[0]] + ' dari ' + tot[x[0]] + ' kata dikuasai'), pct(dk[x[0]], tot[x[0]]));
+      return baris(x[1], pct(dk[x[0]], tot[x[0]]));
     }).join('');
     document.getElementById('pf-modul').innerHTML = rows.join('');
     document.getElementById('pf-modul').hidden = document.getElementById('pf-md-h').hidden = !rows.length;
