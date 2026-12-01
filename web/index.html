@@ -1019,6 +1019,11 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       <a href="#e" class="pf-edit">Ubah</a>
     </section>
 
+    <section class="pf-sec" aria-labelledby="pf-s7" id="pf-milik-sec" hidden>
+      <h2 class="section-title" id="pf-s7">Paket milikmu</h2>
+      <div class="panel pf-list" id="pf-milik"></div>
+    </section>
+
     <section class="pf-sec" aria-labelledby="pf-s2">
       <h2 class="section-title" id="pf-s2">Riwayat latihan</h2>
       <div class="panel pf-empty">
@@ -1373,7 +1378,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 
     <section aria-labelledby="vk-akses" style="display:flex;flex-direction:column;gap:6px">
       <h2 class="section-title" id="vk-akses">Akses Anda</h2>
-      <div class="vk-list">
+      <div class="vk-list" id="vk-akses-list">
         <a href="x/?d" class="vk-item">
           <span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/><path d="M8 21h8"/></svg></span>
           <span class="t"><b>Demo</b><small id="demo-info">2 paket · 12 soal/paket · 15 menit</small></span>
@@ -1712,11 +1717,45 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     auErr.hidden = true;
     kisiAkun.google().catch(function(){ auGalat('Belum bisa masuk dengan Google. Cek koneksimu, lalu coba lagi.'); });
   });
+  /* ---------- Akses yang dibeli (tabel entitlements di server, terhubung ke akun Google) ----------
+     Produk: jft = Akses JFT-Basic A2, ssw:<bidang> = Paket Materi bidang itu. Salinan di perangkat (kisi-akses) hanya
+     mempercepat tampilan; yang membuka materi berbayar tetap server (RLS di tabel modul_bab). */
+  var AK_BIDANG = { 'jft': 'JFT', 'ssw:koukuu': '航空', 'ssw:jidousha': '自動車整備' };
+  var AK_NAMA = { 'jft': 'JFT-Basic A2', 'ssw:koukuu': 'Penerbangan', 'ssw:jidousha': 'Perawatan Mobil' };
+  function akList(){ return window.KISI_PROTOTIPE || !window.kisiAkun ? [] : kisiAkun.aksesLokal(); }
+  function akPaint(){
+    var own = akList(), tk = document.getElementById('vk-terkunci'), al = document.getElementById('vk-akses-list');
+    var box = document.getElementById('pf-milik'), sec = document.getElementById('pf-milik-sec');
+    sec.hidden = !own.length;
+    box.innerHTML = own.map(function(k){
+      return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + esc(AK_NAMA[k] || k) + '</span><small>Akses selamanya</small></span><span class="pf-v"><span class="pill on">Dimiliki</span></span></div>';
+    }).join('');
+    if (!own.length) return;
+    var demo = al.querySelector('a[href="x/?d"]'), ikJft = demo ? demo.querySelector('.vk-ico').innerHTML : '';
+    if (demo) demo.hidden = true;                       /* Demo hanya untuk yang belum membeli apa pun */
+    [].slice.call(tk.querySelectorAll('.vk-item')).forEach(function(it){
+      var jp = it.querySelector('small[lang="ja"]'), kode = it.getAttribute('href') === 'x/' ? 'jft'
+        : Object.keys(AK_BIDANG).filter(function(k){ return jp && AK_BIDANG[k] === jp.textContent; })[0];
+      if (!kode || own.indexOf(kode) < 0) return;
+      it.classList.remove('locked'); it.setAttribute('href', kode === 'jft' ? 'x/' : '#m');
+      it.querySelector('.vk-ico').innerHTML = kode === 'jft' ? ikJft : MD_TAS;
+      var pill = it.querySelector('.pill'); pill.textContent = 'Dimiliki'; pill.className = 'pill on';
+      al.appendChild(it);
+    });
+    [].slice.call(document.querySelectorAll('#md-gratis [data-md]')).forEach(function(a){
+      var k = Object.keys(AK_BIDANG).filter(function(x){ return AK_BIDANG[x] === a.getAttribute('data-md'); })[0];
+      if (k && own.indexOf(k) >= 0){ var pl = a.querySelector('.pill'); pl.textContent = 'Dimiliki'; }
+    });
+    [].slice.call(document.querySelectorAll('#md-terkunci [data-md]')).forEach(function(a){
+      var k = Object.keys(AK_BIDANG).filter(function(x){ return AK_BIDANG[x] === a.getAttribute('data-md'); })[0];
+      if (k && own.indexOf(k) >= 0) a.remove();
+    });
+  }
   /* Saat halaman dibuka: pulihkan sesi Google (atau tukar kode setelah kembali dari Google), lalu daftarkan perangkat */
   if (!window.KISI_PROTOTIPE) kisiAkun.mulai().then(function(r){
     if (r.masuk){
       auSet(true); auGated = false; pfPaint();
-      kisiAkun.sinkron(r.uid).then(pfPaint);
+      kisiAkun.sinkron(r.uid).then(function(){ pfPaint(); akPaint(); });
       if (location.hash === '' || location.hash === '#masuk' || location.hash === '#daftar') location.hash = '#b';
       else route();
     } else {
@@ -2596,6 +2635,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     });
   }
 
+  if (!window.KISI_PROTOTIPE && window.kisiAkun && kisiAkun.punyaToken()) akPaint();   /* setelah semua daftar dibuat */
   route();
 })();
 </script>

@@ -7,6 +7,9 @@ window.KN_DATA = function(tr){
     // --- Modul SSW ---
     ['Belum bisa masuk dengan Google. Cek koneksimu, lalu coba lagi.','Googleでログインできませんでした。接続を確認して、もう一度お試しください。','Could not sign in with Google. Check your connection and try again.'],
     ['Akun ini sedang dipakai di perangkat lain. Pindah perangkat baru bisa 30 hari sekali.','このアカウントは別の端末で使用中です。端末の変更は30日に1回までです。','This account is in use on another device. You can switch devices once every 30 days.'],
+    ['Dimiliki','購入済み','Owned'],
+    ['Paket milikmu','あなたのパック','Your packages'],
+    ['Akses selamanya','ずっと利用可能','Lifetime access'],
     ['Latihan semua istilah','すべての用語を練習する','Practice all terms'], ['Ketuk bab untuk melihat istilahnya.','章をタップすると用語が見られます。','Tap a chapter to see its terms.'],
     ['Mulai pelajaran','レッスンを始める','Start lesson'], ['Ulangi pelajaran','レッスンをもう一度','Repeat lesson'],
     ['Ketuk istilah untuk melihat asal kata dan contoh.','用語をタップすると語源と例文が見られます。','Tap a term to see its origin and an example.'],

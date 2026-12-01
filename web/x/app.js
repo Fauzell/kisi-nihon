@@ -17,6 +17,8 @@ function flipTheme(e){const b=e&&e.currentTarget;const go=()=>{const dk=rt.datas
 document.getElementById("thg").onclick=flipTheme;
 const cnt=p=>(p.s||[]).reduce((a,b)=>a+(b?b.length:0),0);
 let cur,set,name,S={};
+/* akses yang dibeli akun ini (salinan dari server, diperbarui saat halaman dibuka) */
+const OWN=()=>window.kisiAkun&&!window.KISI_PROTOTIPE?kisiAkun.aksesLokal():[];
 function home(f=""){
  clearInterval(S.tid);app.className="";
  app.innerHTML=`<div class="page-title"><span class="kicker">JFT-Basic A2 · <span lang="ja">模擬試験</span></span>${DEMO?`<h1>Demo Simulasi JFT</h1><p>Versi singkat dengan sistem yang sama: 4 sesi · 15 menit · pembahasan dan terjemahan Indonesia</p>`:`<h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p>`}</div>${(()=>{const v=loadSave(),e=v&&P.find(x=>x.n===v.p);return e&&e.demo&&DEMO?`<div class="rsm"><b>Simulasi ${v.p} belum selesai</b><small>Sesi ${v.x+1} · soal ${v.c+1}</small><div class="cb"><button class="btn" id="rs">Lanjutkan</button><button class="btn ghost" id="rd">Hapus</button></div></div>`:""})()}<h2 class="section-title">Pilih paket soal</h2><input id="s" aria-label="Cari nama paket" placeholder="Cari nama paket..." value="${f}"><div class="grid"></div>`;
@@ -24,7 +26,7 @@ function home(f=""){
  P.forEach(p=>{if(!!p.demo!==DEMO||!p.n.toLowerCase().includes(f.toLowerCase()))return;
   /* Simulasi lengkap berbayar (seperti SSW): paket tampil terkunci tapi bisa diklik. Yang gratis hanya Demo,
      untuk pengguna yang belum membeli akses atau paket apa pun. Cek pembeli dilakukan di server (Tahap 2). */
-  const n=p.on?p.jumlah:0,paid=!p.demo,b=document.createElement("button");b.className="pk"+(paid&&n?" locked":"");b.disabled=!n;
+  const n=p.on?p.jumlah:0,paid=!p.demo&&!OWN().includes("jft"),b=document.createElement("button");b.className="pk"+(paid&&n?" locked":"");b.disabled=!n;
   b.innerHTML=`<span class="tag">${p.demo?"DEMO":"JFT"}</span><b>${p.n}</b><small>${n?(p.demo?n+" soal · "+MENIT(p)+" menit":n+" soal · Berbayar"):"Segera hadir"}</small>`;
   b.onclick=()=>paid?locked(p):go(p);g.append(b)});
  const rs=document.getElementById("rs");if(rs){rs.onclick=resume;document.getElementById("rd").onclick=()=>{clearSave();home()}}
@@ -258,7 +260,9 @@ else loadIndex().then(()=>{
  /* ?d=1: langsung ke aturan Demo ke-1 (urutan di index.json), tanpa daftar pilihan paket.
     ?paket=Nama: alamat lama, tetap didukung */
  const dn=+Q.get("d"),want=Q.get("paket"),p=dn>0?P.filter(x=>x.demo&&x.on)[dn-1]:want&&P.find(x=>x.n===want&&!!x.demo===DEMO&&x.on);
- if(p)go(p);else home()}).catch(()=>{app.innerHTML=`<div class="page-title"><span class="kicker">JFT-Basic A2 · <span lang="ja">模擬試験</span></span><h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p></div><div class="rsm"><b>Daftar paket soal gagal dimuat</b><small>Buka lewat alamat web (http/https), bukan langsung dari file. Lalu muat ulang halaman.</small></div>`});
+  if(p)go(p);else home();
+ /* muat ulang daftar bila akses akun berubah (mis. baru dibuka pemilik) dan layar masih daftar paket */
+ if(window.kisiAkun&&!window.KISI_PROTOTIPE&&kisiAkun.punyaToken()){const a0=JSON.stringify(OWN());kisiAkun.akses().then(a=>{if(a&&JSON.stringify(a)!==a0&&!cur&&!p&&!S.pl)home()})}}).catch(()=>{app.innerHTML=`<div class="page-title"><span class="kicker">JFT-Basic A2 · <span lang="ja">模擬試験</span></span><h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p></div><div class="rsm"><b>Daftar paket soal gagal dimuat</b><small>Buka lewat alamat web (http/https), bukan langsung dari file. Lalu muat ulang halaman.</small></div>`});
 
 /* tombol kembali di kepala halaman: selalu ke menu Latihan (../#l) */
 (()=>{const b=document.getElementById("knback");if(!b)return;b.onclick=()=>{location.href="../#l"}})();

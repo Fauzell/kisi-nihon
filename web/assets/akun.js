@@ -51,7 +51,7 @@ window.kisiAkun = (function(){
   }
 
   /* ---- sinkron data profil: lembar hasil (terenkripsi di server) dan kemajuan modul ---- */
-  var LOKAL = ['kisi-lembar', 'kisi-modul'], KL = ['nama', 'negara', 'lahir', 'jk', 'lokasi'];
+  var LOKAL = ['kisi-lembar', 'kisi-modul', 'kisi-akses'], KL = ['nama', 'negara', 'lahir', 'jk', 'lokasi'];
   var tunda = null;
   function baca(k){ try { return JSON.parse(localStorage.getItem(k)) || {}; } catch(e){ return {}; } }
   function tulis(k, o){ try { if (Object.keys(o).length) localStorage.setItem(k, JSON.stringify(o)); else localStorage.removeItem(k); } catch(e){} }
@@ -99,13 +99,27 @@ window.kisiAkun = (function(){
         if (JSON.stringify(g) !== JSON.stringify(sm)) kerja.push(c.rpc('data_simpan', { p_kunci: 'modul', p_nilai: g }));
         return Promise.all(kerja);
       });
-    }).catch(function(){});
+    }).then(akses).catch(function(){});
   }
 
   /* Isi modul berbayar: server hanya memberi baris bila akun punya akses paketnya (RLS). Gagal = null. */
   function modul(bidang){
     return muat().then(function(c){ return c.from('modul_bab').select('kode,isi').eq('bidang', bidang); })
       .then(function(r){ return r && !r.error ? (r.data || []) : null; }).catch(function(){ return null; });
+  }
+
+  /* ---- akses yang dibeli: baris milik akun ini di tabel entitlements; salinan di perangkat hanya untuk tampilan cepat ---- */
+  function aksesLokal(){ try { return JSON.parse(localStorage.getItem('kisi-akses')) || []; } catch(e){ return []; } }
+  function akses(){
+    if (!siap()) return Promise.resolve(null);
+    return muat().then(function(c){ return c.from('entitlements').select('product,expires_at,revoked_at'); })
+      .then(function(r){
+        if (!r || r.error) return null;
+        var now = Date.now();
+        var a = (r.data || []).filter(function(x){ return !x.revoked_at && (!x.expires_at || Date.parse(x.expires_at) > now); }).map(function(x){ return x.product; });
+        try { localStorage.setItem('kisi-akses', JSON.stringify(a)); } catch(e){}
+        return a;
+      }).catch(function(){ return null; });
   }
 
   function google(){
@@ -145,5 +159,5 @@ window.kisiAkun = (function(){
       .then(function(c){ return c.auth.signOut(); }).catch(function(){}).then(function(){ if (aman) hapusLokal(); });
   }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, rest: URL + '/rest/v1/', key: KEY };
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, rest: URL + '/rest/v1/', key: KEY };
 })();
