@@ -17,15 +17,17 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const SRC = path.join(ROOT, 'web'), OUT = path.join(ROOT, 'dist');
 const KEY = 1 + crypto.randomInt(126);   /* kunci baru setiap build */
 
-/* jumlah bab tiap modul di web/index.html (MD_JUMLAH, dipakai Profil untuk persen) harus sama dengan datanya */
+/* jumlah bab tiap modul (MD_JUMLAH di web/index.html dan web/admin/index.html, dipakai untuk persen) harus sama dengan datanya */
 {
-  const html = fs.readFileSync(path.join(SRC, 'index.html'), 'utf8');
-  const lit = (nama) => { const m = new RegExp('var ' + nama + ' = (\\{[\\s\\S]*?\\});').exec(html); if (!m) throw new Error(nama + ' tidak ditemukan di web/index.html'); return Function('return ' + m[1])(); };
-  const J = lit('MD_JUMLAH'), F = lit('MD_FILES');
-  for (const [bidang, [berkas, nama]] of Object.entries(F)) {
-    const ctx = {}; vm.createContext(ctx); vm.runInContext(fs.readFileSync(path.join(SRC, berkas), 'utf8'), ctx);
-    const n = ctx[nama].bab.length;
-    if (J[bidang] !== n) throw new Error(`MD_JUMLAH["${bidang}"] = ${J[bidang]} tetapi ${berkas} punya ${n} bab. Perbarui MD_JUMLAH di web/index.html.`);
+  const lit = (html, nama) => { const m = new RegExp('var ' + nama + ' = (\\{[\\s\\S]*?\\});').exec(html); if (!m) throw new Error(nama + ' tidak ditemukan'); return Function('return ' + m[1])(); };
+  const F = lit(fs.readFileSync(path.join(SRC, 'index.html'), 'utf8'), 'MD_FILES');
+  for (const halaman of ['index.html', 'admin/index.html']) {
+    const J = lit(fs.readFileSync(path.join(SRC, halaman), 'utf8'), 'MD_JUMLAH');
+    for (const [bidang, [berkas, nama]] of Object.entries(F)) {
+      const ctx = {}; vm.createContext(ctx); vm.runInContext(fs.readFileSync(path.join(SRC, berkas), 'utf8'), ctx);
+      const n = ctx[nama].bab.length;
+      if (J[bidang] !== n) throw new Error(`${halaman}: MD_JUMLAH["${bidang}"] = ${J[bidang]} tetapi ${berkas} punya ${n} bab. Perbarui MD_JUMLAH.`);
+    }
   }
 }
 

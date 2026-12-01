@@ -644,6 +644,12 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .au-google{min-height:48px;display:flex;align-items:center;justify-content:center;gap:var(--s-2);border:1.5px solid var(--line3);border-radius:var(--r-1);background:var(--surface);color:var(--ink);font:600 var(--t-sm) var(--f-body);cursor:pointer}
 .au-note{margin:0;text-align:center;font-size:var(--t-xs);color:var(--muted)}
 .au-err{color:var(--bad)}
+.ovl{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:var(--s-4);background:var(--shadow)}
+.ovl[hidden]{display:none}
+.ovl-box{width:min(100%,var(--max-app));background:var(--card);color:var(--ink);border-radius:var(--r-3);padding:var(--s-5);display:grid;gap:var(--s-3)}
+.ovl-box h2{margin:0;font:800 var(--t-lg)/1.2 var(--f-head);letter-spacing:.03em}
+.ovl-box p{margin:0}
+.ovl-note{font-size:var(--t-sm);color:var(--muted)}
 .pf-h3{margin:var(--s-4) 0 var(--s-2);font:700 var(--t-sm) var(--f-body);color:var(--muted)}
 .pf-pct{font:800 var(--t-lg) var(--f-head);color:var(--ink)}
 .pf-bar{display:block;height:6px;margin-top:var(--s-2);border-radius:var(--r-pill);background:var(--line);overflow:hidden}
@@ -1251,6 +1257,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
         <p>Situs ini masih versi uji coba. Login dengan Google sudah aktif, pembayaran belum aktif. Fitur dan isi dapat berubah sewaktu-waktu.</p>
         <h3>5. Pembelian Paket Materi (nanti)</h3>
         <p>Harga sekali bayar dengan akses selamanya: JFT-Basic A2 Rp35.000, 1 bidang SSW Rp40.000, Paket JFT + 1 bidang SSW Rp60.000, Paket 2 bidang SSW Rp70.000. Cara bayar dan ketentuan pengembalian dana ([KETENTUAN PENGEMBALIAN DANA]) diumumkan di halaman ini sebelum pembelian dibuka.</p>
+        <h3>5a. Aturan akun dan pemblokiran</h3>
+        <p>Satu akun hanya untuk satu orang dan satu perangkat pada satu waktu. Berbagi akun, menyalin atau menyebarkan materi, menguras isi situs secara otomatis, dan menyalahgunakan formulir Saran dan masukan adalah pelanggaran. Pelanggaran pertama mendapat peringatan di akunmu; pelanggaran berikutnya membuat akun diblokir. Kalau merasa keliru, hubungi Tim KISI NIHON untuk peninjauan ulang.</p>
       </div>
     </section>
 
@@ -1266,7 +1274,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
         <h3>9. Layanan pihak ketiga</h3>
         <p>Situs berjalan di server milik pengelola (VPS) yang mencatat data teknis seperti alamat IP untuk keamanan dan operasional. Masuk dengan Google diproses oleh Google dan Supabase. Semua kode dan huruf dimuat dari server situs ini sendiri, tanpa layanan pihak ketiga lain. Situs ini tidak memakai iklan dan tidak memakai pelacak analitik.</p>
         <h3>10. Data akunmu di server</h3>
-        <p>Nama, email, perangkat yang sedang dipakai untuk masuk, dan kemajuan belajarmu disimpan di Supabase dengan server di Singapura. Data lembar hasil (nama sesuai paspor, kewarganegaraan, tanggal lahir, jenis kelamin, lokasi ujian) hanya tersimpan bila kamu mengisinya sendiri, dan disimpan terenkripsi. Satu akun hanya bisa dipakai di satu perangkat pada satu waktu; pindah perangkat dibatasi satu kali per 30 hari. Pemrosesan data ini mengikuti Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.</p>
+        <p>Nama, email, perangkat yang sedang dipakai untuk masuk, dan kemajuan belajarmu disimpan di Supabase dengan server di Singapura. Data lembar hasil (nama sesuai paspor, kewarganegaraan, tanggal lahir, jenis kelamin, lokasi ujian) hanya tersimpan bila kamu mengisinya sendiri, dan disimpan terenkripsi. Satu akun hanya bisa dipakai di satu perangkat pada satu waktu; pindah perangkat dibatasi satu kali per 30 hari. Pengelola dapat melihat email, perangkat, akses paket, skor simulasi, dan kemajuan belajarmu lewat panel admin untuk membantu pengguna dan memantau pelanggaran; setiap tindakan admin tercatat, dan data lembar hasil yang terenkripsi tidak ditampilkan di panel admin. Pemrosesan data ini mengikuti Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.</p>
         <h3>11. Hak-mu</h3>
         <p>Kamu berhak meminta salinan, perbaikan, atau penghapusan data yang pernah kamu kirim. Hubungi Tim KISI NIHON lewat formulir Saran dan masukan di menu Profil (isi email jika ingin dibalas).</p>
       </div>
@@ -1603,6 +1611,14 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 </div>
 
 <div class="toast" id="toast" role="status" hidden></div>
+<div class="ovl" id="peringatan" role="alertdialog" aria-modal="true" aria-labelledby="pg-h" hidden>
+  <div class="ovl-box">
+    <h2 id="pg-h">Peringatan dari admin</h2>
+    <p id="pg-isi" data-no-i18n></p>
+    <p class="ovl-note">Pelanggaran berikutnya akan membuat akunmu diblokir.</p>
+    <button type="button" class="prem-btn" id="pg-ok">Mengerti</button>
+  </div>
+</div>
 
 <script src="assets/lindung.js"></script>
 <script src="assets/akun.js"></script>
@@ -1776,16 +1792,23 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       if (k && own.indexOf(k) >= 0) a.remove();
     });
   }
+  document.getElementById('pg-ok').addEventListener('click', function(){ document.getElementById('peringatan').hidden = true; kisiAkun.bacaPeringatan(); });
   /* Saat halaman dibuka: pulihkan sesi Google (atau tukar kode setelah kembali dari Google), lalu daftarkan perangkat */
   if (!window.KISI_PROTOTIPE) kisiAkun.mulai().then(function(r){
     if (r.masuk){
       auSet(true); auGated = false; pfPaint();
+      kisiAkun.statusAkun().then(function(st){
+        if (!st || !st.pesan) return;
+        document.getElementById('pg-isi').textContent = st.pesan; document.getElementById('peringatan').hidden = false;
+        document.getElementById('pg-ok').focus();
+      });
       kisiAkun.sinkron(r.uid).then(function(){ pfPaint(); akPaint(); try { vkQuotaPaint(); vkHub.refresh(); pfProgres(); } catch(e){} });
       if (location.hash === '' || location.hash === '#masuk' || location.hash === '#daftar') location.hash = '#b';
       else route();
     } else {
       auSet(false);
       if (r.perangkat === 'blocked'){ location.hash = '#masuk'; auGalat('Akun ini sedang dipakai di perangkat lain. Pindah perangkat baru bisa 30 hari sekali.'); }
+      else if (r.perangkat === 'diblokir'){ location.hash = '#masuk'; auGalat('Akunmu diblokir karena melanggar Syarat penggunaan. Kalau merasa keliru, hubungi pengelola KISI NIHON.'); }
       else if (AU_LOCK.indexOf(location.hash) >= 0) route();
     }
   });

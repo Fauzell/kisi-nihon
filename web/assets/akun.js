@@ -182,6 +182,12 @@ window.kisiAkun = (function(){
     tundaK = setTimeout(function(){ muat().then(function(c){ return c.rpc('kuota_catat', { p_hari: h, p_n: n }); }).catch(function(){}); }, 1500);
   }
 
+  /* status akun: peringatan admin yang belum dibaca */
+  function statusAkun(){
+    return muat().then(function(c){ return c.rpc('akun_status'); }).then(function(r){ return r && !r.error ? r.data : null; }).catch(function(){ return null; });
+  }
+  function bacaPeringatan(){ return muat().then(function(c){ return c.rpc('akun_peringatan_baca'); }).catch(function(){}); }
+
   function google(){
     return muat().then(function(c){
       return c.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname + '#b' } });
@@ -199,7 +205,7 @@ window.kisiAkun = (function(){
         return c.rpc('register_device', { p_hash: idPerangkat(), p_label: labelPerangkat() }).then(function(d){
           var m = s.user.user_metadata || {};
           var hasil = d.error ? 'error' : d.data;
-          if (hasil === 'blocked') return c.auth.signOut().then(function(){ return { masuk: false, perangkat: 'blocked' }; });
+          if (hasil === 'blocked' || hasil === 'diblokir') return c.auth.signOut().then(function(){ return { masuk: false, perangkat: hasil }; });
           return { masuk: true, uid: s.user.id, perangkat: hasil, nama: m.full_name || m.name || '', email: s.user.email || '' };
         });
       });
@@ -221,5 +227,5 @@ window.kisiAkun = (function(){
       .then(function(c){ return c.auth.signOut(); }).catch(function(){}).then(function(){ if (aman) hapusLokal(); });
   }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, riwayat: riwayat, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, rest: URL + '/rest/v1/', key: KEY };
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, riwayat: riwayat, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, rest: URL + '/rest/v1/', key: KEY };
 })();

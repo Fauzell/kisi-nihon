@@ -22,6 +22,7 @@ Disallow: /
 
 User-agent: *
 Disallow: /x/data/
+Disallow: /admin/
 Allow: /
 
 Sitemap: https://kisinihon.my.id/sitemap.xml

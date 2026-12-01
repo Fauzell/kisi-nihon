@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Admin · KISI NIHON</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#171717">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/outfit-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/kisi.css">
+<style>
+.adm-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s-2)}
+.adm-stat{padding:var(--s-3);display:grid;gap:var(--s-1)}
+.adm-stat b{font:800 var(--t-xl)/1 var(--f-head)}
+.adm-stat span{font-size:var(--t-xs);color:var(--muted)}
+.adm-list{display:grid;gap:var(--s-2)}
+.adm-row{display:flex;justify-content:space-between;align-items:center;gap:var(--s-3);padding:var(--s-3);min-height:var(--tap);border:1px solid var(--line);border-radius:var(--r-1);background:var(--card);color:var(--ink);text-align:left;font:inherit;cursor:pointer;width:100%}
+.adm-row>span:first-child{flex:1;min-width:0}
+.adm-row small{display:block;color:var(--muted);font-size:var(--t-xs)}
+.adm-box{display:grid;gap:var(--s-3)}
+.adm-in{width:100%;min-height:var(--tap);padding:0 var(--s-3);border:1px solid var(--line3);border-radius:var(--r-1);background:var(--card);color:var(--ink);font:inherit}
+.adm-btn{min-height:var(--tap);padding:0 var(--s-4);border:0;border-radius:var(--r-1);background:var(--red);color:var(--on-dark);font:700 var(--t-md) var(--f-body);cursor:pointer}
+.adm-btn.ghost{background:transparent;border:1px solid var(--line3);color:var(--ink)}
+.adm-btn.bahaya{background:var(--bad)}
+.adm-btn[disabled]{opacity:.5}
+.adm-act{display:flex;flex-wrap:wrap;gap:var(--s-2)}
+.adm-bar{display:block;height:6px;margin-top:var(--s-2);border-radius:var(--r-pill);background:var(--line);overflow:hidden}
+.adm-bar i{display:block;height:100%;background:var(--good)}
+.adm-pct{font:800 var(--t-lg) var(--f-head)}
+.adm-msg{margin:0;font-size:var(--t-sm);color:var(--muted)}
+.adm-err{color:var(--bad)}
+.adm-qr{width:min(100%,220px);justify-self:center;background:var(--card)}
+.adm-sec{display:grid;gap:var(--s-2)}
+.adm-tab{width:100%;border-collapse:collapse;font-size:var(--t-sm)}
+.adm-tab td{padding:var(--s-1) var(--s-2);border-bottom:1px solid var(--line)}
+</style>
+</head>
+<body class="app">
+<div class="app-shell">
+<header class="app-head">
+  <div class="in">
+    <span class="brand">
+      <svg class="kn-mark" viewBox="18 8 64 84" aria-hidden="true"><path fill="#F3EFE6" fill-rule="evenodd" d="M18 8H82V92H18Z M27 16H73V44H27Z M27 52H73V84H27Z"/><path fill="#A52A32" d="M36 42A14 14 0 0 1 64 42Z"/></svg>
+      <svg class="kn-wm" viewBox="0 0 4221 1652" aria-hidden="true"><defs><path id="kn-p" fill="currentColor" d="M85 0V-688H288V-354L662 -688H919L605 -404L926 0H674L455 -282L288 -147V0ZM1046 0V-688H1249V0ZM1796 12Q1712 12 1639 2Q1566 -8 1511 -33Q1456 -58 1425 -103Q1394 -148 1394 -217Q1394 -219 1394 -222Q1394 -225 1395 -228H1595Q1594 -224 1593.5 -220Q1593 -216 1593 -211Q1593 -180 1616.5 -162.5Q1640 -145 1682 -138Q1724 -131 1781 -131Q1804 -131 1828.5 -132.5Q1853 -134 1876 -137.5Q1899 -141 1917.5 -148Q1936 -155 1946.5 -165.5Q1957 -176 1957 -192Q1957 -213 1934.5 -225.5Q1912 -238 1872.5 -245.5Q1833 -253 1784.5 -259Q1736 -265 1684 -273.5Q1632 -282 1583 -296.5Q1534 -311 1495 -335Q1456 -359 1433 -397Q1410 -435 1410 -489Q1410 -544 1437.5 -583.5Q1465 -623 1515 -649Q1565 -675 1633 -687.5Q1701 -700 1781 -700Q1863 -700 1929.5 -687Q1996 -674 2043.5 -648.5Q2091 -623 2116.5 -584.5Q2142 -546 2142 -494V-480H1945V-488Q1945 -509 1927 -525.5Q1909 -542 1874.5 -551.5Q1840 -561 1791 -561Q1732 -561 1694 -553.5Q1656 -546 1638 -533.5Q1620 -521 1620 -505Q1620 -485 1643 -473.5Q1666 -462 1705 -455Q1744 -448 1792.5 -442Q1841 -436 1893.5 -428Q1946 -420 1994.5 -406Q2043 -392 2082 -368.5Q2121 -345 2144 -308.5Q2167 -272 2167 -219Q2167 -136 2119 -85Q2071 -34 1987.5 -11Q1904 12 1796 12ZM2306 0V-688H2509V0ZM3003 0V-688H3185L3541 -367Q3550 -359 3564.5 -345Q3579 -331 3594.5 -316Q3610 -301 3621 -288H3630Q3630 -306 3629.5 -333Q3629 -360 3629 -381V-688H3821V0H3642L3294 -314Q3270 -335 3244 -361Q3218 -387 3202 -402H3194Q3194 -389 3194.5 -360Q3195 -331 3195 -298V0ZM4001 0V-688H4204V0ZM4384 0V-688H4587V-432H5000V-688H5203V0H5000V-268H4587V0ZM5804 12Q5666 12 5564.5 -30.5Q5463 -73 5408 -152.5Q5353 -232 5353 -344Q5353 -456 5408 -535.5Q5463 -615 5564.5 -657.5Q5666 -700 5804 -700Q5944 -700 6045 -657.5Q6146 -615 6201 -535.5Q6256 -456 6256 -344Q6256 -232 6201 -152.5Q6146 -73 6045 -30.5Q5944 12 5804 12ZM5804 -139Q5858 -139 5902.5 -152Q5947 -165 5979 -190Q6011 -215 6028.5 -251.5Q6046 -288 6046 -333V-357Q6046 -401 6028.5 -437Q6011 -473 5979 -498Q5947 -523 5902.5 -536Q5858 -549 5804 -549Q5750 -549 5706 -536Q5662 -523 5629.5 -498Q5597 -473 5580 -437Q5563 -401 5563 -357V-333Q5563 -288 5580 -251.5Q5597 -215 5629.5 -190Q5662 -165 5706 -152Q5750 -139 5804 -139ZM6406 0V-688H6588L6944 -367Q6953 -359 6967.5 -345Q6982 -331 6997.5 -316Q7013 -301 7024 -288H7033Q7033 -306 7032.5 -333Q7032 -360 7032 -381V-688H7224V0H7045L6697 -314Q6673 -335 6647 -361Q6621 -387 6605 -402H6597Q6597 -389 6597.5 -360Q6598 -331 6598 -298V0Z"/></defs><svg width="2424" height="712" viewBox="85 -700 2424 712"><use href="#kn-p"/></svg><svg y="940" width="4221" height="712" viewBox="3003 -700 4221 712"><use href="#kn-p"/></svg></svg>
+    </span>
+    <button type="button" id="keluar" class="round-btn" aria-label="Keluar" hidden>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>
+    </button>
+  </div>
+</header>
+<main class="app-main" id="adm"></main>
+</div>
+<script src="../assets/akun.js"></script>
+<script>
+(function(){
+  var root = document.getElementById('adm'), keluar = document.getElementById('keluar'), c = null;
+  var PRODUK = [['jft', 'JFT-Basic A2'], ['ssw:koukuu', 'Penerbangan'], ['ssw:jidousha', 'Perawatan Mobil']];
+  var NAMA = {}; PRODUK.forEach(function(p){ NAMA[p[0]] = p[1]; });
+  /* jumlah bab tiap modul; build gagal bila tidak sama dengan data modul */
+  var MD_JUMLAH = { 'JFT': 68, '航空': 17, '自動車整備': 15 };
+  var MD_NAMA = { 'JFT': 'JFT-Basic A2', '航空': 'Penerbangan', '自動車整備': 'Perawatan Mobil' };
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(x){ return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[x]; }); }
+  function tgl(t){ return t ? new Date(t).toLocaleString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '-'; }
+  function pct(a, b){ return b ? Math.min(100, Math.round(a / b * 100)) : 0; }
+  function bar(p){ return '<span class="adm-bar" aria-hidden="true"><i style="width:' + p + '%"></i></span>'; }
+  function judul(t, k){ return '<section class="page-title">' + (k ? '<span class="kicker">' + esc(k) + '</span>' : '') + '<h1>' + esc(t) + '</h1></section>'; }
+  function tampil(h){ root.innerHTML = h; window.scrollTo({ top: 0, behavior: 'instant' }); }
+  function galat(el, m){ el.textContent = m; el.hidden = false; }
+
+  function layarMasuk(pesan){
+    tampil(judul('Admin', 'KISI NIHON') + '<div class="panel adm-box"><p class="adm-msg">Masuk dengan akun Google admin.</p><button type="button" class="adm-btn" id="g">Masuk dengan Google</button><p class="adm-msg adm-err" id="e" hidden></p></div>');
+    var e = document.getElementById('e'); if (pesan) galat(e, pesan);
+    document.getElementById('g').onclick = function(){ kisiAkun.google().catch(function(){ galat(e, 'Belum bisa masuk. Coba lagi.'); }); };
+  }
+  function layarTolak(email){
+    tampil(judul('Tidak ada akses') + '<div class="panel adm-box"><p class="adm-msg">' + esc(email) + ' bukan akun admin.</p></div>');
+  }
+  function kode2fa(faktor, qr){
+    tampil(judul('Verifikasi dua langkah', 'Admin') + '<div class="panel adm-box">'
+      + (qr ? '<p class="adm-msg">Pindai kode ini dengan aplikasi autentikator (mis. Google Authenticator). Kalau memakai HP yang sama, salin kunci di bawah ke aplikasinya.</p><img class="adm-qr" alt="Kode QR autentikator" src="' + esc(qr.qr_code) + '"><p class="adm-msg" data-no-i18n>Kunci: <b>' + esc(qr.secret) + '</b></p>' : '<p class="adm-msg">Masukkan 6 angka dari aplikasi autentikator.</p>')
+      + '<input class="adm-in" id="k" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="6 angka"><button type="button" class="adm-btn" id="v">Verifikasi</button><p class="adm-msg adm-err" id="e" hidden></p></div>');
+    var e = document.getElementById('e');
+    document.getElementById('v').onclick = function(){
+      var kd = document.getElementById('k').value.trim(); e.hidden = true;
+      c.auth.mfa.challengeAndVerify({ factorId: faktor, code: kd }).then(function(r){
+        if (r.error) return galat(e, 'Kode salah. Coba lagi.');
+        mulai();
+      });
+    };
+  }
+  function daftar2fa(){
+    c.auth.mfa.listFactors().then(function(f){
+      var lama = (f.data && f.data.all || []).filter(function(x){ return x.status !== 'verified'; });
+      return Promise.all(lama.map(function(x){ return c.auth.mfa.unenroll({ factorId: x.id }); }));
+    }).then(function(){
+      return c.auth.mfa.enroll({ factorType: 'totp', friendlyName: 'KISI NIHON admin ' + Date.now() });
+    }).then(function(r){
+      if (r.error) return layarMasuk('Verifikasi dua langkah belum bisa disiapkan: ' + r.error.message);
+      kode2fa(r.data.id, r.data.totp);
+    });
+  }
+
+  function rpc(nama, arg){ return c.rpc(nama, arg).then(function(r){ if (r.error) throw r.error; return r.data; }); }
+
+  function dasbor(){
+    tampil(judul('Admin', 'KISI NIHON') + '<div id="rg" class="adm-sec"></div>'
+      + '<section class="adm-sec"><h2 class="section-title">Cari pengguna</h2><div class="adm-act"><input class="adm-in" id="q" placeholder="Email atau nama" style="flex:1"><button type="button" class="adm-btn" id="cari">Cari</button></div><div class="adm-list" id="hasil"></div></section>'
+      + '<section class="adm-sec"><h2 class="section-title">Tanda mencurigakan</h2><div class="adm-list" id="cur"></div></section>'
+      + '<details class="adm-sec"><summary class="section-title">Log tindakan admin</summary><div class="adm-list" id="log"></div></details>');
+    keluar.hidden = false;
+    rpc('admin_ringkasan').then(function(r){
+      var b = r.belajar || {};
+      var ak = Object.keys(r.akses || {}).map(function(k){ return '<tr><td>' + esc(NAMA[k] || k) + '</td><td>' + r.akses[k] + '</td></tr>'; }).join('');
+      document.getElementById('rg').innerHTML = '<div class="adm-grid">' + [['Pengguna', r.pengguna], ['Baru 7 hari', r.baru_7h], ['Aktif 24 jam', r.aktif_24j], ['Aktif 7 hari', r.aktif_7h], ['Pembeli', r.pembeli], ['Mencurigakan', r.mencurigakan], ['Peringatan', r.peringatan], ['Diblokir', r.blokir]]
+        .map(function(x){ return '<div class="panel adm-stat"><b>' + esc(x[1]) + '</b><span>' + x[0] + '</span></div>'; }).join('') + '</div>'
+        + '<h2 class="section-title">Pembelajaran</h2><div class="adm-grid">' + [['Berlatih kosakata', b.pengguna_kosakata], ['Membaca modul', b.pengguna_modul], ['Simulasi 7 hari', b.simulasi_7h], ['Demo 7 hari', b.demo_7h], ['Rata-rata skor simulasi', b.rata_persen_simulasi == null ? '-' : b.rata_persen_simulasi + '%']]
+        .map(function(x){ return '<div class="panel adm-stat"><b>' + esc(x[1]) + '</b><span>' + x[0] + '</span></div>'; }).join('') + '</div>'
+        + (ak ? '<h2 class="section-title">Akses aktif</h2><div class="panel"><table class="adm-tab">' + ak + '</table></div>' : '');
+    }).catch(function(){ document.getElementById('rg').innerHTML = '<p class="adm-msg adm-err">Ringkasan gagal dimuat.</p>'; });
+    function baris(u){
+      return '<button type="button" class="adm-row" data-u="' + esc(u.id) + '"><span><span data-no-i18n>' + esc(u.email) + '</span><small>' + esc((u.akses || []).map(function(k){ return NAMA[k] || k; }).join(', ') || 'tanpa akses') + ' · terakhir ' + esc(tgl(u.terakhir)) + '</small></span><span class="pill' + (u.status === 'aktif' ? ' on' : '') + '">' + esc(u.status) + '</span></button>';
+    }
+    function cari(){
+      var q = document.getElementById('q').value.trim();
+      rpc('admin_cari', { p_q: q }).then(function(rows){ document.getElementById('hasil').innerHTML = rows.length ? rows.map(function(u){ return baris({ id: u.id, email: u.email, status: u.status, akses: u.akses, terakhir: u.terakhir }); }).join('') : '<p class="adm-msg">Tidak ada pengguna.</p>'; });
+    }
+    document.getElementById('cari').onclick = cari;
+    document.getElementById('q').onkeydown = function(e){ if (e.key === 'Enter') cari(); };
+    cari();
+    root.addEventListener('click', function(e){ var b = e.target.closest('[data-u]'); if (b) pengguna(b.getAttribute('data-u')); });
+    rpc('admin_mencurigakan').then(function(rows){
+      document.getElementById('cur').innerHTML = rows.length ? rows.map(function(m){ return '<button type="button" class="adm-row" data-u="' + esc(m.user_id) + '"><span><span data-no-i18n>' + esc(m.email) + '</span><small>' + esc(m.alasan) + '</small></span></button>'; }).join('') : '<p class="adm-msg">Tidak ada.</p>';
+    });
+    rpc('admin_log').then(function(rows){
+      document.getElementById('log').innerHTML = rows.map(function(l){ return '<div class="adm-row" style="cursor:default"><span><b>' + esc(l.aksi) + '</b><small>' + esc(tgl(l.waktu)) + ' · ' + esc(l.admin || '-') + (l.meta ? ' · ' + esc(JSON.stringify(l.meta)) : '') + '</small></span></div>'; }).join('') || '<p class="adm-msg">Belum ada.</p>';
+    });
+  }
+
+  function pengguna(id){
+    tampil('<p class="adm-msg">Memuat...</p>');
+    rpc('admin_pengguna', { p_id: id }).then(function(d){
+      var pr = d.profil || {}, kv = d.kosakata || {}, sm = d.simulasi || {};
+      var aktifAkses = (d.akses || []).filter(function(a){ return !a.dicabut; });
+      var punya = aktifAkses.map(function(a){ return a.produk; });
+      var tersisa = PRODUK.filter(function(p){ return punya.indexOf(p[0]) < 0; });
+      var modul = Object.keys(MD_JUMLAH).map(function(b){ var m = (d.modul || {})[b] || { tuntas: 0, dibuka: 0 }; var p = pct(m.tuntas, MD_JUMLAH[b]);
+        return '<div class="adm-row" style="cursor:default"><span><span data-no-i18n>' + esc(MD_NAMA[b]) + '</span><small>' + m.tuntas + ' dari ' + MD_JUMLAH[b] + ' bab selesai · ' + m.dibuka + ' dibuka</small>' + bar(p) + '</span><span class="adm-pct">' + p + '%</span></div>'; }).join('');
+      var kd = pct(kv.dikuasai || 0, kv.dicatat || 0), akur = pct(kv.benar || 0, (kv.benar || 0) + (kv.salah || 0));
+      var simRows = (sm.terakhir || []).map(function(s){ return '<tr><td>' + esc(s.paket) + (s.demo ? ' (demo)' : '') + '</td><td>' + s.benar + '/' + s.total + ' · ' + pct(s.benar, s.total) + '%</td><td>' + esc(tgl(s.selesai)) + '</td></tr>'; }).join('');
+      tampil('<button type="button" class="adm-btn ghost" id="kembali">← Kembali</button>' + judul(pr.email || '-', pr.nama || '')
+        + '<div class="adm-sec"><div class="adm-act"><span class="pill' + (pr.status === 'aktif' ? ' on' : '') + '">' + esc(pr.status) + '</span><span class="adm-msg">Bergabung ' + esc(tgl(pr.dibuat)) + '</span></div></div>'
+        + '<section class="adm-sec"><h2 class="section-title">Akses paket</h2><div class="adm-list">' + (aktifAkses.map(function(a){ return '<div class="adm-row" style="cursor:default"><span>' + esc(NAMA[a.produk] || a.produk) + '<small>' + esc(a.sumber) + ' · sejak ' + esc(tgl(a.sejak)) + '</small></span><button type="button" class="adm-btn ghost" data-cabut="' + esc(a.produk) + '">Cabut</button></div>'; }).join('') || '<p class="adm-msg">Belum punya akses.</p>')
+        + '</div>' + (tersisa.length ? '<div class="adm-act"><select class="adm-in" id="beri-p" style="flex:1">' + tersisa.map(function(p){ return '<option value="' + esc(p[0]) + '">' + esc(p[1]) + '</option>'; }).join('') + '</select><button type="button" class="adm-btn" id="beri">Beri akses</button></div>' : '') + '</section>'
+        + '<section class="adm-sec"><h2 class="section-title">Proses belajar</h2><div class="adm-list">'
+        + '<div class="adm-row" style="cursor:default"><span>Kosakata<small>' + (kv.dikuasai || 0) + ' dikuasai dari ' + (kv.dicatat || 0) + ' kata dilatih · akurasi jawaban ' + akur + '%</small>' + bar(kd) + '</span><span class="adm-pct">' + kd + '%</span></div>'
+        + modul
+        + '<div class="adm-row" style="cursor:default"><span>Simulasi<small>' + (sm.jumlah || 0) + ' ujian penuh · ' + (sm.demo || 0) + ' demo · terbaik ' + (sm.terbaik == null ? '-' : sm.terbaik + '%') + ' · rata-rata ' + (sm.rata == null ? '-' : sm.rata + '%') + '</small></span></div>'
+        + '</div>' + (simRows ? '<div class="panel"><table class="adm-tab">' + simRows + '</table></div>' : '') + '<p class="adm-msg">Jatah kosakata hari ini: ' + (d.kuota_hari_ini || 0) + ' soal.</p></section>'
+        + '<section class="adm-sec"><h2 class="section-title">Perangkat</h2><div class="adm-list">' + ((d.perangkat || []).map(function(p){ return '<div class="adm-row" style="cursor:default"><span data-no-i18n>' + esc(p.label || 'Perangkat') + '<small>terakhir ' + esc(tgl(p.terakhir)) + '</small></span><span class="pill' + (p.aktif ? ' on' : '') + '">' + (p.aktif ? 'aktif' : 'lama') + '</span></div>'; }).join('') || '<p class="adm-msg">Belum ada.</p>')
+        + '</div><p class="adm-msg">Pindah perangkat 30 hari: ' + (d.pindah_30h || 0) + ' · ditolak: ' + (d.ditolak_30h || 0) + '</p></section>'
+        + '<section class="adm-sec"><h2 class="section-title">Pelanggaran</h2><div class="adm-list">' + ((d.pelanggaran || []).map(function(p){ return '<div class="adm-row" style="cursor:default"><span><b>' + esc(p.jenis) + '</b><small>' + esc(p.alasan) + ' · ' + esc(tgl(p.dibuat)) + '</small></span></div>'; }).join('') || '<p class="adm-msg">Bersih.</p>') + '</div></section>'
+        + '<section class="adm-sec"><h2 class="section-title">Tindakan</h2><input class="adm-in" id="alasan" maxlength="300" placeholder="Alasan (wajib, dilihat pengguna)"><div class="adm-act">'
+        + (pr.status !== 'blokir' ? '<button type="button" class="adm-btn" data-t="peringatan">' + (pr.status === 'aktif' ? 'Beri peringatan' : 'Peringatan kedua = blokir') + '</button><button type="button" class="adm-btn bahaya" data-t="blokir">Blokir sekarang</button>' : '')
+        + (pr.status !== 'aktif' ? '<button type="button" class="adm-btn ghost" data-t="pulihkan">Pulihkan</button>' : '') + '</div><p class="adm-msg adm-err" id="e" hidden></p></section>');
+      var e = document.getElementById('e');
+      document.getElementById('kembali').onclick = function(){ dasbor(); };
+      function jalan(fn){ fn().then(function(){ pengguna(id); }).catch(function(x){ galat(e, 'Gagal: ' + (x && x.message || 'coba lagi')); }); }
+      root.querySelectorAll('[data-cabut]').forEach(function(b){ b.onclick = function(){ if (confirm('Cabut akses ' + (NAMA[b.getAttribute('data-cabut')] || '') + '?')) jalan(function(){ return rpc('admin_cabut_akses', { p_user: id, p_produk: b.getAttribute('data-cabut') }); }); }; });
+      var beri = document.getElementById('beri'); if (beri) beri.onclick = function(){ jalan(function(){ return rpc('admin_beri_akses', { p_user: id, p_produk: document.getElementById('beri-p').value }); }); };
+      root.querySelectorAll('[data-t]').forEach(function(b){ b.onclick = function(){
+        var t = b.getAttribute('data-t'), al = document.getElementById('alasan').value.trim();
+        if (!al && t !== 'pulihkan') return galat(e, 'Isi alasan dulu.');
+        if (!confirm((t === 'pulihkan' ? 'Pulihkan' : t === 'blokir' ? 'Blokir' : 'Beri peringatan ke') + ' ' + pr.email + '?')) return;
+        jalan(function(){ return t === 'peringatan' ? rpc('admin_peringatan', { p_user: id, p_alasan: al }) : t === 'blokir' ? rpc('admin_blokir', { p_user: id, p_alasan: al }) : rpc('admin_pulihkan', { p_user: id, p_alasan: al || 'dipulihkan' }); });
+      }; });
+    }).catch(function(){ tampil('<p class="adm-msg adm-err">Gagal memuat pengguna.</p><button type="button" class="adm-btn ghost" id="kembali">← Kembali</button>'); document.getElementById('kembali').onclick = dasbor; });
+  }
+
+  function mulai(){
+    return kisiAkun.klien().then(function(k){
+      c = k;
+      return c.auth.getSession();
+    }).then(function(r){
+      if (/[?&]code=/.test(location.search)) history.replaceState(null, '', location.pathname);
+      var s = r.data && r.data.session;
+      if (!s) return layarMasuk();
+      return c.from('profiles').select('role,email').maybeSingle().then(function(p){
+        if (!p.data || p.data.role !== 'admin') return layarTolak(s.user.email);
+        return c.auth.mfa.getAuthenticatorAssuranceLevel().then(function(a){
+          var lv = a.data || {};
+          if (lv.currentLevel === 'aal2') return dasbor();
+          return c.auth.mfa.listFactors().then(function(f){
+            var t = (f.data && f.data.totp || []).filter(function(x){ return x.status === 'verified'; })[0];
+            if (t) kode2fa(t.id); else daftar2fa();
+          });
+        });
+      });
+    }).catch(function(){ tampil(judul('Admin') + '<p class="adm-msg adm-err">Gagal memuat. Periksa koneksi, lalu muat ulang.</p>'); });
+  }
+  keluar.onclick = function(){ c.auth.signOut().then(function(){ location.reload(); }); };
+  mulai();
+})();
+</script>
+</body>
+</html>
