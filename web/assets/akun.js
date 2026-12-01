@@ -72,11 +72,12 @@ window.kisiAkun = (function(){
     }); });
     return o;
   }
+  function berhasil(r){ return !(r && r.error); }
   function kirimLembar(){
-    return muat().then(function(c){ return c.rpc('lembar_simpan', { p: bersihLembar(baca('kisi-lembar')) }); }).catch(function(){});
+    return muat().then(function(c){ return c.rpc('lembar_simpan', { p: bersihLembar(baca('kisi-lembar')) }); }).then(berhasil).catch(function(){ return false; });
   }
   function kirimModul(){
-    return muat().then(function(c){ return c.rpc('data_simpan', { p_kunci: 'modul', p_nilai: baca('kisi-modul') }); }).catch(function(){});
+    return muat().then(function(c){ return c.rpc('data_simpan', { p_kunci: 'modul', p_nilai: baca('kisi-modul') }); }).then(berhasil).catch(function(){ return false; });
   }
   function simpanLembar(){ if (siap()) kirimLembar(); }
   function simpanModul(){
@@ -125,12 +126,17 @@ window.kisiAkun = (function(){
     }).catch(function(){ return { masuk: false, galat: true }; });
   }
 
-  /* Keluar: kirim dulu perubahan yang tertunda, lalu hapus data pribadi dari perangkat ini */
+  /* Keluar: kirim dulu data yang ada di perangkat, lalu hapus salinannya hanya bila pengirimannya berhasil
+     (data kosong tidak dikirim, supaya tidak menimpa data di server) */
   function keluar(){
-    if (!klien && !punyaToken()) { hapusLokal(); return Promise.resolve(); }
-    var p = [];
-    if (tunda){ clearTimeout(tunda); tunda = null; p.push(kirimModul()); }
-    return Promise.all(p).then(function(){ return muat(); }).then(function(c){ return c.auth.signOut(); }).catch(function(){}).then(hapusLokal);
+    if (!punyaToken()) { hapusLokal(); return Promise.resolve(); }
+    clearTimeout(tunda); tunda = null;
+    var kerja = [];
+    if (Object.keys(baca('kisi-modul')).length) kerja.push(kirimModul());
+    if (Object.keys(bersihLembar(baca('kisi-lembar'))).length) kerja.push(kirimLembar());
+    var aman = true;
+    return Promise.all(kerja).then(function(r){ aman = r.every(Boolean); return muat(); })
+      .then(function(c){ return c.auth.signOut(); }).catch(function(){}).then(function(){ if (aman) hapusLokal(); });
   }
 
   return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, simpanLembar: simpanLembar, simpanModul: simpanModul, rest: URL + '/rest/v1/', key: KEY };
