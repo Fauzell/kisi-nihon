@@ -25,7 +25,7 @@ function ganti(s, lama, baru, f) {
   return s.replace(lama, () => baru);
 }
 
-const BENDERA = `<script>try{window.KISI_PENUH=localStorage.getItem('kisi-pratinjau-akses')==='penuh'}catch(e){window.KISI_PENUH=false}</script>`;
+const BENDERA = `<script>window.KISI_PROTOTIPE=true;try{window.KISI_PENUH=localStorage.getItem('kisi-pratinjau-akses')==='penuh'}catch(e){window.KISI_PENUH=false}</script>`;
 const SAKELAR = `<style>
 .pv-akses{position:fixed;z-index:80;right:max(12px,env(safe-area-inset-right,0px));bottom:calc(76px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:999px;border:2px solid var(--red,#A52A32);background:var(--card,#FBF9F4);color:var(--ink,#171717);font:700 13px/1 system-ui,sans-serif;box-shadow:0 6px 20px -8px rgba(0,0,0,.45);cursor:pointer}
 .pv-akses b{color:var(--acc,#A52A32)}

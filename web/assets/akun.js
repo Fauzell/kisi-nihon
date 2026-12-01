@@ -1,0 +1,74 @@
+/* Akun KISI NIHON (Tahap 2): masuk dengan Google lewat Supabase.
+   Kunci "publishable" memang dibuat untuk dipasang di browser; data dijaga aturan RLS di database.
+   Pustaka Supabase (±56 KB) hanya diunduh saat orang menekan Masuk atau sudah punya sesi. */
+window.kisiAkun = (function(){
+  var URL = 'https://lqhyfmqodilzpbnlbzro.supabase.co';
+  var KEY = 'sb_publishable__kv_c25Y0Xh3pizKH_SCZg_MatjaLiK';
+  var TOKEN = 'sb-lqhyfmqodilzpbnlbzro-auth-token';
+  var klien = null, muatan = null;
+
+  function punyaToken(){ try { return !!localStorage.getItem(TOKEN); } catch(e){ return false; } }
+
+  function muat(){
+    if (klien) return Promise.resolve(klien);
+    if (muatan) return muatan;
+    muatan = new Promise(function(ok, gagal){
+      var s = document.createElement('script');
+      s.src = '/assets/vendor/supabase.min.js';
+      s.onload = function(){
+        klien = window.supabase.createClient(URL, KEY, { auth: { flowType: 'pkce', detectSessionInUrl: true, persistSession: true, autoRefreshToken: true } });
+        ok(klien);
+      };
+      s.onerror = function(){ muatan = null; gagal(new Error('muat')); };
+      document.head.appendChild(s);
+    });
+    return muatan;
+  }
+
+  function idPerangkat(){
+    var k = 'kisi-dev', v = '';
+    try { v = localStorage.getItem(k) || ''; } catch(e){}
+    if (v.length >= 32) return v;
+    var a = new Uint8Array(16); crypto.getRandomValues(a);
+    v = Array.prototype.map.call(a, function(b){ return ('0' + b.toString(16)).slice(-2); }).join('');
+    try { localStorage.setItem(k, v); } catch(e){}
+    return v;
+  }
+
+  function labelPerangkat(){
+    var u = navigator.userAgent || '';
+    var os = /Android/.test(u) ? 'Android' : /iPhone|iPad/.test(u) ? 'iOS' : /Windows/.test(u) ? 'Windows' : /Mac/.test(u) ? 'Mac' : /Linux/.test(u) ? 'Linux' : 'Perangkat';
+    return os;
+  }
+
+  function google(){
+    return muat().then(function(c){
+      return c.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname + '#b' } });
+    }).then(function(r){ if (r && r.error) throw r.error; });
+  }
+
+  /* Dipanggil saat halaman dibuka. Hasil: { masuk: bool, perangkat: 'ok'|'moved'|'blocked', nama, email } */
+  function mulai(){
+    if (!punyaToken() && !/[?&]code=/.test(location.search)) return Promise.resolve({ masuk: false });
+    return muat().then(function(c){
+      return c.auth.getSession().then(function(r){
+        var s = r.data && r.data.session;
+        if (/[?&]code=/.test(location.search)) history.replaceState(null, '', location.pathname + location.hash);
+        if (!s) return { masuk: false };
+        return c.rpc('register_device', { p_hash: idPerangkat(), p_label: labelPerangkat() }).then(function(d){
+          var m = s.user.user_metadata || {};
+          var hasil = d.error ? 'error' : d.data;
+          if (hasil === 'blocked') return c.auth.signOut().then(function(){ return { masuk: false, perangkat: 'blocked' }; });
+          return { masuk: true, perangkat: hasil, nama: m.full_name || m.name || '', email: s.user.email || '' };
+        });
+      });
+    }).catch(function(){ return { masuk: false, galat: true }; });
+  }
+
+  function keluar(){
+    if (!klien && !punyaToken()) return Promise.resolve();
+    return muat().then(function(c){ return c.auth.signOut(); }).catch(function(){});
+  }
+
+  return { punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar };
+})();

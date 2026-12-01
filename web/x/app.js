@@ -251,7 +251,7 @@ function focus(queue,st){
 }
 const res2=()=>{const R=S.R,k=S.kor;res();S.R=R;S.kor=k};
 /* gerbang akun (prototipe, sama dengan halaman utama): tanpa tanda sesi, arahkan ke Daftar */
-const AKUN=window.kisiSesi?kisiSesi.ok():true;   /* tanda masuk 7 hari, lihat lindung.js */
+const AKUN=window.kisiSesi?(window.KISI_PROTOTIPE||kisiAkun.punyaToken())&&kisiSesi.ok():true;   /* tanda masuk 7 hari, lihat lindung.js */
 if(!AKUN)location.replace("../#l");   /* #l (Latihan) terkunci → halaman utama mengarahkan ke Daftar dengan pesan */
 else loadIndex().then(()=>{
  /* ?d=1: langsung ke aturan Demo ke-1 (urutan di index.json), tanpa daftar pilihan paket.
