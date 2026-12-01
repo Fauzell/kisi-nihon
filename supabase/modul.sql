@@ -14,25 +14,19 @@ grant select on public.modul_bab to authenticated;
 drop policy if exists modul_bab_baca on public.modul_bab;
 create policy modul_bab_baca on public.modul_bab for select to authenticated using (public.has_entitlement(produk));
 
--- Modul gratis minggu ini (1 Des 2026, permintaan pemilik): khusus bidang SSW (JFT tidak gratis),
--- 1 bidang bergilir tiap minggu, 2 bab pertamanya terbuka gratis (di luar bab contoh yang sudah
--- gratis selamanya). Daftar bidang diambil otomatis dari modul_bab (bidang <> 'JFT'), jadi bidang
--- SSW baru ikut giliran tanpa ubah fungsi ini; hanya giliran minggunya yang berganti (pekan UTC).
-create or replace function public.modul_gratis_minggu()
+-- 2 bab awal gratis per bidang SSW, selamanya (2 Des 2026, permintaan pemilik; JFT tidak ikut, tetap
+-- 1 bab contoh seperti semula). Bukan giliran mingguan lagi. Daftar bidang diambil otomatis dari
+-- modul_bab (bidang <> 'JFT'), jadi bidang SSW baru ikut tanpa ubah fungsi ini.
+drop policy if exists modul_bab_gratis_minggu on public.modul_bab;
+drop function if exists public.modul_gratis_minggu();
+create or replace function public.modul_gratis()
 returns table(bidang text, kode text) language sql stable as $$
-  with b as (
-    select distinct bidang from public.modul_bab where bidang <> 'JFT' order by bidang
-  ), pilih as (
-    select bidang from b
-    offset mod(floor(extract(epoch from now()) / 604800)::bigint, (select count(*) from b))
-    limit 1
-  )
-  select pilih.bidang, m.kode
-  from pilih
+  select b.bidang, m.kode
+  from (select distinct bidang from public.modul_bab where bidang <> 'JFT') b
   join lateral (
-    select kode from public.modul_bab m where m.bidang = pilih.bidang order by m.kode limit 2
+    select kode from public.modul_bab m where m.bidang = b.bidang order by m.kode limit 2
   ) m on true
 $$;
-drop policy if exists modul_bab_gratis_minggu on public.modul_bab;
-create policy modul_bab_gratis_minggu on public.modul_bab for select to authenticated
-  using (exists (select 1 from public.modul_gratis_minggu() g where g.bidang = modul_bab.bidang and g.kode = modul_bab.kode));
+drop policy if exists modul_bab_gratis on public.modul_bab;
+create policy modul_bab_gratis on public.modul_bab for select to authenticated
+  using (exists (select 1 from public.modul_gratis() g where g.bidang = modul_bab.bidang and g.kode = modul_bab.kode));

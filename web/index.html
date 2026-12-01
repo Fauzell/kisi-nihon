@@ -576,14 +576,6 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .vk-lock-btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap);padding:0 var(--s-4);border-radius:var(--r-1);background:var(--red);color:var(--on-red);font:700 var(--t-sm) var(--f-body);text-decoration:none}
 .vk-ad-btn{min-height:var(--tap);padding:0 var(--s-4);border:1.5px solid var(--line3);border-radius:var(--r-1);background:transparent;color:var(--ink);font:600 var(--t-sm) var(--f-body);cursor:pointer}
 .vk-quota{margin:0;font-size:var(--t-xs);color:var(--muted);text-align:center}
-.md-weekly{display:grid;gap:var(--s-1);text-decoration:none;color:var(--ink)}
-.md-weekly b{font:800 var(--t-lg)/1.3 var(--f-head)}
-.md-weekly p{margin:0;color:var(--muted);font:400 var(--t-sm)/1.5 var(--f-body)}
-.prem{display:grid;gap:var(--s-3);padding:var(--s-5) var(--s-4);border-radius:var(--r-2);background:var(--dark);color:var(--on-dark)}
-#latihan .prem{margin:var(--s-3) 0 var(--s-2)}
-.prem-top{display:flex;align-items:center;justify-content:space-between;gap:var(--s-2)}
-.prem-k{font:700 var(--t-xs)/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--on-dark-acc)}
-.prem h3{margin:0;font:800 var(--t-lg)/1.25 var(--f-head);letter-spacing:.01em}
 .prem-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--s-2)}
 .prem-list li{display:flex;gap:var(--s-2);align-items:flex-start;font-size:var(--t-sm);line-height:1.5}
 .prem-list svg{flex:none;margin-top:1px;color:var(--on-dark-acc)}
@@ -608,7 +600,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .pk-card>p{margin:0;font-size:var(--t-sm);line-height:1.5;color:var(--muted)}
 .pk-list svg{color:var(--acc)}
 .pk-card .prem-price b{color:var(--ink)}
-@media (min-width:1024px){#latihan .vk-card{position:sticky;top:calc(59px + var(--s-5))}#latihan .prem{margin-top:var(--s-2)}}
+@media (min-width:1024px){#latihan .vk-card{position:sticky;top:calc(59px + var(--s-5))}}
 .pk-top{display:flex;align-items:center;justify-content:space-between;gap:var(--s-2)}
 .pk-harga{display:grid;gap:2px;padding:var(--s-3) 0 var(--s-1);border-top:1px solid var(--line)}
 .pk-was{font-size:var(--t-sm);color:var(--muted)}
@@ -663,6 +655,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .pf-det>summary{cursor:pointer;list-style:none;min-height:var(--tap)}
 .pf-det>summary::-webkit-details-marker{display:none}
 .pf-det>summary::after{content:'';margin-left:var(--s-3);flex:none;width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform var(--deck-dur) var(--deck-ease)}
+#pf-kata-top{margin-left:auto}
 .pf-det[open]>summary::after{transform:rotate(-135deg)}
 .pf-cnt{margin-left:auto;padding-left:var(--s-3);font:700 var(--t-sm) var(--f-body);color:var(--muted)}
 .pf-prog .pf-row{min-height:0;padding-top:var(--s-3);padding-bottom:var(--s-3)}
@@ -1041,7 +1034,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     </section>
 
     <details class="pf-sec pf-det" id="pf-kata-sec" hidden>
-      <summary class="section-title" id="pf-s8"><span>Progres belajar</span></summary>
+      <summary class="section-title" id="pf-s8"><span>Progres belajar</span><span class="pill on" id="pf-kata-top" data-no-i18n hidden></span></summary>
       <div class="panel pf-list pf-prog" id="pf-kata"></div>
     </details>
 
@@ -1370,7 +1363,6 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     <section class="page-title">
       <div class="kicker"><span lang="ja">語彙</span></div>
       <h1 class="sr-only">Latihan Kosakata</h1>
-      <p>Latihan santai, soal baru tiap kali kamu ketuk.</p>
     </section>
 
     <div class="vk-card" id="vk-card">
@@ -1401,18 +1393,11 @@ html[lang="ja"] .md-kbk .md-id{display:none}
         </a>
       </div>
 
-      <div class="prem" aria-labelledby="prem-h">
-        <div class="prem-top"><span class="prem-k">Paket</span><span class="pill">Segera hadir</span></div>
-        <h3 id="prem-h">JFT + bidang SSW-mu, sekali bayar</h3>
-        <ul class="prem-list">
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Latihan kosakata tanpa batas harian</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Istilah kerja dan soal SSW bidangmu</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Modul JFT dan modul bidang SSW-mu</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Akses grup WhatsApp komunitas bidang SSW-mu</span></li>
-        </ul>
-        <p class="prem-price">Akses selamanya, bukan langganan</p>
-        <a href="#p" class="prem-btn">Lihat Paket</a>
-      </div>
+      <a href="#p" class="vk-item">
+        <span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v8"/></svg></span>
+        <span class="t"><b>Lihat Paket</b><small>JFT + bidang SSW-mu, sekali bayar</small></span>
+        <span class="pill">Segera hadir</span>
+      </a>
 
       <h2 class="section-title">Akses terkunci</h2>
       <!-- Satu daftar (tanpa kategori terpisah): JFT-Basic A2 selalu paling atas, lalu semua bidang SSW diurutkan dari yang paling banyak dibeli (VK_SSW_LARIS). -->
@@ -1459,18 +1444,9 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       <h1>Modul belajar JFT dan SSW</h1>
       <p>Bacaan materi dan kosakata kerja, JFT dan tiap bidang SSW.</p>
     </section>
-    <a class="panel md-weekly" id="md-weekly" href="#mg">
-      <span class="pill on">Gratis minggu ini</span>
-      <b id="md-weekly-b"></b>
-      <p id="md-weekly-p"></p>
-    </a>
     <section class="pf-sec" aria-labelledby="md-s1">
-      <h2 class="section-title" id="md-s1">Coba gratis</h2>
+      <h2 class="section-title" id="md-s1">Semua modul</h2>
       <div class="vk-list" id="md-gratis"></div>
-    </section>
-    <section class="pf-sec" aria-labelledby="md-s2">
-      <h2 class="section-title" id="md-s2">Akses terkunci</h2>
-      <div class="vk-list" id="md-terkunci"></div>
     </section>
     <div class="app-copy">© KISI NIHON · <span lang="ja">日本語学習・試験対策</span></div>
   </main>
@@ -1786,10 +1762,6 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       var k = Object.keys(AK_BIDANG).filter(function(x){ return AK_BIDANG[x] === a.getAttribute('data-md'); })[0];
       if (k && own.indexOf(k) >= 0){ var pl = a.querySelector('.pill'); pl.textContent = 'Dimiliki'; }
     });
-    [].slice.call(document.querySelectorAll('#md-terkunci [data-md]')).forEach(function(a){
-      var k = Object.keys(AK_BIDANG).filter(function(x){ return AK_BIDANG[x] === a.getAttribute('data-md'); })[0];
-      if (k && own.indexOf(k) >= 0) a.remove();
-    });
   }
   /* admin: tinjau situs sebagai pengguna berbayar atau gratis (server yang menentukan akses, lihat admin_mode di supabase/admin.sql) */
   var tjMode = null;
@@ -1896,6 +1868,9 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     [[5, 'N5'], [4, 'N4']].forEach(function(x){ rows.push(baris(esc(T('Kosakata') + ' ' + x[1]), pct(dk[x[0]], tot[x[0]]))); });
     rows.sort(function(a, b){ return b.p - a.p; });
     document.getElementById('pf-kata').innerHTML = rows.map(function(x){ return x.h; }).join('');
+    /* lencana persen tertinggi di judul (dilipat), supaya progres kelihatan tanpa harus dibuka */
+    var top = document.getElementById('pf-kata-top'), p = rows.length ? rows[0].p : 0;
+    top.hidden = !p; top.textContent = p + '%';
   }
   function pfRiwayat(){
     var det = document.getElementById('pf-riw-det'), box = document.getElementById('pf-riw');
@@ -2642,33 +2617,24 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   /* sisipkan judul buku setiap kali buku berganti dalam daftar */
   function mdPerBuku(list, satu){ var kini = null; return list.map(function(b){ var n = mdNo(b.kode).huruf, h = n !== kini ? satu(mdKepalaBuku(b.kode)) : ''; kini = n; return h; }); }
 
-  /* #m: bidang yang punya modul = "Coba gratis" (1 bab contoh); daftar terkunci urutannya sama dengan menu Latihan */
+  /* #m: satu daftar (keputusan pemilik 2 Des 2026), tanpa kategori terpisah. JFT selalu paling atas,
+     lalu bidang SSW diurutkan dari yang paling banyak dibeli (vkSswUrut, sama dengan menu Latihan).
+     Status per baris: Dimiliki (sudah beli), N bab gratis (ada modulnya, belum beli: JFT 1 bab,
+     SSW 2 bab awal — selamanya, bukan giliran mingguan), atau Segera (belum ada modulnya). */
   var MD_TAS = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>';
-  /* Modul JFT-Basic A2 selalu paling atas (keputusan pemilik), lalu bidang SSW */
-  document.getElementById('md-gratis').innerHTML = [['JFT-Basic A2', 'JFT']].concat(vkSswUrut.filter(function(sw){ return MD_FILES[sw[1]]; })).map(function(sw){
-    return '<a href="#mg" class="vk-item" data-md="' + esc(sw[1]) + '"><span class="vk-ico">' + MD_TAS + '</span><span class="t"><b>' + esc(sw[0]) + '</b><small lang="ja">' + esc(sw[1]) + '</small></span><span class="pill on">1 bab gratis</span></a>';
+  var mdOwn = akList();
+  function mdMilik(bidang){ return Object.keys(AK_BIDANG).some(function(k){ return AK_BIDANG[k] === bidang && mdOwn.indexOf(k) >= 0; }); }
+  document.getElementById('md-gratis').innerHTML = [['JFT-Basic A2', 'JFT']].concat(vkSswUrut).map(function(sw){
+    var nama = sw[0], bidang = sw[1], t = '<span class="t"><b>' + esc(nama) + '</b><small lang="ja">' + esc(bidang) + '</small></span>';
+    if (!MD_FILES[bidang]) return '<button type="button" class="vk-item locked" data-soon="' + esc(nama) + '"><span class="vk-ico">' + MD_LOCK + '</span>' + t + '<span class="pill">Segera</span></button>';
+    var pill = mdMilik(bidang) ? '<span class="pill on">Dimiliki</span>' : '<span class="pill on">' + (bidang === 'JFT' ? '1' : '2') + ' bab gratis</span>';
+    return '<a href="#mg" class="vk-item" data-md="' + esc(bidang) + '"><span class="vk-ico">' + MD_TAS + '</span>' + t + pill + '</a>';
   }).join('');
   mdList.addEventListener('click', function(e){
     var a = e.target.closest('[data-md]'); if (!a) return;
     md.bidang = a.getAttribute('data-md'); md.tab = 'baca';
     try { localStorage.setItem('kisi-modul-bidang', md.bidang); } catch(err){}
   });
-  /* "Gratis minggu ini": khusus bidang SSW (JFT tidak gratis), 1 bidang bergilir tiap minggu (lihat
-     modul_gratis_minggu() di supabase/modul.sql), 2 bab tambahan terbuka. Bidang SSW baru otomatis masuk
-     giliran karena diambil dari MD_FILES, bukan daftar tetap. */
-  (function(){
-    var urut = Object.keys(MD_FILES).filter(function(k){ return k !== 'JFT'; }).sort();
-    var b = urut[Math.floor(Date.now() / 6048e5) % urut.length];
-    document.getElementById('md-weekly').setAttribute('data-md', b);
-    document.getElementById('md-weekly-b').textContent = MD_JUDUL[b][0];
-    document.getElementById('md-weekly-p').textContent = '2 bab tambahan modul ' + MD_JUDUL[b][0] + ' terbuka gratis minggu ini.';
-  })();
-  document.getElementById('md-terkunci').innerHTML = vkSswUrut.map(function(sw){
-    var t = '<span class="t"><b>' + esc(sw[0]) + '</b><small lang="ja">' + esc(sw[1]) + '</small></span>';
-    return MD_FILES[sw[1]]
-      ? '<a href="#mg" class="vk-item locked" data-md="' + esc(sw[1]) + '"><span class="vk-ico">' + MD_LOCK + '</span>' + t + '<span class="pill">Berbayar</span></a>'
-      : '<button type="button" class="vk-item locked" data-soon="' + esc(sw[0]) + '"><span class="vk-ico">' + MD_LOCK + '</span>' + t + '<span class="pill">Segera</span></button>';
-  }).join('');
 
   /* #mg: pilih Bacaan materi atau Kosakata */
   function mdGhPaint(){

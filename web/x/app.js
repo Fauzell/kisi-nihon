@@ -182,10 +182,10 @@ function res(){
  <div class="acts"><button class="btn" id="rv">Tinjau jawaban</button><button class="btn ghost" id="png">Simpan hasil</button></div>`;
  window.onresize=fitCert;fitCert();
  document.getElementById("rv").onclick=review;
- /* progressive profiling: data lembar hasil baru diminta saat lembar hasil terlihat kosong */
+ /* lembar hasil bisa diisi dan diubah di sini juga, bukan cuma dari Ubah profil (2 Des 2026, permintaan pemilik) */
  const kosong=()=>["nama","negara","lahir","jk","lokasi"].some(k=>!ACCOUNT[k]);
  const paintLk=()=>{const w=document.getElementById("lkw");if(!w)return;
-  w.innerHTML=kosong()?`<div class="lk"><p>Beberapa kolom lembar hasilmu masih kosong.</p><button type="button" class="btn ghost" id="lkb">Lengkapi lembar hasil</button></div>`:"";
+  w.innerHTML=`<div class="lk"><p>${kosong()?"Beberapa kolom lembar hasilmu masih kosong.":"Lembar hasilmu sudah lengkap."}</p><button type="button" class="btn ghost" id="lkb">${kosong()?"Lengkapi lembar hasil":"Ubah lembar hasil"}</button></div>`;
   const b=document.getElementById("lkb");if(b)b.onclick=openLk};
  const openLk=()=>{const o=document.createElement("div");o.className="ov";
   o.innerHTML=`<form class="md lkf" role="dialog" aria-modal="true" aria-labelledby="lkt"><p><b id="lkt">Lengkapi lembar hasil</b></p><p class="cf">Opsional. Disimpan di perangkat ini saja.</p>
