@@ -18,6 +18,7 @@ window.KN_DATA = function(tr){
     ['Perlu diulang','要復習','Needs review'],
     ['Istilah SSW dan lainnya','特定技能の用語ほか','SSW terms and others'],
     ['Dikuasai = dijawab benar di 3 hari berbeda berturut-turut. Salah mengulang dari awal.','習得済み＝異なる3日連続で正解。間違えると最初からやり直し。','Mastered = answered correctly on 3 different days in a row. A wrong answer starts over.'],
+    ['Progres belajar','学習の進み具合','Learning progress'],
     ['Latihan semua istilah','すべての用語を練習する','Practice all terms'], ['Ketuk bab untuk melihat istilahnya.','章をタップすると用語が見られます。','Tap a chapter to see its terms.'],
     ['Mulai pelajaran','レッスンを始める','Start lesson'], ['Ulangi pelajaran','レッスンをもう一度','Repeat lesson'],
     ['Ketuk istilah untuk melihat asal kata dan contoh.','用語をタップすると語源と例文が見られます。','Tap a term to see its origin and an example.'],
@@ -415,6 +416,8 @@ window.KN_DATA = function(tr){
   ];
   /* Teks yang mengandung angka/nama: [pola, 日本語, English] ($1, $2 ... = bagian yang ditangkap) */
   var POLA = [
+    [/^(\d+) dari (\d+) kata dikuasai$/, '$2語中$1語習得', '$1 of $2 words mastered'],
+    [/^(\d+) dari (\d+) bab selesai$/, '$2章中$1章完了', '$1 of $2 chapters done'],
     [/^(\d+) bab · (\d+) istilah$/, '$1章・用語$2語', '$1 chapters · $2 terms'],
     [/^(\d+) bab lainnya$/, 'ほか$1章', '$1 more chapters'],
     [/^(\d+) bab · (\d+) dibuka$/, '$1章・$2章開いた', '$1 chapters · $2 opened'],
