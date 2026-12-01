@@ -119,7 +119,8 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 - Kerjakan per tahap, jangan melompat. Tahap 1 = prototipe UI (folder `web/`).
 
 - Next.js + TypeScript, Tailwind CSS, shadcn/ui
-- PostgreSQL + Prisma, Supabase Auth dan Storage, hosting di Vercel
+- **Backend (keputusan pemilik 1 Des 2026, menggantikan Supabase):** VPS Atlantic Server (Ubuntu 24.04, 2 core, 2 GB, user `kisiadmin`, login hanya SSH key, firewall UFW + fail2ban + unattended-upgrades aktif) menjalankan PostgreSQL 16 lokal (hanya 127.0.0.1, database `kisi_nihon`, skema Prisma: users, devices, device_transfers, auth_sessions, user_identities, roles, user_roles, audit_logs) + API Node.js 22 di belakang nginx dengan HTTPS (subdomain API). Alasan: sudah dibayar, aturan 1 akun = 1 perangkat tetap harus ditulis sendiri (Supabase tidak punya), data tetap di Indonesia. **Syarat wajib sebelum ada pengguna:** backup harian terenkripsi ke luar server, HTTPS, CSP diperbarui dengan host API. Risiko yang diterima: satu server. Login Google dan sesi dibuat sendiri di API (bukan Supabase Auth).
+- Hosting situs statis tetap Netlify; Prisma tetap dipakai, tanpa Supabase Auth/Storage/Vault.
 - Bank soal diambil dari database, bukan disimpan di halaman
 - Saat ujian, kunci jawaban tidak boleh dikirim ke browser sebelum ujian selesai
 - Kerjakan bertahap: UI dulu, lalu database dan login, lalu mesin ujian
@@ -136,8 +137,8 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 
 ## Perlindungan data pengguna dan anonimitas pemilik (wajib di Tahap 2, keputusan pemilik)
 
-- Transit: HTTPS/TLS 1.3 + HSTS. Database dan backup terenkripsi (AES-256, bawaan Supabase).
-- Data pribadi sensitif (nama lengkap, tanggal lahir, kewarganegaraan, jenis kelamin, lokasi ujian, foto) dienkripsi lagi per kolom (AES-256-GCM, mis. Supabase Vault/pgsodium); kunci di luar database.
+- Transit: HTTPS/TLS 1.3 + HSTS. Backup database dienkripsi (age) sebelum keluar server; disk server dienkripsi provider belum dipastikan, jadi data sensitif tetap dienkripsi per kolom.
+- Data pribadi sensitif (nama lengkap, tanggal lahir, kewarganegaraan, jenis kelamin, lokasi ujian, foto) dienkripsi lagi per kolom (AES-256-GCM di lapisan API); kunci di luar database.
 - **Cara masuk (keputusan pemilik 25 Nov 2026), tanpa kata sandi:** daftar dan masuk di **perangkat baru wajib dengan Google** (1 ketukan, hanya minta nama + email, akun Google jarang dipinjamkan). Di perangkat yang sudah dikenal: tetap masuk walau tab/browser ditutup (cookie HttpOnly); **tidak dibuka 7 hari = wajib masuk lagi** (hitungan diulang setiap kali dibuka); setelah tekan Keluar juga masuk lagi. Masuk ulang di perangkat yang sama cukup Google 1 ketukan atau passkey (sidik jari/Face ID, ditawarkan setelah masuk pertama) dan tidak dihitung pindah perangkat. Pengguna tanpa akun Google (jarang; mis. iPhone tanpa Gmail) diarahkan membuat akun Google atau dibantu admin lewat formulir saran (usulan, belum diputuskan). Tombol Google memakai teks yang menenangkan: "Masuk dengan Google · 1 ketukan, tanpa kata sandi" dan "Kami hanya memakai nama dan email". Landing tetap punya kartu latihan gratis tanpa akun supaya orang bisa mencoba dulu. **Tanpa OTP SMS** (pengguna berangkat ke Jepang dan nomor Indonesia mati, SIM murah sering ganti, SMS mahal/sering tersaring, rawan SIM swap) dan **tanpa verifikasi wajah/KTP** (merepotkan, data biometrik sensitif UU PDP). WhatsApp OTP hanya cadangan untuk tanda mencurigakan/pembelian, bila verifikasi bisnis Meta memungkinkan tanpa membuka identitas pemilik. Admin wajib 2FA.
 - **Anti pinjam akun:** 1 akun = 1 perangkat aktif (login di perangkat baru = perangkat lama keluar; pindah perangkat maks. 1× per 30 hari, lebih dari itu lewat admin), watermark nama/email pembeli di materi, lembar hasil atas nama pemilik, deteksi diam-diam (dua perangkat bergantian, lokasi/jaringan melompat jauh) masuk sistem peringatan 2 tahap, dan Syarat penggunaan melarang berbagi akun. Tidak bisa 100% dicegah bila pemilik menyerahkan HP-nya sendiri.
 - RLS di setiap tabel; service key hanya di server, tidak pernah di browser.
