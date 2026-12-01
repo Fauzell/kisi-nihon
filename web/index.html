@@ -656,7 +656,13 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .ovl-box h2{margin:0;font:800 var(--t-lg)/1.2 var(--f-head);letter-spacing:.03em}
 .ovl-box p{margin:0}
 .ovl-note{font-size:var(--t-sm);color:var(--muted)}
-.pf-h3{margin:var(--s-4) 0 var(--s-2);font:700 var(--t-sm) var(--f-body);color:var(--muted)}
+/* bagian yang dilipat: judul bisa diketuk, panah di kanan */
+.pf-det>summary{cursor:pointer;list-style:none;min-height:var(--tap)}
+.pf-det>summary::-webkit-details-marker{display:none}
+.pf-det>summary::after{content:'';margin-left:var(--s-3);flex:none;width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform var(--deck-dur) var(--deck-ease)}
+.pf-det[open]>summary::after{transform:rotate(-135deg)}
+.pf-cnt{margin-left:auto;padding-left:var(--s-3);font:700 var(--t-sm) var(--f-body);color:var(--muted)}
+.pf-prog .pf-row{min-height:0;padding-top:var(--s-3);padding-bottom:var(--s-3)}
 .pf-pct{font:800 var(--t-lg) var(--f-head);color:var(--ink)}
 .pf-bar{display:block;height:6px;margin-top:var(--s-2);border-radius:var(--r-pill);background:var(--line);overflow:hidden}
 .pf-bar i{display:block;height:100%;background:var(--good)}
@@ -1047,40 +1053,16 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       <a href="#e" class="pf-edit">Ubah</a>
     </section>
 
-    <section class="pf-sec" aria-labelledby="pf-s7" id="pf-milik-sec" hidden>
-      <h2 class="section-title" id="pf-s7">Paket milikmu</h2>
-      <div class="panel pf-list" id="pf-milik"></div>
-    </section>
-
     <section class="pf-sec" aria-labelledby="pf-s8" id="pf-kata-sec" hidden>
       <h2 class="section-title" id="pf-s8">Progres belajar</h2>
-      <h3 class="pf-h3">Kosakata</h3>
-      <div class="panel pf-list" id="pf-kata"></div>
-      <h3 class="pf-h3" id="pf-md-h" hidden>Modul</h3>
-      <div class="panel pf-list" id="pf-modul" hidden></div>
+      <div class="panel pf-list pf-prog" id="pf-kata"></div>
     </section>
 
-    <section class="pf-sec" aria-labelledby="pf-s2">
-      <h2 class="section-title" id="pf-s2">Riwayat latihan</h2>
-      <div class="panel pf-empty" id="pf-riw-kosong">
-        <b>Belum ada riwayat</b>
-        <p>Skor Simulasi JFT yang sudah kamu kerjakan tampil di sini.</p>
-        <a href="#l" class="pf-cta">Mulai latihan</a>
-      </div>
-      <div class="panel pf-list" id="pf-riw" hidden></div>
-      <p class="pf-note" id="pf-riw-cat" hidden>Hanya jumlah benar dan persentase. Bukan skor resmi.</p>
-    </section>
-
-    <!-- Riwayat pembayaran: Tahap 2 diisi dari server (webhook Midtrans/Xendit): tanggal, paket, nominal, metode, status, nomor pesanan, struk -->
-    <section class="pf-sec" aria-labelledby="pf-s6">
-      <h2 class="section-title" id="pf-s6">Riwayat pembayaran</h2>
-      <div class="panel pf-empty">
-        <b>Belum ada pembayaran</b>
-        <p>Paket yang kamu beli dan struknya tampil di sini. Pembayaran segera hadir.</p>
-        <a href="#p" class="pf-cta">Lihat paket</a>
-      </div>
-    </section>
-
+    <details class="pf-sec pf-det" id="pf-riw-det" hidden>
+      <summary class="section-title" id="pf-s2"><span>Riwayat simulasi</span><span class="pf-cnt" id="pf-riw-n" data-no-i18n></span></summary>
+      <div class="panel pf-list" id="pf-riw"></div>
+      <p class="pf-note">Hanya jumlah benar dan persentase. Bukan skor resmi.</p>
+    </details>
     <section class="pf-sec" aria-labelledby="pf-s3">
       <h2 class="section-title" id="pf-s3">Pengaturan</h2>
       <div class="panel pf-list">
@@ -1791,11 +1773,6 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   function akList(){ return window.KISI_PROTOTIPE || !window.kisiAkun ? [] : kisiAkun.aksesLokal(); }
   function akPaint(){
     var own = akList(), tk = document.getElementById('vk-terkunci'), al = document.getElementById('vk-akses-list');
-    var box = document.getElementById('pf-milik'), sec = document.getElementById('pf-milik-sec');
-    sec.hidden = !own.length;
-    box.innerHTML = own.map(function(k){
-      return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + esc(AK_NAMA[k] || k) + '</span><small>Akses selamanya</small></span><span class="pf-v"><span class="pill on">Dimiliki</span></span></div>';
-    }).join('');
     if (!own.length) return;
     var demo = al.querySelector('a[href="x/?d"]'), ikJft = demo ? demo.querySelector('.vk-ico').innerHTML : '';
     if (demo) demo.hidden = true;                       /* Demo hanya untuk yang belum membeli apa pun */
@@ -1899,7 +1876,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   });
   /* ---------- Profil: nama dan email nanti dari akun Google (Tahap 2); data lembar hasil dari perangkat ini ---------- */
   function pfProgres(){
-    var m = vkMap(), sec = document.getElementById('pf-kata-sec');
+    var m = vkMap(), sec = document.getElementById('pf-kata-sec'), T = function(x){ return window.KN ? KN.t(x) : x; };
     var idx = {}, tot = { 5: 0, 4: 0 }, dk = { 5: 0, 4: 0 }, n = Object.keys(m).length;
     VK.forEach(function(it){ idx[vkHash(it)] = it.l; if (it.l === 5 || it.l === 4) tot[it.l]++; });
     Object.keys(m).forEach(function(k){ if ((idx[k] === 5 || idx[k] === 4) && m[k][0] >= VK_KUASAI) dk[idx[k]]++; });
@@ -1915,27 +1892,25 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       });
       var milik = Object.keys(AK_BIDANG).filter(function(x){ return AK_BIDANG[x] === b && own.indexOf(x) >= 0; }).length;
       if (!ada && !milik) return;
-      selesai = Math.min(selesai, jml);
-      rows.push(baris(esc(MD_JUDUL[b][0]), pct(selesai, jml)));
+      rows.push(baris(esc(T('Modul') + ' ' + MD_JUDUL[b][0]), pct(Math.min(selesai, jml), jml)));
     });
     sec.hidden = !(n || rows.length);
-    document.getElementById('pf-kata').innerHTML = [[5, 'JLPT N5'], [4, 'JLPT N4']].map(function(x){
-      return baris(x[1], pct(dk[x[0]], tot[x[0]]));
-    }).join('');
-    document.getElementById('pf-modul').innerHTML = rows.join('');
-    document.getElementById('pf-modul').hidden = document.getElementById('pf-md-h').hidden = !rows.length;
+    document.getElementById('pf-kata').innerHTML = [[5, 'N5'], [4, 'N4']].map(function(x){
+      return baris(esc(T('Kosakata') + ' ' + x[1]), pct(dk[x[0]], tot[x[0]]));
+    }).join('') + rows.join('');
   }
   function pfRiwayat(){
-    var box = document.getElementById('pf-riw'), kosong = document.getElementById('pf-riw-kosong'), cat = document.getElementById('pf-riw-cat');
+    var det = document.getElementById('pf-riw-det'), box = document.getElementById('pf-riw');
     kisiAkun.riwayat().then(function(rows){
-      if (!rows || !rows.length){ box.hidden = true; cat.hidden = true; kosong.hidden = false; return; }
+      if (!rows || !rows.length){ det.hidden = true; return; }
       box.innerHTML = rows.map(function(r){
         var tgl = new Date(r.selesai).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
         var mnt = Math.max(1, Math.round(r.detik / 60));
         return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + esc(r.paket) + '</span><small data-no-i18n>' + esc(tgl + ' · ' + mnt + ' menit') + '</small></span>'
           + '<span class="pf-v"><span data-no-i18n>' + r.benar + '/' + r.total + ' · ' + Math.round(r.benar / r.total * 100) + '%</span>' + (r.demo ? ' <span class="pill">Demo</span>' : '') + '</span></div>';
       }).join('');
-      box.hidden = false; cat.hidden = false; kosong.hidden = true;
+      document.getElementById('pf-riw-n').textContent = rows.length;
+      det.hidden = false;
     });
   }
   function pfPaint(){
