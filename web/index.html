@@ -2240,7 +2240,10 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     var ia = VK_SSW_LARIS.indexOf(a[1]), ib = VK_SSW_LARIS.indexOf(b[1]);
     return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib) || VK_SSW.indexOf(a) - VK_SSW.indexOf(b);
   });
-  document.getElementById('vk-terkunci').insertAdjacentHTML('beforeend', vkSswUrut.map(vkSswItem).join(''));
+  /* bidang yang sudah ada istilah kerjanya (VK_SSW_SIAP) di atas yang masih "Segera", urutan laris tetap jadi tie-break (sort stabil) */
+  document.getElementById('vk-terkunci').insertAdjacentHTML('beforeend', vkSswUrut.slice().sort(function(a, b){
+    return (VK_SSW_SIAP.indexOf(a[1]) >= 0 ? 0 : 1) - (VK_SSW_SIAP.indexOf(b[1]) >= 0 ? 0 : 1);
+  }).map(vkSswItem).join(''));
 
   function vkWord(it){ return it.k ? '<ruby>'+esc(it.kf)+'<rt>'+esc(it.rf)+'</rt></ruby>' : esc(it.rf); }
   function vkPickMode(it){ var m = ['meaning','word']; if (it.k) m.push('reading'); return m[Math.floor(Math.random()*m.length)]; }
@@ -2632,7 +2635,10 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     var pill = mdMilik(bidang) ? '<span class="pill on">Buka</span>' : '<span class="pill on">Coba gratis</span>';
     return '<a href="#mg" class="vk-item" data-md="' + esc(bidang) + '"><span class="vk-ico">' + MD_TAS + '</span>' + t + pill + '</a>';
   }
-  var mdSemua = [['JFT-Basic A2', 'JFT']].concat(vkSswUrut), mdMilikHtml = [], mdLainHtml = [];
+  /* bidang yang sudah ada modulnya di atas yang masih "Segera", urutan laris tetap jadi tie-break (sort stabil) */
+  var mdSemua = [['JFT-Basic A2', 'JFT']].concat(vkSswUrut.slice().sort(function(a, b){
+    return (MD_FILES[a[1]] ? 0 : 1) - (MD_FILES[b[1]] ? 0 : 1);
+  })), mdMilikHtml = [], mdLainHtml = [];
   mdSemua.forEach(function(sw){ (mdMilik(sw[1]) ? mdMilikHtml : mdLainHtml).push(mdRow(sw[0], sw[1])); });
   document.getElementById('md-milik-sec').hidden = !mdMilikHtml.length;
   document.getElementById('md-milik').innerHTML = mdMilikHtml.join('');
