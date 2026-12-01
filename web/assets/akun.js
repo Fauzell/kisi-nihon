@@ -188,6 +188,14 @@ window.kisiAkun = (function(){
   }
   function bacaPeringatan(){ return muat().then(function(c){ return c.rpc('akun_peringatan_baca'); }).catch(function(){}); }
 
+  /* peran akun ini (baris profil milik sendiri); hanya untuk menampilkan tautan Panel admin, bukan pengaman */
+  var peranP = null;
+  function peran(){
+    if (!siap()) return Promise.resolve(null);
+    return peranP || (peranP = muat().then(function(c){ return c.from('profiles').select('role').maybeSingle(); })
+      .then(function(r){ return r && r.data ? r.data.role : null; }).catch(function(){ peranP = null; return null; }));
+  }
+
   function google(){
     return muat().then(function(c){
       return c.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname + '#b' } });
@@ -227,5 +235,5 @@ window.kisiAkun = (function(){
       .then(function(c){ return c.auth.signOut(); }).catch(function(){}).then(function(){ if (aman) hapusLokal(); });
   }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, riwayat: riwayat, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, rest: URL + '/rest/v1/', key: KEY };
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, riwayat: riwayat, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, rest: URL + '/rest/v1/', key: KEY };
 })();
