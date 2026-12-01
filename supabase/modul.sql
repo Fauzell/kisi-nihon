@@ -11,6 +11,7 @@ create table if not exists public.modul_bab (
 alter table public.modul_bab enable row level security;
 revoke all on public.modul_bab from anon, authenticated;
 grant select on public.modul_bab to authenticated;
+drop policy if exists modul_bab_baca on public.modul_bab;
 create policy modul_bab_baca on public.modul_bab for select to authenticated using (public.has_entitlement(produk));
 
 -- Modul gratis minggu ini (1 Des 2026, permintaan pemilik): khusus bidang SSW (JFT tidak gratis),
