@@ -89,11 +89,14 @@ language sql security definer set search_path = public as $$
   update public.pelanggaran set dibaca = true where user_id = auth.uid() and jenis = 'peringatan' and not dibaca;
 $$;
 
--- admin: peran admin DAN sesi aal2 (verifikasi dua langkah selesai)
+-- admin: peran admin DAN sesi aal2 (verifikasi dua langkah selesai) DAN kode TOTP diverifikasi < 12 jam lalu
 create or replace function public.adalah_admin() returns boolean
 language sql stable security definer set search_path = public as $$
   select coalesce((select role = 'admin' from public.profiles where id = auth.uid()), false)
-     and coalesce(auth.jwt() ->> 'aal', '') = 'aal2';
+     and coalesce(auth.jwt() ->> 'aal', '') = 'aal2'
+     -- kode autentikator harus diverifikasi dalam 12 jam terakhir (membatasi sesi yang tersimpan di browser)
+     and exists (select 1 from jsonb_array_elements(coalesce(auth.jwt() -> 'amr', '[]'::jsonb)) a
+                 where a ->> 'method' = 'totp' and (a ->> 'timestamp')::bigint > extract(epoch from now())::bigint - 43200);
 $$;
 create or replace function public.perlu_admin() returns void
 language plpgsql stable security definer set search_path = public as $$

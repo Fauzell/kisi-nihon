@@ -31,6 +31,8 @@
 .adm-pct{font:800 var(--t-lg) var(--f-head)}
 .adm-msg{margin:0;font-size:var(--t-sm);color:var(--muted)}
 .adm-err{color:var(--bad)}
+.adm-info{position:sticky;top:var(--s-2);z-index:5;padding:var(--s-3);border-radius:var(--r-1);background:var(--good-bg);color:var(--good);font-size:var(--t-sm);font-weight:700;overflow-wrap:anywhere}
+.adm-info.gagal{background:var(--bad-bg);color:var(--bad)}
 .adm-qr{width:min(100%,220px);justify-self:center;background:var(--card)}
 .adm-sec{display:grid;gap:var(--s-2)}
 .adm-tab{width:100%;border-collapse:collapse;font-size:var(--t-sm)}
@@ -50,7 +52,7 @@
     </button>
   </div>
 </header>
-<main class="app-main" id="adm"></main>
+<main class="app-main"><div class="adm-info" id="info" role="status" aria-live="polite" hidden></div><div id="adm"></div></main>
 </div>
 <script src="../assets/akun.js"></script>
 <script>
@@ -68,6 +70,32 @@
   function judul(t, k){ return '<section class="page-title">' + (k ? '<span class="kicker">' + esc(k) + '</span>' : '') + '<h1>' + esc(t) + '</h1></section>'; }
   function tampil(h){ root.innerHTML = h; window.scrollTo({ top: 0, behavior: 'instant' }); }
   function galat(el, m){ el.textContent = m; el.hidden = false; }
+  var infoEl = document.getElementById('info'), infoT = null;
+  function info(m, ok){
+    infoEl.textContent = m; infoEl.className = 'adm-info' + (ok ? '' : ' gagal'); infoEl.hidden = false;
+    clearTimeout(infoT); if (ok) infoT = setTimeout(function(){ infoEl.hidden = true; }, 4000);
+  }
+  /* pesan galat yang jelas: apa yang gagal, kemungkinan sebabnya, dan kode aslinya */
+  function sebab(x){
+    var m = String(x && x.message || x || ''), kode = x && (x.code || x.status) || '';
+    var tip = /forbidden/.test(m) ? 'Akses admin ditolak: perlu peran admin dan kode autentikator yang masih berlaku.'
+      : /Could not find the function|PGRST202|does not exist/.test(m + kode) ? 'Fungsi admin belum terpasang di database. Jalankan supabase/admin.sql.'
+      : /permission denied|42501/.test(m + kode) ? 'Izin database ditolak. Jalankan ulang supabase/admin.sql.'
+      : /JWT|expired|401/.test(m + kode) ? 'Sesi habis. Muat ulang halaman.'
+      : /Failed to fetch|NetworkError|jaringan/i.test(m) ? 'Tidak ada koneksi ke server.' : '';
+    return (tip ? tip + ' ' : '') + '[' + (kode ? kode + ': ' : '') + m + ']';
+  }
+  function gagal(x, apa){
+    info(apa + '. ' + sebab(x), false);
+    if (/forbidden/.test(String(x && x.message || ''))) verifikasiUlang();
+  }
+  function verifikasiUlang(){
+    try { sessionStorage.removeItem('kisi-admin-v'); } catch(e){}
+    c.auth.mfa.listFactors().then(function(f){
+      var t = (f.data && f.data.totp || []).filter(function(y){ return y.status === 'verified'; })[0];
+      if (t) kode2fa(t.id);
+    });
+  }
 
   /* bukan admin (atau belum masuk): tampilkan halaman 404 yang sama dengan situs, supaya panel tidak kelihatan ada */
   function tidakAda(){
@@ -82,7 +110,9 @@
     document.getElementById('v').onclick = function(){
       var kd = document.getElementById('k').value.trim(); e.hidden = true;
       c.auth.mfa.challengeAndVerify({ factorId: faktor, code: kd }).then(function(r){
-        if (r.error) return galat(e, 'Kode salah. Coba lagi.');
+        if (r.error) return galat(e, 'Kode salah atau kedaluwarsa. Coba lagi dengan kode terbaru. [' + r.error.message + ']');
+        try { sessionStorage.setItem('kisi-admin-v', '1'); } catch(x){}
+        info('Verifikasi berhasil.', true);
         mulai();
       });
     };
@@ -115,13 +145,13 @@
         + '<h2 class="section-title">Pembelajaran</h2><div class="adm-grid">' + [['Berlatih kosakata', b.pengguna_kosakata], ['Membaca modul', b.pengguna_modul], ['Simulasi 7 hari', b.simulasi_7h], ['Demo 7 hari', b.demo_7h], ['Rata-rata skor simulasi', b.rata_persen_simulasi == null ? '-' : b.rata_persen_simulasi + '%']]
         .map(function(x){ return '<div class="panel adm-stat"><b>' + esc(x[1]) + '</b><span>' + x[0] + '</span></div>'; }).join('') + '</div>'
         + (ak ? '<h2 class="section-title">Akses aktif</h2><div class="panel"><table class="adm-tab">' + ak + '</table></div>' : '');
-    }).catch(function(){ document.getElementById('rg').innerHTML = '<p class="adm-msg adm-err">Ringkasan gagal dimuat.</p>'; });
+    }).catch(function(x){ document.getElementById('rg').innerHTML = ''; gagal(x, 'Ringkasan gagal dimuat'); });
     function baris(u){
       return '<button type="button" class="adm-row" data-u="' + esc(u.id) + '"><span><span data-no-i18n>' + esc(u.email) + '</span><small>' + esc((u.akses || []).map(function(k){ return NAMA[k] || k; }).join(', ') || 'tanpa akses') + ' · terakhir ' + esc(tgl(u.terakhir)) + '</small></span><span class="pill' + (u.status === 'aktif' ? ' on' : '') + '">' + esc(u.status) + '</span></button>';
     }
     function cari(){
       var q = document.getElementById('q').value.trim();
-      rpc('admin_cari', { p_q: q }).then(function(rows){ document.getElementById('hasil').innerHTML = rows.length ? rows.map(function(u){ return baris({ id: u.id, email: u.email, status: u.status, akses: u.akses, terakhir: u.terakhir }); }).join('') : '<p class="adm-msg">Tidak ada pengguna.</p>'; });
+      rpc('admin_cari', { p_q: q }).then(function(rows){ document.getElementById('hasil').innerHTML = rows.length ? rows.map(function(u){ return baris({ id: u.id, email: u.email, status: u.status, akses: u.akses, terakhir: u.terakhir }); }).join('') : '<p class="adm-msg">Tidak ada pengguna.</p>'; }).catch(function(x){ gagal(x, 'Pencarian gagal'); });
     }
     document.getElementById('cari').onclick = cari;
     document.getElementById('q').onkeydown = function(e){ if (e.key === 'Enter') cari(); };
@@ -129,10 +159,10 @@
     root.addEventListener('click', function(e){ var b = e.target.closest('[data-u]'); if (b) pengguna(b.getAttribute('data-u')); });
     rpc('admin_mencurigakan').then(function(rows){
       document.getElementById('cur').innerHTML = rows.length ? rows.map(function(m){ return '<button type="button" class="adm-row" data-u="' + esc(m.user_id) + '"><span><span data-no-i18n>' + esc(m.email) + '</span><small>' + esc(m.alasan) + '</small></span></button>'; }).join('') : '<p class="adm-msg">Tidak ada.</p>';
-    });
+    }).catch(function(x){ gagal(x, 'Tanda mencurigakan gagal dimuat'); });
     rpc('admin_log').then(function(rows){
       document.getElementById('log').innerHTML = rows.map(function(l){ return '<div class="adm-row" style="cursor:default"><span><b>' + esc(l.aksi) + '</b><small>' + esc(tgl(l.waktu)) + ' · ' + esc(l.admin || '-') + (l.meta ? ' · ' + esc(JSON.stringify(l.meta)) : '') + '</small></span></div>'; }).join('') || '<p class="adm-msg">Belum ada.</p>';
-    });
+    }).catch(function(x){ gagal(x, 'Log gagal dimuat'); });
   }
 
   function pengguna(id){
@@ -163,18 +193,19 @@
         + (pr.status !== 'aktif' ? '<button type="button" class="adm-btn ghost" data-t="pulihkan">Pulihkan</button>' : '') + '</div><p class="adm-msg adm-err" id="e" hidden></p></section>');
       var e = document.getElementById('e');
       document.getElementById('kembali').onclick = function(){ dasbor(); };
-      function jalan(fn){ fn().then(function(){ pengguna(id); }).catch(function(x){ galat(e, 'Gagal: ' + (x && x.message || 'coba lagi')); }); }
-      root.querySelectorAll('[data-cabut]').forEach(function(b){ b.onclick = function(){ if (confirm('Cabut akses ' + (NAMA[b.getAttribute('data-cabut')] || '') + '?')) jalan(function(){ return rpc('admin_cabut_akses', { p_user: id, p_produk: b.getAttribute('data-cabut') }); }); }; });
-      var beri = document.getElementById('beri'); if (beri) beri.onclick = function(){ jalan(function(){ return rpc('admin_beri_akses', { p_user: id, p_produk: document.getElementById('beri-p').value }); }); };
+      function jalan(fn, ok){ fn().then(function(h){ info(ok || 'Berhasil.', true); pengguna(id); }).catch(function(x){ gagal(x, 'Tindakan gagal'); }); }
+      root.querySelectorAll('[data-cabut]').forEach(function(b){ b.onclick = function(){ if (confirm('Cabut akses ' + (NAMA[b.getAttribute('data-cabut')] || '') + '?')) jalan(function(){ return rpc('admin_cabut_akses', { p_user: id, p_produk: b.getAttribute('data-cabut') }); }, 'Akses dicabut.'); }; });
+      var beri = document.getElementById('beri'); if (beri) beri.onclick = function(){ jalan(function(){ return rpc('admin_beri_akses', { p_user: id, p_produk: document.getElementById('beri-p').value }); }, 'Akses diberikan.'); };
       root.querySelectorAll('[data-t]').forEach(function(b){ b.onclick = function(){
         var t = b.getAttribute('data-t'), al = document.getElementById('alasan').value.trim();
         if (!al && t !== 'pulihkan') return galat(e, 'Isi alasan dulu.');
         if (!confirm((t === 'pulihkan' ? 'Pulihkan' : t === 'blokir' ? 'Blokir' : 'Beri peringatan ke') + ' ' + pr.email + '?')) return;
-        jalan(function(){ return t === 'peringatan' ? rpc('admin_peringatan', { p_user: id, p_alasan: al }) : t === 'blokir' ? rpc('admin_blokir', { p_user: id, p_alasan: al }) : rpc('admin_pulihkan', { p_user: id, p_alasan: al || 'dipulihkan' }); });
+        jalan(function(){ return t === 'peringatan' ? rpc('admin_peringatan', { p_user: id, p_alasan: al }) : t === 'blokir' ? rpc('admin_blokir', { p_user: id, p_alasan: al }) : rpc('admin_pulihkan', { p_user: id, p_alasan: al || 'dipulihkan' }); }, t === 'peringatan' ? 'Peringatan dicatat.' : t === 'blokir' ? 'Akun diblokir.' : 'Akun dipulihkan.');
       }; });
-    }).catch(function(){ tampil('<p class="adm-msg adm-err">Gagal memuat pengguna.</p><button type="button" class="adm-btn ghost" id="kembali">← Kembali</button>'); document.getElementById('kembali').onclick = dasbor; });
+    }).catch(function(x){ tampil('<button type="button" class="adm-btn ghost" id="kembali">← Kembali</button>'); document.getElementById('kembali').onclick = dasbor; gagal(x, 'Data pengguna gagal dimuat'); });
   }
 
+  var sesiAda = false;
   function mulai(){
     return kisiAkun.klien().then(function(k){
       c = k;
@@ -183,19 +214,26 @@
       if (/[?&]code=/.test(location.search)) history.replaceState(null, '', location.pathname);
       var s = r.data && r.data.session;
       if (!s) return tidakAda();
+      sesiAda = true;
       return c.from('profiles').select('role,email').maybeSingle().then(function(p){
         if (!p.data || p.data.role !== 'admin') return tidakAda();
         document.getElementById('shell').hidden = false; document.title = 'Admin · KISI NIHON';
         return c.auth.mfa.getAuthenticatorAssuranceLevel().then(function(a){
           var lv = a.data || {};
-          if (lv.currentLevel === 'aal2') return dasbor();
+          var sudah = false; try { sudah = !!sessionStorage.getItem('kisi-admin-v'); } catch(e){}
+          if (lv.currentLevel === 'aal2' && sudah) return dasbor();   /* browser baru dibuka = kode autentikator diminta lagi */
           return c.auth.mfa.listFactors().then(function(f){
             var t = (f.data && f.data.totp || []).filter(function(x){ return x.status === 'verified'; })[0];
             if (t) kode2fa(t.id); else daftar2fa();
           });
         });
       });
-    }).catch(function(){ tidakAda(); });
+    }).catch(function(x){
+      /* ada sesi tapi panel gagal dimuat: tampilkan sebabnya; tanpa sesi tetap 404 */
+      if (!sesiAda) return tidakAda();
+      document.getElementById('shell').hidden = false; document.title = 'Admin · KISI NIHON';
+      tampil(judul('Admin') + '<p class="adm-msg">Panel belum bisa dimuat.</p>'); info('Panel gagal dimuat. ' + sebab(x), false);
+    });
   }
   keluar.onclick = function(){ c.auth.signOut().then(function(){ location.reload(); }); };
   mulai();
