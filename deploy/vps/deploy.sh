@@ -21,3 +21,4 @@ ls -1dt "$WEB"/releases/* | tail -n +6 | xargs -r rm -rf
 
 curl -fsS -o /dev/null -w "Cek situs lokal: HTTP %{http_code}\n" -H "Host: kisinihon.my.id" http://127.0.0.1/
 echo "Tayang: $(basename "$REL") dari $(git rev-parse --short HEAD)"
+bash "$(dirname "$0")/seed.sh"
