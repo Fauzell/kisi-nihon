@@ -13,17 +13,24 @@ revoke all on public.modul_bab from anon, authenticated;
 grant select on public.modul_bab to authenticated;
 create policy modul_bab_baca on public.modul_bab for select to authenticated using (public.has_entitlement(produk));
 
--- Modul gratis minggu ini (1 Des 2026, permintaan pemilik): 1 bidang bergilir tiap minggu, 2 bab
--- tambahan terbuka gratis (di luar bab contoh yang sudah gratis selamanya). Bidang dan bab tetap,
--- hanya giliran minggunya yang berganti (pekan UTC, berganti tiap Senin 00:00 UTC).
+-- Modul gratis minggu ini (1 Des 2026, permintaan pemilik): khusus bidang SSW (JFT tidak gratis),
+-- 1 bidang bergilir tiap minggu, 2 bab pertamanya terbuka gratis (di luar bab contoh yang sudah
+-- gratis selamanya). Daftar bidang diambil otomatis dari modul_bab (bidang <> 'JFT'), jadi bidang
+-- SSW baru ikut giliran tanpa ubah fungsi ini; hanya giliran minggunya yang berganti (pekan UTC).
 create or replace function public.modul_gratis_minggu()
 returns table(bidang text, kode text) language sql stable as $$
-  select b, k from (values
-    ('JFT', 'A2'), ('JFT', 'A3'),
-    ('航空', 'A1'), ('航空', 'A2'),
-    ('自動車整備', 'A1'), ('自動車整備', 'A2')
-  ) as t(b, k)
-  where b = (array['JFT', '航空', '自動車整備'])[1 + mod(floor(extract(epoch from now()) / 604800)::bigint, 3)]
+  with b as (
+    select distinct bidang from public.modul_bab where bidang <> 'JFT' order by bidang
+  ), pilih as (
+    select bidang from b
+    offset mod(floor(extract(epoch from now()) / 604800)::bigint, (select count(*) from b))
+    limit 1
+  )
+  select pilih.bidang, m.kode
+  from pilih
+  join lateral (
+    select kode from public.modul_bab m where m.bidang = pilih.bidang order by m.kode limit 2
+  ) m on true
 $$;
 drop policy if exists modul_bab_gratis_minggu on public.modul_bab;
 create policy modul_bab_gratis_minggu on public.modul_bab for select to authenticated

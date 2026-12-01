@@ -2653,9 +2653,11 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     md.bidang = a.getAttribute('data-md'); md.tab = 'baca';
     try { localStorage.setItem('kisi-modul-bidang', md.bidang); } catch(err){}
   });
-  /* "Gratis minggu ini": 1 bidang bergilir tiap minggu (lihat modul_gratis_minggu() di supabase/modul.sql), 2 bab tambahan terbuka */
+  /* "Gratis minggu ini": khusus bidang SSW (JFT tidak gratis), 1 bidang bergilir tiap minggu (lihat
+     modul_gratis_minggu() di supabase/modul.sql), 2 bab tambahan terbuka. Bidang SSW baru otomatis masuk
+     giliran karena diambil dari MD_FILES, bukan daftar tetap. */
   (function(){
-    var urut = ['JFT', '航空', '自動車整備'];
+    var urut = Object.keys(MD_FILES).filter(function(k){ return k !== 'JFT'; }).sort();
     var b = urut[Math.floor(Date.now() / 6048e5) % urut.length];
     document.getElementById('md-weekly').setAttribute('data-md', b);
     document.getElementById('md-weekly-b').textContent = MD_JUDUL[b][0];
