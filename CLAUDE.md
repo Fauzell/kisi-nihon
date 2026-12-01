@@ -120,6 +120,7 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 
 - Next.js + TypeScript, Tailwind CSS, shadcn/ui
 - PostgreSQL + Prisma, Supabase Auth dan Storage, hosting di Vercel
+- **VPS Atlantic Server (1 Des 2026): disiapkan tapi tidak dipakai dulu (keputusan pemilik), situs tetap di Netlify.** Server sudah aman (SSH key saja, UFW, fail2ban, update otomatis) dan berisi database PostgreSQL `kisi_nihon` dengan 9 tabel Prisma hasil rancangan GPT (belum dipakai, belum ada backup). Sebelum VPS dipakai sebagai backend: backup harian terenkripsi ke luar server, HTTPS, dan CSP diperbarui. Pilihan backend Tahap 2 (VPS atau Supabase/lainnya) belum diputuskan.
 - Bank soal diambil dari database, bukan disimpan di halaman
 - Saat ujian, kunci jawaban tidak boleh dikirim ke browser sebelum ujian selesai
 - Kerjakan bertahap: UI dulu, lalu database dan login, lalu mesin ujian
