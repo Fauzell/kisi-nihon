@@ -645,6 +645,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .au-note{margin:0;text-align:center;font-size:var(--t-xs);color:var(--muted)}
 .au-err{color:var(--bad)}
 .tj-badge{position:fixed;right:max(var(--s-3),env(safe-area-inset-right,0px));bottom:calc(var(--tap) + var(--s-7));z-index:55;min-height:var(--tap);padding:0 var(--s-4);border:2px solid var(--dark);border-radius:var(--r-pill);background:var(--card);color:var(--ink);font:700 var(--t-sm) var(--f-body);cursor:pointer;max-width:calc(100% - var(--s-5));box-shadow:var(--float)}
+.tj-badge{touch-action:none;user-select:none;-webkit-user-select:none}
+.tj-badge.menyeret{cursor:grabbing;opacity:.85}
 .tj-badge.gratis{background:var(--red);border-color:var(--red);color:var(--on-dark)}
 .tj-badge[hidden]{display:none}
 @media (min-width:1024px){.tj-badge{bottom:var(--s-5)}}
@@ -1822,18 +1824,58 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     document.getElementById('pf-tinjau').hidden = !m;
     document.getElementById('pf-tinjau-v').textContent = m === 'gratis' ? 'Gratis' : 'Berbayar (semua paket)';
     var bd = document.getElementById('tinjau-badge');
-    bd.textContent = 'Tinjau: ' + (m === 'gratis' ? 'Gratis' : 'Berbayar') + ' · ketuk untuk ' + (m === 'gratis' ? 'Berbayar' : 'Gratis');
+    bd.textContent = 'Tinjau: ' + (m === 'gratis' ? 'Gratis' : 'Berbayar') + ' ⇄';
+    bd.setAttribute('aria-label', 'Mode tinjau: ' + m + '. Ketuk untuk ganti ke ' + (m === 'gratis' ? 'berbayar' : 'gratis') + '. Seret untuk memindahkan.');
     bd.classList.toggle('gratis', m === 'gratis');
     tinjauTampil();
   }
   /* tombol melayang hanya di halaman aplikasi (bukan landing) */
-  function tinjauTampil(){ document.getElementById('tinjau-badge').hidden = !tjMode || !document.body.classList.contains('app'); }
+  function tinjauTampil(){
+    var bd = document.getElementById('tinjau-badge');
+    bd.hidden = !tjMode || !document.body.classList.contains('app');
+    if (!bd.hidden) tinjauPosisi();
+  }
+  /* tombol tinjau bisa dipindah dengan menyeret; posisinya diingat di perangkat ini */
+  var TJ_POS = 'kisi-tinjau-pos', tjSeret = null, tjTerseret = false;
+  function tinjauJepit(l, t){
+    var bd = document.getElementById('tinjau-badge');
+    return { l: Math.min(Math.max(l, 8), Math.max(8, innerWidth - bd.offsetWidth - 8)), t: Math.min(Math.max(t, 8), Math.max(8, innerHeight - bd.offsetHeight - 8)) };
+  }
+  function tinjauTaruh(l, t){
+    var bd = document.getElementById('tinjau-badge'), q = tinjauJepit(l, t);
+    bd.style.left = q.l + 'px'; bd.style.top = q.t + 'px'; bd.style.right = 'auto'; bd.style.bottom = 'auto'; return q;
+  }
+  function tinjauPosisi(){
+    var pos = null; try { pos = JSON.parse(localStorage.getItem(TJ_POS)); } catch(e){}
+    if (pos && typeof pos.l === 'number') tinjauTaruh(pos.l, pos.t);
+  }
+  (function(){
+    var bd = document.getElementById('tinjau-badge');
+    bd.addEventListener('pointerdown', function(e){
+      var r = bd.getBoundingClientRect();
+      tjSeret = { id: e.pointerId, x: e.clientX, y: e.clientY, l: r.left, t: r.top, gerak: false };
+      try { bd.setPointerCapture(e.pointerId); } catch(x){}
+    });
+    bd.addEventListener('pointermove', function(e){
+      if (!tjSeret || e.pointerId !== tjSeret.id) return;
+      var dx = e.clientX - tjSeret.x, dy = e.clientY - tjSeret.y;
+      if (!tjSeret.gerak && Math.hypot(dx, dy) < 6) return;
+      tjSeret.gerak = true; bd.classList.add('menyeret'); tinjauTaruh(tjSeret.l + dx, tjSeret.t + dy);
+    });
+    function lepas(e){
+      if (!tjSeret || e.pointerId !== tjSeret.id) return;
+      var gerak = tjSeret.gerak; tjSeret = null; bd.classList.remove('menyeret');
+      if (gerak){ tjTerseret = true; var r = bd.getBoundingClientRect(); try { localStorage.setItem(TJ_POS, JSON.stringify({ l: Math.round(r.left), t: Math.round(r.top) })); } catch(x){} }
+    }
+    bd.addEventListener('pointerup', lepas); bd.addEventListener('pointercancel', lepas);
+    window.addEventListener('resize', function(){ if (!bd.hidden) tinjauPosisi(); });
+  })();
   function tinjauGanti(){
     var baru = tjMode === 'gratis' ? 'berbayar' : 'gratis';
     kisiAkun.setModeTinjau(baru).then(function(){ return kisiAkun.akses(); }).then(function(){ location.reload(); });
   }
   document.getElementById('pf-tinjau').addEventListener('click', tinjauGanti);
-  document.getElementById('tinjau-badge').addEventListener('click', tinjauGanti);
+  document.getElementById('tinjau-badge').addEventListener('click', function(){ if (tjTerseret){ tjTerseret = false; return; } tinjauGanti(); });
   document.getElementById('pg-ok').addEventListener('click', function(){ document.getElementById('peringatan').hidden = true; kisiAkun.bacaPeringatan(); });
   /* Saat halaman dibuka: pulihkan sesi Google (atau tukar kode setelah kembali dari Google), lalu daftarkan perangkat */
   if (!window.KISI_PROTOTIPE) kisiAkun.mulai().then(function(r){
