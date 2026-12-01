@@ -2283,10 +2283,24 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   function mdProg(){ try { return JSON.parse(localStorage.getItem(MD_KEY)) || {}; } catch(e){ return {}; } }
   /* kemajuan per bab: buka (pernah dibuka), skor (selesai sampai ringkasan), tuntas (cek >= 80%); nilai baru digabung */
   function mdProgSet(k, v){ var p = mdProg(); p[k] = Object.assign({}, p[k], v); try { localStorage.setItem(MD_KEY, JSON.stringify(p)); } catch(e){} if (window.kisiAkun) kisiAkun.simpanModul(); }
+  /* Akun yang punya akses paket: bab terkunci diisi dari server (tabel modul_bab, dijaga RLS) lalu dibuka */
+  var mdSrvOk = {};
+  function mdServer(cb){
+    var k = md.bidang;
+    if (window.KISI_PROTOTIPE || mdSrvOk[k] || !window.kisiAkun || !kisiAkun.punyaToken()) return cb();
+    kisiAkun.modul(k).then(function(rows){
+      if (rows){
+        mdSrvOk[k] = 1;
+        var M = mdData1(k);
+        rows.forEach(function(r){ var b = M && M.bab.filter(function(x){ return x.kode === r.kode; })[0]; if (b){ Object.assign(b, r.isi); b.buka = true; } });
+      }
+      cb();
+    });
+  }
   function mdData(cb){
-    if (mdM()) return cb();
+    if (mdM()) return mdServer(cb);
     var sc = document.createElement('script'); sc.src = MD_FILES[md.bidang][0];
-    sc.onload = cb;
+    sc.onload = function(){ mdServer(cb); };
     sc.onerror = function(){ document.getElementById('mg-list').innerHTML = '<p class="md-muted">Materi gagal dimuat. Periksa koneksi, lalu muat ulang halaman.</p>'; };
     document.head.appendChild(sc);
   }

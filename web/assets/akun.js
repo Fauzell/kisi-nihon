@@ -102,6 +102,12 @@ window.kisiAkun = (function(){
     }).catch(function(){});
   }
 
+  /* Isi modul berbayar: server hanya memberi baris bila akun punya akses paketnya (RLS). Gagal = null. */
+  function modul(bidang){
+    return muat().then(function(c){ return c.from('modul_bab').select('kode,isi').eq('bidang', bidang); })
+      .then(function(r){ return r && !r.error ? (r.data || []) : null; }).catch(function(){ return null; });
+  }
+
   function google(){
     return muat().then(function(c){
       return c.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname + '#b' } });
@@ -139,5 +145,5 @@ window.kisiAkun = (function(){
       .then(function(c){ return c.auth.signOut(); }).catch(function(){}).then(function(){ if (aman) hapusLokal(); });
   }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, simpanLembar: simpanLembar, simpanModul: simpanModul, rest: URL + '/rest/v1/', key: KEY };
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, rest: URL + '/rest/v1/', key: KEY };
 })();
