@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Admin · KISI NIHON</title>
+<title>Halaman tidak ditemukan · KISI NIHON</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#171717">
 <link rel="icon" href="../favicon.ico" sizes="48x48">
@@ -38,7 +38,7 @@
 </style>
 </head>
 <body class="app">
-<div class="app-shell">
+<div class="app-shell" id="shell" hidden>
 <header class="app-head">
   <div class="in">
     <span class="brand">
@@ -69,13 +69,10 @@
   function tampil(h){ root.innerHTML = h; window.scrollTo({ top: 0, behavior: 'instant' }); }
   function galat(el, m){ el.textContent = m; el.hidden = false; }
 
-  function layarMasuk(pesan){
-    tampil(judul('Admin', 'KISI NIHON') + '<div class="panel adm-box"><p class="adm-msg">Masuk dengan akun Google admin.</p><button type="button" class="adm-btn" id="g">Masuk dengan Google</button><p class="adm-msg adm-err" id="e" hidden></p></div>');
-    var e = document.getElementById('e'); if (pesan) galat(e, pesan);
-    document.getElementById('g').onclick = function(){ kisiAkun.google().catch(function(){ galat(e, 'Belum bisa masuk. Coba lagi.'); }); };
-  }
-  function layarTolak(email){
-    tampil(judul('Tidak ada akses') + '<div class="panel adm-box"><p class="adm-msg">' + esc(email) + ' bukan akun admin.</p></div>');
+  /* bukan admin (atau belum masuk): tampilkan halaman 404 yang sama dengan situs, supaya panel tidak kelihatan ada */
+  function tidakAda(){
+    fetch('/404.html').then(function(r){ return r.text(); }).then(function(h){ document.open(); document.write(h); document.close(); })
+      .catch(function(){ location.replace('/404.html'); });
   }
   function kode2fa(faktor, qr){
     tampil(judul('Verifikasi dua langkah', 'Admin') + '<div class="panel adm-box">'
@@ -97,7 +94,7 @@
     }).then(function(){
       return c.auth.mfa.enroll({ factorType: 'totp', friendlyName: 'KISI NIHON admin ' + Date.now() });
     }).then(function(r){
-      if (r.error) return layarMasuk('Verifikasi dua langkah belum bisa disiapkan: ' + r.error.message);
+      if (r.error) return tampil(judul('Admin') + '<p class="adm-msg adm-err">Verifikasi dua langkah belum bisa disiapkan: ' + esc(r.error.message) + '</p>');
       kode2fa(r.data.id, r.data.totp);
     });
   }
@@ -185,9 +182,10 @@
     }).then(function(r){
       if (/[?&]code=/.test(location.search)) history.replaceState(null, '', location.pathname);
       var s = r.data && r.data.session;
-      if (!s) return layarMasuk();
+      if (!s) return tidakAda();
       return c.from('profiles').select('role,email').maybeSingle().then(function(p){
-        if (!p.data || p.data.role !== 'admin') return layarTolak(s.user.email);
+        if (!p.data || p.data.role !== 'admin') return tidakAda();
+        document.getElementById('shell').hidden = false; document.title = 'Admin · KISI NIHON';
         return c.auth.mfa.getAuthenticatorAssuranceLevel().then(function(a){
           var lv = a.data || {};
           if (lv.currentLevel === 'aal2') return dasbor();
@@ -197,7 +195,7 @@
           });
         });
       });
-    }).catch(function(){ tampil(judul('Admin') + '<p class="adm-msg adm-err">Gagal memuat. Periksa koneksi, lalu muat ulang.</p>'); });
+    }).catch(function(){ tidakAda(); });
   }
   keluar.onclick = function(){ c.auth.signOut().then(function(){ location.reload(); }); };
   mulai();
