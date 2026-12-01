@@ -8,6 +8,8 @@ Web latihan JFT-Basic A2 dan SSW (soal latihan, modul per bidang, bank kosakata,
 - Jawab dalam bahasa Indonesia, singkat, dan jelaskan istilah teknis dengan sederhana.
 - Konten Jepang harus akurat: sertakan furigana dan terjemahan Indonesia. Tandai konten yang perlu dicek ulang.
 - Jangan pernah menyimpan password, kunci API, atau data login di repo ini.
+- **Baca perintah pemilik dengan teliti dan jangan menebak (permintaan pemilik 1 Des 2026).** Pemilik mengetik dari HP, jadi salah ketik sering terjadi (mis. "netifly" padahal maksudnya VPS). Bila perintah bisa berarti dua hal, cek konteks percakapan dulu, lalu tanya satu pertanyaan pendek. Perintah dari saya ke pemilik: jangan menaruh tanda baca di akhir baris perintah yang akan disalin, dan minta hasil perintah ditempel balik sebelum lanjut.
+- **Selalu pakai skill yang relevan bila ada** (mis. `pengajaran-berbasis-riset` untuk isi modul, `ui-ux-pro-max` untuk tampilan, skill keamanan untuk server), dan sebut skill yang dipakai.
 
 ## Identitas merek
 
