@@ -51,7 +51,7 @@ window.kisiAkun = (function(){
   }
 
   /* ---- sinkron data profil: lembar hasil (terenkripsi di server) dan kemajuan modul ---- */
-  var LOKAL = ['kisi-lembar', 'kisi-modul', 'kisi-akses', 'kisi-sim-tunda'], KL = ['nama', 'negara', 'lahir', 'jk', 'lokasi'];
+  var LOKAL = ['kisi-lembar', 'kisi-modul', 'kisi-akses', 'kisi-sim-tunda', 'kisi-kosakata'], KL = ['nama', 'negara', 'lahir', 'jk', 'lokasi'];
   var tunda = null;
   function baca(k){ try { return JSON.parse(localStorage.getItem(k)) || {}; } catch(e){ return {}; } }
   function tulis(k, o){ try { if (Object.keys(o).length) localStorage.setItem(k, JSON.stringify(o)); else localStorage.removeItem(k); } catch(e){} }
@@ -73,6 +73,27 @@ window.kisiAkun = (function(){
     return o;
   }
   function berhasil(r){ return !(r && r.error); }
+  /* penguasaan kosakata: peta kata -> [deret benar, total benar, total salah, hari terakhir]; yang lebih baru menentukan deret */
+  function gabungKosakata(a, b){
+    var o = {};
+    [a, b].forEach(function(m){ Object.keys(m).forEach(function(k){
+      var x = m[k], y = o[k];
+      if (!Array.isArray(x) || x.length < 4) return;
+      if (!y){ o[k] = x.slice(0, 4); return; }
+      var baru = (x[3] > y[3] || (x[3] === y[3] && x[0] > y[0])) ? x : y;
+      o[k] = [baru[0], Math.max(x[1], y[1]), Math.max(x[2], y[2]), Math.max(x[3], y[3])];
+    }); });
+    return o;
+  }
+  function kirimKosakata(){
+    return muat().then(function(c){ return c.rpc('data_simpan', { p_kunci: 'kosakata', p_nilai: baca('kisi-kosakata') }); }).then(berhasil).catch(function(){ return false; });
+  }
+  var tundaKata = null;
+  function simpanKosakata(){
+    if (!siap()) return;
+    clearTimeout(tundaKata); tundaKata = setTimeout(function(){ tundaKata = null; kirimKosakata(); }, 2500);
+  }
+
   function kirimLembar(){
     return muat().then(function(c){ return c.rpc('lembar_simpan', { p: bersihLembar(baca('kisi-lembar')) }); }).then(berhasil).catch(function(){ return false; });
   }
@@ -90,13 +111,16 @@ window.kisiAkun = (function(){
     if (lama && lama !== uid) LOKAL.forEach(function(k){ try { localStorage.removeItem(k); } catch(e){} });
     try { localStorage.setItem('kisi-uid', uid); } catch(e){}
     return muat().then(function(c){
-      return Promise.all([c.rpc('lembar_ambil'), c.rpc('data_ambil', { p_kunci: 'modul' }), c.rpc('kuota_ambil', { p_hari: hariIso(hariIni()) })]).then(function(r){
+      return Promise.all([c.rpc('lembar_ambil'), c.rpc('data_ambil', { p_kunci: 'modul' }), c.rpc('kuota_ambil', { p_hari: hariIso(hariIni()) }), c.rpc('data_ambil', { p_kunci: 'kosakata' })]).then(function(r){
         var kerja = [], sl = r[0].data, ll = bersihLembar(baca('kisi-lembar'));
         if (sl && Object.keys(sl).length) tulis('kisi-lembar', bersihLembar(sl));
         else if (Object.keys(ll).length) kerja.push(c.rpc('lembar_simpan', { p: ll }));
         var sm = r[1].data || {}, g = gabungModul(baca('kisi-modul'), sm);
         tulis('kisi-modul', g);
         if (JSON.stringify(g) !== JSON.stringify(sm)) kerja.push(c.rpc('data_simpan', { p_kunci: 'modul', p_nilai: g }));
+        var sk = r[3].data || {}, gk = gabungKosakata(baca('kisi-kosakata'), sk);
+        tulis('kisi-kosakata', gk);
+        if (JSON.stringify(gk) !== JSON.stringify(sk)) kerja.push(c.rpc('data_simpan', { p_kunci: 'kosakata', p_nilai: gk }));
         var kq = baca('kisi-vk-kuota'), sq = +r[2].data || 0, n0 = kq.d === hariIni() ? (+kq.n || 0) : 0;
         if (sq > n0) tulis('kisi-vk-kuota', { d: hariIni(), n: sq });
         else if (n0 > sq) kerja.push(c.rpc('kuota_catat', { p_hari: hariIso(hariIni()), p_n: n0 }));
@@ -190,10 +214,12 @@ window.kisiAkun = (function(){
     var kerja = [];
     if (Object.keys(baca('kisi-modul')).length) kerja.push(kirimModul());
     if (Object.keys(bersihLembar(baca('kisi-lembar'))).length) kerja.push(kirimLembar());
+    clearTimeout(tundaKata); tundaKata = null;
+    if (Object.keys(baca('kisi-kosakata')).length) kerja.push(kirimKosakata());
     var aman = true;
     return Promise.all(kerja).then(function(r){ aman = r.every(Boolean); return muat(); })
       .then(function(c){ return c.auth.signOut(); }).catch(function(){}).then(function(){ if (aman) hapusLokal(); });
   }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, riwayat: riwayat, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, rest: URL + '/rest/v1/', key: KEY };
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, riwayat: riwayat, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, rest: URL + '/rest/v1/', key: KEY };
 })();

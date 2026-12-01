@@ -632,6 +632,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .au-google{min-height:48px;display:flex;align-items:center;justify-content:center;gap:var(--s-2);border:1.5px solid var(--line3);border-radius:var(--r-1);background:var(--surface);color:var(--ink);font:600 var(--t-sm) var(--f-body);cursor:pointer}
 .au-note{margin:0;text-align:center;font-size:var(--t-xs);color:var(--muted)}
 .au-err{color:var(--bad)}
+.pf-bar{display:block;height:6px;margin-top:var(--s-2);border-radius:var(--r-pill);background:var(--line);overflow:hidden}
+.pf-bar i{display:block;height:100%;background:var(--good)}
 .au-admin{align-self:center;min-height:var(--tap);display:inline-flex;align-items:center;font:600 var(--t-sm) var(--f-body);color:var(--acc)}
 
 /* ---------- Halaman latihan ---------- */
@@ -1022,6 +1024,12 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     <section class="pf-sec" aria-labelledby="pf-s7" id="pf-milik-sec" hidden>
       <h2 class="section-title" id="pf-s7">Paket milikmu</h2>
       <div class="panel pf-list" id="pf-milik"></div>
+    </section>
+
+    <section class="pf-sec" aria-labelledby="pf-s8" id="pf-kata-sec" hidden>
+      <h2 class="section-title" id="pf-s8">Penguasaan kosakata</h2>
+      <div class="panel pf-list" id="pf-kata"></div>
+      <p class="pf-note">Dikuasai = dijawab benar di 3 hari berbeda berturut-turut. Salah mengulang dari awal.</p>
     </section>
 
     <section class="pf-sec" aria-labelledby="pf-s2">
@@ -1757,7 +1765,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   if (!window.KISI_PROTOTIPE) kisiAkun.mulai().then(function(r){
     if (r.masuk){
       auSet(true); auGated = false; pfPaint();
-      kisiAkun.sinkron(r.uid).then(function(){ pfPaint(); akPaint(); try { vkQuotaPaint(); vkHub.refresh(); } catch(e){} });
+      kisiAkun.sinkron(r.uid).then(function(){ pfPaint(); akPaint(); try { vkQuotaPaint(); vkHub.refresh(); pfKosakata(); } catch(e){} });
       if (location.hash === '' || location.hash === '#masuk' || location.hash === '#daftar') location.hash = '#b';
       else route();
     } else {
@@ -1767,6 +1775,26 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     }
   });
   /* ---------- Profil: nama dan email nanti dari akun Google (Tahap 2); data lembar hasil dari perangkat ini ---------- */
+  function pfKosakata(){
+    var m = vkMap(), sec = document.getElementById('pf-kata-sec'), box = document.getElementById('pf-kata');
+    var T = function(x){ return window.KN ? KN.t(x) : x; };
+    var idx = {}, tot = { 5: 0, 4: 0 };
+    VK.forEach(function(it){ idx[vkHash(it)] = it.l; if (it.l === 5 || it.l === 4) tot[it.l]++; });
+    var g = { 5: [0, 0, 0], 4: [0, 0, 0], x: [0, 0, 0] }, n = 0;
+    Object.keys(m).forEach(function(k){
+      var r = m[k], l = idx[k], gr = g[l === 5 || l === 4 ? l : 'x'];
+      gr[r[0] >= VK_KUASAI ? 0 : r[0] >= 1 ? 1 : 2]++; n++;
+    });
+    sec.hidden = !n; if (!n) return;
+    function baris(nama, v, total){
+      var persen = total ? Math.round(v[0] / total * 100) : 0;
+      return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + nama + '</span><small>' + T('Dikuasai') + ' ' + v[0] + ' · ' + T('Sedang dipelajari') + ' ' + v[1] + ' · ' + T('Perlu diulang') + ' ' + v[2] + '</small>'
+        + (total ? '<span class="pf-bar" aria-hidden="true"><i style="width:' + persen + '%"></i></span>' : '') + '</span>'
+        + '<span class="pf-v" data-no-i18n>' + v[0] + (total ? '/' + total : '') + '</span></div>';
+    }
+    box.innerHTML = [[5, 'JLPT N5'], [4, 'JLPT N4']].filter(function(x){ return g[x[0]][0] + g[x[0]][1] + g[x[0]][2]; }).map(function(x){ return baris(x[1], g[x[0]], tot[x[0]]); }).join('')
+      + (g.x[0] + g.x[1] + g.x[2] ? baris(T('Istilah SSW dan lainnya'), g.x, 0) : '');
+  }
   function pfRiwayat(){
     var box = document.getElementById('pf-riw'), kosong = document.getElementById('pf-riw-kosong'), cat = document.getElementById('pf-riw-cat');
     kisiAkun.riwayat().then(function(rows){
@@ -1791,6 +1819,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       document.getElementById('pf-avatar').textContent = (nm.trim().charAt(0) || '?').toUpperCase();
     }
     if (P) pfRiwayat();
+    pfKosakata();
     var L = {}; try { L = JSON.parse(localStorage.getItem('kisi-lembar')) || {}; } catch(e){}
     var jk = { L: 'Laki-laki', P: 'Perempuan' };
     var lahir = L.lahir ? new Date(L.lahir + 'T00:00').toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
@@ -2185,10 +2214,31 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     var s = 'Sisa latihan gratis hari ini: ' + Math.max(0, VK_FREE - vkUsed()) + ' dari ' + VK_FREE + ' soal';
     el.textContent = window.KN ? KN.t(s) : s;
   }
+  /* ---------- Penguasaan kosakata ----------
+     Per kata: [deret benar, total benar, total salah, hari terakhir]. Deret benar naik paling banyak 1× per hari
+     (latihan berjarak lebih awet daripada diulang sekali duduk) dan kembali ke 0 bila salah.
+     Dikuasai = deret >= 3. Disimpan di perangkat (kisi-kosakata) dan disinkron ke akun. */
+  var VK_MKEY = 'kisi-kosakata', VK_KUASAI = 3;
+  function vkHash(it){ var t = it.kf + '|' + it.rf, h = 2166136261; for (var i = 0; i < t.length; i++){ h ^= t.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return h.toString(36); }
+  function vkMap(){ try { return JSON.parse(localStorage.getItem(VK_MKEY)) || {}; } catch(e){ return {}; } }
+  function vkHariKe(){ return Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 864e5); }
+  function vkCatat(it, ok){
+    var m = vkMap(), k = vkHash(it), r = m[k] || [0, 0, 0, 0], h = vkHariKe();
+    if (ok){ r[1]++; if (r[3] !== h) r[0]++; } else { r[2]++; r[0] = 0; }
+    r[3] = h; m[k] = r;
+    try { localStorage.setItem(VK_MKEY, JSON.stringify(m)); } catch(e){}
+    if (window.kisiAkun) kisiAkun.simpanKosakata();
+  }
+  /* antrean: kata yang sudah dikuasai diletakkan paling belakang supaya kata baru dan yang belum kuat muncul lebih dulu */
+  function vkAntrean(pool){
+    var m = vkMap(), tua = [], baru = [];
+    vkShuffle(pool).forEach(function(it){ ((m[vkHash(it)] || [0])[0] >= VK_KUASAI ? tua : baru).push(it); });
+    return tua.concat(baru);
+  }
   function makeVK(pfx){
     var $ = function(s){ return document.getElementById(pfx + '-' + s); };
     var queue = [], cur = null, locked = false, mode = 'meaning', pool = VK_JLPT, prem = false;
-    function pick(){ if (!queue.length) queue = vkShuffle(pool); return queue.pop(); }
+    function pick(){ if (!queue.length) queue = vkAntrean(pool); return queue.pop(); }
     var lockBox = null;
     function showLock(on, kind){
       var T = function(s){ return window.KN ? KN.t(s) : s; };
@@ -2231,6 +2281,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       if (prem || vkUsed() >= VK_FREE){ next(); return; }   /* SSW terkunci / jatah habis di kartu lain */
       locked = true; vkCount();
       var ok = +btn.getAttribute('data-id') === cur.id;
+      vkCatat(cur, ok);
       Array.prototype.forEach.call($('opts').querySelectorAll('.vk-opt'), function(b){
         b.disabled = true;
         var o = VK[+b.getAttribute('data-id')];

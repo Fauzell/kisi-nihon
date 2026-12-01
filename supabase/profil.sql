@@ -16,8 +16,8 @@ end $$;
 -- kemajuan belajar (kunci 'modul'); hanya lewat fungsi, bukan akses tabel langsung
 create table if not exists public.user_data (
   user_id uuid not null references auth.users(id) on delete cascade,
-  kunci text not null check (kunci in ('modul')),
-  nilai jsonb not null check (jsonb_typeof(nilai) = 'object' and pg_column_size(nilai) <= 50000),
+  kunci text not null check (kunci in ('modul', 'kosakata')),
+  nilai jsonb not null check (jsonb_typeof(nilai) = 'object' and pg_column_size(nilai) <= 300000),
   diubah timestamptz not null default now(),
   primary key (user_id, kunci)
 );
