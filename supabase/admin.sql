@@ -29,13 +29,55 @@ language sql stable security definer set search_path = public as $$
   select coalesce((select status <> 'blokir' from public.profiles where id = auth.uid()), false);
 $$;
 
+-- daftar produk yang dijual (satu-satunya tempat; perbarui saat produk bertambah)
+create or replace function public.produk_daftar() returns text[]
+language sql immutable as $$ select array['jft', 'ssw:koukuu', 'ssw:jidousha']::text[] $$;
+
+-- admin boleh meninjau situs sebagai pengguna 'berbayar' (semua paket, bawaan) atau 'gratis' (tanpa paket)
+create table if not exists public.admin_mode (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  mode text not null check (mode in ('berbayar', 'gratis'))
+);
+alter table public.admin_mode enable row level security;
+revoke all on public.admin_mode from anon, authenticated;
+
+create or replace function public.admin_peran() returns boolean
+language sql stable security definer set search_path = public as $$
+  select coalesce((select role = 'admin' from public.profiles where id = auth.uid()), false);
+$$;
+create or replace function public.admin_mode_ambil() returns text
+language sql stable security definer set search_path = public as $$
+  select case when public.admin_peran() then coalesce((select mode from public.admin_mode where user_id = auth.uid()), 'berbayar') end;
+$$;
+create or replace function public.admin_mode_set(p_mode text) returns void
+language plpgsql security definer set search_path = public as $$
+begin
+  if not public.admin_peran() then raise exception 'forbidden'; end if;
+  if p_mode not in ('berbayar', 'gratis') then raise exception 'mode tidak dikenal'; end if;
+  insert into public.admin_mode (user_id, mode) values (auth.uid(), p_mode)
+  on conflict (user_id) do update set mode = excluded.mode;
+end $$;
+
 create or replace function public.has_entitlement(p_product text) returns boolean
 language sql stable security definer set search_path = public as $$
-  select public.akun_ok() and exists (
-    select 1 from public.entitlements
-    where user_id = auth.uid() and product = p_product
-      and revoked_at is null and (expires_at is null or expires_at > now())
-  );
+  select public.akun_ok() and case
+    when public.admin_peran() then coalesce((select mode from public.admin_mode where user_id = auth.uid()), 'berbayar') = 'berbayar' and p_product = any (public.produk_daftar())
+    else exists (
+      select 1 from public.entitlements
+      where user_id = auth.uid() and product = p_product
+        and revoked_at is null and (expires_at is null or expires_at > now()))
+  end;
+$$;
+
+-- daftar akses akun ini untuk tampilan (admin mengikuti mode tinjau)
+create or replace function public.akses_saya() returns text[]
+language sql stable security definer set search_path = public as $$
+  select case
+    when not public.akun_ok() then '{}'::text[]
+    when public.admin_peran() then case when coalesce((select mode from public.admin_mode where user_id = auth.uid()), 'berbayar') = 'berbayar' then public.produk_daftar() else '{}'::text[] end
+    else coalesce((select array_agg(product order by product) from public.entitlements
+                   where user_id = auth.uid() and revoked_at is null and (expires_at is null or expires_at > now())), '{}'::text[])
+  end;
 $$;
 
 create or replace function public.register_device(p_hash text, p_label text default null) returns text
@@ -197,7 +239,7 @@ create or replace function public.admin_beri_akses(p_user uuid, p_produk text) r
 language plpgsql security definer set search_path = public as $$
 begin
   perform public.perlu_admin();
-  if p_produk not in ('jft', 'ssw:koukuu', 'ssw:jidousha') then raise exception 'produk tidak dikenal'; end if;
+  if not (p_produk = any (public.produk_daftar())) then raise exception 'produk tidak dikenal'; end if;
   if not exists (select 1 from public.profiles where id = p_user) then raise exception 'pengguna tidak ada'; end if;
   insert into public.entitlements (user_id, product, source) values (p_user, p_produk, 'admin')
   on conflict (user_id, product) where revoked_at is null do nothing;
@@ -264,4 +306,7 @@ grant execute on function public.akun_status(), public.akun_peringatan_baca(), p
   public.admin_blokir(uuid, text), public.admin_pulihkan(uuid, text), public.admin_log() to authenticated;
 -- fungsi dalam (akun_ok, perlu_admin, admin_catat, admin_mencurigakan_dalam) tidak bisa dipanggil dari browser
 revoke execute on function public.akun_ok() from authenticated;
+revoke all on function public.produk_daftar(), public.admin_peran(), public.admin_mode_ambil(), public.admin_mode_set(text), public.akses_saya() from public, anon;
+grant execute on function public.admin_mode_ambil(), public.admin_mode_set(text), public.akses_saya() to authenticated;
+revoke execute on function public.produk_daftar(), public.admin_peran() from authenticated;
 grant execute on function public.has_entitlement(text), public.register_device(text, text) to authenticated;

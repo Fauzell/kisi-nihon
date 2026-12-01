@@ -133,6 +133,7 @@
 
   function dasbor(){
     tampil(judul('Admin', 'KISI NIHON') + '<div id="rg" class="adm-sec"></div>'
+      + '<section class="adm-sec"><h2 class="section-title">Tinjau situs sebagai pengguna</h2><p class="adm-msg" id="tj-ket">Memuat...</p><div class="adm-act"><button type="button" class="adm-btn" id="tj-b" data-m="berbayar">Berbayar (semua paket)</button><button type="button" class="adm-btn ghost" id="tj-g" data-m="gratis">Gratis</button><a class="adm-btn ghost" href="/" style="display:inline-grid;place-items:center;text-decoration:none">Buka situs</a></div></section>'
       + '<section class="adm-sec"><h2 class="section-title">Cari pengguna</h2><div class="adm-act"><input class="adm-in" id="q" placeholder="Email atau nama" style="flex:1"><button type="button" class="adm-btn" id="cari">Cari</button></div><div class="adm-list" id="hasil"></div></section>'
       + '<section class="adm-sec"><h2 class="section-title">Tanda mencurigakan</h2><div class="adm-list" id="cur"></div></section>'
       + '<details class="adm-sec"><summary class="section-title">Log tindakan admin</summary><div class="adm-list" id="log"></div></details>');
@@ -146,6 +147,15 @@
         .map(function(x){ return '<div class="panel adm-stat"><b>' + esc(x[1]) + '</b><span>' + x[0] + '</span></div>'; }).join('') + '</div>'
         + (ak ? '<h2 class="section-title">Akses aktif</h2><div class="panel"><table class="adm-tab">' + ak + '</table></div>' : '');
     }).catch(function(x){ document.getElementById('rg').innerHTML = ''; gagal(x, 'Ringkasan gagal dimuat'); });
+    function tinjau(m){
+      document.getElementById('tj-ket').textContent = 'Situs dilihat sebagai pengguna ' + (m === 'gratis' ? 'GRATIS (tanpa paket, materi berbayar terkunci).' : 'BERBAYAR (semua paket terbuka).') + ' Berlaku untuk akun admin ini di situs utama.';
+      document.getElementById('tj-b').className = 'adm-btn' + (m === 'berbayar' ? '' : ' ghost'); document.getElementById('tj-g').className = 'adm-btn' + (m === 'gratis' ? '' : ' ghost');
+    }
+    rpc('admin_mode_ambil').then(tinjau).catch(function(x){ document.getElementById('tj-ket').textContent = ''; gagal(x, 'Mode tinjau gagal dimuat'); });
+    ['tj-b', 'tj-g'].forEach(function(id){ document.getElementById(id).onclick = function(){
+      var m = this.getAttribute('data-m');
+      rpc('admin_mode_set', { p_mode: m }).then(function(){ tinjau(m); info('Mode tinjau: ' + m + '. Buka situs untuk melihatnya.', true); }).catch(function(x){ gagal(x, 'Mode tinjau gagal diubah'); });
+    }; });
     function baris(u){
       return '<button type="button" class="adm-row" data-u="' + esc(u.id) + '"><span><span data-no-i18n>' + esc(u.email) + '</span><small>' + esc((u.akses || []).map(function(k){ return NAMA[k] || k; }).join(', ') || 'tanpa akses') + ' · terakhir ' + esc(tgl(u.terakhir)) + '</small></span><span class="pill' + (u.status === 'aktif' ? ' on' : '') + '">' + esc(u.status) + '</span></button>';
     }

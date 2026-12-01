@@ -137,16 +137,20 @@ window.kisiAkun = (function(){
 
   /* ---- akses yang dibeli: baris milik akun ini di tabel entitlements; salinan di perangkat hanya untuk tampilan cepat ---- */
   function aksesLokal(){ try { return JSON.parse(localStorage.getItem('kisi-akses')) || []; } catch(e){ return []; } }
+  function simpanAkses(a){ try { localStorage.setItem('kisi-akses', JSON.stringify(a)); } catch(e){} return a; }
   function akses(){
     if (!siap()) return Promise.resolve(null);
-    return muat().then(function(c){ return c.from('entitlements').select('product,expires_at,revoked_at'); })
-      .then(function(r){
-        if (!r || r.error) return null;
-        var now = Date.now();
-        var a = (r.data || []).filter(function(x){ return !x.revoked_at && (!x.expires_at || Date.parse(x.expires_at) > now); }).map(function(x){ return x.product; });
-        try { localStorage.setItem('kisi-akses', JSON.stringify(a)); } catch(e){}
-        return a;
-      }).catch(function(){ return null; });
+    return muat().then(function(c){
+      /* akses_saya() = akses yang dibeli (admin: mengikuti mode tinjau); bila fungsinya belum terpasang, baca tabel langsung */
+      return c.rpc('akses_saya').then(function(r){
+        if (r && !r.error && Array.isArray(r.data)) return simpanAkses(r.data);
+        return c.from('entitlements').select('product,expires_at,revoked_at').then(function(t){
+          if (!t || t.error) return null;
+          var now = Date.now();
+          return simpanAkses((t.data || []).filter(function(x){ return !x.revoked_at && (!x.expires_at || Date.parse(x.expires_at) > now); }).map(function(x){ return x.product; }));
+        });
+      });
+    }).catch(function(){ return null; });
   }
 
   /* ---- riwayat skor Simulasi JFT (jumlah benar dan persentase saja, bukan skor resmi) ---- */
@@ -196,6 +200,10 @@ window.kisiAkun = (function(){
       .then(function(r){ return r && r.data ? r.data.role : null; }).catch(function(){ peranP = null; return null; }));
   }
 
+  /* admin: tinjau situs sebagai pengguna 'berbayar' (semua paket) atau 'gratis' (tanpa paket); null untuk bukan admin */
+  function modeTinjau(){ return muat().then(function(c){ return c.rpc('admin_mode_ambil'); }).then(function(r){ return r && !r.error ? r.data : null; }).catch(function(){ return null; }); }
+  function setModeTinjau(m){ return muat().then(function(c){ return c.rpc('admin_mode_set', { p_mode: m }); }); }
+
   function google(){
     return muat().then(function(c){
       return c.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname + '#b' } });
@@ -235,5 +243,5 @@ window.kisiAkun = (function(){
       .then(function(c){ return c.auth.signOut(); }).catch(function(){}).then(function(){ if (aman) hapusLokal(); });
   }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, riwayat: riwayat, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, rest: URL + '/rest/v1/', key: KEY };
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, rest: URL + '/rest/v1/', key: KEY };
 })();

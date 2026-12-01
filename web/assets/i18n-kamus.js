@@ -21,6 +21,7 @@ window.KN_DATA = function(tr){
     ['Pelanggaran berikutnya akan membuat akunmu diblokir.','次に違反すると、アカウントがブロックされます。','The next violation will get your account blocked.'],
     ['Mengerti','了解しました','Understood'],
     ['Akunmu diblokir karena melanggar Syarat penggunaan. Kalau merasa keliru, hubungi pengelola KISI NIHON.','利用規約違反のため、アカウントがブロックされました。誤りだと思う場合は、KISI NIHONの運営にご連絡ください。','Your account was blocked for violating the Terms of Use. If you think this is a mistake, contact the KISI NIHON team.'],
+    ['Latihan tanpa batas (Paket Materi).','練習は無制限（学習パック）。','Unlimited practice (Study Package).'],
     ['Latihan semua istilah','すべての用語を練習する','Practice all terms'], ['Ketuk bab untuk melihat istilahnya.','章をタップすると用語が見られます。','Tap a chapter to see its terms.'],
     ['Mulai pelajaran','レッスンを始める','Start lesson'], ['Ulangi pelajaran','レッスンをもう一度','Repeat lesson'],
     ['Ketuk istilah untuk melihat asal kata dan contoh.','用語をタップすると語源と例文が見られます。','Tap a term to see its origin and an example.'],
