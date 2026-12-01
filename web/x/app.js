@@ -18,6 +18,15 @@ document.getElementById("thg").onclick=flipTheme;
 const cnt=p=>(p.s||[]).reduce((a,b)=>a+(b?b.length:0),0);
 let cur,set,name,S={};
 /* akses yang dibeli akun ini (salinan dari server, diperbarui saat halaman dibuka) */
+const esc2=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+document.addEventListener("click",e=>{const b=e.target.closest(".rv-lap-b,.rv-lap-k");if(!b)return;const w=b.closest(".rv-lap");if(!w)return;
+ if(b.classList.contains("rv-lap-b")){w.querySelector(".rv-lap-f").hidden=false;b.hidden=true;w.querySelector("textarea").focus();return}
+ const ta=w.querySelector("textarea"),m=w.querySelector(".rv-lap-m"),t=ta.value.trim();if(!t){ta.focus();return}
+ b.disabled=true;const T=x=>window.KN?KN.t(x):x;
+ fetch(kisiAkun.rest+"saran",{method:"POST",headers:{"Content-Type":"application/json",apikey:kisiAkun.key,Prefer:"return=minimal"},body:JSON.stringify({jenis:"Soal atau jawaban salah",isi:("["+w.dataset.lap+"] "+t).slice(0,1000),email:null})})
+  .then(r=>{if(!r.ok)throw 0;ta.value="";w.querySelector(".rv-lap-f").hidden=true;m.textContent=T("Terima kasih! Laporanmu sudah terkirim.")})
+  .catch(()=>{m.textContent=T("Laporan belum terkirim. Coba lagi.")})
+  .then(()=>{m.hidden=false;b.disabled=false})});
 const OWN=()=>window.kisiAkun&&!window.KISI_PROTOTIPE?kisiAkun.aksesLokal():[];
 function home(f=""){
  clearInterval(S.tid);app.className="";
@@ -146,6 +155,7 @@ function res(){
     +`<dl class="rv-ans">${ans}</dl>`
     +`<section class="rv-sec"><h4>Pembahasan</h4><p>${q.e}</p></section>`
     +(q.b?`<section class="rv-sec rv-bp"><h4>Tata bahasa · <span lang="ja">文法</span></h4><p>${q.b}</p></section>`:"")
+    +`<div class="rv-lap" data-lap="${esc2(cur.n)} · ${L[x]} · no.${i+1} — ${esc2(peek.slice(0,60))}"><button type="button" class="rv-lap-b">Laporkan soal ini</button><div class="rv-lap-f" hidden><textarea maxlength="800" rows="3" aria-label="Apa yang salah?" placeholder="Apa yang salah?"></textarea><button type="button" class="btn rv-lap-k">Kirim</button></div><p class="rv-lap-m" role="status" hidden></p></div>`
     +`</div></details>`}).join("");
   ok+=so;tot+=d.length;bars.push(Math.round(so/d.length*100));
   kor+=`<details class="rg"><summary><span class="rg-n">${L[x]}</span><span class="rg-s">${so}/${d.length} benar</span></summary><div class="rg-list">${items}</div></details>`});
