@@ -588,6 +588,20 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .prem-btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;min-height:var(--tap);border:0;border-radius:var(--r-1);background:var(--red);color:var(--on-red);font:700 var(--t-md) var(--f-body);cursor:pointer}
 .prem-btn:hover{background:var(--red-hover)}
 .pk-card{display:grid;gap:var(--s-3);padding:var(--s-5) var(--s-4)}
+.pk-tabs{display:none}
+@media (max-width:1023px){
+  /* dua kartu paket bertumpuk seperti kartu remi: geser kanan/kiri atau gulir untuk mengganti */
+  .pk-tabs{display:flex;justify-content:center;gap:var(--s-2)}
+  .pk-tab{min-height:var(--tap);padding:0 var(--s-4);border-radius:var(--r-pill);border:1px solid var(--line3);background:var(--card);color:var(--ink);font:700 var(--t-sm) var(--f-body);cursor:pointer}
+  .pk-tab[aria-pressed="true"]{background:var(--dark);border-color:var(--dark);color:var(--on-dark)}
+  .pk-deck{display:grid;padding-bottom:var(--s-4);touch-action:pan-y}
+  .pk-deck>.pk-card{grid-area:1/1;transform-origin:50% 100%;touch-action:pan-y;transition:transform var(--deck-dur) var(--deck-ease),opacity var(--deck-dur) var(--deck-ease);will-change:transform}
+  .pk-deck>.pk-front{z-index:2}
+  .pk-deck>.pk-back{z-index:1;transform:translateY(var(--s-4)) scale(var(--deck-skala));opacity:.75;pointer-events:none}
+  .pk-deck>.pk-out{z-index:3;transform:translateX(110%) rotate(6deg);opacity:0;pointer-events:none}
+  .pk-deck>.pk-snap,.pk-deck>.pk-drag{transition:none}
+}
+@media (min-width:1024px){.pk-deck{display:contents}}
 .pk-k{font:700 var(--t-xs)/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
 .pk-card h2{margin:0;font:800 var(--t-lg)/1.25 var(--f-head);letter-spacing:.01em}
 .pk-card>p{margin:0;font-size:var(--t-sm);line-height:1.5;color:var(--muted)}
@@ -1141,6 +1155,11 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       <p>Pembelian dibuka setelah akun dan pembayaran aktif.</p>
     </section>
 
+    <div class="pk-tabs" role="group" aria-label="Pilih paket">
+      <button type="button" class="pk-tab" data-pk-tab="0" aria-pressed="true">Paket 1</button>
+      <button type="button" class="pk-tab" data-pk-tab="1" aria-pressed="false">Paket 2</button>
+    </div>
+    <div class="pk-deck" id="pk-deck">
     <section class="panel pk-card" aria-labelledby="pk-a">
       <span class="pk-top"><span class="pk-k">Paket 1</span><span class="pill on">Paling hemat</span></span>
       <h2 id="pk-a">JFT + 1 bidang SSW</h2>
@@ -1178,6 +1197,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       </div>
       <button type="button" class="prem-btn" data-soon="Pembelian paket">Beli paket</button>
     </section>
+    </div>
 
     <section class="pk-sec" aria-labelledby="pk-satuan">
       <h2 class="section-title dim" id="pk-satuan">Beli satuan</h2>
@@ -1948,6 +1968,100 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     var P = null;
     KD.json('x/data/index.json', { cache: 'no-cache' }).then(function(d){ P = d; paint(P); }).catch(function(){});
     document.addEventListener('kisi:lang', function(){ if (P) paint(P); });
+  })();
+
+  /* ---------- Menu Paket: kartu Paket 1 dan 2 bertumpuk (HP/tablet) ----------
+     Geser kanan = kartu berikutnya, geser kiri = kembali. Gulir ke bawah saat bagian bawah kartu 1 sudah terlihat
+     = ganti ke kartu 2 (gerakan itu dipakai sekali), lalu gulir berikutnya lanjut seperti biasa. Gulir ke atas
+     saat bagian atas kartu 2 terlihat = kembali ke kartu 1. Tombol Paket 1 / Paket 2 untuk yang tidak menggeser. */
+  (function(){
+    var deck = document.getElementById('pk-deck'); if (!deck) return;
+    var cards = [].slice.call(deck.querySelectorAll('.pk-card')), tabs = [].slice.call(document.querySelectorAll('[data-pk-tab]'));
+    var mq = matchMedia('(max-width:1023px)'), reduce = matchMedia('(prefers-reduced-motion: reduce)');
+    var i = 0, busy = false, kunci = 0;
+    function aktif(){ return mq.matches && location.hash === '#p'; }
+    function tampil(){
+      cards.forEach(function(c, k){
+        c.classList.add('pk-snap'); c.classList.remove('pk-out', 'pk-drag'); c.style.transform = '';
+        c.classList.toggle('pk-front', k === i); c.classList.toggle('pk-back', k !== i);
+        if (k === i){ c.removeAttribute('inert'); c.removeAttribute('aria-hidden'); } else { c.setAttribute('inert', ''); c.setAttribute('aria-hidden', 'true'); }
+      });
+      void deck.offsetWidth;
+      cards.forEach(function(c){ c.classList.remove('pk-snap'); });
+      tabs.forEach(function(t, k){ t.setAttribute('aria-pressed', k === i ? 'true' : 'false'); });
+    }
+    function ganti(n){
+      if (busy || n === i || n < 0 || n >= cards.length) return false;
+      var lama = cards[i], baru = cards[n]; busy = true;
+      if (n > i){ lama.classList.remove('pk-front'); lama.classList.add('pk-out'); baru.classList.remove('pk-back'); baru.classList.add('pk-front'); }
+      else {
+        baru.classList.add('pk-snap', 'pk-out'); baru.classList.remove('pk-back'); void baru.offsetWidth;
+        baru.classList.remove('pk-snap', 'pk-out'); baru.classList.add('pk-front'); lama.classList.remove('pk-front'); lama.classList.add('pk-back');
+      }
+      i = n; tabs.forEach(function(t, k){ t.setAttribute('aria-pressed', k === i ? 'true' : 'false'); });
+      setTimeout(function(){ tampil(); busy = false; }, reduce.matches ? 0 : 300);
+      return true;
+    }
+    tabs.forEach(function(t){ t.addEventListener('click', function(){ ganti(+t.getAttribute('data-pk-tab')); }); });
+    /* geser kanan/kiri: kartu depan mengikuti jari */
+    var d = null;
+    deck.addEventListener('pointerdown', function(e){ if (!aktif() || busy || e.pointerType === 'mouse' && e.button) return; d = { x: e.clientX, y: e.clientY, dx: 0, h: false, id: e.pointerId }; });
+    deck.addEventListener('pointermove', function(e){
+      if (!d || e.pointerId !== d.id) return;
+      var dx = e.clientX - d.x, dy = e.clientY - d.y;
+      if (!d.h){ if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy) * 1.3){ d.h = true; try { deck.setPointerCapture(e.pointerId); } catch(x){} } else return; }
+      d.dx = dx; var f = cards[i];
+      f.classList.add('pk-drag'); f.style.transform = 'translateX(' + Math.max(dx, i === 0 ? 0 : -9999) * (dx > 0 && i === cards.length - 1 || dx < 0 && i === 0 ? .25 : 1) + 'px)';
+    });
+    function lepas(e){
+      if (!d || e.pointerId !== d.id) return;
+      var dx = d.dx, h = d.h; d = null;
+      var f = cards[i]; f.classList.remove('pk-drag'); f.style.transform = '';
+      if (!h) return;
+      if (dx > 60) ganti(i + 1); else if (dx < -60) ganti(i - 1);
+    }
+    deck.addEventListener('pointerup', lepas); deck.addEventListener('pointercancel', lepas);
+    /* gulir: ganti kartu hanya saat ujung kartu yang relevan sudah terlihat; satu gerakan = satu ganti */
+    function ruang(){ var tb = document.querySelector('#paket .tabbar'); return tb ? tb.getBoundingClientRect().height : 0; }
+    function arah(a){   /* a: +1 gulir turun, -1 gulir naik */
+      if (!aktif() || busy || Date.now() < kunci) return false;
+      var r = deck.getBoundingClientRect(), kepala = 56;
+      if (a > 0 && i === 0 && r.bottom <= innerHeight - ruang() + 2) return ganti(1);
+      if (a < 0 && i === cards.length - 1 && r.top >= kepala - 2) return ganti(0);
+      return false;
+    }
+    window.addEventListener('wheel', function(e){
+      if (!aktif()) return;
+      if (Date.now() < kunci){ if (busy) e.preventDefault(); return; }
+      if (Math.abs(e.deltaY) < 4 || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+      if (arah(e.deltaY > 0 ? 1 : -1)){ e.preventDefault(); kunci = Date.now() + 700; }
+    }, { passive: false });
+    /* pendengar sentuh yang bisa membatalkan gulir hanya dipasang selama menu Paket terbuka (tidak membebani halaman lain) */
+    var t0 = null;
+    function sMulai(e){ t0 = e.touches.length === 1 ? { y: e.touches[0].clientY, x: e.touches[0].clientX, pakai: false } : null; }
+    function sGerak(e){
+      if (!t0 || !aktif()) return;
+      var dy = e.touches[0].clientY - t0.y, dx = e.touches[0].clientX - t0.x;
+      if (t0.pakai){ if (e.cancelable) e.preventDefault(); return; }
+      if (t0.cek || Math.abs(dy) < 14 || Math.abs(dx) > Math.abs(dy)) return;
+      /* diputuskan sekali di awal gerakan (jari naik = halaman turun); gerakan yang sudah mulai menggulir tidak dipotong */
+      t0.cek = true;
+      if (arah(dy < 0 ? 1 : -1)){ t0.pakai = true; kunci = Date.now() + 700; if (e.cancelable) e.preventDefault(); }
+    }
+    function sSelesai(){ t0 = null; }
+    var terpasang = false;
+    function pasang(){
+      var mau = aktif();
+      if (mau === terpasang) return;
+      terpasang = mau;
+      var fn = mau ? 'addEventListener' : 'removeEventListener';
+      window[fn]('touchstart', sMulai, { passive: true });
+      window[fn]('touchmove', sGerak, { passive: false });
+      window[fn]('touchend', sSelesai, { passive: true });
+    }
+    window.addEventListener('hashchange', pasang); mq.addEventListener('change', pasang);
+    pasang();
+    tampil();
   })();
 
   var toast = document.getElementById('toast'), toastT;

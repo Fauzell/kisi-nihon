@@ -91,6 +91,8 @@
   --side-nav:220px;    /* lebar menu samping aplikasi di layar lebar */
   --max-exam:960px;    /* layar ujian */
   --tap:44px;          /* ukuran sentuh minimum */
+  --deck-skala:.94;    /* kartu paket di belakang tumpukan */
+  --deck-dur:.28s; --deck-ease:cubic-bezier(.2,.7,.2,1);   /* gerak ganti kartu paket */
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#171717; --card:#202020; --surface:#242220; --sunken:#2A2826;
