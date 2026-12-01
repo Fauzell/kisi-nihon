@@ -51,7 +51,7 @@ window.kisiAkun = (function(){
   }
 
   /* ---- sinkron data profil: lembar hasil (terenkripsi di server) dan kemajuan modul ---- */
-  var LOKAL = ['kisi-lembar', 'kisi-modul', 'kisi-akses'], KL = ['nama', 'negara', 'lahir', 'jk', 'lokasi'];
+  var LOKAL = ['kisi-lembar', 'kisi-modul', 'kisi-akses', 'kisi-sim-tunda'], KL = ['nama', 'negara', 'lahir', 'jk', 'lokasi'];
   var tunda = null;
   function baca(k){ try { return JSON.parse(localStorage.getItem(k)) || {}; } catch(e){ return {}; } }
   function tulis(k, o){ try { if (Object.keys(o).length) localStorage.setItem(k, JSON.stringify(o)); else localStorage.removeItem(k); } catch(e){} }
@@ -90,16 +90,19 @@ window.kisiAkun = (function(){
     if (lama && lama !== uid) LOKAL.forEach(function(k){ try { localStorage.removeItem(k); } catch(e){} });
     try { localStorage.setItem('kisi-uid', uid); } catch(e){}
     return muat().then(function(c){
-      return Promise.all([c.rpc('lembar_ambil'), c.rpc('data_ambil', { p_kunci: 'modul' })]).then(function(r){
+      return Promise.all([c.rpc('lembar_ambil'), c.rpc('data_ambil', { p_kunci: 'modul' }), c.rpc('kuota_ambil', { p_hari: hariIso(hariIni()) })]).then(function(r){
         var kerja = [], sl = r[0].data, ll = bersihLembar(baca('kisi-lembar'));
         if (sl && Object.keys(sl).length) tulis('kisi-lembar', bersihLembar(sl));
         else if (Object.keys(ll).length) kerja.push(c.rpc('lembar_simpan', { p: ll }));
         var sm = r[1].data || {}, g = gabungModul(baca('kisi-modul'), sm);
         tulis('kisi-modul', g);
         if (JSON.stringify(g) !== JSON.stringify(sm)) kerja.push(c.rpc('data_simpan', { p_kunci: 'modul', p_nilai: g }));
+        var kq = baca('kisi-vk-kuota'), sq = +r[2].data || 0, n0 = kq.d === hariIni() ? (+kq.n || 0) : 0;
+        if (sq > n0) tulis('kisi-vk-kuota', { d: hariIni(), n: sq });
+        else if (n0 > sq) kerja.push(c.rpc('kuota_catat', { p_hari: hariIso(hariIni()), p_n: n0 }));
         return Promise.all(kerja);
       });
-    }).then(akses).catch(function(){});
+    }).then(kirimTundaSim).then(akses).catch(function(){});
   }
 
   /* Isi modul berbayar: server hanya memberi baris bila akun punya akses paketnya (RLS). Gagal = null. */
@@ -120,6 +123,39 @@ window.kisiAkun = (function(){
         try { localStorage.setItem('kisi-akses', JSON.stringify(a)); } catch(e){}
         return a;
       }).catch(function(){ return null; });
+  }
+
+  /* ---- riwayat skor Simulasi JFT (jumlah benar dan persentase saja, bukan skor resmi) ---- */
+  var TUNDA_SIM = 'kisi-sim-tunda';
+  function bacaTunda(){ try { var a = JSON.parse(localStorage.getItem(TUNDA_SIM)); return Array.isArray(a) ? a : []; } catch(e){ return []; } }
+  function kirimSim(o){ return muat().then(function(c){ return c.rpc('riwayat_simpan', { p: o }); }).then(berhasil).catch(function(){ return false; }); }
+  function simpanSim(o){
+    if (!siap()) return;
+    kirimSim(o).then(function(ok){
+      if (ok) return;
+      try { localStorage.setItem(TUNDA_SIM, JSON.stringify(bacaTunda().concat([o]).slice(-20))); } catch(e){}
+    });
+  }
+  function kirimTundaSim(){
+    var t = bacaTunda(); if (!t.length) return Promise.resolve();
+    return Promise.all(t.map(kirimSim)).then(function(r){
+      var sisa = t.filter(function(_, i){ return !r[i]; });
+      try { if (sisa.length) localStorage.setItem(TUNDA_SIM, JSON.stringify(sisa)); else localStorage.removeItem(TUNDA_SIM); } catch(e){}
+    });
+  }
+  function riwayat(){
+    return muat().then(function(c){ return c.from('riwayat_sim').select('paket,demo,benar,total,detik,selesai').order('selesai', { ascending: false }).limit(20); })
+      .then(function(r){ return r && !r.error ? (r.data || []) : null; }).catch(function(){ return null; });
+  }
+
+  /* ---- jatah latihan kosakata harian per akun: angka terbesar yang pernah tercatat hari itu ---- */
+  function hariIso(d){ var m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(d); return m ? m[1] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[3]).slice(-2) : null; }
+  function hariIni(){ var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+  var tundaK = null;
+  function simpanKuota(hari, n){
+    var h = hariIso(hari); if (!siap() || !h) return;
+    clearTimeout(tundaK);
+    tundaK = setTimeout(function(){ muat().then(function(c){ return c.rpc('kuota_catat', { p_hari: h, p_n: n }); }).catch(function(){}); }, 1500);
   }
 
   function google(){
@@ -159,5 +195,5 @@ window.kisiAkun = (function(){
       .then(function(c){ return c.auth.signOut(); }).catch(function(){}).then(function(){ if (aman) hapusLokal(); });
   }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, rest: URL + '/rest/v1/', key: KEY };
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, riwayat: riwayat, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, rest: URL + '/rest/v1/', key: KEY };
 })();

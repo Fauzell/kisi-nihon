@@ -1026,11 +1026,13 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 
     <section class="pf-sec" aria-labelledby="pf-s2">
       <h2 class="section-title" id="pf-s2">Riwayat latihan</h2>
-      <div class="panel pf-empty">
+      <div class="panel pf-empty" id="pf-riw-kosong">
         <b>Belum ada riwayat</b>
-        <p>Skor simulasi dan kosakata yang sudah kamu kuasai akan tampil di sini setelah akun tersambung ke server.</p>
+        <p>Skor Simulasi JFT yang sudah kamu kerjakan tampil di sini.</p>
         <a href="#l" class="pf-cta">Mulai latihan</a>
       </div>
+      <div class="panel pf-list" id="pf-riw" hidden></div>
+      <p class="pf-note" id="pf-riw-cat" hidden>Hanya jumlah benar dan persentase. Bukan skor resmi.</p>
     </section>
 
     <!-- Riwayat pembayaran: Tahap 2 diisi dari server (webhook Midtrans/Xendit): tanggal, paket, nominal, metode, status, nomor pesanan, struk -->
@@ -1755,7 +1757,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   if (!window.KISI_PROTOTIPE) kisiAkun.mulai().then(function(r){
     if (r.masuk){
       auSet(true); auGated = false; pfPaint();
-      kisiAkun.sinkron(r.uid).then(function(){ pfPaint(); akPaint(); });
+      kisiAkun.sinkron(r.uid).then(function(){ pfPaint(); akPaint(); try { vkQuotaPaint(); vkHub.refresh(); } catch(e){} });
       if (location.hash === '' || location.hash === '#masuk' || location.hash === '#daftar') location.hash = '#b';
       else route();
     } else {
@@ -1765,6 +1767,19 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     }
   });
   /* ---------- Profil: nama dan email nanti dari akun Google (Tahap 2); data lembar hasil dari perangkat ini ---------- */
+  function pfRiwayat(){
+    var box = document.getElementById('pf-riw'), kosong = document.getElementById('pf-riw-kosong'), cat = document.getElementById('pf-riw-cat');
+    kisiAkun.riwayat().then(function(rows){
+      if (!rows || !rows.length){ box.hidden = true; cat.hidden = true; kosong.hidden = false; return; }
+      box.innerHTML = rows.map(function(r){
+        var tgl = new Date(r.selesai).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
+        var mnt = Math.max(1, Math.round(r.detik / 60));
+        return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + esc(r.paket) + '</span><small data-no-i18n>' + esc(tgl + ' · ' + mnt + ' menit') + '</small></span>'
+          + '<span class="pf-v"><span data-no-i18n>' + r.benar + '/' + r.total + ' · ' + Math.round(r.benar / r.total * 100) + '%</span>' + (r.demo ? ' <span class="pill">Demo</span>' : '') + '</span></div>';
+      }).join('');
+      box.hidden = false; cat.hidden = false; kosong.hidden = true;
+    });
+  }
   function pfPaint(){
     var P = window.KISI_PROTOTIPE ? null : kisiAkun.profil();
     if (P){
@@ -1775,6 +1790,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       document.getElementById('pf-mail2').textContent = P.email;
       document.getElementById('pf-avatar').textContent = (nm.trim().charAt(0) || '?').toUpperCase();
     }
+    if (P) pfRiwayat();
     var L = {}; try { L = JSON.parse(localStorage.getItem('kisi-lembar')) || {}; } catch(e){}
     var jk = { L: 'Laki-laki', P: 'Perempuan' };
     var lahir = L.lahir ? new Date(L.lahir + 'T00:00').toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
@@ -2161,6 +2177,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   function vkCount(){
     var q = vkQuota(); q.n = Math.max(q.n, vkQMem && vkQMem.d === q.d ? vkQMem.n : 0) + 1; vkQMem = q;
     try { localStorage.setItem(VK_QKEY, JSON.stringify(q)); } catch(e){}
+    if (window.kisiAkun) kisiAkun.simpanKuota(q.d, q.n);
     vkQuotaPaint();
   }
   function vkQuotaPaint(){

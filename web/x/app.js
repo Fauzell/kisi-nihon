@@ -155,6 +155,8 @@ function res(){
  
   el=Math.max(0,Math.round((Date.now()-S.t0)/1000)),tm=String(el/60|0).padStart(2,"0")+":"+String(el%60).padStart(2,"0"),
   dt=new Date().toLocaleDateString("en-GB",{day:"2-digit",month:"long",year:"numeric"});
+ /* simpan skor ke akun sekali per percobaan (nomor pendaftaran unik; server mengabaikan kiriman ganda) */
+ if(!S.sv&&window.kisiAkun&&!window.KISI_PROTOTIPE){S.sv=1;kisiAkun.simpanSim({nomor:S.no,paket:String(cur.n).slice(0,60),demo:!!cur.demo,benar:ok,total:tot,bagian:bars,detik:el})}
  const ph=ACCOUNT.foto?`<img src="${String(ACCOUNT.foto).replace(/"/g,"")}" alt="Profile photo">`:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-label="Profile photo"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>`;
  const lahir=v=>v?new Date(v+"T00:00").toLocaleDateString("en-GB",{day:"2-digit",month:"long",year:"numeric"}):"-";
  const pfH=()=>`<div class="ph">${ph}</div><dl class="ci2">${[["受験番号","Registration number",S.no],["氏名","Name",ft(ACCOUNT.nama).toUpperCase()],["国籍","Nationality",ft(ACCOUNT.negara)],["生年月日","Date of birth",lahir(ACCOUNT.lahir)],["性別","Sex",{L:"Male",P:"Female"}[ACCOUNT.jk]||"-"],["受験地","Test location",ft(ACCOUNT.lokasi)],["受験日","Test date",dt],["所要時間","Time taken",tm]].map(r=>`<div><dt><b>${r[0]}</b><small>${r[1]}</small></dt><dd>${r[2]}</dd></div>`).join("")}</dl>`;

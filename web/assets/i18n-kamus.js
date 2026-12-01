@@ -10,6 +10,8 @@ window.KN_DATA = function(tr){
     ['Dimiliki','購入済み','Owned'],
     ['Paket milikmu','あなたのパック','Your packages'],
     ['Akses selamanya','ずっと利用可能','Lifetime access'],
+    ['Skor Simulasi JFT yang sudah kamu kerjakan tampil di sini.','これまでに解いたJFT模擬試験のスコアがここに表示されます。','Scores from the JFT simulations you have taken appear here.'],
+    ['Hanya jumlah benar dan persentase. Bukan skor resmi.','正解数と割合のみです。公式スコアではありません。','Only the number correct and the percentage. Not an official score.'],
     ['Latihan semua istilah','すべての用語を練習する','Practice all terms'], ['Ketuk bab untuk melihat istilahnya.','章をタップすると用語が見られます。','Tap a chapter to see its terms.'],
     ['Mulai pelajaran','レッスンを始める','Start lesson'], ['Ulangi pelajaran','レッスンをもう一度','Repeat lesson'],
     ['Ketuk istilah untuk melihat asal kata dan contoh.','用語をタップすると語源と例文が見られます。','Tap a term to see its origin and an example.'],
