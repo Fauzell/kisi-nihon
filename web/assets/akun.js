@@ -70,5 +70,5 @@ window.kisiAkun = (function(){
     return muat().then(function(c){ return c.auth.signOut(); }).catch(function(){});
   }
 
-  return { punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar };
+  return { punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, rest: URL + '/rest/v1/', key: KEY };
 })();

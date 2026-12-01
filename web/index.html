@@ -1052,11 +1052,10 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 
     <section class="pf-sec" aria-labelledby="pf-s5">
       <h2 class="section-title" id="pf-s5">Saran dan masukan</h2>
-      <!-- Netlify Forms: dikenali saat deploy (data-netlify), kiriman tersimpan di Netlify → Forms → saran -->
+      <!-- Kiriman disimpan di tabel `saran` Supabase (supabase/saran.sql), dibaca lewat Supabase Studio -->
       <div class="panel pf-list sr-box">
       <button type="button" class="pf-row sr-tg" id="sr-tg" aria-expanded="false" aria-controls="sr-form"><span class="pf-k">Tulis saran atau laporkan soal yang keliru</span><svg class="pf-chev sr-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-      <form class="sr-form" name="saran" id="sr-form" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate hidden>
-        <input type="hidden" name="form-name" value="saran">
+      <form class="sr-form" name="saran" id="sr-form" novalidate hidden>
         <p class="sr-hp" aria-hidden="true"><label>Jangan diisi <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <div class="au-field">
           <label for="sr-jenis">Jenis saran</label>
@@ -1775,7 +1774,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       e.preventDefault(); msg.hidden = true;
       if (!isi.value.trim()){ err.hidden = false; isi.setAttribute('aria-invalid', 'true'); isi.focus(); return; }
       btn.disabled = true; btn.textContent = T('Mengirim...');
-      fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(f)).toString() })
+      if (f.elements['bot-field'].value){ f.reset(); show('ok', 'Terima kasih! Saranmu sudah terkirim.'); btn.disabled = false; btn.textContent = T('Kirim saran'); return; }
+      fetch(kisiAkun.rest + 'saran', { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: kisiAkun.key, Prefer: 'return=minimal' }, body: JSON.stringify({ jenis: f.elements.jenis.value, isi: isi.value.trim(), email: f.elements.email.value.trim() || null }) })
         .then(function(r){ if (!r.ok) throw new Error(r.status); f.reset(); show('ok', 'Terima kasih! Saranmu sudah terkirim.'); })
         .catch(function(){ show('no', 'Saran belum terkirim. Periksa koneksi internet, lalu coba lagi.'); })
         .then(function(){ btn.disabled = false; btn.textContent = T('Kirim saran'); });
