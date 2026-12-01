@@ -9,6 +9,15 @@ window.kisiAkun = (function(){
 
   function punyaToken(){ try { return !!localStorage.getItem(TOKEN); } catch(e){ return false; } }
 
+  /* Nama dan email dari sesi Google yang tersimpan di perangkat (tanpa memuat pustaka Supabase) */
+  function profil(){
+    try {
+      var u = (JSON.parse(localStorage.getItem(TOKEN)) || {}).user; if (!u) return null;
+      var m = u.user_metadata || {};
+      return { nama: m.full_name || m.name || '', email: u.email || m.email || '' };
+    } catch(e){ return null; }
+  }
+
   function muat(){
     if (klien) return Promise.resolve(klien);
     if (muatan) return muatan;
@@ -70,5 +79,5 @@ window.kisiAkun = (function(){
     return muat().then(function(c){ return c.auth.signOut(); }).catch(function(){});
   }
 
-  return { punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, rest: URL + '/rest/v1/', key: KEY };
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, rest: URL + '/rest/v1/', key: KEY };
 })();

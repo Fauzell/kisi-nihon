@@ -1013,7 +1013,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     <section class="panel pf-card" aria-label="Akun">
       <span class="pf-avatar" id="pf-avatar" aria-hidden="true">?</span>
       <span class="pf-id">
-        <b id="pf-name">[Nama]</b>
+        <b id="pf-name" data-no-i18n>[Nama]</b>
         <small><span id="pf-mail" data-no-i18n>[email]</span> · Peserta JFT-Basic A2</small>
       </span>
       <a href="#e" class="pf-edit">Ubah</a>
@@ -1270,8 +1270,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     <section class="pf-sec" aria-labelledby="pf-s1">
       <h2 class="section-title" id="pf-s1">Data akun</h2>
       <div class="panel pf-list">
-        <div class="pf-row pf-ro"><span class="pf-k">Nama</span><span class="pf-v" id="pf-nick">[Nama dari Google]</span></div>
-        <div class="pf-row pf-ro"><span class="pf-k">Email</span><span class="pf-v" id="pf-mail2">[Email dari Google]</span></div>
+        <div class="pf-row pf-ro"><span class="pf-k">Nama</span><span class="pf-v" id="pf-nick" data-no-i18n>[Nama dari Google]</span></div>
+        <div class="pf-row pf-ro"><span class="pf-k">Email</span><span class="pf-v" id="pf-mail2" data-no-i18n>[Email dari Google]</span></div>
       </div>
       <p class="pf-note">Nama dan email diambil dari akun Google-mu.</p>
       <h3 class="pf-sub">Untuk lembar hasil (opsional)</h3>
@@ -1715,7 +1715,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   /* Saat halaman dibuka: pulihkan sesi Google (atau tukar kode setelah kembali dari Google), lalu daftarkan perangkat */
   if (!window.KISI_PROTOTIPE) kisiAkun.mulai().then(function(r){
     if (r.masuk){
-      auSet(true); auGated = false;
+      auSet(true); auGated = false; pfPaint();
       if (location.hash === '' || location.hash === '#masuk' || location.hash === '#daftar') location.hash = '#b';
       else route();
     } else {
@@ -1726,6 +1726,15 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   });
   /* ---------- Profil: nama dan email nanti dari akun Google (Tahap 2); data lembar hasil dari perangkat ini ---------- */
   function pfPaint(){
+    var P = window.KISI_PROTOTIPE ? null : kisiAkun.profil();
+    if (P){
+      var nm = P.nama || P.email.split('@')[0];
+      document.getElementById('pf-name').textContent = nm;
+      document.getElementById('pf-nick').textContent = nm;
+      document.getElementById('pf-mail').textContent = P.email;
+      document.getElementById('pf-mail2').textContent = P.email;
+      document.getElementById('pf-avatar').textContent = (nm.trim().charAt(0) || '?').toUpperCase();
+    }
     var L = {}; try { L = JSON.parse(localStorage.getItem('kisi-lembar')) || {}; } catch(e){}
     var jk = { L: 'Laki-laki', P: 'Perempuan' };
     var lahir = L.lahir ? new Date(L.lahir + 'T00:00').toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
