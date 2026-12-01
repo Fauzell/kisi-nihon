@@ -187,6 +187,7 @@ function res(){
   o.querySelector("#lk-no").onclick=close;o.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
   f.onsubmit=e=>{e.preventDefault();const d={};F.forEach(k=>{const v=f.querySelector("#lk-"+k).value.trim();ACCOUNT[k]=v;if(v)d[k]=v});
    try{Object.keys(d).length?localStorage.setItem(LK,JSON.stringify(d)):localStorage.removeItem(LK)}catch(x){}
+   if(window.kisiAkun)kisiAkun.simpanLembar();
    const pf=document.querySelector(".cert .pf");if(pf)pf.innerHTML=pfH();o.remove();paintLk();fitCert()};
   f.querySelector("#lk-nama").focus()};
  paintLk();

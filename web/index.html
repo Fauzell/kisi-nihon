@@ -1218,7 +1218,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
         <h3>3. Isi latihan</h3>
         <p>Semua soal, pembahasan, dan kosakata disusun sendiri oleh Tim KISI NIHON sebagai bahan latihan. Soal ini bukan soal ujian resmi dan tidak diambil dari ujian sungguhan. Isi latihan masih bisa mengandung kekeliruan. Laporkan lewat menu Saran dan masukan di Profil. Isi situs tidak boleh disalin atau dijual ulang tanpa izin tertulis.</p>
         <h3>4. Versi uji coba</h3>
-        <p>Situs ini masih versi uji coba. Akun, login, dan pembayaran belum aktif. Fitur dan isi dapat berubah sewaktu-waktu.</p>
+        <p>Situs ini masih versi uji coba. Login dengan Google sudah aktif, pembayaran belum aktif. Fitur dan isi dapat berubah sewaktu-waktu.</p>
         <h3>5. Pembelian Paket Materi (nanti)</h3>
         <p>Harga sekali bayar dengan akses selamanya: JFT-Basic A2 Rp35.000, 1 bidang SSW Rp40.000, Paket JFT + 1 bidang SSW Rp60.000, Paket 2 bidang SSW Rp70.000. Cara bayar dan ketentuan pengembalian dana ([KETENTUAN PENGEMBALIAN DANA]) diumumkan di halaman ini sebelum pembelian dibuka.</p>
       </div>
@@ -1228,15 +1228,15 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       <h2 class="section-title" id="lg-s2">Kebijakan privasi</h2>
       <div class="panel lg-body" data-no-i18n lang="id">
         <h3>6. Data yang tersimpan di perangkatmu</h3>
-        <p>Untuk mengingat pilihanmu, situs menyimpan di browser perangkatmu: tema terang/gelap, bahasa, materi latihan, hitungan latihan gratis harian, Simulasi JFT yang belum selesai, tanda masuk (hangus setelah 7 hari tidak dibuka atau saat kamu Keluar), dan data lembar hasil yang kamu isi sendiri (nama, kewarganegaraan, tanggal lahir, jenis kelamin, lokasi ujian). Untuk menghapus data lembar hasil, kosongkan kolomnya lalu simpan. Data ini tidak dikirim ke kami. Kamu bisa menghapusnya dengan menghapus data situs di pengaturan browser.</p>
+        <p>Untuk mengingat pilihanmu, situs menyimpan di browser perangkatmu: tema terang/gelap, bahasa, materi latihan, hitungan latihan gratis harian, Simulasi JFT yang belum selesai, tanda masuk (hangus setelah 7 hari tidak dibuka atau saat kamu Keluar), serta salinan data lembar hasil dan kemajuan modul milik akunmu (lihat butir 10). Saat kamu menekan Keluar, salinan data lembar hasil dan kemajuan modul dihapus dari perangkat ini. Kamu juga bisa menghapus semua data situs di pengaturan browser.</p>
         <h3>7. Data yang kamu kirim</h3>
-        <p>Formulir Saran dan masukan mengirim jenis saran, isi saran, dan email (opsional) ke layanan Netlify Forms, yang servernya berada di luar Indonesia. Data ini hanya dibaca pengelola untuk menanggapi saran. Jangan menulis data pribadi yang sensitif di formulir.</p>
+        <p>Formulir Saran dan masukan mengirim jenis saran, isi saran, dan email (opsional) ke layanan Supabase (server di Singapura). Data ini hanya dibaca pengelola untuk menanggapi saran. Jangan menulis data pribadi yang sensitif di formulir.</p>
         <h3>8. Masuk dengan Google</h3>
-        <p>Nanti akun dibuat lewat Google, dan kami hanya memakai nama dan email dari akun Google-mu. Akun hanya untuk usia 18 tahun ke atas. Pada versi uji coba ini, tombol Masuk dengan Google belum terhubung ke Google dan tidak ada data akun yang dikirim.</p>
+        <p>Akun dibuat lewat Google, dan kami hanya memakai nama dan email dari akun Google-mu. Kami tidak menyimpan kata sandi Google-mu dan tidak menyimpan fotomu. Akun hanya untuk usia 18 tahun ke atas.</p>
         <h3>9. Layanan pihak ketiga</h3>
-        <p>Situs di-hosting oleh Netlify, yang mencatat data teknis seperti alamat IP untuk keamanan dan operasional. Semua kode dan huruf dimuat dari server situs ini sendiri, tanpa layanan pihak ketiga lain. Situs ini tidak memakai iklan dan tidak memakai pelacak analitik.</p>
-        <h3>10. Setelah akun aktif (nanti)</h3>
-        <p>Data akun dan progres belajar akan disimpan di Supabase dengan server di Singapura. Kebijakan ini akan diperbarui sebelum fitur akun dibuka, sesuai Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.</p>
+        <p>Situs berjalan di server milik pengelola (VPS) yang mencatat data teknis seperti alamat IP untuk keamanan dan operasional. Masuk dengan Google diproses oleh Google dan Supabase. Semua kode dan huruf dimuat dari server situs ini sendiri, tanpa layanan pihak ketiga lain. Situs ini tidak memakai iklan dan tidak memakai pelacak analitik.</p>
+        <h3>10. Data akunmu di server</h3>
+        <p>Nama, email, perangkat yang sedang dipakai untuk masuk, dan kemajuan belajarmu disimpan di Supabase dengan server di Singapura. Data lembar hasil (nama sesuai paspor, kewarganegaraan, tanggal lahir, jenis kelamin, lokasi ujian) hanya tersimpan bila kamu mengisinya sendiri, dan disimpan terenkripsi. Satu akun hanya bisa dipakai di satu perangkat pada satu waktu; pindah perangkat dibatasi satu kali per 30 hari. Pemrosesan data ini mengikuti Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.</p>
         <h3>11. Hak-mu</h3>
         <p>Kamu berhak meminta salinan, perbaikan, atau penghapusan data yang pernah kamu kirim. Hubungi Tim KISI NIHON lewat formulir Saran dan masukan di menu Profil (isi email jika ingin dibalas).</p>
       </div>
@@ -1716,6 +1716,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   if (!window.KISI_PROTOTIPE) kisiAkun.mulai().then(function(r){
     if (r.masuk){
       auSet(true); auGated = false; pfPaint();
+      kisiAkun.sinkron(r.uid).then(pfPaint);
       if (location.hash === '' || location.hash === '#masuk' || location.hash === '#daftar') location.hash = '#b';
       else route();
     } else {
@@ -2281,7 +2282,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   var MD_LOCK = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
   function mdProg(){ try { return JSON.parse(localStorage.getItem(MD_KEY)) || {}; } catch(e){ return {}; } }
   /* kemajuan per bab: buka (pernah dibuka), skor (selesai sampai ringkasan), tuntas (cek >= 80%); nilai baru digabung */
-  function mdProgSet(k, v){ var p = mdProg(); p[k] = Object.assign({}, p[k], v); try { localStorage.setItem(MD_KEY, JSON.stringify(p)); } catch(e){} }
+  function mdProgSet(k, v){ var p = mdProg(); p[k] = Object.assign({}, p[k], v); try { localStorage.setItem(MD_KEY, JSON.stringify(p)); } catch(e){} if (window.kisiAkun) kisiAkun.simpanModul(); }
   function mdData(cb){
     if (mdM()) return cb();
     var sc = document.createElement('script'); sc.src = MD_FILES[md.bidang][0];

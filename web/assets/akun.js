@@ -50,6 +50,57 @@ window.kisiAkun = (function(){
     return os;
   }
 
+  /* ---- sinkron data profil: lembar hasil (terenkripsi di server) dan kemajuan modul ---- */
+  var LOKAL = ['kisi-lembar', 'kisi-modul'], KL = ['nama', 'negara', 'lahir', 'jk', 'lokasi'];
+  var tunda = null;
+  function baca(k){ try { return JSON.parse(localStorage.getItem(k)) || {}; } catch(e){ return {}; } }
+  function tulis(k, o){ try { if (Object.keys(o).length) localStorage.setItem(k, JSON.stringify(o)); else localStorage.removeItem(k); } catch(e){} }
+  function hapusLokal(){ LOKAL.concat(['kisi-uid']).forEach(function(k){ try { localStorage.removeItem(k); } catch(e){} }); }
+  function siap(){ return !window.KISI_PROTOTIPE && punyaToken(); }
+  function bersihLembar(o){
+    var r = {}; KL.forEach(function(k){ if (typeof o[k] === 'string' && o[k]) r[k] = o[k].slice(0, 100); }); return r;
+  }
+  /* gabungan terbaik per bab: angka diambil yang terbesar, ya/tidak dianggap ya bila salah satunya ya */
+  function gabungModul(a, b){
+    var o = {};
+    [a, b].forEach(function(m){ Object.keys(m).forEach(function(k){
+      var x = m[k] || {}, y = o[k] = o[k] || {};
+      Object.keys(x).forEach(function(f){
+        var v = x[f], w = y[f];
+        y[f] = w === undefined ? v : (typeof v === 'number' && typeof w === 'number') ? Math.max(v, w) : (typeof v === 'boolean' && typeof w === 'boolean') ? (v || w) : w;
+      });
+    }); });
+    return o;
+  }
+  function kirimLembar(){
+    return muat().then(function(c){ return c.rpc('lembar_simpan', { p: bersihLembar(baca('kisi-lembar')) }); }).catch(function(){});
+  }
+  function kirimModul(){
+    return muat().then(function(c){ return c.rpc('data_simpan', { p_kunci: 'modul', p_nilai: baca('kisi-modul') }); }).catch(function(){});
+  }
+  function simpanLembar(){ if (siap()) kirimLembar(); }
+  function simpanModul(){
+    if (!siap()) return;
+    clearTimeout(tunda); tunda = setTimeout(function(){ tunda = null; kirimModul(); }, 1500);
+  }
+  function sinkron(uid){
+    if (window.KISI_PROTOTIPE) return Promise.resolve();
+    var lama = ''; try { lama = localStorage.getItem('kisi-uid') || ''; } catch(e){}
+    if (lama && lama !== uid) LOKAL.forEach(function(k){ try { localStorage.removeItem(k); } catch(e){} });
+    try { localStorage.setItem('kisi-uid', uid); } catch(e){}
+    return muat().then(function(c){
+      return Promise.all([c.rpc('lembar_ambil'), c.rpc('data_ambil', { p_kunci: 'modul' })]).then(function(r){
+        var kerja = [], sl = r[0].data, ll = bersihLembar(baca('kisi-lembar'));
+        if (sl && Object.keys(sl).length) tulis('kisi-lembar', bersihLembar(sl));
+        else if (Object.keys(ll).length) kerja.push(c.rpc('lembar_simpan', { p: ll }));
+        var sm = r[1].data || {}, g = gabungModul(baca('kisi-modul'), sm);
+        tulis('kisi-modul', g);
+        if (JSON.stringify(g) !== JSON.stringify(sm)) kerja.push(c.rpc('data_simpan', { p_kunci: 'modul', p_nilai: g }));
+        return Promise.all(kerja);
+      });
+    }).catch(function(){});
+  }
+
   function google(){
     return muat().then(function(c){
       return c.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname + '#b' } });
@@ -68,16 +119,19 @@ window.kisiAkun = (function(){
           var m = s.user.user_metadata || {};
           var hasil = d.error ? 'error' : d.data;
           if (hasil === 'blocked') return c.auth.signOut().then(function(){ return { masuk: false, perangkat: 'blocked' }; });
-          return { masuk: true, perangkat: hasil, nama: m.full_name || m.name || '', email: s.user.email || '' };
+          return { masuk: true, uid: s.user.id, perangkat: hasil, nama: m.full_name || m.name || '', email: s.user.email || '' };
         });
       });
     }).catch(function(){ return { masuk: false, galat: true }; });
   }
 
+  /* Keluar: kirim dulu perubahan yang tertunda, lalu hapus data pribadi dari perangkat ini */
   function keluar(){
-    if (!klien && !punyaToken()) return Promise.resolve();
-    return muat().then(function(c){ return c.auth.signOut(); }).catch(function(){});
+    if (!klien && !punyaToken()) { hapusLokal(); return Promise.resolve(); }
+    var p = [];
+    if (tunda){ clearTimeout(tunda); tunda = null; p.push(kirimModul()); }
+    return Promise.all(p).then(function(){ return muat(); }).then(function(c){ return c.auth.signOut(); }).catch(function(){}).then(hapusLokal);
   }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, rest: URL + '/rest/v1/', key: KEY };
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, simpanLembar: simpanLembar, simpanModul: simpanModul, rest: URL + '/rest/v1/', key: KEY };
 })();
