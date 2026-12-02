@@ -1803,7 +1803,7 @@ body.ovl-open{overflow:hidden}
       <div class="panel pf-list">
         <div class="pf-row pf-ro"><span class="pf-k" id="ck-nama" data-no-i18n></span><span class="pf-v" id="ck-harga" data-no-i18n></span></div>
         <!-- reset gaya native <select> sengaja inline (sekali pakai, bukan angka token): biar nyatu dengan .pf-v -->
-        <div class="pf-row" id="ck-bidang-row" hidden><span class="pf-k">Pilih bidang SSW</span><select class="pf-v pk-v" id="ck-bidang" style="border:0;background:none;font:inherit;color:inherit"><option value="koukuu">Penerbangan</option><option value="jidousha">Perawatan Mobil</option></select></div>
+        <div class="pf-row" id="ck-bidang-row" hidden><span class="pf-k">Pilih bidang SSW</span><select class="pf-v pk-v" id="ck-bidang" style="border:0;background:none;font:inherit;color:inherit"><option value="koukuu">Penerbangan</option><option value="jidousha">Perawatan Mobil</option><option value="chikusan">Peternakan</option></select></div>
       </div>
       <p class="ovl-note">Sekali bayar, akses selamanya. Tidak ada biaya berulang.</p>
       <p class="ovl-note ck-err" id="ck-err1" hidden></p>
@@ -1990,8 +1990,8 @@ body.ovl-open{overflow:hidden}
   /* ---------- Akses yang dibeli (tabel entitlements di server, terhubung ke akun Google) ----------
      Produk: jft = Akses JFT-Basic A2, ssw:<bidang> = Paket Materi bidang itu. Salinan di perangkat (kisi-akses) hanya
      mempercepat tampilan; yang membuka materi berbayar tetap server (RLS di tabel modul_bab). */
-  var AK_BIDANG = { 'jft': 'JFT', 'ssw:koukuu': '航空', 'ssw:jidousha': '自動車整備' };
-  var AK_NAMA = { 'jft': 'JFT-Basic A2', 'ssw:koukuu': 'Penerbangan', 'ssw:jidousha': 'Perawatan Mobil' };
+  var AK_BIDANG = { 'jft': 'JFT', 'ssw:koukuu': '航空', 'ssw:jidousha': '自動車整備', 'ssw:chikusan': '畜産' };
+  var AK_NAMA = { 'jft': 'JFT-Basic A2', 'ssw:koukuu': 'Penerbangan', 'ssw:jidousha': 'Perawatan Mobil', 'ssw:chikusan': 'Peternakan' };
   function akList(){ return window.KISI_PROTOTIPE || !window.kisiAkun ? [] : kisiAkun.aksesLokal(); }
   function akPaint(){
     var own = akList(), tk = document.getElementById('vk-terkunci'), al = document.getElementById('vk-akses-list');
@@ -2147,7 +2147,7 @@ body.ovl-open{overflow:hidden}
   }
   /* Riwayat pembayaran (2 Des 2026, permintaan pemilik "tiap user berhak lihat apa yg dibayar"),
      halaman tersendiri #rp (lihat komentar HTML di atas markup #riwayatbayar untuk UI/UX laws yang dipakai). */
-  var PF_KODE_NAMA = { jft: 'JFT-Basic A2', 'ssw:koukuu': '1 bidang SSW: Penerbangan', 'ssw:jidousha': '1 bidang SSW: Perawatan Mobil', 'paket1:koukuu': 'JFT + 1 bidang SSW: Penerbangan', 'paket1:jidousha': 'JFT + 1 bidang SSW: Perawatan Mobil', paket2: '2 bidang SSW' };
+  var PF_KODE_NAMA = { jft: 'JFT-Basic A2', 'ssw:koukuu': '1 bidang SSW: Penerbangan', 'ssw:jidousha': '1 bidang SSW: Perawatan Mobil', 'ssw:chikusan': '1 bidang SSW: Peternakan', 'paket1:koukuu': 'JFT + 1 bidang SSW: Penerbangan', 'paket1:jidousha': 'JFT + 1 bidang SSW: Perawatan Mobil', 'paket1:chikusan': 'JFT + 1 bidang SSW: Peternakan', paket2: '2 bidang SSW' };
   var PF_STATUS_NAMA = { paid: 'Lunas', pending: 'Menunggu', expired: 'Kedaluwarsa', gagal: 'Gagal' };
   var PF_STATUS_KELAS = { paid: 'good', pending: 'acc', expired: 'bad', gagal: 'bad' };
   function pfBayarCnt(){
@@ -2844,10 +2844,10 @@ body.ovl-open{overflow:hidden}
      ditambah satu contoh kalimat. Data (±60 KB setelah dikompres) baru dimuat saat kartu pertama kali dijawab.
      Data di assets/kosakata-asal.js dan assets/kosakata-contoh.js (PERLU DICEK). Kata seru tanpa penjelasan. */
   /* Modul per bidang: [file data, nama variabel global] (tools/modul-pilot.mjs) dan judul halaman [Indonesia, sub]. */
-  var MD_FILES = { 'JFT': ['assets/kosakata-modul-jft.js', 'VK_MODUL_JFT'], '航空': ['assets/kosakata-modul-gh.js', 'VK_MODUL'], '自動車整備': ['assets/kosakata-modul-jidousha.js', 'VK_MODUL_JD'] };
+  var MD_FILES = { 'JFT': ['assets/kosakata-modul-jft.js', 'VK_MODUL_JFT'], '航空': ['assets/kosakata-modul-gh.js', 'VK_MODUL'], '自動車整備': ['assets/kosakata-modul-jidousha.js', 'VK_MODUL_JD'], '畜産': ['assets/kosakata-modul-chikusan.js', 'VK_MODUL_CK'] };
   /* jumlah bab tiap modul (dipakai Profil untuk persen); build gagal bila tidak sama dengan data */
-  var MD_JUMLAH = { 'JFT': 68, '航空': 17, '自動車整備': 15 };
-  var MD_JUDUL = { 'JFT': ['JFT-Basic A2', 'Bahasa Jepang'], '航空': ['Penerbangan', 'Ground Handling'], '自動車整備': ['Perawatan Mobil', ''] };
+  var MD_JUMLAH = { 'JFT': 68, '航空': 17, '自動車整備': 15, '畜産': 19 };
+  var MD_JUDUL = { 'JFT': ['JFT-Basic A2', 'Bahasa Jepang'], '航空': ['Penerbangan', 'Ground Handling'], '自動車整備': ['Perawatan Mobil', ''], '畜産': ['Peternakan', ''] };
   function mdData1(k){ return MD_FILES[k] ? window[MD_FILES[k][1]] : null; }
   var vkDataState = 0, vkDataWait = [];
   function vkLoadData(cb){
@@ -3274,7 +3274,9 @@ body.ovl-open{overflow:hidden}
     return '<a href="#p" class="vk-item locked"><span class="vk-ico">' + MD_LOCK + '</span>' + t + '<span class="pill">Berbayar</span></a>';
   }
   /* bidang yang sudah ada modulnya di atas yang masih "Segera", urutan laris tetap jadi tie-break (sort stabil) */
-  var mdSemua = [['JFT-Basic A2', 'JFT']].concat(vkSswUrut.slice().sort(function(a, b){
+  /* 畜産 = jalur peternakan dari bidang 農業, tampil sendiri di Modul (bukan satu dari 15 bidang resmi di VK_SSW) */
+  var MD_EXTRA = [['Peternakan', '畜産']];
+  var mdSemua = [['JFT-Basic A2', 'JFT']].concat(vkSswUrut.concat(MD_EXTRA).sort(function(a, b){
     return (MD_FILES[a[1]] ? 0 : 1) - (MD_FILES[b[1]] ? 0 : 1);
   })), mdMilikHtml = [], mdLainHtml = [];
   mdSemua.forEach(function(sw){ (mdMilik(sw[1]) ? mdMilikHtml : mdLainHtml).push(mdRow(sw[0], sw[1])); });

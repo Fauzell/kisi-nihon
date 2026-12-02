@@ -18,6 +18,7 @@ if (!CEK && !KEY) { console.error('Isi SB_KEY dulu (lihat komentar di atas berka
 const MODUL = [
   ['konten/ssw/koukuu-gh-modul.json', 'konten/ssw/koukuu-gh-istilah.js', 'VK_MODUL', '航空', 'ssw:koukuu'],
   ['konten/ssw/jidousha-modul.json', 'konten/ssw/jidousha-istilah.js', 'VK_MODUL_JD', '自動車整備', 'ssw:jidousha'],
+  ['konten/ssw/chikusan-modul.json', 'konten/ssw/chikusan-istilah.js', 'VK_MODUL_CK', '畜産', 'ssw:chikusan'],
   ['konten/jft/jft-modul.json', 'konten/jft/jft-istilah.js', 'VK_MODUL_JFT', 'JFT', 'jft'],
 ];
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'kisi-seed-'));

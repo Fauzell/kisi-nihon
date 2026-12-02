@@ -58,11 +58,11 @@
 <script>
 (function(){
   var root = document.getElementById('adm'), keluar = document.getElementById('keluar'), c = null;
-  var PRODUK = [['jft', 'JFT-Basic A2'], ['ssw:koukuu', 'Penerbangan'], ['ssw:jidousha', 'Perawatan Mobil']];
+  var PRODUK = [['jft', 'JFT-Basic A2'], ['ssw:koukuu', 'Penerbangan'], ['ssw:jidousha', 'Perawatan Mobil'], ['ssw:chikusan', 'Peternakan']];
   var NAMA = {}; PRODUK.forEach(function(p){ NAMA[p[0]] = p[1]; });
   /* jumlah bab tiap modul; build gagal bila tidak sama dengan data modul */
-  var MD_JUMLAH = { 'JFT': 68, '航空': 17, '自動車整備': 15 };
-  var MD_NAMA = { 'JFT': 'JFT-Basic A2', '航空': 'Penerbangan', '自動車整備': 'Perawatan Mobil' };
+  var MD_JUMLAH = { 'JFT': 68, '航空': 17, '自動車整備': 15, '畜産': 19 };
+  var MD_NAMA = { 'JFT': 'JFT-Basic A2', '航空': 'Penerbangan', '自動車整備': 'Perawatan Mobil', '畜産': 'Peternakan' };
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(x){ return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[x]; }); }
   function tgl(t){ return t ? new Date(t).toLocaleString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '-'; }
   function pct(a, b){ return b ? Math.min(100, Math.round(a / b * 100)) : 0; }
