@@ -1,7 +1,7 @@
 /* ==========================================================================
    KISI NIHON · kata umum SSW (di atas N4) yang sering muncul di buku teks dan soal ujian skill.
    Dipakai BERSAMA oleh semua bidang SSW, jadi cukup ditulis sekali.
-   SENGAJA di luar web/ (materi berbayar). Disusun mengikuti docs/sop-istilah-kerja.md:
+   SENGAJA di luar web/ (materi berbayar). Disusun mengikuti skill EBLA:
    dipilih dari korpus buku resmi (kelompok Inti: muncul >= 3 kali atau di >= 3 bab).
    Format: [tulisan, bacaan, arti, asal kata, contoh|terjemahan, kode bab "U"]
    Semua kalimat ditulis sendiri oleh Tim KISI NIHON.

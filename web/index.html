@@ -743,18 +743,6 @@ body.ovl-open{overflow:hidden}
 .pf-bar i{display:block;height:100%;background:var(--good)}
 .ms{display:block}
 .ms .pf-bar{height:var(--s-1);margin-bottom:var(--s-1)}
-/* SOP pembuatan modul (admin, halaman Modul) */
-.md-sop>summary{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3);min-height:var(--tap);cursor:pointer;font:700 var(--t-md)/1.3 var(--f-body)}
-.md-sop-b{display:grid;gap:var(--s-5);padding-top:var(--s-3)}
-.md-sop-b h3{margin:0 0 var(--s-3);font:800 var(--t-sm)/1.3 var(--f-head);letter-spacing:.03em;text-transform:uppercase;color:var(--acc)}
-.md-sop-ol{list-style:none;margin:0;padding:0;display:grid;gap:var(--s-3)}
-.md-sop-ol li{display:grid;grid-template-columns:var(--s-6) minmax(0,1fr);gap:var(--s-3);align-items:start}
-.md-sop-n{display:grid;place-items:center;width:var(--s-6);height:var(--s-6);border-radius:var(--r-1);background:var(--ink);color:var(--bg);font:800 var(--t-sm)/1 var(--f-head)}
-.md-sop-ol b,.md-sop-ul b{display:block;font-size:var(--t-md);line-height:1.3}
-.md-sop-ol small,.md-sop-ul small{display:block;color:var(--muted);font-size:var(--t-sm);line-height:1.5}
-.md-sop-ul{list-style:none;margin:0;padding:0;display:grid;gap:var(--s-3)}
-.md-sop-p{margin:0;font-size:var(--t-sm);line-height:1.5}
-.md-sop-aturan{margin:0;padding-left:1.2em;display:grid;gap:var(--s-2);font-size:var(--t-sm);line-height:1.5}
 .au-admin{align-self:center;min-height:var(--tap);display:inline-flex;align-items:center;font:600 var(--t-sm) var(--f-body);color:var(--acc)}
 
 /* ---------- Halaman latihan ---------- */
@@ -1662,14 +1650,6 @@ body.ovl-open{overflow:hidden}
       <h2 class="section-title" id="md-s2">Belum dibeli</h2>
       <div class="vk-list" id="md-gratis"></div>
     </section>
-    <!-- SOP pembuatan modul (skill EBLA): hanya admin; isinya diisi JS setelah peran admin terkonfirmasi (mdSopPaint) -->
-    <section class="pf-sec" id="md-sop-sec" aria-labelledby="md-s3" hidden>
-      <h2 class="section-title dim" id="md-s3">SOP pembuatan modul</h2>
-      <details class="panel pf-det md-sop" data-no-i18n>
-        <summary>Alur 8 tahap, aturan tetap, dan alat</summary>
-        <div class="md-sop-b" id="md-sop-isi"></div>
-      </details>
-    </section>
     <div class="app-copy">© KISI NIHON · <span lang="ja">日本語学習・試験対策</span></div>
   </main>
 
@@ -1981,7 +1961,6 @@ body.ovl-open{overflow:hidden}
     mdList.hidden = view !== 'modul'; mdGh.hidden = view !== 'modulgh'; mdBaca.hidden = view !== 'modulbaca';
     if (view === 'profil' || view === 'ubah') { pfPaint(); streakPaint(); }
     if (view === 'hub' || view === 'modul') { try { msPaint(); } catch(e){} }
-    if (view === 'modul') { try { mdSopPaint(); } catch(e){} }
     if (view === 'riwayatbayar') rpPaint();
     if (view === 'notifhalaman') notifRender(document.getElementById('no-list'), 'Semua beres. Belum ada yang perlu dilanjutkan.');
     var _app = (view === 'beranda' || view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat' || view === 'paket' || view === 'riwayatbayar' || view === 'notifhalaman' || view.indexOf('modul') === 0);
@@ -3158,46 +3137,6 @@ body.ovl-open{overflow:hidden}
       if (b === '航空' ? k.indexOf(':') < 0 : k.indexOf(b + ':') === 0){ ada = true; if (P[k] && P[k].tuntas) n++; }
     });
     return { n: n, ada: ada };
-  }
-  /* SOP pembuatan modul untuk admin (2 Des 2026, permintaan pemilik): ringkasan alur skill EBLA
-     (anthropic-skills:evidence-based-learning-architect), sumber kebenarannya tetap skill itu. Dirender hanya
-     setelah peran admin terkonfirmasi dari server, jadi tidak ada di DOM akun biasa. Tampilan saja, bukan pengaman. */
-  function mdSopPaint(){
-    var sec = document.getElementById('md-sop-sec'), isi = document.getElementById('md-sop-isi');
-    if (!sec || !isi || window.KISI_PROTOTIPE || !window.kisiAkun || !kisiAkun.punyaToken()) return;
-    kisiAkun.peran().then(function(r){
-      if (r !== 'admin'){ sec.hidden = true; isi.innerHTML = ''; return; }
-      if (!isi.firstChild){
-        var T = [['Source audit', 'Cek berkas sumber: jenis, terbaca atau pindai, jumlah halaman, hak cipta.'],
-          ['Book analysis', 'Peta bab, konsep, istilah, hubungan antarkonsep, dan lokasi di sumber.'],
-          ['Academic research', 'Pilih teori yang relevan per tujuan; catat status verifikasi tiap rujukan.'],
-          ['Instructional design', 'Tentukan capaian, tujuan tiap bab (Bloom + ukuran + batas tuntas), dan urutan.'],
-          ['Module development', 'Tulis bab dari template 6 langkah; semua kalimat ditulis sendiri.'],
-          ['Question generation', 'Buat soal yang sejalan dengan tujuan, lengkap dengan alasan jawaban.'],
-          ['Quality assurance', 'Periksa dengan daftar cek; jangan lulus bila masih ada kesalahan kritis.'],
-          ['Finalisasi', 'Catat versi, daftar sumber, teori yang dipakai, dan catatan revisi.']],
-        A = ['Aturan CLAUDE.md menang atas semua panduan lain.',
-          'Semua kalimat dan soal ditulis sendiri; buku sumber hanya acuan topik dan fakta.',
-          'Tiap bab punya tujuan belajar terukur sebelum isinya dibuat.',
-          'Konten Jepang memakai furigana dan terjemahan Indonesia.',
-          'Jangan mengarang referensi, kutipan, atau hasil uji; tidak tahu = "tidak diverifikasi".',
-          'Sumber utama menentukan isi; teori hanya menentukan cara menyampaikan.',
-          'Kesulitan soal dari AI hanya prediksi, bukan data uji.',
-          'Beri tanda PERLU DICEK sampai pemilik mengecek.',
-          'Jangan menimpa berkas di konten/ atau web/ tanpa persetujuan pemilik; kunci API tidak boleh masuk berkas.'],
-        L = [['tools/korpus-ekstrak.py', 'PDF sumber menjadi korpus teks.'],
-          ['tools/korpus-istilah.mjs', 'Hitung kata dan ukur cakupan istilah.'],
-          ['tools/cek-istilah.mjs', 'Cek format, furigana, dan duplikat.'],
-          ['tools/modul-pilot.mjs', 'Cek template modul dan buat berkas pilot untuk web.'],
-          ['tools/seed-modul.mjs', 'Kirim materi berbayar ke server (dijalankan di VPS).'],
-          ['docs/sop-istilah-kerja.md', 'SOP daftar istilah kerja per bidang.']];
-        isi.innerHTML = '<div><h3>Alur 8 tahap</h3><ol class="md-sop-ol">' + T.map(function(t, i){ return '<li><span class="md-sop-n">' + (i + 1) + '</span><span><b>' + esc(t[0]) + '</b><small>' + esc(t[1]) + '</small></span></li>'; }).join('') + '</ol></div>'
-          + '<div><h3>Aturan tetap</h3><ul class="md-sop-aturan">' + A.map(function(a){ return '<li>' + esc(a) + '</li>'; }).join('') + '</ul></div>'
-          + '<div><h3>Alat proyek</h3><ul class="md-sop-ul">' + L.map(function(l){ return '<li><b>' + esc(l[0]) + '</b><small>' + esc(l[1]) + '</small></li>'; }).join('') + '</ul></div>'
-          + '<div><h3>Cara memulai</h3><p class="md-sop-p">Panggil <b>/anthropic-skills:evidence-based-learning-architect</b> di Claude Code. Selesai bila cek otomatis lolos dan pemilik sudah mengecek.</p></div>';
-      }
-      sec.hidden = false;
-    }).catch(function(){});
   }
   function msPaint(){
     [].slice.call(document.querySelectorAll('[data-ms]')).forEach(function(el){

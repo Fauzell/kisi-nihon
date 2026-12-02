@@ -63,7 +63,7 @@ Jangan menganggap izin mengerjakan kode sebagai izin menerbitkan perubahan ke pr
 - Materi yang belum diperiksa tidak boleh dianggap siap terbit.
 - Tulis soal dan materi secara orisinal.
 - Jangan menyalin teks, soal, atau materi berhak cipta secara langsung.
-- Ikuti `docs/sop-istilah-kerja.md` untuk penyusunan istilah kerja.
+- Aturan dan SOP pembuatan modul: skill EBLA (`evidence-based-learning-architect`).
 - Jangan mengubah data hasil generator secara manual jika dokumentasi menyatakan data harus dibuat ulang melalui alat.
 - Setiap penerbitan materi harus melalui pemeriksaan kualitas dan persetujuan manusia.
 

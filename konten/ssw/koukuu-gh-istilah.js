@@ -201,7 +201,7 @@ VK_SSWDATA["航空"] = [
 ["補充","ほじゅう","mengisi ulang (perlengkapan)","補 (menambal) + 充 (mengisi).","足{た}りない物{もの}を補充{ほじゅう}します。|Barang yang kurang diisi ulang.","B7"],
 ["収納棚","しゅうのうだな","bagasi kabin di atas kursi (overhead bin)","収納 (menyimpan) + 棚 (rak).","収納棚{しゅうのうだな}に忘{わす}れ物{もの}がないか見{み}ます。|Cek rak atas, ada barang tertinggal atau tidak.","B7"],
 ["密輸","みつゆ","penyelundupan","密 (diam-diam) + 輸 (mengangkut).","国際線{こくさいせん}の物{もの}を勝手{かって}に持{も}ち出{だ}すと密輸{みつゆ}になります。|Membawa keluar barang dari pesawat internasional tanpa izin dianggap menyelundup.","B7"],
-/* ---- tambahan dari korpus REV2 (SOP docs/sop-istilah-kerja.md): kelompok Inti + istilah kerja yang muncul 2 kali ---- */
+/* ---- tambahan dari korpus REV2 (skill EBLA): kelompok Inti + istilah kerja yang muncul 2 kali ---- */
 ["航空機","こうくうき","pesawat (udara)","航空 (penerbangan) + 機 (mesin). Kata paling sering di buku resmi.","航空機{こうくうき}の近{ちか}くでは走{はし}りません。|Jangan berlari di dekat pesawat.","A1"],
 ["機内","きない","di dalam pesawat, kabin","機 (pesawat) + 内 (dalam).","機内{きない}を掃除{そうじ}します。|Bagian dalam pesawat dibersihkan.","B7"],
 ["旅客","りょかく","penumpang (orang yang bepergian)","旅 (perjalanan) + 客 (tamu). Sama dengan 乗客, dipakai di bahasa resmi.","旅客{りょかく}を案内{あんない}します。|Penumpang diarahkan.","B10"],

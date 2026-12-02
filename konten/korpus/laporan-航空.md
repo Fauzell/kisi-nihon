@@ -1,6 +1,6 @@
 # Laporan korpus · 航空
 
-Dibuat oleh `tools/korpus-istilah.mjs` (SOP: `docs/sop-istilah-kerja.md`). Jangan diedit manual.
+Dibuat oleh `tools/korpus-istilah.mjs` (skill EBLA). Jangan diedit manual.
 
 - Korpus: konten/korpus/anzen.json, konten/korpus/gh.json
 - Kata isi di korpus: 6825 kemunculan, 1673 kata berbeda

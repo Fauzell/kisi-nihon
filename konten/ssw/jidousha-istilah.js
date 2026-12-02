@@ -9,7 +9,7 @@
    - Kode bab: A = mesin bensin, B = sasis, C = dasar dan praktik.
    - Semua kalimat ditulis sendiri oleh Tim KISI NIHON. Sumber di Drive (daftar kosakata pihak lain,
      soal ujian 3級 シャシ, contoh soal praktik SSW) hanya acuan topik. Belum ada buku resmi 3級 di Drive,
-     jadi daftar ini BELUM disusun dengan hitungan korpus SOP (docs/sop-istilah-kerja.md).
+     jadi daftar ini BELUM disusun dengan hitungan korpus (skill EBLA).
    Tujuan belajar istilah: pilih arti Indonesia yang benar dari istilah Jepang;
    tuntas bila benar 3x berturut-turut di >= 2 hari berbeda.
    Periksa format dengan: node tools/cek-istilah.mjs

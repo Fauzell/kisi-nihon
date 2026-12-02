@@ -112,7 +112,7 @@ const korpusTeks = korpusFiles.map((f) => JSON.parse(fs.readFileSync(f, 'utf8'))
 const tidakMuncul = daftar.filter((x) => !diKorpus.has(x[0] || x[1]) && !korpusTeks.includes(x[0] || x[1])).map((x) => x[0] || x[1]).filter((w) => !keputusan.pertahankan[w]);
 const kurang = Math.max(0, Math.ceil(0.98 * total - tahu));
 
-let md = `# Laporan korpus · ${bidang}\n\nDibuat oleh \`tools/korpus-istilah.mjs\` (SOP: \`docs/sop-istilah-kerja.md\`). Jangan diedit manual.\n\n`;
+let md = `# Laporan korpus · ${bidang}\n\nDibuat oleh \`tools/korpus-istilah.mjs\` (skill EBLA). Jangan diedit manual.\n\n`;
 md += `- Korpus: ${korpusFiles.join(', ')}\n- Kata isi di korpus: ${total} kemunculan, ${kata.size} kata berbeda\n`;
 md += `- Daftar istilah: ${daftar.length} kata\n- **Cakupan: ${cakupan}%** (target 98%; kurang ±${kurang} kemunculan)\n\n`;
 md += `- **Inti tersisa: ${inti.length}** (muncul ≥ 3 kali atau di ≥ 3 bab, belum ada di daftar; target 0)\n`;
