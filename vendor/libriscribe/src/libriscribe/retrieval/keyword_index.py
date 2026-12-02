@@ -1,0 +1,214 @@
+# src/libriscribe/retrieval/keyword_index.py
+
+import json
+import math
+import re
+from pathlib import Path
+from typing import Any
+
+from libriscribe.retrieval.models import RetrievalChunk, SearchResult
+
+# Optional rank-bm25 import
+try:
+    from rank_bm25 import BM25Okapi as _BM25Okapi  # type: ignore[import-untyped]
+    HAS_RANK_BM25 = True
+except ImportError:
+    _BM25Okapi = None  # type: ignore[assignment, misc]
+    HAS_RANK_BM25 = False
+
+
+def tokenize(text: str) -> list[str]:
+    """Simple alphanumeric tokenizer that lowercases terms."""
+    return re.findall(r"\b\w+\b", text.lower())
+
+
+def matches_filters(chunk: RetrievalChunk, filters: dict[str, Any] | None) -> bool:
+    if not filters:
+        return True
+    if "source_type" in filters:
+        allowed = filters["source_type"]
+        source_matches = chunk.source_type in allowed if isinstance(allowed, list) else chunk.source_type == allowed
+        if not source_matches:
+            return False
+    if "chapter_number" in filters and chunk.chapter_number != filters["chapter_number"]:
+        return False
+    if "characters" in filters:
+        requested = filters["characters"]
+        character_matches = any(name in chunk.characters for name in requested) if isinstance(requested, list) else requested in chunk.characters
+        if not character_matches:
+            return False
+    return True
+
+
+class FallbackTFIDFIndex:
+    """A pure-Python TF-IDF ranker fallback when rank-bm25 is unavailable."""
+
+    def __init__(self) -> None:
+        self.doc_term_freqs: list[dict[str, int]] = []
+        self.doc_lengths: list[int] = []
+        self.doc_ids: list[str] = []
+        self.df: dict[str, int] = {}
+        self.num_docs = 0
+
+    def fit(self, corpus: list[tuple[str, str]]) -> None:
+        """Fits TF-IDF weights on a corpus of (doc_id, text) tuples."""
+        self.doc_term_freqs = []
+        self.doc_lengths = []
+        self.doc_ids = []
+        self.df = {}
+        self.num_docs = len(corpus)
+
+        for doc_id, text in corpus:
+            tokens = tokenize(text)
+            self.doc_ids.append(doc_id)
+            self.doc_lengths.append(len(tokens))
+
+            tf: dict[str, int] = {}
+            for token in tokens:
+                tf[token] = tf.get(token, 0) + 1
+            self.doc_term_freqs.append(tf)
+
+            for token in tf:
+                self.df[token] = self.df.get(token, 0) + 1
+
+    def score(self, query_tokens: list[str]) -> list[float]:
+        """Scores each document against a list of query tokens."""
+        scores = [0.0] * self.num_docs
+        if self.num_docs == 0 or not query_tokens:
+            return scores
+
+        for token in query_tokens:
+            if token not in self.df:
+                continue
+
+            idf = math.log(1.0 + (self.num_docs / self.df[token]))
+
+            for i in range(self.num_docs):
+                tf = self.doc_term_freqs[i].get(token, 0)
+                if tf > 0:
+                    tf_scaled = 1.0 + math.log(tf)
+                    scores[i] += tf_scaled * idf
+
+        return scores
+
+
+class KeywordIndex:
+    """Keyword search engine with optional BM25 and fallback TF-IDF."""
+
+    def __init__(self, projects_dir: Path) -> None:
+        self.projects_dir = projects_dir
+        self.chunks_map: dict[str, RetrievalChunk] = {}
+        self.corpus: list[tuple[str, str]] = []  # list of (chunk_id, searchable_text)
+        self.bm25_ranker: Any = None
+        self.fallback_ranker: FallbackTFIDFIndex | None = None
+
+    def build(self, chunks: list[RetrievalChunk]) -> None:
+        """Builds the index from a list of chunks."""
+        self.chunks_map = {chunk.chunk_id: chunk for chunk in chunks}
+        self.corpus = []
+
+        for chunk in chunks:
+            # Enrich chunk text with metadata keywords to boost search matches
+            metadata_keywords = []
+            if chunk.entity_name:
+                metadata_keywords.append(f"entity:{chunk.entity_name}")
+            for character in chunk.characters:
+                metadata_keywords.append(f"char:{character}")
+            for loc in chunk.locations:
+                metadata_keywords.append(f"location:{loc}")
+            for tag in chunk.tags:
+                metadata_keywords.append(f"tag:{tag}")
+
+            searchable_text = chunk.text + " " + " ".join(metadata_keywords)
+            self.corpus.append((chunk.chunk_id, searchable_text))
+
+        if HAS_RANK_BM25 and _BM25Okapi is not None:
+            tokenized_corpus = [tokenize(text) for _, text in self.corpus]
+            if tokenized_corpus:
+                self.bm25_ranker = _BM25Okapi(tokenized_corpus)
+            else:
+                self.bm25_ranker = None
+            self.fallback_ranker = None
+        else:
+            self.fallback_ranker = FallbackTFIDFIndex()
+            self.fallback_ranker.fit(self.corpus)
+            self.bm25_ranker = None
+
+    def search(
+        self,
+        query: str,
+        top_k: int = 6,
+        filters: dict[str, Any] | None = None,
+    ) -> list[SearchResult]:
+        """Searches the keyword index and returns top-k results matching filters."""
+        if not self.corpus:
+            return []
+
+        query_tokens = tokenize(query)
+        if not query_tokens:
+            return []
+
+        # Get raw scores
+        if HAS_RANK_BM25 and self.bm25_ranker:
+            scores = self.bm25_ranker.get_scores(query_tokens)
+        elif self.fallback_ranker:
+            scores = self.fallback_ranker.score(query_tokens)
+        else:
+            scores = [0.0] * len(self.corpus)
+
+        # Assemble and rank results
+        results = []
+        for i, (chunk_id, _) in enumerate(self.corpus):
+            chunk = self.chunks_map.get(chunk_id)
+            if not chunk:
+                continue
+
+            if not matches_filters(chunk, filters):
+                continue
+
+            score = float(scores[i])
+            if score > 0.0 or query.lower() in chunk.text.lower():
+                # Add a tiny exact substring bonus to score if query text is present
+                if query.lower() in chunk.text.lower():
+                    score += 0.5
+
+                results.append(
+                    SearchResult(
+                        chunk_id=chunk.chunk_id,
+                        document_id=chunk.document_id,
+                        text=chunk.text,
+                        source_type=chunk.source_type,
+                        score=score,
+                        score_breakdown={"keyword_score": score},
+                        chapter_number=chunk.chapter_number,
+                        scene_number=chunk.scene_number,
+                        entity_name=chunk.entity_name,
+                        tags=chunk.tags,
+                        characters=chunk.characters,
+                        locations=chunk.locations,
+                        themes=chunk.themes,
+                    )
+                )
+
+        # Sort descending by score
+        results.sort(key=lambda x: x.score, reverse=True)
+        return results[:top_k]
+
+    def save_to_file(self, file_path: Path) -> None:
+        """Saves index corpus mapping so it can be re-loaded and fit on boot."""
+        data = {
+            "chunks": [c.model_dump(mode="json") for c in self.chunks_map.values()]
+        }
+        with open(file_path, "w", encoding="utf-8") as f:
+            json.dump(data, f, indent=4)
+
+    def load_from_file(self, file_path: Path) -> None:
+        """Loads corpus mapping from JSON and rebuilds the BM25/TF-IDF models."""
+        if not file_path.exists():
+            return
+
+        with open(file_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+
+        chunks = [RetrievalChunk.model_validate(c) for c in data.get("chunks", [])]
+        self.build(chunks)
