@@ -139,7 +139,11 @@ rt{font:400 .5em var(--f-card);color:var(--muted)}
 body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--dark)}
 
 .app-shell{max-width:var(--max-app);margin:0 auto;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);font-size:var(--t-sm);line-height:1.5}
-@media (min-width:680px){.app-shell{border-left:1px solid var(--line);border-right:1px solid var(--line)}}
+@media (min-width:680px){
+  .app-shell{border-left:1px solid var(--line);border-right:1px solid var(--line)}
+  /* tablet: kepala gelap selebar layar seperti di PC (latar penuh di belakang kepala 56px + garis merah 3px) */
+  body.app::before{content:"";position:fixed;top:0;left:0;right:0;height:56px;background:var(--dark);border-bottom:3px solid var(--red);z-index:49;pointer-events:none}
+}
 
 /* Kepala aplikasi. Urutan isi selalu: [kembali] [logo] ... [aksi]
    - Halaman tab utama (Beranda, Latihan): tanpa tombol kembali.
@@ -192,8 +196,6 @@ body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-i
 @media (min-width:1024px){
   .app-shell{max-width:var(--max-app-wide);border-left:0;border-right:0}
   .app-head .in{max-width:var(--max-app-wide)}
-  /* kepala gelap selebar layar: latar penuh di belakang kepala (tinggi kepala 56 px + garis merah 3 px) */
-  body.app::before{content:"";position:fixed;top:0;left:0;right:0;height:56px;background:var(--dark);border-bottom:3px solid var(--red);z-index:49;pointer-events:none}
   .app-shell:has(> .tabbar){display:grid;grid-template-columns:var(--side-nav) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:var(--s-6)}
   .app-shell:has(> .tabbar) > .app-head{grid-column:1 / -1;grid-row:1}
   .app-shell:has(> .tabbar) > .app-main{grid-column:2;grid-row:2;padding-bottom:var(--s-7);padding-right:var(--s-5)}
