@@ -83,3 +83,36 @@ Keputusan: **lulus secara internal**, tanpa temuan kritis, dengan catatan belum 
 
 Produk akses: **`ssw:chikusan`** (1 akses sendiri untuk 畜産, keputusan pemilik 2 Des 2026). Terpasang di halaman Modul sebagai **Peternakan · 畜産** (pilot gratis: C1), Latihan/Profil (nama akses), admin, `supabase/admin.sql`, `supabase/pembayaran.sql`, `tools/seed-modul.mjs`, `tools/pratinjau.mjs`.
 Yang masih perlu dijalankan pemilik: ulang `supabase/admin.sql` dan `supabase/pembayaran.sql` (ingat: `pembayaran.sql` mengosongkan `payment_config`), lalu `node tools/seed-modul.mjs` di VPS untuk mengirim 18 bab berbayar. `paket2` masih tetap Penerbangan + Perawatan Mobil (belum ada pilihan bidang).
+
+
+## Penyelarasan tujuan, aktivitas, evaluasi (EBLA, versi 0.2, 2 Des 2026)
+
+Constructive alignment: tiap tujuan terukur (kata kerja Bloom + objek + ukuran + batas tuntas ≥ 80%) punya aktivitas (penjelasan, situasi kerja) dan evaluasi (cek cepat ○×). Kesulitan butir = prediksi, belum diuji ke pembelajar. Semua isi PERLU DICEK.
+
+| Bab | Tujuan terukur | Aktivitas | Evaluasi |
+| --- | --- | --- | --- |
+| A1 Siklus hidup sapi perah | Kamu bisa mengurutkan 3 fase hidup sapi perah dan menghitung jarak melahirkan dari 2 angka (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| A2 Sapi pedaging: jenis dan pola usaha | Kamu bisa membedakan 3 jenis sapi pedaging dan 3 pola usaha, serta mencocokkan umur kirim tiap jenis (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| A3 Babi: varietas dan siklus hidup | Kamu bisa menjelaskan persilangan tiga arah dan menyebut 4 angka kunci siklus babi (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| A4 Ayam petelur dan ayam pedaging | Kamu bisa membedakan ayam petelur dan broiler dan menyebut 3 angka kunci (menetas, mulai bertelur, kirim) (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| A5 Kuda ringan dan lebah madu | Kamu bisa menyebut 3 angka kunci kuda Thoroughbred dan peran 3 jenis lebah dalam koloni (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| B1 Pencernaan sapi dan jenis pakan | Kamu bisa menjelaskan fungsi rumen dan mengelompokkan 6 jenis pakan ke pakan kasar atau konsentrat (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| B2 Cara memberi pakan sapi | Kamu bisa menentukan urutan pemberian pakan terpisah dan menyebut 3 risiko terlalu banyak konsentrat (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| B3 Mutu susu, kolostrum, dan mastitis | Kamu bisa menyebut 2 kelompok pemeriksaan mutu susu dan memilih tindakan untuk sapi bermastitis (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| B4 Merawat pedet | Kamu bisa menyebut jadwal kolostrum dan urutan pakan pedet, serta 3 syarat kandang pedet yang sehat (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| B5 Estrus, inseminasi, dan melahirkan | Kamu bisa mengenali 3 tanda estrus, menjelaskan alasan inseminasi tepat waktu, dan memilih tindakan saat sapi melahirkan (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| B6 Merawat anak babi | Kamu bisa menyebut suhu optimal anak babi, 2 penyebab kematian saat menyusu, dan 4 fase estrus babi (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| B7 Ayam: pencernaan, anak ayam, telur | Kamu bisa menjelaskan 3 bagian pencernaan ayam dan memilih tindakan menjaga anak ayam serta telur (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| B8 Panas dan dingin pada ternak | Kamu bisa menyebut tanda stres panas dan memilih 3 tindakan untuk sapi, babi, dan ayam saat cuaca ekstrem (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| B9 Kotoran dan kompos | Kamu bisa membedakan 3 bentuk kotoran sapi dan menyebut 3 syarat kompos yang baik (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| C1 Masuk Jepang dan menjaga kandang dari penyakit | Kamu bisa menyebut 4 aturan sebelum dan sesudah masuk Jepang dan 3 kebiasaan keluar-masuk kandang (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| C2 Disinfeksi: alat dan cara pakai | Kamu bisa mencocokkan 5 fasilitas disinfeksi dengan fungsinya dan menyebut 3 aturan memakai cairan disinfektan (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| C3 Mengenali ternak sehat dan sakit | Kamu bisa mencocokkan 6 tanda di ternak dengan penyakit yang dicurigai dan memilih langkah pelaporan (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| C4 Memerah susu dengan urutan yang benar | Kamu bisa mengurutkan 6 langkah memerah susu dan menyebut 2 kesalahan yang harus dihindari (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+| C5 Kandang sapi perah dan rutinitas harian | Kamu bisa membedakan 3 tipe kandang sapi perah dan menyebut 5 pekerjaan harian di kandang (tuntas ≥ 80%). | 3 poin + 1 situasi kerja | 4 cek ○× |
+
+## Catatan revisi
+
+| Versi | Tanggal | Perubahan | Oleh |
+| --- | --- | --- | --- |
+| 0.2 | 2 Des 2026 | Tujuan bab dan pelajaran ditulis terukur dengan batas tuntas; tabel penyelarasan ditambah. Isi pelajaran tidak diubah. | Tim KISI NIHON |

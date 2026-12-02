@@ -23,11 +23,11 @@
   {
    "kode": "A1",
    "judul": "Siklus hidup sapi perah",
-   "tujuan": "Kamu bisa mengurutkan fase hidup sapi perah dan menghitung jarak melahirkan dari jumlah hari kosong.",
+   "tujuan": "Kamu bisa mengurutkan 3 fase hidup sapi perah dan menghitung jarak melahirkan dari 2 angka (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Dari pedet sampai sapi dewasa",
-     "tujuan": "Kamu bisa menyebut 4 angka kunci sapi perah dan menghitung jarak melahirkan dari dua angka.",
+     "tujuan": "Kamu bisa menyebut 4 angka kunci sapi perah dan menghitung jarak melahirkan dari dua angka (tuntas ≥ 80%).",
      "istilah": [
       "乳牛",
       "ホルスタイン種",
@@ -84,11 +84,11 @@
   {
    "kode": "A2",
    "judul": "Sapi pedaging: jenis dan pola usaha",
-   "tujuan": "Kamu bisa membedakan 3 jenis sapi pedaging dan 3 pola usaha, serta mencocokkan umur kirim tiap jenis.",
+   "tujuan": "Kamu bisa membedakan 3 jenis sapi pedaging dan 3 pola usaha, serta mencocokkan umur kirim tiap jenis (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Wagyu, Holstein jantan, dan F1",
-     "tujuan": "Kamu bisa mencocokkan 3 jenis sapi pedaging dengan umur kirimnya dan 3 pola usaha dengan pekerjaannya.",
+     "tujuan": "Kamu bisa mencocokkan 3 jenis sapi pedaging dengan umur kirimnya dan 3 pola usaha dengan pekerjaannya (tuntas ≥ 80%).",
      "istilah": [
       "肉用牛",
       "和牛",
@@ -142,11 +142,11 @@
   {
    "kode": "A3",
    "judul": "Babi: varietas dan siklus hidup",
-   "tujuan": "Kamu bisa menjelaskan persilangan tiga arah dan menyebut 4 angka kunci siklus babi.",
+   "tujuan": "Kamu bisa menjelaskan persilangan tiga arah dan menyebut 4 angka kunci siklus babi (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Dari induk sampai babi potong",
-     "tujuan": "Kamu bisa menyusun persilangan tiga arah (L, W, D) dan menyebut masa hamil, siklus estrus, dan umur kirim.",
+     "tujuan": "Kamu bisa menyusun persilangan tiga arah (L, W, D) dan menyebut masa hamil, siklus estrus, dan umur kirim (tuntas ≥ 80%).",
      "istilah": [
       "豚",
       "肉豚",
@@ -202,11 +202,11 @@
   {
    "kode": "A4",
    "judul": "Ayam petelur dan ayam pedaging",
-   "tujuan": "Kamu bisa membedakan ayam petelur dan broiler dan menyebut angka kunci menetas dan kirim.",
+   "tujuan": "Kamu bisa membedakan ayam petelur dan broiler dan menyebut 3 angka kunci (menetas, mulai bertelur, kirim) (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Telur, anak ayam, dan broiler",
-     "tujuan": "Kamu bisa menyebut lama menetas, umur mulai bertelur, dan umur kirim broiler.",
+     "tujuan": "Kamu bisa menyebut lama menetas, umur mulai bertelur, dan umur kirim broiler (tuntas ≥ 80%).",
      "istilah": [
       "採卵鶏",
       "ブロイラー",
@@ -260,11 +260,11 @@
   {
    "kode": "A5",
    "judul": "Kuda ringan dan lebah madu",
-   "tujuan": "Kamu bisa menyebut 3 angka kunci kuda Thoroughbred dan peran 3 jenis lebah dalam koloni.",
+   "tujuan": "Kamu bisa menyebut 3 angka kunci kuda Thoroughbred dan peran 3 jenis lebah dalam koloni (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Dua ternak yang lebih jarang",
-     "tujuan": "Kamu bisa menyebut masa hamil dan umur latihan kuda ringan, serta peran ratu, pekerja, dan pejantan.",
+     "tujuan": "Kamu bisa menyebut masa hamil dan umur latihan kuda ringan, serta peran ratu, pekerja, dan pejantan (tuntas ≥ 80%).",
      "istilah": [
       "軽種馬",
       "サラブレッド",
@@ -319,11 +319,11 @@
   {
    "kode": "B1",
    "judul": "Pencernaan sapi dan jenis pakan",
-   "tujuan": "Kamu bisa menjelaskan fungsi rumen dan membedakan pakan kasar dari pakan konsentrat.",
+   "tujuan": "Kamu bisa menjelaskan fungsi rumen dan mengelompokkan 6 jenis pakan ke pakan kasar atau konsentrat (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Rumen, pakan kasar, dan silase",
-     "tujuan": "Kamu bisa mencocokkan 6 jenis pakan ke pakan kasar atau konsentrat dan menjelaskan syarat silase yang baik.",
+     "tujuan": "Kamu bisa mencocokkan 6 jenis pakan ke pakan kasar atau konsentrat dan menjelaskan syarat silase yang baik (tuntas ≥ 80%).",
      "istilah": [
       "反芻",
       "第一胃",
@@ -377,11 +377,11 @@
   {
    "kode": "B2",
    "judul": "Cara memberi pakan sapi",
-   "tujuan": "Kamu bisa menentukan urutan pemberian pakan terpisah dan menjelaskan risiko terlalu banyak konsentrat.",
+   "tujuan": "Kamu bisa menentukan urutan pemberian pakan terpisah dan menyebut 3 risiko terlalu banyak konsentrat (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Pakan terpisah atau TMR",
-     "tujuan": "Kamu bisa membedakan pakan terpisah dari TMR, menyebut urutan pemberiannya, dan 3 tanda terlalu banyak konsentrat.",
+     "tujuan": "Kamu bisa membedakan pakan terpisah dari TMR, menyebut urutan pemberiannya, dan 3 tanda terlalu banyak konsentrat (tuntas ≥ 80%).",
      "istilah": [
       "分離給与",
       "TMR",
@@ -434,11 +434,11 @@
   {
    "kode": "B3",
    "judul": "Mutu susu, kolostrum, dan mastitis",
-   "tujuan": "Kamu bisa menyebut 2 kelompok pemeriksaan mutu susu dan memilih tindakan untuk sapi bermastitis.",
+   "tujuan": "Kamu bisa menyebut 2 kelompok pemeriksaan mutu susu dan memilih tindakan untuk sapi bermastitis (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Susu yang layak dikirim",
-     "tujuan": "Kamu bisa menyebut 2 kelompok pemeriksaan mutu, aturan kolostrum, dan urutan perah sapi mastitis.",
+     "tujuan": "Kamu bisa menyebut 2 kelompok pemeriksaan mutu, aturan kolostrum, dan urutan perah sapi mastitis (tuntas ≥ 80%).",
      "istilah": [
       "乳質",
       "乳脂肪",
@@ -491,11 +491,11 @@
   {
    "kode": "B4",
    "judul": "Merawat pedet",
-   "tujuan": "Kamu bisa menyebut jadwal kolostrum dan urutan pakan pedet, serta 3 syarat kandang pedet yang sehat.",
+   "tujuan": "Kamu bisa menyebut jadwal kolostrum dan urutan pakan pedet, serta 3 syarat kandang pedet yang sehat (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Kolostrum sampai disapih",
-     "tujuan": "Kamu bisa menyebut waktu pemberian kolostrum, urutan pakan pedet, dan 3 syarat kandang pedet.",
+     "tujuan": "Kamu bisa menyebut waktu pemberian kolostrum, urutan pakan pedet, dan 3 syarat kandang pedet (tuntas ≥ 80%).",
      "istilah": [
       "子牛",
       "初乳",
@@ -551,11 +551,11 @@
   {
    "kode": "B5",
    "judul": "Estrus, inseminasi, dan melahirkan",
-   "tujuan": "Kamu bisa mengenali tanda estrus, menjelaskan alasan inseminasi tepat waktu, dan memilih tindakan saat sapi melahirkan.",
+   "tujuan": "Kamu bisa mengenali 3 tanda estrus, menjelaskan alasan inseminasi tepat waktu, dan memilih tindakan saat sapi melahirkan (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Mengenali estrus dan membantu lahir",
-     "tujuan": "Kamu bisa menyebut siklus estrus, tanda estrus yang pasti, dan 3 hal saat membantu kelahiran.",
+     "tujuan": "Kamu bisa menyebut siklus estrus, tanda estrus yang pasti, dan 3 hal saat membantu kelahiran (tuntas ≥ 80%).",
      "istilah": [
       "発情",
       "スタンディング発情",
@@ -609,11 +609,11 @@
   {
    "kode": "B6",
    "judul": "Merawat anak babi",
-   "tujuan": "Kamu bisa menyebut suhu optimal anak babi, penyebab kematian saat menyusu, dan fase estrus babi.",
+   "tujuan": "Kamu bisa menyebut suhu optimal anak babi, 2 penyebab kematian saat menyusu, dan 4 fase estrus babi (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Hangat, bersih, dan aman dari tertindih",
-     "tujuan": "Kamu bisa menyebut suhu kandang anak babi 3 hari pertama, 2 penyebab tertindih, dan 4 fase estrus babi.",
+     "tujuan": "Kamu bisa menyebut suhu kandang anak babi 3 hari pertama, 2 penyebab tertindih, dan 4 fase estrus babi (tuntas ≥ 80%).",
      "istilah": [
       "子豚",
       "分娩柵",
@@ -667,11 +667,11 @@
   {
    "kode": "B7",
    "judul": "Ayam: pencernaan, anak ayam, telur",
-   "tujuan": "Kamu bisa menjelaskan jalur pencernaan ayam dan memilih tindakan menjaga anak ayam serta telur.",
+   "tujuan": "Kamu bisa menjelaskan 3 bagian pencernaan ayam dan memilih tindakan menjaga anak ayam serta telur (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Dari paruh sampai telur",
-     "tujuan": "Kamu bisa menyebut fungsi tembolok dan ampela, suhu awal anak ayam, dan alasan potong paruh.",
+     "tujuan": "Kamu bisa menyebut fungsi tembolok dan ampela, suhu awal anak ayam, dan alasan potong paruh (tuntas ≥ 80%).",
      "istilah": [
       "嗉嚢",
       "砂嚢",
@@ -724,11 +724,11 @@
   {
    "kode": "B8",
    "judul": "Panas dan dingin pada ternak",
-   "tujuan": "Kamu bisa menyebut tanda stres panas dan memilih 3 tindakan untuk sapi, babi, dan ayam saat cuaca ekstrem.",
+   "tujuan": "Kamu bisa menyebut tanda stres panas dan memilih 3 tindakan untuk sapi, babi, dan ayam saat cuaca ekstrem (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Menghadapi musim panas dan dingin",
-     "tujuan": "Kamu bisa menyebut suhu nyaman sapi perah, 3 tanda stres panas, dan 2 tindakan musim dingin.",
+     "tujuan": "Kamu bisa menyebut suhu nyaman sapi perah, 3 tanda stres panas, dan 2 tindakan musim dingin (tuntas ≥ 80%).",
      "istilah": [
       "暑熱",
       "熱中症",
@@ -781,11 +781,11 @@
   {
    "kode": "B9",
    "judul": "Kotoran dan kompos",
-   "tujuan": "Kamu bisa membedakan 3 bentuk kotoran sapi dan menyebut 3 syarat kompos yang baik.",
+   "tujuan": "Kamu bisa membedakan 3 bentuk kotoran sapi dan menyebut 3 syarat kompos yang baik (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Dari kotoran jadi pupuk",
-     "tujuan": "Kamu bisa mencocokkan 3 bentuk kotoran dengan penanganannya dan menyebut kadar air, suhu, dan syarat udara kompos.",
+     "tujuan": "Kamu bisa mencocokkan 3 bentuk kotoran dengan penanganannya dan menyebut kadar air, suhu, dan syarat udara kompos (tuntas ≥ 80%).",
      "istilah": [
       "堆肥",
       "敷料",
@@ -838,11 +838,11 @@
   {
    "kode": "C1",
    "judul": "Masuk Jepang dan menjaga kandang dari penyakit",
-   "tujuan": "Kamu bisa menyebut 4 aturan sebelum dan sesudah masuk Jepang dan 3 kebiasaan keluar-masuk kandang.",
+   "tujuan": "Kamu bisa menyebut 4 aturan sebelum dan sesudah masuk Jepang dan 3 kebiasaan keluar-masuk kandang (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Aturan agar penyakit tidak masuk",
-     "tujuan": "Kamu bisa menyebut 4 aturan setelah masuk Jepang dan 4 kebiasaan di kandang, serta 2 penyakit menular ganas.",
+     "tujuan": "Kamu bisa menyebut 4 aturan setelah masuk Jepang dan 4 kebiasaan di kandang, serta 2 penyakit menular ganas (tuntas ≥ 80%).",
      "istilah": [
       "家畜伝染病",
       "口蹄疫",
@@ -896,11 +896,11 @@
   {
    "kode": "C2",
    "judul": "Disinfeksi: alat dan cara pakai",
-   "tujuan": "Kamu bisa mencocokkan 5 fasilitas disinfeksi dengan fungsinya dan menyebut 3 aturan memakai cairan disinfektan.",
+   "tujuan": "Kamu bisa mencocokkan 5 fasilitas disinfeksi dengan fungsinya dan menyebut 3 aturan memakai cairan disinfektan (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Dari gerbang sampai bak sepatu",
-     "tujuan": "Kamu bisa mencocokkan 5 fasilitas disinfeksi dan menyebut 3 aturan memakai cairan disinfektan.",
+     "tujuan": "Kamu bisa mencocokkan 5 fasilitas disinfeksi dan menyebut 3 aturan memakai cairan disinfektan (tuntas ≥ 80%).",
      "istilah": [
       "消毒液",
       "消毒ゲート",
@@ -953,11 +953,11 @@
   {
    "kode": "C3",
    "judul": "Mengenali ternak sehat dan sakit",
-   "tujuan": "Kamu bisa mencocokkan 6 tanda di ternak dengan penyakit yang dicurigai dan memilih langkah pelaporan.",
+   "tujuan": "Kamu bisa mencocokkan 6 tanda di ternak dengan penyakit yang dicurigai dan memilih langkah pelaporan (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Tanda yang harus kamu lihat tiap hari",
-     "tujuan": "Kamu bisa mencocokkan 6 tanda (nafsu makan, mata, hidung, napas, ekor, bulu) dengan dugaan penyakit.",
+     "tujuan": "Kamu bisa mencocokkan 6 tanda (nafsu makan, mata, hidung, napas, ekor, bulu) dengan dugaan penyakit (tuntas ≥ 80%).",
      "istilah": [
       "食欲",
       "元気",
@@ -1011,11 +1011,11 @@
   {
    "kode": "C4",
    "judul": "Memerah susu dengan urutan yang benar",
-   "tujuan": "Kamu bisa mengurutkan 6 langkah memerah susu dan menyebut 2 kesalahan yang harus dihindari.",
+   "tujuan": "Kamu bisa mengurutkan 6 langkah memerah susu dan menyebut 2 kesalahan yang harus dihindari (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Dari pra-pemerahan sampai post dipping",
-     "tujuan": "Kamu bisa mengurutkan 6 langkah pemerahan dan menyebut batas waktu serta kesalahan overmilking.",
+     "tujuan": "Kamu bisa mengurutkan 6 langkah pemerahan dan menyebut batas waktu serta kesalahan overmilking (tuntas ≥ 80%).",
      "istilah": [
       "搾乳",
       "前搾り",
@@ -1068,11 +1068,11 @@
   {
    "kode": "C5",
    "judul": "Kandang sapi perah dan rutinitas harian",
-   "tujuan": "Kamu bisa membedakan 3 tipe kandang sapi perah dan menyebut 5 pekerjaan harian di kandang.",
+   "tujuan": "Kamu bisa membedakan 3 tipe kandang sapi perah dan menyebut 5 pekerjaan harian di kandang (tuntas ≥ 80%).",
    "pelajaran": [
     {
      "judul": "Tipe kandang dan pekerjaan sehari-hari",
-     "tujuan": "Kamu bisa mencocokkan 3 tipe kandang dengan cirinya dan menyebut urutan 5 pekerjaan pagi.",
+     "tujuan": "Kamu bisa mencocokkan 3 tipe kandang dengan cirinya dan menyebut urutan 5 pekerjaan pagi (tuntas ≥ 80%).",
      "istilah": [
       "つなぎ飼い",
       "フリーバーン",
@@ -1123,5 +1123,6 @@
     }
    ]
   }
- ]
+ ],
+ "versi": "0.2 (disusun ulang mengikuti EBLA: tujuan terukur + batas tuntas)"
 }
