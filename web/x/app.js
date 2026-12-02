@@ -142,7 +142,9 @@ function confirmSess(){
  const info=`Terjawab ${set.length-left}/${set.length}${left?` · ${left} kosong`:""}`;
  const warn=fin?"Jawaban tidak bisa diubah lagi.":`Sesi ${S.x+1} tidak bisa dibuka lagi.`;
  o.innerHTML=`<div class="md" role="dialog" aria-modal="true"><p><b>${fin?"Selesaikan ujian?":`Pindah ke Sesi ${S.x+2}?`}</b></p><p class="cf">${info}<br>${warn}</p><div class="cb"><button class="btn ghost" id="n1">Tinjau lagi</button><button class="btn" id="y1">${fin?"Selesaikan":"Pindah"}</button></div></div>`;
- document.body.append(o);o.querySelector("#n1").onclick=()=>o.remove();o.querySelector("#y1").onclick=finishSess
+ document.body.append(o);o.querySelector("#n1").onclick=()=>o.remove();o.querySelector("#y1").onclick=finishSess;
+ o.onclick=e=>{if(e.target===o)o.remove()};o.onkeydown=e=>{if(e.key==="Escape")o.remove();else if(e.key==="Tab"){e.preventDefault();const a=o.querySelector("#n1"),b=o.querySelector("#y1");(document.activeElement===a?b:a).focus()}};
+ o.querySelector("#n1").focus({preventScroll:true})
 }
 const SJ=[["文字と語彙","Script and Vocabulary"],["会話と表現","Conversation and Expression"],["聴解","Listening Comprehension"],["読解","Reading Comprehension"]];
 function res(){
