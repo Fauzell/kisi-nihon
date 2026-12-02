@@ -2118,7 +2118,12 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     document.getElementById('rp-list').innerHTML = '<p class="pf-note">Memuat...</p>';
     kisiAkun.riwayatBayar().then(function(rows){
       var list = document.getElementById('rp-list'), empty = document.getElementById('rp-empty');
-      if (!rows || !rows.length){ list.innerHTML = ''; empty.hidden = false; return; }
+      /* permintaan pemilik 2 Des 2026: pesanan gagal/kedaluwarsa disembunyikan dari daftar setelah
+         2 minggu (tidak dihapus dari server, cuma tidak ditampilkan); yang lunas tetap permanen. */
+      rows = (rows || []).filter(function(r){
+        return r.status === 'paid' || (Date.now() - new Date(r.created_at).getTime()) < 14 * 86400000;
+      });
+      if (!rows.length){ list.innerHTML = ''; empty.hidden = false; return; }
       empty.hidden = true;
       /* progressive disclosure: baris dilipat, rincian (nomor pesanan, metode, nominal) baru tampil saat diketuk */
       list.innerHTML = rows.map(function(r){
@@ -2146,13 +2151,17 @@ html[lang="ja"] .md-kbk .md-id{display:none}
      di dekat #ck-ovl dan komentar HTML di atas #notif-pop). */
   function notifList(){
     var items = [];
+    /* permintaan pemilik 2 Des 2026: notifikasi berhenti muncul setelah 1 minggu (basi), walau
+       ujian/pesanan itu sendiri masih belum selesai di data aslinya. */
     try {
       var sim = JSON.parse(localStorage.getItem('kn-sim'));
-      if (sim && sim.p) items.push({ t: 'Simulasi JFT belum selesai', s: sim.p, href: 'x/' });
+      if (sim && sim.p && sim.t0 && (Date.now() - sim.t0) < 7 * 86400000) items.push({ t: 'Simulasi JFT belum selesai', s: sim.p, href: 'x/' });
     } catch(e){}
     if (window.KISI_PROTOTIPE || !window.kisiAkun || !kisiAkun.punyaToken()) return Promise.resolve(items);
     return kisiAkun.riwayatBayar().then(function(rows){
-      (rows || []).filter(function(r){ return r.status === 'pending'; }).forEach(function(r){
+      (rows || []).filter(function(r){
+        return r.status === 'pending' && (Date.now() - new Date(r.created_at).getTime()) < 7 * 86400000;
+      }).forEach(function(r){
         items.push({ t: 'Pembayaran menunggu', s: PF_KODE_NAMA[r.kode] || r.kode, href: '#rp' });
       });
       return items;
