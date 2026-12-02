@@ -1069,7 +1069,6 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       <span class="pf-id">
         <b id="pf-name" data-no-i18n>[Nama]</b>
         <small><span id="pf-mail" data-no-i18n>[email]</span></small>
-        <small class="streak-row" id="pf-streak" data-no-i18n hidden></small>
       </span>
       <a href="#e" class="pf-edit">Ubah</a>
     </section>
@@ -2784,8 +2783,6 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     var s = streakBaca(), on = s.hari >= 1 && s.terakhir >= vkHariKe() - 1;
     var home = document.getElementById('streak-row');
     if (home){ home.hidden = !on; if (on) home.innerHTML = ICO_API + '<b>' + s.hari + '</b> hari berturut-turut'; }
-    var pf = document.getElementById('pf-streak');
-    if (pf){ pf.hidden = !on; if (on) pf.innerHTML = ICO_API + '<b>' + s.hari + '</b> hari berturut-turut'; }
   }
   function vkCatat(it, ok){
     var m = vkMap(), k = vkHash(it), r = m[k] || [0, 0, 0, 0], h = vkHariKe();
