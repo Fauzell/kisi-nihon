@@ -652,8 +652,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .ovl-box p{margin:0}
 .ovl-note{font-size:var(--t-sm);color:var(--muted)}
 .ovl-step{margin:0;font:700 var(--t-xs)/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
-.ck-qr{width:140px;height:140px;margin:0 auto;color:var(--ink)}
 .ck-total{margin:0;text-align:center;font:800 var(--t-lg)/1.2 var(--f-head)}
+.ck-err{color:var(--bad)}
 .cb{display:flex;gap:var(--s-3)}
 .cb .btn{flex:1}
 /* bagian yang dilipat: judul bisa diketuk, panah di kanan */
@@ -1145,7 +1145,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
         <b class="pk-now" aria-label="Rp60.000"><span class="rp" aria-hidden="true">Rp</span><span aria-hidden="true">60</span><span class="rb" aria-hidden="true">.000</span></b>
         <span class="pk-save">Hemat Rp15.000 (20%)</span>
       </div>
-      <button type="button" class="prem-btn" data-beli="JFT + 1 bidang SSW" data-harga="Rp60.000">Beli paket</button>
+      <button type="button" class="prem-btn" data-beli="JFT + 1 bidang SSW" data-harga="Rp60.000" data-kode="paket1:{b}" data-bidang="1">Beli paket</button>
     </section>
 
     <section class="panel pk-card" aria-labelledby="pk-b">
@@ -1163,15 +1163,15 @@ html[lang="ja"] .md-kbk .md-id{display:none}
         <b class="pk-now" aria-label="Rp70.000"><span class="rp" aria-hidden="true">Rp</span><span aria-hidden="true">70</span><span class="rb" aria-hidden="true">.000</span></b>
         <span class="pk-save">Hemat Rp10.000</span>
       </div>
-      <button type="button" class="prem-btn" data-beli="2 bidang SSW: utama dan cadangan" data-harga="Rp70.000">Beli paket</button>
+      <button type="button" class="prem-btn" data-beli="2 bidang SSW: utama dan cadangan" data-harga="Rp70.000" data-kode="paket2">Beli paket</button>
     </section>
     </div>
 
     <section class="pk-sec" aria-labelledby="pk-satuan">
       <h2 class="section-title dim" id="pk-satuan">Beli satuan</h2>
       <div class="panel pf-list">
-        <button type="button" class="pf-row" data-beli="JFT-Basic A2" data-harga="Rp35.000"><span class="pf-k">JFT-Basic A2<small>Semua paket simulasi</small></span><span class="pf-v pk-v" aria-label="Rp35.000"><span class="rp" aria-hidden="true">Rp</span><span aria-hidden="true">35</span><span class="rb" aria-hidden="true">.000</span></span></button>
-        <button type="button" class="pf-row" data-beli="1 bidang SSW" data-harga="Rp40.000"><span class="pf-k">1 bidang SSW<small>Paket Materi per bidang</small></span><span class="pf-v pk-v" aria-label="Rp40.000"><span class="rp" aria-hidden="true">Rp</span><span aria-hidden="true">40</span><span class="rb" aria-hidden="true">.000</span></span></button>
+        <button type="button" class="pf-row" data-beli="JFT-Basic A2" data-harga="Rp35.000" data-kode="jft"><span class="pf-k">JFT-Basic A2<small>Semua paket simulasi</small></span><span class="pf-v pk-v" aria-label="Rp35.000"><span class="rp" aria-hidden="true">Rp</span><span aria-hidden="true">35</span><span class="rb" aria-hidden="true">.000</span></span></button>
+        <button type="button" class="pf-row" data-beli="1 bidang SSW" data-harga="Rp40.000" data-kode="ssw:{b}" data-bidang="1"><span class="pf-k">1 bidang SSW<small>Paket Materi per bidang</small></span><span class="pf-v pk-v" aria-label="Rp40.000"><span class="rp" aria-hidden="true">Rp</span><span aria-hidden="true">40</span><span class="rb" aria-hidden="true">.000</span></span></button>
       </div>
       <p class="pk-note">Semua harga sekali bayar, akses selamanya.</p>
     </section>
@@ -1188,18 +1188,17 @@ html[lang="ja"] .md-kbk .md-id{display:none}
         <h2 id="ck-h">Ringkasan pesanan</h2>
         <div class="panel pf-list">
           <div class="pf-row pf-ro"><span class="pf-k" id="ck-nama" data-no-i18n></span><span class="pf-v" id="ck-harga" data-no-i18n></span></div>
+          <div class="pf-row" id="ck-bidang-row" hidden><span class="pf-k">Pilih bidang SSW</span><select class="pf-v pk-v" id="ck-bidang" style="border:0;background:none;font:inherit;color:inherit"><option value="koukuu">Penerbangan</option><option value="jidousha">Perawatan Mobil</option></select></div>
         </div>
         <p class="ovl-note">Sekali bayar, akses selamanya. Tidak ada biaya berulang.</p>
+        <p class="ovl-note ck-err" id="ck-err1" hidden></p>
         <div class="cb"><button type="button" class="btn ghost" id="ck-batal1">Batal</button><button type="button" class="btn" id="ck-lanjut">Lanjut ke pembayaran</button></div>
       </div>
       <div id="ck-2" hidden>
         <p class="ovl-step" data-no-i18n>Langkah 2 dari 2</p>
         <h2>Bayar dengan QRIS</h2>
-        <svg class="ck-qr" viewBox="0 0 100 100" aria-hidden="true"><rect x="2" y="2" width="96" height="96" rx="6" fill="none" stroke="currentColor" stroke-width="3"/><rect x="14" y="14" width="22" height="22" fill="currentColor"/><rect x="64" y="14" width="22" height="22" fill="currentColor"/><rect x="14" y="64" width="22" height="22" fill="currentColor"/><rect x="44" y="44" width="12" height="12" fill="currentColor"/><rect x="64" y="64" width="10" height="10" fill="currentColor"/><rect x="78" y="78" width="8" height="8" fill="currentColor"/><rect x="44" y="20" width="8" height="8" fill="currentColor"/><rect x="20" y="44" width="8" height="8" fill="currentColor"/></svg>
-        <p class="ovl-note" data-no-i18n>Contoh tampilan, belum bisa dipindai.</p>
         <p class="ck-total">Total <b id="ck-harga2" data-no-i18n></b></p>
-        <p class="ovl-note">Pindai dengan aplikasi e-wallet atau m-banking apa saja yang mendukung QRIS.</p>
-        <p class="ovl-note"><b>Pembayaran online segera hadir.</b> Hubungi Tim KISI NIHON lewat formulir Saran dan masukan untuk cara lain sementara ini.</p>
+        <p class="ovl-note" id="ck-status">Menyiapkan pembayaran...</p>
         <div class="cb"><button type="button" class="btn ghost" id="ck-batal2">Tutup</button></div>
       </div>
     </div>
@@ -2191,18 +2190,22 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     toast.hidden = false;
     clearTimeout(toastT); toastT = setTimeout(function(){ toast.hidden = true; }, 2200);
   });
-  /* ---------- Checkout (Paket): ringkasan lalu QRIS, 1 metode bayar saja supaya tanpa pilihan (Hick's law);
-     pembayaran online sendiri belum aktif, langkah terakhir menyatakan itu dengan jelas ---------- */
+  /* ---------- Checkout (Paket): ringkasan lalu QRIS, 1 metode bayar saja supaya tanpa pilihan (Hick's law).
+     Lanjut memanggil Edge Function midtrans-create (lihat supabase/functions/) lewat kisiAkun.bayarMulai();
+     kalau belum dikonfigurasi admin (lihat Pengaturan pembayaran di panel admin), tampil pesan jelas. ---------- */
   (function(){
     var ovl = document.getElementById('ck-ovl'); if (!ovl) return;
-    var p1 = document.getElementById('ck-1'), p2 = document.getElementById('ck-2'), opener = null;
+    var p1 = document.getElementById('ck-1'), p2 = document.getElementById('ck-2'), opener = null, kodeTpl = null;
+    var T = function(s){ return window.KN ? KN.t(s) : s; };
     function tutup(){ ovl.hidden = true; if (opener) opener.focus(); }
+    function err1(m){ var e = document.getElementById('ck-err1'); e.hidden = !m; e.textContent = m ? T(m) : ''; }
     [].slice.call(document.querySelectorAll('[data-beli]')).forEach(function(b){
       b.addEventListener('click', function(){
-        opener = b;
+        opener = b; kodeTpl = b.getAttribute('data-kode'); err1('');
         document.getElementById('ck-nama').textContent = b.getAttribute('data-beli');
         document.getElementById('ck-harga').textContent = b.getAttribute('data-harga');
         document.getElementById('ck-harga2').textContent = b.getAttribute('data-harga');
+        document.getElementById('ck-bidang-row').hidden = !b.hasAttribute('data-bidang');
         p1.hidden = false; p2.hidden = true; ovl.hidden = false;
         document.getElementById('ck-lanjut').focus({ preventScroll: true });
       });
@@ -2210,8 +2213,30 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     document.getElementById('ck-batal1').addEventListener('click', tutup);
     document.getElementById('ck-batal2').addEventListener('click', tutup);
     document.getElementById('ck-lanjut').addEventListener('click', function(){
+      if (!window.kisiAkun || !kisiAkun.punyaToken()){ err1('Masuk dulu untuk membeli.'); return; }
+      var kode = kodeTpl.indexOf('{b}') >= 0 ? kodeTpl.replace('{b}', document.getElementById('ck-bidang').value) : kodeTpl;
       p1.hidden = true; p2.hidden = false;
+      document.getElementById('ck-status').textContent = T('Menyiapkan pembayaran...');
       document.getElementById('ck-batal2').focus({ preventScroll: true });
+      kisiAkun.bayarMulai(kode).then(function(r){
+        if (r.error || !r.token){
+          document.getElementById('ck-status').textContent = T('Pembayaran online segera hadir.') + ' ' + T('Hubungi Tim KISI NIHON lewat formulir Saran dan masukan untuk cara lain sementara ini.');
+          return;
+        }
+        var sc = document.createElement('script');
+        sc.src = r.snap_js; sc.setAttribute('data-client-key', r.client_key);
+        sc.onload = function(){
+          document.getElementById('ck-status').textContent = T('Lanjutkan di jendela QRIS yang terbuka.');
+          window.snap.pay(r.token, {
+            onSuccess: function(){ tutup(); location.reload(); },
+            onPending: function(){ tutup(); },
+            onError: function(){ document.getElementById('ck-status').textContent = T('Pembayaran gagal. Coba lagi.'); },
+            onClose: function(){},
+          });
+        };
+        sc.onerror = function(){ document.getElementById('ck-status').textContent = T('Pembayaran online segera hadir.'); };
+        document.body.appendChild(sc);
+      });
     });
     ovl.addEventListener('keydown', function(e){ if (e.key === 'Escape') tutup(); });
   })();

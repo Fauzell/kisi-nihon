@@ -415,6 +415,10 @@ window.KN_DATA = function(tr){
     ["Pembayaran online segera hadir.", "オンライン決済は近日公開です。", "Online payment is coming soon."],
     ["Hubungi Tim KISI NIHON lewat formulir Saran dan masukan untuk cara lain sementara ini.", "それまでの間は「ご意見・ご提案」フォームからKISI NIHONチームにご連絡ください。", "In the meantime, contact the KISI NIHON team through the Suggestions form for other options."],
     ["Tutup", "閉じる", "Close"],
+    ["Masuk dulu untuk membeli.", "購入するにはログインしてください。", "Sign in first to buy."],
+    ["Menyiapkan pembayaran...", "お支払いを準備しています…", "Preparing payment..."],
+    ["Lanjutkan di jendela QRIS yang terbuka.", "開いたQRISウィンドウで続けてください。", "Continue in the QRIS window that opened."],
+    ["Pembayaran gagal. Coba lagi.", "支払いに失敗しました。もう一度お試しください。", "Payment failed. Please try again."],
     // --- perbaikan landing + masuk ---
     ["Pembahasan bahasa Indonesia", "インドネシア語の解説", "Explanations in Indonesian"],
     ["Istilah kerja per bidang SSW", "特定技能の分野別の仕事用語", "Work terms for each SSW field"],
