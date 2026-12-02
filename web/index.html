@@ -555,7 +555,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .pf-sub{margin:var(--s-4) 0 0;font-size:var(--t-sm);font-weight:700}
 .pf-note{margin:0;font-size:var(--t-xs);color:var(--muted)}
 .pf-list{padding:0;overflow:hidden}
-.pf-row{display:flex;align-items:center;gap:var(--s-3);width:100%;min-height:52px;padding:var(--s-2) var(--s-4);border:0;border-top:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.pf-row{display:flex;align-items:center;gap:var(--s-3);width:100%;min-height:52px;padding:var(--s-2) var(--s-4);border:0;border-top:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer;text-decoration:none}
 .pf-ro{cursor:default}   /* baris yang hanya dibaca (data dari Google / lembar hasil) */
 .pf-list>.pf-row:first-child{border-top:0}
 .pf-row:hover:not(.pf-static){background:var(--sunken)}
@@ -660,9 +660,18 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .tj-badge.gratis{background:var(--red);border-color:var(--red);color:var(--on-dark)}
 .tj-badge[hidden]{display:none}
 @media (min-width:1024px){.tj-badge{bottom:var(--s-5)}}
-.ovl{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:var(--s-4);background:var(--shadow)}
+/* Dialog (checkout, konfirmasi, peringatan): anak langsung <body>, selalu di tengah layar di semua ukuran, di atas menu samping. */
+.ovl{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:var(--s-4);background:var(--shadow);font-size:var(--t-sm);line-height:1.5;overscroll-behavior:contain}
 .ovl[hidden]{display:none}
-.ovl-box{width:min(100%,var(--max-app));background:var(--card);color:var(--ink);border-radius:var(--r-3);padding:var(--s-5);display:grid;gap:var(--s-3)}
+.ovl-box{width:min(100%,480px);max-height:calc(100vh - var(--s-4) * 2);max-height:calc(100dvh - var(--s-4) * 2);overflow:auto;background:var(--card);color:var(--ink);border-radius:var(--r-3);padding:var(--s-5);display:grid;gap:var(--s-3)}
+.ovl-box.sm{width:min(100%,420px)}
+body.ovl-open{overflow:hidden}
+@media (prefers-reduced-motion: no-preference){
+  .ovl:not([hidden]){animation:ovl-bg .18s ease-out}
+  .ovl:not([hidden]) .ovl-box{animation:ovl-in .18s ease-out}
+}
+@keyframes ovl-bg{from{opacity:0}}
+@keyframes ovl-in{from{opacity:0;transform:translateY(var(--s-2)) scale(.97)}}
 .ovl-box h2{margin:0;font:800 var(--t-lg)/1.2 var(--f-head);letter-spacing:.03em}
 .ovl-box p{margin:0}
 .ovl-note{font-size:var(--t-sm);color:var(--muted)}
@@ -693,11 +702,12 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .notif-empty{padding:var(--s-5) var(--s-4);text-align:center;color:var(--muted);font-size:var(--t-sm)}
 .ovl-step{margin:0;font:700 var(--t-xs)/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
 .ck-qr{display:block;width:200px;height:200px;margin:0 auto;border-radius:var(--r-2)}
-.ck-qr-dl{display:block;width:max-content;margin:var(--s-2) auto 0;min-height:var(--tap);padding:var(--s-2) var(--s-3);display:flex;align-items:center;justify-content:center;font:600 var(--t-sm) var(--f-body);color:var(--acc);text-decoration:underline}
+.ck-qr-dl{display:block;width:max-content;margin:var(--s-2) auto 0;min-height:var(--tap);padding:var(--s-2) var(--s-3);display:flex;align-items:center;justify-content:center;font:600 var(--t-sm) var(--f-body);color:var(--acc);text-decoration:none}
 .ck-total{margin:0;text-align:center;font:800 var(--t-lg)/1.2 var(--f-head)}
 .ck-err{color:var(--bad)}
 .cb{display:flex;gap:var(--s-3)}
 .cb .btn{flex:1}
+@media (max-width:359px){.cb{flex-direction:column-reverse}}
 /* bagian yang dilipat: judul bisa diketuk, panah di kanan */
 .pf-det>summary{cursor:pointer;list-style:none;min-height:var(--tap)}
 .pf-det>summary::-webkit-details-marker{display:none}
@@ -1247,32 +1257,6 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     <div class="app-copy">© KISI NIHON · <span lang="ja">日本語学習・試験対策</span></div>
   </main>
 
-  <div class="ovl" id="ck-ovl" role="dialog" aria-modal="true" aria-labelledby="ck-h" hidden>
-    <div class="ovl-box">
-      <div id="ck-1">
-        <p class="ovl-step" data-no-i18n>Langkah 1 dari 2</p>
-        <h2 id="ck-h">Ringkasan pesanan</h2>
-        <div class="panel pf-list">
-          <div class="pf-row pf-ro"><span class="pf-k" id="ck-nama" data-no-i18n></span><span class="pf-v" id="ck-harga" data-no-i18n></span></div>
-          <!-- reset gaya native <select> sengaja inline (sekali pakai, bukan angka token): biar nyatu dengan .pf-v -->
-          <div class="pf-row" id="ck-bidang-row" hidden><span class="pf-k">Pilih bidang SSW</span><select class="pf-v pk-v" id="ck-bidang" style="border:0;background:none;font:inherit;color:inherit"><option value="koukuu">Penerbangan</option><option value="jidousha">Perawatan Mobil</option></select></div>
-        </div>
-        <p class="ovl-note">Sekali bayar, akses selamanya. Tidak ada biaya berulang.</p>
-        <p class="ovl-note ck-err" id="ck-err1" hidden></p>
-        <div class="cb"><button type="button" class="btn ghost" id="ck-batal1">Batal</button><button type="button" class="btn" id="ck-lanjut">Lanjut ke pembayaran</button></div>
-      </div>
-      <div id="ck-2" hidden>
-        <p class="ovl-step" data-no-i18n>Langkah 2 dari 2</p>
-        <h2>Bayar dengan QRIS</h2>
-        <img class="ck-qr" id="ck-qr-img" alt="Kode QRIS" hidden>
-        <a class="ck-qr-dl" id="ck-qr-dl" download="qris-kisi-nihon.svg" hidden>Unduh QR</a>
-        <p class="ck-total" id="ck-total-row" hidden>Total <b id="ck-harga2" data-no-i18n></b></p>
-        <p class="ovl-note" id="ck-status">Menyiapkan pembayaran...</p>
-        <div class="cb"><button type="button" class="btn ghost" id="ck-batal2">Tutup</button></div>
-      </div>
-    </div>
-  </div>
-
   <nav class="tabbar" aria-label="Navigasi aplikasi">
     <div class="in">
       <a href="#b" class="tab"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Beranda</a>
@@ -1794,6 +1778,40 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     <button type="button" class="prem-btn" id="pg-ok">Mengerti</button>
   </div>
 </div>
+<!-- Dialog checkout dan konfirmasi (2 Des 2026): anak langsung <body>, di luar .app-shell (grid menu samping di >=1024px),
+     supaya selalu di tengah layar dan di atas menu samping di HP, tablet, dan PC. -->
+<div class="ovl" id="ck-ovl" role="dialog" aria-modal="true" aria-labelledby="ck-h" hidden>
+  <div class="ovl-box">
+    <div id="ck-1">
+      <p class="ovl-step" data-no-i18n>Langkah 1 dari 2</p>
+      <h2 id="ck-h">Ringkasan pesanan</h2>
+      <div class="panel pf-list">
+        <div class="pf-row pf-ro"><span class="pf-k" id="ck-nama" data-no-i18n></span><span class="pf-v" id="ck-harga" data-no-i18n></span></div>
+        <!-- reset gaya native <select> sengaja inline (sekali pakai, bukan angka token): biar nyatu dengan .pf-v -->
+        <div class="pf-row" id="ck-bidang-row" hidden><span class="pf-k">Pilih bidang SSW</span><select class="pf-v pk-v" id="ck-bidang" style="border:0;background:none;font:inherit;color:inherit"><option value="koukuu">Penerbangan</option><option value="jidousha">Perawatan Mobil</option></select></div>
+      </div>
+      <p class="ovl-note">Sekali bayar, akses selamanya. Tidak ada biaya berulang.</p>
+      <p class="ovl-note ck-err" id="ck-err1" hidden></p>
+      <div class="cb"><button type="button" class="btn ghost" id="ck-batal1">Batal</button><button type="button" class="btn" id="ck-lanjut">Lanjut ke pembayaran</button></div>
+    </div>
+    <div id="ck-2" hidden>
+      <p class="ovl-step" data-no-i18n>Langkah 2 dari 2</p>
+      <h2>Bayar dengan QRIS</h2>
+      <img class="ck-qr" id="ck-qr-img" alt="Kode QRIS" hidden>
+      <a class="ck-qr-dl" id="ck-qr-dl" download="qris-kisi-nihon.svg" hidden>Unduh QR</a>
+      <p class="ck-total" id="ck-total-row" hidden>Total <b id="ck-harga2" data-no-i18n></b></p>
+      <p class="ovl-note" id="ck-status">Menyiapkan pembayaran...</p>
+      <div class="cb"><button type="button" class="btn ghost" id="ck-batal2">Tutup</button></div>
+    </div>
+  </div>
+</div>
+<div class="ovl" id="cf-ovl" role="alertdialog" aria-modal="true" aria-labelledby="cf-h" aria-describedby="cf-p" hidden>
+  <div class="ovl-box sm">
+    <h2 id="cf-h"></h2>
+    <p class="ovl-note" id="cf-p"></p>
+    <div class="cb"><button type="button" class="btn ghost" id="cf-tidak"></button><button type="button" class="btn" id="cf-ya"></button></div>
+  </div>
+</div>
 
 <script src="assets/lindung.js"></script>
 <script src="assets/akun.js"></script>
@@ -2143,9 +2161,11 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       [].slice.call(list.querySelectorAll('.rp-batal')).forEach(function(b){
         b.addEventListener('click', function(e){
           e.preventDefault();
-          if (!confirm('Batalkan pesanan ini?')) return;
-          b.disabled = true;
-          kisiAkun.pesananBatal(b.getAttribute('data-id')).then(function(ok){ if (!ok) b.disabled = false; rpPaint(); });
+          konfirmasi({ judul: 'Batalkan pesanan ini?', isi: 'Kode QRIS tidak berlaku lagi. Kamu bisa memesan lagi kapan saja.', ya: 'Batalkan pesanan', tidak: 'Tidak jadi' }).then(function(y){
+            if (!y) return;
+            b.disabled = true;
+            kisiAkun.pesananBatal(b.getAttribute('data-id')).then(function(ok){ if (!ok) b.disabled = false; rpPaint(); });
+          });
         });
       });
     });
@@ -2296,11 +2316,41 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       else { el.removeAttribute('data-no-i18n'); el.innerHTML = '<span class="pill">Opsional</span>'; }
     });
   }
+  /* Dialog konfirmasi bertema (2 Des 2026, permintaan pemilik): pengganti confirm() bawaan browser, yang di
+     PC dan tablet muncul menempel di atas jendela browser, bukan di halaman. Selalu di tengah layar, fokus
+     awal di tombol aman (batal), Esc dan klik latar = batal, Tab berputar di dua tombol, fokus kembali ke pemicu. */
+  function konfirmasi(o){
+    return new Promise(function(ok){
+      var ovl = document.getElementById('cf-ovl'), ya = document.getElementById('cf-ya'), tidak = document.getElementById('cf-tidak'), pemicu = document.activeElement;
+      document.getElementById('cf-h').textContent = nfT(o.judul);
+      document.getElementById('cf-p').textContent = nfT(o.isi);
+      ya.textContent = nfT(o.ya); tidak.textContent = nfT(o.tidak);
+      function selesai(v){
+        ovl.hidden = true; document.body.classList.remove('ovl-open');
+        ya.removeEventListener('click', onYa); tidak.removeEventListener('click', onTidak);
+        ovl.removeEventListener('keydown', onKey); ovl.removeEventListener('click', onLatar);
+        if (pemicu && pemicu.focus) pemicu.focus({ preventScroll: true });
+        ok(v);
+      }
+      function onYa(){ selesai(true); }
+      function onTidak(){ selesai(false); }
+      function onLatar(e){ if (e.target === ovl) selesai(false); }
+      function onKey(e){
+        if (e.key === 'Escape'){ e.stopPropagation(); selesai(false); }
+        else if (e.key === 'Tab'){ e.preventDefault(); (document.activeElement === tidak ? ya : tidak).focus(); }
+      }
+      ya.addEventListener('click', onYa); tidak.addEventListener('click', onTidak);
+      ovl.addEventListener('keydown', onKey); ovl.addEventListener('click', onLatar);
+      ovl.hidden = false; document.body.classList.add('ovl-open'); tidak.focus({ preventScroll: true });
+    });
+  }
   document.getElementById('pf-logout').addEventListener('click', function(){
-    if (!confirm('Keluar dari akun ini?')) return;
-    auSet(false);
-    if (!window.KISI_PROTOTIPE) kisiAkun.keluar();
-    location.hash = '#masuk';
+    konfirmasi({ judul: 'Keluar dari akun?', isi: 'Kamu perlu masuk lagi untuk lanjut belajar.', ya: 'Keluar', tidak: 'Batal' }).then(function(y){
+      if (!y) return;
+      auSet(false);
+      if (!window.KISI_PROTOTIPE) kisiAkun.keluar();
+      location.hash = '#masuk';
+    });
   });
   window.addEventListener('hashchange', route);
   document.addEventListener('click', function(e){
@@ -2530,7 +2580,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     var p1 = document.getElementById('ck-1'), p2 = document.getElementById('ck-2'), opener = null, kodeTpl = null, cekT = null, pending = false;
     var T = function(s){ return window.KN ? KN.t(s) : s; };
     function tutup(){
-      clearTimeout(cekT); ovl.hidden = true; if (opener) opener.focus();
+      clearTimeout(cekT); ovl.hidden = true; document.body.classList.remove('ovl-open'); if (opener) opener.focus();
       if (pending){
         var tt = document.getElementById('toast'); if (tt){ tt.textContent = T('Pembayaran kamu masih diproses, cek lagi nanti.'); tt.hidden = false; clearTimeout(tt._t); tt._t = setTimeout(function(){ tt.hidden = true; }, 3200); }
         pending = false;
@@ -2544,7 +2594,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
         document.getElementById('ck-harga').textContent = b.getAttribute('data-harga');
         document.getElementById('ck-harga2').textContent = b.getAttribute('data-harga');
         document.getElementById('ck-bidang-row').hidden = !b.hasAttribute('data-bidang');
-        p1.hidden = false; p2.hidden = true; ovl.hidden = false;
+        p1.hidden = false; p2.hidden = true; ovl.hidden = false; document.body.classList.add('ovl-open');
         document.getElementById('ck-lanjut').focus({ preventScroll: true });
       });
     });
@@ -2579,6 +2629,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       });
     });
     ovl.addEventListener('keydown', function(e){ if (e.key === 'Escape') tutup(); });
+    ovl.addEventListener('click', function(e){ if (e.target === ovl) tutup(); });
   })();
   try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function(){ window.kisiTema && kisiTema(); paintTheme(); }); } catch(e){}
   new MutationObserver(paintTheme).observe(root, {attributes:true, attributeFilter:['data-theme']});
