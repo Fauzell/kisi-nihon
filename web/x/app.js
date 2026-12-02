@@ -189,7 +189,7 @@ function res(){
  ${bars.map((v,x)=>`<div class="sb"><div class="sl"><b>${SJ[x][0]}</b><small>${SJ[x][1]}</small></div><div class="tr"><i style="width:${v}%"></i></div><span class="pc">${v}%</span></div>`).join("")}</section></article>
  <div id="lkw"></div>
  <div class="acts"><button class="btn" id="rv">Tinjau jawaban</button><button class="btn ghost" id="png">Simpan hasil</button></div>`;
- window.onresize=fitCert;fitCert();
+ window.onresize=fitCertDebounce;fitCert();
  document.getElementById("rv").onclick=review;
  /* lembar hasil bisa diisi dan diubah di sini juga, bukan cuma dari Ubah profil (2 Des 2026, permintaan pemilik) */
  const kosong=()=>["nama","negara","lahir","jk","lokasi"].some(k=>!ACCOUNT[k]);
@@ -231,7 +231,11 @@ function res(){
    pb.disabled=false}})();
  scrollTo(0,0)
 }
-function fitCert(){const c=document.querySelector(".cert");if(!c)return;c.style.zoom=1;if(innerWidth>639)return;c.style.zoom=Math.min(1,Math.max(.8,(innerHeight-96)/c.offsetHeight))}
+let fitCertH=0;
+function fitCert(){const c=document.querySelector(".cert");if(!c)return;fitCertH=innerHeight;c.style.zoom=1;if(innerWidth>639)return;c.style.zoom=Math.min(1,Math.max(.8,(innerHeight-96)/c.offsetHeight))}
+/* HP: alamat bar nongol/sembunyi saat scroll juga memicu "resize", bikin kartu hasil kelihatan berubah
+   ukuran terus. Abaikan perubahan kecil (<80px, khas alamat bar), hanya hitung ulang saat beneran diputar. */
+function fitCertDebounce(){if(Math.abs(innerHeight-fitCertH)>80)fitCert()}
 function review(){
  app.innerHTML=`<div class="top"><button class="btn ghost" id="bk" aria-label="Kembali ke hasil">←</button><h2 style="margin:0">Tinjau jawaban</h2><button class="btn ghost" id="hm" aria-label="Pilih paket soal" title="Pilih paket soal" style="margin-left:auto;width:var(--tap);height:var(--tap);padding:0;display:inline-flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></button></div>${(()=>{const n=misses().length;return n?`<button type="button" class="btn fx-start" id="fx">Pelajari ${n} soal yang salah, satu per satu</button>`:""})()}<div class="rv-filter" role="group" aria-label="Tampilkan"><button type="button" class="on" data-f="all" aria-pressed="true">Semua soal</button><button type="button" data-f="miss" aria-pressed="false">Salah & kosong saja</button></div><div id="rvl">${S.kor}</div><div class="acts"><button class="btn" id="r">Ulangi</button><button class="btn ghost" id="h">Pilih paket soal</button></div>`;
  document.getElementById("bk").onclick=res2;document.getElementById("r").onclick=()=>go(cur);document.getElementById("h").onclick=()=>home();document.getElementById("hm").onclick=()=>home();
