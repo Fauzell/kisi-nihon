@@ -535,6 +535,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .pf-id{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
 .pf-id b{font:800 var(--t-lg)/1.25 var(--f-head);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pf-id small{font-size:var(--t-xs);color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.streak-row{display:flex;align-items:center;gap:var(--s-1);color:var(--acc);font-weight:700;margin:0}
+.streak-row svg{flex:none}
 .pf-edit{flex:none;display:inline-flex;align-items:center;text-decoration:none;min-height:var(--tap);padding:0 var(--s-4);border:1.5px solid var(--ink);border-radius:var(--r-1);background:transparent;color:var(--ink);font:700 var(--t-sm) var(--f-body);cursor:pointer}
 .pf-sec{display:flex;flex-direction:column;gap:var(--s-2)}
 .pf-sec .section-title{margin-top:var(--s-2)}
@@ -924,6 +926,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       <div class="kicker">JFT-BASIC A2 · SSW <span lang="ja">特定技能</span></div>
       <h1><span lang="ja" id="greet-jp">こんにちは</span>、<span class="hl" id="greet-nama" data-no-i18n>[Nama]</span></h1>
       <p><span id="greet-id">Selamat siang</span>, yuk lanjut latihan hari ini.</p>
+      <p class="streak-row" id="streak-row" data-no-i18n hidden></p>
     </section>
 
     <section class="hero2" aria-label="Menu utama latihan">
@@ -1037,6 +1040,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       <span class="pf-id">
         <b id="pf-name" data-no-i18n>[Nama]</b>
         <small><span id="pf-mail" data-no-i18n>[email]</span></small>
+        <small class="streak-row" id="pf-streak" data-no-i18n hidden></small>
       </span>
       <a href="#e" class="pf-edit">Ubah</a>
     </section>
@@ -1794,14 +1798,14 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     landing.hidden = view !== 'landing'; beranda.hidden = view !== 'beranda';
     hub.hidden = view !== 'hub'; latihan.hidden = view !== 'latihan'; masuk.hidden = view !== 'masuk'; profil.hidden = view !== 'profil'; ubahprofil.hidden = view !== 'ubah'; syarat.hidden = view !== 'syarat'; paket.hidden = view !== 'paket';
     mdList.hidden = view !== 'modul'; mdGh.hidden = view !== 'modulgh'; mdBaca.hidden = view !== 'modulbaca';
-    if (view === 'profil' || view === 'ubah') pfPaint();
+    if (view === 'profil' || view === 'ubah') { pfPaint(); streakPaint(); }
     var _app = (view === 'beranda' || view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat' || view === 'paket' || view.indexOf('modul') === 0);
     document.body.classList.toggle('app', _app); tinjauTampil();
     if (view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat' || view === 'paket' || view.indexOf('modul') === 0) window.scrollTo({ top: 0, behavior: 'instant' });
     if (view.indexOf('modul') === 0) mdEnter(view);
     if (view === 'hub' && typeof vkSrcInit === 'function') vkSrcInit();
     if (view === 'beranda'){
-      greet(); khPaint();
+      greet(); khPaint(); streakPaint();
       window.scrollTo({ top: 0, behavior: 'instant' });
     } else if (view === 'latihan'){
       lxEnter(); window.scrollTo({ top: 0, behavior: 'instant' });
@@ -1918,7 +1922,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
         document.getElementById('pg-isi').textContent = st.pesan; document.getElementById('peringatan').hidden = false;
         document.getElementById('pg-ok').focus();
       });
-      kisiAkun.sinkron(r.uid).then(function(){ pfPaint(); akPaint(); try { vkQuotaPaint(); vkHub.refresh(); pfProgres(); } catch(e){} });
+      kisiAkun.sinkron(r.uid).then(function(){ pfPaint(); akPaint(); streakPaint(); try { vkQuotaPaint(); vkHub.refresh(); pfProgres(); } catch(e){} });
       if (location.hash === '' || location.hash === '#masuk' || location.hash === '#daftar') location.hash = '#b';
       else route();
     } else {
@@ -2566,6 +2570,25 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   function vkHash(it){ var t = it.kf + '|' + it.rf, h = 2166136261; for (var i = 0; i < t.length; i++){ h ^= t.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return h.toString(36); }
   function vkMap(){ try { return JSON.parse(localStorage.getItem(VK_MKEY)) || {}; } catch(e){ return {}; } }
   function vkHariKe(){ return Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 864e5); }
+  /* ---------- Streak belajar (2 Des 2026, gaya Duolingo): naik 1x/hari saat ada aktivitas
+     (jawab kosakata, selesai pelajaran modul, selesai sesi Simulasi JFT), reset kalau lewat 1 hari. ---------- */
+  var ICO_API = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1 3-2 4-2 7a3 3 0 0 0 6 0c1 2 1 4 0 6a6 6 0 0 1-12-2c0-3 2-4 3-7 .5 1 1 2 1 3 1-2 2-4 4-7z"/></svg>';
+  function streakBaca(){ try { return JSON.parse(localStorage.getItem('kisi-streak')) || { hari: 0, terakhir: 0 }; } catch(e){ return { hari: 0, terakhir: 0 }; } }
+  function streakCatat(){
+    var s = streakBaca(), h = vkHariKe();
+    if (s.terakhir === h) return;
+    s.hari = (s.terakhir === h - 1) ? (+s.hari || 0) + 1 : 1; s.terakhir = h;
+    try { localStorage.setItem('kisi-streak', JSON.stringify(s)); } catch(e){}
+    if (window.kisiAkun && !window.KISI_PROTOTIPE) kisiAkun.simpanStreak();
+    streakPaint();
+  }
+  function streakPaint(){
+    var s = streakBaca(), on = s.hari >= 1 && s.terakhir >= vkHariKe() - 1;
+    var home = document.getElementById('streak-row');
+    if (home){ home.hidden = !on; if (on) home.innerHTML = ICO_API + '<b>' + s.hari + '</b> hari berturut-turut'; }
+    var pf = document.getElementById('pf-streak');
+    if (pf){ pf.hidden = !on; if (on) pf.innerHTML = ICO_API + '<b>' + s.hari + '</b> hari berturut-turut'; }
+  }
   function vkCatat(it, ok){
     var m = vkMap(), k = vkHash(it), r = m[k] || [0, 0, 0, 0], h = vkHariKe();
     if (ok){ r[1]++; if (r[3] !== h) r[0]++; } else { r[2]++; r[0] = 0; }
@@ -2625,7 +2648,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       if (prem || vkUsed() >= vkBatas()){ next(); return; }   /* SSW terkunci / jatah habis di kartu lain */
       locked = true; vkCount();
       var ok = +btn.getAttribute('data-id') === cur.id;
-      vkCatat(cur, ok);
+      vkCatat(cur, ok); streakCatat();
       Array.prototype.forEach.call($('opts').querySelectorAll('.vk-opt'), function(b){
         b.disabled = true;
         var o = VK[+b.getAttribute('data-id')];
@@ -2729,7 +2752,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   var MD_LOCK = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
   function mdProg(){ try { return JSON.parse(localStorage.getItem(MD_KEY)) || {}; } catch(e){ return {}; } }
   /* kemajuan per bab: buka (pernah dibuka), skor (selesai sampai ringkasan), tuntas (cek >= 80%); nilai baru digabung */
-  function mdProgSet(k, v){ var p = mdProg(); p[k] = Object.assign({}, p[k], v); try { localStorage.setItem(MD_KEY, JSON.stringify(p)); } catch(e){} if (window.kisiAkun) kisiAkun.simpanModul(); }
+  function mdProgSet(k, v){ var p = mdProg(); p[k] = Object.assign({}, p[k], v); try { localStorage.setItem(MD_KEY, JSON.stringify(p)); } catch(e){} if (window.kisiAkun) kisiAkun.simpanModul(); if (v.skor) streakCatat(); }
   /* Akun yang punya akses paket: bab terkunci diisi dari server (tabel modul_bab, dijaga RLS) lalu dibuka */
   var mdSrvOk = {};
   function mdServer(cb){

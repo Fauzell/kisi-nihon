@@ -51,7 +51,7 @@ window.kisiAkun = (function(){
   }
 
   /* ---- sinkron data profil: lembar hasil (terenkripsi di server) dan kemajuan modul ---- */
-  var LOKAL = ['kisi-lembar', 'kisi-modul', 'kisi-akses', 'kisi-sim-tunda', 'kisi-kosakata'], KL = ['nama', 'negara', 'lahir', 'jk', 'lokasi'];
+  var LOKAL = ['kisi-lembar', 'kisi-modul', 'kisi-akses', 'kisi-sim-tunda', 'kisi-kosakata', 'kisi-streak'], KL = ['nama', 'negara', 'lahir', 'jk', 'lokasi'];
   var tunda = null;
   function baca(k){ try { return JSON.parse(localStorage.getItem(k)) || {}; } catch(e){ return {}; } }
   function tulis(k, o){ try { if (Object.keys(o).length) localStorage.setItem(k, JSON.stringify(o)); else localStorage.removeItem(k); } catch(e){} }
@@ -122,13 +122,27 @@ window.kisiAkun = (function(){
     if (!siap()) return;
     clearTimeout(tunda); tunda = setTimeout(function(){ tunda = null; kirimModul(); }, 1500);
   }
+  /* Streak belajar (2 Des 2026): {hari, terakhir} di kunci 'streak' lewat data_simpan/data_ambil yang sudah ada. */
+  function gabungStreak(l, s){
+    l = l || { hari: 0, terakhir: '' }; s = s || { hari: 0, terakhir: '' };
+    if (s.terakhir === l.terakhir) return { hari: Math.max(+s.hari || 0, +l.hari || 0), terakhir: l.terakhir };
+    return (s.terakhir > l.terakhir) ? s : l;
+  }
+  function kirimStreak(){
+    return muat().then(function(c){ return c.rpc('data_simpan', { p_kunci: 'streak', p_nilai: baca('kisi-streak') }); }).then(berhasil).catch(function(){ return false; });
+  }
+  var tundaStreak = null;
+  function simpanStreak(){
+    if (!siap()) return;
+    clearTimeout(tundaStreak); tundaStreak = setTimeout(function(){ tundaStreak = null; kirimStreak(); }, 1500);
+  }
   function sinkron(uid){
     if (window.KISI_PROTOTIPE) return Promise.resolve();
     var lama = ''; try { lama = localStorage.getItem('kisi-uid') || ''; } catch(e){}
     if (lama && lama !== uid) LOKAL.forEach(function(k){ try { localStorage.removeItem(k); } catch(e){} });
     try { localStorage.setItem('kisi-uid', uid); } catch(e){}
     return muat().then(function(c){
-      return Promise.all([c.rpc('lembar_ambil'), c.rpc('data_ambil', { p_kunci: 'modul' }), c.rpc('kuota_ambil', { p_hari: hariIso(hariIni()) }), c.rpc('data_ambil', { p_kunci: 'kosakata' })]).then(function(r){
+      return Promise.all([c.rpc('lembar_ambil'), c.rpc('data_ambil', { p_kunci: 'modul' }), c.rpc('kuota_ambil', { p_hari: hariIso(hariIni()) }), c.rpc('data_ambil', { p_kunci: 'kosakata' }), c.rpc('data_ambil', { p_kunci: 'streak' })]).then(function(r){
         var kerja = [], sl = r[0].data, ll = bersihLembar(baca('kisi-lembar'));
         if (sl && Object.keys(sl).length) tulis('kisi-lembar', bersihLembar(sl));
         else if (Object.keys(ll).length) kerja.push(c.rpc('lembar_simpan', { p: ll }));
@@ -141,6 +155,9 @@ window.kisiAkun = (function(){
         var kq = baca('kisi-vk-kuota'), sq = +r[2].data || 0, n0 = kq.d === hariIni() ? (+kq.n || 0) : 0;
         if (sq > n0) tulis('kisi-vk-kuota', { d: hariIni(), n: sq });
         else if (n0 > sq) kerja.push(c.rpc('kuota_catat', { p_hari: hariIso(hariIni()), p_n: n0 }));
+        var ss = r[4].data, gs = gabungStreak(baca('kisi-streak'), ss);
+        tulis('kisi-streak', gs);
+        if (JSON.stringify(gs) !== JSON.stringify(ss || {})) kerja.push(c.rpc('data_simpan', { p_kunci: 'streak', p_nilai: gs }));
         return Promise.all(kerja);
       });
     }).then(kirimTundaSim).then(akses).catch(function(){});
@@ -260,5 +277,5 @@ window.kisiAkun = (function(){
       .then(function(c){ return c.auth.signOut(); }).catch(function(){}).then(function(){ if (aman) hapusLokal(); });
   }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, rest: URL + '/rest/v1/', key: KEY };
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, simpanStreak: simpanStreak, rest: URL + '/rest/v1/', key: KEY };
 })();

@@ -28,6 +28,15 @@ document.addEventListener("click",e=>{const b=e.target.closest(".rv-lap-b,.rv-la
   .catch(()=>{m.classList.add("bad");m.textContent=T("Laporan belum terkirim. Coba lagi.")})
   .then(()=>{m.hidden=false;m.setAttribute("role","status");m.setAttribute("aria-live","polite");b.disabled=false})});
 const OWN=()=>window.kisiAkun&&!window.KISI_PROTOTIPE?kisiAkun.aksesLokal():[];
+/* Streak belajar (sama format dengan web/index.html, kunci localStorage kisi-streak dipakai bersama) */
+function vkHariKe(){return Math.floor((Date.now()-new Date().getTimezoneOffset()*60000)/864e5)}
+function streakCatat(){
+ let s;try{s=JSON.parse(localStorage.getItem("kisi-streak"))||{hari:0,terakhir:0}}catch(e){s={hari:0,terakhir:0}}
+ const h=vkHariKe();if(s.terakhir===h)return;
+ s.hari=s.terakhir===h-1?(+s.hari||0)+1:1;s.terakhir=h;
+ try{localStorage.setItem("kisi-streak",JSON.stringify(s))}catch(e){}
+ if(window.kisiAkun&&!window.KISI_PROTOTIPE)kisiAkun.simpanStreak()
+}
 function home(f=""){
  clearInterval(S.tid);app.className="";
  app.innerHTML=`<div class="page-title"><span class="kicker">JFT-Basic A2 · <span lang="ja">模擬試験</span></span>${DEMO?`<h1>Demo Simulasi JFT</h1><p>Versi singkat dengan sistem yang sama: 4 sesi · 15 menit · pembahasan dan terjemahan Indonesia</p>`:`<h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p>`}</div>${(()=>{const v=loadSave(),e=v&&P.find(x=>x.n===v.p);return e&&e.demo&&DEMO?`<div class="rsm"><b>Simulasi ${v.p} belum selesai</b><small>Sesi ${v.x+1} · soal ${v.c+1}</small><div class="cb"><button class="btn" id="rs">Lanjutkan</button><button class="btn ghost" id="rd">Hapus</button></div></div>`:""})()}<h2 class="section-title">Pilih paket soal</h2><input id="s" aria-label="Cari nama paket" placeholder="Cari nama paket..." value="${f}"><div class="grid"></div>`;
@@ -167,6 +176,7 @@ function res(){
   dt=new Date().toLocaleDateString("en-GB",{day:"2-digit",month:"long",year:"numeric"});
  /* simpan skor ke akun sekali per percobaan (nomor pendaftaran unik; server mengabaikan kiriman ganda) */
  if(!S.sv&&window.kisiAkun&&!window.KISI_PROTOTIPE){S.sv=1;kisiAkun.simpanSim({nomor:S.no,paket:String(cur.n).slice(0,60),demo:!!cur.demo,benar:ok,total:tot,bagian:bars,detik:el})}
+ streakCatat();
  const ph=ACCOUNT.foto?`<img src="${String(ACCOUNT.foto).replace(/"/g,"")}" alt="Profile photo">`:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-label="Profile photo"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>`;
  const lahir=v=>v?new Date(v+"T00:00").toLocaleDateString("en-GB",{day:"2-digit",month:"long",year:"numeric"}):"-";
  const pfH=()=>`<div class="ph">${ph}</div><dl class="ci2">${[["受験番号","Registration number",S.no],["氏名","Name",ft(ACCOUNT.nama).toUpperCase()],["国籍","Nationality",ft(ACCOUNT.negara)],["生年月日","Date of birth",lahir(ACCOUNT.lahir)],["性別","Sex",{L:"Male",P:"Female"}[ACCOUNT.jk]||"-"],["受験地","Test location",ft(ACCOUNT.lokasi)],["受験日","Test date",dt],["所要時間","Time taken",tm]].map(r=>`<div><dt><b>${r[0]}</b><small>${r[1]}</small></dt><dd>${r[2]}</dd></div>`).join("")}</dl>`;
