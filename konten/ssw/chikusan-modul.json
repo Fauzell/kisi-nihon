@@ -1,23 +1,15 @@
 {
- "_catatan": "Modul 畜産 · Peternakan. Materi berbayar: SENGAJA di luar web/. Ditulis ulang total oleh Tim KISI NIHON dari buku Dewan Pertanian Nasional (全国農業会議所) 畜産農業全般 versi bahasa Indonesia, Ver1.0, Oktober 2019; buku itu hanya acuan topik dan fakta, kalimat dan soal dibuat sendiri (tabel dan contoh soal buku tidak disalin). Struktur 3 buku mengikuti 3 bagian buku. Tujuan terukur dan rancangan: docs/rencana-modul-peternakan.md. Furigana: 漢字{かな}. Istilah kunci: konten/ssw/chikusan-istilah.js (137 istilah, belum lewat SOP korpus). PERLU DICEK (fakta peternakan, angka, bahasa Jepang).",
+ "_catatan": "Modul 畜産 · Peternakan, 1 buku, disusun ulang 2 Des 2026 mengikuti skill EBLA. Sumber: buku Dewan Pertanian Nasional (全国農業会議所) 畜産農業全般 versi bahasa Indonesia, Ver1.0, Oktober 2019 (hanya acuan topik dan fakta; kalimat dan soal ditulis sendiri oleh Tim KISI NIHON). Urutan bab mengikuti sumber: A1–A5 karakteristik ternak, A6–A19 pengetahuan dasar, A20–A29 kerja harian, A30–A32 poin pengamatan ujian praktik. Tujuan terukur dan rancangan: docs/rencana-modul-peternakan.md. Furigana: 漢字{かな}. Istilah kunci: konten/ssw/chikusan-istilah.js. PERLU DICEK (fakta, angka, bahasa Jepang) oleh praktisi.",
  "bidang": "畜産",
  "nama": "Peternakan",
  "buku": {
   "A": [
-   "畜産の種類",
-   "Jenis ternak dan siklus hidup"
-  ],
-  "B": [
-   "飼料と健康",
-   "Pakan, pencernaan, dan kesehatan"
-  ],
-  "C": [
-   "毎日の作業と衛生",
-   "Kerja harian dan kebersihan"
+   "畜産農業全般",
+   "Peternakan: sapi, babi, ayam, kuda, lebah"
   ]
  },
  "pilot": [
-  "C1"
+  "A20"
  ],
  "bab": [
   {
@@ -317,7 +309,7 @@
    ]
   },
   {
-   "kode": "B1",
+   "kode": "A6",
    "judul": "Pencernaan sapi dan jenis pakan",
    "tujuan": "Kamu bisa menjelaskan fungsi rumen dan mengelompokkan 6 jenis pakan ke pakan kasar atau konsentrat (tuntas ≥ 80%).",
    "pelajaran": [
@@ -375,7 +367,7 @@
    ]
   },
   {
-   "kode": "B2",
+   "kode": "A7",
    "judul": "Cara memberi pakan sapi",
    "tujuan": "Kamu bisa menentukan urutan pemberian pakan terpisah dan menyebut 3 risiko terlalu banyak konsentrat (tuntas ≥ 80%).",
    "pelajaran": [
@@ -432,7 +424,7 @@
    ]
   },
   {
-   "kode": "B3",
+   "kode": "A8",
    "judul": "Mutu susu, kolostrum, dan mastitis",
    "tujuan": "Kamu bisa menyebut 2 kelompok pemeriksaan mutu susu dan memilih tindakan untuk sapi bermastitis (tuntas ≥ 80%).",
    "pelajaran": [
@@ -489,7 +481,7 @@
    ]
   },
   {
-   "kode": "B4",
+   "kode": "A9",
    "judul": "Merawat pedet",
    "tujuan": "Kamu bisa menyebut jadwal kolostrum dan urutan pakan pedet, serta 3 syarat kandang pedet yang sehat (tuntas ≥ 80%).",
    "pelajaran": [
@@ -549,7 +541,7 @@
    ]
   },
   {
-   "kode": "B5",
+   "kode": "A10",
    "judul": "Estrus, inseminasi, dan melahirkan",
    "tujuan": "Kamu bisa mengenali 3 tanda estrus, menjelaskan alasan inseminasi tepat waktu, dan memilih tindakan saat sapi melahirkan (tuntas ≥ 80%).",
    "pelajaran": [
@@ -607,7 +599,56 @@
    ]
   },
   {
-   "kode": "B6",
+   "kode": "A11",
+   "judul": "Sapi pedaging: penggemukan dan masalah kesehatan",
+   "tujuan": "Kamu bisa menyebut 3 masalah kesehatan sapi penggemukan beserta tandanya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Penggemukan dan masalah yang sering muncul",
+     "tujuan": "Kamu bisa menyebut 3 masalah kesehatan sapi penggemukan beserta tandanya (tuntas ≥ 80%).",
+     "istilah": [
+      "肥育",
+      "鼓脹症",
+      "尿石症",
+      "霜降り"
+     ],
+     "poin": [
+      "**肥育 (penggemukan)** = membesarkan sapi pedaging sampai siap dipotong, ±20 bulan pada wagyu. Mutu daging dinilai pada karkas (枝肉), termasuk lemak halus 霜降り (marbling).",
+      "**Kembung (鼓脹症)**: perut menggembung karena gas. **Kencing batu (尿石症)**: kristal putih halus menempel di ujung bulu kelamin.",
+      "**Kurang vitamin A**: bulu kasar, keempat kaki bengkak, bola mata menonjol, penglihatan turun. Sapi yang tiba-tiba berhenti makan: laporkan."
+     ],
+     "situasi": {
+      "tanya": "Kamu melihat kristal putih halus menempel di bulu dekat alat kelamin sapi jantan. Apa yang dicurigai?",
+      "jawab": "Kencing batu (尿石症). Laporkan ke pengelola.",
+      "alasan": "Kristal putih halus di ujung bulu kelamin adalah tandanya."
+     },
+     "cek": [
+      {
+       "q": "肥育{ひいく}は、牛{うし}を大{おお}きく太{ふと}らせる仕事{しごと}である。",
+       "a": true,
+       "why": "肥育 = penggemukan."
+      },
+      {
+       "q": "尿石症{にょうせきしょう}のとき、毛{け}の先{さき}に白{しろ}い細{こま}かい結晶{けっしょう}が付{つ}くことがある。",
+       "a": true,
+       "why": "Kristal putih halus di ujung bulu kelamin = tanda kencing batu."
+      },
+      {
+       "q": "ビタミンAが足{た}りないと、毛{け}がきれいになる。",
+       "a": false,
+       "why": "Kurang vitamin A membuat bulu kasar."
+      }
+     ],
+     "ringkas": [
+      "肥育 = penggemukan, ±20 bulan pada wagyu.",
+      "Kembung: gas. Kencing batu: kristal di bulu kelamin.",
+      "Kurang vitamin A: bulu kasar dan mata bermasalah."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A12",
    "judul": "Merawat anak babi",
    "tujuan": "Kamu bisa menyebut suhu optimal anak babi, 2 penyebab kematian saat menyusu, dan 4 fase estrus babi (tuntas ≥ 80%).",
    "pelajaran": [
@@ -665,7 +706,104 @@
    ]
   },
   {
-   "kode": "B7",
+   "kode": "A13",
+   "judul": "Babi: estrus, kawin, dan melahirkan",
+   "tujuan": "Kamu bisa menyebut siklus estrus (21 hari) dan waktu kawin terbaik babi, serta 3 persiapan melahirkan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Mengenali estrus dan waktu kawin",
+     "tujuan": "Kamu bisa menyebut siklus estrus (21 hari) dan waktu kawin terbaik babi, serta 3 persiapan melahirkan (tuntas ≥ 80%).",
+     "istilah": [
+      "交配",
+      "外陰部",
+      "交配適期"
+     ],
+     "poin": [
+      "Tidak lama setelah anak disapih, induk estrus lagi. **Siklus 21 hari**, estrus berlangsung 2–3 hari. Tanda: gelisah, nafsu makan turun, ekor tegak, 外陰部 (vulva) merah dan bengkak.",
+      "**交配適期 (waktu kawin terbaik)** = 10–25 jam setelah estrus dimulai. Agar hasil terbaik, inseminasi 2 kali dalam satu estrus.",
+      "Hamil dicek dari tidak adanya estrus 21 hari kemudian. Sebelum melahirkan: kandang dibersihkan, didisinfeksi, dikeringkan. Anak babi yang tidak bernapas diberi napas buatan."
+     ],
+     "situasi": {
+      "tanya": "Vulva induk mulai merah dan bengkak. Kapan waktu kawin terbaik?",
+      "jawab": "10–25 jam setelah estrus dimulai, bukan langsung.",
+      "alasan": "Rasio pembuahan paling tinggi pada 10–25 jam setelah estrus dimulai."
+     },
+     "cek": [
+      {
+       "q": "母豚{ぼとん}の発情周期{はつじょうしゅうき}は、およそ21日{にち}である。",
+       "a": true,
+       "why": "Siklus estrus babi ±21 hari."
+      },
+      {
+       "q": "交配適期{こうはいてきき}は、発情{はつじょう}が始{はじ}まる前{まえ}である。",
+       "a": false,
+       "why": "Waktu terbaik 10–25 jam setelah estrus dimulai."
+      },
+      {
+       "q": "発情{はつじょう}のとき、外陰部{がいいんぶ}が赤{あか}く腫{は}れる。",
+       "a": true,
+       "why": "Vulva merah dan bengkak = tanda estrus."
+      }
+     ],
+     "ringkas": [
+      "Siklus estrus 21 hari, berlangsung 2–3 hari.",
+      "Kawin terbaik 10–25 jam setelah estrus dimulai.",
+      "Sebelum melahirkan: bersihkan, disinfeksi, keringkan kandang."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A14",
+   "judul": "Babi: pakan, air, dan kebersihan kandang",
+   "tujuan": "Kamu bisa menyebut 4 aturan pakan, air, dan kebersihan kandang babi (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Wadah pakan, air, dan alur kandang",
+     "tujuan": "Kamu bisa menyebut 4 aturan pakan, air, dan kebersihan kandang babi (tuntas ≥ 80%).",
+     "istilah": [
+      "飼槽",
+      "検疫",
+      "駆除",
+      "カビ"
+     ],
+     "poin": [
+      "Babi bakalan makan terus: **pakan harus selalu ada di 飼槽 (wadah pakan)**. Pada wet feeder (pakan dicampur air), sisa pakan cepat busuk; bersihkan.",
+      "Air harus bebas diminum; pada tipe nipple, tekanan air yang kurang membuat babi tidak cukup minum. Cegah burung masuk dan basmi (駆除) tikus berkala.",
+      "Simpan pakan di tempat teduh dan sejuk; **jangan beri pakan berjamur (カビ)**. Susu afkir cepat rusak, habiskan. Babi dari luar masuk kandang karantina (検疫); alur kerja satu arah."
+     ],
+     "situasi": {
+      "tanya": "Kamu menemukan pakan berjamur di gudang. Bolehkah diberikan?",
+      "jawab": "Tidak. Jangan diberikan dan laporkan.",
+      "alasan": "Pakan berjamur tidak boleh diberikan kepada ternak."
+     },
+     "cek": [
+      {
+       "q": "カビが生{は}えた飼料{しりょう}は、与{あた}えてはいけない。",
+       "a": true,
+       "why": "Pakan berjamur dilarang."
+      },
+      {
+       "q": "ウェットフィーダーの残{のこ}りのえさは、そのまま置{お}いてよい。",
+       "a": false,
+       "why": "Sisa pakan basah cepat busuk; bersihkan."
+      },
+      {
+       "q": "外{そと}から来{き}た母豚{ぼとん}は、検疫{けんえき}用{よう}の豚舎{とんしゃ}に入{い}れる。",
+       "a": true,
+       "why": "Babi dari luar dikarantina dulu."
+      }
+     ],
+     "ringkas": [
+      "Pakan selalu ada di wadah; sisa basah dibersihkan.",
+      "Pakan berjamur dilarang; susu afkir cepat dihabiskan.",
+      "Babi baru dikarantina; alur kerja satu arah."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A15",
    "judul": "Ayam: pencernaan, anak ayam, telur",
    "tujuan": "Kamu bisa menjelaskan 3 bagian pencernaan ayam dan memilih tindakan menjaga anak ayam serta telur (tuntas ≥ 80%).",
    "pelajaran": [
@@ -722,7 +860,104 @@
    ]
   },
   {
-   "kode": "B8",
+   "kode": "A16",
+   "judul": "Anak ayam: suhu, kelembaban, ventilasi",
+   "tujuan": "Kamu bisa menyebut suhu awal (32–35°C), kelembaban awal (±65%), dan lama penurunan suhu (3–4 minggu) kandang anak ayam (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Mengatur kandang anak ayam",
+     "tujuan": "Kamu bisa menyebut suhu awal (32–35°C), kelembaban awal (±65%), dan lama penurunan suhu (3–4 minggu) kandang anak ayam (tuntas ≥ 80%).",
+     "istilah": [
+      "育雛",
+      "加温",
+      "湿度",
+      "換気"
+     ],
+     "poin": [
+      "Anak ayam baru menetas lemah menyesuaikan suhu, jadi diberi 加温 (pemanas). **Suhu awal 32–35°C**, diturunkan perlahan sampai sama dengan suhu ruangan dalam 3–4 minggu.",
+      "**湿度 (kelembaban) awal ±65%**; tambah basin air bila perlu. Setelah ±1 minggu kotoran banyak dan menguap, jadi kurangi air; sekitar hari ke-10 dikeringkan.",
+      "Ventilasi (換気) berlebih menurunkan suhu kandang. Atur sambil mengamati anak ayam."
+     ],
+     "situasi": {
+      "tanya": "Anak ayam baru masuk kandang. Berapa suhu awal yang dijaga?",
+      "jawab": "32–35°C, lalu diturunkan perlahan.",
+      "alasan": "Anak ayam lemah beradaptasi; suhu turun bertahap sampai suhu ruangan dalam 3–4 minggu."
+     },
+     "cek": [
+      {
+       "q": "ひなを入{い}れたときの温度{おんど}は、32～35度{ど}にする。",
+       "a": true,
+       "why": "Suhu awal 32–35°C."
+      },
+      {
+       "q": "ひなの湿度{しつど}は、はじめは約{やく}65％にする。",
+       "a": true,
+       "why": "Kelembaban awal ±65%."
+      },
+      {
+       "q": "ひなの温度{おんど}は、すぐに室温{しつおん}まで下{さ}げる。",
+       "a": false,
+       "why": "Diturunkan perlahan dalam 3–4 minggu."
+      }
+     ],
+     "ringkas": [
+      "Suhu awal 32–35°C, turun perlahan 3–4 minggu.",
+      "Kelembaban awal ±65%; hari ke-10 dikeringkan.",
+      "Ventilasi berlebih membuat kandang dingin."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A17",
+   "judul": "Ayam: wadah pakan dan wadah air",
+   "tujuan": "Kamu bisa menyebut 4 aturan wadah pakan dan air untuk anak ayam (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Dari anak ayam kecil sampai besar",
+     "tujuan": "Kamu bisa menyebut 4 aturan wadah pakan dan air untuk anak ayam (tuntas ≥ 80%).",
+     "istilah": [
+      "チックガード",
+      "ニップルドリンカー",
+      "給餌器"
+     ],
+     "poin": [
+      "Awal: taburkan pakan halus di **kotak datar bertepi rendah**, sedikit tapi sering; sediakan basin air dan drinker tambahan. Isi wadah ±setengah agar tidak tumpah.",
+      "Wadah air bentuk bel dibersihkan dan diganti **1 kali sehari**. **ニップルドリンカー**: lihat tetesan di ujung nipple; tingginya sedikit di atas mata anak ayam, sesuaikan dengan pertumbuhan.",
+      "Saat ayam membesar, area チックガード diperluas, jumlah wadah ditambah dan ditaruh merata; 給餌器 otomatis menggantikan pemberian manual. Bersihkan pipa air berkala."
+     ],
+     "situasi": {
+      "tanya": "Berapa kali sehari wadah air bentuk bel dibersihkan?",
+      "jawab": "1 kali sehari.",
+      "alasan": "Wadah bel menampung air, sehingga bisa tercampur pakan atau kotoran."
+     },
+     "cek": [
+      {
+       "q": "ベル型{がた}の水入{みずい}れは、1日{にち}1回{かい}掃除{そうじ}する。",
+       "a": true,
+       "why": "Dibersihkan dan diganti 1 kali sehari."
+      },
+      {
+       "q": "ニップルドリンカーは、ひなの目{め}より少{すこ}し高{たか}くする。",
+       "a": true,
+       "why": "Tinggi nipple sedikit di atas mata anak ayam."
+      },
+      {
+       "q": "ひなが大{おお}きくなっても、水{みず}を飲{の}む場所{ばしょ}の数{かず}は変{か}えない。",
+       "a": false,
+       "why": "Jumlah wadah air ditambah dan ditaruh merata."
+      }
+     ],
+     "ringkas": [
+      "Awal: pakan sedikit tapi sering di kotak datar.",
+      "Wadah bel dibersihkan 1× sehari; nipple setinggi sedikit di atas mata.",
+      "Area dan jumlah wadah ditambah seiring pertumbuhan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A18",
    "judul": "Panas dan dingin pada ternak",
    "tujuan": "Kamu bisa menyebut tanda stres panas dan memilih 3 tindakan untuk sapi, babi, dan ayam saat cuaca ekstrem (tuntas ≥ 80%).",
    "pelajaran": [
@@ -779,7 +1014,7 @@
    ]
   },
   {
-   "kode": "B9",
+   "kode": "A19",
    "judul": "Kotoran dan kompos",
    "tujuan": "Kamu bisa membedakan 3 bentuk kotoran sapi dan menyebut 3 syarat kompos yang baik (tuntas ≥ 80%).",
    "pelajaran": [
@@ -836,7 +1071,7 @@
    ]
   },
   {
-   "kode": "C1",
+   "kode": "A20",
    "judul": "Masuk Jepang dan menjaga kandang dari penyakit",
    "tujuan": "Kamu bisa menyebut 4 aturan sebelum dan sesudah masuk Jepang dan 3 kebiasaan keluar-masuk kandang (tuntas ≥ 80%).",
    "pelajaran": [
@@ -894,7 +1129,7 @@
    ]
   },
   {
-   "kode": "C2",
+   "kode": "A21",
    "judul": "Disinfeksi: alat dan cara pakai",
    "tujuan": "Kamu bisa mencocokkan 5 fasilitas disinfeksi dengan fungsinya dan menyebut 3 aturan memakai cairan disinfektan (tuntas ≥ 80%).",
    "pelajaran": [
@@ -951,7 +1186,7 @@
    ]
   },
   {
-   "kode": "C3",
+   "kode": "A22",
    "judul": "Mengenali ternak sehat dan sakit",
    "tujuan": "Kamu bisa mencocokkan 6 tanda di ternak dengan penyakit yang dicurigai dan memilih langkah pelaporan (tuntas ≥ 80%).",
    "pelajaran": [
@@ -1009,7 +1244,7 @@
    ]
   },
   {
-   "kode": "C4",
+   "kode": "A23",
    "judul": "Memerah susu dengan urutan yang benar",
    "tujuan": "Kamu bisa mengurutkan 6 langkah memerah susu dan menyebut 2 kesalahan yang harus dihindari (tuntas ≥ 80%).",
    "pelajaran": [
@@ -1066,7 +1301,7 @@
    ]
   },
   {
-   "kode": "C5",
+   "kode": "A24",
    "judul": "Kandang sapi perah dan rutinitas harian",
    "tujuan": "Kamu bisa membedakan 3 tipe kandang sapi perah dan menyebut 5 pekerjaan harian di kandang (tuntas ≥ 80%).",
    "pelajaran": [
@@ -1122,7 +1357,406 @@
      ]
     }
    ]
+  },
+  {
+   "kode": "A25",
+   "judul": "Sapi pedaging: pemeriksaan kesehatan harian",
+   "tujuan": "Kamu bisa menyebut 6 bagian tubuh yang diperiksa dan tanda tidak sehatnya pada sapi pedaging (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Memeriksa dari nafsu makan sampai bulu",
+     "tujuan": "Kamu bisa menyebut 6 bagian tubuh yang diperiksa dan tanda tidak sehatnya pada sapi pedaging (tuntas ≥ 80%).",
+     "istilah": [
+      "貧血",
+      "鼻汁",
+      "跛行",
+      "発熱"
+     ],
+     "poin": [
+      "**Tidak sehat**: tidak mendekat ke wadah pakan, banyak sisa, menjauh dari kelompok. Mata tidak bersemangat; selaput lendir pucat (貧血) atau kuning. Ingus (鼻汁) kuning atau kehijauan, atau hidung kering.",
+      "**Pangkal ekor** kotor dan bulu rontok = diare. **Napas** dengan mulut terbuka, cepat, atau napas perut = penyakit pernapasan. **Suhu** di atas 40°C atau gemetar = demam (発熱).",
+      "**Bulu** kasar = nutrisi buruk; kusut panjang = parasit; rontok = penyakit kulit. 跛行 (pincang) = penyakit kuku. Laporkan ke pengelola, jangan menebak penyakitnya sendiri."
+     ],
+     "situasi": {
+      "tanya": "Sapi pedaging bernapas cepat dan perutnya ikut bergerak. Apa dugaannya?",
+      "jawab": "Penyakit organ pernapasan. Laporkan ke pengelola.",
+      "alasan": "Napas cepat dan napas perut adalah tanda penyakit pernapasan."
+     },
+     "cek": [
+      {
+       "q": "尾{お}の付{つ}け根{ね}が汚{よご}れているとき、下痢{げり}を疑{うたが}う。",
+       "a": true,
+       "why": "Pangkal ekor kotor = curiga diare."
+      },
+      {
+       "q": "直腸温{ちょくちょうおん}が40℃を超{こ}えたら、発熱{はつねつ}を疑{うたが}う。",
+       "a": true,
+       "why": "Di atas 40°C dicurigai demam."
+      },
+      {
+       "q": "足{あし}をひきずる牛{うし}は、蹄{ひづめ}の病気{びょうき}を疑{うたが}う。",
+       "a": true,
+       "why": "Pincang = curiga penyakit kuku."
+      },
+      {
+       "q": "鼻{はな}が乾{かわ}いているのは、いつも健康{けんこう}なしるしだ。",
+       "a": false,
+       "why": "Hidung kering bisa tanda penyakit pernapasan atau demam."
+      }
+     ],
+     "ringkas": [
+      "Periksa: nafsu makan, mata, hidung, ekor, napas, suhu, bulu.",
+      "Suhu >40°C atau gemetar = demam.",
+      "Pincang = kuku; laporkan, jangan menebak."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A26",
+   "judul": "Ayam: potong paruh, timbang, simpan pakan",
+   "tujuan": "Kamu bisa menyebut umur potong paruh, jadwal timbang, dan lama simpan catatan pakan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Potong paruh, menimbang, dan pakan",
+     "tujuan": "Kamu bisa menyebut umur potong paruh, jadwal timbang, dan lama simpan catatan pakan (tuntas ≥ 80%).",
+     "istilah": [
+      "断嘴",
+      "体重測定",
+      "記録",
+      "飼料タンク"
+     ],
+     "poin": [
+      "**断嘴 (potong paruh)** = memotong ujung paruh atas dan bawah agar tidak saling mematuk. Ayam petelur umur ±3–10 hari; broiler umur 1 hari.",
+      "**体重測定**: ayam petelur ditimbang acak tiap 1–2 minggu; setelah mulai bertelur tiap 4 minggu. Gunanya mengetahui pakan cukup atau tidak.",
+      "Pakan: bersihkan 飼料タンク sebelum diisi, periksa penampakan dan warna, simpan jauh dari tikus dan jamur. **Catatan pakan (記録) disimpan minimal 2 tahun.**"
+     ],
+     "situasi": {
+      "tanya": "Berapa lama catatan pemberian pakan disimpan?",
+      "jawab": "Minimal 2 tahun.",
+      "alasan": "Buku catatan pengelolaan pakan disimpan setidaknya 2 tahun."
+     },
+     "cek": [
+      {
+       "q": "採卵鶏{さいらんけい}の体重測定{たいじゅうそくてい}は、1～2週間{しゅうかん}ごとに行{おこな}う。",
+       "a": true,
+       "why": "Ditimbang acak tiap 1–2 minggu."
+      },
+      {
+       "q": "断嘴{だんし}は、つつき合{あ}いを防{ふせ}ぐために行{おこな}う。",
+       "a": true,
+       "why": "Mencegah saling mematuk."
+      },
+      {
+       "q": "給与{きゅうよ}の記録{きろく}は、1か月{げつ}で捨{す}ててよい。",
+       "a": false,
+       "why": "Disimpan minimal 2 tahun."
+      }
+     ],
+     "ringkas": [
+      "Potong paruh: petelur 3–10 hari, broiler 1 hari.",
+      "Timbang acak tiap 1–2 minggu.",
+      "Catatan pakan disimpan minimal 2 tahun."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A27",
+   "judul": "Ayam: mengumpulkan telur dan mengirim broiler",
+   "tujuan": "Kamu bisa menyebut 5 langkah alur telur dan 3 aturan sebelum broiler dikirim (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Dari kandang sampai kirim",
+     "tujuan": "Kamu bisa menyebut 5 langkah alur telur dan 3 aturan sebelum broiler dikirim (tuntas ≥ 80%).",
+     "istilah": [
+      "集卵",
+      "選別",
+      "洗卵",
+      "抗菌剤",
+      "絶食"
+     ],
+     "poin": [
+      "Ayam petelur bertelur terutama pagi. Alur: **集卵 (kumpul) → 選別 (seleksi) → inspeksi → 洗卵 (cuci) → kirim**. Kumpulkan cepat dan sering agar telur tidak pecah, dipatuk, atau kotor.",
+      "Cuci dan disinfeksi tangan; pakai kotak dan egg tray yang sudah dicuci. Simpan telur jauh dari kandang; atur suhu agar telur tidak berembun; simpan sesingkat mungkin.",
+      "Broiler: **7 hari sebelum kirim tanpa pakan antibakteri (抗菌剤)**, penerangan 24 jam sejak 7 hari sebelumnya, **puasa (絶食) 12 jam sebelum diproses**. Pisahkan ayam sakit atau sangat kotor."
+     ],
+     "situasi": {
+      "tanya": "Berapa hari sebelum dikirim, pakan antibakteri broiler dihentikan?",
+      "jawab": "7 hari.",
+      "alasan": "Pakan non-kimia diberikan 7 hari sebelum pengiriman."
+     },
+     "cek": [
+      {
+       "q": "ブロイラーには、出荷{しゅっか}の7日{にち}前{まえ}から抗菌剤{こうきんざい}の入{はい}った飼料{しりょう}を与{あた}えない。",
+       "a": true,
+       "why": "7 hari sebelum kirim tanpa antibakteri."
+      },
+      {
+       "q": "集卵{しゅうらん}は、回数{かいすう}を減{へ}らしたほうが鮮度{せんど}がよい。",
+       "a": false,
+       "why": "Makin sering mengumpulkan, makin segar."
+      },
+      {
+       "q": "出荷{しゅっか}の12時間{じかん}前{まえ}から、ブロイラーに絶食{ぜっしょく}をさせる。",
+       "a": true,
+       "why": "Puasa 12 jam sebelum diproses."
+      }
+     ],
+     "ringkas": [
+      "Alur telur: kumpul, seleksi, inspeksi, cuci, kirim.",
+      "Kumpulkan sering; simpan sesingkat mungkin.",
+      "Broiler: 7 hari tanpa antibakteri, puasa 12 jam."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A28",
+   "judul": "Kuda ringan: kesehatan, tapal, area merumput",
+   "tujuan": "Kamu bisa menyebut suhu normal kuda (37,5–38,4°C), jadwal ganti tapal, dan 2 aturan area merumput (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Merawat kuda sehari-hari",
+     "tujuan": "Kamu bisa menyebut suhu normal kuda (37,5–38,4°C), jadwal ganti tapal, dan 2 aturan area merumput (tuntas ≥ 80%).",
+     "istilah": [
+      "蹄鉄",
+      "放牧地",
+      "寄生虫",
+      "パドック"
+     ],
+     "poin": [
+      "Suhu rektum normal **37,5–38,4°C**; di atas 38,5°C = demam. Periksa keempat kaki sebelum dan sesudah merumput atau latihan; luka segera dirawat.",
+      "**蹄鉄 (tapal kuda)** melindungi kuku yang cepat aus saat latihan; diganti tiap 3 minggu–1 bulan.",
+      "Di 放牧地 rumput dibabat rutin agar pendek, dan **kotoran dikumpulkan** supaya infeksi 寄生虫 (parasit) tidak menyebar. Kuda bertapal dirumputkan sendiri di パドック agar tidak saling melukai."
+     ],
+     "situasi": {
+      "tanya": "Suhu rektum kuda 38,7°C. Normal?",
+      "jawab": "Tidak. Itu demam.",
+      "alasan": "Normal 37,5–38,4°C; di atas 38,5°C dianggap demam."
+     },
+     "cek": [
+      {
+       "q": "馬{うま}の正常{せいじょう}な直腸温{ちょくちょうおん}は、37.5～38.4℃である。",
+       "a": true,
+       "why": "Kisaran normal 37,5–38,4°C."
+      },
+      {
+       "q": "蹄鉄{ていてつ}は、3週間{しゅうかん}から1か月{げつ}ごとに交換{こうかん}する。",
+       "a": true,
+       "why": "Diganti tiap 3 minggu–1 bulan."
+      },
+      {
+       "q": "放牧地{ほうぼくち}のふんは、そのままにしておく。",
+       "a": false,
+       "why": "Kotoran dikumpulkan untuk mencegah penyebaran parasit."
+      }
+     ],
+     "ringkas": [
+      "Suhu normal 37,5–38,4°C; >38,5°C demam.",
+      "Tapal diganti tiap 3 minggu–1 bulan.",
+      "Rumput dibabat, kotoran dikumpulkan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A29",
+   "judul": "Lebah madu: alat, kerja setahun, panen madu",
+   "tujuan": "Kamu bisa menyebut 3 alat kerja lebah, 4 langkah panen madu, dan 2 kegunaan lebah (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Dari kotak sarang sampai madu",
+     "tujuan": "Kamu bisa menyebut 3 alat kerja lebah, 4 langkah panen madu, dan 2 kegunaan lebah (tuntas ≥ 80%).",
+     "istilah": [
+      "燻煙器",
+      "巣枠",
+      "遠心分離機",
+      "糖度計",
+      "スズメバチ"
+     ],
+     "poin": [
+      "**Pakaian**: tudung muka, sarung tangan, pakaian terang yang menutupi kulit. **燻煙器 (pengasap)** menenangkan lebah; hive tool membongkar bingkai yang lengket; sikat mengusir lebah.",
+      "**Panen madu (採蜜)**: asapi, lepas 巣枠 (bingkai, ±2.000 lebah per lembar), iris tutup madu, putar di 遠心分離機, saring. 糖度計 mengukur kadar gula.",
+      "Setahun: musim dingin jaga suhu kotak; panen ±Mei–Juni; Juli–Oktober beri pakan dan basmi スズメバチ (tabuhan). Lebah juga membantu **penyerbukan** stroberi, melon, semangka."
+     ],
+     "situasi": {
+      "tanya": "Alat apa yang dipakai untuk mengeluarkan madu dari bingkai?",
+      "jawab": "遠心分離機 (alat pengekstrak).",
+      "alasan": "Bingkai yang tutupnya sudah diiris dimasukkan lalu diputar."
+     },
+     "cek": [
+      {
+       "q": "採蜜{さいみつ}では、巣枠{すわく}を遠心分離機{えんしんぶんりき}に入{い}れて回{まわ}す。",
+       "a": true,
+       "why": "Bingkai diputar di alat pengekstrak."
+      },
+      {
+       "q": "燻煙器{くんえんき}は、ハチを興奮{こうふん}させるために使{つか}う。",
+       "a": false,
+       "why": "Asap menenangkan lebah."
+      },
+      {
+       "q": "ミツバチは、いちごなどの受粉{じゅふん}にも役立{やくだ}つ。",
+       "a": true,
+       "why": "Lebah membantu penyerbukan buah."
+      }
+     ],
+     "ringkas": [
+      "Pengasap menenangkan; hive tool membongkar bingkai.",
+      "Panen: asap, lepas bingkai, iris, putar, saring.",
+      "Basmi tabuhan Juli–Oktober; lebah membantu penyerbukan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A30",
+   "judul": "Poin pengamatan ujian praktik: sapi",
+   "tujuan": "Kamu bisa mengelompokkan 16 poin pengamatan sapi ke dalam 3 kelompok kerja (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Daftar pengamatan sapi",
+     "tujuan": "Kamu bisa mengelompokkan 16 poin pengamatan sapi ke dalam 3 kelompok kerja (tuntas ≥ 80%).",
+     "istilah": [
+      "保定",
+      "削蹄",
+      "初乳",
+      "分離給与"
+     ],
+     "poin": [
+      "**Penanganan dan tubuh**: cara mendekati, menarik, dan mengikat sapi (保定); sapi sehat vs tidak; kondisi dan pemotongan kuku (削蹄); kotoran normal vs diare; gejala estrus.",
+      "**Fasilitas dan pakan**: nama dan fungsi area kompos, silo, free barn, free stall, milking parlor, alat perah; pakan kasar vs konsentrat; 分離給与 vs TMR dan urutan pemberian; perawatan harian tangki pakan dan air.",
+      "**Perawatan dan perah**: kebersihan saat memerah, pasang dan lepas milker; kastrasi; potong tanduk; menyusui pedet; membedakan 初乳 (kolostrum) dari susu biasa; membuat dan melewati bak disinfeksi pijakan."
+     ],
+     "situasi": {
+      "tanya": "Di ujian praktik kamu diminta membedakan pakan kasar dan konsentrat. Beri satu contoh pakan kasar.",
+      "jawab": "Rumput kering (乾草) atau silase.",
+      "alasan": "Pakan kasar = rumput, hay, silase; konsentrat = pakan campuran."
+     },
+     "cek": [
+      {
+       "q": "削蹄{さくてい}は、牛{うし}のひづめを切{き}る作業{さぎょう}である。",
+       "a": true,
+       "why": "削蹄 = memotong kuku."
+      },
+      {
+       "q": "TMRは、粗飼料{そしりょう}と濃厚飼料{のうこうしりょう}を別々{べつべつ}に与{あた}える方法{ほうほう}である。",
+       "a": false,
+       "why": "TMR = pakan kasar dan konsentrat dicampur; yang terpisah = 分離給与."
+      },
+      {
+       "q": "初乳{しょにゅう}は、分娩{ぶんべん}の後{あと}、数日間{すうじつかん}に出{で}る乳{ちち}である。",
+       "a": true,
+       "why": "Kolostrum keluar beberapa hari setelah melahirkan."
+      }
+     ],
+     "ringkas": [
+      "Tiga kelompok: penanganan, fasilitas dan pakan, perawatan dan perah.",
+      "TMR = campur; 分離給与 = terpisah.",
+      "Kolostrum keluar beberapa hari setelah melahirkan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A31",
+   "judul": "Poin pengamatan ujian praktik: babi dan ayam",
+   "tujuan": "Kamu bisa menyebut 5 poin pengamatan babi dan 5 poin pengamatan ayam petelur (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Daftar pengamatan babi dan ayam",
+     "tujuan": "Kamu bisa menyebut 5 poin pengamatan babi dan 5 poin pengamatan ayam petelur (tuntas ≥ 80%).",
+     "istilah": [
+      "乳頭",
+      "品種",
+      "有精卵",
+      "ワクチン"
+     ],
+     "poin": [
+      "**Babi**: cara membawa babi; sehat vs tidak; jenis pakan; merawat anak babi baru lahir; kotoran normal vs diare; kastrasi; babi bakalan vs induk; barisan puting (乳頭) yang normal; waktu kirim dan ukuran; varietas (品種); melihat karkas.",
+      "**Ayam petelur (1)**: kotoran; seleksi telur kotor; menata telur di inkubator; membedakan telur subur (有精卵); anak ayam sehat vs tidak; pertumbuhan anak ayam; suhu ruangan dan perilaku berkumpul atau menyebar.",
+      "**Ayam petelur (2)**: wadah air dan pakan; suntik ワクチン; potong paruh; menilai nutrisi lewat otot dada; kondisi bertelur; egg tray; varietas dan warna telur; mutu telur dengan memecahnya; pakan per umur."
+     ],
+     "situasi": {
+      "tanya": "Dalam ujian praktik, apa yang diamati dari anak ayam untuk menilai suhu ruangan?",
+      "jawab": "Apakah anak ayam berkumpul atau menyebar.",
+      "alasan": "Pola berkumpul atau menyebar dipakai untuk menilai suhu."
+     },
+     "cek": [
+      {
+       "q": "豚{ぶた}の乳頭{にゅうとう}の並{なら}びを見{み}て、異常{いじょう}がないか確{たし}かめる。",
+       "a": true,
+       "why": "Barisan puting normal termasuk poin pengamatan."
+      },
+      {
+       "q": "有精卵{ゆうせいらん}は、ひなが育{そだ}つ卵{たまご}である。",
+       "a": true,
+       "why": "Telur subur = bisa menjadi anak ayam."
+      },
+      {
+       "q": "ワクチンは、人{ひと}に注射{ちゅうしゃ}する薬{くすり}で、ニワトリには使{つか}わない。",
+       "a": false,
+       "why": "Vaksin juga disuntikkan ke ayam."
+      }
+     ],
+     "ringkas": [
+      "Babi: puting, varietas, karkas, kastrasi, anak babi.",
+      "Ayam: telur subur, anak ayam, suhu, vaksin, mutu telur.",
+      "Semua dilihat langsung di lahan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A32",
+   "judul": "Poin pengamatan ujian praktik: kebersihan dan APD",
+   "tujuan": "Kamu bisa menyebut 5 item pakaian dan alat pelindung serta 3 hal yang diperiksa di lahan ternak (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Pakaian pelindung dan hal yang diperiksa",
+     "tujuan": "Kamu bisa menyebut 5 item pakaian dan alat pelindung serta 3 hal yang diperiksa di lahan ternak (tuntas ≥ 80%).",
+     "istilah": [
+      "手袋",
+      "マスク",
+      "保護眼鏡",
+      "野鳥"
+     ],
+     "poin": [
+      "**Masuk kandang**: periksa topi, sarung tangan, pakaian kerja, handuk, sepatu panjang. Tamu dari luar diminta memakai **boots cover plastik**.",
+      "**APD** saat menyemprot, menimbang, atau menyiapkan bahan kimia: topi, マスク, 保護眼鏡, 手袋 karet (lengan atas menutupi sarung tangan), 防護服 berlengan dan bercelana panjang, 長靴 tertutup ujung celana agar cairan tidak masuk.",
+      "**Yang diperiksa**: masuknya 野鳥 atau tikus, jamur pada silase, orang tak dikenal di lahan. Cara melarutkan disinfektan (消毒液) juga diujikan."
+     ],
+     "situasi": {
+      "tanya": "Ada tamu datang ke lahan ternak. Apa yang dipasang di sepatunya?",
+      "jawab": "Boots cover dari plastik.",
+      "alasan": "Agar penyakit tidak terbawa dari luar."
+     },
+     "cek": [
+      {
+       "q": "来客{らいきゃく}には、ビニールの靴{くつ}カバーをつけてもらう。",
+       "a": true,
+       "why": "Tamu memakai boots cover plastik."
+      },
+      {
+       "q": "長靴{ながぐつ}は、ズボンのすそが上{うえ}にかぶさるように着{き}る。",
+       "a": true,
+       "why": "Ujung celana menutupi sepatu agar cairan tidak masuk."
+      },
+      {
+       "q": "野鳥{やちょう}やネズミが入{はい}っていないか確認{かくにん}する。",
+       "a": true,
+       "why": "Burung liar dan tikus termasuk yang diperiksa."
+      }
+     ],
+     "ringkas": [
+      "Periksa pakaian saat masuk; tamu pakai boots cover.",
+      "APD: topi, masker, kacamata, sarung tangan, baju pelindung, sepatu.",
+      "Cek burung liar, tikus, jamur silase, orang asing."
+     ]
+    }
+   ]
   }
  ],
- "versi": "0.2 (disusun ulang mengikuti EBLA: tujuan terukur + batas tuntas)"
+ "versi": "1.0 (1 buku, 32 bab, format EBLA)"
 }
