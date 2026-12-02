@@ -2,7 +2,7 @@
    KISI NIHON · istilah kerja bidang 航空 (空港グランドハンドリング / Ground Handling)
    SENGAJA di luar web/: materi berbayar, tidak ikut tayang dan tidak ikut build.
    Tahap 2: dipindah ke database dan dikirim dari server ke akun pembeli.
-   Rancangan dan tujuan belajar: docs/rencana-modul-gh.md
+   Rancangan dan tujuan belajar: skill EBLA
 
    Format per kata (sama dengan web/assets/kosakata-ssw.js, ditambah kolom ke-6):
    [tulisan, bacaan, arti, asal kata, contoh kalimat|terjemahan, kode bab]

@@ -25,7 +25,7 @@ Tujuannya: daftar kata yang **dipilih berdasarkan data dari buku resmi**, bukan 
 ### 1. Sumber
 
 1. Pakai **edisi terbaru** buku teks resmi penyelenggara ujian. Cek nomor revisi di halaman belakang.
-2. Baca aturan pakai di buku itu dan catat di `docs/rencana-modul-<bidang>.md`.
+2. Baca aturan pakai di buku itu dan catat di kepala berkas istilah bidang itu (`konten/ssw/<bidang>-istilah.js`).
 3. Bahan pihak lain (LPK, YouTube, terjemahan tidak resmi) tidak dipakai sebagai sumber. Boleh dipakai hanya untuk mengecek apakah ada topik yang terlewat.
 4. File PDF yang kuncinya dibuka paksa (`_unlocked`) tidak dipakai sama sekali.
 

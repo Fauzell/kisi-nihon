@@ -1,5 +1,5 @@
 {
-  "_catatan": "Modul 航空 · Ground Handling. Materi berbayar: SENGAJA di luar web/. Ditulis ulang total oleh Tim KISI NIHON; buku resmi JAEC (安全・品質 Rev.2, グランドハンドリング REV2.1) hanya acuan topik dan fakta. Template 6 langkah: docs/rencana-modul.html. Tujuan terukur: docs/rencana-modul-gh.md. Istilah kunci merujuk konten/ssw/koukuu-gh-istilah.js dan umum-istilah.js. Furigana: 漢字{かな}. Bab yang tayang sebagai contoh: lihat 'pilot'. PERLU DICEK.",
+  "_catatan": "Modul 航空 · Ground Handling. Materi berbayar: SENGAJA di luar web/. Ditulis ulang total oleh Tim KISI NIHON; buku resmi JAEC (安全・品質 Rev.2, グランドハンドリング REV2.1) hanya acuan topik dan fakta. Template 6 langkah: skill EBLA. Tujuan terukur: skill EBLA. Istilah kunci merujuk konten/ssw/koukuu-gh-istilah.js dan umum-istilah.js. Furigana: 漢字{かな}. Bab yang tayang sebagai contoh: lihat 'pilot'. PERLU DICEK.",
   "bidang": "航空",
   "nama": "Penerbangan · Ground Handling",
   "buku": { "A": ["安全・品質", "Keselamatan dan mutu"], "B": ["グランドハンドリング", "Pekerjaan ground handling"] },

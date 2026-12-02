@@ -1,5 +1,5 @@
 {
-  "_catatan": "Modul 自動車整備 · Perawatan Mobil. Materi berbayar: SENGAJA di luar web/. Ditulis ulang total oleh Tim KISI NIHON. Sumber di Drive modul/jidousha (soal 3級シャシ 2024, contoh soal praktik SSW, daftar kosakata pihak lain) hanya acuan topik; tangkapan layar kursus pihak lain tidak dipakai. Belum ada buku resmi 3級 sebagai korpus. Template 6 langkah: docs/rencana-modul.html. Tujuan terukur: docs/rencana-modul-jidousha.md. Istilah kunci merujuk konten/ssw/jidousha-istilah.js dan umum-istilah.js. Furigana: 漢字{かな}. PERLU DICEK (fakta teknis, angka, bahasa Jepang).",
+  "_catatan": "Modul 自動車整備 · Perawatan Mobil. Materi berbayar: SENGAJA di luar web/. Ditulis ulang total oleh Tim KISI NIHON. Sumber di Drive modul/jidousha (soal 3級シャシ 2024, contoh soal praktik SSW, daftar kosakata pihak lain) hanya acuan topik; tangkapan layar kursus pihak lain tidak dipakai. Belum ada buku resmi 3級 sebagai korpus. Template 6 langkah: skill EBLA. Tujuan terukur: skill EBLA. Istilah kunci merujuk konten/ssw/jidousha-istilah.js dan umum-istilah.js. Furigana: 漢字{かな}. PERLU DICEK (fakta teknis, angka, bahasa Jepang).",
   "bidang": "自動車整備",
   "nama": "Perawatan Mobil",
   "buku": { "A": ["ガソリン・エンジン", "Mesin bensin"], "B": ["シャシ", "Sasis"], "C": ["基礎・実技", "Dasar dan praktik"] },

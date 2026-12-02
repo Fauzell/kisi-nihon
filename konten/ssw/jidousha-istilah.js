@@ -2,7 +2,7 @@
    KISI NIHON · istilah kerja bidang 自動車整備 (Perawatan Mobil)
    SENGAJA di luar web/: materi berbayar, tidak ikut tayang dan tidak ikut build.
    Tahap 2: dipindah ke database dan dikirim dari server ke akun pembeli.
-   Rancangan dan tujuan belajar: docs/rencana-modul-jidousha.md
+   Rancangan dan tujuan belajar: skill EBLA
 
    Format per kata (sama dengan koukuu-gh-istilah.js):
    [tulisan, bacaan, arti, asal kata, contoh kalimat|terjemahan, kode bab]

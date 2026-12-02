@@ -218,41 +218,14 @@ Jangan melakukan migrasi ke rancangan tersebut tanpa:
 4. Strategi kompatibilitas dan pemulihan.
 5. Persetujuan pemilik.
 
-## 9. Rancangan Module Builder
-
-Tujuan produk: pemilik menambahkan sumber, sistem membantu menyusun modul, melakukan pemeriksaan kualitas, lalu menyiapkan materi untuk diterbitkan.
-
-Komponen yang direncanakan:
-
-1. Source Manager: menerima PDF, DOCX, teks, dan URL.
-2. Ekstraksi: mengambil isi sumber dan metadata.
-3. Analisis: mengelompokkan topik, istilah, dan tujuan belajar.
-4. Module Builder: menyusun pelajaran, kosakata, tata bahasa, latihan, dan evaluasi.
-5. Quality Control: memeriksa bahasa, fakta, struktur, furigana, dan sumber.
-6. Review: menyediakan hasil untuk pemeriksaan manusia.
-7. Publisher: mengirim materi yang telah disetujui ke sistem konten website.
-
-Status materi yang disarankan:
-`draft` → `processing` → `review` → `approved` → `published`
-
-Ketentuan:
-- Modul Builder belum boleh dianggap sudah terimplementasi.
-- AI tidak boleh menerbitkan materi tanpa persetujuan manusia.
-- Simpan hubungan antara sumber, versi sumber, hasil generasi, dan versi materi.
-- Gunakan adapter agar model AI dapat diganti.
-- Jangan membangun ulang sistem konten yang sudah ada sebelum memeriksa format dan generator saat ini.
-- Integrasi publikasi harus menggunakan mekanisme backend yang memiliki autentikasi dan otorisasi.
-
-## 10. Prinsip pengembangan
+## 9. Prinsip pengembangan
 
 Urutan yang disarankan:
 1. Audit dan dokumentasikan sistem aktual.
 2. Pastikan format data dan proses konten yang sudah ada.
 3. Rancang kontrak API dan penyimpanan.
-4. Bangun Module Builder sebagai komponen terpisah.
-5. Tambahkan alur pemeriksaan dan persetujuan.
-6. Integrasikan publisher dengan website.
-7. Uji hasil sebelum publikasi.
+4. Tambahkan alur pemeriksaan dan persetujuan.
+5. Uji hasil sebelum publikasi.
 
 Dokumen ini harus diperbarui ketika arsitektur aktual berubah.
 Jangan menulis rencana sebagai fitur yang sudah selesai.

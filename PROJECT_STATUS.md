@@ -18,7 +18,7 @@ Repositori juga memiliki:
 - Alat pengolahan istilah dan modul pilot.
 - Prototipe dashboard admin yang tidak ditayangkan.
 
-Rencana backend, autentikasi, pembayaran, dan Module Builder masih perlu dibangun atau diverifikasi secara terpisah.
+Rencana backend, autentikasi, dan pembayaran masih perlu dibangun atau diverifikasi secara terpisah.
 
 ## 2. Status berdasarkan area
 
@@ -38,7 +38,6 @@ Rencana backend, autentikasi, pembayaran, dan Module Builder masih perlu dibangu
 | Database | Rencana | Belum terverifikasi |
 | Pembayaran | Rencana | Belum terverifikasi |
 | Perlindungan materi server-side | Rencana | Belum terverifikasi |
-| Module Builder terintegrasi | Rencana | Belum terverifikasi |
 | Pipeline publikasi semiotomatis | Rencana | Otomatisasi menyiapkan publikasi; admin wajib menyetujui sebelum tayang |
 
 Status "ada" berarti berkas atau mekanismenya ditemukan di repositori, bukan berarti seluruh fitur sudah lolos pengujian atau aktif di website produksi.
@@ -84,13 +83,10 @@ Catatan: daftar di atas merupakan hal yang perlu diuji, bukan pernyataan bahwa s
 
 ### JFT-Basic
 
-Dokumentasi `docs/rencana-modul-jft.md` memiliki ketidaksesuaian:
-- Bagian awal menyebut 56 bab.
-- Rincian tiga buku menyebut 11 + 41 + 16 = 68 bab.
+Jumlah bab JFT pernah tercatat berbeda (56 atau 11 + 41 + 16 = 68). Rancangan lamanya sudah dihapus (2 Des 2026).
 
 - [ ] Periksa `konten/jft/jft-modul.json` untuk memastikan jumlah bab aktual.
 - [ ] Cocokkan jumlah aktual dengan generator dan data yang dipakai website.
-- [ ] Perbarui dokumentasi setelah hasil pemeriksaan diketahui.
 
 ### Modul SSW
 
@@ -129,9 +125,8 @@ Urutan ini adalah rekomendasi teknis, bukan izin untuk langsung mengerjakan semu
 2. **Kebenaran konten:** periksa jumlah bab,
 istilah, soal, sumber, dan materi Jepang.
 3. **Fondasi backend:** tentukan autentikasi, database, API, hak akses, dan penyimpanan.
-4. **Module Builder:** rancang pemrosesan sumber dan pembuatan modul dengan versi serta pemeriksaan kualitas.
-5. **Review dan publikasi:** tambahkan persetujuan manusia dan integrasi ke website.
-6. **Admin dan transaksi:** bangun berdasarkan kebutuhan dan keamanan server.
+4. **Review dan publikasi:** tambahkan persetujuan manusia dan integrasi ke website.
+5. **Admin dan transaksi:** bangun berdasarkan kebutuhan dan keamanan server.
 
 ## 8. Aturan pembaruan status
 
@@ -148,4 +143,3 @@ Setiap kali pekerjaan penting selesai:
 - [ ] Verifikasi isi dan struktur ketiga dokumen.
 - [ ] Audit build dan hasil `dist/`.
 - [ ] Periksa jumlah bab JFT aktual.
-- [ ] Susun rancangan Module Builder berdasarkan format konten yang benar-benar digunakan.

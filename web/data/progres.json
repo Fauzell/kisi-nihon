@@ -136,11 +136,6 @@
           "catatan": "Materi berbayar nantinya perlu dikendalikan melalui server, bukan hanya disembunyikan di browser."
         },
         {
-          "nama": "Module Builder",
-          "status": "direncanakan",
-          "catatan": "Sistem pembuatan modul terintegrasi belum tersedia."
-        },
-        {
           "nama": "Alur pemeriksaan dan publikasi materi",
           "status": "direncanakan",
           "catatan": "Direncanakan sebagai proses semiotomatis dengan persetujuan admin sebelum materi diterbitkan."
