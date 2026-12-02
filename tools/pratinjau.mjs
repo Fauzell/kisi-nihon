@@ -60,6 +60,7 @@ const MODUL = [
   ['konten/ssw/koukuu-gh-modul.json', 'konten/ssw/koukuu-gh-istilah.js', 'assets/kosakata-modul-gh.js', 'VK_MODUL'],
   ['konten/ssw/jidousha-modul.json', 'konten/ssw/jidousha-istilah.js', 'assets/kosakata-modul-jidousha.js', 'VK_MODUL_JD'],
   ['konten/ssw/chikusan-modul.json', 'konten/ssw/chikusan-istilah.js', 'assets/kosakata-modul-chikusan.js', 'VK_MODUL_CK'],
+  ['konten/ssw/shukuhaku-modul.json', 'konten/ssw/shukuhaku-istilah.js', 'assets/kosakata-modul-shukuhaku.js', 'VK_MODUL_SK'],
   ['konten/jft/jft-modul.json', 'konten/jft/jft-istilah.js', 'assets/kosakata-modul-jft.js', 'VK_MODUL_JFT'],
 ];
 for (const [mf, isf, out, nama] of MODUL) {
