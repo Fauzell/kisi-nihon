@@ -653,6 +653,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .ovl-note{font-size:var(--t-sm);color:var(--muted)}
 .ovl-step{margin:0;font:700 var(--t-xs)/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
 .ck-qr{display:block;width:200px;height:200px;margin:0 auto;border-radius:var(--r-2)}
+.ck-qr-dl{display:block;width:max-content;margin:var(--s-2) auto 0;min-height:var(--tap);padding:var(--s-2) var(--s-3);display:flex;align-items:center;justify-content:center;font:600 var(--t-sm) var(--f-body);color:var(--acc);text-decoration:underline}
 .ck-total{margin:0;text-align:center;font:800 var(--t-lg)/1.2 var(--f-head)}
 .ck-err{color:var(--bad)}
 .cb{display:flex;gap:var(--s-3)}
@@ -1199,6 +1200,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
         <p class="ovl-step" data-no-i18n>Langkah 2 dari 2</p>
         <h2>Bayar dengan QRIS</h2>
         <img class="ck-qr" id="ck-qr-img" alt="Kode QRIS" hidden>
+        <a class="ck-qr-dl" id="ck-qr-dl" download="qris-kisi-nihon.svg" hidden>Unduh QR</a>
         <p class="ck-total" id="ck-total-row" hidden>Total <b id="ck-harga2" data-no-i18n></b></p>
         <p class="ovl-note" id="ck-status">Menyiapkan pembayaran...</p>
         <div class="cb"><button type="button" class="btn ghost" id="ck-batal2">Tutup</button></div>
@@ -1452,7 +1454,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       <h2 class="section-title" id="vk-akses">Akses Anda</h2>
       <div class="vk-list" id="vk-akses-list">
         <a href="x/?d" class="vk-item">
-          <span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/><path d="M8 21h8"/></svg></span>
+          <span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></span>
           <span class="t"><b>Demo</b><small id="demo-info">2 paket · 12 soal/paket · 15 menit</small></span>
           <span class="pill on">Mulai</span>
         </a>
@@ -1550,7 +1552,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       <p id="mg-info"></p>
     </section>
     <div class="md-pick" role="group" aria-label="Pilih isi">
-      <button type="button" class="md-opt" id="mg-baca" aria-pressed="true"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></span><span class="t"><b>Bacaan materi</b><small>Penjelasan, situasi kerja, cek cepat</small></span></button>
+      <button type="button" class="md-opt" id="mg-baca" aria-pressed="true"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="t"><b>Bacaan materi</b><small>Penjelasan, situasi kerja, cek cepat</small></span></button>
       <button type="button" class="md-opt" id="mg-kata" aria-pressed="false"><span class="vk-ico"><span class="glyph" lang="ja">語</span></span><span class="t"><b>Kosakata</b><small id="mg-kata-sub">Istilah kerja per bab</small></span></button>
     </div>
     <div class="vk-list" id="mg-list" aria-live="polite"></div>
@@ -2239,7 +2241,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       if (!window.kisiAkun || !kisiAkun.punyaToken()){ err1('Masuk dulu untuk membeli.'); return; }
       var kode = kodeTpl.indexOf('{b}') >= 0 ? kodeTpl.replace('{b}', document.getElementById('ck-bidang').value) : kodeTpl;
       p1.hidden = true; p2.hidden = false;
-      document.getElementById('ck-qr-img').hidden = true; document.getElementById('ck-total-row').hidden = true;
+      document.getElementById('ck-qr-img').hidden = true; document.getElementById('ck-qr-dl').hidden = true; document.getElementById('ck-total-row').hidden = true;
       document.getElementById('ck-status').textContent = T('Menyiapkan pembayaran...');
       document.getElementById('ck-batal2').focus({ preventScroll: true });
       kisiAkun.bayarMulai(kode).then(function(r){
@@ -2248,6 +2250,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
           return;
         }
         document.getElementById('ck-qr-img').src = r.qr_svg; document.getElementById('ck-qr-img').hidden = false;
+        document.getElementById('ck-qr-dl').href = r.qr_svg; document.getElementById('ck-qr-dl').hidden = false;
         document.getElementById('ck-harga2').textContent = 'Rp' + r.total_amount.toLocaleString('id-ID');
         document.getElementById('ck-total-row').hidden = false;
         document.getElementById('ck-status').textContent = T('Pindai dengan aplikasi e-wallet atau m-banking apa saja yang mendukung QRIS. Berlaku ') + r.expired_in_minutes + T(' menit.');

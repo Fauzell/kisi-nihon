@@ -422,6 +422,7 @@ window.KN_DATA = function(tr){
     ["Pindai dengan aplikasi e-wallet atau m-banking apa saja yang mendukung QRIS. Berlaku ", "QRIS対応の電子マネーアプリや銀行アプリでスキャンしてください。有効期限は", "Scan with any e-wallet or mobile banking app that supports QRIS. Valid for "],
     [" menit.", "分です。", " minutes."],
     ["Pembayaran kamu masih diproses, cek lagi nanti.", "お支払いはまだ処理中です。あとでもう一度確認してください。", "Your payment is still being processed, check again later."],
+    ["Unduh QR", "QRコードを保存", "Download QR"],
     ["Tersimpan!", "保存されました！", "Saved!"],
     // --- perbaikan landing + masuk ---
     ["Pembahasan bahasa Indonesia", "インドネシア語の解説", "Explanations in Indonesian"],
