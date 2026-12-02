@@ -342,6 +342,13 @@ footer .lockup{display:flex;--c:30px}
 .vk-tg input{width:16px;height:16px;accent-color:var(--red);margin:0}
 .vk-next{flex:none;min-height:44px;background:transparent;color:var(--ink);border:1.5px solid var(--ink);border-radius:var(--r-2);padding:0 12px;font:800 13px var(--f-body);cursor:pointer}
 .vk-next:hover{background:var(--ink);color:var(--bg)}
+/* Menu Latihan di HP/tablet (2 Des 2026, permintaan pemilik): setelah menjawab, tombol "Soal berikutnya" menempel
+   di atas menu bawah supaya tidak perlu scroll ke bawah (penjelasan panjang) lalu naik lagi. 60px = tinggi .tab. */
+#vk-card{scroll-margin-top:calc(59px + var(--s-3))}
+@media (max-width:1023px){
+  #vk-card.answered .vk-foot{position:sticky;bottom:calc(60px + env(safe-area-inset-bottom,0px) + var(--s-2));z-index:5;margin-inline:calc(var(--s-3) * -1);padding:var(--s-2) var(--s-3);background:var(--card);border-top:1px solid var(--line)}
+  #vk-card.answered .vk-next{background:var(--red);color:var(--on-red);border-color:var(--red)}
+}
 .vk-credit{font-size:11px;color:var(--muted);letter-spacing:.06em}
 .vk-card.nofuri rt{display:none}
 /* penjelasan kata setelah menjawab */
@@ -2827,6 +2834,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       if (prem){ cur = null; locked = true; showLock(true, 'ssw'); return; }
       if (vkUsed() >= vkBatas()){ cur = null; locked = true; showLock(true); return; }
       showLock(false);
+      var wasAnswered = $('card').classList.contains('answered');
+      $('card').classList.remove('answered'); if (pfx === 'vk') $('next').textContent = 'Soal lain →';
       cur = pick(); locked = false; mode = vkPickMode(cur);
       $('exp').hidden = true; $('exp').innerHTML = '';
       var stem = $('stem'), lab = $('label');
@@ -2837,6 +2846,11 @@ html[lang="ja"] .md-kbk .md-id{display:none}
         var txt = mode === 'meaning' ? '<span>'+esc(o.m)+'</span>' : mode === 'reading' ? '<span class="jp" lang="ja">'+esc(o.rf)+'</span>' : '<span class="jp" lang="ja">'+vkWord(o)+'</span>';
         return '<button type="button" class="vk-opt" data-id="'+o.id+'"><span class="n">'+VK_LET[i]+'</span>'+txt+'</button>';
       }).join('');
+      /* soal baru: bila kartu menu Latihan sudah tergulir keluar layar (habis membaca penjelasan), bawa kembali ke atas */
+      if (pfx === 'vk' && wasAnswered){
+        var card = $('card');
+        if (card.getBoundingClientRect().top < 59) card.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+      }
     }
     function answer(btn){
       if (locked) return;
@@ -2861,6 +2875,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
         + '<div class="vk-tips"></div>'
         + (ok ? '' : '<p class="vk-again">Kata ini akan muncul lagi beberapa soal lagi.</p>');
       $('exp').hidden = false;
+      $('card').classList.add('answered'); if (pfx === 'vk') $('next').textContent = 'Soal berikutnya →';
       var shown = cur;
       vkLoadData(function(){ if (cur !== shown) return; var b = $('exp').querySelector('.vk-tips'); if (b) b.innerHTML = vkTipHTML(shown); });
     }

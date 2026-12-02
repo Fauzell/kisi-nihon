@@ -97,6 +97,7 @@ window.KN_DATA = function(tr){
     ['Mana kata Jepang yang artinya sesuai?','意味に合う日本語はどれですか？','Which Japanese word matches the meaning?'],
     ['Benar.','正解。','Correct.'], ['Belum tepat.','不正解。','Not quite.'],
     ['Soal lain →','次の問題 →','Next question →'],
+    ['Soal berikutnya →','次の問題へ →','Next question →'],
     ['Istilah kerja','仕事用語','Work terms'],
     ['Materi latihan','練習する内容','Practice material'],
     ['Level JLPT','JLPTレベル','JLPT level'],
