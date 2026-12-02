@@ -1,8 +1,11 @@
-// Edge Function: dipanggil dari browser (butuh login) untuk membuat pesanan + minta Snap token Midtrans.
-// Kunci rahasia Midtrans (SERVER_KEY) tidak pernah ke browser: hanya dibaca di sini dari tabel
-// payment_config lewat service_role. Jalankan: supabase functions deploy midtrans-create
+// Edge Function: dipanggil dari browser (butuh login) untuk membuat pesanan + minta kode QRIS ke Casaku.
+// Kunci rahasia Casaku (License Key) tidak pernah ke browser: hanya dibaca di sini dari tabel
+// payment_config lewat service_role. Jalankan: supabase functions deploy casaku-create
 // Env yang dibutuhkan (otomatis ada di Supabase): SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_ROLE_KEY.
+// Kode QR digambar di sini (server) jadi SVG, bukan di browser, supaya tidak perlu pustaka luar
+// baru di CSP; dikirim ke klien sebagai data: URI (sudah diizinkan di img-src).
 import { createClient } from "npm:@supabase/supabase-js@2";
+import QRCode from "npm:qrcode@1.5.4";
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -28,8 +31,8 @@ Deno.serve(async (req) => {
     const { data: paket, error: paketErr } = await admin.from("paket_harga").select("produk,harga,nama").eq("kode", kode).single();
     if (paketErr || !paket) return json({ error: "Paket tidak dikenal" }, 404);
 
-    const { data: cfg, error: cfgErr } = await admin.from("payment_config").select("server_key,client_key,mode").eq("id", 1).single();
-    if (cfgErr || !cfg?.server_key) return json({ error: "Pembayaran belum dikonfigurasi. Hubungi admin." }, 503);
+    const { data: cfg, error: cfgErr } = await admin.from("payment_config").select("license_key,qr_id").eq("id", 1).single();
+    if (cfgErr || !cfg?.license_key || !cfg?.qr_id) return json({ error: "Pembayaran belum dikonfigurasi. Hubungi admin." }, 503);
 
     const orderId = `KN-${Date.now()}-${crypto.randomUUID().slice(0, 8)}`;
     const { error: insErr } = await admin.from("pesanan").insert({
@@ -37,25 +40,31 @@ Deno.serve(async (req) => {
     });
     if (insErr) return json({ error: "Gagal membuat pesanan" }, 500);
 
-    const base = cfg.mode === "production" ? "https://app.midtrans.com" : "https://app.sandbox.midtrans.com";
-    const authHeader = "Basic " + btoa(cfg.server_key + ":");
-    const mtRes = await fetch(`${base}/snap/v1/transactions`, {
+    const casakuRes = await fetch("https://api.casaku.id/api/generate/qris", {
       method: "POST",
-      headers: { "Content-Type": "application/json", Authorization: authHeader },
+      headers: { "Content-Type": "application/json", "x-license-key": cfg.license_key },
       body: JSON.stringify({
-        transaction_details: { order_id: orderId, gross_amount: paket.harga },
-        customer_details: { email: user.email, first_name: (user.user_metadata?.name || user.email || "").slice(0, 60) },
-        enabled_payments: ["gopay", "other_qris"],
-        item_details: [{ id: kode, price: paket.harga, quantity: 1, name: paket.nama }],
+        id: cfg.qr_id, amount: paket.harga, useUniqueCode: true,
+        packageIds: [kode], expiredInMinutes: 15, prefix: "KN",
       }),
     });
-    const mtData = await mtRes.json();
-    if (!mtRes.ok || !mtData?.token) {
+    const casakuData = await casakuRes.json();
+    if (!casakuRes.ok || casakuRes.status !== 200 || !casakuData?.data?.qr_string) {
       await admin.from("pesanan").update({ status: "gagal" }).eq("id", orderId);
-      return json({ error: mtData?.error_messages?.join(", ") || "Midtrans menolak transaksi" }, 502);
+      if (casakuRes.status === 403) return json({ error: casakuData?.message || "Aplikasi listener Casaku sedang offline. Coba lagi nanti." }, 503);
+      if (casakuRes.status === 429) return json({ error: "Terlalu banyak permintaan, coba lagi sebentar." }, 429);
+      return json({ error: casakuData?.message || "Casaku menolak transaksi" }, 502);
     }
+    const d = casakuData.data;
+    await admin.from("pesanan").update({ external_id: d.transactionId, total_bayar: d.totalAmount }).eq("id", orderId);
 
-    return json({ order_id: orderId, token: mtData.token, snap_js: `${base}/snap/snap.js`, client_key: cfg.client_key });
+    const qrSvg = await QRCode.toString(d.qr_string, { type: "svg", margin: 1 });
+    return json({
+      order_id: orderId,
+      qr_svg: "data:image/svg+xml;base64," + btoa(qrSvg),
+      total_amount: d.totalAmount,
+      expired_in_minutes: d.expiredInMinutes,
+    });
   } catch (e) {
     return json({ error: String(e) }, 500);
   }

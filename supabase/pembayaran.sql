@@ -1,7 +1,11 @@
--- Pembayaran otomatis via Midtrans + QRIS (2 Des 2026, permintaan pemilik). Jalankan setelah admin.sql.
--- Kunci Midtrans TIDAK PERNAH masuk tabel yang bisa dibaca browser: payment_config tanpa policy sama
--- sekali (anon/authenticated tidak bisa baca/tulis), hanya lewat admin_set_payment_config() di bawah
--- (admin saja) atau service_role dari Edge Function (supabase/functions/).
+-- Pembayaran otomatis via Casaku + QRIS (2 Des 2026, permintaan pemilik). Jalankan setelah admin.sql.
+-- CATATAN KEAMANAN UNTUK PEMILIK: Casaku bukan Penyelenggara Jasa Pembayaran (PJP) berlisensi Bank
+-- Indonesia yang kami bisa pastikan; uang pembeli masuk ke QRIS/akun yang terdaftar di Casaku (bukan
+-- langsung ke rekening KISI NIHON), dideteksi lewat aplikasi Android "listener". Risiko dana tergantung
+-- kejujuran dan keberlangsungan Casaku. Pemilik sudah diberi tahu dan memilih tetap memakainya.
+-- Kunci rahasia (License Key, Webhook Secret) TIDAK PERNAH masuk tabel yang bisa dibaca browser:
+-- payment_config tanpa policy sama sekali, hanya lewat admin_set_payment_config()/admin_payment_config()
+-- (admin saja) atau service_role dari Edge Function (supabase/functions/casaku-*).
 
 -- Harga tiap kode paket/satuan (publik, bukan rahasia) + daftar produk (entitlements) yang didapat.
 create table if not exists public.paket_harga (
@@ -24,8 +28,9 @@ insert into public.paket_harga (kode, produk, harga, nama) values
   ('paket2', array['ssw:koukuu','ssw:jidousha'], 70000, '2 bidang SSW: Penerbangan dan Perawatan Mobil')
 on conflict (kode) do update set produk = excluded.produk, harga = excluded.harga, nama = excluded.nama;
 
--- Pesanan: 1 baris per percobaan bayar. id = order_id yang dikirim ke Midtrans. Hanya Edge Function
--- (service_role) yang insert/update; pemilik akun hanya boleh membaca pesanannya sendiri.
+-- Pesanan: 1 baris per percobaan bayar. id = order_id kami sendiri; external_id = transactionId dari
+-- Casaku (dipakai webhook untuk mencari baris ini, karena webhook Casaku tidak mengirim order_id kami).
+-- Hanya Edge Function (service_role) yang insert/update; pemilik akun hanya boleh membaca pesanannya sendiri.
 create table if not exists public.pesanan (
   id text primary key,
   user_id uuid not null references auth.users(id) on delete cascade,
@@ -36,18 +41,25 @@ create table if not exists public.pesanan (
   created_at timestamptz not null default now(),
   dibayar_at timestamptz
 );
+alter table public.pesanan add column if not exists external_id text;
+alter table public.pesanan add column if not exists total_bayar int;
 alter table public.pesanan enable row level security;
 revoke all on public.pesanan from anon, authenticated;
 grant select on public.pesanan to authenticated;
 drop policy if exists pesanan_baca on public.pesanan;
 create policy pesanan_baca on public.pesanan for select to authenticated using (user_id = auth.uid());
+create unique index if not exists pesanan_external_id on public.pesanan (external_id) where external_id is not null;
 
--- Konfigurasi Midtrans: diisi lewat form di panel admin, ditulis cuma lewat RPC ini (admin saja).
-create table if not exists public.payment_config (
+-- Konfigurasi Casaku: diisi lewat form di panel admin, ditulis cuma lewat RPC ini (admin saja).
+-- qr_id = UUID QRIS statis yang didaftarkan di dashboard casaku.id (menu QRIS).
+-- dibuat ulang bila sebelumnya terpasang untuk gateway lain (kolomnya beda, aman: hanya kunci rahasia
+-- yang hilang, harus diisi ulang lewat panel admin; tidak ada data pengguna di tabel ini)
+drop table if exists public.payment_config;
+create table public.payment_config (
   id int primary key default 1,
-  client_key text,
-  server_key text,
-  mode text not null default 'sandbox' check (mode in ('sandbox','production')),
+  license_key text,
+  webhook_secret text,
+  qr_id text,
   updated_at timestamptz not null default now(),
   constraint satu_baris check (id = 1)
 );
@@ -55,29 +67,28 @@ alter table public.payment_config enable row level security;
 revoke all on public.payment_config from anon, authenticated;
 -- sengaja tanpa policy sama sekali: authenticated/anon tidak bisa baca atau tulis tabel ini langsung.
 
-create or replace function public.admin_set_payment_config(p_client_key text, p_server_key text, p_mode text)
+create or replace function public.admin_set_payment_config(p_license_key text, p_webhook_secret text, p_qr_id text)
 returns void language plpgsql security definer set search_path = public as $$
 begin
   if not public.adalah_admin() then raise exception 'forbidden'; end if;
-  if p_mode not in ('sandbox', 'production') then raise exception 'mode tidak dikenal'; end if;
-  insert into public.payment_config (id, client_key, server_key, mode, updated_at)
-  values (1, p_client_key, p_server_key, p_mode, now())
-  on conflict (id) do update set client_key = excluded.client_key, server_key = excluded.server_key, mode = excluded.mode, updated_at = now();
-  insert into public.audit_logs (actor, action, target, meta) values (auth.uid(), 'set_payment_config', null, jsonb_build_object('mode', p_mode));
+  insert into public.payment_config (id, license_key, webhook_secret, qr_id, updated_at)
+  values (1, p_license_key, p_webhook_secret, p_qr_id, now())
+  on conflict (id) do update set license_key = excluded.license_key, webhook_secret = excluded.webhook_secret, qr_id = excluded.qr_id, updated_at = now();
+  insert into public.audit_logs (actor, action, target, meta) values (auth.uid(), 'set_payment_config', null, '{}'::jsonb);
 end; $$;
 revoke all on function public.admin_set_payment_config(text, text, text) from public, anon;
 
 -- Admin lihat status pengaturan tanpa kunci rahasia ditampilkan utuh.
 create or replace function public.admin_payment_config()
-returns table(client_key text, mode text, ada_server_key boolean, updated_at timestamptz)
+returns table(qr_id text, ada_license_key boolean, ada_webhook_secret boolean, updated_at timestamptz)
 language plpgsql security definer set search_path = public as $$
 begin
   if not public.adalah_admin() then raise exception 'forbidden'; end if;
-  return query select pc.client_key, pc.mode, pc.server_key is not null, pc.updated_at from public.payment_config pc where pc.id = 1;
+  return query select pc.qr_id, pc.license_key is not null, pc.webhook_secret is not null, pc.updated_at from public.payment_config pc where pc.id = 1;
 end; $$;
 revoke all on function public.admin_payment_config() from public, anon;
 
--- Webhook Midtrans memanggil ini (lewat service_role di Edge Function) begitu status "settlement"/"capture":
+-- Webhook Casaku memanggil ini (lewat service_role di Edge Function) begitu status "paid":
 -- menandai pesanan lunas lalu memberi semua produk di dalamnya (bukan RPC publik, service_role saja).
 create or replace function public.pesanan_lunasi(p_id text) returns void
 language plpgsql security definer set search_path = public as $$

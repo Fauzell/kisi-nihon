@@ -137,10 +137,10 @@
       + '<section class="adm-sec"><h2 class="section-title">Cari pengguna</h2><div class="adm-act"><input class="adm-in" id="q" placeholder="Email atau nama" style="flex:1"><button type="button" class="adm-btn" id="cari">Cari</button></div><div class="adm-list" id="hasil"></div></section>'
       + '<section class="adm-sec"><h2 class="section-title">Tanda mencurigakan</h2><div class="adm-list" id="cur"></div></section>'
       + '<details class="adm-sec"><summary class="section-title">Log tindakan admin</summary><div class="adm-list" id="log"></div></details>'
-      + '<section class="adm-sec"><h2 class="section-title">Pembayaran (Midtrans)</h2><p class="adm-msg" id="bayar-ket">Memuat...</p>'
-      + '<div class="adm-act"><select class="adm-in" id="bayar-mode" style="flex:1"><option value="sandbox">Sandbox (uji coba)</option><option value="production">Production (uang asli)</option></select></div>'
-      + '<input class="adm-in" id="bayar-client" placeholder="Client Key" autocomplete="off">'
-      + '<input class="adm-in" id="bayar-server" type="password" placeholder="Server Key (ketik ulang untuk mengganti)" autocomplete="off">'
+      + '<section class="adm-sec"><h2 class="section-title">Pembayaran (Casaku)</h2><p class="adm-msg" id="bayar-ket">Memuat...</p>'
+      + '<input class="adm-in" id="bayar-qrid" placeholder="QRIS ID (dari dashboard casaku.id)" autocomplete="off">'
+      + '<input class="adm-in" id="bayar-lisensi" type="password" placeholder="License Key (ketik ulang untuk mengganti)" autocomplete="off">'
+      + '<input class="adm-in" id="bayar-webhook" type="password" placeholder="Webhook Secret (ketik ulang untuk mengganti)" autocomplete="off">'
       + '<div class="adm-act"><button type="button" class="adm-btn" id="bayar-simpan">Simpan</button></div></section>');
     keluar.hidden = false;
     rpc('admin_ringkasan').then(function(r){
@@ -178,19 +178,19 @@
     rpc('admin_log').then(function(rows){
       document.getElementById('log').innerHTML = rows.map(function(l){ return '<div class="adm-row" style="cursor:default"><span><b>' + esc(l.aksi) + '</b><small>' + esc(tgl(l.waktu)) + ' · ' + esc(l.admin || '-') + (l.meta ? ' · ' + esc(JSON.stringify(l.meta)) : '') + '</small></span></div>'; }).join('') || '<p class="adm-msg">Belum ada.</p>';
     }).catch(function(x){ gagal(x, 'Log gagal dimuat'); });
-    /* Pembayaran: kunci Midtrans disimpan server-side lewat admin_set_payment_config(), tidak pernah tampil utuh di sini */
+    /* Pembayaran: kunci Casaku disimpan server-side lewat admin_set_payment_config(), tidak pernah tampil utuh di sini */
     rpc('admin_payment_config').then(function(rows){
       var r = (rows || [])[0];
       document.getElementById('bayar-ket').textContent = r
-        ? ('Mode ' + r.mode + ' · Server Key ' + (r.ada_server_key ? 'sudah diisi' : 'BELUM diisi') + ' · diubah ' + tgl(r.updated_at))
+        ? ('License Key ' + (r.ada_license_key ? 'sudah diisi' : 'BELUM diisi') + ' · Webhook Secret ' + (r.ada_webhook_secret ? 'sudah diisi' : 'BELUM diisi') + ' · diubah ' + tgl(r.updated_at))
         : 'Belum pernah diisi.';
-      if (r){ document.getElementById('bayar-mode').value = r.mode; document.getElementById('bayar-client').value = r.client_key || ''; }
+      if (r) document.getElementById('bayar-qrid').value = r.qr_id || '';
     }).catch(function(x){ document.getElementById('bayar-ket').textContent = ''; gagal(x, 'Pengaturan pembayaran gagal dimuat'); });
     document.getElementById('bayar-simpan').onclick = function(){
-      var ck = document.getElementById('bayar-client').value.trim(), sk = document.getElementById('bayar-server').value.trim(), md = document.getElementById('bayar-mode').value;
-      if (!ck || !sk) return info('Isi Client Key dan Server Key dulu.', false);
-      rpc('admin_set_payment_config', { p_client_key: ck, p_server_key: sk, p_mode: md }).then(function(){
-        info('Pengaturan pembayaran disimpan.', true); document.getElementById('bayar-server').value = ''; dasbor();
+      var qi = document.getElementById('bayar-qrid').value.trim(), lk = document.getElementById('bayar-lisensi').value.trim(), wh = document.getElementById('bayar-webhook').value.trim();
+      if (!qi || !lk || !wh) return info('Isi QRIS ID, License Key, dan Webhook Secret dulu.', false);
+      rpc('admin_set_payment_config', { p_license_key: lk, p_webhook_secret: wh, p_qr_id: qi }).then(function(){
+        info('Pengaturan pembayaran disimpan.', true); document.getElementById('bayar-lisensi').value = ''; document.getElementById('bayar-webhook').value = ''; dasbor();
       }).catch(function(x){ gagal(x, 'Gagal menyimpan pengaturan pembayaran'); });
     };
   }

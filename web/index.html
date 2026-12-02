@@ -652,6 +652,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .ovl-box p{margin:0}
 .ovl-note{font-size:var(--t-sm);color:var(--muted)}
 .ovl-step{margin:0;font:700 var(--t-xs)/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.ck-qr{display:block;width:200px;height:200px;margin:0 auto;border-radius:var(--r-2)}
 .ck-total{margin:0;text-align:center;font:800 var(--t-lg)/1.2 var(--f-head)}
 .ck-err{color:var(--bad)}
 .cb{display:flex;gap:var(--s-3)}
@@ -1197,7 +1198,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       <div id="ck-2" hidden>
         <p class="ovl-step" data-no-i18n>Langkah 2 dari 2</p>
         <h2>Bayar dengan QRIS</h2>
-        <p class="ck-total">Total <b id="ck-harga2" data-no-i18n></b></p>
+        <img class="ck-qr" id="ck-qr-img" alt="Kode QRIS" hidden>
+        <p class="ck-total" id="ck-total-row" hidden>Total <b id="ck-harga2" data-no-i18n></b></p>
         <p class="ovl-note" id="ck-status">Menyiapkan pembayaran...</p>
         <div class="cb"><button type="button" class="btn ghost" id="ck-batal2">Tutup</button></div>
       </div>
@@ -2191,13 +2193,15 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     clearTimeout(toastT); toastT = setTimeout(function(){ toast.hidden = true; }, 2200);
   });
   /* ---------- Checkout (Paket): ringkasan lalu QRIS, 1 metode bayar saja supaya tanpa pilihan (Hick's law).
-     Lanjut memanggil Edge Function midtrans-create (lihat supabase/functions/) lewat kisiAkun.bayarMulai();
-     kalau belum dikonfigurasi admin (lihat Pengaturan pembayaran di panel admin), tampil pesan jelas. ---------- */
+     Lanjut memanggil Edge Function casaku-create (lihat supabase/functions/) lewat kisiAkun.bayarMulai();
+     kalau belum dikonfigurasi admin (lihat Pengaturan pembayaran di panel admin), tampil pesan jelas.
+     Kode QR digambar di server (bukan skrip pihak ketiga di browser); begitu terbit, dicek berkala
+     lewat kisiAkun.pesananStatus() sampai berubah dari "pending" (webhook Casaku yang mengubahnya). */
   (function(){
     var ovl = document.getElementById('ck-ovl'); if (!ovl) return;
-    var p1 = document.getElementById('ck-1'), p2 = document.getElementById('ck-2'), opener = null, kodeTpl = null;
+    var p1 = document.getElementById('ck-1'), p2 = document.getElementById('ck-2'), opener = null, kodeTpl = null, cekT = null;
     var T = function(s){ return window.KN ? KN.t(s) : s; };
-    function tutup(){ ovl.hidden = true; if (opener) opener.focus(); }
+    function tutup(){ clearTimeout(cekT); ovl.hidden = true; if (opener) opener.focus(); }
     function err1(m){ var e = document.getElementById('ck-err1'); e.hidden = !m; e.textContent = m ? T(m) : ''; }
     [].slice.call(document.querySelectorAll('[data-beli]')).forEach(function(b){
       b.addEventListener('click', function(){
@@ -2212,30 +2216,30 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     });
     document.getElementById('ck-batal1').addEventListener('click', tutup);
     document.getElementById('ck-batal2').addEventListener('click', tutup);
+    function cekStatus(orderId){
+      kisiAkun.pesananStatus(orderId).then(function(s){
+        if (s === 'paid'){ document.getElementById('ck-status').textContent = T('Pembayaran diterima! Akses sudah terbuka.'); setTimeout(function(){ tutup(); location.reload(); }, 1200); return; }
+        if (s === 'expired' || s === 'gagal'){ document.getElementById('ck-status').textContent = T('Kode QRIS sudah tidak berlaku. Tutup lalu coba lagi.'); return; }
+        cekT = setTimeout(function(){ cekStatus(orderId); }, 4000);
+      });
+    }
     document.getElementById('ck-lanjut').addEventListener('click', function(){
       if (!window.kisiAkun || !kisiAkun.punyaToken()){ err1('Masuk dulu untuk membeli.'); return; }
       var kode = kodeTpl.indexOf('{b}') >= 0 ? kodeTpl.replace('{b}', document.getElementById('ck-bidang').value) : kodeTpl;
       p1.hidden = true; p2.hidden = false;
+      document.getElementById('ck-qr-img').hidden = true; document.getElementById('ck-total-row').hidden = true;
       document.getElementById('ck-status').textContent = T('Menyiapkan pembayaran...');
       document.getElementById('ck-batal2').focus({ preventScroll: true });
       kisiAkun.bayarMulai(kode).then(function(r){
-        if (r.error || !r.token){
-          document.getElementById('ck-status').textContent = T('Pembayaran online segera hadir.') + ' ' + T('Hubungi Tim KISI NIHON lewat formulir Saran dan masukan untuk cara lain sementara ini.');
+        if (r.error || !r.qr_svg){
+          document.getElementById('ck-status').textContent = (r.error ? T(r.error) + ' ' : '') + T('Pembayaran online segera hadir.') + ' ' + T('Hubungi Tim KISI NIHON lewat formulir Saran dan masukan untuk cara lain sementara ini.');
           return;
         }
-        var sc = document.createElement('script');
-        sc.src = r.snap_js; sc.setAttribute('data-client-key', r.client_key);
-        sc.onload = function(){
-          document.getElementById('ck-status').textContent = T('Lanjutkan di jendela QRIS yang terbuka.');
-          window.snap.pay(r.token, {
-            onSuccess: function(){ tutup(); location.reload(); },
-            onPending: function(){ tutup(); },
-            onError: function(){ document.getElementById('ck-status').textContent = T('Pembayaran gagal. Coba lagi.'); },
-            onClose: function(){},
-          });
-        };
-        sc.onerror = function(){ document.getElementById('ck-status').textContent = T('Pembayaran online segera hadir.'); };
-        document.body.appendChild(sc);
+        document.getElementById('ck-qr-img').src = r.qr_svg; document.getElementById('ck-qr-img').hidden = false;
+        document.getElementById('ck-harga2').textContent = 'Rp' + r.total_amount.toLocaleString('id-ID');
+        document.getElementById('ck-total-row').hidden = false;
+        document.getElementById('ck-status').textContent = T('Pindai dengan aplikasi e-wallet atau m-banking apa saja yang mendukung QRIS. Berlaku ') + r.expired_in_minutes + T(' menit.');
+        cekStatus(r.order_id);
       });
     });
     ovl.addEventListener('keydown', function(e){ if (e.key === 'Escape') tutup(); });

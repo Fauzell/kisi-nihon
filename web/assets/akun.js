@@ -102,16 +102,21 @@ window.kisiAkun = (function(){
   }
   function simpanLembar(){ if (siap()) kirimLembar(); }
 
-  /* Pembayaran (2 Des 2026): minta Snap token Midtrans dari Edge Function midtrans-create.
-     Server (bukan browser) yang tahu Server Key dan menentukan harga; browser hanya kirim kode paket. */
+  /* Pembayaran (2 Des 2026): minta kode QRIS Casaku dari Edge Function casaku-create.
+     Server (bukan browser) yang tahu License Key dan menentukan harga; browser hanya kirim kode paket. */
   function bayarMulai(kode){
     return muat().then(function(c){ return c.auth.getSession(); }).then(function(r){
       var tok = r.data && r.data.session && r.data.session.access_token; if (!tok) return { error: 'Belum masuk' };
-      return fetch(URL + '/functions/v1/midtrans-create', {
+      return fetch(URL + '/functions/v1/casaku-create', {
         method: 'POST', headers: { 'Content-Type': 'application/json', apikey: KEY, Authorization: 'Bearer ' + tok },
         body: JSON.stringify({ kode: kode }),
       }).then(function(r){ return r.json().then(function(d){ return r.ok ? d : { error: d.error || ('HTTP ' + r.status) }; }); });
     }).catch(function(e){ return { error: String(e) }; });
+  }
+  /* Cek status pesanan (dipakai menanti pembayaran QRIS; webhook Casaku yang mengubah status di server) */
+  function pesananStatus(id){
+    return muat().then(function(c){ return c.from('pesanan').select('status').eq('id', id).maybeSingle(); })
+      .then(function(r){ return r && !r.error && r.data ? r.data.status : null; }).catch(function(){ return null; });
   }
   function simpanModul(){
     if (!siap()) return;
@@ -255,5 +260,5 @@ window.kisiAkun = (function(){
       .then(function(c){ return c.auth.signOut(); }).catch(function(){}).then(function(){ if (aman) hapusLokal(); });
   }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, rest: URL + '/rest/v1/', key: KEY };
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, rest: URL + '/rest/v1/', key: KEY };
 })();
