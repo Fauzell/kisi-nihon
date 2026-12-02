@@ -552,6 +552,16 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .pf-edit{flex:none;display:inline-flex;align-items:center;text-decoration:none;min-height:var(--tap);padding:0 var(--s-4);border:1.5px solid var(--ink);border-radius:var(--r-1);background:transparent;color:var(--ink);font:700 var(--t-sm) var(--f-body);cursor:pointer}
 .pf-sec{display:flex;flex-direction:column;gap:var(--s-2)}
 .pf-sec .section-title{margin-top:var(--s-2)}
+/* PC (>=1024px, permintaan pemilik 2 Des 2026): Profil memakai dua kolom rapat (kartu mengalir ke bawah per kolom,
+   tanpa celah baris sejajar); Modul memakai daftar bidang 2 kolom selebar penuh. id memenangkan aturan grid kisi.css. */
+@media (min-width:1024px){
+  #profil.app-shell:has(> .tabbar) > .app-main{display:block;column-count:2;column-gap:var(--s-5)}
+  #profil.app-shell:has(> .tabbar) > .app-main > *{break-inside:avoid;margin-bottom:var(--s-4)}
+  #profil.app-shell:has(> .tabbar) > .app-main > .page-title,
+  #profil.app-shell:has(> .tabbar) > .app-main > .app-copy{column-span:all}
+  #modul.app-shell:has(> .tabbar) > .app-main > .pf-sec{grid-column:1 / -1}
+  #modul .vk-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-2)}
+}
 .pf-sub{margin:var(--s-4) 0 0;font-size:var(--t-sm);font-weight:700}
 .pf-note{margin:0;font-size:var(--t-xs);color:var(--muted)}
 .pf-list{padding:0;overflow:hidden}
@@ -725,6 +735,9 @@ body.ovl-open{overflow:hidden}
 .pf-ro-detail span{color:var(--muted)}
 .rp-batal{margin:0 var(--s-4) var(--s-3)}
 .pf-prog .pf-row{min-height:0;padding-top:var(--s-3);padding-bottom:var(--s-3)}
+/* catatan "Bukan skor resmi" di dalam Progres belajar: beri jarak ke tepi kartu (dulu menempel di garis bawah) */
+.pf-prog .pf-det>.pf-note{padding:var(--s-3) var(--s-4)}
+.pf-prog .pf-det[open]>summary{border-bottom:1px solid var(--line)}
 .pf-pct{font:800 var(--t-lg) var(--f-head);color:var(--ink)}
 .pf-bar{display:block;height:6px;margin-top:var(--s-2);border-radius:var(--r-pill);background:var(--line);overflow:hidden}
 .pf-bar i{display:block;height:100%;background:var(--good)}
@@ -2484,7 +2497,19 @@ body.ovl-open{overflow:hidden}
       dots.forEach(function(d, k){ d.style.setProperty('--on', Math.max(0, 1 - Math.abs(pos - k)).toFixed(3)); });
       var i = Math.round(pos); if (i !== cur && i >= 0 && i < n) paint(i);
     }
-    tr.addEventListener('scroll', function(){ if (!raf) raf = requestAnimationFrame(follow); }, { passive: true });
+    /* Geser dengan jari bisa berhenti di kloning (kartu "ke-4"): begitu geseran selesai dan jari terangkat,
+       lompat instan ke kartu asli yang identik, supaya loop tidak macet. */
+    var touching = false, settleT = null;
+    function settle(){
+      if (touching) return;
+      var w = tr.clientWidth || 1, i = Math.round(tr.scrollLeft / w);
+      if (i >= n + 1) tr.scrollTo({ left: w, behavior: 'instant' });
+      else if (i <= 0) tr.scrollTo({ left: n * w, behavior: 'instant' });
+    }
+    tr.addEventListener('touchstart', function(){ touching = true; }, { passive: true });
+    ['touchend', 'touchcancel'].forEach(function(ev){ tr.addEventListener(ev, function(){ touching = false; clearTimeout(settleT); settleT = setTimeout(settle, 160); }, { passive: true }); });
+    if ('onscrollend' in window) tr.addEventListener('scrollend', settle);
+    tr.addEventListener('scroll', function(){ if (!raf) raf = requestAnimationFrame(follow); clearTimeout(settleT); settleT = setTimeout(settle, 140); }, { passive: true });
     follow();
     dots.forEach(function(d){ d.addEventListener('click', function(){ go(+d.getAttribute('data-i'), true); restart(); }); });
     function visible(){ return !document.hidden && !tr.closest('[hidden]') && tr.clientWidth > 0; }
