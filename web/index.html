@@ -295,7 +295,7 @@ footer .lockup{display:flex;--c:30px}
 .pr-light .pr-d{color:var(--muted)}
 .pr-light .pr-cta{background:var(--ink);color:var(--bg)}
 .dots{display:flex;justify-content:center;gap:0}
-.pr-dot{width:var(--s-6);height:var(--tap);display:grid;place-items:center;border:0;background:transparent;padding:0;cursor:pointer}
+.pr-dot{width:var(--s-5);height:var(--tap);display:grid;place-items:center;border:0;background:transparent;padding:0;cursor:pointer}
 .pr-dot{--on:0}
 .pr-dot::before{content:"";width:calc(6px + 15px * var(--on));height:6px;border-radius:3px;background:color-mix(in srgb,var(--red) calc(var(--on) * 100%),var(--line3))}
 .wa-toggle{width:100%;min-height:44px;padding:0;border:0;background:transparent;color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:12px;text-align:left;font:inherit}
@@ -575,6 +575,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .vk-lock p{margin:0;font-size:var(--t-sm);line-height:1.5;color:var(--muted)}
 .vk-lock-btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--tap);padding:0 var(--s-4);border-radius:var(--r-1);background:var(--red);color:var(--on-red);font:700 var(--t-sm) var(--f-body);text-decoration:none}
 .vk-ad-btn{min-height:var(--tap);padding:0 var(--s-4);border:1.5px solid var(--line3);border-radius:var(--r-1);background:transparent;color:var(--ink);font:600 var(--t-sm) var(--f-body);cursor:pointer}
+.vk-ad-btn small{font-weight:600;color:var(--muted);margin-left:var(--s-1)}
 .vk-quota{margin:0;font-size:var(--t-xs);color:var(--muted);text-align:center}
 .prem-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--s-2)}
 .prem-list li{display:flex;gap:var(--s-2);align-items:flex-start;font-size:var(--t-sm);line-height:1.5}
@@ -993,7 +994,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
           <button type="button" class="wa-chip" data-soon="Grup bidang SSW">[Bidang SSW 1]</button>
           <button type="button" class="wa-chip" data-soon="Grup bidang SSW">[Bidang SSW 2]</button>
         </div>
-        <button type="button" class="wa-join" data-soon="Grup umum">Gabung Grup Umum KISI NIHON
+        <button type="button" class="wa-join" data-soon="Grup umum">Gabung Grup
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
         </button>
       </div>
@@ -1358,7 +1359,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       <h2 class="section-title dim" data-no-i18n>Admin</h2>
       <div class="panel pf-list">
         <a href="/admin/" class="pf-row" id="pf-admin" hidden><span class="pf-k" data-no-i18n>Panel admin</span><span class="pf-v"></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
-        <button type="button" class="pf-row" id="pf-tinjau" hidden><span class="pf-k" data-no-i18n>Tinjau situs sebagai</span><span class="pf-v" id="pf-tinjau-v" data-no-i18n></span></button>
+        <button type="button" class="pf-row" id="pf-tinjau" hidden><span class="pf-k" data-no-i18n>Tinjau situs sebagai (ketuk untuk ganti)</span><span class="pf-v" id="pf-tinjau-v" data-no-i18n></span></button>
       </div>
     </section>
 
@@ -1451,7 +1452,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     </div>
 
     <section aria-labelledby="vk-akses" style="display:flex;flex-direction:column;gap:6px">
-      <h2 class="section-title" id="vk-akses">Akses Anda</h2>
+      <h2 class="section-title" id="vk-akses">Akses kamu</h2>
       <div class="vk-list" id="vk-akses-list">
         <a href="x/?d" class="vk-item">
           <span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></span>
@@ -1510,7 +1511,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       <p>Bacaan materi dan kosakata kerja, JFT dan tiap bidang SSW.</p>
     </section>
     <section class="pf-sec" aria-labelledby="md-s1" id="md-milik-sec" hidden>
-      <h2 class="section-title" id="md-s1">Modul Anda</h2>
+      <h2 class="section-title" id="md-s1">Modul kamu</h2>
       <div class="vk-list" id="md-milik"></div>
     </section>
     <section class="pf-sec" aria-labelledby="md-s2">
@@ -2098,17 +2099,40 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     }
   })();
 
-  /* Beranda: slider promo (geser dengan jari, ketuk titik, berganti otomatis tiap 5 detik) */
+  /* Beranda: slider promo (geser dengan jari, ketuk titik, berganti otomatis tiap 5 detik).
+     Loop tanpa lompatan: kloning slide pertama/terakhir ditempel di ujung track, lalu begitu
+     animasi sampai di kloning, posisi discroll balik instan ke slide asli (kloningnya identik,
+     jadi tidak kelihatan). Posisi scroll = indeks asli + 1 (karena kloning terakhir ditaruh di depan). */
   (function(){
     var tr = document.getElementById('pr-track'); if (!tr) return;
-    var dots = [].slice.call(document.querySelectorAll('#pr-dots .pr-dot')), n = dots.length, cur = 0, timer = null, hold = false;
+    var dots = [].slice.call(document.querySelectorAll('#pr-dots .pr-dot')), n = dots.length, cur = 0, timer = null, hold = false, snapT = null;
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var real = [].slice.call(tr.children);
+    var firstClone = real[0].cloneNode(true), lastClone = real[n - 1].cloneNode(true);
+    [firstClone, lastClone].forEach(function(c){
+      c.setAttribute('aria-hidden', 'true'); c.removeAttribute('aria-roledescription'); c.removeAttribute('aria-label');
+      [].slice.call(c.querySelectorAll('a,button')).forEach(function(el){ el.tabIndex = -1; });
+    });
+    tr.appendChild(firstClone); tr.insertBefore(lastClone, real[0]);
+    /* ResizeObserver, bukan langsung tr.clientWidth: section Beranda bisa masih hidden (lebar 0) saat skrip ini jalan */
+    var inited = false, ro = new ResizeObserver(function(){
+      if (inited || !tr.clientWidth) return;
+      inited = true; tr.scrollLeft = tr.clientWidth; ro.disconnect();
+    });
+    ro.observe(tr);
     function paint(i){ cur = i; dots.forEach(function(d, k){ if (k === i) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); }); }
-    function go(i, smooth){ i = (i + n) % n; tr.scrollTo({ left: i * tr.clientWidth, behavior: smooth && !reduce ? 'smooth' : 'instant' }); paint(i); }
-    /* indikator mengikuti geseran secara langsung: lebar tiap titik mengikuti posisi kartu */
+    function go(i, smooth){
+      var wrapped = ((i % n) + n) % n;
+      var pos = i < 0 ? 0 : i >= n ? n + 1 : wrapped + 1;
+      tr.scrollTo({ left: pos * tr.clientWidth, behavior: smooth && !reduce ? 'smooth' : 'instant' });
+      paint(wrapped);
+      clearTimeout(snapT);
+      if (i < 0 || i >= n) snapT = setTimeout(function(){ tr.scrollTo({ left: (wrapped + 1) * tr.clientWidth, behavior: 'instant' }); }, smooth && !reduce ? 340 : 0);
+    }
+    /* indikator mengikuti geseran secara langsung; selama lewat kloning, posisi dijepit ke ujung terdekat */
     var raf = 0;
     function follow(){
-      raf = 0; var pos = tr.scrollLeft / (tr.clientWidth || 1);
+      raf = 0; var pos = Math.max(0, Math.min(n - 1, tr.scrollLeft / (tr.clientWidth || 1) - 1));
       dots.forEach(function(d, k){ d.style.setProperty('--on', Math.max(0, 1 - Math.abs(pos - k)).toFixed(3)); });
       var i = Math.round(pos); if (i !== cur && i >= 0 && i < n) paint(i);
     }
@@ -2120,7 +2144,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     ['pointerdown', 'focusin', 'mouseenter'].forEach(function(ev){ tr.addEventListener(ev, function(){ hold = true; }); });
     ['pointerup', 'focusout', 'mouseleave'].forEach(function(ev){ tr.addEventListener(ev, function(){ hold = false; restart(); }); });
     tr.addEventListener('keydown', function(e){ if (e.key === 'ArrowRight'){ e.preventDefault(); go(cur + 1, true); } else if (e.key === 'ArrowLeft'){ e.preventDefault(); go(cur - 1, true); } });
-    window.addEventListener('resize', function(){ go(cur, false); });
+    window.addEventListener('resize', function(){ tr.scrollTo({ left: (cur + 1) * tr.clientWidth, behavior: 'instant' }); });
     restart();
   })();
 
@@ -2246,7 +2270,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       document.getElementById('ck-batal2').focus({ preventScroll: true });
       kisiAkun.bayarMulai(kode).then(function(r){
         if (r.error || !r.qr_svg){
-          document.getElementById('ck-status').textContent = (r.error ? T(r.error) + ' ' : '') + T('Pembayaran online segera hadir.') + ' ' + T('Hubungi Tim KISI NIHON lewat formulir Saran dan masukan untuk cara lain sementara ini.');
+          document.getElementById('ck-status').textContent = (r.error ? T(r.error) + ' ' : '') + T('Coba lagi, atau hubungi lewat Saran dan masukan.');
           return;
         }
         document.getElementById('ck-qr-img').src = r.qr_svg; document.getElementById('ck-qr-img').hidden = false;
@@ -2574,7 +2598,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
               + '<p>' + esc(T('Kamu sudah menjawab ' + VK_FREE + ' soal hari ini. Latihan gratis dibuka lagi besok, atau latihan tanpa batas dengan Paket Materi.')) + '</p>')
           + '<a href="#p" class="vk-lock-btn">' + esc(T('Lihat Paket Materi')) + '</a>'
           /* bonus kuota lewat iklan video berhadiah: hanya di menu Latihan (bukan landing), hanya untuk jatah harian. Aktif di Tahap 2. */
-          + (pfx === 'vk' && kind !== 'ssw' ? '<button type="button" class="vk-ad-btn" data-soon="Iklan berhadiah">' + esc(T('Tonton iklan, tambah 10 soal')) + '</button>' : '');
+          + (pfx === 'vk' && kind !== 'ssw' ? '<button type="button" class="vk-ad-btn" data-soon="Iklan berhadiah">' + esc(T('Tonton Iklan')) + ' <small>' + esc(T('+10 soal')) + '</small></button>' : '');
       }
       ['label', 'stem', 'opts'].forEach(function(s){ $(s).hidden = on; });
       $('next').hidden = on;
