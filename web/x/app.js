@@ -64,7 +64,7 @@ function locked(p){
  const o=document.getElementById("paid");if(o)o.remove();
  app.querySelector(".page-title").insertAdjacentHTML("afterend",`<div class="rsm" id="paid" role="status"><b>Paket ${p.n} berbayar</b><small>Simulasi lengkap termasuk Akses JFT-Basic A2: Rp35.000 sekali bayar, akses selamanya. Pembelian segera hadir. Coba gratis dulu lewat Demo.</small><div class="cb"><a class="btn" href="?d">Coba Demo</a><a class="btn ghost" href="../#p">Lihat paket</a></div></div>`);
  document.getElementById("paid").scrollIntoView({behavior:"smooth",block:"center"})}
-function alertLoad(){app.insertAdjacentHTML("afterbegin",`<div class="rsm"><b>Paket soal gagal dimuat</b><small>Periksa koneksi internet, lalu muat ulang halaman.</small></div>`)}
+function alertLoad(){app.insertAdjacentHTML("afterbegin",`<div class="rsm"><b>Paket soal belum bisa dimuat</b><small>Cek internetmu, lalu muat ulang.</small></div>`)}
 function rules(){
  clearInterval(S.tid);app.className="";
  app.innerHTML=`<div class="top"><button class="btn ghost" id="bk" aria-label="Kembali">←</button><h2 style="margin:0">JFT - ${cur.n}</h2></div><div class="card"><b>Aturan ujian</b><ul class="ru"><li>Tanpa ujian berbicara dan menulis.</li><li>Waktu ${MENIT(cur)} menit untuk semua sesi.</li><li>Jawaban boleh ditinjau selama masih di sesi yang sama.</li><li>Sesi yang sudah ditinggalkan tidak bisa dibuka lagi.</li><li>Di Chōkai, soal yang sudah lewat tidak bisa dibuka lagi. Audio bisa diputar 2× per soal.</li></ul><p class="sm">${cur.s.length} sesi · ${cnt(cur)} soal · ${MENIT(cur)} menit</p><button class="btn" id="go">Mulai ujian</button></div>`;
@@ -220,14 +220,14 @@ function res(){
    pb.disabled=true;pb.textContent="Menyimpan…";
    /* html2canvas (±46 KB) baru dimuat saat tombol ini ditekan, dari server sendiri (bukan CDN) */
    try{await new Promise((ok,no)=>{if(window.html2canvas)return ok();const s=document.createElement("script");s.src="../assets/vendor/html2canvas.min.js";s.onload=ok;s.onerror=no;document.head.append(s)})}
-   catch(e){pb.disabled=false;msg("Gagal: tidak ada internet");return}
+   catch(e){pb.disabled=false;msg("Belum tersimpan. Cek internetmu.");return}
    try{const c=await html2canvas(document.querySelector(".cert"),{scale:2,useCORS:true,backgroundColor:getComputedStyle(document.querySelector(".cert")).backgroundColor,onclone:d=>{const e=d.querySelector(".cert");e.style.zoom=1;e.style.borderRadius="0";e.style.border="0";e.style.boxShadow="none"}});
     const bl=await new Promise(r=>c.toBlob(r,"image/png"));
     if(!bl)throw new Error("toBlob");
     const u=URL.createObjectURL(bl),a=document.createElement("a");
     a.href=u;a.download="hasil-"+S.no+".png";document.body.append(a);a.click();a.remove();
     setTimeout(()=>URL.revokeObjectURL(u),4000);pb.textContent=t}
-   catch(x){msg(x&&x.message==="toBlob"?"Gagal membuat gambar":"Gagal menyimpan")}
+   catch(x){msg(x&&x.message==="toBlob"?"Gambar belum jadi. Coba lagi.":"Belum tersimpan. Coba lagi.")}
    pb.disabled=false}})();
  scrollTo(0,0)
 }

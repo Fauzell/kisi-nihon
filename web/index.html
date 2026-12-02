@@ -2339,7 +2339,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       if (f.elements['bot-field'].value){ f.reset(); show('ok', 'Terima kasih! Saranmu sudah terkirim.'); btn.disabled = false; btn.textContent = T('Kirim saran'); return; }
       fetch(kisiAkun.rest + 'saran', { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: kisiAkun.key, Prefer: 'return=minimal' }, body: JSON.stringify({ jenis: f.elements.jenis.value, isi: isi.value.trim(), email: f.elements.email.value.trim() || null }) })
         .then(function(r){ if (!r.ok) throw new Error(r.status); f.reset(); show('ok', 'Terima kasih! Saranmu sudah terkirim.'); })
-        .catch(function(){ show('no', 'Saran belum terkirim. Periksa koneksi internet, lalu coba lagi.'); })
+        .catch(function(){ show('no', 'Saran belum terkirim. Cek internetmu, lalu coba lagi.'); })
         .then(function(){ btn.disabled = false; btn.textContent = T('Kirim saran'); });
     });
   })();
@@ -2553,7 +2553,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     function cekStatus(orderId){
       kisiAkun.pesananStatus(orderId).then(function(s){
         if (s === 'paid'){ pending = false; document.getElementById('ck-status').textContent = T('Pembayaran diterima! Akses sudah terbuka.'); setTimeout(function(){ tutup(); location.reload(); }, 1200); return; }
-        if (s === 'expired' || s === 'gagal'){ pending = false; document.getElementById('ck-status').textContent = T('Kode QRIS sudah tidak berlaku. Tutup lalu coba lagi.'); return; }
+        if (s === 'expired' || s === 'gagal'){ pending = false; document.getElementById('ck-status').textContent = T('Kode QRIS kedaluwarsa. Tutup, lalu coba lagi.'); return; }
         cekT = setTimeout(function(){ cekStatus(orderId); }, 4000);
       });
     }
@@ -3096,7 +3096,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     if (mdM()) return mdServer(cb);
     var sc = document.createElement('script'); sc.src = MD_FILES[md.bidang][0];
     sc.onload = function(){ mdServer(cb); };
-    sc.onerror = function(){ document.getElementById('mg-list').innerHTML = '<p class="md-muted">Materi gagal dimuat. Periksa koneksi, lalu muat ulang halaman.</p>'; };
+    sc.onerror = function(){ document.getElementById('mg-list').innerHTML = '<p class="md-muted">Materi belum bisa dimuat. Cek koneksimu, lalu muat ulang.</p>'; };
     document.head.appendChild(sc);
   }
   /* penanda bab (permintaan pemilik): Selesai = tuntas, Belum tuntas = sudah sampai ringkasan, Dibuka = pernah dibuka */
