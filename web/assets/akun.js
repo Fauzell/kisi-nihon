@@ -209,6 +209,12 @@ window.kisiAkun = (function(){
     return muat().then(function(c){ return c.from('riwayat_sim').select('paket,demo,benar,total,detik,selesai').order('selesai', { ascending: false }).limit(20); })
       .then(function(r){ return r && !r.error ? (r.data || []) : null; }).catch(function(){ return null; });
   }
+  /* Riwayat pembayaran (2 Des 2026, permintaan pemilik "tiap user berhak lihat apa yg dibayar"):
+     langsung dari tabel pesanan, RLS pesanan_baca sudah batasi ke milik sendiri. */
+  function riwayatBayar(){
+    return muat().then(function(c){ return c.from('pesanan').select('kode,harga,total_bayar,status,created_at,dibayar_at').order('created_at', { ascending: false }).limit(20); })
+      .then(function(r){ return r && !r.error ? (r.data || []) : null; }).catch(function(){ return null; });
+  }
 
   /* ---- jatah latihan kosakata harian per akun: angka terbesar yang pernah tercatat hari itu ---- */
   function hariIso(d){ var m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(d); return m ? m[1] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[3]).slice(-2) : null; }
@@ -277,5 +283,5 @@ window.kisiAkun = (function(){
       .then(function(c){ return c.auth.signOut(); }).catch(function(){}).then(function(){ if (aman) hapusLokal(); });
   }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, simpanStreak: simpanStreak, rest: URL + '/rest/v1/', key: KEY };
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, riwayatBayar: riwayatBayar, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, simpanStreak: simpanStreak, rest: URL + '/rest/v1/', key: KEY };
 })();

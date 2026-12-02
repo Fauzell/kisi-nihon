@@ -243,8 +243,13 @@ footer .lockup{display:flex;--c:30px}
 .legal{margin:0;flex-basis:100%;font-size:14px;color:var(--on-dark2)}
 
 /* ---------- Beranda (setelah daftar) ---------- */
-.hero2{position:relative;overflow:hidden;padding:12px;border-radius:var(--r-3);background:var(--dark);border:1px solid var(--dark-edge);display:flex;flex-direction:column;gap:8px}
-.hero2::before{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:var(--red);opacity:.22}
+/* Background bergerak halus & terus-menerus (permintaan pemilik), ringan (gradient-position saja,
+   bukan filter/box-shadow), berhenti otomatis kalau prefers-reduced-motion. */
+.hero2{position:relative;overflow:hidden;padding:12px;border-radius:var(--r-3);background:linear-gradient(120deg,var(--dark) 0%,#241f1b 45%,var(--dark) 100%);background-size:220% 220%;animation:hero2Bg 10s ease-in-out infinite;border:1px solid var(--dark-edge);display:flex;flex-direction:column;gap:8px}
+.hero2::before{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:var(--red);opacity:.22;animation:hero2Glow 10s ease-in-out infinite}
+@keyframes hero2Bg{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes hero2Glow{0%,100%{transform:scale(1) translate(0,0)}50%{transform:scale(1.15) translate(-8px,8px)}}
+@media (prefers-reduced-motion: reduce){.hero2,.hero2::before{animation:none}}
 .tile{position:relative;font:inherit;text-align:left;cursor:pointer;border:0;width:100%}
 .tile-main{min-height:68px;padding:12px;border-radius:var(--r-2);background:var(--red);color:#FFFFFF;display:flex;align-items:center;gap:12px}
 .tile-main:hover{background:var(--red-hover)}
@@ -276,10 +281,18 @@ footer .lockup{display:flex;--c:30px}
 .banner{height:150px;border-radius:var(--r-3);border:1.5px dashed var(--line3);background:var(--card);color:var(--muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:0 24px}
 .banner b{color:var(--ink)}
 .promo{display:grid;gap:var(--s-1)}
-.pr-track{display:grid;grid-auto-flow:column;grid-auto-columns:100%;gap:var(--s-3);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:var(--r-3);overscroll-behavior-x:contain}
-.pr-track::-webkit-scrollbar{display:none}
-.pr-track:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-.pr-slide{scroll-snap-align:start;min-height:150px;padding:var(--s-4) var(--s-5);border-radius:var(--r-3);display:flex;flex-direction:column;align-items:flex-start;gap:var(--s-1)}
+/* Deck bertumpuk (sama pola dengan #pk-deck Paket): 3 kartu, 3 lapis kelihatan sekaligus.
+   touch-action:pan-y supaya gulir halaman atas/bawah tetap jalan, cuma geser kiri/kanan yang dipakai deck. */
+.pr-deck{position:relative;display:grid;padding-bottom:var(--s-5);touch-action:pan-y}
+.pr-deck:focus-visible{outline:2px solid var(--acc);outline-offset:var(--s-1)}
+.pr-deck>.pr-slide{grid-area:1/1;transform-origin:50% 100%;touch-action:pan-y;transition:transform var(--deck-dur) var(--deck-ease),opacity var(--deck-dur) var(--deck-ease);will-change:transform}
+.pr-deck>.pr-slide[data-depth="0"]{z-index:4}
+.pr-deck>.pr-slide[data-depth="1"]{z-index:3;transform:translateY(var(--s-2)) scale(.96);opacity:.85;pointer-events:none}
+.pr-deck>.pr-slide[data-depth="2"]{z-index:2;transform:translateY(var(--s-3)) scale(.92);opacity:.7;pointer-events:none}
+.pr-deck>.pr-out{z-index:5;transform:translateX(110%) rotate(6deg);opacity:0;pointer-events:none}
+.pr-deck>.pr-out-l{z-index:5;transform:translateX(-110%) rotate(-6deg);opacity:0;pointer-events:none}
+.pr-deck>.pr-snap,.pr-deck>.pr-drag{transition:none}
+.pr-slide{min-height:150px;padding:var(--s-4) var(--s-5);border-radius:var(--r-3);display:flex;flex-direction:column;align-items:flex-start;gap:var(--s-1)}
 .pr-k{font:700 var(--t-xs)/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase}
 .pr-h{font:800 var(--t-lg)/1.2 var(--f-head);letter-spacing:.01em}
 .pr-d{font-size:var(--t-sm);line-height:1.45}
@@ -962,7 +975,9 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     </section>
 
     <section class="promo" aria-label="Info dan promo" aria-roledescription="carousel">
-      <div class="pr-track" id="pr-track" tabindex="0">
+      <!-- Deck kartu bertumpuk (2 Des 2026, permintaan pemilik): sama polanya dengan #pk-deck di menu
+           Paket, geser kiri/kanan untuk ganti, 3 lapis kelihatan karena 3 kartu (data-depth diisi JS). -->
+      <div class="pr-deck" id="pr-deck" tabindex="0" aria-label="Geser kiri atau kanan untuk ganti promo">
         <div class="pr-slide pr-light" role="group" aria-roledescription="slide" aria-label="1 dari 3">
           <span class="pr-k">Gratis</span>
           <b class="pr-h">Coba Demo Simulasi JFT</b>
@@ -1048,6 +1063,11 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     <details class="pf-sec pf-det" id="pf-kata-sec" hidden>
       <summary class="section-title" id="pf-s8"><span>Progres belajar</span><span class="pill on" id="pf-kata-top" data-no-i18n hidden></span></summary>
       <div class="panel pf-list pf-prog" id="pf-kata"></div>
+    </details>
+
+    <details class="pf-sec pf-det" id="pf-bayar-sec" hidden>
+      <summary class="section-title"><span>Riwayat pembayaran</span><span class="pill pf-cnt" id="pf-bayar-cnt" data-no-i18n hidden></span></summary>
+      <div class="panel pf-list" id="pf-bayar"></div>
     </details>
     <section class="pf-sec" aria-labelledby="pf-s3">
       <h2 class="section-title" id="pf-s3">Pengaturan</h2>
@@ -1983,6 +2003,24 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       document.getElementById('pf-kata-sec').hidden = false;
     });
   }
+  /* Riwayat pembayaran (2 Des 2026, permintaan pemilik "tiap user berhak lihat apa yg dibayar") */
+  var PF_KODE_NAMA = { jft: 'JFT-Basic A2', 'ssw:koukuu': '1 bidang SSW: Penerbangan', 'ssw:jidousha': '1 bidang SSW: Perawatan Mobil', 'paket1:koukuu': 'JFT + 1 bidang SSW: Penerbangan', 'paket1:jidousha': 'JFT + 1 bidang SSW: Perawatan Mobil', paket2: '2 bidang SSW' };
+  var PF_STATUS_NAMA = { paid: 'Lunas', pending: 'Menunggu', expired: 'Kedaluwarsa', gagal: 'Gagal' };
+  function pfBayar(){
+    kisiAkun.riwayatBayar().then(function(rows){
+      var sec = document.getElementById('pf-bayar-sec'); if (!rows || !rows.length){ sec.hidden = true; return; }
+      var box = rows.map(function(r){
+        var tgl = new Date(r.created_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
+        var rp = 'Rp' + (r.total_bayar || r.harga).toLocaleString('id-ID');
+        var st = PF_STATUS_NAMA[r.status] || r.status;
+        return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + esc(PF_KODE_NAMA[r.kode] || r.kode) + '</span><small data-no-i18n>' + esc(tgl + ' · ' + rp) + '</small></span>'
+          + '<span class="pf-v"><span class="pill' + (r.status === 'paid' ? ' on' : '') + '" data-no-i18n>' + esc(st) + '</span></span></div>';
+      }).join('');
+      document.getElementById('pf-bayar').innerHTML = box;
+      document.getElementById('pf-bayar-cnt').hidden = false; document.getElementById('pf-bayar-cnt').textContent = rows.length;
+      sec.hidden = false;
+    });
+  }
   function pfPaint(){
     var P = window.KISI_PROTOTIPE ? null : kisiAkun.profil();
     if (P){
@@ -1995,7 +2033,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       document.getElementById('pf-mail2').textContent = P.email;
       document.getElementById('pf-avatar').textContent = (nm.trim().charAt(0) || '?').toUpperCase();
     }
-    if (P) pfRiwayat();
+    if (P) { pfRiwayat(); pfBayar(); }
     pfProgres();
     var L = {}; try { L = JSON.parse(localStorage.getItem('kisi-lembar')) || {}; } catch(e){}
     var jk = { L: 'Laki-laki', P: 'Perempuan' };
@@ -2104,53 +2142,58 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     }
   })();
 
-  /* Beranda: slider promo (geser dengan jari, ketuk titik, berganti otomatis tiap 5 detik).
-     Loop tanpa lompatan: kloning slide pertama/terakhir ditempel di ujung track, lalu begitu
-     animasi sampai di kloning, posisi discroll balik instan ke slide asli (kloningnya identik,
-     jadi tidak kelihatan). Posisi scroll = indeks asli + 1 (karena kloning terakhir ditaruh di depan). */
+  /* Beranda: deck promo bertumpuk (2 Des 2026, permintaan pemilik "card promosi dibuat seperti tumpukan
+     kartu yg jumlahnya sesuai dengan banyaknya kartu") — pola sama dengan #pk-deck Paket: geser kiri/kanan,
+     kartu depan terlempar, lalu titik (dots) tetap dipakai untuk loncat langsung + auto-ganti tiap 5 detik. */
   (function(){
-    var tr = document.getElementById('pr-track'); if (!tr) return;
-    var dots = [].slice.call(document.querySelectorAll('#pr-dots .pr-dot')), n = dots.length, cur = 0, timer = null, hold = false, snapT = null;
-    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var real = [].slice.call(tr.children);
-    var firstClone = real[0].cloneNode(true), lastClone = real[n - 1].cloneNode(true);
-    [firstClone, lastClone].forEach(function(c){
-      c.setAttribute('aria-hidden', 'true'); c.removeAttribute('aria-roledescription'); c.removeAttribute('aria-label');
-      [].slice.call(c.querySelectorAll('a,button')).forEach(function(el){ el.tabIndex = -1; });
-    });
-    tr.appendChild(firstClone); tr.insertBefore(lastClone, real[0]);
-    /* ResizeObserver, bukan langsung tr.clientWidth: section Beranda bisa masih hidden (lebar 0) saat skrip ini jalan */
-    var inited = false, ro = new ResizeObserver(function(){
-      if (inited || !tr.clientWidth) return;
-      inited = true; tr.scrollLeft = tr.clientWidth; ro.disconnect();
-    });
-    ro.observe(tr);
-    function paint(i){ cur = i; dots.forEach(function(d, k){ if (k === i) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); }); }
-    function go(i, smooth){
-      var wrapped = ((i % n) + n) % n;
-      var pos = i < 0 ? 0 : i >= n ? n + 1 : wrapped + 1;
-      tr.scrollTo({ left: pos * tr.clientWidth, behavior: smooth && !reduce ? 'smooth' : 'instant' });
-      paint(wrapped);
-      clearTimeout(snapT);
-      if (i < 0 || i >= n) snapT = setTimeout(function(){ tr.scrollTo({ left: (wrapped + 1) * tr.clientWidth, behavior: 'instant' }); }, smooth && !reduce ? 340 : 0);
+    var deck = document.getElementById('pr-deck'); if (!deck) return;
+    var cards = [].slice.call(deck.querySelectorAll('.pr-slide'));
+    var dots = [].slice.call(document.querySelectorAll('#pr-dots .pr-dot')), n = cards.length;
+    var reduce = matchMedia('(prefers-reduced-motion: reduce)');
+    var i = 0, busy = false, timer = null, hold = false;
+    function paintDots(){ dots.forEach(function(d, k){ if (k === i) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); d.style.setProperty('--on', k === i ? '1' : '0'); }); }
+    function tampil(){
+      cards.forEach(function(c, k){
+        c.classList.add('pr-snap'); c.classList.remove('pr-out', 'pr-out-l', 'pr-drag'); c.style.transform = '';
+        c.setAttribute('data-depth', (k - i + n) % n);
+        if (k === i){ c.removeAttribute('inert'); c.removeAttribute('aria-hidden'); } else { c.setAttribute('inert', ''); c.setAttribute('aria-hidden', 'true'); }
+      });
+      void deck.offsetWidth;
+      cards.forEach(function(c){ c.classList.remove('pr-snap'); });
+      paintDots();
     }
-    /* indikator mengikuti geseran secara langsung; selama lewat kloning, posisi dijepit ke ujung terdekat */
-    var raf = 0;
-    function follow(){
-      raf = 0; var pos = Math.max(0, Math.min(n - 1, tr.scrollLeft / (tr.clientWidth || 1) - 1));
-      dots.forEach(function(d, k){ d.style.setProperty('--on', Math.max(0, 1 - Math.abs(pos - k)).toFixed(3)); });
-      var i = Math.round(pos); if (i !== cur && i >= 0 && i < n) paint(i);
+    function ganti(arah){   /* arah: 1 = kartu depan dilempar ke kanan (maju), -1 = ke kiri (mundur) */
+      if (busy || n < 2) return;
+      busy = true;
+      var lama = cards[i]; i = (i + arah + n) % n;
+      lama.classList.remove('pr-drag'); lama.style.transform = ''; lama.setAttribute('data-depth', '0'); lama.classList.add(arah > 0 ? 'pr-out' : 'pr-out-l');
+      setTimeout(function(){ tampil(); busy = false; }, reduce.matches ? 0 : 300);
     }
-    tr.addEventListener('scroll', function(){ if (!raf) raf = requestAnimationFrame(follow); }, { passive: true });
-    follow();
-    dots.forEach(function(d){ d.addEventListener('click', function(){ go(+d.getAttribute('data-i'), true); restart(); }); });
-    function visible(){ return !document.hidden && !tr.closest('[hidden]') && tr.clientWidth > 0; }
-    function restart(){ clearInterval(timer); if (reduce) return; timer = setInterval(function(){ if (!hold && visible()) go(cur + 1, true); }, 5000); }
-    ['pointerdown', 'focusin', 'mouseenter'].forEach(function(ev){ tr.addEventListener(ev, function(){ hold = true; }); });
-    ['pointerup', 'focusout', 'mouseleave'].forEach(function(ev){ tr.addEventListener(ev, function(){ hold = false; restart(); }); });
-    tr.addEventListener('keydown', function(e){ if (e.key === 'ArrowRight'){ e.preventDefault(); go(cur + 1, true); } else if (e.key === 'ArrowLeft'){ e.preventDefault(); go(cur - 1, true); } });
-    window.addEventListener('resize', function(){ tr.scrollTo({ left: (cur + 1) * tr.clientWidth, behavior: 'instant' }); });
-    restart();
+    function go(target){ if (busy || target === i) return; ganti((i + 1) % n === target ? 1 : -1); }
+    dots.forEach(function(d){ d.addEventListener('click', function(){ go(+d.getAttribute('data-i')); restart(); }); });
+    function visible(){ return !document.hidden && !deck.closest('[hidden]') && deck.clientWidth > 0; }
+    function restart(){ clearInterval(timer); if (reduce.matches) return; timer = setInterval(function(){ if (!hold && !busy && visible()) ganti(1); }, 5000); }
+    ['pointerdown', 'focusin', 'mouseenter'].forEach(function(ev){ deck.addEventListener(ev, function(){ hold = true; }); });
+    ['pointerup', 'focusout', 'mouseleave'].forEach(function(ev){ deck.addEventListener(ev, function(){ hold = false; restart(); }); });
+    deck.addEventListener('keydown', function(e){ if (e.key === 'ArrowRight'){ e.preventDefault(); ganti(1); restart(); } else if (e.key === 'ArrowLeft'){ e.preventDefault(); ganti(-1); restart(); } });
+    var d = null;
+    deck.addEventListener('pointerdown', function(e){ if (busy || (e.pointerType === 'mouse' && e.button)) return; d = { x: e.clientX, y: e.clientY, dx: 0, h: false, id: e.pointerId }; });
+    deck.addEventListener('pointermove', function(e){
+      if (!d || e.pointerId !== d.id) return;
+      var dx = e.clientX - d.x, dy = e.clientY - d.y;
+      if (!d.h){ if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy) * 1.3){ d.h = true; try { deck.setPointerCapture(e.pointerId); } catch(x){} } else return; }
+      d.dx = dx; var f = cards[i];
+      f.classList.add('pr-drag'); f.style.transform = 'translateX(' + dx + 'px) rotate(' + dx / 30 + 'deg)';
+    });
+    function lepas(e){
+      if (!d || e.pointerId !== d.id) return;
+      var dx = d.dx, h = d.h; d = null;
+      if (!h) return;
+      if (Math.abs(dx) > 60){ ganti(dx > 0 ? 1 : -1); restart(); return; }
+      var f = cards[i]; f.classList.remove('pr-drag'); f.style.transform = '';
+    }
+    deck.addEventListener('pointerup', lepas); deck.addEventListener('pointercancel', lepas);
+    tampil(); restart();
   })();
 
   /* Latihan: keterangan paket JFT dan Demo dihitung dari daftar paket (jumlah paket aktif, soal per paket, menit) */
