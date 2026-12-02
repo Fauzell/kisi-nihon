@@ -3387,6 +3387,13 @@ body.ovl-open{overflow:hidden}
   });
 
   /* #mb: pelajaran 6 langkah */
+  /* tingkat berpikir (Bloom revisi) dari kata kerja tujuan; pemetaan kasar, bukan data tersimpan */
+  function mdBloom(t){
+    var v = (/^Kamu bisa (\S+)/.exec(t) || [])[1] || '';
+    if (/^(menyebut|mengenali)/.test(v)) return 'Ingat (Remember)';
+    if (/^(menghitung|menentukan|memilih)/.test(v)) return 'Terapkan (Apply)';
+    return 'Pahami (Understand)';
+  }
   function mdPel(){ var b = mdBab(md.bab); return b && b.pelajaran ? b.pelajaran[md.pel] : null; }
   /* jawaban terjemahan dipasangkan per kalimat (Indonesia ↔ Jepang) bila jumlah kalimatnya sama: spatial contiguity (Mayer) */
   function mdJawab(su){
@@ -3402,7 +3409,7 @@ body.ovl-open{overflow:hidden}
     document.getElementById('mb-kicker').textContent = mdBuku(b.kode) + ' · Bab ' + mdNo(b.kode).bab;
     document.getElementById('mb-judul').textContent = p.judul;
     document.getElementById('mb-langkah').textContent = 'Langkah ' + (md.pel * MD_STEP.length + md.step + 1) + ' dari ' + b.pelajaran.length * MD_STEP.length;
-    document.getElementById('mb-nama').textContent = md.step === 3 && p.situasi && p.situasi.terjemah ? 'Terjemahkan' : MD_STEP[md.step];
+    document.getElementById('mb-nama').textContent = md.step === 3 && p.situasi && p.situasi.terjemah ? 'Terjemahkan' : md.step === 3 && md.bidang !== 'JFT' ? 'Contoh bekerja' : MD_STEP[md.step];
     document.getElementById('mb-bar').style.width = (100 * (md.pel * MD_STEP.length + md.step + 1) / (b.pelajaran.length * MD_STEP.length)) + '%';
     var h = '';
     if (md.step === 0){
@@ -3410,7 +3417,8 @@ body.ovl-open{overflow:hidden}
         + (b.fungsi ? '<div class="md-fungsi"><p class="md-muted">Untuk apa bentuk ini?</p><p data-no-i18n><b>' + mdBold(b.fungsi[0]) + '</b></p><ul data-no-i18n>' + b.fungsi[1].map(function(t){ return '<li>' + mdBold(t) + '</li>'; }).join('') + '</ul></div>' : '')
         + (b.daftar ? '<p class="md-muted">Perubahan bentuk di bab ini</p><ul class="md-daftar" data-no-i18n>' + b.daftar.map(function(x){ return '<li><span lang="ja">' + vkFuri(x[0]) + '</span><small>' + esc(x[1]) + '</small></li>'; }).join('') + '</ul><p class="md-hint">Cara mengubahnya dijelaskan di langkah 3.</p>' : '')
         + (b.tujuan !== p.tujuan ? '<p class="md-muted">Bab ini</p><p data-no-i18n>' + esc(b.tujuan) + '</p>' : '')
-        + (b.perlu && b.perlu.length ? '<p class="md-muted">Pelajari dulu</p><ul class="md-perlu" data-no-i18n>' + b.perlu.map(function(k){ var x = mdBab(k), pr = mdProg()[mdPK(k)] || {}; return x ? '<li>' + esc(mdBuku(k) + ' · Bab ' + mdNo(k).bab + ' · ' + x.judul) + (pr.tuntas ? ' ✓' : '') + '</li>' : ''; }).join('') + '</ul>' : '');
+        + (b.perlu && b.perlu.length ? '<p class="md-muted">Pelajari dulu</p><ul class="md-perlu" data-no-i18n>' + b.perlu.map(function(k){ var x = mdBab(k), pr = mdProg()[mdPK(k)] || {}; return x ? '<li>' + esc(mdBuku(k) + ' · Bab ' + mdNo(k).bab + ' · ' + x.judul) + (pr.tuntas ? ' ✓' : '') + '</li>' : ''; }).join('') + '</ul>' : '')
+        + (md.bidang !== 'JFT' ? '<p class="md-muted">Tingkat berpikir</p><p>' + mdBloom(p.tujuan) + '</p><p class="md-hint">Isi bab ini belum diperiksa penutur Jepang atau praktisi bidangnya.</p>' : '');
     } else if (md.step === 1){
       var kata = b.kata.filter(function(x){ return p.istilah.indexOf(x[0] || x[1]) >= 0; });
       var kw = function(x){ var k = p.kk && p.kk[x[0] || x[1]]; return '<div class="md-kw" data-no-i18n><span class="w" lang="ja">' + mdWord(x) + '</span><span class="m">' + esc(x[2]) + '</span>' + (k && k[1] ? '<p class="x" lang="ja">' + vkFuri(k[1]) + '</p>' : '') + '<p class="x">' + esc(x[3]) + '</p></div>'; };
@@ -3430,7 +3438,7 @@ body.ovl-open{overflow:hidden}
       var su = p.situasi;
       h = (su.kalimat
         ? '<div class="md-tr"><p class="md-hint">Terjemahkan ke bahasa Jepang</p>' + (su.konteks ? '<p class="md-tr-k"><b>Situasi:</b> <span data-no-i18n>' + mdBold(su.konteks) + '</span></p>' : '') + '<p class="md-tr-s" data-no-i18n>' + mdBold(su.kalimat) + '</p>' + (su.kata ? '<p class="md-tr-k"><b>Kata yang bisa dipakai</b></p><ul class="md-tr-kata" data-no-i18n>' + su.kata.map(function(k){ return '<li><span lang="ja">' + vkFuri(k[0]) + '</span><small>' + esc(k[1]) + '</small></li>'; }).join('') + '</ul>' : '') + (su.petunjuk ? '<p class="md-tr-k"><b>Petunjuk:</b> pakai <span data-no-i18n>' + mdBold(su.petunjuk) + '</span></p>' : '') + (md.lihat ? '' : '<p class="md-hint">Susun kalimatnya di kepala atau tulis di kertas, lalu cocokkan.</p>') + '</div>'
-        : '<p data-no-i18n>' + mdBold(su.tanya) + '</p>') + (md.lihat
+        : '<p data-no-i18n>' + mdBold(su.tanya) + '</p>') + (md.lihat || md.bidang !== 'JFT'
         ? '<div class="md-ans"><b>Jawaban</b>' + mdJawab(su) + '<b>Alasannya</b><span data-no-i18n>' + mdBold(p.situasi.alasan) + '</span></div>'
         : '<button type="button" class="btn ghost" id="mb-lihat">Lihat jawaban</button>');
     } else if (md.step === 4){
