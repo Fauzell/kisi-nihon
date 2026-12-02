@@ -1,7 +1,7 @@
 {
- "_catatan": "Modul 農業・畜産 · Peternakan (pertanian). Materi berbayar: SENGAJA di luar web/. Ditulis ulang total oleh Tim KISI NIHON dari buku Dewan Pertanian Nasional (全国農業会議所) 畜産農業全般 versi bahasa Indonesia, Ver1.0, Oktober 2019; buku itu hanya acuan topik dan fakta, kalimat dan soal dibuat sendiri (tabel dan contoh soal buku tidak disalin). Struktur 3 buku mengikuti 3 bagian buku. Tujuan terukur dan rancangan: docs/rencana-modul-peternakan.md. Furigana: 漢字{かな}. Istilah kunci belum punya berkas istilah (konten/ssw/chikusan-istilah.js belum dibuat). PERLU DICEK (fakta peternakan, angka, bahasa Jepang).",
- "bidang": "農業・畜産",
- "nama": "Peternakan (Pertanian)",
+ "_catatan": "Modul 農業 (jalur 畜産) · Peternakan. Materi berbayar: SENGAJA di luar web/. Ditulis ulang total oleh Tim KISI NIHON dari buku Dewan Pertanian Nasional (全国農業会議所) 畜産農業全般 versi bahasa Indonesia, Ver1.0, Oktober 2019; buku itu hanya acuan topik dan fakta, kalimat dan soal dibuat sendiri (tabel dan contoh soal buku tidak disalin). Struktur 3 buku mengikuti 3 bagian buku. Tujuan terukur dan rancangan: docs/rencana-modul-peternakan.md. Furigana: 漢字{かな}. Istilah kunci: konten/ssw/chikusan-istilah.js (137 istilah, belum lewat SOP korpus). PERLU DICEK (fakta peternakan, angka, bahasa Jepang).",
+ "bidang": "農業",
+ "nama": "Pertanian: Peternakan",
  "buku": {
   "A": [
    "畜産の種類",
@@ -568,7 +568,7 @@
      ],
      "poin": [
       "**Estrus tiap ±21 hari** (sapi dan babi). Tanda: sapi gelisah, nafsu makan dan susu turun, melenguh, lendir keluar, vulva merah dan bengkak. **Tanda pasti = standing estrus**: diam saat dinaiki sapi lain. Amati terutama subuh dan malam.",
-      "**Inseminasi buatan (人工授精)** memakai sperma beku dan tidak boleh terlewat. Pembuahan dicek dengan tes kehamilan (妊娠鑑定). Transplantasi embrio ke sapi perah juga mulai umum.",
+      "**Inseminasi buatan (人工授精)** memakai sperma beku dan tidak boleh terlewat. Pembuahan dicek dengan tes kehamilan (妊娠鑑定). Transfer embrio (受精卵移植) juga makin populer.",
       "**Saat melahirkan:** bantu hanya bila sulit (難産), jaga agar saluran lahir tidak luka atau terinfeksi; plasenta (後産) keluar dalam ±6 jam; pindahkan pedet ke alas yang kering. Bobot lahir: sapi perah ±45 kg, Wagyu ±28–30 kg."
      ],
      "situasi": {

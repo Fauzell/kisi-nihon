@@ -65,3 +65,21 @@ Status: **nama teori saja, kutipan lengkap belum diverifikasi** (aturan: tidak m
 2. Jalankan `node tools/modul-pilot.mjs konten/ssw/chikusan-modul.json konten/ssw/chikusan-istilah.js,konten/ssw/umum-istilah.js web/assets/kosakata-modul-chikusan.js VK_MODUL_CK` (pilot C1).
 3. Daftarkan di `MD_FILES`, `MD_JUDUL`, `MD_JUMLAH` (`web/index.html`), `tools/pratinjau.mjs`, `tools/seed-modul.mjs`, dan produk akses.
 4. Soal latihan (di luar permintaan ini).
+
+## Laporan QA (tahap 7 skill EBLA, 2 Des 2026)
+
+Pemeriksa: penulis sendiri (bukan pemeriksa terpisah), jadi **bukan pemeriksaan independen**. Pemeriksaan otomatis: `modul-pilot` (struktur, furigana), `cek-istilah` (137 istilah), `npm run build` (jumlah bab = `MD_JUMLAH`), uji browser halaman Modul dan pelajaran C1.
+
+| ID | Lokasi | Masalah | Keparahan | Perbaikan |
+| --- | --- | --- | --- | --- |
+| Q1 | B5 poin 2 | "Transplantasi embrio ke sapi perah" lebih spesifik dari sumber | minor | Diganti "Transfer embrio juga makin populer" (sudah) |
+| Q2 | Semua istilah Jepang | Tidak bisa dicocokkan dengan teks Jepang buku (hanya versi Indonesia) | mayor | Ditandai PERLU DICEK |
+| Q3 | A2, B4 | Kolostrum "min. 3 hari" (sapi perah) vs "2–3 hari" (Wagyu) di sumber | minor | Dua angka dipertahankan per jenis sapi, jangan disatukan |
+| Q4 | Seluruh modul | Belum diuji ke pembelajar; tidak ada klaim efektivitas | catatan | Tidak ada klaim |
+
+Keputusan: **lulus secara internal**, tanpa temuan kritis, dengan catatan belum dicek manusia (peternak berbahasa Jepang) dan belum diuji ke pembelajar.
+
+## Status unggah (2 Des 2026)
+
+Produk akses: **`ssw:nougyou`** (1 akses untuk bidang 農業; sekarang isinya jalur 畜産; jalur 耕種 nanti ditambah ke produk yang sama). Terpasang di halaman Modul sebagai **Pertanian · 農業** (pilot gratis: C1), Latihan/Profil (nama akses), admin, `supabase/admin.sql`, `supabase/pembayaran.sql`, `tools/seed-modul.mjs`, `tools/pratinjau.mjs`.
+Yang masih perlu dijalankan pemilik: ulang `supabase/admin.sql` dan `supabase/pembayaran.sql` (ingat: `pembayaran.sql` mengosongkan `payment_config`), lalu `node tools/seed-modul.mjs` di VPS untuk mengirim 18 bab berbayar. `paket2` masih tetap Penerbangan + Perawatan Mobil (belum ada pilihan bidang).
