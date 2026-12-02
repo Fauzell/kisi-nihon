@@ -322,9 +322,14 @@ window.KN_DATA = function(tr){
     ['Skor simulasi dan kosakata yang sudah kamu kuasai akan tampil di sini setelah akun tersambung ke server.','アカウントがサーバーにつながると、模擬試験のスコアと覚えた語彙がここに表示されます。','Your mock test scores and mastered vocabulary will appear here once your account is connected to the server.'],
     ['Pengaturan','設定','Settings'], ['Indonesia','インドネシア語','Indonesian'], ['Notifikasi','通知','Notifications'], ['Pilihan bahasa','言語の選択','Language choice'],
     ['Lihat semua','すべて見る','See all'], ['Memuat...','読み込み中…','Loading...'],
-    ['Tidak ada notifikasi baru.','新しい通知はありません。','No new notifications.'],
-    ['Hal yang perlu kamu selesaikan, dari ujian yang belum kelar sampai pembayaran yang masih menunggu.','終わっていない試験や未払いの支払いなど、やるべきことです。','Things you still need to finish, from unfinished exams to pending payments.'],
-    ['Tidak ada notifikasi. Semua ujian dan pembayaranmu sudah beres.','通知はありません。試験と支払いはすべて片付いています。','No notifications. All your exams and payments are up to date.'],
+    ['Ujian, bab, dan pesanan yang belum selesai ada di sini.','終わっていない試験・章・注文はここに表示されます。','Unfinished exams, chapters, and orders show up here.'],
+    ['Semua beres. Belum ada yang perlu dilanjutkan.','すべて完了。続けるものはありません。','All clear. Nothing to continue.'],
+    ['Ujianmu belum selesai','試験がまだ終わっていません','Your exam is unfinished'], ['Ada bab yang belum tuntas','まだ終わっていない章があります','You have an unfinished chapter'], ['Pesananmu belum dibayar','注文がまだ支払われていません','Your order is unpaid'],
+    ['Lanjut ujian','試験を続ける','Continue exam'], ['Lanjut belajar','学習を続ける','Continue studying'], ['Cek pesanan','注文を確認','Check order'],
+    ['Tandai semua dibaca','すべて既読にする','Mark all as read'], ['Belum dibaca','未読','Unread'],
+    ['Dimulai','開始','Started'], ['Terakhir dibuka','最終閲覧','Last opened'], ['Dibuat','作成','Created'],
+    ['dari','/','of'], ['bab selesai','章完了','chapters done'], ['kata dikuasai','語習得','words mastered'],
+    ['baru saja','たった今','just now'], ['menit lalu','分前','min ago'], ['jam lalu','時間前','h ago'], ['hari lalu','日前','d ago'],
     ['Bantuan dan akun','ヘルプとアカウント','Help and account'], ['Tanya admin','管理者に質問','Ask the admin'], ['Syarat dan privasi','利用規約とプライバシー','Terms and privacy'], ['Keluar','ログアウト','Log out'],
 
     // --- simulasi JFT: menu & aturan ---

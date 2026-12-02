@@ -671,9 +671,25 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .notif-pop:popover-open{display:block}
 .notif-pop-h{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:var(--s-3);padding:var(--s-3) var(--s-4);border-bottom:1px solid var(--line);background:var(--card);font:800 var(--t-sm) var(--f-head)}
 .notif-pop-h a{font:600 var(--t-xs) var(--f-body);color:var(--acc);text-decoration:none}
-.notif-item{display:block;padding:var(--s-3) var(--s-4);border-top:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:var(--t-sm)}
+.notif-pop-r{display:flex;align-items:center;gap:var(--s-2)}
+.notif-pop-r a,.notif-all{white-space:nowrap}
+.notif-all{min-height:var(--tap);padding:0 var(--s-1);border:0;background:transparent;color:var(--acc);font:600 var(--t-xs) var(--f-body);cursor:pointer}
+.notif-bar{display:flex;justify-content:flex-end;margin-bottom:calc(var(--s-2) * -1)}
+.notif-item{display:grid;gap:var(--s-2);padding:var(--s-3) var(--s-4);border-top:1px solid var(--line);color:var(--ink);font-size:var(--t-sm)}
 .notif-item:first-child{border-top:0}
+.notif-body{display:flex;align-items:flex-start;gap:var(--s-2);cursor:pointer}
+.notif-dot{flex:none;width:var(--s-2);height:var(--s-2);margin-top:var(--s-2);border-radius:50%;background:transparent}
+.notif-item[data-unread] .notif-dot{background:var(--red)}
+.notif-t{display:block;font-weight:400;color:var(--muted)}
+.notif-item[data-unread] .notif-t{font-weight:800;color:var(--ink)}
 .notif-item small{display:block;color:var(--muted);font-size:var(--t-xs);margin-top:2px}
+.notif-act{display:flex;align-items:center;gap:var(--s-2);padding-left:calc(var(--s-2) * 2)}
+.notif-go{display:inline-flex;align-items:center;min-height:var(--tap);padding:0 var(--s-4);border-radius:var(--r-1);background:var(--ink);color:var(--bg);font:700 var(--t-sm) var(--f-body);text-decoration:none}
+.notif-item[data-unread] .notif-go{background:var(--red);color:var(--on-red)}
+.notif-x{min-height:var(--tap);padding:0 var(--s-3);border:0;border-radius:var(--r-1);background:transparent;color:var(--muted);font:600 var(--t-sm) var(--f-body);cursor:pointer}
+.notif-x:hover{color:var(--bad)}
+.notif-out{opacity:0;transform:translateX(var(--s-4))}
+@media (prefers-reduced-motion: no-preference){.notif-item{transition:opacity .2s ease-out,transform .2s ease-out}}
 .notif-empty{padding:var(--s-5) var(--s-4);text-align:center;color:var(--muted);font-size:var(--t-sm)}
 .ovl-step{margin:0;font:700 var(--t-xs)/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
 .ck-qr{display:block;width:200px;height:200px;margin:0 auto;border-radius:var(--r-2)}
@@ -700,6 +716,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .pf-pct{font:800 var(--t-lg) var(--f-head);color:var(--ink)}
 .pf-bar{display:block;height:6px;margin-top:var(--s-2);border-radius:var(--r-pill);background:var(--line);overflow:hidden}
 .pf-bar i{display:block;height:100%;background:var(--good)}
+.ms{display:block}
+.ms .pf-bar{height:var(--s-1);margin-bottom:var(--s-1)}
 .au-admin{align-self:center;min-height:var(--tap);display:inline-flex;align-items:center;font:600 var(--t-sm) var(--f-body);color:var(--acc)}
 
 /* ---------- Halaman latihan ---------- */
@@ -935,7 +953,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
        (ujian belum selesai di localStorage kn-sim, pembayaran pending dari kisiAkun.riwayatBayar()),
        bukan log server baru. "Lihat semua" ke halaman #no (sama isinya, daftar penuh, bukan popover). -->
   <div id="notif-pop" popover class="notif-pop" aria-label="Notifikasi">
-    <div class="notif-pop-h"><b>Notifikasi</b><a href="#no">Lihat semua</a></div>
+    <div class="notif-pop-h"><b>Notifikasi</b><span class="notif-pop-r"><button type="button" class="notif-all" hidden>Tandai semua dibaca</button><a href="#no">Lihat semua</a></span></div>
     <div id="notif-pop-list"></div>
   </div>
   <header class="app-head">
@@ -1472,9 +1490,10 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     <section class="page-title">
       <span class="kicker">Profil</span>
       <h1>Notifikasi</h1>
-      <p>Hal yang perlu kamu selesaikan, dari ujian yang belum kelar sampai pembayaran yang masih menunggu.</p>
+      <p>Ujian, bab, dan pesanan yang belum selesai ada di sini.</p>
     </section>
 
+    <div class="notif-bar"><button type="button" class="notif-all" hidden>Tandai semua dibaca</button></div>
     <div class="panel pf-list" id="no-list"></div>
 
     <div class="app-copy">© KISI NIHON · <span lang="ja">日本語学習・試験対策</span></div>
@@ -1908,8 +1927,9 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     hub.hidden = view !== 'hub'; latihan.hidden = view !== 'latihan'; masuk.hidden = view !== 'masuk'; profil.hidden = view !== 'profil'; ubahprofil.hidden = view !== 'ubah'; syarat.hidden = view !== 'syarat'; paket.hidden = view !== 'paket'; riwayatbayar.hidden = view !== 'riwayatbayar'; notifhalaman.hidden = view !== 'notifhalaman';
     mdList.hidden = view !== 'modul'; mdGh.hidden = view !== 'modulgh'; mdBaca.hidden = view !== 'modulbaca';
     if (view === 'profil' || view === 'ubah') { pfPaint(); streakPaint(); }
+    if (view === 'hub' || view === 'modul') { try { msPaint(); } catch(e){} }
     if (view === 'riwayatbayar') rpPaint();
-    if (view === 'notifhalaman') notifRender(document.getElementById('no-list'), 'Tidak ada notifikasi. Semua ujian dan pembayaranmu sudah beres.');
+    if (view === 'notifhalaman') notifRender(document.getElementById('no-list'), 'Semua beres. Belum ada yang perlu dilanjutkan.');
     var _app = (view === 'beranda' || view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat' || view === 'paket' || view === 'riwayatbayar' || view === 'notifhalaman' || view.indexOf('modul') === 0);
     document.body.classList.toggle('app', _app); tinjauTampil();
     if (view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat' || view === 'paket' || view === 'riwayatbayar' || view === 'notifhalaman' || view.indexOf('modul') === 0) window.scrollTo({ top: 0, behavior: 'instant' });
@@ -1949,7 +1969,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       var jp = it.querySelector('small[lang="ja"]'), kode = it.getAttribute('href') === 'x/' ? 'jft'
         : Object.keys(AK_BIDANG).filter(function(k){ return jp && AK_BIDANG[k] === jp.textContent; })[0];
       if (!kode || own.indexOf(kode) < 0) return;
-      it.classList.remove('locked'); it.setAttribute('href', kode === 'jft' ? 'x/' : '#m');
+      it.classList.remove('locked'); it.setAttribute('href', kode === 'jft' ? 'x/' : '#m'); it.setAttribute('data-ms', kode);
       it.querySelector('.vk-ico').innerHTML = kode === 'jft' ? ikJft : MD_TAS;
       var pill = it.querySelector('.pill'); pill.textContent = 'Dimiliki'; pill.className = 'pill on';
       al.appendChild(it);
@@ -1957,10 +1977,11 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     [].slice.call(document.querySelectorAll('#md-gratis [data-md]')).forEach(function(a){
       var k = Object.keys(AK_BIDANG).filter(function(x){ return AK_BIDANG[x] === a.getAttribute('data-md'); })[0];
       if (!k || own.indexOf(k) < 0) return;
-      a.querySelector('.pill').textContent = 'Buka';
+      a.querySelector('.pill').textContent = 'Buka'; a.setAttribute('data-ms', k);
       document.getElementById('md-milik').appendChild(a);
       document.getElementById('md-milik-sec').hidden = false;
     });
+    msPaint();
   }
   /* admin: tinjau situs sebagai pengguna berbayar atau gratis (server yang menentukan akses, lihat admin_mode di supabase/admin.sql) */
   var tjMode = null;
@@ -2053,12 +2074,9 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     function baris(nama, p){
       return {p: p, h: '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + nama + '</span><span class="pf-bar" aria-hidden="true"><i style="width:' + p + '%"></i></span></span><span class="pf-v pf-pct" data-no-i18n>' + p + '%</span></div>'};
     }
-    var P = mdProg(), own = akList(), rows = [];
+    var own = akList(), rows = [];
     Object.keys(MD_JUMLAH).forEach(function(b){
-      var jml = MD_JUMLAH[b], selesai = 0, ada = false;
-      Object.keys(P).forEach(function(k){
-        if (b === '航空' ? k.indexOf(':') < 0 : k.indexOf(b + ':') === 0){ ada = true; if (P[k] && P[k].tuntas) selesai++; }
-      });
+      var jml = MD_JUMLAH[b], sl = mdSelesai(b), selesai = sl.n, ada = sl.ada;
       var milik = Object.keys(AK_BIDANG).filter(function(x){ return AK_BIDANG[x] === b && own.indexOf(x) >= 0; }).length;
       if (!ada && !milik) return;
       rows.push(baris(esc(T('Modul') + ' ' + MD_JUDUL[b][0]), pct(Math.min(selesai, jml), jml)));
@@ -2135,51 +2153,120 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   /* Notifikasi (2 Des 2026, permintaan pemilik): diturunkan dari data yang sudah ada, bukan log server
      baru. Dipakai bersama oleh popover Beranda (#notif-pop) dan halaman penuh #no (lihat markup/CSS
      di dekat #ck-ovl dan komentar HTML di atas #notif-pop). */
-  function notifList(){
-    var items = [], HARI30 = 30 * 86400000;
+  /* Status baca/hapus (2 Des 2026, permintaan pemilik "tandai belum dibaca dan sudah dibaca", "lanjut dan hapus"):
+     disimpan di perangkat (localStorage kisi-notif = {baca:{kunci:waktu}, hapus:{kunci:waktu}}), tanpa tabel baru.
+     Kunci membawa identitas sumber (sesi ujian, bab+waktu buka, id pesanan) supaya kejadian baru muncul lagi
+     sebagai belum dibaca. Hapus = sembunyikan notifikasi saja (tidak membatalkan pesanan, tidak menghapus progres).
+     Copy mengikuti skill copywriting-apple. */
+  var NF_KEY = 'kisi-notif', NF_HARI30 = 30 * 86400000, nfHosts = [], nfRaw = [];
+  function nfT(s){ return window.KN ? KN.t(s) : s; }
+  function nfState(){
+    var s = {}; try { s = JSON.parse(localStorage.getItem(NF_KEY)) || {}; } catch(e){}
+    s.baca = s.baca || {}; s.hapus = s.hapus || {}; return s;
+  }
+  function nfSave(s){ try { localStorage.setItem(NF_KEY, JSON.stringify(s)); } catch(e){} }
+  function nfAgo(ts){
+    var m = Math.floor((Date.now() - ts) / 60000);
+    if (m < 1) return nfT('baru saja');
+    if (m < 60) return m + ' ' + nfT('menit lalu');
+    if (m < 1440) return Math.floor(m / 60) + ' ' + nfT('jam lalu');
+    return Math.floor(m / 1440) + ' ' + nfT('hari lalu');
+  }
+  function nfUrut(a){ return a.sort(function(x, y){ return y.ts - x.ts; }); }
+  function nfLocal(){
+    var items = [], now = Date.now();
     /* permintaan pemilik 2 Des 2026: notifikasi berhenti muncul setelah 30 hari (basi), walau
        ujian/pesanan/bab modul itu sendiri masih belum selesai di data aslinya. */
     try {
       var sim = JSON.parse(localStorage.getItem('kn-sim'));
-      if (sim && sim.p && sim.t0 && (Date.now() - sim.t0) < HARI30) items.push({ t: 'Simulasi JFT belum selesai', s: sim.p, href: 'x/' });
+      if (sim && sim.p && sim.t0 && (now - sim.t0) < NF_HARI30) items.push({ k: 'sim:' + sim.t0, ts: sim.t0, t: 'Ujianmu belum selesai', s: sim.p + ' · ' + nfT('Dimulai') + ' ' + nfAgo(sim.t0), a: 'Lanjut ujian', href: 'x/' });
     } catch(e){}
     try {
-      var mprog = JSON.parse(localStorage.getItem('kisi-modul')) || {};
-      var adaModul = Object.keys(mprog).some(function(k){
-        var p = mprog[k]; return p && p.buka && !p.tuntas && p.t && (Date.now() - p.t) < HARI30;
+      var mprog = JSON.parse(localStorage.getItem('kisi-modul')) || {}, best = null;
+      Object.keys(mprog).forEach(function(k){
+        var p = mprog[k];
+        if (p && p.buka && !p.tuntas && p.t && (now - p.t) < NF_HARI30 && (!best || p.t > best.t)) best = { k: k, t: p.t };
       });
-      if (adaModul) items.push({ t: 'Ada bab modul belum tuntas', s: 'Lanjutkan belajarmu', href: '#m' });
+      if (best) items.push({ k: 'modul:' + best.k + ':' + best.t, ts: best.t, t: 'Ada bab yang belum tuntas', s: nfT('Terakhir dibuka') + ' ' + nfAgo(best.t), a: 'Lanjut belajar', href: '#m' });
     } catch(e){}
-    if (window.KISI_PROTOTIPE || !window.kisiAkun || !kisiAkun.punyaToken()) return Promise.resolve(items);
+    return items;
+  }
+  function notifList(){
+    var items = nfLocal(), now = Date.now();
+    if (window.KISI_PROTOTIPE || !window.kisiAkun || !kisiAkun.punyaToken()) return Promise.resolve(nfUrut(items));
     return kisiAkun.riwayatBayar().then(function(rows){
       (rows || []).filter(function(r){
-        return r.status === 'pending' && (Date.now() - new Date(r.created_at).getTime()) < HARI30;
+        return r.status === 'pending' && (now - new Date(r.created_at).getTime()) < NF_HARI30;
       }).forEach(function(r){
-        items.push({ t: 'Pembayaran menunggu', s: PF_KODE_NAMA[r.kode] || r.kode, href: '#rp' });
+        var ts = new Date(r.created_at).getTime();
+        items.push({ k: 'bayar:' + r.id, ts: ts, t: 'Pesananmu belum dibayar', s: (PF_KODE_NAMA[r.kode] || r.kode) + ' · ' + nfT('Dibuat') + ' ' + nfAgo(ts), a: 'Cek pesanan', href: '#rp' });
       });
-      return items;
+      return nfUrut(items);
     });
   }
-  function notifRender(host, emptyText){
-    host.innerHTML = '<p class="notif-empty">Memuat...</p>';
-    notifList().then(function(items){
-      var badge = document.getElementById('notif-badge');
-      if (badge){ badge.hidden = !items.length; if (items.length) badge.textContent = items.length; }
-      if (!items.length){ host.innerHTML = '<p class="notif-empty">' + esc(emptyText) + '</p>'; return; }
-      host.innerHTML = items.map(function(it){
-        return '<a class="notif-item" href="' + it.href + '" data-no-i18n>' + esc(it.t) + '<small>' + esc(it.s) + '</small></a>';
+  /* daftar tampilan = daftar mentah dikurangi yang dihapus; kunci status > 30 hari dibuang */
+  function nfView(){
+    var st = nfState(), now = Date.now(), ch = false;
+    ['baca', 'hapus'].forEach(function(g){ Object.keys(st[g]).forEach(function(k){ if (now - st[g][k] > NF_HARI30){ delete st[g][k]; ch = true; } }); });
+    if (ch) nfSave(st);
+    return nfRaw.filter(function(it){ return !st.hapus[it.k]; }).map(function(it){ it.unread = !st.baca[it.k]; return it; });
+  }
+  function nfBadge(){
+    var un = nfView().filter(function(i){ return i.unread; }).length;
+    var badge = document.getElementById('notif-badge'), btn = document.getElementById('notif-btn');
+    if (badge){ badge.hidden = !un; if (un) badge.textContent = un; }
+    if (btn) btn.setAttribute('aria-label', nfT('Notifikasi') + (un ? ', ' + un + ' ' + nfT('belum dibaca') : ''));
+    [].slice.call(document.querySelectorAll('.notif-all')).forEach(function(b){ b.hidden = !un; });
+  }
+  function nfPaint(){
+    var v = nfView();
+    nfBadge();
+    nfHosts.forEach(function(h){
+      if (!v.length){ h[0].innerHTML = '<p class="notif-empty">' + esc(nfT(h[1])) + '</p>'; return; }
+      h[0].innerHTML = v.map(function(it){
+        return '<div class="notif-item" data-no-i18n data-k="' + esc(it.k) + '"' + (it.unread ? ' data-unread' : '') + '>'
+          + '<div class="notif-body"><i class="notif-dot" aria-hidden="true"></i><span><span class="notif-t">' + (it.unread ? '<span class="sr-only">' + esc(nfT('Belum dibaca')) + '. </span>' : '') + esc(nfT(it.t)) + '</span><small>' + esc(it.s) + '</small></span></div>'
+          + '<div class="notif-act"><a class="notif-go" href="' + it.href + '">' + esc(nfT(it.a)) + '</a><button type="button" class="notif-x">' + esc(nfT('Hapus')) + '</button></div></div>';
       }).join('');
     });
   }
+  /* ujian dan bab (data lokal) tampil seketika; pesanan menyusul begitu server menjawab */
+  function nfRefresh(){
+    nfRaw = nfUrut(nfLocal()); nfPaint();
+    notifList().then(function(items){ nfRaw = items; nfPaint(); }).catch(function(){});
+  }
+  function notifRender(host, emptyText){
+    if (!nfHosts.some(function(h){ return h[0] === host; })) nfHosts.push([host, emptyText]);
+    if (!host.firstChild) host.innerHTML = '<p class="notif-empty">' + esc(nfT('Memuat...')) + '</p>';
+    nfRefresh();
+  }
+  document.addEventListener('click', function(e){
+    var x = e.target.closest('.notif-x, .notif-go, .notif-all, .notif-body'); if (!x) return;
+    var st = nfState(), now = Date.now();
+    if (x.classList.contains('notif-all')){ nfView().forEach(function(i){ st.baca[i.k] = now; }); nfSave(st); nfPaint(); return; }
+    var item = x.closest('.notif-item'); if (!item) return;
+    var k = item.getAttribute('data-k');
+    if (x.classList.contains('notif-body')){ item.querySelector('.notif-go').click(); return; }
+    if (x.classList.contains('notif-x')){
+      st.hapus[k] = now; nfSave(st); nfBadge(); item.classList.add('notif-out');
+      setTimeout(nfPaint, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 200);
+      return;
+    }
+    st.baca[k] = now; nfSave(st); nfBadge();   /* Lanjut: tandai dibaca, lalu tautan berjalan seperti biasa */
+    var pop = document.getElementById('notif-pop');
+    if (pop && pop.hidePopover && pop.matches(':popover-open')) pop.hidePopover();
+  });
   (function(){
     var btn = document.getElementById('notif-btn'), pop = document.getElementById('notif-pop'); if (!btn || !pop) return;
-    notifRender(document.getElementById('notif-pop-list'), 'Tidak ada notifikasi baru.');
-    setInterval(function(){ notifRender(document.getElementById('notif-pop-list'), 'Tidak ada notifikasi baru.'); }, 30000);
+    var NF_KOSONG = 'Semua beres. Belum ada yang perlu dilanjutkan.';
+    notifRender(document.getElementById('notif-pop-list'), NF_KOSONG);
+    setInterval(function(){ notifRender(document.getElementById('notif-pop-list'), NF_KOSONG); }, 30000);
+    pop.addEventListener('click', function(e){ if (e.target.closest('.notif-pop-h a') && pop.hidePopover) pop.hidePopover(); });
     /* anchored popover: posisi dipaku dekat tombol lonceng (bukan di tengah layar) lewat JS,
        karena dukungan CSS anchor-positioning (anchor()) belum merata di semua browser sistem. */
     pop.addEventListener('beforetoggle', function(e){
       if (e.newState !== 'open') return;
-      notifRender(document.getElementById('notif-pop-list'), 'Tidak ada notifikasi baru.');
+      notifRender(document.getElementById('notif-pop-list'), NF_KOSONG);
       var r = btn.getBoundingClientRect();
       pop.style.top = (r.bottom + 8) + 'px';
       pop.style.right = Math.max(8, innerWidth - r.right) + 'px';
@@ -2797,6 +2884,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     r[3] = h; m[k] = r;
     try { localStorage.setItem(VK_MKEY, JSON.stringify(m)); } catch(e){}
     if (window.kisiAkun) kisiAkun.simpanKosakata();
+    msPaint();
   }
   /* antrean: kata yang sudah dikuasai diletakkan paling belakang supaya kata baru dan yang belum kuat muncul lebih dulu */
   function vkAntrean(pool){
@@ -2961,8 +3049,35 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   function mdPK(kode){ return md.bidang === '航空' ? kode : md.bidang + ':' + kode; }
   var MD_LOCK = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
   function mdProg(){ try { return JSON.parse(localStorage.getItem(MD_KEY)) || {}; } catch(e){ return {}; } }
+  /* Penguasaan materi yang dimiliki (2 Des 2026, permintaan pemilik "informasi penguasaan materi yg aksesnya
+     dimiliki"): bab tuntas per bidang; JFT ditambah kata N5+N4 yang dikuasai (deret >= VK_KUASAI). Istilah modul
+     SSW tidak dilacak per kata (hanya per bab), jadi bidang SSW hanya menampilkan bab. Tampil di baris materi
+     yang dimiliki (menu Modul dan Latihan) lewat atribut data-ms="<kode akses>" + msPaint(). */
+  function mdSelesai(b){
+    var P = mdProg(), n = 0, ada = false;
+    Object.keys(P).forEach(function(k){
+      if (b === '航空' ? k.indexOf(':') < 0 : k.indexOf(b + ':') === 0){ ada = true; if (P[k] && P[k].tuntas) n++; }
+    });
+    return { n: n, ada: ada };
+  }
+  function msPaint(){
+    [].slice.call(document.querySelectorAll('[data-ms]')).forEach(function(el){
+      var kode = el.getAttribute('data-ms'), b = AK_BIDANG[kode], jml = MD_JUMLAH[b], t = el.querySelector('.t');
+      if (!jml || !t) return;
+      var s = Math.min(mdSelesai(b).n, jml), pct = Math.round(s / jml * 100);
+      var txt = s + ' ' + nfT('dari') + ' ' + jml + ' ' + nfT('bab selesai');
+      if (kode === 'jft'){
+        var m = vkMap(), dk = 0;
+        VK.forEach(function(it){ if ((it.l === 5 || it.l === 4) && (m[vkHash(it)] || [0])[0] >= VK_KUASAI) dk++; });
+        txt += ' · ' + dk + ' ' + nfT('kata dikuasai');
+      }
+      var box = el.querySelector('.ms');
+      if (!box){ box = document.createElement('span'); box.className = 'ms'; box.setAttribute('data-no-i18n', ''); t.appendChild(box); }
+      box.innerHTML = '<span class="pf-bar" aria-hidden="true"><i style="width:' + pct + '%"></i></span><small>' + esc(txt) + '</small>';
+    });
+  }
   /* kemajuan per bab: buka (pernah dibuka), skor (selesai sampai ringkasan), tuntas (cek >= 80%); nilai baru digabung */
-  function mdProgSet(k, v){ var p = mdProg(); p[k] = Object.assign({}, p[k], v); try { localStorage.setItem(MD_KEY, JSON.stringify(p)); } catch(e){} if (window.kisiAkun) kisiAkun.simpanModul(); if (v.skor) streakCatat(); }
+  function mdProgSet(k, v){ var p = mdProg(); p[k] = Object.assign({}, p[k], v); try { localStorage.setItem(MD_KEY, JSON.stringify(p)); } catch(e){} if (window.kisiAkun) kisiAkun.simpanModul(); if (v.skor) streakCatat(); msPaint(); }
   /* Akun yang punya akses paket: bab terkunci diisi dari server (tabel modul_bab, dijaga RLS) lalu dibuka */
   var mdSrvOk = {};
   function mdServer(cb){
@@ -3076,7 +3191,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   function mdRow(nama, bidang){
     var t = '<span class="t"><b>' + esc(nama) + '</b><small lang="ja">' + esc(bidang) + '</small></span>';
     if (!MD_FILES[bidang]) return '<button type="button" class="vk-item locked" data-soon="' + esc(nama) + '"><span class="vk-ico">' + MD_LOCK + '</span>' + t + '<span class="pill">Segera</span></button>';
-    if (mdMilik(bidang)) return '<a href="#mg" class="vk-item" data-md="' + esc(bidang) + '"><span class="vk-ico">' + MD_TAS + '</span>' + t + '<span class="pill on">Buka</span></a>';
+    if (mdMilik(bidang)) return '<a href="#mg" class="vk-item" data-md="' + esc(bidang) + '" data-ms="' + Object.keys(AK_BIDANG).filter(function(x){ return AK_BIDANG[x] === bidang; })[0] + '"><span class="vk-ico">' + MD_TAS + '</span>' + t + '<span class="pill on">Buka</span></a>';
     if (bidang !== 'JFT' && bidang === mdMingguBidang) return '<a href="#mg" class="vk-item" data-md="' + esc(bidang) + '"><span class="vk-ico">' + MD_TAS + '</span>' + t + '<span class="pill on">Coba gratis</span></a>';
     return '<a href="#p" class="vk-item locked"><span class="vk-ico">' + MD_LOCK + '</span>' + t + '<span class="pill">Berbayar</span></a>';
   }
@@ -3294,6 +3409,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   }
 
   if (!window.KISI_PROTOTIPE && window.kisiAkun && kisiAkun.punyaToken()) akPaint();   /* setelah semua daftar dibuat */
+  msPaint();
   route();
 })();
 </script>
