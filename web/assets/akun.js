@@ -216,7 +216,8 @@ window.kisiAkun = (function(){
   /* Riwayat pembayaran (2 Des 2026, permintaan pemilik "tiap user berhak lihat apa yg dibayar"):
      langsung dari tabel pesanan, RLS pesanan_baca sudah batasi ke milik sendiri. */
   function riwayatBayar(){
-    return muat().then(function(c){ return c.from('pesanan').select('kode,harga,total_bayar,status,created_at,dibayar_at').order('created_at', { ascending: false }).limit(20); })
+    muat().then(function(c){ c.rpc('pesanan_bersihkan').catch(function(){}); });
+    return muat().then(function(c){ return c.from('pesanan').select('id,kode,harga,total_bayar,status,created_at,dibayar_at').order('created_at', { ascending: false }).limit(20); })
       .then(function(r){ return r && !r.error ? (r.data || []) : null; }).catch(function(){ return null; });
   }
 

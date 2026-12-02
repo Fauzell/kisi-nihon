@@ -113,3 +113,14 @@ begin
 end; $$;
 revoke all on function public.pesanan_batalkan(text) from public, anon;
 grant execute on function public.pesanan_batalkan(text) to authenticated;
+
+-- Dipanggil otomatis dari browser tiap kali Riwayat Pembayaran dibuka (2 Des 2026, permintaan pemilik
+-- "pembayaran yg gagal akan terhapus setelah 30 hari"): hapus permanen pesanan gagal/kedaluwarsa milik
+-- sendiri yang sudah lebih dari 30 hari. Pesanan lunas tidak pernah terhapus.
+create or replace function public.pesanan_bersihkan() returns void
+language plpgsql security definer set search_path = public as $$
+begin
+  delete from public.pesanan where user_id = auth.uid() and status <> 'paid' and created_at < now() - interval '30 days';
+end; $$;
+revoke all on function public.pesanan_bersihkan() from public, anon;
+grant execute on function public.pesanan_bersihkan() to authenticated;
