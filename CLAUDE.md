@@ -195,6 +195,7 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 
 - [x] Sistem peringatan 2 tahap (pemilik minta lengkap, 1 Des 2026): sudah ada di panel admin (lihat di atas); pasal ada di Syarat butir 5a. Belum ada jalur banding selain menghubungi Tim KISI NIHON, dan belum ada pelanggaran otomatis (semua keputusan dibuat admin manual).
 
+- [ ] **Lanjutkan modul 畜産 (Peternakan), permintaan pemilik 2 Des 2026: "nanti saya ingin anda lanjut membuat modul".** Sumber: `PETERNAKAN_1.md` (buku Dewan Pertanian Nasional, versi Indonesia; pemilik perlu mengunggah ulang berkasnya, tidak tersimpan di repo). Sudah: 19 bab, 1 pelajaran per bab (`konten/ssw/chikusan-modul.json`, 137 istilah di `chikusan-istilah.js`, rancangan dan laporan QA di `docs/rencana-modul-peternakan.md`), tayang di Modul sebagai Peternakan 畜産, kode akses `ssw:chikusan`. Belum: baca penuh Bagian II (ayam petelur setelah pencernaan, kuda, lebah, sapi pedaging dan babi rinci) dan Bagian III (daftar pengamatan ujian praktik) lalu tambah pelajaran/bab; periksa istilah Jepang; pakai skill `evidence-based-learning-architect` **dan** `pengajaran-berbasis-riset` secara penuh; Paket 2 belum bisa memilih bidang; setelah ubah modul jalankan `modul-pilot`, `cek-istilah`, `npm run build`, dan `seed-modul.mjs` di VPS. Soal latihan belum dibuat (di luar permintaan awal).
 - [ ] Samakan kartu contoh soal dengan halaman "Latihan Kerja Jepang (Pilot)"
 - [ ] Cek ulang 10 soal dan pilihan pengecoh di `data/bank-soal-contoh.json`
 - [ ] Ubah desain `design/Main.dc.html` menjadi halaman Next.js
