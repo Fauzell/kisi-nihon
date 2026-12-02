@@ -176,8 +176,7 @@ function res(){
  <section class="sc"><dl class="r3"><div><dt><b>正答数:</b><small>Correct answers</small></dt><dd class="big2">${ok}<span class="of"> / ${tot}</span></dd></div><div><dt><b>正答率:</b><small>Practice score</small></dt><dd class="big2 lv">${pct}%</dd></div><div><dt><b>誤答:</b><small>Incorrect</small></dt><dd>${ng}</dd></div><div><dt><b>無回答:</b><small>Unanswered</small></dt><dd>${un}</dd></div></dl>
  <div class="pbar" role="img" aria-label="Practice score ${pct}%"><i style="width:${pct}%"></i></div>
  <b class="sh">セクション毎の正答率 · Percentage of correct answers per section</b>
- ${bars.map((v,x)=>`<div class="sb"><div class="sl"><b>${SJ[x][0]}</b><small>${SJ[x][1]}</small></div><div class="tr"><i style="width:${v}%"></i></div><span class="pc">${v}%</span></div>`).join("")}</section>
- <p class="sm cn">Practice score = correct answers ÷ total questions × 100. This is <b>not</b> an official JFT-Basic score and is not converted to the official 10–250 scale or to A1/A2 levels.</p></article>
+ ${bars.map((v,x)=>`<div class="sb"><div class="sl"><b>${SJ[x][0]}</b><small>${SJ[x][1]}</small></div><div class="tr"><i style="width:${v}%"></i></div><span class="pc">${v}%</span></div>`).join("")}</section></article>
  <div id="lkw"></div>
  <div class="acts"><button class="btn" id="rv">Tinjau jawaban</button><button class="btn ghost" id="png">Simpan hasil</button></div>`;
  window.onresize=fitCert;fitCert();
