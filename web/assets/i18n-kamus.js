@@ -320,6 +320,10 @@ window.KN_DATA = function(tr){
     ['Belum ada riwayat','履歴はまだありません','No history yet'],
     ['Skor simulasi dan kosakata yang sudah kamu kuasai akan tampil di sini setelah akun tersambung ke server.','アカウントがサーバーにつながると、模擬試験のスコアと覚えた語彙がここに表示されます。','Your mock test scores and mastered vocabulary will appear here once your account is connected to the server.'],
     ['Pengaturan','設定','Settings'], ['Indonesia','インドネシア語','Indonesian'], ['Notifikasi','通知','Notifications'], ['Pilihan bahasa','言語の選択','Language choice'],
+    ['Lihat semua','すべて見る','See all'], ['Memuat...','読み込み中…','Loading...'],
+    ['Tidak ada notifikasi baru.','新しい通知はありません。','No new notifications.'],
+    ['Hal yang perlu kamu selesaikan, dari ujian yang belum kelar sampai pembayaran yang masih menunggu.','終わっていない試験や未払いの支払いなど、やるべきことです。','Things you still need to finish, from unfinished exams to pending payments.'],
+    ['Tidak ada notifikasi. Semua ujian dan pembayaranmu sudah beres.','通知はありません。試験と支払いはすべて片付いています。','No notifications. All your exams and payments are up to date.'],
     ['Bantuan dan akun','ヘルプとアカウント','Help and account'], ['Tanya admin','管理者に質問','Ask the admin'], ['Syarat dan privasi','利用規約とプライバシー','Terms and privacy'], ['Keluar','ログアウト','Log out'],
 
     // --- simulasi JFT: menu & aturan ---

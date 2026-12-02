@@ -103,3 +103,13 @@ begin
   insert into public.audit_logs (actor, action, target, meta) values (r.user_id, 'bayar_lunas', r.user_id::text, jsonb_build_object('pesanan', p_id, 'kode', r.kode));
 end; $$;
 revoke all on function public.pesanan_lunasi(text) from public, anon, authenticated;
+
+-- Dipanggil langsung dari browser (2 Des 2026, permintaan pemilik "pengguna bisa membatalkan
+-- pemesanannya"): hanya boleh membatalkan pesanan milik sendiri yang masih 'pending'.
+create or replace function public.pesanan_batalkan(p_id text) returns void
+language plpgsql security definer set search_path = public as $$
+begin
+  update public.pesanan set status = 'gagal' where id = p_id and user_id = auth.uid() and status = 'pending';
+end; $$;
+revoke all on function public.pesanan_batalkan(text) from public, anon;
+grant execute on function public.pesanan_batalkan(text) to authenticated;

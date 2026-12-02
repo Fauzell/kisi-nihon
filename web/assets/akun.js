@@ -113,6 +113,10 @@ window.kisiAkun = (function(){
       }).then(function(r){ return r.json().then(function(d){ return r.ok ? d : { error: d.error || ('HTTP ' + r.status) }; }); });
     }).catch(function(e){ return { error: String(e) }; });
   }
+  /* Batalkan pesanan sendiri yang masih pending (2 Des 2026, permintaan pemilik) */
+  function pesananBatal(id){
+    return muat().then(function(c){ return c.rpc('pesanan_batalkan', { p_id: id }); }).then(function(r){ return !r.error; }).catch(function(){ return false; });
+  }
   /* Cek status pesanan (dipakai menanti pembayaran QRIS; webhook Casaku yang mengubah status di server) */
   function pesananStatus(id){
     return muat().then(function(c){ return c.from('pesanan').select('status').eq('id', id).maybeSingle(); })
@@ -283,5 +287,5 @@ window.kisiAkun = (function(){
       .then(function(c){ return c.auth.signOut(); }).catch(function(){}).then(function(){ if (aman) hapusLokal(); });
   }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, riwayatBayar: riwayatBayar, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, simpanStreak: simpanStreak, rest: URL + '/rest/v1/', key: KEY };
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, riwayatBayar: riwayatBayar, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, pesananBatal: pesananBatal, simpanStreak: simpanStreak, rest: URL + '/rest/v1/', key: KEY };
 })();
