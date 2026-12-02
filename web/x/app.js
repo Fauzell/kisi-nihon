@@ -24,9 +24,9 @@ document.addEventListener("click",e=>{const b=e.target.closest(".rv-lap-b,.rv-la
  const ta=w.querySelector("textarea"),m=w.querySelector(".rv-lap-m"),t=ta.value.trim();if(!t){ta.focus();return}
  b.disabled=true;const T=x=>window.KN?KN.t(x):x;
  fetch(kisiAkun.rest+"saran",{method:"POST",headers:{"Content-Type":"application/json",apikey:kisiAkun.key,Prefer:"return=minimal"},body:JSON.stringify({jenis:"Soal atau jawaban salah",isi:("["+w.dataset.lap+"] "+t).slice(0,1000),email:null})})
-  .then(r=>{if(!r.ok)throw 0;ta.value="";w.querySelector(".rv-lap-f").hidden=true;m.textContent=T("Terima kasih! Laporanmu sudah terkirim.")})
-  .catch(()=>{m.textContent=T("Laporan belum terkirim. Coba lagi.")})
-  .then(()=>{m.hidden=false;b.disabled=false})});
+  .then(r=>{if(!r.ok)throw 0;ta.value="";w.querySelector(".rv-lap-f").hidden=true;m.classList.remove("bad");m.textContent=T("Terima kasih! Laporanmu sudah terkirim.")})
+  .catch(()=>{m.classList.add("bad");m.textContent=T("Laporan belum terkirim. Coba lagi.")})
+  .then(()=>{m.hidden=false;m.setAttribute("role","status");m.setAttribute("aria-live","polite");b.disabled=false})});
 const OWN=()=>window.kisiAkun&&!window.KISI_PROTOTIPE?kisiAkun.aksesLokal():[];
 function home(f=""){
  clearInterval(S.tid);app.className="";
@@ -201,7 +201,8 @@ function res(){
   f.onsubmit=e=>{e.preventDefault();const d={};F.forEach(k=>{const v=f.querySelector("#lk-"+k).value.trim();ACCOUNT[k]=v;if(v)d[k]=v});
    try{Object.keys(d).length?localStorage.setItem(LK,JSON.stringify(d)):localStorage.removeItem(LK)}catch(x){}
    if(window.kisiAkun)kisiAkun.simpanLembar();
-   const pf=document.querySelector(".cert .pf");if(pf)pf.innerHTML=pfH();o.remove();paintLk();fitCert()};
+   const pf=document.querySelector(".cert .pf");if(pf)pf.innerHTML=pfH();o.remove();paintLk();fitCert();
+   const nb=document.getElementById("lkb");if(nb){const t=nb.textContent;nb.textContent="Tersimpan!";nb.setAttribute("role","status");setTimeout(()=>{nb.textContent=t},1800)}};
   f.querySelector("#lk-nama").focus()};
  paintLk();
  (()=>{const pb=document.getElementById("png");
@@ -216,7 +217,7 @@ function res(){
     const u=URL.createObjectURL(bl),a=document.createElement("a");
     a.href=u;a.download="hasil-"+S.no+".png";document.body.append(a);a.click();a.remove();
     setTimeout(()=>URL.revokeObjectURL(u),4000);pb.textContent=t}
-   catch(x){msg("Gagal menyimpan")}
+   catch(x){msg(x&&x.message==="toBlob"?"Gagal membuat gambar":"Gagal menyimpan")}
    pb.disabled=false}})();
  scrollTo(0,0)
 }

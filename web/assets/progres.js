@@ -14,9 +14,9 @@
   };
 
   const showError = () => {
-    if (error) error.hidden = false;
-    if (summary) summary.replaceChildren(make('p', 'progress-error', 'Ringkasan progres tidak dapat dimuat.'));
-    if (groups) groups.replaceChildren(make('p', 'progress-error', 'Rincian pekerjaan tidak dapat dimuat.'));
+    if (error) { error.hidden = false; error.setAttribute('role', 'status'); error.setAttribute('aria-live', 'polite'); }
+    if (summary) summary.replaceChildren();
+    if (groups) groups.replaceChildren();
   };
 
   const formatDate = value => {

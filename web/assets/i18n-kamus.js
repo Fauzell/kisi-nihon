@@ -349,6 +349,7 @@ window.KN_DATA = function(tr){
     // --- simulasi JFT: hasil & tinjau ---
     ['Tinjau jawaban','解答を見直す','Review answers'], ['Simpan hasil','結果を保存','Save result'], ['Menyimpan…','保存中…','Saving…'],
     ['Gagal menyimpan','保存に失敗しました','Save failed'], ['Gagal: tidak ada internet','失敗：インターネットに接続されていません','Failed: no internet'],
+    ['Gagal membuat gambar','画像の作成に失敗しました','Failed to create image'],
     ['Kembali ke hasil','結果へ戻る','Back to results'], ['Semua soal','すべての問題','All questions'], ['Salah & kosong saja','不正解と未解答のみ','Wrong & blank only'],
     ['Tampilkan','表示','Show'], ['Ulangi','もう一度','Retry'], ['Pilih paket soal ','問題パックを選ぶ ','Choose a question package '],
     ['Benar','正解','Correct'], ['Salah','不正解','Wrong'], ['Tidak dijawab','未解答','Not answered'],
@@ -420,6 +421,8 @@ window.KN_DATA = function(tr){
     ["Kode QRIS sudah tidak berlaku. Tutup lalu coba lagi.", "QRISコードは無効になりました。閉じてもう一度お試しください。", "The QRIS code is no longer valid. Close and try again."],
     ["Pindai dengan aplikasi e-wallet atau m-banking apa saja yang mendukung QRIS. Berlaku ", "QRIS対応の電子マネーアプリや銀行アプリでスキャンしてください。有効期限は", "Scan with any e-wallet or mobile banking app that supports QRIS. Valid for "],
     [" menit.", "分です。", " minutes."],
+    ["Pembayaran kamu masih diproses, cek lagi nanti.", "お支払いはまだ処理中です。あとでもう一度確認してください。", "Your payment is still being processed, check again later."],
+    ["Tersimpan!", "保存されました！", "Saved!"],
     // --- perbaikan landing + masuk ---
     ["Pembahasan bahasa Indonesia", "インドネシア語の解説", "Explanations in Indonesian"],
     ["Istilah kerja per bidang SSW", "特定技能の分野別の仕事用語", "Work terms for each SSW field"],

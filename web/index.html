@@ -1347,6 +1347,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
           <label for="lk-lokasi">Lokasi ujian</label>
           <input id="lk-lokasi" maxlength="40" placeholder="Contoh: Jakarta">
         </div>
+        <p class="sr-msg" id="lk-msg" role="status" hidden></p>
         <button type="submit" class="btn au-submit">Simpan</button>
       </form>
     </section>
@@ -2068,7 +2069,12 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       try { Object.keys(d).length ? localStorage.setItem('kisi-lembar', JSON.stringify(d)) : localStorage.removeItem('kisi-lembar'); } catch(err){}
       if (window.kisiAkun && !window.KISI_PROTOTIPE) kisiAkun.simpanLembar();
       pfPaint(); labelPaint();
-      tg.setAttribute('aria-expanded', 'false'); f.hidden = true; tg.focus();
+      var lm = document.getElementById('lk-msg');
+      lm.className = 'sr-msg ok'; lm.textContent = T('Tersimpan!'); lm.hidden = false;
+      setTimeout(function(){
+        lm.hidden = true;
+        tg.setAttribute('aria-expanded', 'false'); f.hidden = true; tg.focus();
+      }, 900);
     });
   })();
 
@@ -2199,9 +2205,15 @@ html[lang="ja"] .md-kbk .md-id{display:none}
      lewat kisiAkun.pesananStatus() sampai berubah dari "pending" (webhook Casaku yang mengubahnya). */
   (function(){
     var ovl = document.getElementById('ck-ovl'); if (!ovl) return;
-    var p1 = document.getElementById('ck-1'), p2 = document.getElementById('ck-2'), opener = null, kodeTpl = null, cekT = null;
+    var p1 = document.getElementById('ck-1'), p2 = document.getElementById('ck-2'), opener = null, kodeTpl = null, cekT = null, pending = false;
     var T = function(s){ return window.KN ? KN.t(s) : s; };
-    function tutup(){ clearTimeout(cekT); ovl.hidden = true; if (opener) opener.focus(); }
+    function tutup(){
+      clearTimeout(cekT); ovl.hidden = true; if (opener) opener.focus();
+      if (pending){
+        var tt = document.getElementById('toast'); if (tt){ tt.textContent = T('Pembayaran kamu masih diproses, cek lagi nanti.'); tt.hidden = false; clearTimeout(tt._t); tt._t = setTimeout(function(){ tt.hidden = true; }, 3200); }
+        pending = false;
+      }
+    }
     function err1(m){ var e = document.getElementById('ck-err1'); e.hidden = !m; e.textContent = m ? T(m) : ''; }
     [].slice.call(document.querySelectorAll('[data-beli]')).forEach(function(b){
       b.addEventListener('click', function(){
@@ -2218,8 +2230,8 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     document.getElementById('ck-batal2').addEventListener('click', tutup);
     function cekStatus(orderId){
       kisiAkun.pesananStatus(orderId).then(function(s){
-        if (s === 'paid'){ document.getElementById('ck-status').textContent = T('Pembayaran diterima! Akses sudah terbuka.'); setTimeout(function(){ tutup(); location.reload(); }, 1200); return; }
-        if (s === 'expired' || s === 'gagal'){ document.getElementById('ck-status').textContent = T('Kode QRIS sudah tidak berlaku. Tutup lalu coba lagi.'); return; }
+        if (s === 'paid'){ pending = false; document.getElementById('ck-status').textContent = T('Pembayaran diterima! Akses sudah terbuka.'); setTimeout(function(){ tutup(); location.reload(); }, 1200); return; }
+        if (s === 'expired' || s === 'gagal'){ pending = false; document.getElementById('ck-status').textContent = T('Kode QRIS sudah tidak berlaku. Tutup lalu coba lagi.'); return; }
         cekT = setTimeout(function(){ cekStatus(orderId); }, 4000);
       });
     }
@@ -2239,6 +2251,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
         document.getElementById('ck-harga2').textContent = 'Rp' + r.total_amount.toLocaleString('id-ID');
         document.getElementById('ck-total-row').hidden = false;
         document.getElementById('ck-status').textContent = T('Pindai dengan aplikasi e-wallet atau m-banking apa saja yang mendukung QRIS. Berlaku ') + r.expired_in_minutes + T(' menit.');
+        pending = true;
         cekStatus(r.order_id);
       });
     });
