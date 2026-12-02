@@ -171,6 +171,9 @@ body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-i
 /* Label status kecil */
 .pill{flex:none;font-size:11px;font-weight:700;padding:var(--s-1) 10px;border-radius:var(--r-pill);background:var(--bg);color:var(--muted);border:1px solid var(--line);white-space:nowrap}
 .pill.on{background:var(--good-bg);color:var(--good);border-color:transparent}
+.pill.st-good{background:var(--good-bg);color:var(--good);border-color:transparent}
+.pill.st-acc{background:var(--sunken);color:var(--acc);border-color:transparent}
+.pill.st-bad{background:var(--bad-bg);color:var(--bad);border-color:transparent}
 
 /* Judul bagian di dalam halaman aplikasi */
 .section-title{display:flex;align-items:center;gap:var(--s-3);font:800 var(--t-md)/1.3 var(--f-head);letter-spacing:.01em;margin:var(--s-3) 0 0}   /* judul bagian = Outfit, sama di semua halaman */

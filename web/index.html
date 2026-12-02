@@ -681,6 +681,12 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 #pf-kata-top{margin-left:auto}
 .pf-det[open]>summary::after{transform:rotate(-135deg)}
 .pf-cnt{margin-left:auto;padding-left:var(--s-3);font:700 var(--t-sm) var(--f-body);color:var(--muted)}
+/* Riwayat pembayaran: baris transaksi yang dilipat (progressive disclosure) */
+.pf-ro-d>summary{cursor:pointer;list-style:none}
+.pf-ro-d>summary::-webkit-details-marker{display:none}
+.pf-ro-detail{display:grid;gap:var(--s-2);padding:0 var(--s-4) var(--s-3)}
+.pf-ro-detail>div{display:flex;justify-content:space-between;gap:var(--s-3);font-size:var(--t-sm)}
+.pf-ro-detail span{color:var(--muted)}
 .pf-prog .pf-row{min-height:0;padding-top:var(--s-3);padding-bottom:var(--s-3)}
 .pf-pct{font:800 var(--t-lg) var(--f-head);color:var(--ink)}
 .pf-bar{display:block;height:6px;margin-top:var(--s-2);border-radius:var(--r-pill);background:var(--line);overflow:hidden}
@@ -1065,10 +1071,11 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       <div class="panel pf-list pf-prog" id="pf-kata"></div>
     </details>
 
-    <details class="pf-sec pf-det" id="pf-bayar-sec" hidden>
-      <summary class="section-title"><span>Riwayat pembayaran</span><span class="pill pf-cnt" id="pf-bayar-cnt" data-no-i18n hidden></span></summary>
-      <div class="panel pf-list" id="pf-bayar"></div>
-    </details>
+    <section class="pf-sec">
+      <div class="panel pf-list">
+        <a href="#rp" class="pf-row"><span class="pf-k">Riwayat pembayaran</span><span class="pf-v" id="pf-bayar-cnt" data-no-i18n hidden></span><svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+      </div>
+    </section>
     <section class="pf-sec" aria-labelledby="pf-s3">
       <h2 class="section-title" id="pf-s3">Pengaturan</h2>
       <div class="panel pf-list">
@@ -1387,6 +1394,44 @@ html[lang="ja"] .md-kbk .md-id{display:none}
         <button type="button" class="pf-row" id="pf-tinjau" hidden><span class="pf-k" data-no-i18n>Tinjau situs sebagai (ketuk untuk ganti)</span><span class="pf-v" id="pf-tinjau-v" data-no-i18n></span></button>
       </div>
     </section>
+
+    <div class="app-copy">© KISI NIHON · <span lang="ja">日本語学習・試験対策</span></div>
+  </main>
+</div>
+
+<!-- Riwayat Pembayaran (2 Des 2026, permintaan pemilik): halaman turunan tersendiri (bukan di dalam Profil),
+     supaya daftar transaksi bisa tumbuh tanpa bikin Profil panjang. UI/UX laws yang dipakai:
+     - Jakob's Law: layout daftar transaksi yang familiar (tanggal, nama, status), bukan bentuk baru.
+     - Hick's Law: tanpa filter/sortir, cukup satu urutan (terbaru dulu) supaya tanpa beban memilih.
+     - Progressive disclosure: baris dilipat (<details>), rincian (nomor pesanan, metode, nominal persis)
+       baru muncul saat diketuk, biar daftar tetap mudah dipindai.
+     - Von Restorff effect: status dikasih warna beda (lunas/menunggu/gagal) biar yang beda langsung kelihatan. -->
+<div id="riwayatbayar" class="app-shell" hidden>
+  <header class="app-head">
+    <div class="in">
+      <a href="#u" class="round-btn" aria-label="Kembali ke profil">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      </a>
+      <span class="brand">
+        <svg class="kn-mark" viewBox="0 0 64 84" aria-hidden="true"><use href="#logo-on-dark"/></svg>
+        <svg class="kn-wm" viewBox="0 0 4221 1652" aria-hidden="true"><use href="#logo-wm2"/></svg>
+      </span>
+      <button type="button" id="theme-btn-rp" class="round-btn theme-btn">
+        <svg class="ic-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <svg class="ic-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section class="page-title">
+      <span class="kicker">Profil</span>
+      <h1>Riwayat Pembayaran</h1>
+      <p>Semua transaksi yang pernah kamu lakukan, terbaru di atas.</p>
+    </section>
+
+    <div class="panel pf-list" id="rp-list"></div>
+    <p class="pf-note" id="rp-empty" hidden>Belum ada pembayaran. Transaksi muncul di sini begitu kamu beli paket.</p>
 
     <div class="app-copy">© KISI NIHON · <span lang="ja">日本語学習・試験対策</span></div>
   </main>
@@ -1733,7 +1778,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   /* ---------- halaman: landing, beranda, latihan ---------- */
   var landing = document.getElementById('landing'), beranda = document.getElementById('beranda'),
       hub = document.getElementById('latihan'), latihan = document.getElementById('latihan-jft'),
-      masuk = document.getElementById('masuk'), profil = document.getElementById('profil'), ubahprofil = document.getElementById('ubahprofil'), syarat = document.getElementById('syarat'), paket = document.getElementById('paket');
+      masuk = document.getElementById('masuk'), profil = document.getElementById('profil'), ubahprofil = document.getElementById('ubahprofil'), syarat = document.getElementById('syarat'), paket = document.getElementById('paket'), riwayatbayar = document.getElementById('riwayatbayar');
   var curView = null;
   /* ---------- Kata hari ini: berganti tiap hari (tanggal di HP), sama untuk semua orang di hari yang sama ---------- */
   var KANA_R = {'あ':'a','い':'i','う':'u','え':'e','お':'o','か':'ka','き':'ki','く':'ku','け':'ke','こ':'ko','さ':'sa','し':'shi','す':'su','せ':'se','そ':'so',
@@ -1787,7 +1832,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
      Tanda masuk "kisi-sesi" (waktu terakhir dibuka) di localStorage lewat kisiSesi di lindung.js:
      tetap masuk walau browser ditutup, hangus setelah 7 hari tidak dibuka, hilang saat Keluar.
      Tanpa nama/email/kata sandi. Di Tahap 2 diganti sesi login Google dari server. */
-  var AU_LOCK = ['#b', '#l', '#s', '#u', '#e', '#p', '#m', '#mg', '#mb'];
+  var AU_LOCK = ['#b', '#l', '#s', '#u', '#e', '#p', '#m', '#mg', '#mb', '#rp'];
   function auIn(){ return window.kisiSesi ? (window.KISI_PROTOTIPE || kisiAkun.punyaToken()) && kisiSesi.ok() : false; }
   function auSet(on){ if (window.kisiSesi){ if (on) kisiSesi.on(); else kisiSesi.off(); } }
   var auGated = false;
@@ -1812,16 +1857,17 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     if (AU_LOCK.indexOf(h) >= 0 && !auIn()){ auGated = true; history.replaceState(null, '', '#daftar'); h = '#daftar'; }
     else if (h !== '#daftar' && h !== '#masuk') auGated = false;
     var gate = document.getElementById('au-gate'); if (gate) gate.hidden = !auGated;
-    var view = h === '#b' ? 'beranda' : h === '#l' ? 'hub' : h === '#s' ? 'latihan' : (h === '#masuk' || h === '#daftar') ? 'masuk' : h === '#u' ? 'profil' : h === '#e' ? 'ubah' : h === '#syarat' ? 'syarat' : h === '#p' ? 'paket' : h === '#m' ? 'modul' : h === '#mg' ? 'modulgh' : h === '#mb' ? 'modulbaca' : 'landing';
+    var view = h === '#b' ? 'beranda' : h === '#l' ? 'hub' : h === '#s' ? 'latihan' : (h === '#masuk' || h === '#daftar') ? 'masuk' : h === '#u' ? 'profil' : h === '#e' ? 'ubah' : h === '#syarat' ? 'syarat' : h === '#p' ? 'paket' : h === '#m' ? 'modul' : h === '#mg' ? 'modulgh' : h === '#mb' ? 'modulbaca' : h === '#rp' ? 'riwayatbayar' : 'landing';
     if (view === curView) return;
     var from = curView; curView = view;
     landing.hidden = view !== 'landing'; beranda.hidden = view !== 'beranda';
-    hub.hidden = view !== 'hub'; latihan.hidden = view !== 'latihan'; masuk.hidden = view !== 'masuk'; profil.hidden = view !== 'profil'; ubahprofil.hidden = view !== 'ubah'; syarat.hidden = view !== 'syarat'; paket.hidden = view !== 'paket';
+    hub.hidden = view !== 'hub'; latihan.hidden = view !== 'latihan'; masuk.hidden = view !== 'masuk'; profil.hidden = view !== 'profil'; ubahprofil.hidden = view !== 'ubah'; syarat.hidden = view !== 'syarat'; paket.hidden = view !== 'paket'; riwayatbayar.hidden = view !== 'riwayatbayar';
     mdList.hidden = view !== 'modul'; mdGh.hidden = view !== 'modulgh'; mdBaca.hidden = view !== 'modulbaca';
     if (view === 'profil' || view === 'ubah') { pfPaint(); streakPaint(); }
-    var _app = (view === 'beranda' || view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat' || view === 'paket' || view.indexOf('modul') === 0);
+    if (view === 'riwayatbayar') rpPaint();
+    var _app = (view === 'beranda' || view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat' || view === 'paket' || view === 'riwayatbayar' || view.indexOf('modul') === 0);
     document.body.classList.toggle('app', _app); tinjauTampil();
-    if (view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat' || view === 'paket' || view.indexOf('modul') === 0) window.scrollTo({ top: 0, behavior: 'instant' });
+    if (view === 'hub' || view === 'masuk' || view === 'profil' || view === 'ubah' || view === 'syarat' || view === 'paket' || view === 'riwayatbayar' || view.indexOf('modul') === 0) window.scrollTo({ top: 0, behavior: 'instant' });
     if (view.indexOf('modul') === 0) mdEnter(view);
     if (view === 'hub' && typeof vkSrcInit === 'function') vkSrcInit();
     if (view === 'beranda'){
@@ -2003,22 +2049,33 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       document.getElementById('pf-kata-sec').hidden = false;
     });
   }
-  /* Riwayat pembayaran (2 Des 2026, permintaan pemilik "tiap user berhak lihat apa yg dibayar") */
+  /* Riwayat pembayaran (2 Des 2026, permintaan pemilik "tiap user berhak lihat apa yg dibayar"),
+     halaman tersendiri #rp (lihat komentar HTML di atas markup #riwayatbayar untuk UI/UX laws yang dipakai). */
   var PF_KODE_NAMA = { jft: 'JFT-Basic A2', 'ssw:koukuu': '1 bidang SSW: Penerbangan', 'ssw:jidousha': '1 bidang SSW: Perawatan Mobil', 'paket1:koukuu': 'JFT + 1 bidang SSW: Penerbangan', 'paket1:jidousha': 'JFT + 1 bidang SSW: Perawatan Mobil', paket2: '2 bidang SSW' };
   var PF_STATUS_NAMA = { paid: 'Lunas', pending: 'Menunggu', expired: 'Kedaluwarsa', gagal: 'Gagal' };
-  function pfBayar(){
+  var PF_STATUS_KELAS = { paid: 'good', pending: 'acc', expired: 'bad', gagal: 'bad' };
+  function pfBayarCnt(){
     kisiAkun.riwayatBayar().then(function(rows){
-      var sec = document.getElementById('pf-bayar-sec'); if (!rows || !rows.length){ sec.hidden = true; return; }
-      var box = rows.map(function(r){
-        var tgl = new Date(r.created_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
+      var el = document.getElementById('pf-bayar-cnt'); if (!el) return;
+      el.hidden = !(rows && rows.length); if (rows && rows.length) el.textContent = rows.length;
+    });
+  }
+  function rpPaint(){
+    document.getElementById('rp-list').innerHTML = '<p class="pf-note">Memuat...</p>';
+    kisiAkun.riwayatBayar().then(function(rows){
+      var list = document.getElementById('rp-list'), empty = document.getElementById('rp-empty');
+      if (!rows || !rows.length){ list.innerHTML = ''; empty.hidden = false; return; }
+      empty.hidden = true;
+      /* progressive disclosure: baris dilipat, rincian (nomor pesanan, metode, nominal) baru tampil saat diketuk */
+      list.innerHTML = rows.map(function(r){
+        var tgl = new Date(r.created_at).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+        var jam = new Date(r.created_at).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' });
         var rp = 'Rp' + (r.total_bayar || r.harga).toLocaleString('id-ID');
-        var st = PF_STATUS_NAMA[r.status] || r.status;
-        return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + esc(PF_KODE_NAMA[r.kode] || r.kode) + '</span><small data-no-i18n>' + esc(tgl + ' · ' + rp) + '</small></span>'
-          + '<span class="pf-v"><span class="pill' + (r.status === 'paid' ? ' on' : '') + '" data-no-i18n>' + esc(st) + '</span></span></div>';
+        var st = PF_STATUS_NAMA[r.status] || r.status, kl = PF_STATUS_KELAS[r.status] || '';
+        return '<details class="pf-ro-d"><summary class="pf-row"><span class="pf-k"><span data-no-i18n>' + esc(PF_KODE_NAMA[r.kode] || r.kode) + '</span><small data-no-i18n>' + esc(tgl) + '</small></span>'
+          + '<span class="pf-v"><span class="pill st-' + kl + '" data-no-i18n>' + esc(st) + '</span></span></summary>'
+          + '<div class="pf-ro-detail" data-no-i18n><div><span>Nomor pesanan</span><b>' + esc(r.id || '-') + '</b></div><div><span>Metode</span><b>QRIS</b></div><div><span>Jumlah dibayar</span><b>' + rp + '</b></div><div><span>Waktu pesan</span><b>' + esc(tgl + ' · ' + jam) + '</b></div></div></details>';
       }).join('');
-      document.getElementById('pf-bayar').innerHTML = box;
-      document.getElementById('pf-bayar-cnt').hidden = false; document.getElementById('pf-bayar-cnt').textContent = rows.length;
-      sec.hidden = false;
     });
   }
   function pfPaint(){
@@ -2033,7 +2090,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       document.getElementById('pf-mail2').textContent = P.email;
       document.getElementById('pf-avatar').textContent = (nm.trim().charAt(0) || '?').toUpperCase();
     }
-    if (P) { pfRiwayat(); pfBayar(); }
+    if (P) { pfRiwayat(); pfBayarCnt(); }
     pfProgres();
     var L = {}; try { L = JSON.parse(localStorage.getItem('kisi-lembar')) || {}; } catch(e){}
     var jk = { L: 'Laki-laki', P: 'Perempuan' };
@@ -2045,6 +2102,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
     });
   }
   document.getElementById('pf-logout').addEventListener('click', function(){
+    if (!confirm('Keluar dari akun ini?')) return;
     auSet(false);
     if (!window.KISI_PROTOTIPE) kisiAkun.keluar();
     location.hash = '#masuk';
