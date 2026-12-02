@@ -1,4 +1,4 @@
-# Rancangan Modul 農業・畜産 (Peternakan)
+# Rancangan Modul 畜産 (Peternakan)
 
 Dibuat 2 Des 2026. Data: `konten/ssw/chikusan-modul.json` (19 bab, 3 buku, 1 pelajaran per bab). Status: **DRAF · PERLU DICEK**.
 
@@ -81,5 +81,5 @@ Keputusan: **lulus secara internal**, tanpa temuan kritis, dengan catatan belum 
 
 ## Status unggah (2 Des 2026)
 
-Produk akses: **`ssw:nougyou`** (1 akses untuk bidang 農業; sekarang isinya jalur 畜産; jalur 耕種 nanti ditambah ke produk yang sama). Terpasang di halaman Modul sebagai **Pertanian · 農業** (pilot gratis: C1), Latihan/Profil (nama akses), admin, `supabase/admin.sql`, `supabase/pembayaran.sql`, `tools/seed-modul.mjs`, `tools/pratinjau.mjs`.
+Produk akses: **`ssw:chikusan`** (1 akses sendiri untuk 畜産, keputusan pemilik 2 Des 2026). Terpasang di halaman Modul sebagai **Peternakan · 畜産** (pilot gratis: C1), Latihan/Profil (nama akses), admin, `supabase/admin.sql`, `supabase/pembayaran.sql`, `tools/seed-modul.mjs`, `tools/pratinjau.mjs`.
 Yang masih perlu dijalankan pemilik: ulang `supabase/admin.sql` dan `supabase/pembayaran.sql` (ingat: `pembayaran.sql` mengosongkan `payment_config`), lalu `node tools/seed-modul.mjs` di VPS untuk mengirim 18 bab berbayar. `paket2` masih tetap Penerbangan + Perawatan Mobil (belum ada pilihan bidang).

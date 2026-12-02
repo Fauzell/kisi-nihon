@@ -279,7 +279,7 @@ window.KN_DATA = function(tr){
     ['Simulasi ujian · 4 sesi · 60 menit','模擬試験・4セクション・60分','Mock test · 4 sections · 60 min'], ['Mulai','開始','Start'],
     ['Demo','デモ','Demo'], ['Coba tampilan ujian','試験画面を体験','Try the exam screen'], ['Kategori Lainnya','その他のカテゴリー','Other categories'],
     ['Pembersihan Gedung','ビルクリーニング','Building cleaning'], ['Manufaktur Produk Industri','工業製品製造業','Industrial products manufacturing'],
-    ['Perkapalan dan Industri Maritim','造船・舶用工業','Shipbuilding and marine industry'], ['Perawatan Mobil','自動車整備','Automobile maintenance'], ['Pertanian (Peternakan)','農業(畜産)','Agriculture (livestock)'], ['Peternakan','畜産','Livestock farming'],
+    ['Perkapalan dan Industri Maritim','造船・舶用工業','Shipbuilding and marine industry'], ['Perawatan Mobil','自動車整備','Automobile maintenance'], ['Peternakan','畜産','Livestock farming'],
     ['Penerbangan','航空','Aviation'], ['Akomodasi','宿泊','Accommodation'], ['Perikanan','漁業','Fishery'],
     ['Manufaktur Makanan dan Minuman','飲食料品製造業','Food and beverage manufacturing'], ['Angkutan Mobil','自動車運送業','Automobile transportation'],
     ['Kereta Api','鉄道','Railway'], ['Kehutanan','林業','Forestry'], ['Industri Kayu','木材産業','Wood industry'],

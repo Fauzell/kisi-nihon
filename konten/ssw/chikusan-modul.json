@@ -1,7 +1,7 @@
 {
- "_catatan": "Modul 農業 (jalur 畜産) · Peternakan. Materi berbayar: SENGAJA di luar web/. Ditulis ulang total oleh Tim KISI NIHON dari buku Dewan Pertanian Nasional (全国農業会議所) 畜産農業全般 versi bahasa Indonesia, Ver1.0, Oktober 2019; buku itu hanya acuan topik dan fakta, kalimat dan soal dibuat sendiri (tabel dan contoh soal buku tidak disalin). Struktur 3 buku mengikuti 3 bagian buku. Tujuan terukur dan rancangan: docs/rencana-modul-peternakan.md. Furigana: 漢字{かな}. Istilah kunci: konten/ssw/chikusan-istilah.js (137 istilah, belum lewat SOP korpus). PERLU DICEK (fakta peternakan, angka, bahasa Jepang).",
- "bidang": "農業",
- "nama": "Pertanian: Peternakan",
+ "_catatan": "Modul 畜産 · Peternakan. Materi berbayar: SENGAJA di luar web/. Ditulis ulang total oleh Tim KISI NIHON dari buku Dewan Pertanian Nasional (全国農業会議所) 畜産農業全般 versi bahasa Indonesia, Ver1.0, Oktober 2019; buku itu hanya acuan topik dan fakta, kalimat dan soal dibuat sendiri (tabel dan contoh soal buku tidak disalin). Struktur 3 buku mengikuti 3 bagian buku. Tujuan terukur dan rancangan: docs/rencana-modul-peternakan.md. Furigana: 漢字{かな}. Istilah kunci: konten/ssw/chikusan-istilah.js (137 istilah, belum lewat SOP korpus). PERLU DICEK (fakta peternakan, angka, bahasa Jepang).",
+ "bidang": "畜産",
+ "nama": "Peternakan",
  "buku": {
   "A": [
    "畜産の種類",

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   KISI NIHON · istilah kerja bidang 農業・畜産 (Peternakan)
+   KISI NIHON · istilah kerja bidang 畜産 (Peternakan)
    SENGAJA di luar web/: materi berbayar, tidak ikut tayang dan tidak ikut build.
    Rancangan: docs/rencana-modul-peternakan.md
    Format per kata: [tulisan, bacaan, arti, asal kata, contoh|terjemahan, kode bab]
@@ -10,7 +10,7 @@
    PERLU DICEK oleh pemilik / peternak berbahasa Jepang (istilah, bacaan, arti, contoh).
    ========================================================================== */
 var VK_SSWDATA = window.VK_SSWDATA || {};
-VK_SSWDATA["農業"] = [
+VK_SSWDATA["畜産"] = [
 /* ---- A1 ---- */
 ["乳牛", "にゅうぎゅう", "sapi perah", "乳 (susu) + 牛 (sapi).", "乳牛{にゅうぎゅう}の世話{せわ}をします。|Saya mengurus sapi perah.", "A1"],
 ["ホルスタイン種", "ほるすたいんしゅ", "sapi Holstein (jenis sapi perah utama)", "Dari Holstein, daerah di Jerman utara dan Belanda; 種 = jenis.", "乳牛{にゅうぎゅう}はホルスタイン種{しゅ}が多{おお}いです。|Sapi perah kebanyakan Holstein.", "A1"],

@@ -23,10 +23,10 @@ insert into public.paket_harga (kode, produk, harga, nama) values
   ('jft', array['jft'], 35000, 'JFT-Basic A2'),
   ('ssw:koukuu', array['ssw:koukuu'], 40000, '1 bidang SSW: Penerbangan'),
   ('ssw:jidousha', array['ssw:jidousha'], 40000, '1 bidang SSW: Perawatan Mobil'),
-  ('ssw:nougyou', array['ssw:nougyou'], 40000, '1 bidang SSW: Pertanian (Peternakan)'),
+  ('ssw:chikusan', array['ssw:chikusan'], 40000, '1 bidang SSW: Peternakan'),
   ('paket1:koukuu', array['jft','ssw:koukuu'], 60000, 'JFT + 1 bidang SSW: Penerbangan'),
   ('paket1:jidousha', array['jft','ssw:jidousha'], 60000, 'JFT + 1 bidang SSW: Perawatan Mobil'),
-  ('paket1:nougyou', array['jft','ssw:nougyou'], 60000, 'JFT + 1 bidang SSW: Pertanian (Peternakan)'),
+  ('paket1:chikusan', array['jft','ssw:chikusan'], 60000, 'JFT + 1 bidang SSW: Peternakan'),
   ('paket2', array['ssw:koukuu','ssw:jidousha'], 70000, '2 bidang SSW: Penerbangan dan Perawatan Mobil')
 on conflict (kode) do update set produk = excluded.produk, harga = excluded.harga, nama = excluded.nama;
 
