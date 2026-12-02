@@ -982,7 +982,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
       <div class="dots" id="pr-dots"><button type="button" class="pr-dot" data-i="0" aria-label="Promo 1" aria-current="true"></button><button type="button" class="pr-dot" data-i="1" aria-label="Promo 2"></button><button type="button" class="pr-dot" data-i="2" aria-label="Promo 3"></button></div>
     </section>
 
-    <section class="panel" style="padding:13px 16px">
+    <section class="panel" style="padding:var(--s-3) var(--s-4)">
       <button type="button" class="wa-toggle" id="wa-toggle" aria-expanded="true" aria-controls="wa-list">
         <span class="wa-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></span>
         <span class="t"><b>Grup Belajar Saya</b><small>[3] grup sesuai akses kamu</small></span>
@@ -1191,6 +1191,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
         <h2 id="ck-h">Ringkasan pesanan</h2>
         <div class="panel pf-list">
           <div class="pf-row pf-ro"><span class="pf-k" id="ck-nama" data-no-i18n></span><span class="pf-v" id="ck-harga" data-no-i18n></span></div>
+          <!-- reset gaya native <select> sengaja inline (sekali pakai, bukan angka token): biar nyatu dengan .pf-v -->
           <div class="pf-row" id="ck-bidang-row" hidden><span class="pf-k">Pilih bidang SSW</span><select class="pf-v pk-v" id="ck-bidang" style="border:0;background:none;font:inherit;color:inherit"><option value="koukuu">Penerbangan</option><option value="jidousha">Perawatan Mobil</option></select></div>
         </div>
         <p class="ovl-note">Sekali bayar, akses selamanya. Tidak ada biaya berulang.</p>

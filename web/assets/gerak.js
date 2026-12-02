@@ -143,7 +143,9 @@
       .from('.hero-copy > p, .hero .ctas', { autoAlpha: 0, y: 14, duration: 0.6, stagger: 0.07, clearProps: 'all' }, '-=0.6')
       .from('#hv-card', { autoAlpha: 0, y: 36, rotate: -1.5, duration: 0.9, clearProps: 'all' }, '-=0.65')
       /* furigana muncul belakangan, seperti mata yang membaca kanji lalu bacaannya */
-      .from('#hv-card rt', { autoAlpha: 0, y: 5, duration: 0.45, stagger: 0.03, clearProps: 'all' }, '-=0.3');
+      .from('#hv-card rt', { autoAlpha: 0, y: 5, duration: 0.45, stagger: 0.03, clearProps: 'all' }, '-=0.3')
+      /* garis merah di bawah kata utama "ditarik" seperti satu goresan kuas, bukan muncul langsung */
+      .from('#hv-card .target', { scaleX: 0, transformOrigin: 'left', duration: 0.4, clearProps: 'transform' }, '-=0.1');
   }
 
   if (!window.ScrollTrigger) return;
