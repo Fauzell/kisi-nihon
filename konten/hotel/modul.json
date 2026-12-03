@@ -1,0 +1,1233 @@
+{
+ "_catatan": "Modul 宿泊 · Perhotelan dan akomodasi, 5 buku, dibuat 3 Des 2026 dengan skill EBLA. Acuan topik: buku teks 宿泊分野 tingkat 1 (2024); kalimat dan soal ditulis sendiri. Furigana: 漢字{かな}. PERLU DICEK (fakta, angka, bahasa Jepang) oleh praktisi perhotelan.",
+ "bidang": "宿泊",
+ "nama": "Perhotelan",
+ "buku": {
+  "A": [
+   "接客",
+   "Melayani tamu"
+  ],
+  "B": [
+   "フロント",
+   "Resepsionis"
+  ],
+  "C": [
+   "レストラン",
+   "Restoran dan makan"
+  ],
+  "D": [
+   "安全衛生",
+   "Keselamatan dan kebersihan"
+  ],
+  "E": [
+   "企画・広報",
+   "Informasi dan tamu asing"
+  ]
+ },
+ "pilot": [
+  "A1"
+ ],
+ "bab": [
+  {
+   "kode": "A1",
+   "judul": "Sapaan untuk tamu",
+   "tujuan": "Kamu bisa memilih sapaan yang tepat untuk 5 situasi: tamu datang, tamu pulang, menerima permintaan, minta maaf, dan tamu menunggu (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Sapaan untuk tamu",
+     "tujuan": "Kamu bisa memilih sapaan yang tepat untuk 5 situasi: tamu datang, tamu pulang, menerima permintaan, minta maaf, dan tamu menunggu (tuntas ≥ 80%).",
+     "istilah": [
+      "いらっしゃいませ",
+      "ありがとうございました",
+      "かしこまりました",
+      "申し訳ございません",
+      "少々お待ちください",
+      "失礼いたします"
+     ],
+     "poin": [
+      "**いらっしゃいませ** dipakai saat tamu datang ke hotel, ryokan, atau restoran. **ありがとうございました** dipakai saat tamu pulang.",
+      "**かしこまりました** menjawab permintaan tamu. **申し訳ございません** dipakai untuk meminta maaf; setelah itu langsung lapor ke penanggung jawab tim.",
+      "**少々お待ちください** dipakai sebelum tamu menunggu. **失礼いたします** dipakai saat masuk atau keluar dari kamar tamu atau meja restoran."
+     ],
+     "situasi": {
+      "tanya": "Tamu minta handuk tambahan. Kamu harus pergi mengambilnya. Apa yang kamu ucapkan?",
+      "jawab": "「かしこまりました。少々{しょうしょう}お待{ま}ちください」",
+      "alasan": "Pertama jawab permintaannya (かしこまりました), lalu minta tamu menunggu sebentar."
+     },
+     "cek": [
+      {
+       "q": "お客様{きゃくさま}が入口{いりぐち}に来{き}ました。「いらっしゃいませ」と言{い}います。",
+       "a": true,
+       "why": "いらっしゃいませ dipakai saat tamu datang."
+      },
+      {
+       "q": "お客様{きゃくさま}が帰{かえ}ります。「申{もう}し訳{わけ}ございません」と言{い}います。",
+       "a": false,
+       "why": "Saat tamu pulang, ucapannya ありがとうございました. 申し訳ございません untuk meminta maaf."
+      },
+      {
+       "q": "お客様{きゃくさま}の部屋{へや}に入{はい}る時{とき}、「失礼{しつれい}いたします」と言{い}います。",
+       "a": true,
+       "why": "失礼いたします dipakai saat masuk kamar tamu."
+      }
+     ],
+     "ringkas": [
+      "Datang: いらっしゃいませ. Pulang: ありがとうございました.",
+      "Menerima permintaan: かしこまりました. Minta maaf: 申し訳ございません, lalu lapor.",
+      "Meminta tamu menunggu: 少々お待ちください. Masuk atau keluar ruangan tamu: 失礼いたします."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A2",
+   "judul": "Sapaan di antara petugas",
+   "tujuan": "Kamu bisa memilih ucapan yang tepat untuk 4 saat di tempat kerja: tiba, pulang duluan, rekan pulang, dan istirahat (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Sapaan di antara petugas",
+     "tujuan": "Kamu bisa memilih ucapan yang tepat untuk 4 saat di tempat kerja: tiba, pulang duluan, rekan pulang, dan istirahat (tuntas ≥ 80%).",
+     "istilah": [
+      "おはようございます",
+      "お先に失礼します",
+      "お疲れさまでした",
+      "休憩に入ります",
+      "責任者"
+     ],
+     "poin": [
+      "Saat tiba untuk bekerja, ucapkan **おはようございます**, apa pun jamnya. Saat pulang duluan, ucapkan **お先に失礼します**.",
+      "Kepada rekan yang pulang, ucapkan **お疲れさまでした**. Sebelum istirahat, beri tahu rekan dengan **休憩に入ります**.",
+      "Panggil rekan dengan nama keluarga + **さん**, misalnya 山田さん. Tidak memakai nama depan."
+     ],
+     "situasi": {
+      "tanya": "Jam kerjamu sudah selesai, tapi rekan masih bekerja. Apa yang kamu ucapkan sebelum keluar?",
+      "jawab": "「お先{さき}に失礼{しつれい}します」",
+      "alasan": "Kamu pulang lebih dulu dari rekan yang masih bekerja. Rekan membalas dengan お疲れさまでした."
+     },
+     "cek": [
+      {
+       "q": "出勤{しゅっきん}した時{とき}、「おはようございます」と言{い}います。",
+       "a": true,
+       "why": "おはようございます dipakai saat tiba untuk bekerja."
+      },
+      {
+       "q": "先{さき}に帰{かえ}る時{とき}、「お先{さき}に失礼{しつれい}します」と言{い}います。",
+       "a": true,
+       "why": "Itu ucapan untuk pulang duluan."
+      },
+      {
+       "q": "同僚{どうりょう}は名前{なまえ}で呼{よ}びます。例{たと}えば「太郎{たろう}」です。",
+       "a": false,
+       "why": "Panggil dengan nama keluarga + さん, misalnya 山田さん."
+      }
+     ],
+     "ringkas": [
+      "Tiba: おはようございます. Pulang duluan: お先に失礼します.",
+      "Rekan pulang: お疲れさまでした. Istirahat: 休憩に入ります.",
+      "Panggil rekan dengan nama keluarga + さん."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A3",
+   "judul": "Sikap dan membungkuk",
+   "tujuan": "Kamu bisa menyebut sudut 3 jenis bungkukan dan kapan memakainya, serta 3 hal tentang sikap berdiri (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Sikap dan membungkuk",
+     "tujuan": "Kamu bisa menyebut sudut 3 jenis bungkukan dan kapan memakainya, serta 3 hal tentang sikap berdiri (tuntas ≥ 80%).",
+     "istilah": [
+      "姿勢",
+      "会釈",
+      "普通礼",
+      "最敬礼",
+      "笑顔"
+     ],
+     "poin": [
+      "Sikap dasar: punggung tegak, tumit rapat dengan ujung kaki sedikit terbuka, bahu rileks, tangan saling menumpuk di bawah perut (tangan kanan di bawah), wajah tersenyum.",
+      "**会釈** (±15°) dipakai saat berpapasan dengan tamu, mendatangi meja tamu yang sedang makan, atau meninggalkan meja. **普通礼** (±30°) paling sering dipakai, antara lain saat menyambut tamu.",
+      "**最敬礼** (±45°) dipakai saat mengantar tamu pulang dan saat meminta maaf. Tatap mata tamu dulu, baru membungkuk."
+     ],
+     "situasi": {
+      "tanya": "Kamu mengantar tamu yang check-out sampai pintu. Bungkukan apa yang kamu pakai?",
+      "jawab": "最敬礼{さいけいれい} (±45°)",
+      "alasan": "Mengantar tamu pulang termasuk saat yang memakai bungkukan paling hormat."
+     },
+     "cek": [
+      {
+       "q": "お客様{きゃくさま}とすれ違{ちが}う時{とき}は、会釈{えしゃく}をします。",
+       "a": true,
+       "why": "会釈 (±15°) dipakai saat berpapasan."
+      },
+      {
+       "q": "お見送{みおく}りの時{とき}は、会釈{えしゃく}だけをします。",
+       "a": false,
+       "why": "Saat mengantar tamu pulang, pakai 最敬礼 (±45°)."
+      },
+      {
+       "q": "おじぎをする時{とき}は、先{さき}にお客様{きゃくさま}の目{め}を見{み}ます。",
+       "a": true,
+       "why": "Tatap mata tamu dulu, lalu membungkuk."
+      }
+     ],
+     "ringkas": [
+      "会釈 ±15° (berpapasan), 普通礼 ±30° (menyambut), 最敬礼 ±45° (mengantar, meminta maaf).",
+      "Sikap berdiri: punggung tegak, tangan menumpuk di bawah perut, tersenyum.",
+      "Tatap mata tamu dulu, baru membungkuk."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A4",
+   "judul": "Membantu tamu di dalam gedung",
+   "tujuan": "Kamu bisa menyebut 5 cara melayani tamu di dalam gedung: menawarkan bantuan, memandu, berpapasan, menunjuk arah, dan menyerahkan kunci (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Membantu tamu di dalam gedung",
+     "tujuan": "Kamu bisa menyebut 5 cara melayani tamu di dalam gedung: menawarkan bantuan, memandu, berpapasan, menunjuk arah, dan menyerahkan kunci (tuntas ≥ 80%).",
+     "istilah": [
+      "案内",
+      "荷物",
+      "鍵",
+      "優先",
+      "何かお探しですか"
+     ],
+     "poin": [
+      "Tamu tampak mencari sesuatu: tanyakan **何かお探しですか**. Tamu memanggil: jawab dengan **ご用でしょうか** (ada yang bisa dibantu?). Saat berpapasan, berhenti dan membungkuk sampai tamu lewat.",
+      "Memandu tamu: berjalan 2 sampai 3 langkah di depan, sedikit ke sisi kiri, dengan kecepatan tamu. Menunjuk arah pada peta: telapak tangan terbuka menghadap atas, empat jari dirapatkan.",
+      "Barang tamu dibawa dengan hati-hati. Kunci kamar diserahkan menghadap tamu dengan dua tangan. Di lift, tamu didahulukan."
+     ],
+     "situasi": {
+      "tanya": "Kamu memandu tamu ke kamarnya di lantai 3. Kamu berjalan di mana, dan dengan kecepatan siapa?",
+      "jawab": "2 sampai 3 langkah di depan, agak ke kiri, mengikuti kecepatan tamu.",
+      "alasan": "Posisi ini membuat tamu tidak tertinggal dan tidak merasa dikejar."
+     },
+     "cek": [
+      {
+       "q": "お客様{きゃくさま}を案内{あんない}する時{とき}は、2、3歩{ほ}前{まえ}を歩{ある}きます。",
+       "a": true,
+       "why": "Berjalan 2 sampai 3 langkah di depan tamu."
+      },
+      {
+       "q": "部屋{へや}の鍵{かぎ}は、片手{かたて}で渡{わた}します。",
+       "a": false,
+       "why": "Kunci diserahkan dengan dua tangan."
+      },
+      {
+       "q": "エレベーターでは、スタッフを優先{ゆうせん}します。",
+       "a": false,
+       "why": "Di lift, tamu yang didahulukan."
+      }
+     ],
+     "ringkas": [
+      "Tanya tamu yang tampak mencari sesuatu; berhenti dan membungkuk saat berpapasan.",
+      "Memandu: 2 sampai 3 langkah di depan, kiri, ikuti kecepatan tamu.",
+      "Kunci dengan dua tangan; di lift tamu lebih dulu."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A5",
+   "judul": "Tamu yang butuh bantuan khusus",
+   "tujuan": "Kamu bisa menyebut cara melayani 3 jenis tamu: pengguna kursi roda, pengguna tongkat, dan tamu tunanetra dengan anjing pemandu (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Tamu yang butuh bantuan khusus",
+     "tujuan": "Kamu bisa menyebut cara melayani 3 jenis tamu: pengguna kursi roda, pengguna tongkat, dan tamu tunanetra dengan anjing pemandu (tuntas ≥ 80%).",
+     "istilah": [
+      "車椅子",
+      "杖",
+      "盲導犬",
+      "バリアフリー",
+      "高齢者"
+     ],
+     "poin": [
+      "Pelayanan **バリアフリー** dimaksudkan supaya semua tamu, apa pun kondisinya, bisa menginap dengan nyaman. Tanyakan dulu apa yang dibutuhkan tamu sebelum membantu.",
+      "Tamu **車椅子**: bicara dengan posisi badan sejajar mata tamu. Arahkan ke tempat parkir yang lebar dan dekat gedung. Tamu **杖**: tawarkan tempat duduk dekat pintu masuk restoran.",
+      "Tamu tunanetra bersama **盲導犬**: anjing pemandu harus selalu diterima, tidak boleh ditolak."
+     ],
+     "situasi": {
+      "tanya": "Tamu tunanetra datang bersama anjing pemandunya. Apa yang kamu lakukan?",
+      "jawab": "Menerima mereka berdua dan menanyakan bantuan apa yang dibutuhkan.",
+      "alasan": "Anjing pemandu tidak boleh ditolak. Tanya dulu bantuan yang diperlukan, jangan menebak."
+     },
+     "cek": [
+      {
+       "q": "盲導犬{もうどうけん}は、ホテルに入{はい}れません。",
+       "a": false,
+       "why": "Anjing pemandu harus diterima."
+      },
+      {
+       "q": "車椅子{くるまいす}のお客様{きゃくさま}と話{はな}す時{とき}は、目{め}の高{たか}さを合{あ}わせます。",
+       "a": true,
+       "why": "Badan disejajarkan dengan mata tamu."
+      },
+      {
+       "q": "杖{つえ}を使{つか}うお客様{きゃくさま}には、入口{いりぐち}に近{ちか}い席{せき}を案内{あんない}できます。",
+       "a": true,
+       "why": "Tempat duduk dekat pintu masuk memudahkan tamu."
+      }
+     ],
+     "ringkas": [
+      "Tanya dulu bantuan yang dibutuhkan, jangan menebak.",
+      "Kursi roda: sejajar mata, parkir lebar. Tongkat: kursi dekat pintu.",
+      "Anjing pemandu tidak boleh ditolak."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A6",
+   "judul": "Telepon di tempat kerja",
+   "tujuan": "Kamu bisa menyebut 4 aturan menerima telepon dan satu aturan mengakhiri telepon dari tamu (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Telepon di tempat kerja",
+     "tujuan": "Kamu bisa menyebut 4 aturan menerima telepon dan satu aturan mengakhiri telepon dari tamu (tuntas ≥ 80%).",
+     "istilah": [
+      "電話",
+      "名乗る",
+      "取り次ぐ",
+      "メモ",
+      "復唱"
+     ],
+     "poin": [
+      "Sebelum mengangkat telepon, siapkan **メモ** dan alat tulis. Setelah mengangkat, langsung **名乗る**. Saat menyambungkan telepon, pastikan nama penelepon (atau nama perusahaannya).",
+      "Bicara jelas dan pelan. Kalau tamu memesan makanan atau minuman lewat telepon, **復唱** pesanannya supaya tidak keliru.",
+      "Untuk telepon dari tamu, tunggu sampai penelepon menutup lebih dulu. Baru kamu menaruh gagang."
+     ],
+     "situasi": {
+      "tanya": "Tamu di kamar memesan dua teh lewat telepon. Setelah mencatat, apa yang kamu lakukan sebelum menutup?",
+      "jawab": "Mengulang pesanan: 「お茶{ちゃ}を2つですね」",
+      "alasan": "Mengulang pesanan memastikan jumlah dan jenisnya benar."
+     },
+     "cek": [
+      {
+       "q": "電話{でんわ}に出{で}たら、まず名乗{なの}ります。",
+       "a": true,
+       "why": "Menyebut nama sendiri dulu."
+      },
+      {
+       "q": "お客様{きゃくさま}との電話{でんわ}は、先{さき}にこちらから切{き}ります。",
+       "a": false,
+       "why": "Tunggu penelepon menutup lebih dulu."
+      },
+      {
+       "q": "注文{ちゅうもん}を聞{き}いたら、復唱{ふくしょう}します。",
+       "a": true,
+       "why": "Pesanan diulang untuk memastikan."
+      }
+     ],
+     "ringkas": [
+      "Siapkan catatan dulu, lalu sebut nama sendiri.",
+      "Saat menyambungkan: pastikan nama penelepon.",
+      "Ulangi pesanan; tamu menutup telepon lebih dulu."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A7",
+   "judul": "Menangani keluhan tamu",
+   "tujuan": "Kamu bisa menyebut 3 langkah menangani keluhan dan alasan tidak menyelesaikannya sendiri (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Menangani keluhan tamu",
+     "tujuan": "Kamu bisa menyebut 3 langkah menangani keluhan dan alasan tidak menyelesaikannya sendiri (tuntas ≥ 80%).",
+     "istilah": [
+      "苦情",
+      "お詫び",
+      "原因",
+      "報告",
+      "おもてなし"
+     ],
+     "poin": [
+      "Keluhan tetap bisa muncul walau pelayanan sudah teliti. Langkah pertama: **minta maaf** karena tamu merasa tidak nyaman.",
+      "Langkah kedua: **cari penyebabnya** dengan teliti. Langkah ketiga: **lapor ke penanggung jawab**.",
+      "Walau jelas itu kesalahanmu sendiri, jangan selesaikan sendirian. Ketidakpuasan tamu bisa menumpuk. Dengan lapor ke atasan, penanganannya tepat."
+     ],
+     "situasi": {
+      "tanya": "Tamu bilang air panas di kamar tidak keluar. Kamu merasa itu mungkin karena kesalahanmu. Apa yang kamu kerjakan lebih dulu?",
+      "jawab": "Minta maaf kepada tamu, lalu cek penyebabnya dan lapor ke penanggung jawab.",
+      "alasan": "Urutannya: minta maaf, cek penyebab, lapor. Jangan menyelesaikannya sendiri."
+     },
+     "cek": [
+      {
+       "q": "苦情{くじょう}を聞{き}いたら、まずお詫{わ}びをします。",
+       "a": true,
+       "why": "Minta maaf dulu."
+      },
+      {
+       "q": "自分{じぶん}のミスなら、上司{じょうし}に言{い}わなくてもいいです。",
+       "a": false,
+       "why": "Tetap lapor, supaya penanganannya tepat."
+      },
+      {
+       "q": "苦情{くじょう}の原因{げんいん}を、丁寧{ていねい}に確認{かくにん}します。",
+       "a": true,
+       "why": "Penyebab dicek dengan teliti."
+      }
+     ],
+     "ringkas": [
+      "Keluhan: minta maaf, cek penyebab, lapor penanggung jawab.",
+      "Jangan menyelesaikan keluhan sendirian, walau salahmu.",
+      "おもてなし = melayani tamu dengan sepenuh hati."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B1",
+   "judul": "Menerima reservasi",
+   "tujuan": "Kamu bisa menyebut 5 hal yang harus dicatat dari reservasi dan mengulangnya ke tamu (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Menerima reservasi",
+     "tujuan": "Kamu bisa menyebut 5 hal yang harus dicatat dari reservasi dan mengulangnya ke tamu (tuntas ≥ 80%).",
+     "istilah": [
+      "予約",
+      "宿泊日",
+      "人数",
+      "連絡先",
+      "宿泊料金"
+     ],
+     "poin": [
+      "Dari reservasi, catat: **宿泊日**, **人数**, jenis kamar, **宿泊料金**, dan **連絡先**. Tanyakan juga permintaan khusus seperti alergi.",
+      "Setelah mencatat, **ulangi isi reservasi** ke tamu supaya tidak ada salah dengar, lalu ucapkan terima kasih.",
+      "Reservasi lewat telepon, situs, atau agen perjalanan tetap dicatat dengan cara yang sama. Kalau tidak yakin, tanya atasan, jangan menebak."
+     ],
+     "situasi": {
+      "tanya": "Tamu menelepon dan memesan dua kamar untuk dua malam. Apa yang kamu lakukan sebelum menutup telepon?",
+      "jawab": "Mengulang tanggal, jumlah kamar, jumlah orang, dan nomor kontak ke tamu.",
+      "alasan": "Pengulangan memastikan data benar sebelum tamu datang."
+     },
+     "cek": [
+      {
+       "q": "予約{よやく}を受{う}けたら、宿泊日{しゅくはくび}と人数{にんずう}を復唱{ふくしょう}します。",
+       "a": true,
+       "why": "Ulangi data penting ke tamu."
+      },
+      {
+       "q": "連絡先{れんらくさき}は聞{き}かなくてもいいです。",
+       "a": false,
+       "why": "Kontak perlu supaya tamu bisa dihubungi bila ada perubahan."
+      },
+      {
+       "q": "アレルギーがあるか、予約{よやく}の時{とき}に確認{かくにん}できます。",
+       "a": true,
+       "why": "Alergi lebih baik ditanya sejak reservasi."
+      }
+     ],
+     "ringkas": [
+      "Catat tanggal, jumlah orang, jenis kamar, tarif, dan kontak.",
+      "Ulangi isi reservasi ke tamu.",
+      "Tidak yakin: tanya atasan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B2",
+   "judul": "Check-in tamu",
+   "tujuan": "Kamu bisa menyebut 5 langkah check-in dari menyapa sampai menyerahkan kunci (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Check-in tamu",
+     "tujuan": "Kamu bisa menyebut 5 langkah check-in dari menyapa sampai menyerahkan kunci (tuntas ≥ 80%).",
+     "istilah": [
+      "チェックイン",
+      "宿泊者名簿",
+      "記入",
+      "パスポート",
+      "朝食"
+     ],
+     "poin": [
+      "Langkah check-in: sapa tamu, cek nama di reservasi, minta tamu mengisi **宿泊者名簿**, jelaskan fasilitas, lalu serahkan kunci dengan dua tangan.",
+      "Untuk tamu dari luar negeri, **パスポート** harus diperiksa dan salinannya disimpan sesuai aturan hotel. Tanyakan prosedur ke atasan.",
+      "Jelaskan jam **朝食**, lokasi lift, dan jam check-out. Setelah itu antar ke kamar bila hotelnya memberi layanan itu."
+     ],
+     "situasi": {
+      "tanya": "Tamu asing check-in tanpa membawa paspor di tangan. Apa yang kamu minta?",
+      "jawab": "「パスポートを見{み}せていただけますか」",
+      "alasan": "Paspor wajib diperiksa untuk tamu asing. Minta dengan sopan."
+     },
+     "cek": [
+      {
+       "q": "宿泊者名簿{しゅくはくしゃめいぼ}は、チェックインの時{とき}に記入{きにゅう}してもらいます。",
+       "a": true,
+       "why": "Dilakukan saat check-in."
+      },
+      {
+       "q": "外国人{がいこくじん}のお客様{きゃくさま}のパスポートは、見{み}なくてもいいです。",
+       "a": false,
+       "why": "Paspor tamu asing diperiksa."
+      },
+      {
+       "q": "鍵{かぎ}は、両手{りょうて}で渡{わた}します。",
+       "a": true,
+       "why": "Kunci diserahkan dengan dua tangan."
+      }
+     ],
+     "ringkas": [
+      "Sapa, cek reservasi, isi daftar tamu, jelaskan fasilitas, serahkan kunci.",
+      "Tamu asing: periksa paspor.",
+      "Jelaskan jam sarapan dan check-out."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B3",
+   "judul": "Check-out dan pembayaran",
+   "tujuan": "Kamu bisa menyebut 4 langkah check-out dan cara memeriksa tagihan sebelum menerima uang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Check-out dan pembayaran",
+     "tujuan": "Kamu bisa menyebut 4 langkah check-out dan cara memeriksa tagihan sebelum menerima uang (tuntas ≥ 80%).",
+     "istilah": [
+      "チェックアウト",
+      "会計",
+      "領収書",
+      "お釣り",
+      "忘れ物"
+     ],
+     "poin": [
+      "Langkah check-out: terima kunci, cek tagihan bersama tamu, terima pembayaran, lalu serahkan **領収書** bila diminta.",
+      "Saat terima uang, **ucapkan jumlahnya**, hitung di depan tamu, dan sebut jumlah **お釣り** saat mengembalikan.",
+      "Tanyakan **お忘れ物** sebelum tamu pergi. Antar tamu sampai pintu dan bungkuk paling hormat."
+     ],
+     "situasi": {
+      "tanya": "Tagihan 12.300 yen. Tamu menyerahkan 15.000 yen. Berapa kembaliannya, dan apa yang kamu ucapkan?",
+      "jawab": "2.700 yen. 「15,000円{えん}お預{あず}かりします。2,700円{えん}のお釣{つ}りです」",
+      "alasan": "Sebut jumlah uang yang diterima, lalu sebut kembaliannya."
+     },
+     "cek": [
+      {
+       "q": "お金{かね}を受{う}け取{と}ったら、金額{きんがく}を言{い}います。",
+       "a": true,
+       "why": "Sebut jumlah uang yang diterima."
+      },
+      {
+       "q": "チェックアウトの時{とき}、忘{わす}れ物{もの}は聞{き}かなくてもいいです。",
+       "a": false,
+       "why": "Tanyakan barang tertinggal."
+      },
+      {
+       "q": "領収書{りょうしゅうしょ}は、お客様{きゃくさま}が求{もと}めたら渡{わた}します。",
+       "a": true,
+       "why": "Serahkan bila tamu meminta."
+      }
+     ],
+     "ringkas": [
+      "Terima kunci, cek tagihan, terima uang, serahkan kuitansi.",
+      "Sebut jumlah uang saat menerima dan mengembalikan.",
+      "Tanya barang tertinggal, antar sampai pintu."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B4",
+   "judul": "Menitipkan barang dan memberi informasi",
+   "tujuan": "Kamu bisa menyebut cara menerima barang titipan dan 3 hal yang dicek sebelum memberi informasi sekitar hotel (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Menitipkan barang dan memberi informasi",
+     "tujuan": "Kamu bisa menyebut cara menerima barang titipan dan 3 hal yang dicek sebelum memberi informasi sekitar hotel (tuntas ≥ 80%).",
+     "istilah": [
+      "お預かり",
+      "引換証",
+      "貴重品",
+      "観光地",
+      "地図"
+     ],
+     "poin": [
+      "Barang titipan: cek isi bersama tamu, beri label atau **引換証**, simpan di tempat aman. Saat diambil, cocokkan nomor.",
+      "**貴重品** (uang, dokumen) sebaiknya tidak dititipkan di penitipan biasa. Sarankan tamu memakai brankas.",
+      "Memberi informasi: kenali tempat wisata dan transportasi sekitar, lalu jelaskan dengan **地図**. Kalau tidak tahu, cari tahu dan sampaikan kemudian, jangan mengarang."
+     ],
+     "situasi": {
+      "tanya": "Tamu menitipkan tas berisi dompet. Apa yang kamu sarankan?",
+      "jawab": "Menyarankan dompet disimpan di brankas, bukan di tempat penitipan.",
+      "alasan": "Barang berharga lebih aman di brankas."
+     },
+     "cek": [
+      {
+       "q": "貴重品{きちょうひん}は、荷物預{にもつあず}かり所{じょ}に預{あず}けるのがいちばん安全{あんぜん}です。",
+       "a": false,
+       "why": "Brankas lebih aman untuk barang berharga."
+      },
+      {
+       "q": "荷物{にもつ}を預{あず}かったら、引換証{ひきかえしょう}を渡{わた}します。",
+       "a": true,
+       "why": "Tanda terima dipakai saat mengambil."
+      },
+      {
+       "q": "観光地{かんこうち}のことがわからない時{とき}は、適当{てきとう}に答{こた}えます。",
+       "a": false,
+       "why": "Cari tahu dulu, jangan menjawab asal."
+      }
+     ],
+     "ringkas": [
+      "Titipan: cek isi, beri tanda terima, simpan aman.",
+      "Barang berharga: sarankan brankas.",
+      "Informasi wisata: pakai peta, jangan mengarang."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B5",
+   "judul": "Membersihkan kamar tamu",
+   "tujuan": "Kamu bisa menyebut urutan membersihkan kamar dan 3 hal yang dicek sebelum kamar diserahkan kembali (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Membersihkan kamar tamu",
+     "tujuan": "Kamu bisa menyebut urutan membersihkan kamar dan 3 hal yang dicek sebelum kamar diserahkan kembali (tuntas ≥ 80%).",
+     "istilah": [
+      "客室",
+      "清掃",
+      "シーツ",
+      "アメニティ",
+      "点検"
+     ],
+     "poin": [
+      "Urutan umum: ketuk dan beri salam sebelum masuk, kumpulkan sampah dan handuk bekas, ganti **シーツ**, bersihkan kamar mandi, isi ulang **アメニティ**, lalu sedot debu.",
+      "Barang milik tamu **tidak dipindahkan** tanpa perlu. Kalau ada barang tertinggal, laporkan ke penanggung jawab.",
+      "Terakhir, **点検**: apakah lampu menyala, air mengalir, dan tidak ada yang rusak. Laporkan kerusakan."
+     ],
+     "situasi": {
+      "tanya": "Di kamar kosong kamu menemukan jam tangan. Apa yang kamu lakukan?",
+      "jawab": "Tidak membawanya. Laporkan ke penanggung jawab dengan nomor kamar.",
+      "alasan": "Barang tertinggal diurus lewat prosedur hotel supaya aman bagi tamu dan petugas."
+     },
+     "cek": [
+      {
+       "q": "部屋{へや}に入{はい}る前{まえ}に、ノックをして声{こえ}をかけます。",
+       "a": true,
+       "why": "Ketuk dan beri salam sebelum masuk."
+      },
+      {
+       "q": "お客様{きゃくさま}の荷物{にもつ}は、きれいにするために動{うご}かします。",
+       "a": false,
+       "why": "Barang tamu tidak dipindahkan tanpa perlu."
+      },
+      {
+       "q": "掃除{そうじ}のあとで、部屋{へや}の点検{てんけん}をします。",
+       "a": true,
+       "why": "Pemeriksaan dilakukan setelah pembersihan."
+      }
+     ],
+     "ringkas": [
+      "Ketuk dan salam, kumpulkan sampah, ganti seprai, bersihkan kamar mandi, isi perlengkapan.",
+      "Barang tamu tidak dipindahkan.",
+      "Periksa kerusakan dan laporkan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C1",
+   "judul": "Menyambut dan mengantar tamu ke meja",
+   "tujuan": "Kamu bisa menyebut 4 hal yang ditanyakan saat tamu masuk restoran dan cara mengantar ke meja (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Menyambut dan mengantar tamu ke meja",
+     "tujuan": "Kamu bisa menyebut 4 hal yang ditanyakan saat tamu masuk restoran dan cara mengantar ke meja (tuntas ≥ 80%).",
+     "istilah": [
+      "何名様",
+      "席",
+      "禁煙席",
+      "メニュー",
+      "お水"
+     ],
+     "poin": [
+      "Saat tamu masuk, tanyakan **何名様** dan apakah mau **禁煙席**. Antar ke meja, berjalan di depan, dan tarik kursi bila perlu.",
+      "Setelah tamu duduk, serahkan **メニュー** dengan dua tangan dan bawakan **お水**. Beri tahu bahwa kamu akan kembali untuk menerima pesanan.",
+      "Kalau restoran penuh, bilang **少々お待ちください** dan tulis nama tamu di daftar tunggu."
+     ],
+     "situasi": {
+      "tanya": "Tamu datang bertiga tapi meja penuh. Apa yang kamu lakukan?",
+      "jawab": "「少々{しょうしょう}お待{ま}ちください」lalu mencatat nama dan jumlah orang di daftar tunggu.",
+      "alasan": "Tamu tahu harus menunggu, dan urutan datang terjaga."
+     },
+     "cek": [
+      {
+       "q": "お客様{きゃくさま}が入{はい}ってきたら、「何名様{なんめいさま}ですか」と聞{き}きます。",
+       "a": true,
+       "why": "Tanya jumlah orang."
+      },
+      {
+       "q": "メニューは片手{かたて}で渡{わた}します。",
+       "a": false,
+       "why": "Dua tangan lebih sopan."
+      },
+      {
+       "q": "席{せき}がいっぱいの時{とき}は、お客様{きゃくさま}に待{ま}ってもらうことを伝{つた}えます。",
+       "a": true,
+       "why": "Beri tahu tamu harus menunggu."
+      }
+     ],
+     "ringkas": [
+      "Tanya jumlah orang dan preferensi tempat duduk.",
+      "Menu dengan dua tangan, bawakan air.",
+      "Meja penuh: minta menunggu, catat daftar tunggu."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C2",
+   "judul": "Menerima pesanan",
+   "tujuan": "Kamu bisa menyebut 4 langkah menerima pesanan dan mengulangnya ke tamu (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Menerima pesanan",
+     "tujuan": "Kamu bisa menyebut 4 langkah menerima pesanan dan mengulangnya ke tamu (tuntas ≥ 80%).",
+     "istilah": [
+      "注文",
+      "お決まり",
+      "繰り返す",
+      "伝票",
+      "おすすめ"
+     ],
+     "poin": [
+      "Pesanan diterima setelah tamu selesai melihat menu. Jangan memburu tamu. Pakai kalimat seperti **ご注文はお決まりですか**.",
+      "Tulis di **伝票**, lalu **繰り返す** supaya tamu bisa memeriksa: menu, jumlah, tingkat pedas, dan alergi.",
+      "Kalau tamu bertanya **おすすめ**, jawab sesuai pengetahuan menu. Kalau tidak yakin, tanyakan ke dapur."
+     ],
+     "situasi": {
+      "tanya": "Tamu memesan satu ramen dan dua nasi. Apa yang kamu lakukan setelah mencatat?",
+      "jawab": "Mengulang: 「ラーメンが1つ、ごはんが2つですね」",
+      "alasan": "Pengulangan memastikan pesanan tidak keliru."
+     },
+     "cek": [
+      {
+       "q": "お客様{きゃくさま}の注文{ちゅうもん}は、伝票{でんぴょう}に書{か}いて繰{く}り返{かえ}します。",
+       "a": true,
+       "why": "Catat lalu ulangi."
+      },
+      {
+       "q": "メニューがわからない時{とき}は、適当{てきとう}に答{こた}えます。",
+       "a": false,
+       "why": "Tanya dapur atau atasan."
+      },
+      {
+       "q": "お客様{きゃくさま}が決{き}まっていない時{とき}は、急{いそ}がせません。",
+       "a": true,
+       "why": "Jangan memburu tamu."
+      }
+     ],
+     "ringkas": [
+      "Tunggu tamu siap, tanya dengan sopan.",
+      "Catat dan ulangi menu, jumlah, dan alergi.",
+      "Tidak tahu: tanya dapur."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C3",
+   "judul": "Menyajikan dan membersihkan meja",
+   "tujuan": "Kamu bisa menyebut 4 aturan menyajikan dan 3 aturan membersihkan piring dari meja (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Menyajikan dan membersihkan meja",
+     "tujuan": "Kamu bisa menyebut 4 aturan menyajikan dan 3 aturan membersihkan piring dari meja (tuntas ≥ 80%).",
+     "istilah": [
+      "配膳",
+      "下膳",
+      "お待たせしました",
+      "熱い",
+      "食器"
+     ],
+     "poin": [
+      "Sajikan hidangan dari sisi yang tidak mengganggu tamu, sebut nama masakan dengan **お待たせしました**, dan beri peringatan bila piringnya **熱い**.",
+      "Hidangan yang sudah dipesan disajikan sesuai urutan. Jangan menjatuhkan barang atau menumpuk piring di dekat tamu.",
+      "**下膳**: tanya dulu **お下げしてよろしいですか** sebelum mengangkat. Angkat piring dengan hati-hati supaya tidak berisik."
+     ],
+     "situasi": {
+      "tanya": "Tamu masih makan, tapi satu piring tampak kosong. Bolehkah kamu mengangkatnya langsung?",
+      "jawab": "Tidak. Tanya dulu: 「お下{さ}げしてよろしいですか」",
+      "alasan": "Piring milik tamu. Izin tamu dulu."
+     },
+     "cek": [
+      {
+       "q": "料理{りょうり}を出{だ}す時{とき}、「お待{ま}たせしました」と言{い}います。",
+       "a": true,
+       "why": "Sapaan standar saat menyajikan."
+      },
+      {
+       "q": "お客様{きゃくさま}が食事中{しょくじちゅう}でも、食器{しょっき}は黙{だま}って下{さ}げます。",
+       "a": false,
+       "why": "Tanya izin dulu."
+      },
+      {
+       "q": "熱{あつ}い料理{りょうり}の時{とき}は、お客様{きゃくさま}に伝{つた}えます。",
+       "a": true,
+       "why": "Beri peringatan."
+      }
+     ],
+     "ringkas": [
+      "Sajikan dengan salam, beri peringatan bila panas.",
+      "Jangan menumpuk piring di dekat tamu.",
+      "Tanya izin sebelum mengangkat piring."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C4",
+   "judul": "Tamu dengan alergi makanan",
+   "tujuan": "Kamu bisa menyebut 3 hal yang harus dilakukan saat tamu bilang punya alergi dan 4 contoh bahan alergen (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Tamu dengan alergi makanan",
+     "tujuan": "Kamu bisa menyebut 3 hal yang harus dilakukan saat tamu bilang punya alergi dan 4 contoh bahan alergen (tuntas ≥ 80%).",
+     "istilah": [
+      "アレルギー",
+      "食材",
+      "卵",
+      "小麦",
+      "調理場"
+     ],
+     "poin": [
+      "Tanyakan **アレルギー** sebelum pesanan, terutama pada **卵**, **小麦**, susu, kacang, soba, udang, dan kepiting.",
+      "Jangan menebak kandungan makanan. Cek **食材** di dapur atau ke atasan dan sampaikan jawabannya ke tamu.",
+      "Tulis alergi di slip pesanan dan **sampaikan ke 調理場**. Satu kesalahan bisa membahayakan nyawa."
+     ],
+     "situasi": {
+      "tanya": "Tamu bilang alergi telur dan bertanya apakah sup ini aman. Kamu tidak yakin. Apa yang kamu lakukan?",
+      "jawab": "Menanyakan ke dapur, lalu menjawab tamu berdasarkan jawaban itu.",
+      "alasan": "Menebak bisa membahayakan tamu."
+     },
+     "cek": [
+      {
+       "q": "アレルギーのお客様{きゃくさま}には、食材{しょくざい}を確認{かくにん}してから答{こた}えます。",
+       "a": true,
+       "why": "Cek ke dapur dulu."
+      },
+      {
+       "q": "アレルギーのことは、伝票{でんぴょう}に書{か}かなくてもいいです。",
+       "a": false,
+       "why": "Wajib dicatat dan disampaikan ke dapur."
+      },
+      {
+       "q": "卵{たまご}は、アレルギーの原因{げんいん}になることがあります。",
+       "a": true,
+       "why": "Telur alergen utama."
+      }
+     ],
+     "ringkas": [
+      "Tanya alergi sebelum memesan.",
+      "Cek bahan ke dapur, jangan menebak.",
+      "Catat dan sampaikan ke dapur."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C5",
+   "judul": "Pembayaran di restoran",
+   "tujuan": "Kamu bisa menyebut 4 langkah pembayaran di kasir dan cara menyebut jumlah uang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Pembayaran di restoran",
+     "tujuan": "Kamu bisa menyebut 4 langkah pembayaran di kasir dan cara menyebut jumlah uang (tuntas ≥ 80%).",
+     "istilah": [
+      "レジ",
+      "現金",
+      "カード",
+      "お預かり",
+      "領収書"
+     ],
+     "poin": [
+      "Di **レジ**, sebut total, lalu tanya cara bayar: **現金** atau **カード**. Pastikan tamu mendengar jumlahnya.",
+      "Saat menerima uang, ucapkan **お預かりします** dan jumlahnya. Hitung kembalian di depan tamu, sebut jumlahnya, lalu serahkan dengan dua tangan.",
+      "Tanyakan **領収書** kalau tamu minta. Selesai bayar, ucapkan ありがとうございました dan bungkuk."
+     ],
+     "situasi": {
+      "tanya": "Total 1.850 yen dan tamu memberi 2.000 yen. Berapa kembaliannya, dan apa yang diucapkan?",
+      "jawab": "150 yen. 「2,000円{えん}お預{あず}かりします。150円{えん}のお釣{つ}りです」",
+      "alasan": "Sebut uang yang diterima dan kembaliannya."
+     },
+     "cek": [
+      {
+       "q": "お金{かね}を受{う}け取{と}ったら、「お預{あず}かりします」と言{い}います。",
+       "a": true,
+       "why": "Ucapan saat menerima uang."
+      },
+      {
+       "q": "お釣{つ}りは、金額{きんがく}を言{い}わずに渡{わた}します。",
+       "a": false,
+       "why": "Sebut jumlah kembalian."
+      },
+      {
+       "q": "領収書{りょうしゅうしょ}は、お客様{きゃくさま}が欲{ほ}しい時{とき}に渡{わた}します。",
+       "a": true,
+       "why": "Sesuai permintaan."
+      }
+     ],
+     "ringkas": [
+      "Sebut total, tanya cara bayar.",
+      "Ucapkan uang yang diterima dan kembaliannya.",
+      "Kuitansi bila diminta."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C6",
+   "judul": "Menyiapkan restoran sebelum buka",
+   "tujuan": "Kamu bisa menyebut 5 pekerjaan menyiapkan restoran sebelum buka dan menutup di akhir hari (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Menyiapkan restoran sebelum buka",
+     "tujuan": "Kamu bisa menyebut 5 pekerjaan menyiapkan restoran sebelum buka dan menutup di akhir hari (tuntas ≥ 80%).",
+     "istilah": [
+      "開店準備",
+      "テーブル",
+      "補充",
+      "清潔",
+      "閉店作業"
+     ],
+     "poin": [
+      "Sebelum buka: bersihkan lantai, lap **テーブル**, atur kursi, **補充** (sendok, serbet, bumbu), dan cek kebersihan.",
+      "Pastikan menu, daftar alergen, dan hidangan khusus hari itu sudah diketahui seluruh petugas.",
+      "Saat menutup, lakukan **閉店作業**: bersihkan meja dan lantai, buang sampah, matikan alat listrik, dan kunci."
+     ],
+     "situasi": {
+      "tanya": "Lima menit sebelum buka, kamu menemukan noda di meja. Apa yang kamu lakukan?",
+      "jawab": "Langsung membersihkannya sebelum tamu masuk.",
+      "alasan": "Meja bersih adalah syarat dasar sebelum buka."
+     },
+     "cek": [
+      {
+       "q": "開店{かいてん}の前{まえ}に、テーブルを拭{ふ}いて清潔{せいけつ}にします。",
+       "a": true,
+       "why": "Persiapan buka."
+      },
+      {
+       "q": "お客様{きゃくさま}が来{き}てから、掃除{そうじ}を始{はじ}めます。",
+       "a": false,
+       "why": "Bersihkan sebelum tamu datang."
+      },
+      {
+       "q": "閉店作業{へいてんさぎょう}では、電気{でんき}を消{け}して鍵{かぎ}を閉{し}めます。",
+       "a": true,
+       "why": "Bagian dari tutup toko."
+      }
+     ],
+     "ringkas": [
+      "Sebelum buka: bersihkan, atur, isi ulang.",
+      "Tahu menu dan alergen hari itu.",
+      "Saat tutup: bersihkan, matikan, kunci."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D1",
+   "judul": "Kebersihan diri dan cuci tangan",
+   "tujuan": "Kamu bisa menyebut 4 aturan penampilan petugas dan 5 saat wajib mencuci tangan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kebersihan diri dan cuci tangan",
+     "tujuan": "Kamu bisa menyebut 4 aturan penampilan petugas dan 5 saat wajib mencuci tangan (tuntas ≥ 80%).",
+     "istilah": [
+      "身だしなみ",
+      "手洗い",
+      "消毒",
+      "爪",
+      "体調"
+     ],
+     "poin": [
+      "Rapikan **身だしなみ**: seragam bersih, rambut rapi atau diikat, **爪** pendek, tanpa perhiasan atau parfum kuat.",
+      "Cuci tangan dengan sabun saat mulai bekerja, setelah dari toilet, setelah memegang sampah, sebelum menyentuh makanan, dan setelah mengganti tugas.",
+      "Kalau **体調** tidak baik (demam, diare, luka terbuka), jangan menyentuh makanan dan beri tahu penanggung jawab."
+     ],
+     "situasi": {
+      "tanya": "Pagi ini kamu diare tapi harus melayani sarapan. Apa yang kamu lakukan?",
+      "jawab": "Lapor ke penanggung jawab dan tidak menyentuh makanan.",
+      "alasan": "Penyakit bisa menular lewat makanan."
+     },
+     "cek": [
+      {
+       "q": "トイレのあとで、手洗{てあら}いをします。",
+       "a": true,
+       "why": "Salah satu saat wajib."
+      },
+      {
+       "q": "体調{たいちょう}が悪{わる}くても、黙{だま}って仕事{しごと}をします。",
+       "a": false,
+       "why": "Lapor ke penanggung jawab."
+      },
+      {
+       "q": "爪{つめ}は短{みじか}くします。",
+       "a": true,
+       "why": "Kuku pendek lebih higienis."
+      }
+     ],
+     "ringkas": [
+      "Seragam bersih, rambut rapi, kuku pendek.",
+      "Cuci tangan: awal kerja, toilet, sampah, sebelum makanan.",
+      "Sakit: lapor, jangan menyentuh makanan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D2",
+   "judul": "Keamanan makanan",
+   "tujuan": "Kamu bisa menyebut 3 prinsip mencegah keracunan makanan dan 3 tanda makanan tidak aman (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Keamanan makanan",
+     "tujuan": "Kamu bisa menyebut 3 prinsip mencegah keracunan makanan dan 3 tanda makanan tidak aman (tuntas ≥ 80%).",
+     "istilah": [
+      "食中毒",
+      "賞味期限",
+      "消費期限",
+      "加熱",
+      "冷蔵庫"
+     ],
+     "poin": [
+      "Tiga prinsip: **tidak membawa** bakteri (cuci tangan, pisau dan talenan terpisah), **tidak membiarkannya berkembang** (simpan di **冷蔵庫**), dan **membunuhnya** (**加熱** sampai matang).",
+      "Periksa **賞味期限** dan **消費期限**. Yang sudah melewati batas konsumsi tidak boleh disajikan. Kalau ragu, tanya atasan.",
+      "Tanda tidak aman: bau tidak biasa, warna atau tekstur berubah, kemasan menggembung. Laporkan dan jangan disajikan."
+     ],
+     "situasi": {
+      "tanya": "Kamu menemukan susu yang kemasannya menggembung. Apa yang kamu lakukan?",
+      "jawab": "Tidak menyajikannya dan melapor ke penanggung jawab.",
+      "alasan": "Kemasan menggembung tanda kemungkinan rusak."
+     },
+     "cek": [
+      {
+       "q": "消費期限{しょうひきげん}が過{す}ぎた食品{しょくひん}は、出{だ}してもいいです。",
+       "a": false,
+       "why": "Tidak boleh disajikan."
+      },
+      {
+       "q": "肉{にく}は、中{なか}までしっかり加熱{かねつ}します。",
+       "a": true,
+       "why": "Memastikan matang membunuh bakteri."
+      },
+      {
+       "q": "生{なま}の肉{にく}と野菜{やさい}は、同{おな}じまな板{いた}で切{き}ります。",
+       "a": false,
+       "why": "Talenan harus dipisah."
+      }
+     ],
+     "ringkas": [
+      "Cegah: bersih, dingin, matang.",
+      "Cek batas konsumsi; ragu = jangan disajikan.",
+      "Bau, warna, atau kemasan aneh: lapor."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D3",
+   "judul": "Kebakaran dan evakuasi",
+   "tujuan": "Kamu bisa menyebut 3 hal pertama saat melihat kebakaran dan cara memandu tamu mengungsi (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kebakaran dan evakuasi",
+     "tujuan": "Kamu bisa menyebut 3 hal pertama saat melihat kebakaran dan cara memandu tamu mengungsi (tuntas ≥ 80%).",
+     "istilah": [
+      "火事",
+      "非常口",
+      "避難",
+      "消火器",
+      "通報"
+     ],
+     "poin": [
+      "Saat menemukan api: **berteriak memberi tahu**, **通報** ke 119 atau atasan, dan **避難**. Memadamkan dengan **消火器** hanya bila api masih kecil dan jalur keluar aman.",
+      "Pandu tamu ke **非常口** dengan tenang, jangan pakai lift, rendahkan badan bila ada asap.",
+      "Pelajari lokasi **非常口** dan **消火器** sejak hari pertama, dan ikut latihan evakuasi."
+     ],
+     "situasi": {
+      "tanya": "Alarm kebakaran berbunyi di lantai 4. Tamu bingung. Apa yang kamu lakukan?",
+      "jawab": "Memandu tamu ke tangga darurat dengan tenang, tidak memakai lift.",
+      "alasan": "Lift berbahaya saat kebakaran."
+     },
+     "cek": [
+      {
+       "q": "火事{かじ}の時{とき}は、エレベーターを使{つか}わないで避難{ひなん}します。",
+       "a": true,
+       "why": "Pakai tangga."
+      },
+      {
+       "q": "小{ちい}さい火{ひ}でも、通報{つうほう}せず自分{じぶん}で消{け}します。",
+       "a": false,
+       "why": "Tetap lapor."
+      },
+      {
+       "q": "非常口{ひじょうぐち}の場所{ばしょ}は、働{はたら}く前{まえ}に覚{おぼ}えます。",
+       "a": true,
+       "why": "Hafal sejak awal."
+      }
+     ],
+     "ringkas": [
+      "Api: teriak, lapor, mengungsi.",
+      "Tamu ke pintu darurat, bukan lift.",
+      "Hafal pintu darurat dan alat pemadam."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D4",
+   "judul": "Gempa bumi dan keadaan darurat",
+   "tujuan": "Kamu bisa menyebut 3 hal yang dilakukan saat gempa terjadi dan satu hal yang disampaikan ke tamu (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Gempa bumi dan keadaan darurat",
+     "tujuan": "Kamu bisa menyebut 3 hal yang dilakukan saat gempa terjadi dan satu hal yang disampaikan ke tamu (tuntas ≥ 80%).",
+     "istilah": [
+      "地震",
+      "落ち着く",
+      "頭を守る",
+      "避難所",
+      "津波"
+     ],
+     "poin": [
+      "Saat gempa, **tetap tenang**, berlindung di bawah meja atau jauh dari kaca, dan **頭を守る**. Tamu diminta tenang dan menunggu instruksi.",
+      "Setelah goyangan berhenti, ikuti petunjuk atasan dan siaran resmi. Dekat pantai, ada kemungkinan **津波**, jadi pindah ke tempat tinggi.",
+      "Pelajari **避難所** terdekat dan jalur evakuasi. Ikuti perintah dari pemilik atau atasan, jangan bertindak sendiri."
+     ],
+     "situasi": {
+      "tanya": "Gempa terjadi saat kamu menyajikan makanan. Apa yang kamu lakukan?",
+      "jawab": "Meletakkan nampan, melindungi kepala, dan meminta tamu tenang.",
+      "alasan": "Keselamatan diri dan tamu lebih penting daripada hidangan."
+     },
+     "cek": [
+      {
+       "q": "地震{じしん}の時{とき}は、頭{あたま}を守{まも}ります。",
+       "a": true,
+       "why": "Lindungi kepala."
+      },
+      {
+       "q": "地震{じしん}の時{とき}は、すぐに外{そと}へ走{はし}って出{で}ます。",
+       "a": false,
+       "why": "Berlari bisa berbahaya karena benda jatuh."
+      },
+      {
+       "q": "海{うみ}の近{ちか}くで大{おお}きい地震{じしん}が起{お}きたら、津波{つなみ}に注意{ちゅうい}します。",
+       "a": true,
+       "why": "Pindah ke tempat tinggi."
+      }
+     ],
+     "ringkas": [
+      "Gempa: tenang, lindungi kepala.",
+      "Dekat pantai: waspada tsunami.",
+      "Ikuti instruksi atasan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E1",
+   "judul": "Mengenalkan daerah kepada tamu",
+   "tujuan": "Kamu bisa menyebut 3 jenis informasi yang diminta tamu dan cara menyampaikannya dengan peta (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Mengenalkan daerah kepada tamu",
+     "tujuan": "Kamu bisa menyebut 3 jenis informasi yang diminta tamu dan cara menyampaikannya dengan peta (tuntas ≥ 80%).",
+     "istilah": [
+      "名所",
+      "特産品",
+      "交通機関",
+      "営業時間",
+      "おすすめ"
+     ],
+     "poin": [
+      "Tamu biasanya bertanya tentang **名所**, tempat makan, dan **交通機関**. Siapkan informasi dasar dan peta.",
+      "Sebelum menjelaskan, pastikan **営業時間** dan hari libur. Informasi yang salah merepotkan tamu.",
+      "Sampaikan **おすすめ** secukupnya (2 sampai 3 pilihan), tanyakan minat tamu dulu, dan beri brosur atau peta."
+     ],
+     "situasi": {
+      "tanya": "Tamu bertanya toko oleh-oleh yang buka malam. Kamu tidak tahu jam bukanya. Apa yang kamu lakukan?",
+      "jawab": "Memeriksa jam buka dulu, lalu menjawab tamu.",
+      "alasan": "Jangan menebak jam buka."
+     },
+     "cek": [
+      {
+       "q": "お客様{きゃくさま}に店{みせ}を案内{あんない}する前{まえ}に、営業時間{えいぎょうじかん}を確認{かくにん}します。",
+       "a": true,
+       "why": "Cek dulu."
+      },
+      {
+       "q": "おすすめは、たくさん言{い}えばいいです。",
+       "a": false,
+       "why": "2 sampai 3 pilihan cukup."
+      },
+      {
+       "q": "地図{ちず}を見{み}せながら説明{せつめい}します。",
+       "a": true,
+       "why": "Peta mempermudah."
+      }
+     ],
+     "ringkas": [
+      "Siapkan peta dan informasi dasar.",
+      "Cek jam buka sebelum menjawab.",
+      "2 sampai 3 rekomendasi sesuai minat."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E2",
+   "judul": "Melayani tamu dari luar negeri",
+   "tujuan": "Kamu bisa menyebut 4 cara memudahkan tamu asing dan satu hal yang tidak dilakukan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Melayani tamu dari luar negeri",
+     "tujuan": "Kamu bisa menyebut 4 cara memudahkan tamu asing dan satu hal yang tidak dilakukan (tuntas ≥ 80%).",
+     "istilah": [
+      "外国人観光客",
+      "やさしい日本語",
+      "ピクトグラム",
+      "通訳",
+      "文化"
+     ],
+     "poin": [
+      "Pakai **やさしい日本語**: kalimat pendek, kata mudah, bicara pelan dan jelas. Gunakan gesture, **ピクトグラム**, atau aplikasi **通訳** bila perlu.",
+      "Hargai **文化** dan kebiasaan tamu, termasuk soal makanan yang tidak dimakan karena agama atau pantangan.",
+      "Jangan mengira tamu mengerti hanya karena mengangguk. Pastikan dengan menunjuk atau mengulang."
+     ],
+     "situasi": {
+      "tanya": "Tamu asing tampak bingung dengan cara memakai onsen. Apa yang kamu lakukan?",
+      "jawab": "Menjelaskan dengan gambar atau gerakan dan bahasa sederhana.",
+      "alasan": "Penjelasan visual lebih mudah dipahami tamu asing."
+     },
+     "cek": [
+      {
+       "q": "外国人{がいこくじん}のお客様{きゃくさま}には、やさしい日本語{にほんご}で話{はな}します。",
+       "a": true,
+       "why": "Kalimat pendek dan mudah."
+      },
+      {
+       "q": "お客様{きゃくさま}がうなずいたら、必{かなら}ず理解{りかい}しています。",
+       "a": false,
+       "why": "Pastikan dengan cara lain."
+      },
+      {
+       "q": "ピクトグラムは、言葉{ことば}がわからなくても伝{つた}わります。",
+       "a": true,
+       "why": "Gambar universal."
+      }
+     ],
+     "ringkas": [
+      "Bahasa Jepang sederhana, pelan, jelas.",
+      "Pakai gambar, gesture, atau aplikasi.",
+      "Anggukan belum tentu paham."
+     ]
+    }
+   ]
+  }
+ ]
+}

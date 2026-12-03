@@ -1,0 +1,67 @@
+/* Buku B · フロント (resepsionis). Acuan topik: buku teks 宿泊分野 2024 tingkat 1, bagian 04. PERLU DICEK. */
+export default [
+{ k:'B1', j:'Menerima reservasi', t:'Kamu bisa menyebut 5 hal yang harus dicatat dari reservasi dan mengulangnya ke tamu (tuntas ≥ 80%).',
+  kata:[
+   ['予約','よやく','reservasi','予 (sebelumnya) + 約 (janji).','予約{よやく}を受{う}けます。|Saya menerima reservasi.'],
+   ['宿泊日','しゅくはくび','tanggal menginap','宿泊 (menginap) + 日 (hari).','宿泊日{しゅくはくび}を確認{かくにん}します。|Saya memastikan tanggal menginap.'],
+   ['人数','にんずう','jumlah orang','人 (orang) + 数 (jumlah).','ご人数{にんずう}は何名様{なんめいさま}ですか。|Berapa orang jumlahnya?'],
+   ['連絡先','れんらくさき','kontak yang bisa dihubungi','連絡 (menghubungi) + 先 (tujuan).','ご連絡先{れんらくさき}をお願{ねが}いします。|Mohon nomor kontak Anda.'],
+   ['宿泊料金','しゅくはくりょうきん','tarif menginap','宿泊 (menginap) + 料金 (tarif).','宿泊料金{しゅくはくりょうきん}は一泊{いっぱく}1万円{まんえん}です。|Tarifnya 10.000 yen per malam.'],
+  ],
+  poin:['Dari reservasi, catat: **宿泊日**, **人数**, jenis kamar, **宿泊料金**, dan **連絡先**. Tanyakan juga permintaan khusus seperti alergi.','Setelah mencatat, **ulangi isi reservasi** ke tamu supaya tidak ada salah dengar, lalu ucapkan terima kasih.','Reservasi lewat telepon, situs, atau agen perjalanan tetap dicatat dengan cara yang sama. Kalau tidak yakin, tanya atasan, jangan menebak.'],
+  sit:{tanya:'Tamu menelepon dan memesan dua kamar untuk dua malam. Apa yang kamu lakukan sebelum menutup telepon?',jawab:'Mengulang tanggal, jumlah kamar, jumlah orang, dan nomor kontak ke tamu.',alasan:'Pengulangan memastikan data benar sebelum tamu datang.'},
+  cek:[['予約{よやく}を受{う}けたら、宿泊日{しゅくはくび}と人数{にんずう}を復唱{ふくしょう}します。',true,'Ulangi data penting ke tamu.'],['連絡先{れんらくさき}は聞{き}かなくてもいいです。',false,'Kontak perlu supaya tamu bisa dihubungi bila ada perubahan.'],['アレルギーがあるか、予約{よやく}の時{とき}に確認{かくにん}できます。',true,'Alergi lebih baik ditanya sejak reservasi.']],
+  ringkas:['Catat tanggal, jumlah orang, jenis kamar, tarif, dan kontak.','Ulangi isi reservasi ke tamu.','Tidak yakin: tanya atasan.'] },
+
+{ k:'B2', j:'Check-in tamu', t:'Kamu bisa menyebut 5 langkah check-in dari menyapa sampai menyerahkan kunci (tuntas ≥ 80%).',
+  kata:[
+   ['チェックイン','ちぇっくいん','check-in, lapor masuk','Dari bahasa Inggris check-in.','チェックインは午後{ごご}3時{じ}からです。|Check-in mulai pukul 3 sore.'],
+   ['宿泊者名簿','しゅくはくしゃめいぼ','daftar nama tamu','宿泊者 (tamu) + 名簿 (daftar nama).','宿泊者名簿{しゅくはくしゃめいぼ}に記入{きにゅう}していただきます。|Mohon isi daftar nama tamu.'],
+   ['記入','きにゅう','mengisi (formulir)','記 (menulis) + 入 (memasukkan).','お名前{なまえ}とご住所{じゅうしょ}を記入{きにゅう}してください。|Mohon isi nama dan alamat.'],
+   ['パスポート','ぱすぽーと','paspor','Dari bahasa Inggris passport.','外国人{がいこくじん}のお客様{きゃくさま}にはパスポートを確認{かくにん}します。|Untuk tamu asing, saya memeriksa paspor.'],
+   ['朝食','ちょうしょく','sarapan','朝 (pagi) + 食 (makan).','朝食{ちょうしょく}は7時{じ}からです。|Sarapan mulai pukul 7.'],
+  ],
+  poin:['Langkah check-in: sapa tamu, cek nama di reservasi, minta tamu mengisi **宿泊者名簿**, jelaskan fasilitas, lalu serahkan kunci dengan dua tangan.','Untuk tamu dari luar negeri, **パスポート** harus diperiksa dan salinannya disimpan sesuai aturan hotel. Tanyakan prosedur ke atasan.','Jelaskan jam **朝食**, lokasi lift, dan jam check-out. Setelah itu antar ke kamar bila hotelnya memberi layanan itu.'],
+  sit:{tanya:'Tamu asing check-in tanpa membawa paspor di tangan. Apa yang kamu minta?',jawab:'「パスポートを見{み}せていただけますか」',alasan:'Paspor wajib diperiksa untuk tamu asing. Minta dengan sopan.'},
+  cek:[['宿泊者名簿{しゅくはくしゃめいぼ}は、チェックインの時{とき}に記入{きにゅう}してもらいます。',true,'Dilakukan saat check-in.'],['外国人{がいこくじん}のお客様{きゃくさま}のパスポートは、見{み}なくてもいいです。',false,'Paspor tamu asing diperiksa.'],['鍵{かぎ}は、両手{りょうて}で渡{わた}します。',true,'Kunci diserahkan dengan dua tangan.']],
+  ringkas:['Sapa, cek reservasi, isi daftar tamu, jelaskan fasilitas, serahkan kunci.','Tamu asing: periksa paspor.','Jelaskan jam sarapan dan check-out.'] },
+
+{ k:'B3', j:'Check-out dan pembayaran', t:'Kamu bisa menyebut 4 langkah check-out dan cara memeriksa tagihan sebelum menerima uang (tuntas ≥ 80%).',
+  kata:[
+   ['チェックアウト','ちぇっくあうと','check-out, lapor keluar','Dari bahasa Inggris check-out.','チェックアウトは午前{ごぜん}10時{じ}までです。|Check-out sampai pukul 10 pagi.'],
+   ['会計','かいけい','pembayaran, penagihan','会 (bertemu) + 計 (menghitung).','お会計{かいけい}をお願{ねが}いします。|Tolong tagihannya.'],
+   ['領収書','りょうしゅうしょ','kuitansi','領収 (menerima uang) + 書 (surat).','領収書{りょうしゅうしょ}をお渡{わた}しします。|Saya serahkan kuitansinya.'],
+   ['お釣り','おつり','uang kembalian','Awalan お + 釣り (kembalian).','お釣{つ}りをお返{かえ}しします。|Saya kembalikan uang kembaliannya.'],
+   ['忘れ物','わすれもの','barang tertinggal','忘れる (lupa) + 物 (barang).','お忘{わす}れ物{もの}はございませんか。|Apakah ada barang yang tertinggal?'],
+  ],
+  poin:['Langkah check-out: terima kunci, cek tagihan bersama tamu, terima pembayaran, lalu serahkan **領収書** bila diminta.','Saat terima uang, **ucapkan jumlahnya**, hitung di depan tamu, dan sebut jumlah **お釣り** saat mengembalikan.','Tanyakan **お忘れ物** sebelum tamu pergi. Antar tamu sampai pintu dan bungkuk paling hormat.'],
+  sit:{tanya:'Tagihan 12.300 yen. Tamu menyerahkan 15.000 yen. Berapa kembaliannya, dan apa yang kamu ucapkan?',jawab:'2.700 yen. 「15,000円{えん}お預{あず}かりします。2,700円{えん}のお釣{つ}りです」',alasan:'Sebut jumlah uang yang diterima, lalu sebut kembaliannya.'},
+  cek:[['お金{かね}を受{う}け取{と}ったら、金額{きんがく}を言{い}います。',true,'Sebut jumlah uang yang diterima.'],['チェックアウトの時{とき}、忘{わす}れ物{もの}は聞{き}かなくてもいいです。',false,'Tanyakan barang tertinggal.'],['領収書{りょうしゅうしょ}は、お客様{きゃくさま}が求{もと}めたら渡{わた}します。',true,'Serahkan bila tamu meminta.']],
+  ringkas:['Terima kunci, cek tagihan, terima uang, serahkan kuitansi.','Sebut jumlah uang saat menerima dan mengembalikan.','Tanya barang tertinggal, antar sampai pintu.'] },
+
+{ k:'B4', j:'Menitipkan barang dan memberi informasi', t:'Kamu bisa menyebut cara menerima barang titipan dan 3 hal yang dicek sebelum memberi informasi sekitar hotel (tuntas ≥ 80%).',
+  kata:[
+   ['お預かり','おあずかり','menerima titipan','Bentuk hormat dari 預かる (menitipi).','お荷物{にもつ}をお預{あず}かりします。|Saya terima barang titipan Anda.'],
+   ['引換証','ひきかえしょう','tanda terima titipan','引換 (penukaran) + 証 (bukti).','引換証{ひきかえしょう}をお渡{わた}しします。|Saya serahkan tanda terimanya.'],
+   ['貴重品','きちょうひん','barang berharga','貴重 (berharga) + 品 (barang).','貴重品{きちょうひん}は金庫{きんこ}に入{い}れてください。|Simpan barang berharga di brankas.'],
+   ['観光地','かんこうち','tempat wisata','観光 (wisata) + 地 (tempat).','近{ちか}くの観光地{かんこうち}をご案内{あんない}します。|Saya jelaskan tempat wisata di dekat sini.'],
+   ['地図','ちず','peta','地 (bumi) + 図 (gambar).','地図{ちず}をどうぞ。|Silakan petanya.'],
+  ],
+  poin:['Barang titipan: cek isi bersama tamu, beri label atau **引換証**, simpan di tempat aman. Saat diambil, cocokkan nomor.','**貴重品** (uang, dokumen) sebaiknya tidak dititipkan di penitipan biasa. Sarankan tamu memakai brankas.','Memberi informasi: kenali tempat wisata dan transportasi sekitar, lalu jelaskan dengan **地図**. Kalau tidak tahu, cari tahu dan sampaikan kemudian, jangan mengarang.'],
+  sit:{tanya:'Tamu menitipkan tas berisi dompet. Apa yang kamu sarankan?',jawab:'Menyarankan dompet disimpan di brankas, bukan di tempat penitipan.',alasan:'Barang berharga lebih aman di brankas.'},
+  cek:[['貴重品{きちょうひん}は、荷物預{にもつあず}かり所{じょ}に預{あず}けるのがいちばん安全{あんぜん}です。',false,'Brankas lebih aman untuk barang berharga.'],['荷物{にもつ}を預{あず}かったら、引換証{ひきかえしょう}を渡{わた}します。',true,'Tanda terima dipakai saat mengambil.'],['観光地{かんこうち}のことがわからない時{とき}は、適当{てきとう}に答{こた}えます。',false,'Cari tahu dulu, jangan menjawab asal.']],
+  ringkas:['Titipan: cek isi, beri tanda terima, simpan aman.','Barang berharga: sarankan brankas.','Informasi wisata: pakai peta, jangan mengarang.'] },
+
+{ k:'B5', j:'Membersihkan kamar tamu', t:'Kamu bisa menyebut urutan membersihkan kamar dan 3 hal yang dicek sebelum kamar diserahkan kembali (tuntas ≥ 80%).',
+  kata:[
+   ['客室','きゃくしつ','kamar tamu','客 (tamu) + 室 (ruang).','客室{きゃくしつ}を掃除{そうじ}します。|Saya membersihkan kamar tamu.'],
+   ['清掃','せいそう','membersihkan','清 (bersih) + 掃 (menyapu).','清掃{せいそう}が終{お}わりました。|Pembersihan sudah selesai.'],
+   ['シーツ','しーつ','seprai','Dari bahasa Inggris sheet.','シーツを交換{こうかん}します。|Saya mengganti seprai.'],
+   ['アメニティ','あめにてぃ','perlengkapan mandi dan kamar','Dari bahasa Inggris amenity.','アメニティを補充{ほじゅう}します。|Saya mengisi ulang perlengkapan mandi.'],
+   ['点検','てんけん','memeriksa','点 (titik) + 検 (memeriksa).','部屋{へや}を点検{てんけん}します。|Saya memeriksa kamar.'],
+  ],
+  poin:['Urutan umum: ketuk dan beri salam sebelum masuk, kumpulkan sampah dan handuk bekas, ganti **シーツ**, bersihkan kamar mandi, isi ulang **アメニティ**, lalu sedot debu.','Barang milik tamu **tidak dipindahkan** tanpa perlu. Kalau ada barang tertinggal, laporkan ke penanggung jawab.','Terakhir, **点検**: apakah lampu menyala, air mengalir, dan tidak ada yang rusak. Laporkan kerusakan.'],
+  sit:{tanya:'Di kamar kosong kamu menemukan jam tangan. Apa yang kamu lakukan?',jawab:'Tidak membawanya. Laporkan ke penanggung jawab dengan nomor kamar.',alasan:'Barang tertinggal diurus lewat prosedur hotel supaya aman bagi tamu dan petugas.'},
+  cek:[['部屋{へや}に入{はい}る前{まえ}に、ノックをして声{こえ}をかけます。',true,'Ketuk dan beri salam sebelum masuk.'],['お客様{きゃくさま}の荷物{にもつ}は、きれいにするために動{うご}かします。',false,'Barang tamu tidak dipindahkan tanpa perlu.'],['掃除{そうじ}のあとで、部屋{へや}の点検{てんけん}をします。',true,'Pemeriksaan dilakukan setelah pembersihan.']],
+  ringkas:['Ketuk dan salam, kumpulkan sampah, ganti seprai, bersihkan kamar mandi, isi perlengkapan.','Barang tamu tidak dipindahkan.','Periksa kerusakan dan laporkan.'] },
+];
