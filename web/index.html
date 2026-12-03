@@ -508,6 +508,13 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .md-pola li small{color:var(--muted);font-size:var(--t-sm)}
 .md-pola-w{font-size:var(--t-sm)}
 .md-pola-w b{color:var(--bad)}
+details.md-pola>summary{display:grid;gap:var(--s-2);cursor:pointer;list-style:none;min-height:var(--tap)}
+details.md-pola>summary::-webkit-details-marker{display:none}
+details.md-pola>summary{position:relative;padding-right:var(--s-6)}
+details.md-pola>summary::after{content:"";position:absolute;right:var(--s-1);top:var(--s-2);width:8px;height:8px;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .15s}
+details.md-pola[open]>summary::after{transform:rotate(-135deg)}
+details.md-pola[open]>summary{margin-bottom:var(--s-2)}
+.md-pola-r,.md-jp{word-break:keep-all;overflow-wrap:anywhere}
 .md-maksud{margin:0;font-size:var(--t-sm);color:var(--muted)}
 .md-maksud span:first-child{font-weight:600;color:var(--ink)}
 .md-fb b,.md-fb span{display:block}
@@ -3428,10 +3435,13 @@ body.ovl-open{overflow:hidden}
       }).join('') : kata.map(kw).join('');
     } else if (md.step === 2){
       /* modul JFT: satu kartu per pola (rumus, arti, 2 contoh terselesaikan, kesalahan umum); modul lain: daftar poin */
-      h = p.pola ? p.pola.map(function(o){
-        return '<section class="md-pola" data-no-i18n><p class="md-pola-r" lang="ja">' + mdBold(o.r) + '</p><p>' + mdBold(o.a) + '</p>'
+      /* lebih dari 3 pola: hanya yang pertama terbuka, sisanya dilipat (satu layar tidak memuat 7 pola sekaligus) */
+      var lipat = p.pola && p.pola.length > 3;
+      h = p.pola ? p.pola.map(function(o, i){
+        var kep = '<p class="md-pola-r" lang="ja">' + mdBold(o.r) + '</p><p>' + mdBold(o.a) + '</p>';
+        return (lipat ? '<details class="md-pola" data-no-i18n' + (i === 0 ? ' open' : '') + '><summary>' + kep + '</summary>' : '<section class="md-pola" data-no-i18n>' + kep)
           + '<ul>' + o.c.map(function(x){ return '<li><span lang="ja">' + vkFuri(x[0]) + '</span><small>' + esc(x[1]) + '</small></li>'; }).join('') + '</ul>'
-          + (o.w ? '<p class="md-pola-w"><b>Awas:</b> ' + mdBold(o.w) + '</p>' : '') + '</section>';
+          + (o.w ? '<p class="md-pola-w"><b>Awas:</b> ' + mdBold(o.w) + '</p>' : '') + (lipat ? '</details>' : '</section>');
       }).join('') : '<ul data-no-i18n>' + p.poin.map(function(t){ return '<li>' + mdBold(t) + '</li>'; }).join('') + '</ul>';
     } else if (md.step === 3){
       var su = p.situasi;
