@@ -1,0 +1,81 @@
+/* Buku A · 乳牛 (sapi perah). Acuan topik: buku teks 畜産農業全般 (NCA, 2019, versi Indonesia). Semua kalimat ditulis sendiri. PERLU DICEK.
+   Kata: [tulisan, bacaan, arti, asal kata, contoh|terjemahan, kunci pencarian di buku (opsional)] */
+export default [
+{ k:'A1', j:'Sapi perah dan siklus hidupnya', t:'Kamu bisa menyebut 3 tahap usia sapi perah (pedet, sapi pembibitan, sapi dewasa) dan lama kehamilannya (280 hari) (tuntas ≥ 80%).',
+  kata:[
+   ['乳牛','にゅうぎゅう','sapi perah','乳 (susu) + 牛 (sapi).','日本{にほん}の乳牛{にゅうぎゅう}は、ほとんどホルスタインです。|Sapi perah di Jepang hampir semuanya Holstein.','sapi perah'],
+   ['子牛','こうし','pedet (anak sapi)','子 (anak) + 牛 (sapi).','子牛{こうし}が生{う}まれました。|Seekor pedet lahir.','pedet'],
+   ['妊娠','にんしん','kehamilan, hamil','妊 (mengandung) + 娠 (mengandung).','牛{うし}が妊娠{にんしん}しています。|Sapinya sedang hamil.','kehamilan'],
+   ['分娩','ぶんべん','persalinan, melahirkan','分 (memisah) + 娩 (melahirkan).','分娩{ぶんべん}の前{まえ}に、牛舎{ぎゅうしゃ}をきれいにします。|Sebelum sapi melahirkan, kandang dibersihkan.','melahirkan'],
+   ['牛舎','ぎゅうしゃ','kandang sapi','牛 (sapi) + 舎 (bangunan).','牛舎{ぎゅうしゃ}を毎日{まいにち}そうじします。|Kandang sapi dibersihkan setiap hari.','kandang sapi'],
+  ],
+  poin:['Sapi perah di Jepang kebanyakan varietas **ホルスタイン** (asal Belanda), rata-rata lebih dari 8.000 kg susu per tahun. Sekitar 6 bulan pertama disebut **子牛**; sampai ±2 tahun disebut sapi pembibitan; setelah satu kali melahirkan disebut sapi dewasa.','Sapi betina biasanya mulai bunting lewat inseminasi buatan pada umur 14~15 bulan. Masa **妊娠** sapi perah 280 hari (9,3 bulan).','Jarak antar **分娩** idealnya 365 hari, tetapi di Jepang tahun 2015 sudah 433 hari. 2~3 bulan sebelum jadwal melahirkan, pemerahan dihentikan supaya gizi mengalir ke induk dan janin.'],
+  sit:{tanya:'Kamu diminta mencatat sapi yang baru berumur 3 bulan. Kata apa yang tepat untuk sapi ini?',jawab:'子牛',alasan:'Sampai ±6 bulan setelah lahir, sapi disebut pedet (子牛). Setelah itu disebut sapi pembibitan.'},
+  cek:[['乳牛は、ほとんどホルスタインという品種です。',true,'Sapi perah di Jepang kebanyakan varietas Holstein.'],['牛の妊娠は、およそ280日です。',true,'Kehamilan sapi perah 280 hari.'],['生まれて3か月の牛を、乳牛の成牛と言います。',false,'Umur 3 bulan masih pedet (子牛), belum sapi dewasa.']],
+  ringkas:['Sapi perah Jepang: Holstein. Pedet (子牛) sampai ±6 bulan.','Kehamilan 280 hari; jarak melahirkan ideal 365 hari.','Pemerahan dihentikan 2~3 bulan sebelum melahirkan.'] },
+
+{ k:'A2', j:'Pakan sapi perah', t:'Kamu bisa membedakan pakan kasar dan pakan konsentrat dan menyebut 3 bahan pakan sapi perah (tuntas ≥ 80%).',
+  kata:[
+   ['飼料','しりょう','pakan ternak','飼 (memelihara) + 料 (bahan).','牛{うし}に飼料{しりょう}をやります。|Saya memberi pakan pada sapi.','pakan ternak'],
+   ['粗飼料','そしりょう','pakan kasar (rumput, silase)','粗 (kasar) + 飼料.','粗飼料{そしりょう}は、草{くさ}や稲{いね}などです。|Pakan kasar berupa rumput dan sejenisnya.','pakan kasar'],
+   ['濃厚飼料','のうこうしりょう','pakan konsentrat','濃厚 (pekat) + 飼料.','濃厚飼料{のうこうしりょう}は、配合{はいごう}飼料{しりょう}がおもです。|Pakan konsentrat terutama pakan campuran.','pakan konsentrat'],
+   ['配合飼料','はいごうしりょう','pakan campuran','配合 (campuran) + 飼料.','配合飼料{はいごうしりょう}の主{おも}な原料{げんりょう}は、とうもろこしです。|Bahan utama pakan campuran adalah jagung.','pakan campuran'],
+   ['乾草','かんそう','rumput kering','乾 (kering) + 草 (rumput).','乾草{かんそう}を食{た}べさせます。|Saya memberi sapi rumput kering.','rumput kering'],
+  ],
+  poin:['**飼料** sapi perah ada dua macam: **粗飼料** (silase buatan dalam negeri atau impor, rumput kering) dan **濃厚飼料** (terutama pakan campuran).','**配合飼料** mengandung sereal sebagai bahan utama, yaitu jagung impor. Rumput kering **乾草** bisa dari dalam negeri.','Sapi perah banyak minum air dan peka pada kualitas air. Di musim panas, ganti air tangki supaya sapi bisa minum air dingin.'],
+  sit:{tanya:'Kamu menyiapkan pakan pagi. Silase dan rumput kering termasuk pakan jenis apa?',jawab:'粗飼料',alasan:'Silase dan rumput kering adalah pakan kasar (粗飼料). Pakan campuran termasuk pakan konsentrat.'},
+  cek:[['配合飼料は、濃厚飼料の一つです。',true,'Pakan campuran terutama diberikan sebagai pakan konsentrat.'],['乾草は、粗飼料です。',true,'Rumput kering termasuk pakan kasar.'],['牛は水をあまり飲みません。',false,'Sapi perah banyak minum air, jadi kualitas air penting.']],
+  ringkas:['飼料 = pakan. Kasar: 粗飼料. Konsentrat: 濃厚飼料.','Pakan campuran (配合飼料) bahan utamanya jagung impor.','Air minum harus bersih dan dingin di musim panas.'] },
+
+{ k:'A3', j:'Mutu susu dan radang ambing', t:'Kamu bisa menyebut 3 hal yang diperiksa pada kualitas susu dan 2 aturan tentang sapi radang ambing dan suhu bulk cooler (tuntas ≥ 80%).',
+  kata:[
+   ['乳質','にゅうしつ','kualitas susu','乳 (susu) + 質 (mutu).','乳質{にゅうしつ}を検査{けんさ}します。|Kualitas susu diperiksa.','kualitas susu'],
+   ['乳脂肪','にゅうしぼう','lemak susu','乳 + 脂肪 (lemak).','乳脂肪{にゅうしぼう}の割合{わりあい}を調{しら}べます。|Kadar lemak susu diperiksa.','lemak susu'],
+   ['体細胞数','たいさいぼうすう','jumlah sel somatik','体 (tubuh) + 細胞 (sel) + 数 (jumlah).','体細胞数{たいさいぼうすう}が多{おお}い牛{うし}は、あとで搾乳{さくにゅう}します。|Sapi dengan sel somatik tinggi diperah belakangan.','sel somatik'],
+   ['乳房炎','にゅうぼうえん','radang ambing (mastitis)','乳房 (ambing) + 炎 (radang).','乳房炎{にゅうぼうえん}の牛{うし}は、あとで搾乳{さくにゅう}します。|Sapi yang radang ambing diperah belakangan.','mastitis'],
+   ['搾乳','さくにゅう','memerah susu','搾 (memeras) + 乳 (susu).','朝{あさ}と夕方{ゆうがた}に搾乳{さくにゅう}します。|Saya memerah susu pagi dan sore.','pemerahan susu'],
+  ],
+  poin:['Susu yang dikirim peternak diperiksa. Yang dicek antara lain kadar lemak susu (**乳脂肪**), kadar protein, padatan tak berlemak, dan jumlah bakteri.','Sapi dengan **体細胞数** tinggi atau **乳房炎** diperah belakangan, supaya susunya tidak menulari sapi lain lewat alat pemerah.','Setelah diperah, susu didinginkan di bulk cooler. Dalam 1 jam suhu harus di bawah 10°C, dan saat ditambah susu baru suhu tidak boleh lebih dari 10°C.'],
+  sit:{tanya:'Hari ini ada sapi yang jumlah sel somatiknya tinggi. Kapan sapi itu diperah?',jawab:'あとで搾乳する',alasan:'Sapi dengan sel somatik tinggi atau radang ambing diperah paling akhir.'},
+  cek:[['乳房炎の牛は、先に搾乳します。',false,'Sapi radang ambing diperah belakangan.'],['体細胞数は、乳の質を調べる項目の一つです。',true,'Jumlah sel somatik termasuk yang diperiksa.'],['搾乳のあと、乳は10度より低い温度で冷やします。',true,'Suhu susu dikelola di bawah 10°C.']],
+  ringkas:['乳質 diperiksa: lemak, protein, bakteri, sel somatik.','Sapi 乳房炎 atau 体細胞数 tinggi diperah belakangan.','Susu didinginkan di bawah 10°C.'] },
+
+{ k:'A4', j:'Sapi perah di musim panas', t:'Kamu bisa menyebut zona suhu nyaman Holstein dan 3 akibat panas pada sapi (tuntas ≥ 80%).',
+  kata:[
+   ['暑さ','あつさ','panas (cuaca)','暑 (panas) + さ (sifat).','暑{あつ}さで牛{うし}が食{た}べなくなります。|Karena panas, sapi tidak mau makan.','panas'],
+   ['体温','たいおん','suhu tubuh','体 (tubuh) + 温 (suhu).','牛{うし}の体温{たいおん}を測{はか}ります。|Saya mengukur suhu tubuh sapi.','suhu tubuh'],
+   ['呼吸数','こきゅうすう','jumlah napas','呼吸 (napas) + 数 (jumlah).','暑{あつ}いと呼吸数{こきゅうすう}がふえます。|Kalau panas, jumlah napas bertambah.','jumlah napas'],
+   ['換気','かんき','ventilasi','換 (menukar) + 気 (udara).','牛舎{ぎゅうしゃ}を換気{かんき}します。|Kandang diberi ventilasi.','ventilasi'],
+   ['扇風機','せんぷうき','kipas angin','扇 (kipas) + 風 (angin) + 機 (mesin).','扇風機{せんぷうき}で風{かぜ}を送{おく}ります。|Saya mengalirkan angin dengan kipas.','kipas angin'],
+  ],
+  poin:['Holstein tidak tahan panas. Suhu nyamannya 13~18°C. Suhu tubuh normal sapi 38,5°C, lebih tinggi dari manusia karena sapi punya tangki fermentasi di perutnya (rumen).','Saat suhu sekitar 30°C dan lembap, **体温** dan **呼吸数** naik, asupan pakan turun, lalu susu berkurang. Contoh di buku: susu 27,5 kg pada 18°C turun jadi 19,3 kg pada 30°C.','Cara menahan panas: menjaga struktur kandang, **換気**, **扇風機**, dan air minum yang dingin.'],
+  sit:{tanya:'Cuaca sangat panas dan sapi mulai bernapas cepat. Apa yang kamu cek lebih dulu?',jawab:'体温と呼吸数',alasan:'Panas membuat suhu tubuh dan jumlah napas naik. Cek keduanya, lalu perkuat ventilasi dan air minum.'},
+  cek:[['ホルスタインは、暑さに強い牛です。',false,'Holstein tidak tahan panas.'],['暑くなると、牛の呼吸数はふえます。',true,'Jumlah napas naik saat suhu naik.'],['暑い日は、扇風機で牛舎に風を送ります。',true,'Kipas membantu aliran udara di musim panas.']],
+  ringkas:['Holstein nyaman di 13~18°C, tidak tahan panas.','Panas: suhu tubuh dan napas naik, pakan dan susu turun.','Atasi dengan 換気, 扇風機, dan air dingin.'] },
+
+{ k:'A5', j:'Cara memerah susu', t:'Kamu bisa menyusun 6 langkah pemerahan susu dengan urutan yang benar dan menyebut larangan overmilking (tuntas ≥ 80%).',
+  kata:[
+   ['搾乳機','さくにゅうき','mesin pemerah susu','搾乳 (memerah) + 機 (mesin).','搾乳機{さくにゅうき}を洗{あら}って消毒{しょうどく}します。|Saya mencuci dan mendisinfeksi mesin pemerah.','alat pemerah'],
+   ['前搾り','まえしぼり','pra-pemerahan (perah awal)','前 (awal) + 搾り (memeras).','前搾{まえしぼ}りで、乳{ちち}に固{かた}まりがないか見{み}ます。|Dengan perah awal, saya cek apakah ada gumpalan di susu.','pra pemerahan'],
+   ['乳頭','にゅうとう','puting ambing','乳 (susu) + 頭 (ujung).','乳頭{にゅうとう}をタオルでふきます。|Saya mengelap puting dengan handuk.','ambing'],
+   ['ディッピング','でぃっぴんぐ','dipping (celup puting dengan cairan kimia)','Dari kata Inggris "dipping" (mencelup).','搾乳{さくにゅう}のあとにディッピングをします。|Setelah pemerahan, saya melakukan dipping.','dipping'],
+   ['消毒','しょうどく','disinfeksi','消 (menghilangkan) + 毒 (racun).','手{て}を消毒{しょうどく}します。|Saya mendisinfeksi tangan.','disinfeksi'],
+  ],
+  poin:['Sebelum memerah: periksa, cuci, dan sterilkan **搾乳機**. Lalu **前搾り** di strip cup untuk melihat gumpalan dan membuang susu awal yang mungkin berbakteri.','Lap dan keringkan **乳頭** dengan handuk kertas sekali pakai. Pasang teat cup 1~2 menit setelah perah awal, dan perah sampai maksimal 5 menit.','Jangan overmilking (memerah sampai habis dengan mesin) karena melukai ujung puting. Lepas empat teat cup bersamaan, lalu lakukan post **ディッピング** untuk mencegah infeksi sampai pemerahan berikutnya.'],
+  sit:{tanya:'Mesin sudah selesai memerah dan teat cup sudah dilepas. Apa yang kamu lakukan pada puting sapi?',jawab:'ディッピングをする',alasan:'Post dipping mencegah bakteri masuk sampai pemerahan berikutnya.'},
+  cek:[['搾乳の前に、搾乳機を消毒します。',true,'Alat pemerah diperiksa, dicuci, dan disterilkan dulu.'],['前搾りは、搾乳のあとにします。',false,'Perah awal dilakukan sebelum memasang teat cup.'],['搾乳機で、乳がなくなるまで絞り続けます。',false,'Itu overmilking dan melukai ujung puting.']],
+  ringkas:['Urutan: periksa alat, 前搾り, lap, pasang, perah ≤ 5 menit, lepas, ディッピング.','Jangan overmilking.','Handuk kertas sekali pakai untuk mengeringkan puting.'] },
+
+{ k:'A6', j:'Birahi dan merawat pedet', t:'Kamu bisa menyebut siklus birahi sapi (21 hari) dan 2 hal penting saat pedet lahir (tuntas ≥ 80%).',
+  kata:[
+   ['発情','はつじょう','birahi (estrus)','発 (muncul) + 情 (gairah).','牛{うし}が発情{はつじょう}しています。|Sapinya sedang birahi.','estrus'],
+   ['人工授精','じんこうじゅせい','inseminasi buatan','人工 (buatan) + 授精 (pembuahan).','発情{はつじょう}の牛{うし}に人工授精{じんこうじゅせい}をします。|Sapi birahi diberi inseminasi buatan.','inseminasi buatan'],
+   ['初乳','しょにゅう','kolostrum (susu pertama)','初 (pertama) + 乳 (susu).','生{う}まれた子牛{こうし}に初乳{しょにゅう}を飲{の}ませます。|Pedet yang baru lahir diberi kolostrum.','kolostrum'],
+   ['離乳','りにゅう','penyapihan','離 (berpisah) + 乳 (susu).','子牛{こうし}を早{はや}めに離乳{りにゅう}させます。|Pedet disapih lebih awal.','penyapihan'],
+   ['乾乳','かんにゅう','masa kering (berhenti diperah)','乾 (kering) + 乳 (susu).','出産{しゅっさん}の前{まえ}に乾乳{かんにゅう}にします。|Sebelum melahirkan, sapi dikeringkan.','pemerahan'],
+  ],
+  poin:['Siklus **発情** sapi perah 21 hari. Sapi birahi gelisah, menggosokkan badan, dan berjalan-jalan di malam hari. Tanda pasti: diam saat dinaiki sapi lain (standing estrus). Pengamatan dilakukan subuh dan malam.','Sebelum melahirkan, siapkan kandang yang bersih dan kering, handuk bersih, alat pengangkut, dan larutan iodine. Berikan **初乳** secepatnya setelah pedet lahir.','Pedet bisa disapih dini (**離乳**). Jaga pedet tetap hangat dan amati agar tidak terkena radang paru-paru atau diare.'],
+  sit:{tanya:'Seekor sapi berjalan gelisah di malam hari dan menggosokkan badan pada sapi lain. Apa yang kamu curigai?',jawab:'発情している',alasan:'Itu ciri sapi birahi. Tanda pasti: diam saat dinaiki sapi lain.'},
+  cek:[['牛の発情の周期は、21日です。',true,'Siklus birahi sapi perah 21 hari.'],['子牛には、初乳を飲ませます。',true,'Kolostrum penting untuk pedet baru lahir.'],['発情の観察は、昼だけにします。',false,'Pengamatan dilakukan subuh dan malam.']],
+  ringkas:['発情 21 hari; standing estrus = birahi pasti.','Beri 初乳 pada pedet segera.','Siapkan kandang bersih dan kering sebelum 分娩.'] },
+]

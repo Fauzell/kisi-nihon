@@ -1,0 +1,73 @@
+飼う|かう|1|memelihara (hewan)|memelihara
+育てる|そだてる|2|membesarkan|dibesarkan
+与える|あたえる|2|memberi (pakan)|memberikan
+産む|うむ|1|melahirkan, bertelur|melahirkan
+生まれる|うまれる|2|lahir|dilahirkan
+増える|ふえる|2|bertambah|meningkat
+減る|へる|1|berkurang|berkurang
+食べる|たべる|2|makan|makan
+飲む|のむ|1|minum|minum
+搾る|しぼる|1|memerah, memeras|memerah
+拭く|ふく|1|mengelap|mengelap
+洗う|あらう|1|mencuci|mencuci
+掃除する|そうじする|3|membersihkan|membersihkan
+消毒する|しょうどくする|3|mendisinfeksi|disinfeksi
+観察する|かんさつする|3|mengamati|mengamati
+報告する|ほうこくする|3|melapor|laporkan
+測る|はかる|1|mengukur|pengukuran
+集める|あつめる|2|mengumpulkan|mengumpulkan
+運ぶ|はこぶ|1|mengangkut|pengangkut
+出荷する|しゅっかする|3|mengirim untuk dijual|dikirim
+交配する|こうはいする|3|mengawinkan|mengawinkan
+授精する|じゅせいする|3|menginseminasi|inseminasi
+発情する|はつじょうする|3|birahi|estrus
+妊娠する|にんしんする|3|hamil|hamil
+分娩する|ぶんべんする|3|bersalin, melahirkan|melahirkan
+離乳する|りにゅうする|3|menyapih|disapih
+去勢する|きょせいする|3|mengebiri|dikebiri
+切る|きる|1|memotong|memotong
+温める|あたためる|2|menghangatkan|penghangat
+冷やす|ひやす|1|mendinginkan|didinginkan
+換気する|かんきする|3|memberi ventilasi|ventilasi
+予防する|よぼうする|3|mencegah|mencegah
+接種する|せっしゅする|3|menyuntik (vaksin)|vaksin
+感染する|かんせんする|3|tertular, terinfeksi|infeksi
+治療する|ちりょうする|3|mengobati|pengobatan
+防ぐ|ふせぐ|1|mencegah, menghalangi|cegah
+入れる|いれる|2|memasukkan|memasukkan
+出す|だす|1|mengeluarkan|mengeluarkan
+混ぜる|まぜる|2|mencampur|dicampur
+保管する|ほかんする|3|menyimpan|menyimpan
+点検する|てんけんする|3|memeriksa (alat)|inspeksi
+確認する|かくにんする|3|memastikan|memastikan
+守る|まもる|1|mematuhi|mematuhi
+着る|きる|2|memakai (pakaian)|mengenakan
+履く|はく|1|memakai (sepatu)|sepatu
+浸す|ひたす|1|merendam|merendam
+取り除く|とりのぞく|1|menyingkirkan|menyingkirkan
+見つける|みつける|2|menemukan|menemukan
+知らせる|しらせる|2|memberi tahu|laporkan
+乾かす|かわかす|1|mengeringkan|mengeringkan
+流す|ながす|1|mengalirkan|mengalir
+掃く|はく|1|menyapu|menyapu
+敷く|しく|1|menghampar (alas)|digelar
+照らす|てらす|1|menerangi|penerangan
+死ぬ|しぬ|1|mati|mati
+暴れる|あばれる|2|mengamuk|mengamuk
+飛ぶ|とぶ|1|terbang|terbang
+採る|とる|1|mengambil (madu)|mengambil madu
+回す|まわす|1|memutar|memutar
+濾す|こす|1|menyaring|penyaring
+着替える|きがえる|2|berganti pakaian|pakaian kerja
+立ち入る|たちいる|1|memasuki|memasuki
+持ち込む|もちこむ|1|membawa masuk|dibawa masuk
+繁殖する|はんしょくする|3|berkembang biak|berkembang biak
+成長する|せいちょうする|3|tumbuh|pertumbuhan
+肥育する|ひいくする|3|menggemukkan|penggemukan
+孵化する|ふかする|3|menetas|menetas
+放牧する|ほうぼくする|3|melepas merumput|merumput
+管理する|かんりする|3|mengelola|pengelolaan
+調べる|しらべる|2|memeriksa|pemeriksaan
+疑う|うたがう|1|mencurigai|dicurigai
+見る|みる|2|melihat|melihat
+歩く|あるく|1|berjalan|berjalan-jalan

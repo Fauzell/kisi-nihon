@@ -1,0 +1,107 @@
+うし|牛|sapi|sapi
+せいぎゅう|成牛|sapi dewasa|sapi dewasa
+めうし|雌牛|sapi betina|sapi betina
+とり|鳥|burung|burung
+ねずみ|鼠|tikus|tikus
+はえ|蠅|lalat|lalat
+だに|ダニ|tungau|tungau
+はな|鼻|hidung|hidung
+め|目|mata|mata
+あし|足|kaki|kaki
+しっぽ|尻尾|ekor|ekor
+け|毛|bulu|bulu
+ひづめ|蹄|kuku (kuda)|kuku
+つの|角|tanduk|tanduk
+くち|口|mulut|mulut
+ひふ|皮膚|kulit|kulit
+はら|腹|perut|perut
+ち|血|darah|darah
+ふん|ふん|kotoran|kotoran
+にょう|尿|urin|urin
+ふんにょう|ふん尿|kotoran dan urin|kotoran dan urin
+ちち|乳|susu|susu
+ぎゅうにゅう|牛乳|susu sapi|susu sapi
+えさ|餌|pakan, umpan|umpan
+くさ|草|rumput|rumput
+ぼくそうち|牧草地|padang rumput|padang rumput
+わら|わら|jerami|jerami
+とうもろこし||jagung|jagung
+だいず|大豆|kedelai|kedelai
+みず|水|air|air
+たんぱくしつ|たんぱく質|protein|protein
+ビタミン||vitamin|vitamin
+ミネラル||mineral|mineral
+カルシウム||kalsium|kalsium
+エネルギー||energi|energi
+けいしゃ|鶏舎|kandang ayam|kandang ayam
+ぼくじょう|牧場|peternakan|peternakan
+そうこ|倉庫|gudang|gudang
+まど|窓|jendela|jendela
+ゆか|床|lantai|lantai
+かべ|壁|dinding|dinding
+やね|屋根|atap|atap
+でんき|電気|listrik|listrik
+タンク||tangki|tangki
+あみ|網|jaring|jaring
+いりぐち|入口|pintu masuk|pintu keluar-masuk
+はる|春|musim semi|musim semi
+なつ|夏|musim panas|musim panas
+あき|秋|musim gugur|musim gugur
+ふゆ|冬|musim dingin|musim dingin
+あさ|朝|pagi|pagi
+よる|夜|malam|malam
+ゆうがた|夕方|sore|sore
+おんど|温度|suhu|suhu
+しつど|湿度|kelembapan|kelembaban
+ねつ|熱|demam|demam
+かぜ|風|angin|angin
+しごと|仕事|pekerjaan|pekerjaan
+さぎょう|作業|pekerjaan, kerja|pekerjaan
+せきにんしゃ|責任者|penanggung jawab|penanggung jawab
+ほうこく|報告|laporan|laporkan
+びょうき|病気|penyakit|penyakit
+ちりょう|治療|pengobatan|pengobatan
+よぼう|予防|pencegahan|pencegahan
+ワクチン||vaksin|vaksin
+くすり|薬|obat|obat
+じゅうい|獣医|dokter hewan|dokter hewan
+けんさ|検査|pemeriksaan|pemeriksaan
+きろく|記録|catatan|catatan
+てぶくろ|手袋|sarung tangan|sarung tangan
+タオル||handuk|handuk
+バケツ||ember|ember
+たいじゅう|体重|bobot|bobot
+きせいちゅう|寄生虫|parasit|parasit
+さいきん|細菌|bakteri|bakteri
+びせいぶつ|微生物|mikroba|mikroba
+たまご|卵|telur|telur
+はちみつ|蜂蜜|madu|madu
+はな|花|bunga|bunga
+はちのす|蜂の巣|sarang lebah|sarang
+じょおうばち|女王蜂|lebah ratu|lebah ratu
+はたらきばち|働き蜂|lebah pekerja|lebah pekerja
+ようちゅう|幼虫|larva|larva
+さなぎ|蛹|pupa|pupa
+ロイヤルゼリー||royal jelly|royal jelly
+うま|馬|kuda|kuda
+こうま|子馬|anak kuda|anak kuda
+ほっかいどう|北海道|Hokkaido|Hokkaido
+とうほく|東北|Tohoku|Tohoku
+きゅうしゅう|九州|Kyushu|Kyushu
+けいかく|計画|rencana|rencana
+りょう|量|jumlah, volume|volume
+わりあい|割合|rasio, perbandingan|rasio
+ひんしつ|品質|kualitas, mutu|kualitas
+えいせい|衛生|sanitasi, kebersihan|sanitasi
+きけん|危険|bahaya|bahaya
+ほうりつ|法律|undang-undang|undang-undang
+きじゅん|基準|standar|standar
+きんにく|筋肉|otot|otot
+せっしゅ|摂取|asupan|asupan
+かちく|家畜|ternak|ternak
+ひなどり|ひな鳥|anak ayam|anak ayam
+めんどり|雌鶏|ayam betina|ayam betina
+おんどり|雄鶏|ayam jantan|jantan
+こや|小屋|kandang kecil|kandang
+くいき|区域|area, zona|area
+ざいりょう|材料|bahan|material

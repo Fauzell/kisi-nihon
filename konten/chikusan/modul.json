@@ -1,0 +1,1386 @@
+{
+ "_catatan": "Modul 畜産 · Peternakan, 6 buku, dibuat 3 Des 2026 dengan skill EBLA. Acuan topik dan fakta: buku teks 畜産農業全般 (NCA, 2019, versi Indonesia, hampir tanpa teks Jepang, jadi istilah Jepang ditulis sendiri); kalimat dan soal ditulis sendiri. Furigana: 漢字{かな}. PERLU DICEK (fakta, angka, bahasa Jepang) oleh praktisi peternakan.",
+ "bidang": "畜産",
+ "nama": "Peternakan",
+ "buku": {
+  "A": [
+   "乳牛",
+   "Sapi perah"
+  ],
+  "B": [
+   "肉牛",
+   "Sapi pedaging"
+  ],
+  "C": [
+   "豚",
+   "Babi"
+  ],
+  "D": [
+   "鶏",
+   "Ayam petelur dan pedaging"
+  ],
+  "E": [
+   "馬・蜂",
+   "Kuda dan lebah madu"
+  ],
+  "F": [
+   "衛生・安全",
+   "Sanitasi dan keselamatan kerja"
+  ]
+ },
+ "pilot": [
+  "A1"
+ ],
+ "bab": [
+  {
+   "kode": "A1",
+   "judul": "Sapi perah dan siklus hidupnya",
+   "tujuan": "Kamu bisa menyebut 3 tahap usia sapi perah (pedet, sapi pembibitan, sapi dewasa) dan lama kehamilannya (280 hari) (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Sapi perah dan siklus hidupnya",
+     "tujuan": "Kamu bisa menyebut 3 tahap usia sapi perah (pedet, sapi pembibitan, sapi dewasa) dan lama kehamilannya (280 hari) (tuntas ≥ 80%).",
+     "istilah": [
+      "乳牛",
+      "子牛",
+      "妊娠",
+      "分娩",
+      "牛舎"
+     ],
+     "poin": [
+      "Sapi perah di Jepang kebanyakan varietas **ホルスタイン** (asal Belanda), rata-rata lebih dari 8.000 kg susu per tahun. Sekitar 6 bulan pertama disebut **子牛{こうし}**; sampai ±2 tahun disebut sapi pembibitan; setelah satu kali melahirkan disebut sapi dewasa.",
+      "Sapi betina biasanya mulai bunting lewat inseminasi buatan pada umur 14~15 bulan. Masa **妊娠{にんしん}** sapi perah 280 hari (9,3 bulan).",
+      "Jarak antar **分娩{ぶんべん}** idealnya 365 hari, tetapi di Jepang tahun 2015 sudah 433 hari. 2~3 bulan sebelum jadwal melahirkan, pemerahan dihentikan supaya gizi mengalir ke induk dan janin."
+     ],
+     "situasi": {
+      "tanya": "Kamu diminta mencatat sapi yang baru berumur 3 bulan. Kata apa yang tepat untuk sapi ini?",
+      "jawab": "子牛{こうし}",
+      "alasan": "Sampai ±6 bulan setelah lahir, sapi disebut pedet (子牛{こうし}). Setelah itu disebut sapi pembibitan."
+     },
+     "cek": [
+      {
+       "q": "乳牛{にゅうぎゅう}は、ほとんどホルスタインという品種{ひんしゅ}です。",
+       "a": true,
+       "why": "Sapi perah di Jepang kebanyakan varietas Holstein."
+      },
+      {
+       "q": "牛{うし}の妊娠{にんしん}は、およそ280日{にち}です。",
+       "a": true,
+       "why": "Kehamilan sapi perah 280 hari."
+      },
+      {
+       "q": "生{う}まれて3か月{げつ}の牛{うし}を、乳牛{にゅうぎゅう}の成牛{せいぎゅう}と言{い}います。",
+       "a": false,
+       "why": "Umur 3 bulan masih pedet (子牛{こうし}), belum sapi dewasa."
+      }
+     ],
+     "ringkas": [
+      "Sapi perah Jepang: Holstein. Pedet (子牛{こうし}) sampai ±6 bulan.",
+      "Kehamilan 280 hari; jarak melahirkan ideal 365 hari.",
+      "Pemerahan dihentikan 2~3 bulan sebelum melahirkan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A2",
+   "judul": "Pakan sapi perah",
+   "tujuan": "Kamu bisa membedakan pakan kasar dan pakan konsentrat dan menyebut 3 bahan pakan sapi perah (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Pakan sapi perah",
+     "tujuan": "Kamu bisa membedakan pakan kasar dan pakan konsentrat dan menyebut 3 bahan pakan sapi perah (tuntas ≥ 80%).",
+     "istilah": [
+      "飼料",
+      "粗飼料",
+      "濃厚飼料",
+      "配合飼料",
+      "乾草"
+     ],
+     "poin": [
+      "**飼料{しりょう}** sapi perah ada dua macam: **粗飼料{そしりょう}** (silase buatan dalam negeri atau impor, rumput kering) dan **濃厚飼料{のうこうしりょう}** (terutama pakan campuran).",
+      "**配合飼料{はいごうしりょう}** mengandung sereal sebagai bahan utama, yaitu jagung impor. Rumput kering **乾草{かんそう}** bisa dari dalam negeri.",
+      "Sapi perah banyak minum air dan peka pada kualitas air. Di musim panas, ganti air tangki supaya sapi bisa minum air dingin."
+     ],
+     "situasi": {
+      "tanya": "Kamu menyiapkan pakan pagi. Silase dan rumput kering termasuk pakan jenis apa?",
+      "jawab": "粗飼料{そしりょう}",
+      "alasan": "Silase dan rumput kering adalah pakan kasar (粗飼料{そしりょう}). Pakan campuran termasuk pakan konsentrat."
+     },
+     "cek": [
+      {
+       "q": "配合飼料{はいごうしりょう}は、濃厚飼料{のうこうしりょう}の一{ひと}つです。",
+       "a": true,
+       "why": "Pakan campuran terutama diberikan sebagai pakan konsentrat."
+      },
+      {
+       "q": "乾草{かんそう}は、粗飼料{そしりょう}です。",
+       "a": true,
+       "why": "Rumput kering termasuk pakan kasar."
+      },
+      {
+       "q": "牛{うし}は水{みず}をあまり飲{の}みません。",
+       "a": false,
+       "why": "Sapi perah banyak minum air, jadi kualitas air penting."
+      }
+     ],
+     "ringkas": [
+      "飼料{しりょう} = pakan. Kasar: 粗飼料{そしりょう}. Konsentrat: 濃厚飼料{のうこうしりょう}.",
+      "Pakan campuran (配合飼料{はいごうしりょう}) bahan utamanya jagung impor.",
+      "Air minum harus bersih dan dingin di musim panas."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A3",
+   "judul": "Mutu susu dan radang ambing",
+   "tujuan": "Kamu bisa menyebut 3 hal yang diperiksa pada kualitas susu dan 2 aturan tentang sapi radang ambing dan suhu bulk cooler (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Mutu susu dan radang ambing",
+     "tujuan": "Kamu bisa menyebut 3 hal yang diperiksa pada kualitas susu dan 2 aturan tentang sapi radang ambing dan suhu bulk cooler (tuntas ≥ 80%).",
+     "istilah": [
+      "乳質",
+      "乳脂肪",
+      "体細胞数",
+      "乳房炎",
+      "搾乳"
+     ],
+     "poin": [
+      "Susu yang dikirim peternak diperiksa. Yang dicek antara lain kadar lemak susu (**乳脂肪{にゅうしぼう}**), kadar protein, padatan tak berlemak, dan jumlah bakteri.",
+      "Sapi dengan **体細胞数{たいさいぼうすう}** tinggi atau **乳房炎{にゅうぼうえん}** diperah belakangan, supaya susunya tidak menulari sapi lain lewat alat pemerah.",
+      "Setelah diperah, susu didinginkan di bulk cooler. Dalam 1 jam suhu harus di bawah 10°C, dan saat ditambah susu baru suhu tidak boleh lebih dari 10°C."
+     ],
+     "situasi": {
+      "tanya": "Hari ini ada sapi yang jumlah sel somatiknya tinggi. Kapan sapi itu diperah?",
+      "jawab": "あとで搾乳{さくにゅう}する",
+      "alasan": "Sapi dengan sel somatik tinggi atau radang ambing diperah paling akhir."
+     },
+     "cek": [
+      {
+       "q": "乳房炎{にゅうぼうえん}の牛{うし}は、先{さき}に搾乳{さくにゅう}します。",
+       "a": false,
+       "why": "Sapi radang ambing diperah belakangan."
+      },
+      {
+       "q": "体細胞数{たいさいぼうすう}は、乳{ちち}の質{しつ}を調{しら}べる項目{こうもく}の一{ひと}つです。",
+       "a": true,
+       "why": "Jumlah sel somatik termasuk yang diperiksa."
+      },
+      {
+       "q": "搾乳{さくにゅう}のあと、乳{ちち}は10度{ど}より低{ひく}い温度{おんど}で冷{ひ}やします。",
+       "a": true,
+       "why": "Suhu susu dikelola di bawah 10°C."
+      }
+     ],
+     "ringkas": [
+      "乳質{にゅうしつ} diperiksa: lemak, protein, bakteri, sel somatik.",
+      "Sapi 乳房炎{にゅうぼうえん} atau 体細胞数{たいさいぼうすう} tinggi diperah belakangan.",
+      "Susu didinginkan di bawah 10°C."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A4",
+   "judul": "Sapi perah di musim panas",
+   "tujuan": "Kamu bisa menyebut zona suhu nyaman Holstein dan 3 akibat panas pada sapi (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Sapi perah di musim panas",
+     "tujuan": "Kamu bisa menyebut zona suhu nyaman Holstein dan 3 akibat panas pada sapi (tuntas ≥ 80%).",
+     "istilah": [
+      "暑さ",
+      "体温",
+      "呼吸数",
+      "換気",
+      "扇風機"
+     ],
+     "poin": [
+      "Holstein tidak tahan panas. Suhu nyamannya 13~18°C. Suhu tubuh normal sapi 38,5°C, lebih tinggi dari manusia karena sapi punya tangki fermentasi di perutnya (rumen).",
+      "Saat suhu sekitar 30°C dan lembap, **体温{たいおん}** dan **呼吸数{こきゅうすう}** naik, asupan pakan turun, lalu susu berkurang. Contoh di buku: susu 27,5 kg pada 18°C turun jadi 19,3 kg pada 30°C.",
+      "Cara menahan panas: menjaga struktur kandang, **換気{かんき}**, **扇風機{せんぷうき}**, dan air minum yang dingin."
+     ],
+     "situasi": {
+      "tanya": "Cuaca sangat panas dan sapi mulai bernapas cepat. Apa yang kamu cek lebih dulu?",
+      "jawab": "体温{たいおん}と呼吸数{こきゅうすう}",
+      "alasan": "Panas membuat suhu tubuh dan jumlah napas naik. Cek keduanya, lalu perkuat ventilasi dan air minum."
+     },
+     "cek": [
+      {
+       "q": "ホルスタインは、暑{あつ}さに強{つよ}い牛{うし}です。",
+       "a": false,
+       "why": "Holstein tidak tahan panas."
+      },
+      {
+       "q": "暑{あつ}くなると、牛{うし}の呼吸数{こきゅうすう}はふえます。",
+       "a": true,
+       "why": "Jumlah napas naik saat suhu naik."
+      },
+      {
+       "q": "暑{あつ}い日{にち}は、扇風機{せんぷうき}で牛舎{ぎゅうしゃ}に風{かぜ}を送{おく}ります。",
+       "a": true,
+       "why": "Kipas membantu aliran udara di musim panas."
+      }
+     ],
+     "ringkas": [
+      "Holstein nyaman di 13~18°C, tidak tahan panas.",
+      "Panas: suhu tubuh dan napas naik, pakan dan susu turun.",
+      "Atasi dengan 換気{かんき}, 扇風機{せんぷうき}, dan air dingin."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A5",
+   "judul": "Cara memerah susu",
+   "tujuan": "Kamu bisa menyusun 6 langkah pemerahan susu dengan urutan yang benar dan menyebut larangan overmilking (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Cara memerah susu",
+     "tujuan": "Kamu bisa menyusun 6 langkah pemerahan susu dengan urutan yang benar dan menyebut larangan overmilking (tuntas ≥ 80%).",
+     "istilah": [
+      "搾乳機",
+      "前搾り",
+      "乳頭",
+      "ディッピング",
+      "消毒"
+     ],
+     "poin": [
+      "Sebelum memerah: periksa, cuci, dan sterilkan **搾乳機{さくにゅうき}**. Lalu **前搾{まえしぼ}り** di strip cup untuk melihat gumpalan dan membuang susu awal yang mungkin berbakteri.",
+      "Lap dan keringkan **乳頭{にゅうとう}** dengan handuk kertas sekali pakai. Pasang teat cup 1~2 menit setelah perah awal, dan perah sampai maksimal 5 menit.",
+      "Jangan overmilking (memerah sampai habis dengan mesin) karena melukai ujung puting. Lepas empat teat cup bersamaan, lalu lakukan post **ディッピング** untuk mencegah infeksi sampai pemerahan berikutnya."
+     ],
+     "situasi": {
+      "tanya": "Mesin sudah selesai memerah dan teat cup sudah dilepas. Apa yang kamu lakukan pada puting sapi?",
+      "jawab": "ディッピングをする",
+      "alasan": "Post dipping mencegah bakteri masuk sampai pemerahan berikutnya."
+     },
+     "cek": [
+      {
+       "q": "搾乳{さくにゅう}の前{まえ}に、搾乳機{さくにゅうき}を消毒{しょうどく}します。",
+       "a": true,
+       "why": "Alat pemerah diperiksa, dicuci, dan disterilkan dulu."
+      },
+      {
+       "q": "前搾{まえしぼ}りは、搾乳{さくにゅう}のあとにします。",
+       "a": false,
+       "why": "Perah awal dilakukan sebelum memasang teat cup."
+      },
+      {
+       "q": "搾乳機{さくにゅうき}で、乳{ちち}がなくなるまで絞{しぼ}り続{つづ}けます。",
+       "a": false,
+       "why": "Itu overmilking dan melukai ujung puting."
+      }
+     ],
+     "ringkas": [
+      "Urutan: periksa alat, 前搾{まえしぼ}り, lap, pasang, perah ≤ 5 menit, lepas, ディッピング.",
+      "Jangan overmilking.",
+      "Handuk kertas sekali pakai untuk mengeringkan puting."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A6",
+   "judul": "Birahi dan merawat pedet",
+   "tujuan": "Kamu bisa menyebut siklus birahi sapi (21 hari) dan 2 hal penting saat pedet lahir (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Birahi dan merawat pedet",
+     "tujuan": "Kamu bisa menyebut siklus birahi sapi (21 hari) dan 2 hal penting saat pedet lahir (tuntas ≥ 80%).",
+     "istilah": [
+      "発情",
+      "人工授精",
+      "初乳",
+      "離乳",
+      "乾乳"
+     ],
+     "poin": [
+      "Siklus **発情{はつじょう}** sapi perah 21 hari. Sapi birahi gelisah, menggosokkan badan, dan berjalan-jalan di malam hari. Tanda pasti: diam saat dinaiki sapi lain (standing estrus). Pengamatan dilakukan subuh dan malam.",
+      "Sebelum melahirkan, siapkan kandang yang bersih dan kering, handuk bersih, alat pengangkut, dan larutan iodine. Berikan **初乳{しょにゅう}** secepatnya setelah pedet lahir.",
+      "Pedet bisa disapih dini (**離乳{りにゅう}**). Jaga pedet tetap hangat dan amati agar tidak terkena radang paru-paru atau diare."
+     ],
+     "situasi": {
+      "tanya": "Seekor sapi berjalan gelisah di malam hari dan menggosokkan badan pada sapi lain. Apa yang kamu curigai?",
+      "jawab": "発情{はつじょう}している",
+      "alasan": "Itu ciri sapi birahi. Tanda pasti: diam saat dinaiki sapi lain."
+     },
+     "cek": [
+      {
+       "q": "牛{うし}の発情{はつじょう}の周期{しゅうき}は、21日{にち}です。",
+       "a": true,
+       "why": "Siklus birahi sapi perah 21 hari."
+      },
+      {
+       "q": "子牛{こうし}には、初乳{しょにゅう}を飲{の}ませます。",
+       "a": true,
+       "why": "Kolostrum penting untuk pedet baru lahir."
+      },
+      {
+       "q": "発情{はつじょう}の観察{かんさつ}は、昼{ひる}だけにします。",
+       "a": false,
+       "why": "Pengamatan dilakukan subuh dan malam."
+      }
+     ],
+     "ringkas": [
+      "発情{はつじょう} 21 hari; standing estrus = birahi pasti.",
+      "Beri 初乳{しょにゅう} pada pedet segera.",
+      "Siapkan kandang bersih dan kering sebelum 分娩{ぶんべん}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B1",
+   "judul": "Tiga jenis sapi pedaging dan bentuk usahanya",
+   "tujuan": "Kamu bisa menyebut 3 jenis sapi pedaging di Jepang dan 3 bentuk manajemen usaha sapi pedaging (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Tiga jenis sapi pedaging dan bentuk usahanya",
+     "tujuan": "Kamu bisa menyebut 3 jenis sapi pedaging di Jepang dan 3 bentuk manajemen usaha sapi pedaging (tuntas ≥ 80%).",
+     "istilah": [
+      "肉牛",
+      "和牛",
+      "繁殖",
+      "肥育",
+      "一貫経営"
+     ],
+     "poin": [
+      "Sapi pedaging utama di Jepang ada tiga: **和牛{わぎゅう}** (sapi hitam Jepang), sapi perah kastrasi (Holstein), dan sapi blasteran Wagyu × Holstein (F1).",
+      "Tiga bentuk usaha: **繁殖{はんしょく}** (memelihara induk, pedet dijual ke pasar ternak sebagai sapi bakalan ±10 bulan), **肥育{ひいく}** (membeli sapi bakalan lalu menggemukkan), dan **一貫経営{いっかんけいえい}** (keduanya dalam satu usaha).",
+      "Induk wagyu ditargetkan melahirkan 1 pedet per tahun, rata-rata ±7 kali. Wagyu dikirim pada umur 27~30 bulan dengan bobot 650~700 kg."
+     ],
+     "situasi": {
+      "tanya": "Peternakan A membeli sapi bakalan, menggemukkannya, lalu menjualnya. Usaha apa ini?",
+      "jawab": "肥育{ひいく}",
+      "alasan": "Membeli sapi bakalan lalu menggemukkannya untuk dikirim disebut 肥育{ひいく} (penggemukan)."
+     },
+     "cek": [
+      {
+       "q": "繁殖{はんしょく}経営{けいえい}は、子牛{こうし}を売{う}る仕事{しごと}です。",
+       "a": true,
+       "why": "Perkembangbiakan menjual pedet sebagai sapi bakalan."
+      },
+      {
+       "q": "一貫経営{いっかんけいえい}は、肥育{ひいく}だけをします。",
+       "a": false,
+       "why": "Manajemen terpadu mengerjakan perkembangbiakan dan penggemukan."
+      },
+      {
+       "q": "和牛{わぎゅう}は、日本{にほん}の肉牛{にくぎゅう}の品種{ひんしゅ}です。",
+       "a": true,
+       "why": "Wagyu adalah salah satu dari tiga sapi pedaging utama."
+      }
+     ],
+     "ringkas": [
+      "Tiga sapi: 和牛{わぎゅう}, Holstein kastrasi, F1.",
+      "繁殖{はんしょく} = pedet; 肥育{ひいく} = menggemukkan; 一貫経営{いっかんけいえい} = keduanya.",
+      "Target induk: 1 pedet per tahun."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B2",
+   "judul": "Pakan sapi pedaging",
+   "tujuan": "Kamu bisa menyebut urutan pakan pedet dan bahan pakan sapi bakalan Wagyu dan Holstein kastrasi (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Pakan sapi pedaging",
+     "tujuan": "Kamu bisa menyebut urutan pakan pedet dan bahan pakan sapi bakalan Wagyu dan Holstein kastrasi (tuntas ≥ 80%).",
+     "istilah": [
+      "代用乳",
+      "稲わら",
+      "サイレージ",
+      "育成",
+      "増体"
+     ],
+     "poin": [
+      "Pakan pedet berganti sesuai umur: dimulai dari susu induk, lalu **代用乳{だいようにゅう}**, dan seterusnya sampai sapi muda (**育成{いくせい}**).",
+      "Pada masa penggemukan, wagyu terutama diberi pakan campuran dan **稲{いな}わら**. Sapi perah kastrasi diberi **サイレージ** (silase padi, silase rumput, dan lain-lain).",
+      "Pengelolaan harian yang penting: **増体{ぞうたい}** yang merata di semua kelompok sapi dan jumlah makan yang stabil, supaya sapi tidak berebut pakan."
+     ],
+     "situasi": {
+      "tanya": "Sapi Holstein kastrasi sedang digemukkan. Kamu mau memberinya silase. Apa katanya dalam bahasa Jepang?",
+      "jawab": "サイレージ",
+      "alasan": "Silase (サイレージ) adalah pakan utama sapi perah kastrasi pada masa penggemukan."
+     },
+     "cek": [
+      {
+       "q": "子牛{こうし}には、先{さき}に代用乳{だいようにゅう}をやります。",
+       "a": true,
+       "why": "Pedet diberi susu induk dan susu pengganti di awal."
+      },
+      {
+       "q": "和牛{わぎゅう}の肥育{ひいく}には、稲{いな}わらも使{つか}います。",
+       "a": true,
+       "why": "Wagyu diberi pakan campuran dan jerami."
+      },
+      {
+       "q": "増体{ぞうたい}は、牛{うし}の体重{たいじゅう}が減{へ}ることです。",
+       "a": false,
+       "why": "増体{ぞうたい} berarti penambahan bobot."
+      }
+     ],
+     "ringkas": [
+      "Pedet: susu induk → 代用乳{だいようにゅう} → pakan muda (育成{いくせい}).",
+      "和牛{わぎゅう}: pakan campuran + 稲{いな}わら. Holstein kastrasi: サイレージ.",
+      "増体{ぞうたい} yang merata, jumlah makan stabil."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B3",
+   "judul": "Kesehatan pedet dan perawatannya",
+   "tujuan": "Kamu bisa menyebut 2 penyakit utama pedet dan 3 pekerjaan perawatan pedet (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kesehatan pedet dan perawatannya",
+     "tujuan": "Kamu bisa menyebut 2 penyakit utama pedet dan 3 pekerjaan perawatan pedet (tuntas ≥ 80%).",
+     "istilah": [
+      "肺炎",
+      "下痢",
+      "保温",
+      "除角",
+      "去勢"
+     ],
+     "poin": [
+      "Pedet mudah terkena **肺炎{はいえん}** dan **下痢{げり}**. Karena itu amati pedet setiap hari, rawat, dan obati bila perlu.",
+      "Jaga pedet tetap hangat dengan kain penghangat (**保温{ほおん}**), terutama saat udara dingin.",
+      "Dua pekerjaan rutin pada pedet pedaging: **除角{じょかく}** (potong tanduk) dan **去勢{きょせい}** (kastrasi, untuk jantan yang akan digemukkan)."
+     ],
+     "situasi": {
+      "tanya": "Di pagi yang dingin, pedet terlihat gemetar. Apa yang kamu lakukan?",
+      "jawab": "保温{ほおん}する",
+      "alasan": "Pedet mudah sakit saat dingin. Jaga tetap hangat dan lapor bila ada tanda sakit."
+     },
+     "cek": [
+      {
+       "q": "子牛{こうし}は、肺炎{はいえん}や下痢{げり}になりやすいです。",
+       "a": true,
+       "why": "Radang paru-paru dan diare sering menyerang pedet."
+      },
+      {
+       "q": "寒{さむ}い日{にち}は、子牛{こうし}を保温{ほおん}します。",
+       "a": true,
+       "why": "Menjaga kehangatan mencegah pedet sakit."
+      },
+      {
+       "q": "除角{じょかく}は、牛{うし}の毛{け}を切{き}る作業{さぎょう}です。",
+       "a": false,
+       "why": "除角{じょかく} berarti memotong tanduk, bukan bulu."
+      }
+     ],
+     "ringkas": [
+      "Pedet rentan 肺炎{はいえん} dan 下痢{げり}.",
+      "Cuaca dingin: 保温{ほおん} (kain penghangat).",
+      "Rutin: 除角{じょかく} dan 去勢{きょせい}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B4",
+   "judul": "Memeriksa kesehatan sapi",
+   "tujuan": "Kamu bisa menyebut 5 tanda pada sapi yang perlu dilaporkan: pakan, mata/hidung, napas, suhu, dan bulu (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Memeriksa kesehatan sapi",
+     "tujuan": "Kamu bisa menyebut 5 tanda pada sapi yang perlu dilaporkan: pakan, mata/hidung, napas, suhu, dan bulu (tuntas ≥ 80%).",
+     "istilah": [
+      "食欲",
+      "鼻水",
+      "咳",
+      "直腸温",
+      "被毛"
+     ],
+     "poin": [
+      "Tanda perlu waspada: tidak mendekat ke wadah pakan, banyak sisa pakan, memisahkan diri dari kelompok (kemungkinan penyakit pencernaan, demam). Mata berair dan banyak kotoran mata, atau **鼻水{はなみず}** kuning keputihan/kehijauan, bisa tanda penyakit pernapasan.",
+      "Napas dengan mulut terbuka atau cepat dan **咳{せき}** menandakan penyakit pernapasan. Jika **直腸温{ちょくちょうおん}** di atas 40°C atau tubuh gemetar, curigai penyakit pernapasan. Kotoran menempel di pangkal ekor menandakan diare.",
+      "**被毛{ひもう}** kasar tidak berkilau = nutrisi buruk; panjang dan kusut = parasit; rontok = penyakit kulit. Ada gejala apa pun, laporkan ke pemilik peternakan."
+     ],
+     "situasi": {
+      "tanya": "Kamu lihat sapi dengan ingus kuning kehijauan dan napas cepat. Apa yang kamu lakukan?",
+      "jawab": "責任者{せきにんしゃ}に報告{ほうこく}する",
+      "alasan": "Itu tanda penyakit pernapasan. Laporkan ke penanggung jawab peternakan, jangan menunggu."
+     },
+     "cek": [
+      {
+       "q": "黄色{きいろ}い鼻水{はなみず}は、呼吸器{こきゅうき}の病気{びょうき}のサインです。",
+       "a": true,
+       "why": "Ingus kuning keputihan atau kehijauan menandakan penyakit pernapasan."
+      },
+      {
+       "q": "直腸温{ちょくちょうおん}が40度{ど}より高{たか}いときは、病気{びょうき}を疑{うたが}います。",
+       "a": true,
+       "why": "Demam di atas 40°C perlu dicurigai."
+      },
+      {
+       "q": "被毛{ひもう}がきれいに光{ひか}っていると、栄養{えいよう}が悪{わる}いです。",
+       "a": false,
+       "why": "Bulu yang kasar dan tidak berkilau yang menandakan nutrisi buruk."
+      }
+     ],
+     "ringkas": [
+      "Amati nafsu makan, mata, hidung, napas, suhu, bulu.",
+      "直腸温{ちょくちょうおん} di atas 40°C = waspada.",
+      "Ada gejala: lapor ke pemilik/penanggung jawab."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C1",
+   "judul": "Varietas babi dan kawin silang",
+   "tujuan": "Kamu bisa menyebut 3 varietas babi utama dan alasan kawin silang tiga varietas (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Varietas babi dan kawin silang",
+     "tujuan": "Kamu bisa menyebut 3 varietas babi utama dan alasan kawin silang tiga varietas (tuntas ≥ 80%).",
+     "istilah": [
+      "豚",
+      "品種",
+      "交雑",
+      "三元交雑",
+      "雑種強勢"
+     ],
+     "poin": [
+      "Varietas utama: Landrace (putih, badan panjang, kuping menjuntai, banyak anak), Large Yorkshire (putih, kuping tegak, reproduksi baik), dan Duroc (cokelat, daging baik, tumbuh cepat).",
+      "**三元交雑{さんげんこうざつ}**: Landrace betina × Large Yorkshire jantan menghasilkan induk hibrida generasi pertama, lalu dikawinkan dengan Duroc jantan (disebut LWD).",
+      "Hibrida dari tiga varietas membuat anak lebih banyak, pertumbuhan cepat, dan mutu daging baik. Peningkatan kemampuan itu disebut **雑種強勢{ざっしゅきょうせい}**. Berkshire (babi hitam) juga dipelihara."
+     ],
+     "situasi": {
+      "tanya": "Kamu mendengar peternak bilang \"LWD\". Apa maksudnya?",
+      "jawab": "三元交雑{さんげんこうざつ}の豚{ぶた}",
+      "alasan": "LWD adalah singkatan Landrace, Large Yorkshire, dan Duroc: babi hasil silang tiga varietas."
+     },
+     "cek": [
+      {
+       "q": "三元交雑{さんげんこうざつ}は、三{みっ}つの品種{ひんしゅ}を使{つか}います。",
+       "a": true,
+       "why": "LWD memakai Landrace, Large Yorkshire, dan Duroc."
+      },
+      {
+       "q": "ランドレースは、子豚{こぶた}をたくさん産{う}みます。",
+       "a": true,
+       "why": "Landrace dikenal beranak banyak."
+      },
+      {
+       "q": "雑種強勢{ざっしゅきょうせい}は、子豚{こぶた}の力{ちから}が下{さ}がることです。",
+       "a": false,
+       "why": "雑種強勢{ざっしゅきょうせい} (heterosis) justru meningkatkan kemampuan anak."
+      }
+     ],
+     "ringkas": [
+      "Landrace, Large Yorkshire, Duroc = tiga varietas utama.",
+      "三元交雑{さんげんこうざつ} (LWD): anak banyak, tumbuh cepat, daging baik.",
+      "Peningkatan kemampuan = 雑種強勢{ざっしゅきょうせい}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C2",
+   "judul": "Siklus hidup babi",
+   "tujuan": "Kamu bisa menyebut masa hamil babi (114 hari), siklus estrus (21 hari), dan 3 peran babi (bakalan, induk, pejantan) (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Siklus hidup babi",
+     "tujuan": "Kamu bisa menyebut masa hamil babi (114 hari), siklus estrus (21 hari), dan 3 peran babi (bakalan, induk, pejantan) (tuntas ≥ 80%).",
+     "istilah": [
+      "肥育豚",
+      "母豚",
+      "種豚",
+      "枝肉",
+      "豚舎"
+     ],
+     "poin": [
+      "**肥育豚{ひいくとん}** adalah babi yang dagingnya dimakan; dikirim sekitar 6 bulan setelah lahir (±180 hari). Setelah dipotong menjadi **枝肉{えだにく}**, yaitu badan tanpa kepala, empat kaki, dan organ dalam.",
+      "**母豚{ぼとん}** pertama kali dikawinkan sekitar umur 8 bulan dengan bobot ±120 kg. Hamil 114 hari, melahirkan 10~15 anak, siklus estrus 21 hari.",
+      "**種豚{たねぶた}** matang seksual sekitar umur 7 bulan. Babi adalah omnivora dengan susunan pencernaan mirip manusia."
+     ],
+     "situasi": {
+      "tanya": "Babi betina dikawinkan hari ini. Kira-kira kapan ia melahirkan?",
+      "jawab": "114日後{にちご}",
+      "alasan": "Masa hamil babi 114 hari."
+     },
+     "cek": [
+      {
+       "q": "母豚{ぼとん}の妊娠{にんしん}は、およそ114日{にち}です。",
+       "a": true,
+       "why": "Masa hamil babi 114 hari."
+      },
+      {
+       "q": "豚{ぶた}の発情{はつじょう}の周期{しゅうき}は、21日{にち}です。",
+       "a": true,
+       "why": "Siklus estrus babi 21 hari."
+      },
+      {
+       "q": "枝肉{えだにく}は、豚{ぶた}の頭{あたま}や内臓{ないぞう}がついたままの肉{にく}です。",
+       "a": false,
+       "why": "Karkas adalah badan tanpa kepala, kaki, dan organ dalam."
+      }
+     ],
+     "ringkas": [
+      "肥育豚{ひいくとん} ±6 bulan; 母豚{ぼとん} hamil 114 hari; estrus 21 hari.",
+      "種豚{たねぶた} matang ±7 bulan.",
+      "枝肉{えだにく} = badan tanpa kepala, kaki, organ dalam."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C3",
+   "judul": "Pakan babi dan penambahan bobot",
+   "tujuan": "Kamu bisa menyebut 2 cara memberi pakan babi dan arti rasio kebutuhan pakan (3,2~3,6) (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Pakan babi dan penambahan bobot",
+     "tujuan": "Kamu bisa menyebut 2 cara memberi pakan babi dan arti rasio kebutuhan pakan (3,2~3,6) (tuntas ≥ 80%).",
+     "istilah": [
+      "自由採食",
+      "制限給餌",
+      "ペレット",
+      "日増体重",
+      "飼料要求率"
+     ],
+     "poin": [
+      "Bahan pakan babi sebagian besar impor. Bentuknya: bubuk halus (mash), **ペレット** (bubuk yang dipadatkan), dan crumble (pelet yang dihancurkan).",
+      "Ada dua cara: **自由採食{じゆうさいしょく}** (pakan selalu ada di wadah) dan **制限給餌{せいげんきゅうじ}** (jumlah ditentukan). Babi bakalan umumnya makan bebas; babi indukan dibatasi.",
+      "**日増体重{にちぞうたいじゅう}** (DG) adalah pertambahan bobot per hari. **飼料要求率{しりょうようきゅうりつ}** adalah jumlah pakan untuk menambah bobot 1 kg; wajar 3,2~3,6. Jika lebih tinggi, perlu meninjau isi pakan."
+     ],
+     "situasi": {
+      "tanya": "Babi indukan gemuk berlebihan. Cara pemberian pakan apa yang cocok untuk indukan?",
+      "jawab": "制限給餌{せいげんきゅうじ}",
+      "alasan": "Babi indukan umumnya diberi pakan terbatas (制限給餌{せいげんきゅうじ}) agar bobotnya terkendali."
+     },
+     "cek": [
+      {
+       "q": "母豚{ぼとん}には、制限給餌{せいげんきゅうじ}をします。",
+       "a": true,
+       "why": "Indukan umumnya diberi pakan terbatas."
+      },
+      {
+       "q": "自由採食{じゆうさいしょく}は、飼料{しりょう}をいつも容器{ようき}に入{い}れておく方法{ほうほう}です。",
+       "a": true,
+       "why": "Pakan selalu tersedia di wadah."
+      },
+      {
+       "q": "飼料要求率{しりょうようきゅうりつ}が大{おお}きいほど、えさの効率{こうりつ}がいいです。",
+       "a": false,
+       "why": "Semakin besar angka, semakin banyak pakan terpakai untuk 1 kg bobot; efisiensi justru turun."
+      }
+     ],
+     "ringkas": [
+      "Pakan: mash, ペレット, crumble.",
+      "Bakalan: 自由採食{じゆうさいしょく}. Induk: 制限給餌{せいげんきゅうじ}.",
+      "飼料要求率{しりょうようきゅうりつ} wajar 3,2~3,6."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C4",
+   "judul": "Merawat induk dan anak babi",
+   "tujuan": "Kamu bisa menyebut 3 hal yang perlu dijaga pada anak babi: kehangatan, kasus tertindih, dan kastrasi (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Merawat induk dan anak babi",
+     "tujuan": "Kamu bisa menyebut 3 hal yang perlu dijaga pada anak babi: kehangatan, kasus tertindih, dan kastrasi (tuntas ≥ 80%).",
+     "istilah": [
+      "子豚",
+      "圧死",
+      "乳房",
+      "発情周期",
+      "交配"
+     ],
+     "poin": [
+      "Anak babi lahir ±1,4 kg dengan lemak tipis dan pengatur suhu tubuh belum matang. Suhu optimal 1~3 hari setelah lahir 30~32°C. Jaga kehangatan, tapi hati-hati: banyak kebakaran kandang berasal dari alat pemanas yang jatuh.",
+      "Induk babi punya lebih dari 12 **乳房{にゅうぼう}** dalam dua baris. **圧死{あっし}** sering terjadi saat menyusui; jangan mengagetkan induk, jaga kehangatan anak, dan periksa nutrisi induk dan air minumnya.",
+      "Setelah disapih, estrus datang lagi. **発情周期{はつじょうしゅうき}** 21 hari; fase kawin yang tepat sempit, jadi amati vulva. Anak jantan dikastrasi sejak beberapa hari setelah lahir untuk mencegah bau pejantan."
+     ],
+     "situasi": {
+      "tanya": "Induk babi berbaring di atas anaknya saat menyusui. Apa risikonya?",
+      "jawab": "圧死{あっし}",
+      "alasan": "Anak babi bisa mati tertindih (圧死{あっし}). Jaga kehangatan anak dan jangan mengagetkan induk."
+     },
+     "cek": [
+      {
+       "q": "子豚{こぶた}は、寒{さむ}さに弱{よわ}いです。",
+       "a": true,
+       "why": "Anak babi tidak kuat dingin."
+      },
+      {
+       "q": "豚{ぶた}の発情周期{はつじょうしゅうき}は、21日{にち}です。",
+       "a": true,
+       "why": "Siklus estrus babi 21 hari."
+      },
+      {
+       "q": "授乳中{じゅにゅうちゅう}の事故{じこ}は、ほとんど起{お}きません。",
+       "a": false,
+       "why": "Kecelakaan tertindih sering terjadi saat menyusui."
+      }
+     ],
+     "ringkas": [
+      "Anak babi: jaga hangat (30~32°C awal), waspada 圧死{あっし}.",
+      "発情周期{はつじょうしゅうき} 21 hari.",
+      "Kastrasi anak jantan mencegah bau pejantan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C5",
+   "judul": "Bau, kompos, dan panas di kandang babi",
+   "tujuan": "Kamu bisa menyebut penyebab bau kandang babi, cara menangani kotoran dan urin, dan 2 akibat panas pada babi (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Bau, kompos, dan panas di kandang babi",
+     "tujuan": "Kamu bisa menyebut penyebab bau kandang babi, cara menangani kotoran dan urin, dan 2 akibat panas pada babi (tuntas ≥ 80%).",
+     "istilah": [
+      "悪臭",
+      "堆肥",
+      "アンモニア",
+      "熱中症",
+      "口蹄疫"
+     ],
+     "poin": [
+      "Bau kandang babi berasal dari **アンモニア**, senyawa belerang, dan asam lemak volatil dari kotoran dan urin. **悪臭{あくしゅう}** adalah sumber keluhan lingkungan terbanyak dari peternakan.",
+      "Kotoran babi ditangani di fasilitas pengomposan (**堆肥{たいひ}**), dan urin di fasilitas pemurnian. Kompos dibuat oleh mikroba yang menguraikan zat organik; kompos berkualitas baik dipakai di ladang.",
+      "Babi punya kelenjar keringat yang kurang berkembang, sehingga sulit melepas panas. Panas menurunkan sperma pejantan dan nafsu makan, dan bisa menyebabkan **熱中症{ねっちゅうしょう}**. Penyakit wajib lapor seperti **口蹄疫{こうていえき}** dicegah dengan sanitasi ketat."
+     ],
+     "situasi": {
+      "tanya": "Hari sangat panas dan babi bakalan tidak mau makan. Apa risikonya?",
+      "jawab": "熱中症{ねっちゅうしょう}",
+      "alasan": "Babi sulit melepas panas. Panas ekstrem bisa menyebabkan serangan panas (熱中症{ねっちゅうしょう}) dan nafsu makan turun."
+     },
+     "cek": [
+      {
+       "q": "豚{ぶた}のふんは、堆肥{たいひ}にします。",
+       "a": true,
+       "why": "Kotoran babi dikomposkan."
+      },
+      {
+       "q": "豚{ぶた}は、汗{あせ}をたくさんかいて体{からだ}を冷{ひ}やします。",
+       "a": false,
+       "why": "Kelenjar keringat babi kurang berkembang, pelepasan panas sulit."
+      },
+      {
+       "q": "アンモニアは、悪臭{あくしゅう}の原因{げんいん}の一{ひと}つです。",
+       "a": true,
+       "why": "Amonia salah satu penyebab bau kandang."
+      }
+     ],
+     "ringkas": [
+      "Bau: アンモニア + belerang + asam lemak.",
+      "Kotoran → 堆肥{たいひ}; urin → fasilitas pemurnian.",
+      "Panas: nafsu makan turun, bisa 熱中症{ねっちゅうしょう}; kipas menjaga ventilasi dekat lantai."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D1",
+   "judul": "Ayam petelur dan siklus bertelur",
+   "tujuan": "Kamu bisa menyebut 3 angka siklus ayam petelur (menetas 21 hari, mulai bertelur ±130 hari, ganti bulu paksa ±60 pekan) (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Ayam petelur dan siklus bertelur",
+     "tujuan": "Kamu bisa menyebut 3 angka siklus ayam petelur (menetas 21 hari, mulai bertelur ±130 hari, ganti bulu paksa ±60 pekan) (tuntas ≥ 80%).",
+     "istilah": [
+      "採卵鶏",
+      "産卵",
+      "孵化",
+      "雛",
+      "換羽"
+     ],
+     "poin": [
+      "Varietas petelur paling umum di Jepang: Single Comb White Leghorn (asal Italia). **採卵鶏{さいらんけい}** bisa hidup 5~15 tahun, tetapi secara ekonomis dipakai sekitar 550 hari bertelur.",
+      "**孵化{ふか}** memakan 21 hari. **雛{ひな}** mulai **産卵{さんらん}** sekitar umur 18 pekan (±130 hari); 2~4 bulan sesudahnya jumlah telur paling banyak (rata-rata 75~80% per tahun, puncak ±90%).",
+      "Setelah ±1 tahun bertelur, produksi dan mutu telur turun. Pada ±60 pekan dilakukan puasa makan 10~14 hari di musim panas (7~10 hari di musim dingin) agar terjadi **換羽{こうう}** paksa, lalu produksi pulih."
+     ],
+     "situasi": {
+      "tanya": "Telur dimasukkan ke mesin penetas hari ini. Kira-kira berapa hari sampai menetas?",
+      "jawab": "21日{にち}",
+      "alasan": "Masa inkubasi telur ayam 21 hari."
+     },
+     "cek": [
+      {
+       "q": "卵{たまご}は、およそ21日{にち}で孵化{ふか}します。",
+       "a": true,
+       "why": "Masa inkubasi 21 hari."
+      },
+      {
+       "q": "採卵鶏{さいらんけい}は、生{う}まれてすぐ産卵{さんらん}を始{はじ}めます。",
+       "a": false,
+       "why": "Ayam mulai bertelur sekitar umur 18 pekan (±130 hari)."
+      },
+      {
+       "q": "換羽{こうう}のあと、産卵{さんらん}を回復{かいふく}させる方法{ほうほう}があります。",
+       "a": true,
+       "why": "Ganti bulu paksa dilakukan di ±60 pekan untuk memulihkan produksi."
+      }
+     ],
+     "ringkas": [
+      "Menetas 21 hari; mulai bertelur ±130 hari.",
+      "Puncak 2~4 bulan setelah mulai bertelur.",
+      "Ganti bulu paksa di ±60 pekan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D2",
+   "judul": "Pakan dan air minum ayam",
+   "tujuan": "Kamu bisa menyebut 3 bahan utama pakan campuran ayam dewasa dan 2 aturan air minum (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Pakan dan air minum ayam",
+     "tujuan": "Kamu bisa menyebut 3 bahan utama pakan campuran ayam dewasa dan 2 aturan air minum (tuntas ≥ 80%).",
+     "istilah": [
+      "大豆かす",
+      "魚粉",
+      "給餌",
+      "給水",
+      "砂のう"
+     ],
+     "poin": [
+      "Pakan ayam hampir semuanya impor. Pakan campuran ayam dewasa terdiri dari ±60% jagung atau mylo (energi), 15% **大豆{だいず}かす** (protein), 10% **魚粉{ぎょふん}** (pakan hewani), 5% gluten jagung, dan 10% anorganik dan vitamin. Komposisi berubah menurut varietas dan umur.",
+      "Pada ayam dewasa, jatah sehari dibagi pagi dan sore, sambil mengamati kondisi makan. **給餌{きゅうじ}** otomatis membuat makan lebih stabil dan tidak ada pilih-pilih.",
+      "Ayam harus selalu bisa minum air segar. Di musim panas, **給水{きゅうすい}** jangan sampai habis dan suhu airnya jangan naik. Di dalam perut, kerikil kecil (grid) di ampela menggiling butiran pakan."
+     ],
+     "situasi": {
+      "tanya": "Sore ini air minum ayam terlihat hangat dan tinggal sedikit. Apa yang kamu lakukan?",
+      "jawab": "給水{きゅうすい}を確認{かくにん}する",
+      "alasan": "Ayam harus bisa minum air segar kapan saja; pastikan air cukup dan tidak panas, terutama di musim panas."
+     },
+     "cek": [
+      {
+       "q": "鶏{にわとり}の飼料{しりょう}は、ほとんど日本{にほん}で作{つく}ったものです。",
+       "a": false,
+       "why": "Bahan pakan seperti jagung dan dedak kedelai hampir semuanya impor."
+      },
+      {
+       "q": "夏{なつ}は、給水{きゅうすい}が切{き}れないようにします。",
+       "a": true,
+       "why": "Air minum tidak boleh habis, terutama di musim panas."
+      },
+      {
+       "q": "魚粉{ぎょふん}は、動物性{どうぶつせい}の飼料{しりょう}です。",
+       "a": true,
+       "why": "Tepung ikan adalah pakan hewani."
+      }
+     ],
+     "ringkas": [
+      "Pakan campuran: jagung/mylo, 大豆{だいず}かす, 魚粉{ぎょふん}, vitamin.",
+      "給餌{きゅうじ} pagi dan sore.",
+      "給水{きゅうすい} harus selalu cukup dan dingin."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D3",
+   "judul": "Merawat anak ayam dan potong paruh",
+   "tujuan": "Kamu bisa menyebut 3 pekerjaan merawat anak ayam: suhu/cahaya, potong paruh, dan penimbangan bobot (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Merawat anak ayam dan potong paruh",
+     "tujuan": "Kamu bisa menyebut 3 pekerjaan merawat anak ayam: suhu/cahaya, potong paruh, dan penimbangan bobot (tuntas ≥ 80%).",
+     "istilah": [
+      "育雛",
+      "断嘴",
+      "共食い",
+      "体重測定",
+      "照明"
+     ],
+     "poin": [
+      "Anak ayam baru menetas bersuhu tubuh rendah, jadi **育雛{いくすう}** harus menjaga suhu dan kelembapan (±65%) dengan alat penghangat, lalu suhu diturunkan perlahan seiring umur.",
+      "**共食{ともぐ}い** (saling mematuk ekor atau bulu) dicegah dengan **断嘴{だんし}**, yaitu memotong ujung paruh atas dan bawah memakai alat potong paruh. Pada ayam petelur biasanya dilakukan pada masa anak ayam.",
+      "**体重測定{たいじゅうそくてい}** dilakukan rutin untuk mengetahui pertumbuhan dan kemampuan bertelur kelak; setelah bertelur ditimbang tiap 4 minggu. Untuk kandang tanpa jendela, **照明{しょうめい}** diatur (misalnya 24 jam di awal, lalu dikurangi bertahap)."
+     ],
+     "situasi": {
+      "tanya": "Anak ayam mulai saling mematuk ekor. Tindakan apa yang bisa mencegahnya?",
+      "jawab": "断嘴{だんし}",
+      "alasan": "Potong paruh (断嘴{だんし}) mencegah kebiasaan mematuk ekor atau bulu dan mengurangi pakan tumpah."
+     },
+     "cek": [
+      {
+       "q": "断嘴{だんし}は、共食{ともぐ}いを防{ふせ}ぐための作業{さぎょう}です。",
+       "a": true,
+       "why": "Potong paruh mencegah kebiasaan saling mematuk."
+      },
+      {
+       "q": "体重測定{たいじゅうそくてい}は、成長{せいちょう}を調{しら}べるために行{おこな}います。",
+       "a": true,
+       "why": "Penimbangan memantau pertumbuhan."
+      },
+      {
+       "q": "育雛{いくすう}の温度{おんど}は、いつも同{おな}じにします。",
+       "a": false,
+       "why": "Suhu diturunkan perlahan seiring umur anak ayam."
+      }
+     ],
+     "ringkas": [
+      "育雛{いくすう}: suhu dan kelembapan terjaga.",
+      "断嘴{だんし} mencegah 共食{ともぐ}い.",
+      "体重測定{たいじゅうそくてい} rutin; 照明{しょうめい} diatur."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D4",
+   "judul": "Telur: mutu dan pengumpulan",
+   "tujuan": "Kamu bisa menyebut 3 bagian telur dan 3 ciri telur yang baik (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Telur: mutu dan pengumpulan",
+     "tujuan": "Kamu bisa menyebut 3 bagian telur dan 3 ciri telur yang baik (tuntas ≥ 80%).",
+     "istilah": [
+      "集卵",
+      "卵殻",
+      "卵白",
+      "卵黄",
+      "ハウユニット"
+     ],
+     "poin": [
+      "Bertelur biasanya selesai pagi hari. Bila ada alat otomatis, **集卵{しゅうらん}** dilakukan beberapa kali sehari. Telur dijual per berat: LL 70~76 g, L 64~70 g, M 58~64 g, dan seterusnya.",
+      "Telur baik: bentuk normal, tidak kotor, cangkang mulus dan kuat, tidak retak. **卵殻{らんかく}** terutama dari kalsium karbonat; cangkang menipis jika kurang kalsium, kena panas musim panas, dan sebagainya.",
+      "Putih telur yang pekat dan menggembung menandakan telur segar; tingginya dipakai menghitung **ハウユニット**. **卵黄{らんおう}** yang kenyal dan bulat itu baik; warna kuningnya dari pigmen jagung dan hijauan dalam pakan."
+     ],
+     "situasi": {
+      "tanya": "Saat dipecah, putih telur melebar dan kuning telur pipih. Bagaimana kesegarannya?",
+      "jawab": "新鮮{しんせん}ではない",
+      "alasan": "Telur segar punya putih pekat yang menggembung dan kuning yang kenyal dan bulat."
+     },
+     "cek": [
+      {
+       "q": "集卵{しゅうらん}は、一日{いちにち}に何回{なんかい}もすることがあります。",
+       "a": true,
+       "why": "Pengumpulan telur beberapa kali sehari pada peternakan otomatis."
+      },
+      {
+       "q": "卵殻{らんかく}は、カルシウムが足{た}りないと弱{よわ}くなります。",
+       "a": true,
+       "why": "Kalsium kurang membuat cangkang tipis."
+      },
+      {
+       "q": "新{あたら}しい卵{たまご}は、卵白{らんぱく}が平{たい}らに広{ひろ}がっています。",
+       "a": false,
+       "why": "Telur segar putihnya pekat dan menggembung."
+      }
+     ],
+     "ringkas": [
+      "集卵{しゅうらん} beberapa kali sehari.",
+      "Cangkang kuat butuh kalsium cukup.",
+      "Segar: 卵白{らんぱく} pekat menggembung, 卵黄{らんおう} kenyal bulat."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D5",
+   "judul": "Ayam pedaging (broiler)",
+   "tujuan": "Kamu bisa menyebut lama pemeliharaan broiler (±7 pekan), kepadatan (15 ekor/m²), dan arti all in all out (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Ayam pedaging (broiler)",
+     "tujuan": "Kamu bisa menyebut lama pemeliharaan broiler (±7 pekan), kepadatan (15 ekor/m²), dan arti all in all out (tuntas ≥ 80%).",
+     "istilah": [
+      "ブロイラー",
+      "出荷",
+      "オールインオールアウト",
+      "衛生管理",
+      "飼育密度"
+     ],
+     "poin": [
+      "Lebih dari 85% ayam pedaging adalah **ブロイラー** (tumbuh cepat). Tipe kecil dipelihara ±7 pekan dan **出荷{しゅっか}** pada ±2,3 kg. Pemeliharaan dibagi fase awal (sampai 3 pekan) dan fase akhir; pakan diganti pada umur 4 pekan.",
+      "Pengelolaan awal: alat penghangat, suhu diturunkan bertahap sampai 29°C pada umur 7 hari, chick guard diperluas, dan **飼育密度{しいくみつど}** sekitar 15 ekor per m². Pencahayaan di kandang tanpa jendela diatur bertahap. Betina dikirim pada 6~7 pekan.",
+      "**オールインオールアウト**: hanya anak ayam yang menetas di hari sama dimasukkan serentak dan dikeluarkan serentak, lalu kandang dibersihkan dan didisinfeksi sebelum anak ayam baru masuk. Ini bagian penting **衛生管理{えいせいかんり}**. Tikus dan burung liar dicegah dengan jaring."
+     ],
+     "situasi": {
+      "tanya": "Kandang broiler sudah kosong setelah pengiriman. Apa langkah berikutnya sebelum anak ayam baru masuk?",
+      "jawab": "そうじと消毒{しょうどく}",
+      "alasan": "Dalam all in all out, kandang dibersihkan dan didisinfeksi dulu sebelum anak ayam baru masuk."
+     },
+     "cek": [
+      {
+       "q": "ブロイラーは、約{やく}7週間{しゅうかん}で出荷{しゅっか}します。",
+       "a": true,
+       "why": "Tipe kecil dikirim sekitar 7 pekan."
+      },
+      {
+       "q": "オールインオールアウトは、毎日{まいにち}少{すこ}しずつ鶏{にわとり}を入{い}れる方法{ほうほう}です。",
+       "a": false,
+       "why": "Semua ayam masuk serentak dan keluar serentak."
+      },
+      {
+       "q": "飼育密度{しいくみつど}は、1平方{へいほう}メートルに15羽{わ}くらいです。",
+       "a": true,
+       "why": "Kepadatan sekitar 15 ekor per m²."
+      }
+     ],
+     "ringkas": [
+      "ブロイラー ±7 pekan, ±2,3 kg.",
+      "オールインオールアウト + disinfeksi = penyakit terkendali.",
+      "飼育密度{しいくみつど} ±15 ekor/m²."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E1",
+   "judul": "Kuda tipe ringan dan perawatannya",
+   "tujuan": "Kamu bisa menyebut 3 pekerjaan merawat kuda: suhu tubuh, tapal kuda, dan area merumput (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kuda tipe ringan dan perawatannya",
+     "tujuan": "Kamu bisa menyebut 3 pekerjaan merawat kuda: suhu tubuh, tapal kuda, dan area merumput (tuntas ≥ 80%).",
+     "istilah": [
+      "軽種馬",
+      "競走馬",
+      "蹄鉄",
+      "放牧",
+      "厩舎"
+     ],
+     "poin": [
+      "Thoroughbred ±7.000 ekor lahir per tahun (2018), terutama di Hokkaido, Tohoku, dan Kyushu. Kebanyakan menjadi **競走馬{きょうそうば}**; yang boleh balapan hanya yang lahir dari kawin alami, bukan inseminasi buatan.",
+      "Suhu rektal normal kuda 37,5~38,4°C; di atas 38,5°C dianggap demam. Periksa keempat kaki karena mudah bengkak oleh infeksi dari luka. Kuku cepat menyusut saat dilatih, jadi dipasang **蹄鉄{ているつ}**, diganti tiap 3 pekan sampai 1 bulan.",
+      "Area **放牧{ほうぼく}** dipangkas rutin supaya rumput pendek, karena kuda suka rumput pendek. Kotoran dikumpulkan untuk mencegah infeksi parasit. Alas lantai **厩舎{きゅうしゃ}** memakai jerami, serutan kayu, atau serbuk gergaji."
+     ],
+     "situasi": {
+      "tanya": "Suhu rektal seekor kuda 38,8°C. Bagaimana kamu menilainya?",
+      "jawab": "熱{ねつ}がある",
+      "alasan": "Suhu normal 37,5~38,4°C. Di atas 38,5°C dianggap demam, jadi laporkan."
+     },
+     "cek": [
+      {
+       "q": "サラブレッドは、軽種馬{けいしゅば}の一{ひと}つです。",
+       "a": true,
+       "why": "Thoroughbred adalah kuda tipe ringan utama di Jepang."
+      },
+      {
+       "q": "蹄鉄{ているつ}は、一度{いちど}つけたら替{か}えません。",
+       "a": false,
+       "why": "Tapal kuda diganti sekitar tiap 3 pekan sampai 1 bulan."
+      },
+      {
+       "q": "馬{うま}は、短{みじか}い草{くさ}が好{す}きです。",
+       "a": true,
+       "why": "Kuda menyukai rumput yang pendek."
+      }
+     ],
+     "ringkas": [
+      "Thoroughbred = 軽種馬{けいしゅば} utama; 競走馬{きょうそうば} lahir dari kawin alami.",
+      "Suhu normal 37,5~38,4°C; > 38,5°C demam.",
+      "蹄鉄{ているつ} diganti 3 pekan~1 bulan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E2",
+   "judul": "Lebah madu dan sarangnya",
+   "tujuan": "Kamu bisa menyebut isi satu kotak sarang, makanan lebah, dan jarak mencari makan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Lebah madu dan sarangnya",
+     "tujuan": "Kamu bisa menyebut isi satu kotak sarang, makanan lebah, dan jarak mencari makan (tuntas ≥ 80%).",
+     "istilah": [
+      "蜜蜂",
+      "巣箱",
+      "巣枠",
+      "花粉",
+      "腐蛆病"
+     ],
+     "poin": [
+      "Lebah dipelihara dalam **巣箱{すばこ}** (1 kotak = 1 koloni), biasanya diisi 8~10 **巣枠{すわく}** dan ±20.000 lebah. Jumlah bingkai menentukan besar koloni.",
+      "Makanan lebah hanya madu bunga (energi) dan **花粉{かふん}** (mineral dan protein). Royal jelly untuk ratu dan larva dibuat lebah pekerja yang makan serbuk sari. Jika madu bunga kurang, beri air gula. Lebah terbang mencari makan sekitar radius 2 km.",
+      "**腐蛆病{ふそびょう}** (busuk Amerika dan Eropa) membunuh larva dan pupa; koloni yang terinfeksi harus dibakar. Penyakit tungau Varroa disebabkan parasit yang mengisap darah lebah; di Jepang ada obat pembunuh tungau yang diakui."
+     ],
+     "situasi": {
+      "tanya": "Bunga di sekitar sarang sedang tidak ada. Apa yang bisa kamu berikan agar koloni bertahan?",
+      "jawab": "砂糖水{さとうみず}",
+      "alasan": "Saat madu bunga tidak terkumpul, lebah diberi pakan tambahan berupa air gula."
+     },
+     "cek": [
+      {
+       "q": "巣箱{すばこ}ひとつが、一{ひと}つの群{む}れです。",
+       "a": true,
+       "why": "Satu kotak sarang dihitung satu koloni."
+      },
+      {
+       "q": "蜜蜂{みつばち}は、花{はな}の蜜{みつ}と花粉{かふん}を食{た}べます。",
+       "a": true,
+       "why": "Makanan lebah: madu bunga dan serbuk sari."
+      },
+      {
+       "q": "腐蛆病{ふそびょう}の巣箱{すばこ}は、そのまま使{つか}い続{つづ}けます。",
+       "a": false,
+       "why": "Koloni terinfeksi harus dibakar dan dibuang."
+      }
+     ],
+     "ringkas": [
+      "巣箱{すばこ} 1 kotak = 1 koloni; 8~10 巣枠{すわく}.",
+      "Makanan: madu bunga + 花粉{かふん}.",
+      "腐蛆病{ふそびょう} → koloni dibakar."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E3",
+   "judul": "Pekerjaan peternakan lebah",
+   "tujuan": "Kamu bisa menyebut 4 alat peternakan lebah dan urutan kerja panen madu (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Pekerjaan peternakan lebah",
+     "tujuan": "Kamu bisa menyebut 4 alat peternakan lebah dan urutan kerja panen madu (tuntas ≥ 80%).",
+     "istilah": [
+      "燻煙器",
+      "採蜜",
+      "遠心分離機",
+      "受粉",
+      "スズメバチ"
+     ],
+     "poin": [
+      "Saat memeriksa sarang atau memanen, pakai tudung muka dan pakaian pelindung. **燻煙器{くんえんき}** meniupkan asap untuk mengurangi daya serang lebah; hive tool (spatula besi) membongkar bingkai yang lengket; sikat lebah mengusir lebah dari bingkai.",
+      "**採蜜{さいみつ}**: iris tutup madu dengan pisau tajam yang dihangatkan, putar bingkai di **遠心分離機{えんしんぶんりき}**, saring madu, lalu ukur kadar gula dengan alat pengukur.",
+      "Selain madu, lebah berguna untuk **受粉{じゅふん}** tanaman seperti stroberi. Di musim panas hingga gugur, tabuhan (**スズメバチ**) perlu dibasmi."
+     ],
+     "situasi": {
+      "tanya": "Kamu akan membuka kotak sarang dan lebah terlihat agresif. Apa yang kamu pakai untuk menenangkannya?",
+      "jawab": "燻煙器{くんえんき}",
+      "alasan": "Asap dari alat pengasap mengurangi daya serang lebah."
+     },
+     "cek": [
+      {
+       "q": "遠心分離機{えんしんぶんりき}は、蜜{みつ}をとるための機械{きかい}です。",
+       "a": true,
+       "why": "Ekstraktor memisahkan madu dengan gaya sentrifugal."
+      },
+      {
+       "q": "蜜蜂{みつばち}は、受粉{じゅふん}には役{やく}に立{た}ちません。",
+       "a": false,
+       "why": "Lebah dipakai untuk penyerbukan, mis. stroberi."
+      },
+      {
+       "q": "スズメバチは、蜜蜂{みつばち}の敵{てき}です。",
+       "a": true,
+       "why": "Tabuhan musuh lebah dan dibasmi."
+      }
+     ],
+     "ringkas": [
+      "Alat: 燻煙器{くんえんき}, hive tool, sikat, 遠心分離機{えんしんぶんりき}.",
+      "採蜜{さいみつ}: iris tutup → putar → saring → ukur gula.",
+      "受粉{じゅふん} dan basmi スズメバチ."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "F1",
+   "judul": "Penyakit menular ternak yang ganas",
+   "tujuan": "Kamu bisa menyebut 3 penyakit menular ternak di Jepang beserta tahunnya dan 3 hal yang harus dilakukan pekerja (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Penyakit menular ternak yang ganas",
+     "tujuan": "Kamu bisa menyebut 3 penyakit menular ternak di Jepang beserta tahunnya dan 3 hal yang harus dilakukan pekerja (tuntas ≥ 80%).",
+     "istilah": [
+      "家畜伝染病",
+      "鳥インフルエンザ",
+      "豚流行性下痢",
+      "ウイルス",
+      "防疫"
+     ],
+     "poin": [
+      "Tiga penyakit menular ganas di Jepang: penyakit mulut dan kuku (2010, banyak babi dan sapi dimusnahkan), **鳥{とり}インフルエンザ** yang sangat patogenik (2007), dan **豚流行性下痢{ぶたりゅうこうせいげり}** (sejak 2013). Ketiganya disebabkan **ウイルス**.",
+      "Keluar-masuk orang dan barang antarnegara membuat risiko masuknya penyakit makin besar. Karena itu **防疫{ぼうえき}** dijaga ketat: disinfeksi sepatu panjang dan pakaian kerja saat keluar-masuk kandang.",
+      "Pekerja wajib: amati ternak dengan baik dan lapor ke pemilik bila ada yang tidak normal; cegah burung liar dan tikus masuk; basmi lalat. Setelah masuk Jepang, jangan masuk kandang selama seminggu dan jangan membawa produk daging atau pakaian kerja dari luar negeri."
+     ],
+     "situasi": {
+      "tanya": "Kamu baru tiba di Jepang tiga hari lalu. Bolehkah masuk kandang ternak?",
+      "jawab": "まだ入{はい}らない",
+      "alasan": "Pada dasarnya, selama seminggu setelah masuk ke Jepang jangan memasuki kandang atau area sekitarnya."
+     },
+     "cek": [
+      {
+       "q": "鳥{とり}インフルエンザも、ウイルスの病気{びょうき}です。",
+       "a": true,
+       "why": "Flu burung disebabkan virus."
+      },
+      {
+       "q": "外国{がいこく}から肉製品{にくせいひん}を持{も}ち込{こ}んでもいいです。",
+       "a": false,
+       "why": "Produk daging tanpa sertifikat inspeksi tidak boleh dibawa masuk."
+      },
+      {
+       "q": "家畜{かちく}の様子{ようす}がおかしいときは、すぐ報告{ほうこく}します。",
+       "a": true,
+       "why": "Segera lapor ke pemilik atau penanggung jawab."
+      }
+     ],
+     "ringkas": [
+      "PMK 2010; flu burung 2007; diare epidemik babi sejak 2013.",
+      "Disinfeksi sepatu dan pakaian saat keluar-masuk kandang.",
+      "Ada yang aneh: langsung lapor."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "F2",
+   "judul": "Area ternak dan disinfeksi",
+   "tujuan": "Kamu bisa menyebut 2 area di lahan ternak dan 4 alat disinfeksi beserta aturan pemakaiannya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Area ternak dan disinfeksi",
+     "tujuan": "Kamu bisa menyebut 2 area di lahan ternak dan 4 alat disinfeksi beserta aturan pemakaiannya (tuntas ≥ 80%).",
+     "istilah": [
+      "消毒槽",
+      "消毒薬",
+      "長靴",
+      "防護服",
+      "消石灰"
+     ],
+     "poin": [
+      "Lahan ternak dibagi dua area: area ternak (kandang, area bermain) dan area pengelolaan (tangki pakan, gudang pakan, tempat kendaraan). Keduanya adalah area pengelolaan sanitasi untuk mencegah masuknya patogen.",
+      "Orang: rendam sepatu panjang 15~30 detik di **消毒槽{しょうどくそう}**. Kendaraan: lewat gerbang disinfeksi, alat semprot, atau tangki disinfeksi (jalankan pelan, ban harus terendam). **消石灰{しょうせっかい}** disebar di pintu keluar-masuk.",
+      "Aturan **消毒薬{しょうどくやく}**: patuhi cara pakai dan dosis, buat tepat sebelum dipakai, dan ganti sering karena efeknya menurun seiring waktu. Pakai **防護服{ぼうごふく}** dengan benar; tamu diminta memakai boots cover dan pakaian kerja."
+     ],
+     "situasi": {
+      "tanya": "Cairan di tangki pijakan sudah keruh dan dipakai sejak kemarin. Apa yang kamu lakukan?",
+      "jawab": "消毒薬{しょうどくやく}を入{い}れかえる",
+      "alasan": "Efek disinfektan menurun seiring waktu, jadi cairan harus diganti secara berkala."
+     },
+     "cek": [
+      {
+       "q": "長靴{ながぐつ}は、消毒槽{しょうどくそう}に15〜30秒{びょう}つけます。",
+       "a": true,
+       "why": "Rendam 15~30 detik."
+      },
+      {
+       "q": "消毒薬{しょうどくやく}は、前{まえ}の日{にち}に作{つく}っておくのがいいです。",
+       "a": false,
+       "why": "Cairan disinfektan dibuat tepat sebelum dipakai."
+      },
+      {
+       "q": "入口{いりぐち}に消石灰{しょうせっかい}をまくことがあります。",
+       "a": true,
+       "why": "Zona kapur dipakai di pintu keluar-masuk."
+      }
+     ],
+     "ringkas": [
+      "Dua area: ternak dan pengelolaan.",
+      "長靴{ながぐつ} direndam 15~30 detik di 消毒槽{しょうどくそう}.",
+      "消毒薬{しょうどくやく} dibuat saat dipakai dan diganti sering."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "F3",
+   "judul": "Keselamatan di kandang",
+   "tujuan": "Kamu bisa menyebut 3 bahaya di kandang (api, listrik, lantai licin) dan cara mencegahnya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Keselamatan di kandang",
+     "tujuan": "Kamu bisa menyebut 3 bahaya di kandang (api, listrik, lantai licin) dan cara mencegahnya (tuntas ≥ 80%).",
+     "istilah": [
+      "燃料",
+      "火災",
+      "漏電",
+      "コンセント",
+      "転倒"
+     ],
+     "poin": [
+      "Saat memakai **燃料{ねんりょう}** (minyak bumi, bensin), pastikan tidak ada sumber api di sekitar. Waspada api rokok dan pemantik karena bisa menyebabkan **火災{かさい}**; jangan mendekatinya.",
+      "Colokan listrik yang basah berisiko **漏電{ろうでん}**. Saat membersihkan kandang, jaga **コンセント** tetap kering.",
+      "Lorong yang dilewati sapi harus bersih dan tidak licin; lantai kandang bersih dan kering mencegah **転倒{てんとう}** (dan luka kaki sapi)."
+     ],
+     "situasi": {
+      "tanya": "Kamu akan menyemprot lantai kandang dengan air. Apa yang harus dicek dulu?",
+      "jawab": "コンセントがぬれないか",
+      "alasan": "Colokan yang basah berisiko korsleting."
+     },
+     "cek": [
+      {
+       "q": "燃料{ねんりょう}のそばで、たばこをすってもいいです。",
+       "a": false,
+       "why": "Api rokok bisa menyebabkan kebakaran."
+      },
+      {
+       "q": "コンセントは、水{みず}でぬらさないようにします。",
+       "a": true,
+       "why": "Colokan basah berisiko korsleting."
+      },
+      {
+       "q": "通路{つうろ}は、きれいで、すべらないようにします。",
+       "a": true,
+       "why": "Lorong licin berbahaya bagi sapi dan pekerja."
+      }
+     ],
+     "ringkas": [
+      "Jauhkan api dari 燃料{ねんりょう}.",
+      "Jaga コンセント tetap kering (漏電{ろうでん}).",
+      "Lorong bersih dan tidak licin."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "F4",
+   "judul": "Pekerjaan harian di kandang",
+   "tujuan": "Kamu bisa menyebut 5 pekerjaan harian di kandang sapi perah dan alasannya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Pekerjaan harian di kandang",
+     "tujuan": "Kamu bisa menyebut 5 pekerjaan harian di kandang sapi perah dan alasannya (tuntas ≥ 80%).",
+     "istilah": [
+      "通路",
+      "飼槽",
+      "敷料",
+      "異常",
+      "害虫"
+     ],
+     "poin": [
+      "Pekerjaan inti: pemerahan, pemberian pakan, menyapu pakan ke dekat mulut sapi, membersihkan **飼槽{しそう}**, tangki air, **通路{つうろ}**, dan menangani kotoran. Pagi hari, bersihkan wadah pakan dan tangki air sebelum memberi pakan; permukaan wadah ideal licin tanpa lubang.",
+      "Lantai kandang dijaga bersih dan kering, dengan **敷料{しきりょう}** supaya elastis dan mengurangi luka kaki. Di musim dingin cegah celah angin; di musim panas alirkan udara dengan kipas.",
+      "Cegah lalat (**害虫{がいちゅう}**) dengan membersihkan kotoran, mengganti **敷料{しきりょう}**, dan membuang pakan busuk. Amati sapi: persaingan antar sapi, sapi kurang sehat, luka; ada **異常{いじょう}** langsung lapor."
+     ],
+     "situasi": {
+      "tanya": "Pagi ini ada pakan lama bersisa di wadah. Apa yang kamu lakukan sebelum memberi pakan baru?",
+      "jawab": "飼槽{しそう}をそうじする",
+      "alasan": "Bersihkan wadah pakan setiap pagi agar sapi makan pakan yang bersih dan tidak berjamur."
+     },
+     "cek": [
+      {
+       "q": "朝{あさ}、飼槽{しそう}をそうじしてから餌{えさ}をやります。",
+       "a": true,
+       "why": "Bersihkan wadah pakan dulu."
+      },
+      {
+       "q": "敷料{しきりょう}は、ほとんど交換{こうかん}しません。",
+       "a": false,
+       "why": "Alas kandang diganti untuk menjaga lantai bersih dan kering."
+      },
+      {
+       "q": "牛{うし}に異常{いじょう}があったら、報告{ほうこく}します。",
+       "a": true,
+       "why": "Lapor ke pemilik atau penanggung jawab."
+      }
+     ],
+     "ringkas": [
+      "Pagi: bersihkan 飼槽{しそう} dan tangki air, lalu beri pakan.",
+      "Lantai bersih, kering, 敷料{しきりょう} diganti; lalat dicegah.",
+      "Ada 異常{いじょう}: laporkan."
+     ]
+    }
+   ]
+  }
+ ]
+}

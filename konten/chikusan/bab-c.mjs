@@ -1,0 +1,67 @@
+/* Buku C · 豚 (babi). Acuan topik: buku teks 畜産農業全般 (NCA, 2019, versi Indonesia). PERLU DICEK. */
+export default [
+{ k:'C1', j:'Varietas babi dan kawin silang', t:'Kamu bisa menyebut 3 varietas babi utama dan alasan kawin silang tiga varietas (tuntas ≥ 80%).',
+  kata:[
+   ['豚','ぶた','babi','Kata asli Jepang untuk babi.','農場{のうじょう}で豚{ぶた}を飼{か}っています。|Di peternakan saya memelihara babi.','babi'],
+   ['品種','ひんしゅ','varietas, jenis','品 (macam) + 種 (jenis).','豚{ぶた}の品種{ひんしゅ}はいろいろあります。|Ada banyak varietas babi.','varietas'],
+   ['交雑','こうざつ','kawin silang (hibrida)','交 (menyilang) + 雑 (campuran).','品種{ひんしゅ}を交雑{こうざつ}させます。|Varietas disilangkan.','hibrida'],
+   ['三元交雑','さんげんこうざつ','kawin silang tiga varietas','三 (tiga) + 元 (asal) + 交雑.','三元交雑{さんげんこうざつ}の豚{ぶた}は、成長{せいちょう}が早{はや}いです。|Babi hasil silang tiga varietas tumbuh cepat.','tiga silangan'],
+   ['雑種強勢','ざっしゅきょうせい','heterosis (keunggulan hibrida)','雑種 (hibrida) + 強勢 (kuat).','雑種強勢{ざっしゅきょうせい}で、子豚{こぶた}の力{ちから}が上{あ}がります。|Karena heterosis, kemampuan anak babi naik.','heterosis'],
+  ],
+  poin:['Varietas utama: Landrace (putih, badan panjang, kuping menjuntai, banyak anak), Large Yorkshire (putih, kuping tegak, reproduksi baik), dan Duroc (cokelat, daging baik, tumbuh cepat).','**三元交雑**: Landrace betina × Large Yorkshire jantan menghasilkan induk hibrida generasi pertama, lalu dikawinkan dengan Duroc jantan (disebut LWD).','Hibrida dari tiga varietas membuat anak lebih banyak, pertumbuhan cepat, dan mutu daging baik. Peningkatan kemampuan itu disebut **雑種強勢**. Berkshire (babi hitam) juga dipelihara.'],
+  sit:{tanya:'Kamu mendengar peternak bilang "LWD". Apa maksudnya?',jawab:'三元交雑の豚',alasan:'LWD adalah singkatan Landrace, Large Yorkshire, dan Duroc: babi hasil silang tiga varietas.'},
+  cek:[['三元交雑は、三つの品種を使います。',true,'LWD memakai Landrace, Large Yorkshire, dan Duroc.'],['ランドレースは、子豚をたくさん産みます。',true,'Landrace dikenal beranak banyak.'],['雑種強勢は、子豚の力が下がることです。',false,'雑種強勢 (heterosis) justru meningkatkan kemampuan anak.']],
+  ringkas:['Landrace, Large Yorkshire, Duroc = tiga varietas utama.','三元交雑 (LWD): anak banyak, tumbuh cepat, daging baik.','Peningkatan kemampuan = 雑種強勢.'] },
+
+{ k:'C2', j:'Siklus hidup babi', t:'Kamu bisa menyebut masa hamil babi (114 hari), siklus estrus (21 hari), dan 3 peran babi (bakalan, induk, pejantan) (tuntas ≥ 80%).',
+  kata:[
+   ['肥育豚','ひいくとん','babi bakalan (babi potong)','肥育 (penggemukan) + 豚 (babi).','肥育豚{ひいくとん}は、約{やく}6か月{げつ}で出荷{しゅっか}します。|Babi potong dikirim sekitar umur 6 bulan.','babi bakalan'],
+   ['母豚','ぼとん','induk babi','母 (ibu) + 豚 (babi).','母豚{ぼとん}は、一度{いちど}に10頭以上{いじょう}産{う}みます。|Induk babi melahirkan lebih dari 10 anak sekaligus.','induk babi'],
+   ['種豚','たねぶた','babi pejantan','種 (benih) + 豚 (babi).','種豚{たねぶた}は、7か月{げつ}ごろ大人{おとな}になります。|Babi pejantan dewasa sekitar umur 7 bulan.','pejantan'],
+   ['枝肉','えだにく','daging karkas','枝 (cabang) + 肉 (daging).','肥育豚{ひいくとん}は、枝肉{えだにく}になります。|Babi potong menjadi daging karkas.','karkas'],
+   ['豚舎','ぶたしゃ','kandang babi','豚 + 舎 (bangunan).','豚舎{ぶたしゃ}を毎日{まいにち}そうじします。|Kandang babi dibersihkan setiap hari.','kandang babi'],
+  ],
+  poin:['**肥育豚** adalah babi yang dagingnya dimakan; dikirim sekitar 6 bulan setelah lahir (±180 hari). Setelah dipotong menjadi **枝肉**, yaitu badan tanpa kepala, empat kaki, dan organ dalam.','**母豚** pertama kali dikawinkan sekitar umur 8 bulan dengan bobot ±120 kg. Hamil 114 hari, melahirkan 10~15 anak, siklus estrus 21 hari.','**種豚** matang seksual sekitar umur 7 bulan. Babi adalah omnivora dengan susunan pencernaan mirip manusia.'],
+  sit:{tanya:'Babi betina dikawinkan hari ini. Kira-kira kapan ia melahirkan?',jawab:'114日後',alasan:'Masa hamil babi 114 hari.'},
+  cek:[['母豚の妊娠は、およそ114日です。',true,'Masa hamil babi 114 hari.'],['豚の発情の周期は、21日です。',true,'Siklus estrus babi 21 hari.'],['枝肉は、豚の頭や内臓がついたままの肉です。',false,'Karkas adalah badan tanpa kepala, kaki, dan organ dalam.']],
+  ringkas:['肥育豚 ±6 bulan; 母豚 hamil 114 hari; estrus 21 hari.','種豚 matang ±7 bulan.','枝肉 = badan tanpa kepala, kaki, organ dalam.'] },
+
+{ k:'C3', j:'Pakan babi dan penambahan bobot', t:'Kamu bisa menyebut 2 cara memberi pakan babi dan arti rasio kebutuhan pakan (3,2~3,6) (tuntas ≥ 80%).',
+  kata:[
+   ['自由採食','じゆうさいしょく','makan bebas (pakan tanpa henti)','自由 (bebas) + 採食 (makan).','肥育豚{ひいくとん}は、自由採食{じゆうさいしょく}で飼{か}います。|Babi potong dipelihara dengan pakan bebas.','makan bebas'],
+   ['制限給餌','せいげんきゅうじ','pemberian pakan terbatas','制限 (batas) + 給餌 (memberi pakan).','母豚{ぼとん}は、制限給餌{せいげんきゅうじ}で飼{か}います。|Induk babi dipelihara dengan pakan terbatas.','pakan yang dibatasi'],
+   ['ペレット','ぺれっと','pelet (pakan padat)','Dari kata Inggris "pellet".','飼料{しりょう}にはペレットもあります。|Ada juga pakan berbentuk pelet.','pellet'],
+   ['日増体重','にちぞうたいじゅう','penambahan bobot harian (DG)','日 (hari) + 増 (bertambah) + 体重 (bobot).','日増体重{にちぞうたいじゅう}を調{しら}べます。|Saya memeriksa pertambahan bobot harian.','penambahan bobot'],
+   ['飼料要求率','しりょうようきゅうりつ','rasio kebutuhan pakan','飼料 (pakan) + 要求 (kebutuhan) + 率 (rasio).','飼料要求率{しりょうようきゅうりつ}は、3.2から3.6くらいです。|Rasio kebutuhan pakan sekitar 3,2 sampai 3,6.','rasio kebutuhan pakan'],
+  ],
+  poin:['Bahan pakan babi sebagian besar impor. Bentuknya: bubuk halus (mash), **ペレット** (bubuk yang dipadatkan), dan crumble (pelet yang dihancurkan).','Ada dua cara: **自由採食** (pakan selalu ada di wadah) dan **制限給餌** (jumlah ditentukan). Babi bakalan umumnya makan bebas; babi indukan dibatasi.','**日増体重** (DG) adalah pertambahan bobot per hari. **飼料要求率** adalah jumlah pakan untuk menambah bobot 1 kg; wajar 3,2~3,6. Jika lebih tinggi, perlu meninjau isi pakan.'],
+  sit:{tanya:'Babi indukan gemuk berlebihan. Cara pemberian pakan apa yang cocok untuk indukan?',jawab:'制限給餌',alasan:'Babi indukan umumnya diberi pakan terbatas (制限給餌) agar bobotnya terkendali.'},
+  cek:[['母豚には、制限給餌をします。',true,'Indukan umumnya diberi pakan terbatas.'],['自由採食は、飼料をいつも容器に入れておく方法です。',true,'Pakan selalu tersedia di wadah.'],['飼料要求率が大きいほど、えさの効率がいいです。',false,'Semakin besar angka, semakin banyak pakan terpakai untuk 1 kg bobot; efisiensi justru turun.']],
+  ringkas:['Pakan: mash, ペレット, crumble.','Bakalan: 自由採食. Induk: 制限給餌.','飼料要求率 wajar 3,2~3,6.'] },
+
+{ k:'C4', j:'Merawat induk dan anak babi', t:'Kamu bisa menyebut 3 hal yang perlu dijaga pada anak babi: kehangatan, kasus tertindih, dan kastrasi (tuntas ≥ 80%).',
+  kata:[
+   ['子豚','こぶた','anak babi','子 (anak) + 豚 (babi).','子豚{こぶた}は寒{さむ}さに弱{よわ}いです。|Anak babi lemah terhadap dingin.','anak babi'],
+   ['圧死','あっし','mati tertindih','圧 (menekan) + 死 (mati).','子豚{こぶた}が母豚{ぼとん}に圧死{あっし}されないよう気{き}をつけます。|Saya berhati-hati agar anak babi tidak tertindih induk.','tertindih'],
+   ['乳房','にゅうぼう','ambing','乳 (susu) + 房 (gugus).','母豚{ぼとん}の乳房{にゅうぼう}は左右{さゆう}に並{なら}んでいます。|Ambing induk babi berjajar di kiri dan kanan.','ambing'],
+   ['発情周期','はつじょうしゅうき','siklus estrus','発情 (birahi) + 周期 (siklus).','豚{ぶた}の発情周期{はつじょうしゅうき}は21日{にち}です。|Siklus estrus babi 21 hari.','siklus estrus'],
+   ['交配','こうはい','mengawinkan','交 (menyilang) + 配 (menjodohkan).','発情{はつじょう}した母豚{ぼとん}を交配{こうはい}します。|Induk yang birahi dikawinkan.','kawin'],
+  ],
+  poin:['Anak babi lahir ±1,4 kg dengan lemak tipis dan pengatur suhu tubuh belum matang. Suhu optimal 1~3 hari setelah lahir 30~32°C. Jaga kehangatan, tapi hati-hati: banyak kebakaran kandang berasal dari alat pemanas yang jatuh.','Induk babi punya lebih dari 12 **乳房** dalam dua baris. **圧死** sering terjadi saat menyusui; jangan mengagetkan induk, jaga kehangatan anak, dan periksa nutrisi induk dan air minumnya.','Setelah disapih, estrus datang lagi. **発情周期** 21 hari; fase kawin yang tepat sempit, jadi amati vulva. Anak jantan dikastrasi sejak beberapa hari setelah lahir untuk mencegah bau pejantan.'],
+  sit:{tanya:'Induk babi berbaring di atas anaknya saat menyusui. Apa risikonya?',jawab:'圧死',alasan:'Anak babi bisa mati tertindih (圧死). Jaga kehangatan anak dan jangan mengagetkan induk.'},
+  cek:[['子豚は、寒さに弱いです。',true,'Anak babi tidak kuat dingin.'],['豚の発情周期は、21日です。',true,'Siklus estrus babi 21 hari.'],['授乳中の事故は、ほとんど起きません。',false,'Kecelakaan tertindih sering terjadi saat menyusui.']],
+  ringkas:['Anak babi: jaga hangat (30~32°C awal), waspada 圧死.','発情周期 21 hari.','Kastrasi anak jantan mencegah bau pejantan.'] },
+
+{ k:'C5', j:'Bau, kompos, dan panas di kandang babi', t:'Kamu bisa menyebut penyebab bau kandang babi, cara menangani kotoran dan urin, dan 2 akibat panas pada babi (tuntas ≥ 80%).',
+  kata:[
+   ['悪臭','あくしゅう','bau busuk','悪 (buruk) + 臭 (bau).','悪臭{あくしゅう}の苦情{くじょう}が多{おお}いです。|Keluhan tentang bau busuk banyak.','bau'],
+   ['堆肥','たいひ','kompos','堆 (menumpuk) + 肥 (pupuk).','ふんは堆肥{たいひ}にします。|Kotoran dibuat menjadi kompos.','kompos'],
+   ['アンモニア','あんもにあ','amonia','Dari kata Inggris "ammonia".','ふんからアンモニアが出{で}ます。|Dari kotoran keluar amonia.','amonia'],
+   ['熱中症','ねっちゅうしょう','serangan panas','熱中 (terpusat panas) + 症 (penyakit).','暑{あつ}い日{ひ}は、豚{ぶた}が熱中症{ねっちゅうしょう}になります。|Di hari panas, babi terkena serangan panas.','serangan panas'],
+   ['口蹄疫','こうていえき','penyakit mulut dan kuku','口 (mulut) + 蹄 (kuku belah) + 疫 (wabah).','口蹄疫{こうていえき}は、豚{ぶた}や牛{うし}の病気{びょうき}です。|Penyakit mulut dan kuku menyerang babi dan sapi.','mulut dan kuku'],
+  ],
+  poin:['Bau kandang babi berasal dari **アンモニア**, senyawa belerang, dan asam lemak volatil dari kotoran dan urin. **悪臭** adalah sumber keluhan lingkungan terbanyak dari peternakan.','Kotoran babi ditangani di fasilitas pengomposan (**堆肥**), dan urin di fasilitas pemurnian. Kompos dibuat oleh mikroba yang menguraikan zat organik; kompos berkualitas baik dipakai di ladang.','Babi punya kelenjar keringat yang kurang berkembang, sehingga sulit melepas panas. Panas menurunkan sperma pejantan dan nafsu makan, dan bisa menyebabkan **熱中症**. Penyakit wajib lapor seperti **口蹄疫** dicegah dengan sanitasi ketat.'],
+  sit:{tanya:'Hari sangat panas dan babi bakalan tidak mau makan. Apa risikonya?',jawab:'熱中症',alasan:'Babi sulit melepas panas. Panas ekstrem bisa menyebabkan serangan panas (熱中症) dan nafsu makan turun.'},
+  cek:[['豚のふんは、堆肥にします。',true,'Kotoran babi dikomposkan.'],['豚は、汗をたくさんかいて体を冷やします。',false,'Kelenjar keringat babi kurang berkembang, pelepasan panas sulit.'],['アンモニアは、悪臭の原因の一つです。',true,'Amonia salah satu penyebab bau kandang.']],
+  ringkas:['Bau: アンモニア + belerang + asam lemak.','Kotoran → 堆肥; urin → fasilitas pemurnian.','Panas: nafsu makan turun, bisa 熱中症; kipas menjaga ventilasi dekat lantai.'] },
+]

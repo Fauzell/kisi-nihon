@@ -1,0 +1,67 @@
+/* Buku D · 鶏 (ayam petelur dan ayam pedaging). Acuan topik: buku teks 畜産農業全般 (NCA, 2019, versi Indonesia). PERLU DICEK. */
+export default [
+{ k:'D1', j:'Ayam petelur dan siklus bertelur', t:'Kamu bisa menyebut 3 angka siklus ayam petelur (menetas 21 hari, mulai bertelur ±130 hari, ganti bulu paksa ±60 pekan) (tuntas ≥ 80%).',
+  kata:[
+   ['採卵鶏','さいらんけい','ayam petelur','採卵 (mengambil telur) + 鶏 (ayam).','日本{にほん}の採卵鶏{さいらんけい}は、ホワイトレグホンが多{おお}いです。|Ayam petelur di Jepang banyak yang White Leghorn.','ayam petelur'],
+   ['産卵','さんらん','bertelur','産 (melahirkan) + 卵 (telur).','鶏{にわとり}は朝{あさ}に産卵{さんらん}します。|Ayam bertelur di pagi hari.','bertelur'],
+   ['孵化','ふか','penetasan','孵 (menetas) + 化 (menjadi).','卵{たまご}は21日{にち}で孵化{ふか}します。|Telur menetas dalam 21 hari.','menetas'],
+   ['雛','ひな','anak ayam','Kata asli Jepang untuk anak burung.','孵化{ふか}したばかりの雛{ひな}は、小{ちい}さいです。|Anak ayam yang baru menetas kecil.','anak ayam'],
+   ['換羽','こうう','ganti bulu','換 (menukar) + 羽 (bulu).','換羽{こうう}の時期{じき}に、卵{たまご}が減{へ}ります。|Saat ganti bulu, telur berkurang.','ganti bulu'],
+  ],
+  poin:['Varietas petelur paling umum di Jepang: Single Comb White Leghorn (asal Italia). **採卵鶏** bisa hidup 5~15 tahun, tetapi secara ekonomis dipakai sekitar 550 hari bertelur.','**孵化** memakan 21 hari. **雛** mulai **産卵** sekitar umur 18 pekan (±130 hari); 2~4 bulan sesudahnya jumlah telur paling banyak (rata-rata 75~80% per tahun, puncak ±90%).','Setelah ±1 tahun bertelur, produksi dan mutu telur turun. Pada ±60 pekan dilakukan puasa makan 10~14 hari di musim panas (7~10 hari di musim dingin) agar terjadi **換羽** paksa, lalu produksi pulih.'],
+  sit:{tanya:'Telur dimasukkan ke mesin penetas hari ini. Kira-kira berapa hari sampai menetas?',jawab:'21日',alasan:'Masa inkubasi telur ayam 21 hari.'},
+  cek:[['卵は、およそ21日で孵化します。',true,'Masa inkubasi 21 hari.'],['採卵鶏は、生まれてすぐ産卵を始めます。',false,'Ayam mulai bertelur sekitar umur 18 pekan (±130 hari).'],['換羽のあと、産卵を回復させる方法があります。',true,'Ganti bulu paksa dilakukan di ±60 pekan untuk memulihkan produksi.']],
+  ringkas:['Menetas 21 hari; mulai bertelur ±130 hari.','Puncak 2~4 bulan setelah mulai bertelur.','Ganti bulu paksa di ±60 pekan.'] },
+
+{ k:'D2', j:'Pakan dan air minum ayam', t:'Kamu bisa menyebut 3 bahan utama pakan campuran ayam dewasa dan 2 aturan air minum (tuntas ≥ 80%).',
+  kata:[
+   ['大豆かす','だいずかす','dedak kedelai','大豆 (kedelai) + かす (ampas).','大豆{だいず}かすは、たんぱく質{しつ}のもとです。|Dedak kedelai adalah sumber protein.','dedak kedelai'],
+   ['魚粉','ぎょふん','tepung ikan','魚 (ikan) + 粉 (tepung).','魚粉{ぎょふん}は、動物性{どうぶつせい}の飼料{しりょう}です。|Tepung ikan adalah pakan hewani.','tepung ikan'],
+   ['給餌','きゅうじ','memberi pakan','給 (memberi) + 餌 (umpan).','朝{あさ}と夕方{ゆうがた}に給餌{きゅうじ}します。|Saya memberi pakan pagi dan sore.','umpan'],
+   ['給水','きゅうすい','memberi air minum','給 (memberi) + 水 (air).','夏{なつ}は、水{みず}を切{き}らさないよう給水{きゅうすい}します。|Di musim panas, air minum jangan sampai habis.','air minum'],
+   ['砂のう','さのう','ampela (kantung berpasir)','砂 (pasir) + のう (kantung).','砂{すな}のうが、えさをすりつぶします。|Ampela menggiling makanan.','grid'],
+  ],
+  poin:['Pakan ayam hampir semuanya impor. Pakan campuran ayam dewasa terdiri dari ±60% jagung atau mylo (energi), 15% **大豆かす** (protein), 10% **魚粉** (pakan hewani), 5% gluten jagung, dan 10% anorganik dan vitamin. Komposisi berubah menurut varietas dan umur.','Pada ayam dewasa, jatah sehari dibagi pagi dan sore, sambil mengamati kondisi makan. **給餌** otomatis membuat makan lebih stabil dan tidak ada pilih-pilih.','Ayam harus selalu bisa minum air segar. Di musim panas, **給水** jangan sampai habis dan suhu airnya jangan naik. Di dalam perut, kerikil kecil (grid) di ampela menggiling butiran pakan.'],
+  sit:{tanya:'Sore ini air minum ayam terlihat hangat dan tinggal sedikit. Apa yang kamu lakukan?',jawab:'給水を確認する',alasan:'Ayam harus bisa minum air segar kapan saja; pastikan air cukup dan tidak panas, terutama di musim panas.'},
+  cek:[['鶏の飼料は、ほとんど日本で作ったものです。',false,'Bahan pakan seperti jagung dan dedak kedelai hampir semuanya impor.'],['夏は、給水が切れないようにします。',true,'Air minum tidak boleh habis, terutama di musim panas.'],['魚粉は、動物性の飼料です。',true,'Tepung ikan adalah pakan hewani.']],
+  ringkas:['Pakan campuran: jagung/mylo, 大豆かす, 魚粉, vitamin.','給餌 pagi dan sore.','給水 harus selalu cukup dan dingin.'] },
+
+{ k:'D3', j:'Merawat anak ayam dan potong paruh', t:'Kamu bisa menyebut 3 pekerjaan merawat anak ayam: suhu/cahaya, potong paruh, dan penimbangan bobot (tuntas ≥ 80%).',
+  kata:[
+   ['育雛','いくすう','pemeliharaan anak ayam','育 (membesarkan) + 雛 (anak ayam).','育雛{いくすう}は、温度{おんど}の管理{かんり}が大切{たいせつ}です。|Dalam pemeliharaan anak ayam, mengatur suhu itu penting.','suhu'],
+   ['断嘴','だんし','potong paruh (debeak)','断 (memotong) + 嘴 (paruh).','雛{ひな}の断嘴{だんし}をします。|Saya memotong paruh anak ayam.','potong paruh'],
+   ['共食い','ともぐい','kanibalisme (saling mematuk)','共 (bersama) + 食い (memakan).','共食{ともぐ}いを防{ふせ}ぐため、断嘴{だんし}します。|Untuk mencegah kanibalisme, paruh dipotong.','kanibalisme'],
+   ['体重測定','たいじゅうそくてい','penimbangan bobot','体重 (bobot) + 測定 (pengukuran).','体重測定{たいじゅうそくてい}で、育{そだ}ち方{かた}を調{しら}べます。|Dengan penimbangan, saya periksa pertumbuhan.','bobot'],
+   ['照明','しょうめい','pencahayaan','照 (menyinari) + 明 (terang).','窓{まど}のない鶏舎{けいしゃ}は照明{しょうめい}を調節{ちょうせつ}します。|Kandang tanpa jendela mengatur pencahayaan.','cahaya'],
+  ],
+  poin:['Anak ayam baru menetas bersuhu tubuh rendah, jadi **育雛** harus menjaga suhu dan kelembapan (±65%) dengan alat penghangat, lalu suhu diturunkan perlahan seiring umur.','**共食い** (saling mematuk ekor atau bulu) dicegah dengan **断嘴**, yaitu memotong ujung paruh atas dan bawah memakai alat potong paruh. Pada ayam petelur biasanya dilakukan pada masa anak ayam.','**体重測定** dilakukan rutin untuk mengetahui pertumbuhan dan kemampuan bertelur kelak; setelah bertelur ditimbang tiap 4 minggu. Untuk kandang tanpa jendela, **照明** diatur (misalnya 24 jam di awal, lalu dikurangi bertahap).'],
+  sit:{tanya:'Anak ayam mulai saling mematuk ekor. Tindakan apa yang bisa mencegahnya?',jawab:'断嘴',alasan:'Potong paruh (断嘴) mencegah kebiasaan mematuk ekor atau bulu dan mengurangi pakan tumpah.'},
+  cek:[['断嘴は、共食いを防ぐための作業です。',true,'Potong paruh mencegah kebiasaan saling mematuk.'],['体重測定は、成長を調べるために行います。',true,'Penimbangan memantau pertumbuhan.'],['育雛の温度は、いつも同じにします。',false,'Suhu diturunkan perlahan seiring umur anak ayam.']],
+  ringkas:['育雛: suhu dan kelembapan terjaga.','断嘴 mencegah 共食い.','体重測定 rutin; 照明 diatur.'] },
+
+{ k:'D4', j:'Telur: mutu dan pengumpulan', t:'Kamu bisa menyebut 3 bagian telur dan 3 ciri telur yang baik (tuntas ≥ 80%).',
+  kata:[
+   ['集卵','しゅうらん','pengumpulan telur','集 (mengumpulkan) + 卵 (telur).','集卵{しゅうらん}は、一日{いちにち}に何回{なんかい}かします。|Telur dikumpulkan beberapa kali sehari.','pengumpulan telur'],
+   ['卵殻','らんかく','cangkang telur','卵 (telur) + 殻 (cangkang).','卵殻{らんかく}が丈夫{じょうぶ}な卵{たまご}はわれにくいです。|Telur dengan cangkang kuat tidak mudah pecah.','cangkang'],
+   ['卵白','らんぱく','putih telur','卵 + 白 (putih).','新{あたら}しい卵{たまご}は、卵白{らんぱく}が盛{も}り上{あ}がっています。|Telur segar putihnya menggembung.','putih telur'],
+   ['卵黄','らんおう','kuning telur','卵 + 黄 (kuning).','卵黄{らんおう}がふくらんでいる卵{たまご}は、新鮮{しんせん}です。|Telur dengan kuning menggembung itu segar.','kuning telur'],
+   ['ハウユニット','はうゆにっと','Haugh Unit (indeks kesegaran)','Dari nama Haugh dan kata "unit".','ハウユニットで、卵{たまご}の新鮮{しんせん}さを表{あらわ}します。|Haugh Unit menunjukkan kesegaran telur.','Haugh'],
+  ],
+  poin:['Bertelur biasanya selesai pagi hari. Bila ada alat otomatis, **集卵** dilakukan beberapa kali sehari. Telur dijual per berat: LL 70~76 g, L 64~70 g, M 58~64 g, dan seterusnya.','Telur baik: bentuk normal, tidak kotor, cangkang mulus dan kuat, tidak retak. **卵殻** terutama dari kalsium karbonat; cangkang menipis jika kurang kalsium, kena panas musim panas, dan sebagainya.','Putih telur yang pekat dan menggembung menandakan telur segar; tingginya dipakai menghitung **ハウユニット**. **卵黄** yang kenyal dan bulat itu baik; warna kuningnya dari pigmen jagung dan hijauan dalam pakan.'],
+  sit:{tanya:'Saat dipecah, putih telur melebar dan kuning telur pipih. Bagaimana kesegarannya?',jawab:'新鮮ではない',alasan:'Telur segar punya putih pekat yang menggembung dan kuning yang kenyal dan bulat.'},
+  cek:[['集卵は、一日に何回もすることがあります。',true,'Pengumpulan telur beberapa kali sehari pada peternakan otomatis.'],['卵殻は、カルシウムが足りないと弱くなります。',true,'Kalsium kurang membuat cangkang tipis.'],['新しい卵は、卵白が平らに広がっています。',false,'Telur segar putihnya pekat dan menggembung.']],
+  ringkas:['集卵 beberapa kali sehari.','Cangkang kuat butuh kalsium cukup.','Segar: 卵白 pekat menggembung, 卵黄 kenyal bulat.'] },
+
+{ k:'D5', j:'Ayam pedaging (broiler)', t:'Kamu bisa menyebut lama pemeliharaan broiler (±7 pekan), kepadatan (15 ekor/m²), dan arti all in all out (tuntas ≥ 80%).',
+  kata:[
+   ['ブロイラー','ぶろいらー','ayam muda pedaging (broiler)','Dari kata Inggris "broiler".','ブロイラーは、成長{せいちょう}が早{はや}い鶏{にわとり}です。|Broiler adalah ayam yang tumbuh cepat.','broiler'],
+   ['出荷','しゅっか','pengiriman (hasil ternak) untuk dijual','出 (keluar) + 荷 (barang).','ブロイラーは約{やく}7週間{しゅうかん}で出荷{しゅっか}します。|Broiler dikirim sekitar umur 7 pekan.','pengiriman'],
+   ['オールインオールアウト','おーるいんおーるあうと','all in all out (masuk dan keluar serentak)','Dari bahasa Inggris "all in, all out".','オールインオールアウトで、病気{びょうき}を防{ふせ}ぎます。|Dengan all in all out, penyakit dicegah.','all in all out'],
+   ['衛生管理','えいせいかんり','pengelolaan sanitasi','衛生 (kebersihan) + 管理 (pengelolaan).','鶏舎{けいしゃ}の衛生管理{えいせいかんり}をします。|Saya mengelola sanitasi kandang ayam.','sanitasi'],
+   ['飼育密度','しいくみつど','kepadatan pemeliharaan','飼育 (memelihara) + 密度 (kepadatan).','飼育密度{しいくみつど}は、1平方{へいほう}メートルに15羽{わ}です。|Kepadatan pemeliharaan 15 ekor per meter persegi.','kepadatan'],
+  ],
+  poin:['Lebih dari 85% ayam pedaging adalah **ブロイラー** (tumbuh cepat). Tipe kecil dipelihara ±7 pekan dan **出荷** pada ±2,3 kg. Pemeliharaan dibagi fase awal (sampai 3 pekan) dan fase akhir; pakan diganti pada umur 4 pekan.','Pengelolaan awal: alat penghangat, suhu diturunkan bertahap sampai 29°C pada umur 7 hari, chick guard diperluas, dan **飼育密度** sekitar 15 ekor per m². Pencahayaan di kandang tanpa jendela diatur bertahap. Betina dikirim pada 6~7 pekan.','**オールインオールアウト**: hanya anak ayam yang menetas di hari sama dimasukkan serentak dan dikeluarkan serentak, lalu kandang dibersihkan dan didisinfeksi sebelum anak ayam baru masuk. Ini bagian penting **衛生管理**. Tikus dan burung liar dicegah dengan jaring.'],
+  sit:{tanya:'Kandang broiler sudah kosong setelah pengiriman. Apa langkah berikutnya sebelum anak ayam baru masuk?',jawab:'そうじと消毒',alasan:'Dalam all in all out, kandang dibersihkan dan didisinfeksi dulu sebelum anak ayam baru masuk.'},
+  cek:[['ブロイラーは、約7週間で出荷します。',true,'Tipe kecil dikirim sekitar 7 pekan.'],['オールインオールアウトは、毎日少しずつ鶏を入れる方法です。',false,'Semua ayam masuk serentak dan keluar serentak.'],['飼育密度は、1平方メートルに15羽くらいです。',true,'Kepadatan sekitar 15 ekor per m².']],
+  ringkas:['ブロイラー ±7 pekan, ±2,3 kg.','オールインオールアウト + disinfeksi = penyakit terkendali.','飼育密度 ±15 ekor/m².'] },
+]

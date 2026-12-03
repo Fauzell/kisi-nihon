@@ -61,8 +61,8 @@
   var PRODUK = [['jft', 'JFT-Basic A2'], ['ssw:koukuu', 'Penerbangan'], ['ssw:jidousha', 'Perawatan Mobil'], ['ssw:chikusan', 'Peternakan'], ['ssw:shukuhaku', 'Akomodasi']];
   var NAMA = {}; PRODUK.forEach(function(p){ NAMA[p[0]] = p[1]; });
   /* jumlah bab tiap modul; build gagal bila tidak sama dengan data modul */
-  var MD_JUMLAH = { 'JFT': 26, '宿泊': 27 };
-  var MD_NAMA = { 'JFT': 'JFT-Basic A2', '宿泊': 'Akomodasi' };
+  var MD_JUMLAH = { 'JFT': 26, '宿泊': 27, '畜産': 27 };
+  var MD_NAMA = { 'JFT': 'JFT-Basic A2', '宿泊': 'Akomodasi', '畜産': 'Peternakan' };
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(x){ return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[x]; }); }
   function tgl(t){ return t ? new Date(t).toLocaleString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '-'; }
   function pct(a, b){ return b ? Math.min(100, Math.round(a / b * 100)) : 0; }

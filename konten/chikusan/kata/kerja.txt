@@ -1,0 +1,73 @@
+# kanji|bacaan|kelompok|arti  (bentuk kamus). Konsep ada di buku sumber Peternakan Umum (NCA, 2019, versi Indonesia, tanpa teks Jepang); kanji, bacaan, dan arti ditulis sendiri. PERLU DICEK.
+飼う|かう|1|memelihara (hewan)
+育てる|そだてる|2|membesarkan
+与える|あたえる|2|memberi (pakan)
+産む|うむ|1|melahirkan, bertelur
+生まれる|うまれる|2|lahir
+増える|ふえる|2|bertambah
+減る|へる|1|berkurang
+食べる|たべる|2|makan
+飲む|のむ|1|minum
+搾る|しぼる|1|memerah, memeras
+拭く|ふく|1|mengelap
+洗う|あらう|1|mencuci
+掃除する|そうじする|3|membersihkan
+消毒する|しょうどくする|3|mendisinfeksi
+観察する|かんさつする|3|mengamati
+報告する|ほうこくする|3|melapor
+測る|はかる|1|mengukur
+集める|あつめる|2|mengumpulkan
+運ぶ|はこぶ|1|mengangkut
+出荷する|しゅっかする|3|mengirim untuk dijual
+交配する|こうはいする|3|mengawinkan
+授精する|じゅせいする|3|menginseminasi
+発情する|はつじょうする|3|birahi
+妊娠する|にんしんする|3|hamil
+分娩する|ぶんべんする|3|bersalin, melahirkan
+離乳する|りにゅうする|3|menyapih
+去勢する|きょせいする|3|mengebiri
+切る|きる|1|memotong
+温める|あたためる|2|menghangatkan
+換気する|かんきする|3|memberi ventilasi
+予防する|よぼうする|3|mencegah
+接種する|せっしゅする|3|menyuntik (vaksin)
+感染する|かんせんする|3|tertular, terinfeksi
+治療する|ちりょうする|3|mengobati
+防ぐ|ふせぐ|1|mencegah, menghalangi
+入れる|いれる|2|memasukkan
+出す|だす|1|mengeluarkan
+混ぜる|まぜる|2|mencampur
+保管する|ほかんする|3|menyimpan
+点検する|てんけんする|3|memeriksa (alat)
+確認する|かくにんする|3|memastikan
+守る|まもる|1|mematuhi
+着る|きる|2|memakai (pakaian)
+履く|はく|1|memakai (sepatu)
+浸す|ひたす|1|merendam
+取り除く|とりのぞく|1|menyingkirkan
+見つける|みつける|2|menemukan
+知らせる|しらせる|2|memberi tahu
+乾かす|かわかす|1|mengeringkan
+流す|ながす|1|mengalirkan
+掃く|はく|1|menyapu
+敷く|しく|1|menghampar (alas)
+照らす|てらす|1|menerangi
+死ぬ|しぬ|1|mati
+暴れる|あばれる|2|mengamuk
+飛ぶ|とぶ|1|terbang
+採る|とる|1|mengambil (madu)
+回す|まわす|1|memutar
+濾す|こす|1|menyaring
+着替える|きがえる|2|berganti pakaian
+立ち入る|たちいる|1|memasuki
+持ち込む|もちこむ|1|membawa masuk
+繁殖する|はんしょくする|3|berkembang biak
+成長する|せいちょうする|3|tumbuh
+肥育する|ひいくする|3|menggemukkan
+孵化する|ふかする|3|menetas
+放牧する|ほうぼくする|3|melepas merumput
+管理する|かんりする|3|mengelola
+調べる|しらべる|2|memeriksa
+疑う|うたがう|1|mencurigai
+見る|みる|2|melihat
+歩く|あるく|1|berjalan

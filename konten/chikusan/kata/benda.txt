@@ -1,0 +1,103 @@
+# bacaan|kanji (boleh kosong)|arti  (bentuk kamus). Konsep ada di buku sumber Peternakan Umum (NCA, 2019, versi Indonesia, tanpa teks Jepang); kanji, bacaan, dan arti ditulis sendiri. PERLU DICEK.
+うし|牛|sapi
+めうし|雌牛|sapi betina
+とり|鳥|burung
+ねずみ|鼠|tikus
+はえ|蠅|lalat
+だに|ダニ|tungau
+はな|鼻|hidung
+め|目|mata
+あし|足|kaki
+しっぽ|尻尾|ekor
+け|毛|bulu
+ひづめ|蹄|kuku (kuda)
+つの|角|tanduk
+くち|口|mulut
+ひふ|皮膚|kulit
+はら|腹|perut
+ち|血|darah
+ふん|ふん|kotoran
+にょう|尿|urin
+ふんにょう|ふん尿|kotoran dan urin
+ちち|乳|susu
+ぎゅうにゅう|牛乳|susu sapi
+えさ|餌|pakan, umpan
+くさ|草|rumput
+ぼくそうち|牧草地|padang rumput
+わら|わら|jerami
+とうもろこし||jagung
+だいず|大豆|kedelai
+みず|水|air
+たんぱくしつ|たんぱく質|protein
+ビタミン||vitamin
+ミネラル||mineral
+カルシウム||kalsium
+エネルギー||energi
+けいしゃ|鶏舎|kandang ayam
+ぼくじょう|牧場|peternakan
+そうこ|倉庫|gudang
+まど|窓|jendela
+ゆか|床|lantai
+かべ|壁|dinding
+やね|屋根|atap
+でんき|電気|listrik
+タンク||tangki
+あみ|網|jaring
+いりぐち|入口|pintu masuk
+はる|春|musim semi
+なつ|夏|musim panas
+あき|秋|musim gugur
+ふゆ|冬|musim dingin
+あさ|朝|pagi
+よる|夜|malam
+おんど|温度|suhu
+しつど|湿度|kelembapan
+ねつ|熱|demam
+かぜ|風|angin
+しごと|仕事|pekerjaan
+さぎょう|作業|pekerjaan, kerja
+ほうこく|報告|laporan
+びょうき|病気|penyakit
+ちりょう|治療|pengobatan
+よぼう|予防|pencegahan
+ワクチン||vaksin
+くすり|薬|obat
+じゅうい|獣医|dokter hewan
+けんさ|検査|pemeriksaan
+てぶくろ|手袋|sarung tangan
+タオル||handuk
+バケツ||ember
+たいじゅう|体重|bobot
+きせいちゅう|寄生虫|parasit
+さいきん|細菌|bakteri
+びせいぶつ|微生物|mikroba
+たまご|卵|telur
+はちみつ|蜂蜜|madu
+はな|花|bunga
+はちのす|蜂の巣|sarang lebah
+じょおうばち|女王蜂|lebah ratu
+はたらきばち|働き蜂|lebah pekerja
+ようちゅう|幼虫|larva
+さなぎ|蛹|pupa
+ロイヤルゼリー||royal jelly
+うま|馬|kuda
+こうま|子馬|anak kuda
+ほっかいどう|北海道|Hokkaido
+きゅうしゅう|九州|Kyushu
+けいかく|計画|rencana
+りょう|量|jumlah, volume
+わりあい|割合|rasio, perbandingan
+ひんしつ|品質|kualitas, mutu
+えいせい|衛生|sanitasi, kebersihan
+きけん|危険|bahaya
+ほうりつ|法律|undang-undang
+きじゅん|基準|standar
+きんにく|筋肉|otot
+せっしゅ|摂取|asupan
+かちく|家畜|ternak
+ひなどり|ひな鳥|anak ayam
+めんどり|雌鶏|ayam betina
+おんどり|雄鶏|ayam jantan
+こや|小屋|kandang kecil
+くいき|区域|area, zona
+ざいりょう|材料|bahan

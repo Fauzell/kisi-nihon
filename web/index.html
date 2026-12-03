@@ -2875,7 +2875,9 @@ body.ovl-open{overflow:hidden}
     ['Manufaktur Makanan dan Minuman','飲食料品製造業'],['Angkutan Mobil','自動車運送業'],['Kereta Api','鉄道'],
     ['Kehutanan','林業'],['Industri Kayu','木材産業']
   ];
-  var VK_SSW_SIAP = ['介護', '宿泊'];   /* bidang yang istilah kerjanya sudah ada di assets/kosakata-ssw.js */
+  /* 畜産 = jalur peternakan dari bidang 農業: punya modul dan istilah sendiri, tapi bukan satu dari 15 bidang resmi di VK_SSW */
+  var VK_SSW_EXTRA = [['Peternakan', '畜産']];
+  var VK_SSW_SIAP = ['介護', '宿泊', '畜産'];   /* bidang yang istilah kerjanya sudah ada di assets/kosakata-ssw.js */
   /* urutan bidang di "Akses terkunci": dari yang paling banyak dibeli. Sebelum ada data penjualan (Tahap 2)
      dipakai urutan VK_SSW. Isi dengan nama Jepang bidang, mis. ['介護', 'ビルクリーニング', ...]. */
   var VK_SSW_LARIS = [];
@@ -2892,7 +2894,7 @@ body.ovl-open{overflow:hidden}
     return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib) || VK_SSW.indexOf(a) - VK_SSW.indexOf(b);
   });
   /* bidang yang sudah ada istilah kerjanya (VK_SSW_SIAP) di atas yang masih "Segera", urutan laris tetap jadi tie-break (sort stabil) */
-  document.getElementById('vk-terkunci').insertAdjacentHTML('beforeend', vkSswUrut.slice().sort(function(a, b){
+  document.getElementById('vk-terkunci').insertAdjacentHTML('beforeend', vkSswUrut.concat(VK_SSW_EXTRA).sort(function(a, b){
     return (VK_SSW_SIAP.indexOf(a[1]) >= 0 ? 0 : 1) - (VK_SSW_SIAP.indexOf(b[1]) >= 0 ? 0 : 1);
   }).map(vkSswItem).join(''));
 
@@ -2914,10 +2916,10 @@ body.ovl-open{overflow:hidden}
      ditambah satu contoh kalimat. Data (±60 KB setelah dikompres) baru dimuat saat kartu pertama kali dijawab.
      Data di assets/kosakata-asal.js dan assets/kosakata-contoh.js (PERLU DICEK). Kata seru tanpa penjelasan. */
   /* Modul per bidang: [file data, nama variabel global] (tools/modul-pilot.mjs) dan judul halaman [Indonesia, sub]. */
-  var MD_FILES = { 'JFT': ['assets/kosakata-modul-jft.js', 'VK_MODUL_JFT'], '宿泊': ['assets/kosakata-modul-hotel.js', 'VK_MODUL_HOTEL'] };
+  var MD_FILES = { 'JFT': ['assets/kosakata-modul-jft.js', 'VK_MODUL_JFT'], '宿泊': ['assets/kosakata-modul-hotel.js', 'VK_MODUL_HOTEL'], '畜産': ['assets/kosakata-modul-chikusan.js', 'VK_MODUL_CHIKUSAN'] };
   /* jumlah bab tiap modul (dipakai Profil untuk persen); build gagal bila tidak sama dengan data */
-  var MD_JUMLAH = { 'JFT': 26, '宿泊': 27 };
-  var MD_JUDUL = { 'JFT': ['JFT-Basic A2', 'Bahasa Jepang'], '宿泊': ['Akomodasi', 'Perhotelan'] };
+  var MD_JUMLAH = { 'JFT': 26, '宿泊': 27, '畜産': 27 };
+  var MD_JUDUL = { 'JFT': ['JFT-Basic A2', 'Bahasa Jepang'], '宿泊': ['Akomodasi', 'Perhotelan'], '畜産': ['Peternakan', 'Ternak dan lebah'] };
   function mdData1(k){ return MD_FILES[k] ? window[MD_FILES[k][1]] : null; }
   var vkDataState = 0, vkDataWait = [];
   function vkLoadData(cb){
@@ -3133,7 +3135,7 @@ body.ovl-open{overflow:hidden}
     var T = function(s){ return window.KN ? KN.t(s) : s; }, h = '', cur = vkSrc.value || 'all';
     h += '<optgroup label="' + esc(T('Level JLPT')) + '"><option value="all">' + esc(T('N5 + N4 (semua)')) + '</option><option value="5">' + esc(T('N5 saja')) + '</option><option value="4">' + esc(T('N4 saja')) + '</option></optgroup>';
     if (vkDataState === 2){
-      var siap = VK_SSW.filter(function(s){ return VK_SSWDATA[s[1]]; }), belum = VK_SSW.length - siap.length;
+      var siap = VK_SSW.concat(VK_SSW_EXTRA).filter(function(s){ return VK_SSWDATA[s[1]]; }), belum = VK_SSW.filter(function(s){ return !VK_SSWDATA[s[1]]; }).length;
       h += '<optgroup label="' + esc(T('Istilah kerja SSW')) + '">' + siap.map(function(s){
         /* SSW yang belum dibeli: terlihat di pilihan tapi tidak bisa dipilih (keputusan pemilik) */
         var punya = akList().some(function(k){ return AK_BIDANG[k] === s[1]; });
@@ -3346,7 +3348,7 @@ body.ovl-open{overflow:hidden}
     return '<a href="#p" class="vk-item locked"><span class="vk-ico">' + MD_LOCK + '</span>' + t + '<span class="pill">Berbayar</span></a>';
   }
   /* bidang yang sudah ada modulnya di atas yang masih "Segera", urutan laris tetap jadi tie-break (sort stabil) */
-  var MD_EXTRA = [];
+  var MD_EXTRA = VK_SSW_EXTRA;
   var mdSemua = [['JFT-Basic A2', 'JFT']].concat(vkSswUrut.concat(MD_EXTRA).sort(function(a, b){
     return (MD_FILES[a[1]] ? 0 : 1) - (MD_FILES[b[1]] ? 0 : 1);
   })), mdMilikHtml = [], mdLainHtml = [];
@@ -3409,7 +3411,7 @@ body.ovl-open{overflow:hidden}
       if (tutup.length) h += mdTutup(0, 'pelajaran');
     } else {
       /* Kosakata JFT bagi pemilik akses: pencarian + tabel perubahan kata kerja + daftar kata benda (data dari buku sumber) */
-      if ((M.bidang === 'JFT' || M.bidang === '宿泊') && mdMilik(M.bidang)){ kt.mode = 'jft'; ktTampil(); return; }
+      if ((M.bidang === 'JFT' || KT_BID[M.bidang]) && mdMilik(M.bidang)){ kt.mode = 'jft'; ktTampil(); return; }
       if (M.bidang !== 'JFT' && mdMilik(M.bidang) && buka.length > 1){ kt.mode = 'ks'; ksTampil(buka); return; }
       var nTutup = 0;
       tutup.forEach(function(b){ nTutup += b.nIstilah; });
@@ -3437,7 +3439,9 @@ body.ovl-open{overflow:hidden}
      Data: assets/kosakata-jft-kata.js (dibuat tools/kata-jft.mjs). Bentuk kata kerja dibuat dengan aturan, bukan ditulis tangan. */
   var kt = { q: '', urut: 'abjad', hal: { 1: 0, 2: 0, 3: 0, b: 0, s: 0 }, per: { 1: 10, 2: 10, 3: 10, b: 10, s: 10 }, buka: {} };
   var KT_KOL = [['masu', 'ます'], ['arti', 'Arti'], ['kanji', 'Kanji'], ['kamus', 'Kamus'], ['te', 'て'], ['ta', 'た'], ['nai', 'ない'], ['maksud', 'Maksud'], ['syarat', 'Syarat'], ['potensial', 'Potensial']];
-  function ktK(){ return md.bidang === '宿泊' ? window.KATA_HOTEL : window.KATA_JFT; }
+  /* data tabel Kosakata per bidang: [variabel global, berkas]; JFT = bawaan */
+  var KT_BID = { '宿泊': ['KATA_HOTEL', 'assets/kosakata-hotel-kata.js'], '畜産': ['KATA_CHIKUSAN', 'assets/kosakata-chikusan-kata.js'] };
+  function ktK(){ var b = KT_BID[md.bidang]; return b ? window[b[0]] : window.KATA_JFT; }
   function ktT(x){ return window.KN ? KN.t(x) : x; }
   function ktCocok(teks){
     var q = kt.q.trim().toLowerCase(); if (!q) return true;
@@ -3519,7 +3523,7 @@ body.ovl-open{overflow:hidden}
       ktPaint();
     };
     if (ktK()) return buat();
-    var sc = document.createElement('script'); sc.src = md.bidang === '宿泊' ? 'assets/kosakata-hotel-kata.js' : 'assets/kosakata-jft-kata.js'; sc.onload = buat;
+    var sc = document.createElement('script'); sc.src = KT_BID[md.bidang] ? KT_BID[md.bidang][1] : 'assets/kosakata-jft-kata.js'; sc.onload = buat;
     sc.onerror = function(){ box.innerHTML = '<p class="md-muted">' + esc(ktT('Materi belum bisa dimuat. Cek koneksimu, lalu muat ulang.')) + '</p>'; };
     document.head.appendChild(sc);
   }
