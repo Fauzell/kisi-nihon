@@ -20,7 +20,6 @@
    "kode": "A1",
    "judul": "Kelompok kata kerja dan bentuk ます",
    "tujuan": "Kamu bisa menentukan kelompok kata kerja dari bentuk ます-nya dan membuat ます, ません, ました, ませんでした.",
-   "topik": "Minna Pel. 4–5, 14",
    "pelajaran": [
     {
      "judul": "Kelompok kata kerja dan bentuk ます",
@@ -222,13 +221,13 @@
      "書{か}きませんでした",
      "tidak menulis (lampau)"
     ]
-   ]
+   ],
+   "topik": "します → して · しない · した · しよう"
   },
   {
    "kode": "A2",
    "judul": "Kata sifat い dan な",
    "tujuan": "Kamu bisa mengubah kata sifat い dan な ke bentuk sangkal, lampau, sambung (くて/で), dan くなります/になります.",
-   "topik": "Minna Pel. 8, 12, 16, 19",
    "pelajaran": [
     {
      "judul": "Kata sifat い dan な",
@@ -488,7 +487,6 @@
    "perlu": [
     "A1"
    ],
-   "topik": "Minna Pel. 14",
    "pelajaran": [
     {
      "judul": "Bentuk て",
@@ -715,7 +713,6 @@
    "perlu": [
     "A1"
    ],
-   "topik": "Minna Pel. 17",
    "pelajaran": [
     {
      "judul": "Bentuk ない",
@@ -928,12 +925,11 @@
   },
   {
    "kode": "A5",
-   "judul": "Bentuk kamus (辞書形)",
+   "judul": "Bentuk kamus",
    "tujuan": "Kamu bisa mengubah bentuk ます ke bentuk kamus untuk ketiga kelompok.",
    "perlu": [
     "A1"
    ],
-   "topik": "Minna Pel. 18",
    "pelajaran": [
     {
      "judul": "Bentuk kamus (辞書形)",
@@ -1152,7 +1148,6 @@
    "perlu": [
     "A3"
    ],
-   "topik": "Minna Pel. 19",
    "pelajaran": [
     {
      "judul": "Bentuk た",
@@ -1353,7 +1348,7 @@
   },
   {
    "kode": "A7",
-   "judul": "Bentuk futsu (普通形)",
+   "judul": "Bentuk futsu",
    "tujuan": "Kamu bisa mengubah kalimat sopan ke bentuk futsu untuk kata kerja, kata sifat, dan kata benda.",
    "perlu": [
     "A2",
@@ -1361,7 +1356,6 @@
     "A5",
     "A6"
    ],
-   "topik": "Minna Pel. 20",
    "pelajaran": [
     {
      "judul": "Bentuk futsu (普通形)",
@@ -1561,7 +1555,6 @@
    "perlu": [
     "A1"
    ],
-   "topik": "Minna Pel. 27",
    "pelajaran": [
     {
      "judul": "Bentuk できます dan bentuk られます",
@@ -1828,13 +1821,12 @@
   },
   {
    "kode": "A9",
-   "judul": "Bentuk よう (意向形)",
+   "judul": "Bentuk よう",
    "tujuan": "Kamu bisa membuat bentuk よう dari bentuk ます untuk mengajak dan menyatakan niat.",
    "perlu": [
     "A1",
     "A5"
    ],
-   "topik": "Minna Pel. 31, 33",
    "pelajaran": [
     {
      "judul": "Bentuk よう (意向形)",
@@ -2002,7 +1994,6 @@
    "perlu": [
     "A1"
    ],
-   "topik": "Minna Pel. 35, 37",
    "pelajaran": [
     {
      "judul": "Bentuk ば",
@@ -2157,7 +2148,6 @@
     "A1",
     "A3"
    ],
-   "topik": "Minna Pel. 48",
    "pelajaran": [
     {
      "judul": "Bentuk させます dan bentuk perintah",
@@ -2425,7 +2415,6 @@
    "perlu": [
     "A3"
    ],
-   "topik": "〜てください · 〜ています · 〜てもいいです · 〜てから · 〜てあげます · 〜てしまいます · 〜なくて · 〜ても",
    "pelajaran": [
     {
      "judul": "Minta tolong dan minta izin",
@@ -3039,7 +3028,6 @@
    "perlu": [
     "A6"
    ],
-   "topik": "〜たことがあります · 〜たり〜たり · 〜たほうがいい · 〜たあとで · 〜たところ · 〜たら",
    "pelajaran": [
     {
      "judul": "Pengalaman dan saran",
@@ -3386,7 +3374,6 @@
    "perlu": [
     "A4"
    ],
-   "topik": "〜ないでください · 〜なければなりません · 〜なくてもいい · 〜ないように",
    "pelajaran": [
     {
      "judul": "Harus, tidak perlu, dan jangan",
@@ -3629,7 +3616,6 @@
    "perlu": [
     "A5"
    ],
-   "topik": "〜ことができます · 〜まえに · 〜つもり · 〜ようになります · 〜ために · 〜はず · 〜かどうか",
    "pelajaran": [
     {
      "judul": "Bisa, hobi, dan rencana",
@@ -4019,7 +4005,6 @@
    "perlu": [
     "A1"
    ],
-   "topik": "〜ながら · 〜に行きます · 〜たい · 〜やすい / にくい · 〜すぎる · 〜そうです · 〜方",
    "pelajaran": [
     {
      "judul": "Sambil, ingin, mudah, dan terlalu",
@@ -4167,7 +4152,6 @@
    "perlu": [
     "A7"
    ],
-   "topik": "〜と思います · 〜と言います · 〜かもしれません · 〜そうです · 〜ので · 〜のに",
    "pelajaran": [
     {
      "judul": "Pendapat, kabar, dan dugaan",
@@ -4429,7 +4413,6 @@
     "A10",
     "B2"
    ],
-   "topik": "〜ば · 〜たら · 〜なら · 〜ても",
    "pelajaran": [
     {
      "judul": "Syarat dan sekalipun",
@@ -4550,7 +4533,6 @@
    "perlu": [
     "A8"
    ],
-   "topik": "bentuk potensial · 〜ようになります",
    "pelajaran": [
     {
      "judul": "Bisa melakukan (bentuk potensial)",
@@ -4662,7 +4644,6 @@
    "perlu": [
     "A9"
    ],
-   "topik": "bentuk maksud · 〜ようと思います · 〜ようか",
    "pelajaran": [
     {
      "judul": "Ajakan dan niat (bentuk maksud)",
@@ -4781,7 +4762,6 @@
    "perlu": [
     "A11"
    ],
-   "topik": "bentuk imperatif (書け, 来い)",
    "pelajaran": [
     {
      "judul": "Perintah keras (bentuk imperatif)",
@@ -4876,7 +4856,6 @@
    "perlu": [
     "A5"
    ],
-   "topik": "〜な (入るな, 触るな)",
    "pelajaran": [
     {
      "judul": "Larangan keras (〜な)",
@@ -4971,7 +4950,6 @@
    "perlu": [
     "A8"
    ],
-   "topik": "bentuk pasif · 〜で / から作られます",
    "pelajaran": [
     {
      "judul": "Dikenai tindakan (bentuk pasif)",
@@ -5098,7 +5076,6 @@
    "perlu": [
     "A11"
    ],
-   "topik": "bentuk kausatif · 〜させていただけませんか",
    "pelajaran": [
     {
      "judul": "Menyuruh dan meminta izin (bentuk kausatif)",
@@ -5208,7 +5185,6 @@
    "perlu": [
     "A1"
    ],
-   "topik": "お〜になります · お〜します · いらっしゃいます · 伺います",
    "pelajaran": [
     {
      "judul": "Bahasa hormat dan merendah (敬語)",
@@ -5335,7 +5311,6 @@
    "perlu": [
     "A1"
    ],
-   "topik": "〜ましょう · 〜ましょうか · 〜ませんか · 〜ません · 〜ました",
    "pelajaran": [
     {
      "judul": "Ajakan, tawaran, dan kalimat sopan",

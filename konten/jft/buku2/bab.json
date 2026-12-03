@@ -1,17 +1,178 @@
 [
- {"k":"B1","j":"Bentuk て","t":"Kamu bisa memakai bentuk て untuk meminta, mengizinkan, melarang, menyebut urutan, keadaan, memberi-menerima, sebab, dan \"sekalipun\".","topik":"〜てください · 〜ています · 〜てもいいです · 〜てから · 〜てあげます · 〜てしまいます · 〜なくて · 〜ても","perlu":["A3"],"pel":["B1","B2","B3","B4","N1"]},
- {"k":"B2","j":"Bentuk た","t":"Kamu bisa memakai bentuk た untuk pengalaman, saran, urutan waktu, keadaan, dan syarat (たら).","topik":"〜たことがあります · 〜たり〜たり · 〜たほうがいい · 〜たあとで · 〜たところ · 〜たら","perlu":["A6"],"pel":["B5","B6","B7"]},
- {"k":"B3","j":"Bentuk ない","t":"Kamu bisa memakai bentuk ない untuk larangan, keharusan, tidak perlu, niat tidak, dan \"agar tidak\".","topik":"〜ないでください · 〜なければなりません · 〜なくてもいい · 〜ないように","perlu":["A4"],"pel":["B8","B9"]},
- {"k":"B4","j":"Bentuk kamus","t":"Kamu bisa memakai bentuk kamus untuk kemampuan, hobi, \"sebelum\", niat, perubahan, tujuan, dan perkiraan.","topik":"〜ことができます · 〜まえに · 〜つもり · 〜ようになります · 〜ために · 〜はず · 〜かどうか","perlu":["A5"],"pel":["B10","B11","B12"]},
- {"k":"B5","j":"Bentuk ます","t":"Kamu bisa memakai bentuk ます (tanpa ます) untuk \"sambil\", \"pergi untuk\", \"ingin\", \"mudah / sulit\", \"terlalu\", dan \"cara\".","topik":"〜ながら · 〜に行きます · 〜たい · 〜やすい / にくい · 〜すぎる · 〜そうです · 〜方","perlu":["A1"],"pel":["B13"]},
- {"k":"B6","j":"Bentuk biasa","t":"Kamu bisa memakai bentuk biasa untuk pendapat, kutipan, dugaan, kabar, alasan, dan \"padahal\".","topik":"〜と思います · 〜と言います · 〜かもしれません · 〜そうです · 〜ので · 〜のに","perlu":["A7"],"pel":["B15","B16"]},
- {"k":"B7","j":"Bentuk syarat","t":"Kamu bisa membedakan 〜ば, 〜たら, 〜なら, dan 〜ても dalam kalimat.","topik":"〜ば · 〜たら · 〜なら · 〜ても","perlu":["A10","B2"],"pel":["B17"]},
- {"k":"B8","j":"Bentuk potensial","t":"Kamu bisa mengubah kata kerja ke bentuk potensial dan memakainya untuk kemampuan.","topik":"bentuk potensial · 〜ようになります","perlu":["A8"],"pel":["N2"]},
- {"k":"B9","j":"Bentuk maksud","t":"Kamu bisa memakai bentuk maksud untuk ajakan, niat, dan rencana.","topik":"bentuk maksud · 〜ようと思います · 〜ようか","perlu":["A9"],"pel":["N3"]},
- {"k":"B10","j":"Bentuk imperatif","t":"Kamu bisa mengenali bentuk perintah keras yang kamu dengar dari atasan atau rambu.","topik":"bentuk imperatif (書け, 来い)","perlu":["A11"],"pel":["N4"]},
- {"k":"B11","j":"Bentuk larangan","t":"Kamu bisa mengenali larangan keras 〜な di rambu dan tempat kerja.","topik":"〜な (入るな, 触るな)","perlu":["A5"],"pel":["N5"]},
- {"k":"B12","j":"Bentuk pasif","t":"Kamu bisa membentuk kalimat pasif dan membedakan pelaku (に) dari yang dikenai.","topik":"bentuk pasif · 〜で / から作られます","perlu":["A8"],"pel":["N6"]},
- {"k":"B13","j":"Bentuk kausatif","t":"Kamu bisa memakai bentuk kausatif untuk menyuruh, membiarkan, dan meminta izin dengan sopan.","topik":"bentuk kausatif · 〜させていただけませんか","perlu":["A11"],"pel":["N7"]},
- {"k":"B14","j":"Bahasa hormat dan merendah","t":"Kamu bisa memakai pola hormat dan merendah untuk berbicara dengan atasan dan tamu.","topik":"お〜になります · お〜します · いらっしゃいます · 伺います","perlu":["A1"],"pel":["N8"]},
- {"k":"B15","j":"Ajakan, tawaran, dan kalimat sopan","t":"Kamu bisa mengajak, menawarkan bantuan, dan membuat kalimat sopan dengan ましょう, ましょうか, ませんか.","topik":"〜ましょう · 〜ましょうか · 〜ませんか · 〜ません · 〜ました","perlu":["A1"],"pel":["B14"]}
+ {
+  "k": "B1",
+  "j": "Bentuk て",
+  "t": "Kamu bisa memakai bentuk て untuk meminta, mengizinkan, melarang, menyebut urutan, keadaan, memberi-menerima, sebab, dan \"sekalipun\".",
+  "perlu": [
+   "A3"
+  ],
+  "pel": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "N1"
+  ]
+ },
+ {
+  "k": "B2",
+  "j": "Bentuk た",
+  "t": "Kamu bisa memakai bentuk た untuk pengalaman, saran, urutan waktu, keadaan, dan syarat (たら).",
+  "perlu": [
+   "A6"
+  ],
+  "pel": [
+   "B5",
+   "B6",
+   "B7"
+  ]
+ },
+ {
+  "k": "B3",
+  "j": "Bentuk ない",
+  "t": "Kamu bisa memakai bentuk ない untuk larangan, keharusan, tidak perlu, niat tidak, dan \"agar tidak\".",
+  "perlu": [
+   "A4"
+  ],
+  "pel": [
+   "B8",
+   "B9"
+  ]
+ },
+ {
+  "k": "B4",
+  "j": "Bentuk kamus",
+  "t": "Kamu bisa memakai bentuk kamus untuk kemampuan, hobi, \"sebelum\", niat, perubahan, tujuan, dan perkiraan.",
+  "perlu": [
+   "A5"
+  ],
+  "pel": [
+   "B10",
+   "B11",
+   "B12"
+  ]
+ },
+ {
+  "k": "B5",
+  "j": "Bentuk ます",
+  "t": "Kamu bisa memakai bentuk ます (tanpa ます) untuk \"sambil\", \"pergi untuk\", \"ingin\", \"mudah / sulit\", \"terlalu\", dan \"cara\".",
+  "perlu": [
+   "A1"
+  ],
+  "pel": [
+   "B13"
+  ]
+ },
+ {
+  "k": "B6",
+  "j": "Bentuk biasa",
+  "t": "Kamu bisa memakai bentuk biasa untuk pendapat, kutipan, dugaan, kabar, alasan, dan \"padahal\".",
+  "perlu": [
+   "A7"
+  ],
+  "pel": [
+   "B15",
+   "B16"
+  ]
+ },
+ {
+  "k": "B7",
+  "j": "Bentuk syarat",
+  "t": "Kamu bisa membedakan 〜ば, 〜たら, 〜なら, dan 〜ても dalam kalimat.",
+  "perlu": [
+   "A10",
+   "B2"
+  ],
+  "pel": [
+   "B17"
+  ]
+ },
+ {
+  "k": "B8",
+  "j": "Bentuk potensial",
+  "t": "Kamu bisa mengubah kata kerja ke bentuk potensial dan memakainya untuk kemampuan.",
+  "perlu": [
+   "A8"
+  ],
+  "pel": [
+   "N2"
+  ]
+ },
+ {
+  "k": "B9",
+  "j": "Bentuk maksud",
+  "t": "Kamu bisa memakai bentuk maksud untuk ajakan, niat, dan rencana.",
+  "perlu": [
+   "A9"
+  ],
+  "pel": [
+   "N3"
+  ]
+ },
+ {
+  "k": "B10",
+  "j": "Bentuk imperatif",
+  "t": "Kamu bisa mengenali bentuk perintah keras yang kamu dengar dari atasan atau rambu.",
+  "perlu": [
+   "A11"
+  ],
+  "pel": [
+   "N4"
+  ]
+ },
+ {
+  "k": "B11",
+  "j": "Bentuk larangan",
+  "t": "Kamu bisa mengenali larangan keras 〜な di rambu dan tempat kerja.",
+  "perlu": [
+   "A5"
+  ],
+  "pel": [
+   "N5"
+  ]
+ },
+ {
+  "k": "B12",
+  "j": "Bentuk pasif",
+  "t": "Kamu bisa membentuk kalimat pasif dan membedakan pelaku (に) dari yang dikenai.",
+  "perlu": [
+   "A8"
+  ],
+  "pel": [
+   "N6"
+  ]
+ },
+ {
+  "k": "B13",
+  "j": "Bentuk kausatif",
+  "t": "Kamu bisa memakai bentuk kausatif untuk menyuruh, membiarkan, dan meminta izin dengan sopan.",
+  "perlu": [
+   "A11"
+  ],
+  "pel": [
+   "N7"
+  ]
+ },
+ {
+  "k": "B14",
+  "j": "Bahasa hormat dan merendah",
+  "t": "Kamu bisa memakai pola hormat dan merendah untuk berbicara dengan atasan dan tamu.",
+  "perlu": [
+   "A1"
+  ],
+  "pel": [
+   "N8"
+  ]
+ },
+ {
+  "k": "B15",
+  "j": "Ajakan, tawaran, dan kalimat sopan",
+  "t": "Kamu bisa mengajak, menawarkan bantuan, dan membuat kalimat sopan dengan ましょう, ましょうか, ませんか.",
+  "perlu": [
+   "A1"
+  ],
+  "pel": [
+   "B14"
+  ]
+ }
 ]
