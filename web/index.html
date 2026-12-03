@@ -352,11 +352,8 @@ footer .lockup{display:flex;--c:30px}
 .vk-credit{font-size:11px;color:var(--muted);letter-spacing:.06em}
 .vk-card.nofuri rt{display:none}
 #modulgh.nofuri rt,#modulbaca.nofuri rt{display:none}
-.md-furi-btn{font:700 var(--t-md)/1 var(--f-jp)}
-.md-furi-btn ruby{ruby-position:over}
-.md-furi-btn rt{font-size:.5em;font-weight:600}
-.md-furi-btn[aria-pressed="true"]{background:rgba(243,239,230,.16)}
-.md-furi-btn[aria-pressed="false"] rt{visibility:hidden}
+.md-furi-btn{width:var(--tap);height:var(--tap);border-radius:var(--r-1);border:1px solid rgba(243,239,230,.35);font:700 var(--t-md)/1 var(--f-jp)}
+.md-furi-btn[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
 /* penjelasan kata setelah menjawab */
 .vk-exp{margin-top:var(--s-3);padding:var(--s-3);border-radius:var(--r-1);background:var(--sunken);display:grid;gap:6px;font-size:var(--t-sm);line-height:1.6}
 .vk-exp p{margin:0}
@@ -513,18 +510,29 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .kt-card{display:grid;gap:var(--s-3)}
 .kt-card .section-title small,.kt-h small{margin-left:var(--s-2);font:600 var(--t-sm)/1 var(--f-body);color:var(--muted)}
 .kt-grp{display:grid;gap:var(--s-2)}
+.kt-det{border:1px solid var(--line);border-radius:var(--r-2);background:var(--card)}
+.kt-det>summary{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3);min-height:var(--tap);padding:var(--s-2) var(--s-4);cursor:pointer;list-style:none}
+.kt-det>summary::-webkit-details-marker{display:none}
+.kt-det>summary .chev{flex:none;color:var(--muted);transition:transform .15s}
+.kt-det[open]>summary .chev{transform:rotate(180deg)}
+.kt-body{display:grid;gap:var(--s-3);padding:0 var(--s-4) var(--s-4)}
+.kt-ar{font:500 var(--t-sm)/1.4 var(--f-body)}
+.kt-per{display:flex;align-items:center;gap:var(--s-2)}
+.kt-per select{min-height:var(--tap);padding:0 var(--s-3);border:1px solid var(--line);border-radius:var(--r-1);background:var(--card);color:var(--ink);font:700 var(--t-md)/1 var(--f-body)}
+.kt-rng{font-variant-numeric:tabular-nums}
 .kt-h{margin:0;font:800 var(--t-md)/1.3 var(--f-head);color:var(--ink)}
 .kt-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-1);background:var(--card);-webkit-overflow-scrolling:touch}
-.kt-tb{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;font:500 var(--t-md)/1.4 var(--f-jp)}
+.kt-tb{border-collapse:separate;border-spacing:0;width:100%;min-width:760px;font:500 var(--t-md)/1.4 var(--f-jp)}
 .kt-tb th,.kt-tb td{padding:var(--s-2) var(--s-3);text-align:left;white-space:nowrap;border-bottom:1px solid var(--line)}
 .kt-tb thead th{font:700 var(--t-xs)/1.2 var(--f-body);color:var(--muted);background:var(--sunken)}
 .kt-tb tbody tr:last-child>*{border-bottom:0}
 .kt-tb .kt-1{position:sticky;left:0;z-index:1;background:var(--card);border-right:1px solid var(--line)}
 .kt-tb thead .kt-1{background:var(--sunken)}
 .kt-tb th[scope=row] b{display:block;font:700 var(--t-md)/1.3 var(--f-jp);color:var(--acc)}
-.kt-pg{display:flex;align-items:center;justify-content:center;gap:var(--s-3);font:600 var(--t-sm)/1 var(--f-body);color:var(--muted)}
+.kt-pg{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-3);font:600 var(--t-sm)/1 var(--f-body);color:var(--muted)}
 .kt-pg button,.kt-urut button{min-width:var(--tap);min-height:var(--tap);border:1px solid var(--line);border-radius:var(--r-1);background:var(--card);color:var(--ink);font:700 var(--t-md)/1 var(--f-body);cursor:pointer}
 .kt-pg button:disabled{opacity:.4;cursor:default}
+.kt-pn{display:flex;align-items:center;gap:var(--s-2)}
 .kt-go{display:flex;align-items:center;gap:var(--s-2)}
 .kt-go input{width:64px;min-height:var(--tap);padding:0 var(--s-2);border:1px solid var(--line);border-radius:var(--r-1);background:var(--card);color:var(--ink);font:700 var(--t-md)/1 var(--f-body);text-align:center}
 .kt-urut{display:flex;gap:var(--s-2)}
@@ -1728,7 +1736,7 @@ body.ovl-open{overflow:hidden}
         <svg class="kn-mark" viewBox="0 0 64 84" aria-hidden="true"><use href="#logo-on-dark"/></svg>
         <svg class="kn-wm" viewBox="0 0 4221 1652" aria-hidden="true"><use href="#logo-wm2"/></svg>
       </span>
-      <button type="button" class="round-btn md-furi-btn" aria-pressed="true" aria-label="Furigana" title="Furigana"><ruby lang="ja" data-no-i18n>漢<rt>かん</rt></ruby></button>
+      <button type="button" class="round-btn md-furi-btn" aria-pressed="true" aria-label="Furigana" title="Furigana" lang="ja" data-no-i18n>ふ</button>
       <button type="button" id="theme-btn-mg" class="round-btn theme-btn">
         <svg class="ic-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
         <svg class="ic-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -1762,7 +1770,7 @@ body.ovl-open{overflow:hidden}
         <svg class="kn-mark" viewBox="0 0 64 84" aria-hidden="true"><use href="#logo-on-dark"/></svg>
         <svg class="kn-wm" viewBox="0 0 4221 1652" aria-hidden="true"><use href="#logo-wm2"/></svg>
       </span>
-      <button type="button" class="round-btn md-furi-btn" aria-pressed="true" aria-label="Furigana" title="Furigana"><ruby lang="ja" data-no-i18n>漢<rt>かん</rt></ruby></button>
+      <button type="button" class="round-btn md-furi-btn" aria-pressed="true" aria-label="Furigana" title="Furigana" lang="ja" data-no-i18n>ふ</button>
       <button type="button" id="theme-btn-mb" class="round-btn theme-btn">
         <svg class="ic-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
         <svg class="ic-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -3424,8 +3432,9 @@ body.ovl-open{overflow:hidden}
   }
   /* Kosakata JFT (tab Kosakata): cari kata, tabel perubahan kata kerja per kelompok (bentuk ます jadi acuan), daftar kata benda.
      Data: assets/kosakata-jft-kata.js (dibuat tools/kata-jft.mjs). Bentuk kata kerja dibuat dengan aturan, bukan ditulis tangan. */
-  var kt = { q: '', urut: 'abjad', hal: { 1: 0, 2: 0, 3: 0, b: 0, s: 0 } }, KT_PER = 8, KT_PERB = 20;
-  var KT_KOL = [['masu', 'ます'], ['kanji', 'Kanji'], ['kamus', 'Kamus'], ['te', 'て'], ['ta', 'た'], ['nai', 'ない'], ['maksud', 'Maksud'], ['syarat', 'Syarat'], ['potensial', 'Potensial']];
+  var kt = { q: '', urut: 'abjad', hal: { 1: 0, 2: 0, 3: 0, b: 0, s: 0 }, per: { 1: 20, 2: 20, 3: 20, b: 20, s: 15 }, buka: {} }, KT_OPSI = [10, 20, 40, 60, 100];
+  try { var kp = JSON.parse(localStorage.getItem('kisi-kt-per') || '{}'); Object.keys(kt.per).forEach(function(k){ if (KT_OPSI.indexOf(kp[k]) >= 0) kt.per[k] = kp[k]; }); } catch(e){}
+  var KT_KOL = [['masu', 'ます'], ['arti', 'Arti'], ['kanji', 'Kanji'], ['kamus', 'Kamus'], ['te', 'て'], ['ta', 'た'], ['nai', 'ない'], ['maksud', 'Maksud'], ['syarat', 'Syarat'], ['potensial', 'Potensial']];
   function ktK(){ return md.bidang === '宿泊' ? window.KATA_HOTEL : window.KATA_JFT; }
   function ktT(x){ return window.KN ? KN.t(x) : x; }
   function ktCocok(teks){
@@ -3433,23 +3442,26 @@ body.ovl-open{overflow:hidden}
     var h = /^[a-z\s]+$/.test(q) ? mdHira(q) : '';
     return teks.indexOf(q) > -1 || (h && teks.indexOf(h) > -1);
   }
-  function ktPager(kunciHal, total, per){
-    var n = Math.max(1, Math.ceil(total / per)), h = Math.min(kt.hal[kunciHal], n - 1); kt.hal[kunciHal] = h;
-    if (n < 2) return '';
-    return '<div class="kt-pg" data-g="' + kunciHal + '"><button type="button" data-d="-1"' + (h === 0 ? ' disabled' : '') + ' aria-label="' + esc(ktT('Halaman sebelumnya')) + '">‹</button>'
+  function ktPager(kunciHal, total){
+    var per = kt.per[kunciHal], n = Math.max(1, Math.ceil(total / per)), h = Math.min(kt.hal[kunciHal], n - 1); kt.hal[kunciHal] = h;
+    if (total <= KT_OPSI[0]) return '';
+    var dari = h * per + 1, ke = Math.min(total, (h + 1) * per);
+    var sel = '<label class="kt-per"><span>' + esc(ktT('Tampil')) + '</span><select aria-label="' + esc(ktT('Baris per halaman')) + '">' + KT_OPSI.map(function(o){ return '<option value="' + o + '"' + (o === per ? ' selected' : '') + '>' + o + '</option>'; }).join('') + '</select></label>';
+    var pg = n < 2 ? '' : '<div class="kt-pn"><button type="button" data-d="-1"' + (h === 0 ? ' disabled' : '') + ' aria-label="' + esc(ktT('Halaman sebelumnya')) + '">‹</button>'
       + '<label class="kt-go"><input type="number" inputmode="numeric" min="1" max="' + n + '" value="' + (h + 1) + '" aria-label="' + esc(ktT('Lompat ke halaman')) + '"><span>/ ' + n + '</span></label><button type="button" data-d="1"' + (h >= n - 1 ? ' disabled' : '') + ' aria-label="' + esc(ktT('Halaman berikutnya')) + '">›</button></div>';
+    return '<div class="kt-pg" data-g="' + kunciHal + '"><span class="kt-rng">' + dari + '–' + ke + ' / ' + total + '</span>' + sel + pg + '</div>';
   }
   /* Kosakata bidang SSW bagi pemilik akses: pencarian + daftar semua istilah bab yang terbuka, berhalaman (KS_PER per halaman) */
-  var KS_PER = 15, ksData = [];
+  var ksData = [];
   function ksPaint(){
     var CHEV = '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>', a = ksData.filter(function(x){ return ktCocok(x.slice(0, 4).join(' ').toLowerCase()); });
-    var h = Math.min(kt.hal.s, Math.max(0, Math.ceil(a.length / KS_PER) - 1)); kt.hal.s = h;
+    var KS_PER = kt.per.s, h = Math.min(kt.hal.s, Math.max(0, Math.ceil(a.length / KS_PER) - 1)); kt.hal.s = h;
     var el = document.getElementById('ks-list');
     el.innerHTML = a.length ? '<ul class="md-klist" data-no-i18n>' + a.slice(h * KS_PER, (h + 1) * KS_PER).map(function(x){
       var ex = String(x[4] || '').split('|');
       return '<li><details><summary><span class="w" lang="ja">' + mdWord(x) + '</span><span class="m">' + esc(x[2]) + '</span>' + CHEV + '</summary>'
         + '<div class="md-kmore"><p class="x">' + esc(x[3]) + '</p>' + (ex[0] ? '<p class="ex"><span lang="ja">' + vkFuri(ex[0]) + '</span><span>' + esc(ex[1] || '') + '</span></p>' : '') + '</div></details></li>';
-    }).join('') + '</ul>' + ktPager('s', a.length, KS_PER) : '<p class="md-muted">' + esc(ktT('Tidak ketemu. Coba ejaan lain.')) + '</p>';
+    }).join('') + '</ul>' + ktPager('s', a.length) : '<p class="md-muted">' + esc(ktT('Tidak ketemu. Coba ejaan lain.')) + '</p>';
     document.getElementById('ks-n').textContent = a.length;
   }
   function ksTampil(buka){
@@ -3467,27 +3479,29 @@ body.ovl-open{overflow:hidden}
     var kk = K.kk.filter(function(x){ return ktCocok(x.slice(1).join(' ').toLowerCase()); });
     var kb = K.kb.filter(function(x){ return ktCocok(x.join(' ').toLowerCase()); });
     var h = '', GR = ['', 'I', 'II', 'III'];
+    var CH = '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>', cari = !!kt.q.trim();
+    function det(g, judul, jumlah, isi){ return '<details class="kt-grp kt-det" data-k="' + g + '"' + (cari || kt.buka[g] ? ' open' : '') + '><summary><span class="kt-h">' + judul + ' <small>' + jumlah + '</small></span>' + CH + '</summary><div class="kt-body">' + isi + '</div></details>'; }
     [1, 2, 3].forEach(function(g){
-      var all = kk.filter(function(x){ return x[0] === g; }), a = Math.min(kt.hal[g], Math.max(0, Math.ceil(all.length / KT_PER) - 1)); kt.hal[g] = a;
-      var rows = all.slice(a * KT_PER, (a + 1) * KT_PER);
-      h += '<div class="kt-grp"><h3 class="kt-h">' + esc(ktT('Kelompok')) + ' ' + GR[g] + ' <small>' + all.length + '</small></h3>';
-      if (!all.length){ h += '<p class="md-muted">' + esc(ktT('Tidak ketemu. Coba ejaan lain.')) + '</p></div>'; return; }
-      h += '<div class="kt-scroll" tabindex="0" role="region" aria-label="' + esc(ktT('Kelompok')) + ' ' + GR[g] + '"><table class="kt-tb" data-no-i18n><thead><tr>' + KT_KOL.map(function(c, i){ return '<th scope="col"' + (i === 0 ? ' class="kt-1"' : '') + '>' + esc(c[1]) + '</th>'; }).join('') + '</tr></thead><tbody>'
+      var all = kk.filter(function(x){ return x[0] === g; }), per = kt.per[g], a = Math.min(kt.hal[g], Math.max(0, Math.ceil(all.length / per) - 1)); kt.hal[g] = a;
+      var rows = all.slice(a * per, (a + 1) * per), isi;
+      if (!all.length) isi = '<p class="md-muted">' + esc(ktT('Tidak ketemu. Coba ejaan lain.')) + '</p>';
+      else isi = '<div class="kt-scroll" tabindex="0" role="region" aria-label="' + esc(ktT('Kelompok')) + ' ' + GR[g] + '"><table class="kt-tb" data-no-i18n><thead><tr>' + KT_KOL.map(function(c, i){ return '<th scope="col"' + (i === 0 ? ' class="kt-1"' : '') + '>' + esc(c[1]) + '</th>'; }).join('') + '</tr></thead><tbody>'
         + rows.map(function(x){
-          return '<tr><th scope="row" class="kt-1" lang="ja"><b>' + esc(x[4]) + '</b></th><td lang="ja">' + (x[1] !== x[2] ? esc(x[1]) : '–') + '</td>'
+          return '<tr><th scope="row" class="kt-1" lang="ja"><b>' + esc(x[4]) + '</b></th><td class="kt-ar">' + esc(x[3]) + '</td><td lang="ja">' + (x[1] !== x[2] ? esc(x[1]) : '–') + '</td>'
             + x.slice(5).map(function(f){ return '<td lang="ja">' + (f ? esc(f) : '–') + '</td>'; }).join('') + '</tr>';
-        }).join('') + '</tbody></table></div>' + ktPager(g, all.length, KT_PER) + '</div>';
+        }).join('') + '</tbody></table></div>' + ktPager(g, all.length);
+      h += det(g, esc(ktT('Kelompok')) + ' ' + GR[g], all.length, isi);
     });
     var el = document.getElementById('kt-kerja'); el.innerHTML = h;
     kb = kb.slice().sort(function(a, b){ return kt.urut === 'abjad' ? a[2].localeCompare(b[2], 'id') : a[0].localeCompare(b[0], 'ja'); });
-    var ab = Math.min(kt.hal.b, Math.max(0, Math.ceil(kb.length / KT_PERB) - 1)); kt.hal.b = ab;
-    var hb = kb.length ? '<ul class="kt-nl" data-no-i18n>' + kb.slice(ab * KT_PERB, (ab + 1) * KT_PERB).map(function(x){
+    var pb = kt.per.b, ab = Math.min(kt.hal.b, Math.max(0, Math.ceil(kb.length / pb) - 1)); kt.hal.b = ab;
+    var hb = '<div class="kt-urut" id="kt-urut" role="group" aria-label="' + esc(ktT('Urutkan')) + '"><button type="button" data-u="abjad" aria-pressed="' + (kt.urut === 'abjad') + '">' + esc(ktT('Abjad A–Z')) + '</button><button type="button" data-u="bacaan" aria-pressed="' + (kt.urut !== 'abjad') + '">' + esc(ktT('Bacaan あいう')) + '</button></div>'
+      + (kb.length ? '<ul class="kt-nl" data-no-i18n>' + kb.slice(ab * pb, (ab + 1) * pb).map(function(x){
       return '<li><span class="w" lang="ja"><b>' + esc(x[1] || x[0]) + '</b>' + (x[1] ? '<small>' + esc(x[0]) + '</small>' : '') + '</span><span class="m">' + esc(x[2]) + '</span></li>';
-    }).join('') + '</ul>' + ktPager('b', kb.length, KT_PERB) : '<p class="md-muted">' + esc(ktT('Tidak ketemu. Coba ejaan lain.')) + '</p>';
-    document.getElementById('kt-benda').innerHTML = hb;
+    }).join('') + '</ul>' + ktPager('b', kb.length) : '<p class="md-muted">' + esc(ktT('Tidak ketemu. Coba ejaan lain.')) + '</p>');
+    document.getElementById('kt-benda').innerHTML = det('b', esc(ktT('Semua kata benda')), kb.length, hb);
     document.getElementById('kt-n-kerja').textContent = kk.length;
     document.getElementById('kt-n-benda').textContent = kb.length;
-    document.querySelectorAll('#kt-urut button').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-u') === kt.urut); });
   }
   function ktTampil(){
     var box = document.getElementById('mg-list'), kunci = document.querySelector('#modulgh .vk-lock'); if (kunci) kunci.hidden = true;
@@ -3498,9 +3512,8 @@ body.ovl-open{overflow:hidden}
       box.innerHTML = '<div class="kt-wrap">'
         + '<input type="search" class="kt-q" id="kt-q" value="' + esc(kt.q) + '" placeholder="' + esc(ktT('Cari kata, bacaan, atau arti')) + '" aria-label="' + esc(ktT('Cari kata, bacaan, atau arti')) + '" autocomplete="off">'
         + '<section class="panel kt-card"><h2 class="section-title">' + esc(ktT('Kata kerja')) + ' <small id="kt-n-kerja"></small></h2>'
-        + '<p class="md-hint">' + esc(ktT('Bentuk ます jadi acuan. Geser tabel ke samping.')) + '</p><div id="kt-kerja"></div></section>'
+        + '<p class="md-hint">' + esc(ktT('Ketuk kelompok untuk membuka tabel. Geser tabel ke samping.')) + '</p><div id="kt-kerja"></div></section>'
         + '<section class="panel kt-card"><h2 class="section-title">' + esc(ktT('Kata benda')) + ' <small id="kt-n-benda"></small></h2>'
-        + '<div class="kt-urut" id="kt-urut" role="group" aria-label="' + esc(ktT('Urutkan')) + '"><button type="button" data-u="abjad" aria-pressed="true">' + esc(ktT('Abjad A–Z')) + '</button><button type="button" data-u="bacaan" aria-pressed="false">' + esc(ktT('Bacaan あいう')) + '</button></div>'
         + '<div id="kt-benda"></div></section></div>';
       ktPaint();
     };
@@ -3514,14 +3527,22 @@ body.ovl-open{overflow:hidden}
     kt.q = e.target.value; kt.hal = { 1: 0, 2: 0, 3: 0, b: 0, s: 0 }; ktPaint();
   });
   document.getElementById('mg-list').addEventListener('change', function(e){
+    var pg = e.target.closest('.kt-pg'); if (!pg) return;
+    var g = pg.getAttribute('data-g');
+    if (e.target.tagName === 'SELECT'){
+      kt.per[g] = +e.target.value; kt.hal[g] = 0;
+      try { localStorage.setItem('kisi-kt-per', JSON.stringify(kt.per)); } catch(err){}
+      return ktPaint();
+    }
     if (!e.target.closest('.kt-go')) return;
-    var g = e.target.closest('.kt-pg').getAttribute('data-g'), v = parseInt(e.target.value, 10);
+    var v = parseInt(e.target.value, 10);
     if (isNaN(v)) v = kt.hal[g] + 1;
     kt.hal[g] = Math.max(0, Math.min(+e.target.max - 1, v - 1)); ktPaint();
   });
+  document.getElementById('mg-list').addEventListener('toggle', function(e){ var d = e.target; if (d.classList && d.classList.contains('kt-det') && !kt.q.trim()) kt.buka[d.getAttribute('data-k')] = d.open; }, true);
   document.getElementById('mg-list').addEventListener('click', function(e){
-    var pg = e.target.closest('.kt-pg button'), u = e.target.closest('#kt-urut button');
-    if (pg){ var g = pg.parentNode.getAttribute('data-g'); kt.hal[g] += +pg.getAttribute('data-d'); ktPaint(); }
+    var pg = e.target.closest('.kt-pn button'), u = e.target.closest('#kt-urut button');
+    if (pg){ var g = pg.closest('.kt-pg').getAttribute('data-g'); kt.hal[g] += +pg.getAttribute('data-d'); ktPaint(); }
     else if (u){ kt.urut = u.getAttribute('data-u'); kt.hal.b = 0; ktPaint(); }
   });
   /* furigana hidup/mati di semua halaman modul (disimpan di perangkat) */
