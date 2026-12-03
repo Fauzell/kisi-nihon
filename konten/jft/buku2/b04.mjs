@@ -1,0 +1,78 @@
+/* Buku 2 · bentuk biasa, syarat, potensial, maksud, pasif, kausatif, hormat. PERLU DICEK. */
+export default [
+{ k:'B15', j:'Pendapat, kabar, dan dugaan', t:'Kamu bisa menyampaikan pendapat, kutipan, dan dugaan dengan bentuk biasa.', topik:'〜と思います · 〜と言います · 〜でしょう · 〜かもしれません', perlu:['A7'],
+  kata:['思う','言う','大丈夫','雪','先生','忙しい'],
+  poin:['**[bentuk biasa]と思{おも}います** = saya kira .... **〜と言{い}います** = (dia) mengatakan bahwa ....','**〜でしょう** = mungkin / bukan? **〜かもしれません** = mungkin saja ....','Bentuk biasa = kata kerja, kata sifat, dan kata benda dalam bentuk tidak sopan (行く, 高い, 学生{がくせい}だ).'],
+  pola:[
+   ['[bentuk biasa] + と 思{おも}います','Saya kira ....',[['明日{あした}は雨{あめ}が降{ふ}ると思{おも}います。','Saya kira besok hujan.'],['この仕事{しごと}は大変{たいへん}だと思{おも}います。','Saya kira pekerjaan ini berat.']],'Kata benda / sifat-な memakai だ sebelum と.'],
+   ['[bentuk biasa] + と 言{い}います','Mengatakan bahwa ....',[['田中{たなか}さんは明日{あした}来{く}ると言{い}いました。','Pak Tanaka bilang akan datang besok.']]],
+   ['[bentuk biasa] + でしょう / かもしれません','Mungkin ... / bisa jadi ....',[['明日{あした}は雪{ゆき}が降{ふ}るかもしれません。','Besok mungkin turun salju.'],['あの人{ひと}は先生{せんせい}でしょう。','Orang itu mungkin guru.']],'かもしれません lebih lemah dari でしょう.'],
+  ],
+  sit:{tanya:'Terjemahkan ke bahasa Jepang: "Saya kira pekerjaan ini berat. Atasan bilang besok mungkin turun hujan." Pakai: 〜と思います · 〜と言いました · 〜かもしれません.',jawab:'この仕事{しごと}は大変{たいへん}だと思{おも}います。上司{じょうし}は明日{あした}は雨{あめ}が降{ふ}るかもしれないと言{い}いました。',alasan:'Pendapat: と思います. Kutipan: と言いました. Dugaan: かもしれない.',kalimat:'Saya kira pekerjaan ini berat. Atasan bilang besok mungkin turun hujan.',petunjuk:'〜と思います · 〜と言いました · 〜かもしれません',kata:[['大変{たいへん}','berat, repot'],['上司{じょうし}','atasan'],['雨{あめ}','hujan']]},
+  cek:[['明日{あした}は 雨{あめ}が 降{ふ}ると 思{おも}います。',true,'Biasa + と思います.','Saya kira besok hujan.'],['彼{かれ}は 来{こ}ないかも しれません。',true,'ない + かもしれません.','Dia mungkin tidak datang.'],['この 仕事{しごと}は 大変{たいへん}ですと 思{おも}います。',false,'Sebelum と pakai bentuk biasa: 大変だと.','Saya kira ini berat.'],['先生{せんせい}は 来週{らいしゅう} 行{い}くと 言{い}いました。',true,'Biasa + と言いました.','Guru bilang akan pergi minggu depan.']],
+  ringkas:['Bentuk biasa + と思います = saya kira; + と言います = mengatakan bahwa.','+ でしょう / かもしれません = mungkin.','Kata benda dan sifat-な memakai だ.'] },
+
+{ k:'B16', j:'Kabar, kesan, alasan, dan kontras', t:'Kamu bisa menyampaikan kabar, kesan, alasan, dan "padahal" dengan bentuk biasa.', topik:'〜そうです (kabar) · 〜ようです · 〜んです · 〜ので · 〜のに · 〜ため', perlu:['A7','B15'],
+  kata:['遅れる','事故','用事','約束','台風','止まる'],
+  poin:['**[biasa]そうです** = katanya ... (kabar). **〜ようです** = rupanya ... (dugaan dari petunjuk).','**〜んです** = penjelasan alasan. **〜ので / 〜ため** = karena .... **〜のに** = padahal ....','Awas **そう**: ます- + そう = tampaknya akan; biasa + そう = katanya.'],
+  pola:[
+   ['[biasa] + そうです / ようです','Katanya .... / Rupanya ....',[['明日{あした}は雨{あめ}が降{ふ}るそうです。','Katanya besok hujan.'],['外{そと}は雨{あめ}が降{ふ}っているようです。','Sepertinya di luar hujan.']]],
+   ['[biasa] + んです','Soalnya ... (penjelasan).',[['どうして遅{おく}れたんですか。','Mengapa terlambat?'],['電車{でんしゃ}が遅{おく}れたんです。','Soalnya keretanya terlambat.']]],
+   ['[biasa] + ので / ため','Karena ....',[['雨{あめ}が降{ふ}っているので、出{で}かけません。','Karena hujan, saya tidak keluar.'],['台風{たいふう}が来{き}たため、電車{でんしゃ}が止{と}まりました。','Karena topan, kereta berhenti.']],'ので lebih lembut dari から; ため lebih resmi.'],
+   ['[biasa] + のに','Padahal ....',[['約束{やくそく}したのに、彼{かれ}は来{き}ませんでした。','Padahal sudah berjanji, dia tidak datang.']]],
+  ],
+  sit:{tanya:'Terjemahkan ke bahasa Jepang: "Maaf, saya terlambat. Soalnya keretanya berhenti karena kecelakaan." Pakai: 〜んです · 〜ため.',jawab:'すみません、遅{おく}れました。事故{じこ}のため、電車{でんしゃ}が止{と}まったんです。',alasan:'Alasan: ため. Penjelasan: んです.',kalimat:'Maaf, saya terlambat. Soalnya keretanya berhenti karena kecelakaan.',petunjuk:'〜ため · 〜んです',kata:[['遅{おく}れます','terlambat'],['事故{じこ}','kecelakaan'],['止{と}まります','berhenti']]},
+  cek:[['明日{あした}は 雨{あめ}が 降{ふ}るそうです。',true,'Biasa + そうです = katanya.','Katanya besok hujan.'],['雨{あめ}が 降{ふ}りそうです。',true,'ます- + そうです = tampaknya.','Tampaknya akan hujan.'],['約束{やくそく}したのに、彼{かれ}は 来{き}ました。',false,'のに = padahal; hasilnya harus berlawanan (来ませんでした).','Padahal berjanji, dia datang.'],['用事{ようじ}が あるので、先{さき}に 帰{かえ}ります。',true,'ので = karena.','Karena ada urusan, saya pulang dulu.']],
+  ringkas:['Biasa + そうです = katanya; ます- + そうです = tampaknya.','ので / ため = karena; んです = penjelasan.','のに = padahal.'] },
+
+{ k:'B17', j:'Syarat dan sekalipun', t:'Kamu bisa membedakan 〜ば, 〜たら, 〜なら, dan 〜ても dalam kalimat.', topik:'〜ば · 〜たら · 〜なら · 〜ても', perlu:['A10','B7'],
+  kata:['時間','安い','暇','手伝う','試合'],
+  poin:['**〜ば** = kalau (syarat umum). **〜たら** = kalau / setelah. **〜なら** = kalau memang (menanggapi).','**〜ても** = sekalipun .... Pakai untuk "tetap".','Kalau ragu, 〜たら paling aman untuk percakapan sehari-hari.'],
+  pola:[
+   ['[ば] / [た + ら]','Kalau ....',[['時間{じかん}があれば、行{い}きます。','Kalau ada waktu, saya pergi.'],['家{いえ}に帰{かえ}ったら、電話{でんわ}します。','Setelah pulang, saya telepon.']]],
+   ['[biasa] + なら','Kalau memang ... (menanggapi lawan bicara).',[['日本{にほん}へ行{い}くなら、京都{きょうと}がいいです。','Kalau ke Jepang, Kyoto bagus.']]],
+   ['[bentuk て] + も','Sekalipun ....',[['雨{あめ}が降{ふ}っても、試合{しあい}をします。','Sekalipun hujan, pertandingan jalan.'],['高{たか}くても、買{か}います。','Sekalipun mahal, saya beli.']]],
+  ],
+  sit:{tanya:'Terjemahkan ke bahasa Jepang: "Kalau ada waktu, tolong bantu saya. Sekalipun hujan, saya tetap pergi." Pakai: 〜ば · 〜ても.',jawab:'時間{じかん}があれば、手伝{てつだ}ってください。雨{あめ}が降{ふ}っても、行{い}きます。',alasan:'Kalau: ば. Sekalipun: ても.',kalimat:'Kalau ada waktu, tolong bantu saya. Sekalipun hujan, saya tetap pergi.',petunjuk:'〜ば · 〜ても',kata:[['時間{じかん}','waktu'],['手伝{てつだ}います','membantu'],['雨{あめ}','hujan']]},
+  cek:[['時間{じかん}が あれば、行{い}きます。',true,'ば = kalau.','Kalau ada waktu, pergi.'],['雨{あめ}が 降{ふ}っても、試合{しあい}を します。',true,'ても = sekalipun.','Sekalipun hujan, tetap bertanding.'],['安{やす}くたら、買{か}います。',false,'Sifat-い + ば / かったら: 安ければ.','Kalau murah, saya beli.'],['日本{にほん}へ 行{い}くなら、京都{きょうと}が いいです。',true,'なら = kalau memang.','Kalau ke Jepang, Kyoto bagus.']],
+  ringkas:['ば / たら = kalau; なら = kalau memang.','て + も = sekalipun.','Percakapan sehari-hari: たら paling aman.'] },
+
+{ k:'B18', j:'Bisa dan ajakan (potensial, maksud)', t:'Kamu bisa memakai bentuk potensial untuk kemampuan dan bentuk maksud untuk ajakan dan rencana.', topik:'bentuk potensial · 〜ようになります · bentuk maksud · 〜ようと思います · 〜ようか', perlu:['A8','A9'],
+  kata:['できる','話す','作る','見える','聞こえる','将来'],
+  poin:['**Bentuk potensial** = bisa. **〜ようになりました** = jadi bisa.','**Bentuk maksud** (行{い}こう) = ayo / akan. **〜ようと思{おも}います** = berniat; **〜ようと思っています** = sudah berencana.','**〜ようか** = bagaimana kalau kita ...?'],
+  pola:[
+   ['[bentuk potensial]','Bisa ....',[['私{わたし}は日本語{にほんご}が話{はな}せます。','Saya bisa berbahasa Jepang.'],['この店{みせ}で魚{さかな}が買{か}えます。','Ikan bisa dibeli di toko ini.']]],
+   ['[bentuk maksud]','Ayo ... / akan ....',[['もう帰{かえ}ろう。','Ayo pulang.'],['一緒{いっしょ}に昼{ひる}ご飯{はん}を食{た}べよう。','Ayo makan siang bersama.']]],
+   ['[bentuk maksud] + と 思{おも}います / と 思{おも}っています','Berniat .... / Sudah berencana ....',[['来年{らいねん}、日本{にほん}へ行{い}こうと思{おも}います。','Saya berniat ke Jepang tahun depan.'],['将来{しょうらい}、自分{じぶん}の店{みせ}を開{ひら}こうと思{おも}っています。','Saya berencana membuka toko sendiri.']],'と思っています = rencana yang sudah lama dipikirkan.'],
+   ['[bentuk maksud] + か','Bagaimana kalau ...?',[['ちょっと休{やす}もうか。','Bagaimana kalau istirahat sebentar?']]],
+  ],
+  sit:{tanya:'Terjemahkan ke bahasa Jepang: "Saya bisa berbicara bahasa Jepang. Saya berencana membuka toko sendiri di masa depan." Pakai: 〜ます (potensial) · 〜ようと思っています.',jawab:'日本語{にほんご}が話{はな}せます。将来{しょうらい}、自分{じぶん}の店{みせ}を開{ひら}こうと思{おも}っています。',alasan:'Bisa: bentuk potensial. Rencana: ようと思っています.',kalimat:'Saya bisa berbicara bahasa Jepang. Saya berencana membuka toko sendiri di masa depan.',petunjuk:'bentuk potensial · 〜ようと思っています',kata:[['話{はな}せます','bisa bicara'],['将来{しょうらい}','masa depan'],['店{みせ}','toko']]},
+  cek:[['日本語{にほんご}が 話{はな}せます。',true,'Potensial 話せる.','Bisa berbahasa Jepang.'],['もう 帰{かえ}ろう。',true,'Bentuk maksud 帰ろう.','Ayo pulang.'],['来年{らいねん}、日本{にほん}へ 行{い}きよう と 思{おも}います。',false,'Maksud 行く → 行こう.','Berniat ke Jepang tahun depan.'],['漢字{かんじ}が 読{よ}める ように なりました。',true,'ようになりました = jadi bisa.','Sudah bisa membaca kanji.']],
+  ringkas:['Potensial = bisa; ようになりました = jadi bisa.','Bentuk maksud = ayo / akan; + と思います = berniat.','Bentuk maksud + か = bagaimana kalau ...?'] },
+
+{ k:'B19', j:'Dikenai dan disuruh (pasif, kausatif)', t:'Kamu bisa membedakan kalimat pasif (dikenai tindakan) dan kausatif (menyuruh / mengizinkan).', topik:'bentuk pasif · 〜で作られます · bentuk kausatif · 〜させていただけませんか', perlu:['A11','B4'],
+  kata:['叱る','褒める','建てる','早退','休む','会議室'],
+  poin:['**Pasif**: pelaku pakai に. 私{わたし}は先生{せんせい}にほめられました = saya dipuji guru.','**Benda dikenai tindakan**: この建物{たてもの}は建{た}てられました (bangunan ini dibangun).','**Kausatif**: A は B を / に 〜させます = A menyuruh / membiarkan B. **〜させていただけませんか** = bolehkah saya ...? (meminta izin).'],
+  pola:[
+   ['[bentuk pasif]','Dikenai ... (oleh).',[['私{わたし}は先生{せんせい}にほめられました。','Saya dipuji guru.'],['この建物{たてもの}は200年{ねん}前{まえ}に建{た}てられました。','Bangunan ini dibangun 200 tahun lalu.']]],
+   ['[benda] + から / で + 作{つく}られます','Dibuat dari ....',[['ワインはぶどうから作{つく}られます。','Anggur dibuat dari buah anggur.']],'から = bahan berubah wujud; で = bahan masih terlihat.'],
+   ['[bentuk kausatif]','Menyuruh / membiarkan ....',[['母{はは}は子{こ}どもに野菜{やさい}を食{た}べさせました。','Ibu menyuruh anak makan sayur.']]],
+   ['[kausatif て] + いただけませんか','Bolehkah saya ...?',[['今日{きょう}は早退{そうたい}させていただけませんか。','Bolehkah saya pulang lebih awal hari ini?'],['少{すこ}し休{やす}ませていただけませんか。','Bolehkah saya istirahat sebentar?']],'Dipakai ke atasan; sangat sopan.'],
+  ],
+  sit:{tanya:'Terjemahkan ke bahasa Jepang (ke atasan): "Maaf, bolehkah saya pulang lebih awal hari ini?" Pakai: 〜させていただけませんか.',jawab:'すみません、今日{きょう}は早退{そうたい}させていただけませんか。',alasan:'Meminta izin ke atasan: kausatif て + いただけませんか.',kalimat:'Maaf, bolehkah saya pulang lebih awal hari ini?',petunjuk:'〜させていただけませんか',kata:[['早退{そうたい}','pulang lebih awal'],['上司{じょうし}','atasan']]},
+  cek:[['私{わたし}は 先生{せんせい}に ほめられました。',true,'Pasif: pelaku pakai に.','Saya dipuji guru.'],['母{はは}は 子{こ}どもに 野菜{やさい}を 食{た}べさせました。',true,'Kausatif = menyuruh.','Ibu menyuruh anak makan sayur.'],['少{すこ}し 休{やす}ませて いただけませんか。',true,'Meminta izin: kausatif て いただけませんか.','Bolehkah saya istirahat sebentar?'],['この 建物{たてもの}は 200年{ねん}前{まえ}に 建{た}てました。',false,'Benda dikenai tindakan: 建てられました.','Bangunan ini dibangun 200 tahun lalu.']],
+  ringkas:['Pasif = dikenai (pelaku に); kausatif = menyuruh / mengizinkan.','Bahan: から (berubah) / で (tetap).','させていただけませんか = bolehkah saya ...?'] },
+
+{ k:'B20', j:'Bahasa hormat, perintah, dan larangan keras', t:'Kamu bisa mengenali bentuk hormat dan merendah, serta perintah dan larangan keras yang sering kamu dengar.', topik:'お〜になります · お〜します · kata kerja khusus · bentuk perintah · 〜な', perlu:['A11','B1'],
+  kata:['社長','案内','持つ'],
+  poin:['**お + ます- + になります** = hormat untuk orang yang dihormati. **お + ます- + します** = merendah (tindakan saya).','**Kata khusus**: いらっしゃいます (datang/ada), 召{め}し上{あ}がります (makan), 申{もう}します (berkata, saya), 伺{うかが}います (datang, saya).','**Perintah** (早{はや}く来{こ}い) dan **larangan** (入{はい}るな) kasar. Kamu cukup mengenalinya (rambu, atasan marah).'],
+  pola:[
+   ['お + [ます-] + に なります (hormat)','Tindakan orang yang dihormati.',[['社長{しゃちょう}はもうお帰{かえ}りになりました。','Direktur sudah pulang.']]],
+   ['お + [ます-] + します (merendah)','Tindakan saya.',[['私{わたし}がお持{も}ちします。','Saya yang akan membawakan.'],['私{わたし}がご案内{あんない}します。','Saya yang akan mengantar.']]],
+   ['Kata kerja khusus','Pengganti kata biasa.',[['先生{せんせい}はいらっしゃいます。','Guru datang / ada.'],['私{わたし}が申{もう}します。','Saya yang menyampaikan.']]],
+   ['[perintah] / [kamus] + な','Lakukan! / Jangan!',[['早{はや}く来{こ}い。','Cepat datang!'],['ここに入{はい}るな。','Jangan masuk ke sini!']],'Kasar. Kenali saja; jangan dipakai ke orang lain.'],
+  ],
+  sit:{tanya:'Terjemahkan ke bahasa Jepang (ke tamu): "Pak Direktur sudah pulang. Saya yang akan mengantar Anda." Pakai: お〜になります · お〜します.',jawab:'社長{しゃちょう}はもうお帰{かえ}りになりました。私{わたし}がご案内{あんない}します。',alasan:'Orang dihormati: おになります. Tindakan saya: おします / ご〜します.',kalimat:'Pak Direktur sudah pulang. Saya yang akan mengantar Anda.',petunjuk:'お〜になります · お〜します',kata:[['社長{しゃちょう}','direktur'],['案内{あんない}','mengantar, memandu'],['お客様{きゃくさま}','tamu']]},
+  cek:[['社長{しゃちょう}は もう お帰{かえ}りに なりました。',true,'お + ます- + になります.','Direktur sudah pulang.'],['私{わたし}が お持{も}ちに なります。',false,'Tindakan saya = お持ちします.','Saya yang bawakan.'],['先生{せんせい}は 来{き}ます。(ke tamu: sopan sekali)',false,'Hormat: いらっしゃいます.','Guru datang.'],['ここに 入{はい}るな。',true,'Larangan keras bentuk kamus + な.','Jangan masuk.']],
+  ringkas:['お〜になります = hormat; お〜します = merendah.','Kata khusus: いらっしゃる, 召し上がる, 申す, 伺う.','Perintah dan 〜な kasar; cukup dikenali.'] },
+];
