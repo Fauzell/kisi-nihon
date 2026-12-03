@@ -6,6 +6,7 @@ export default [
   pola:[
    ['[kamus] + ことが できます','Bisa ....',[['日本語{にほんご}を話{はな}すことができます。','Saya bisa berbicara bahasa Jepang.'],['車{くるま}を運転{うんてん}することができます。','Saya bisa menyetir mobil.']]],
    ['[kamus] + こと (です)','Kegiatan jadi benda.',[['私{わたし}の趣味{しゅみ}は映画{えいが}を見{み}ることです。','Hobi saya menonton film.'],['私{わたし}の夢{ゆめ}は日本{にほん}で働{はたら}くことです。','Impian saya bekerja di Jepang.']]],
+   ['[kamus] + のは + [benda] です','Yang ... adalah ....',[['私{わたし}が好{す}きなのは、映画{えいが}を見{み}ることです。','Yang saya suka adalah menonton film.'],['私{わたし}が日本{にほん}へ来{き}たのは、勉強{べんきょう}するためです。','Saya datang ke Jepang untuk belajar.']],'Menekankan satu bagian kalimat.'],
    ['[kamus] + まえに','Sebelum ....',[['寝{ね}る前{まえ}に、歯{は}を磨{みが}きます。','Sebelum tidur, saya sikat gigi.']],'Walau kejadiannya lampau, kata kerja sebelum まえに tetap bentuk kamus.'],
    ['[kamus] + つもりです / 予定{よてい}です','Berniat ... / dijadwalkan ....',[['来年{らいねん}、日本{にほん}へ行{い}くつもりです。','Tahun depan saya berniat pergi ke Jepang.'],['会議{かいぎ}は3時{じ}に始{はじ}まる予定{よてい}です。','Rapat dijadwalkan mulai jam tiga.']]],
   ],

@@ -2420,12 +2420,12 @@
   },
   {
    "kode": "B1",
-   "judul": "Minta tolong dan minta izin",
-   "tujuan": "Kamu bisa meminta, mempersilakan, mengizinkan, dan melarang dengan bentuk て.",
+   "judul": "Bentuk て",
+   "tujuan": "Kamu bisa memakai bentuk て untuk meminta, mengizinkan, melarang, menyebut urutan, keadaan, memberi-menerima, sebab, dan \"sekalipun\".",
    "perlu": [
     "A3"
    ],
-   "topik": "〜てください · 〜てもいいです · 〜てはいけません",
+   "topik": "〜てください · 〜ています · 〜てもいいです · 〜てから · 〜てあげます · 〜てしまいます · 〜なくて · 〜ても",
    "pelajaran": [
     {
      "judul": "Minta tolong dan minta izin",
@@ -2559,19 +2559,7 @@
       "Makin halus: くれませんか → くださいませんか → いただけませんか.",
       "Ke atasan dan pelanggan pakai ていただけませんか."
      ]
-    }
-   ]
-  },
-  {
-   "kode": "B2",
-   "judul": "Sedang melakukan dan keadaan sekarang",
-   "tujuan": "Kamu bisa menyebut kegiatan yang sedang berlangsung dan keadaan akibat suatu tindakan dengan 〜ています dan 〜てあります.",
-   "perlu": [
-    "A3",
-    "B1"
-   ],
-   "topik": "〜ています · 〜てあります · 〜ていません · 〜てしまいます",
-   "pelajaran": [
+    },
     {
      "judul": "Sedang melakukan dan keadaan sekarang",
      "tujuan": "Kamu bisa menyebut kegiatan yang sedang berlangsung dan keadaan akibat suatu tindakan dengan 〜ています dan 〜てあります.",
@@ -2693,19 +2681,7 @@
       "て + あります = sengaja sudah dibuat, hasilnya terlihat.",
       "て + しまいます = selesai atau terlanjur."
      ]
-    }
-   ]
-  },
-  {
-   "kode": "B3",
-   "judul": "Urutan, persiapan, dan mencoba",
-   "tujuan": "Kamu bisa menyebut urutan kegiatan, persiapan, dan percobaan dengan 〜てから, 〜ておきます, 〜てみます, 〜てきます.",
-   "perlu": [
-    "A3",
-    "B2"
-   ],
-   "topik": "〜てから · 〜ておきます · 〜てみます · 〜てきます / 〜ていきます · 〜とおりに",
-   "pelajaran": [
+    },
     {
      "judul": "Urutan, persiapan, dan mencoba",
      "tujuan": "Kamu bisa menyebut urutan kegiatan, persiapan, dan percobaan dengan 〜てから, 〜ておきます, 〜てみます, 〜てきます.",
@@ -2835,19 +2811,7 @@
       "て + きます = pergi lalu kembali; て + いきます = pergi sambil membawa.",
       "て / た + とおりに = sesuai dengan ...."
      ]
-    }
-   ]
-  },
-  {
-   "kode": "B4",
-   "judul": "Memberi dan menerima bantuan",
-   "tujuan": "Kamu bisa menyebut siapa yang membantu siapa dengan 〜てあげます, 〜てもらいます, 〜てくれます.",
-   "perlu": [
-    "A3",
-    "B1"
-   ],
-   "topik": "〜てあげます · 〜てもらいます · 〜てくれます",
-   "pelajaran": [
+    },
     {
      "judul": "Memberi dan menerima bantuan",
      "tujuan": "Kamu bisa menyebut siapa yang membantu siapa dengan 〜てあげます, 〜てもらいます, 〜てくれます.",
@@ -2963,17 +2927,119 @@
       "Lihat dulu siapa yang bekerja.",
       "Ke atasan, hati-hati memakai あげます."
      ]
+    },
+    {
+     "judul": "Sebab dan sekalipun (なくて, ても)",
+     "tujuan": "Kamu bisa menyebut sebab perasaan dengan 〜なくて dan \"sekalipun\" dengan 〜ても.",
+     "istilah": [
+      "家族",
+      "疲れる",
+      "忙しい",
+      "雨",
+      "毎日",
+      "勉強"
+     ],
+     "poin": [
+      "**[bentuk ない → なくて]** = karena tidak ... (sebab yang berujung perasaan atau ketidakmampuan).",
+      "**[bentuk て]も** = sekalipun ...; bagian akhir tetap jalan.",
+      "Sifat-い: 〜くても (忙{いそが}しくても). Kata benda / sifat-な: 〜でも."
+     ],
+     "pola": [
+      {
+       "r": "[bentuk ない → なくて]",
+       "a": "Karena tidak ....",
+       "c": [
+        [
+         "家族{かぞく}に会{あ}えなくて、寂{さび}しいです。",
+         "Saya kesepian karena tidak bisa bertemu keluarga."
+        ],
+        [
+         "お金{かね}がなくて、買{か}えません。",
+         "Saya tidak bisa beli karena tidak punya uang."
+        ]
+       ],
+       "w": "Bagian akhir berisi perasaan atau keadaan, bukan perintah."
+      },
+      {
+       "r": "[bentuk て] + も",
+       "a": "Sekalipun ....",
+       "c": [
+        [
+         "雨{あめ}が降{ふ}っても、行{い}きます。",
+         "Sekalipun hujan, saya tetap pergi."
+        ],
+        [
+         "忙{いそが}しくても、毎日{まいにち}勉強{べんきょう}します。",
+         "Sekalipun sibuk, saya belajar tiap hari."
+        ]
+       ]
+      }
+     ],
+     "situasi": {
+      "tanya": "Terjemahkan ke bahasa Jepang: \"Saya capek karena tidak bisa tidur. Sekalipun sibuk, saya tetap belajar.\" Pakai: 〜なくて · 〜ても.",
+      "jawab": "寝{ね}られなくて、疲{つか}れました。忙{いそが}しくても、勉強{べんきょう}します。",
+      "alasan": "Sebab: なくて. Sekalipun: ても (sifat-い → くても).",
+      "terjemah": true,
+      "kalimat": "Saya capek karena tidak bisa tidur. Sekalipun sibuk, saya tetap belajar.",
+      "petunjuk": "〜なくて · 〜ても",
+      "kata": [
+       [
+        "寝{ね}られます",
+        "bisa tidur"
+       ],
+       [
+        "疲{つか}れます",
+        "capek"
+       ],
+       [
+        "忙{いそが}しい",
+        "sibuk"
+       ]
+      ]
+     },
+     "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
+     "cek": [
+      {
+       "q": "家族{かぞく}に 会{あ}えなくて、寂{さび}しいです。",
+       "a": true,
+       "why": "なくて = sebab perasaan.",
+       "maksud": "Kesepian karena tidak bisa bertemu keluarga."
+      },
+      {
+       "q": "雨{あめ}が 降{ふ}っても、行{い}きます。",
+       "a": true,
+       "why": "ても = sekalipun.",
+       "maksud": "Sekalipun hujan, tetap pergi."
+      },
+      {
+       "q": "忙{いそが}しいても、勉強{べんきょう}します。",
+       "a": false,
+       "why": "Sifat-い: 忙しくても.",
+       "maksud": "Sekalipun sibuk, tetap belajar."
+      },
+      {
+       "q": "お金{かね}が なくて、買{か}えません。",
+       "a": true,
+       "why": "なくて = karena tidak.",
+       "maksud": "Tidak bisa membeli karena tidak punya uang."
+      }
+     ],
+     "ringkas": [
+      "なくて = karena tidak (berujung perasaan / ketidakmampuan).",
+      "て + も = sekalipun.",
+      "Sifat-い → くても; kata benda / sifat-な → でも."
+     ]
     }
    ]
   },
   {
-   "kode": "B5",
-   "judul": "Pengalaman dan saran",
-   "tujuan": "Kamu bisa bercerita tentang pengalaman, daftar kegiatan, dan memberi saran dengan bentuk た.",
+   "kode": "B2",
+   "judul": "Bentuk た",
+   "tujuan": "Kamu bisa memakai bentuk た untuk pengalaman, saran, urutan waktu, keadaan, dan syarat (たら).",
    "perlu": [
     "A6"
    ],
-   "topik": "〜たことがあります · 〜たり〜たりします · 〜たほうがいいです",
+   "topik": "〜たことがあります · 〜たり〜たり · 〜たほうがいい · 〜たあとで · 〜たところ · 〜たら",
    "pelajaran": [
     {
      "judul": "Pengalaman dan saran",
@@ -3088,19 +3154,7 @@
       "たり、たり します = contoh kegiatan.",
       "た + ほうが いいです = sebaiknya."
      ]
-    }
-   ]
-  },
-  {
-   "kode": "B6",
-   "judul": "Setelah, tetap, dan baru saja",
-   "tujuan": "Kamu bisa menyebut urutan waktu dan keadaan dengan 〜たあとで, 〜たまま, 〜たところです, 〜たばかりです.",
-   "perlu": [
-    "A6",
-    "B5"
-   ],
-   "topik": "〜たあとで · 〜たまま · 〜たところです · 〜たばかりです",
-   "pelajaran": [
+    },
     {
      "judul": "Setelah, tetap, dan baru saja",
      "tujuan": "Kamu bisa menyebut urutan waktu dan keadaan dengan 〜たあとで, 〜たまま, 〜たところです, 〜たばかりです.",
@@ -3209,19 +3263,7 @@
       "た + ところです = baru saja (menit lalu).",
       "た + ばかりです = baru (perasaan)."
      ]
-    }
-   ]
-  },
-  {
-   "kode": "B7",
-   "judul": "Kalau, ketika, dan setelah (たら)",
-   "tujuan": "Kamu bisa menyebut syarat dan waktu dengan 〜たら, serta bertanya apa yang sebaiknya dilakukan.",
-   "perlu": [
-    "A6",
-    "B5"
-   ],
-   "topik": "〜たら · 〜たらいいですか · bentuk た + kata benda",
-   "pelajaran": [
+    },
     {
      "judul": "Kalau, ketika, dan setelah (たら)",
      "tujuan": "Kamu bisa menyebut syarat dan waktu dengan 〜たら, serta bertanya apa yang sebaiknya dilakukan.",
@@ -3338,13 +3380,13 @@
    ]
   },
   {
-   "kode": "B8",
-   "judul": "Harus, tidak perlu, dan jangan",
-   "tujuan": "Kamu bisa menyatakan kewajiban, tidak perlu, dan larangan dengan bentuk ない.",
+   "kode": "B3",
+   "judul": "Bentuk ない",
+   "tujuan": "Kamu bisa memakai bentuk ない untuk larangan, keharusan, tidak perlu, niat tidak, dan \"agar tidak\".",
    "perlu": [
     "A4"
    ],
-   "topik": "〜ないでください · 〜なければなりません · 〜なくてもいいです · 〜ないといけません",
+   "topik": "〜ないでください · 〜なければなりません · 〜なくてもいい · 〜ないように",
    "pelajaran": [
     {
      "judul": "Harus, tidak perlu, dan jangan",
@@ -3461,19 +3503,7 @@
       "ない + なければ なりません / ないと いけません = harus.",
       "ない + なくても いいです = tidak perlu."
      ]
-    }
-   ]
-  },
-  {
-   "kode": "B9",
-   "judul": "Niat, tanpa, dan agar tidak",
-   "tujuan": "Kamu bisa menyatakan niat tidak melakukan, melakukan tanpa ..., dan \"agar tidak ...\" dengan bentuk ない.",
-   "perlu": [
-    "A4",
-    "B8"
-   ],
-   "topik": "〜ないつもりです · 〜ないで · 〜ないほうがいいです · 〜ないように",
-   "pelajaran": [
+    },
     {
      "judul": "Niat, tanpa, dan agar tidak",
      "tujuan": "Kamu bisa menyatakan niat tidak melakukan, melakukan tanpa ..., dan \"agar tidak ...\" dengan bentuk ない.",
@@ -3593,13 +3623,13 @@
    ]
   },
   {
-   "kode": "B10",
-   "judul": "Bisa, hobi, dan rencana",
-   "tujuan": "Kamu bisa menyatakan kemampuan, hobi, \"sebelum ...\", niat, dan rencana dengan bentuk kamus.",
+   "kode": "B4",
+   "judul": "Bentuk kamus",
+   "tujuan": "Kamu bisa memakai bentuk kamus untuk kemampuan, hobi, \"sebelum\", niat, perubahan, tujuan, dan perkiraan.",
    "perlu": [
     "A5"
    ],
-   "topik": "〜ことができます · 〜こと · 〜まえに · 〜つもりです · 〜予定です",
+   "topik": "〜ことができます · 〜まえに · 〜つもり · 〜ようになります · 〜ために · 〜はず · 〜かどうか",
    "pelajaran": [
     {
      "judul": "Bisa, hobi, dan rencana",
@@ -3645,6 +3675,21 @@
          "Impian saya bekerja di Jepang."
         ]
        ]
+      },
+      {
+       "r": "[kamus] + のは + [benda] です",
+       "a": "Yang ... adalah ....",
+       "c": [
+        [
+         "私{わたし}が好{す}きなのは、映画{えいが}を見{み}ることです。",
+         "Yang saya suka adalah menonton film."
+        ],
+        [
+         "私{わたし}が日本{にほん}へ来{き}たのは、勉強{べんきょう}するためです。",
+         "Saya datang ke Jepang untuk belajar."
+        ]
+       ],
+       "w": "Menekankan satu bagian kalimat."
       },
       {
        "r": "[kamus] + まえに",
@@ -3730,19 +3775,7 @@
       "Kamus + まえに = sebelum.",
       "Kamus + つもり = niat; kamus + 予定 = jadwal."
      ]
-    }
-   ]
-  },
-  {
-   "kode": "B11",
-   "judul": "Berubah, berusaha, dan tujuan",
-   "tujuan": "Kamu bisa menyatakan perubahan, usaha, dan tujuan dengan 〜ようになります, 〜ようにします, 〜ために.",
-   "perlu": [
-    "A5",
-    "B10"
-   ],
-   "topik": "〜ようになります · 〜ようにします · 〜ために",
-   "pelajaran": [
+    },
     {
      "judul": "Berubah, berusaha, dan tujuan",
      "tujuan": "Kamu bisa menyatakan perubahan, usaha, dan tujuan dengan 〜ようになります, 〜ようにします, 〜ために.",
@@ -3857,19 +3890,7 @@
       "ようにします = berusaha membiasakan.",
       "ために = tujuan; kata kerja bentuk kamus."
      ]
-    }
-   ]
-  },
-  {
-   "kode": "B12",
-   "judul": "Akan, seharusnya, dan menanyakan",
-   "tujuan": "Kamu bisa menyebut \"tepat akan ...\", perkiraan, dan kalimat tanya yang dimasukkan dengan bentuk kamus.",
-   "perlu": [
-    "A5",
-    "B6"
-   ],
-   "topik": "〜ところです · 〜はずです · 〜てばかりいます · 〜か · 〜かどうか",
-   "pelajaran": [
+    },
     {
      "judul": "Akan, seharusnya, dan menanyakan",
      "tujuan": "Kamu bisa menyebut \"tepat akan ...\", perkiraan, dan kalimat tanya yang dimasukkan dengan bentuk kamus.",
@@ -3992,13 +4013,13 @@
    ]
   },
   {
-   "kode": "B13",
-   "judul": "Sambil, ingin, mudah, dan terlalu",
-   "tujuan": "Kamu bisa memakai bentuk ます (tanpa ます) untuk \"sambil\", \"pergi untuk ...\", \"ingin\", \"mudah/sulit\", \"terlalu\", \"kelihatannya\", dan \"cara\".",
+   "kode": "B5",
+   "judul": "Bentuk ます",
+   "tujuan": "Kamu bisa memakai bentuk ます (tanpa ます) untuk \"sambil\", \"pergi untuk\", \"ingin\", \"mudah / sulit\", \"terlalu\", dan \"cara\".",
    "perlu": [
     "A1"
    ],
-   "topik": "〜ながら · 〜に行きます · 〜たいです · 〜やすい / にくい · 〜すぎます · 〜そうです · 〜方",
+   "topik": "〜ながら · 〜に行きます · 〜たい · 〜やすい / にくい · 〜すぎる · 〜そうです · 〜方",
    "pelajaran": [
     {
      "judul": "Sambil, ingin, mudah, dan terlalu",
@@ -4140,145 +4161,13 @@
    ]
   },
   {
-   "kode": "B14",
-   "judul": "Ajakan, tawaran, dan kalimat sopan",
-   "tujuan": "Kamu bisa mengajak, menawarkan, dan membuat kalimat sopan dengan ましょう, ましょうか, ませんか, ません, ました.",
-   "perlu": [
-    "A1"
-   ],
-   "topik": "〜ましょう · 〜ましょうか · 〜ませんか · 〜ません · 〜ました · 〜ませんでした",
-   "pelajaran": [
-    {
-     "judul": "Ajakan, tawaran, dan kalimat sopan",
-     "tujuan": "Kamu bisa mengajak, menawarkan, dan membuat kalimat sopan dengan ましょう, ましょうか, ませんか, ません, ました.",
-     "istilah": [
-      "一緒",
-      "持つ",
-      "手伝う",
-      "週末",
-      "昨日",
-      "朝ご飯"
-     ],
-     "poin": [
-      "**〜ましょう** = ayo .... **〜ませんか** = maukah ...? (mengajak sopan).",
-      "**〜ましょうか** = bagaimana kalau saya ...? (menawarkan bantuan).",
-      "Empat wujud ます: **ます** (sekarang), **ません** (tidak), **ました** (sudah), **ませんでした** (tidak, lampau)."
-     ],
-     "pola": [
-      {
-       "r": "[ます-] + ましょう",
-       "a": "Ayo ....",
-       "c": [
-        [
-         "一緒{いっしょ}に行{い}きましょう。",
-         "Mari pergi bersama."
-        ]
-       ]
-      },
-      {
-       "r": "[ます-] + ませんか",
-       "a": "Maukah ...?",
-       "c": [
-        [
-         "一緒{いっしょ}に映画{えいが}を見{み}ませんか。",
-         "Mau nonton film bersama?"
-        ]
-       ]
-      },
-      {
-       "r": "[ます-] + ましょうか",
-       "a": "Bagaimana kalau saya ...?",
-       "c": [
-        [
-         "荷物{にもつ}を持{も}ちましょうか。",
-         "Mau saya bawakan barangnya?"
-        ]
-       ]
-      },
-      {
-       "r": "ません / ました / ませんでした",
-       "a": "Tidak / sudah / tidak (lampau).",
-       "c": [
-        [
-         "私{わたし}は朝{あさ}ご飯{はん}を食{た}べません。",
-         "Saya tidak sarapan."
-        ],
-        [
-         "昨日{きのう}、映画{えいが}を見{み}ました。",
-         "Kemarin saya menonton film."
-        ],
-        [
-         "昨日{きのう}、勉強{べんきょう}しませんでした。",
-         "Kemarin saya tidak belajar."
-        ]
-       ]
-      }
-     ],
-     "situasi": {
-      "tanya": "Terjemahkan ke bahasa Jepang: \"Akhir pekan mau nonton film bersama? Mau saya bawakan barangmu?\" Pakai: 〜ませんか · 〜ましょうか.",
-      "jawab": "週末{しゅうまつ}、一緒{いっしょ}に映画{えいが}を見{み}ませんか。荷物{にもつ}を持{も}ちましょうか。",
-      "alasan": "Mengajak: ませんか. Menawarkan bantuan: ましょうか.",
-      "terjemah": true,
-      "kalimat": "Akhir pekan mau nonton film bersama? Mau saya bawakan barangmu?",
-      "petunjuk": "〜ませんか · 〜ましょうか",
-      "kata": [
-       [
-        "週末{しゅうまつ}",
-        "akhir pekan"
-       ],
-       [
-        "一緒{いっしょ}に",
-        "bersama"
-       ],
-       [
-        "持{も}ちます",
-        "membawa"
-       ]
-      ]
-     },
-     "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
-     "cek": [
-      {
-       "q": "一緒{いっしょ}に 行{い}きましょう。",
-       "a": true,
-       "why": "ましょう = ayo.",
-       "maksud": "Mari pergi bersama."
-      },
-      {
-       "q": "荷物{にもつ}を 持{も}ちましょうか。",
-       "a": true,
-       "why": "ましょうか = menawarkan.",
-       "maksud": "Mau saya bawakan?"
-      },
-      {
-       "q": "昨日{きのう}、勉強{べんきょう}しません。",
-       "a": false,
-       "why": "Lampau: 勉強しませんでした.",
-       "maksud": "Kemarin tidak belajar."
-      },
-      {
-       "q": "一緒{いっしょ}に 食{た}べますか。",
-       "a": false,
-       "why": "Ajakan: 食べませんか (bukan 食べますか).",
-       "maksud": "Mau makan bersama?"
-      }
-     ],
-     "ringkas": [
-      "ませんか = mengajak; ましょう = ayo; ましょうか = menawarkan.",
-      "ます / ません / ました / ませんでした.",
-      "Ajakan sopan lebih halus dengan ませんか."
-     ]
-    }
-   ]
-  },
-  {
-   "kode": "B15",
-   "judul": "Pendapat, kabar, dan dugaan",
-   "tujuan": "Kamu bisa menyampaikan pendapat, kutipan, dan dugaan dengan bentuk biasa.",
+   "kode": "B6",
+   "judul": "Bentuk biasa",
+   "tujuan": "Kamu bisa memakai bentuk biasa untuk pendapat, kutipan, dugaan, kabar, alasan, dan \"padahal\".",
    "perlu": [
     "A7"
    ],
-   "topik": "〜と思います · 〜と言います · 〜でしょう · 〜かもしれません",
+   "topik": "〜と思います · 〜と言います · 〜かもしれません · 〜そうです · 〜ので · 〜のに",
    "pelajaran": [
     {
      "judul": "Pendapat, kabar, dan dugaan",
@@ -4321,6 +4210,17 @@
          "Pak Tanaka bilang akan datang besok."
         ]
        ]
+      },
+      {
+       "r": "[bentuk biasa] + と 伝{つた}えていただけませんか",
+       "a": "Bisakah Anda menyampaikan bahwa ...?",
+       "c": [
+        [
+         "田中{たなか}さんに、明日{あした}は行{い}けないと伝{つた}えていただけませんか。",
+         "Bisakah Anda menyampaikan ke Pak Tanaka bahwa besok saya tidak bisa pergi?"
+        ]
+       ],
+       "w": "Pesan titipan yang sopan, sering dipakai di telepon kerja."
       },
       {
        "r": "[bentuk biasa] + でしょう / かもしれません",
@@ -4392,19 +4292,7 @@
       "+ でしょう / かもしれません = mungkin.",
       "Kata benda dan sifat-な memakai だ."
      ]
-    }
-   ]
-  },
-  {
-   "kode": "B16",
-   "judul": "Kabar, kesan, alasan, dan kontras",
-   "tujuan": "Kamu bisa menyampaikan kabar, kesan, alasan, dan \"padahal\" dengan bentuk biasa.",
-   "perlu": [
-    "A7",
-    "B15"
-   ],
-   "topik": "〜そうです (kabar) · 〜ようです · 〜んです · 〜ので · 〜のに · 〜ため",
-   "pelajaran": [
+    },
     {
      "judul": "Kabar, kesan, alasan, dan kontras",
      "tujuan": "Kamu bisa menyampaikan kabar, kesan, alasan, dan \"padahal\" dengan bentuk biasa.",
@@ -4534,12 +4422,12 @@
    ]
   },
   {
-   "kode": "B17",
-   "judul": "Syarat dan sekalipun",
+   "kode": "B7",
+   "judul": "Bentuk syarat",
    "tujuan": "Kamu bisa membedakan 〜ば, 〜たら, 〜なら, dan 〜ても dalam kalimat.",
    "perlu": [
     "A10",
-    "B7"
+    "B2"
    ],
    "topik": "〜ば · 〜たら · 〜なら · 〜ても",
    "pelajaran": [
@@ -4656,35 +4544,34 @@
    ]
   },
   {
-   "kode": "B18",
-   "judul": "Bisa dan ajakan (potensial, maksud)",
-   "tujuan": "Kamu bisa memakai bentuk potensial untuk kemampuan dan bentuk maksud untuk ajakan dan rencana.",
+   "kode": "B8",
+   "judul": "Bentuk potensial",
+   "tujuan": "Kamu bisa mengubah kata kerja ke bentuk potensial dan memakainya untuk kemampuan.",
    "perlu": [
-    "A8",
-    "A9"
+    "A8"
    ],
-   "topik": "bentuk potensial · 〜ようになります · bentuk maksud · 〜ようと思います · 〜ようか",
+   "topik": "bentuk potensial · 〜ようになります",
    "pelajaran": [
     {
-     "judul": "Bisa dan ajakan (potensial, maksud)",
-     "tujuan": "Kamu bisa memakai bentuk potensial untuk kemampuan dan bentuk maksud untuk ajakan dan rencana.",
+     "judul": "Bisa melakukan (bentuk potensial)",
+     "tujuan": "Kamu bisa mengubah kata kerja ke bentuk potensial dan memakainya untuk menyatakan kemampuan.",
      "istilah": [
       "できる",
       "話す",
       "作る",
       "見える",
       "聞こえる",
-      "将来"
+      "買う"
      ],
      "poin": [
-      "**Bentuk potensial** = bisa. **〜ようになりました** = jadi bisa.",
-      "**Bentuk maksud** (行{い}こう) = ayo / akan. **〜ようと思{おも}います** = berniat; **〜ようと思っています** = sudah berencana.",
-      "**〜ようか** = bagaimana kalau kita ...?"
+      "Kelompok I: akhiran **u → e + る** (話{はな}す → 話{はな}せる). Kelompok II: **る → られる** (食{た}べる → 食{た}べられる).",
+      "Kelompok III: する → **できる**, 来{く}る → **来{こ}られる**.",
+      "Objek biasanya pakai **が** (日本語{にほんご}**が**話{はな}せます)."
      ],
      "pola": [
       {
        "r": "[bentuk potensial]",
-       "a": "Bisa ....",
+       "a": "Bisa ... / mampu ....",
        "c": [
         [
          "私{わたし}は日本語{にほんご}が話{はな}せます。",
@@ -4697,6 +4584,104 @@
        ]
       },
       {
+       "r": "[bentuk potensial] + ように なります / します",
+       "a": "Jadi bisa .... / Berusaha agar bisa ....",
+       "c": [
+        [
+         "漢字{かんじ}が読{よ}めるようになりました。",
+         "Saya jadi bisa membaca kanji."
+        ],
+        [
+         "日本語{にほんご}が話{はな}せるように、毎日{まいにち}練習{れんしゅう}します。",
+         "Saya berlatih tiap hari agar bisa berbahasa Jepang."
+        ]
+       ]
+      }
+     ],
+     "situasi": {
+      "tanya": "Terjemahkan ke bahasa Jepang: \"Saya bisa memasak sendiri. Saya berlatih tiap hari agar bisa bicara bahasa Jepang.\" Pakai: bentuk potensial · 〜ように.",
+      "jawab": "一人{ひとり}で料理{りょうり}が作{つく}れます。日本語{にほんご}が話{はな}せるように、毎日{まいにち}練習{れんしゅう}します。",
+      "alasan": "Bisa: 作れます (potensial). Agar bisa: 話せるように.",
+      "terjemah": true,
+      "kalimat": "Saya bisa memasak sendiri. Saya berlatih tiap hari agar bisa bicara bahasa Jepang.",
+      "petunjuk": "bentuk potensial · 〜ように",
+      "kata": [
+       [
+        "作{つく}れます",
+        "bisa membuat"
+       ],
+       [
+        "話{はな}せます",
+        "bisa bicara"
+       ],
+       [
+        "練習{れんしゅう}",
+        "latihan"
+       ]
+      ]
+     },
+     "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
+     "cek": [
+      {
+       "q": "日本語{にほんご}が 話{はな}せます。",
+       "a": true,
+       "why": "Kelompok I: 話す → 話せる.",
+       "maksud": "Bisa berbahasa Jepang."
+      },
+      {
+       "q": "魚{さかな}が 食{た}べれます。",
+       "a": false,
+       "why": "Kelompok II: 食べられます.",
+       "maksud": "Bisa makan ikan."
+      },
+      {
+       "q": "漢字{かんじ}が 読{よ}める ように なりました。",
+       "a": true,
+       "why": "Potensial + ようになりました.",
+       "maksud": "Jadi bisa membaca kanji."
+      },
+      {
+       "q": "この 店{みせ}で 魚{さかな}を 買{か}えます。",
+       "a": true,
+       "why": "Boleh を atau が; ini wajar.",
+       "maksud": "Ikan bisa dibeli di toko ini."
+      }
+     ],
+     "ringkas": [
+      "Kelompok I: u → eる; kelompok II: る → られる; する → できる; 来る → 来られる.",
+      "Objek biasanya が.",
+      "Potensial + ようになります = jadi bisa."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B9",
+   "judul": "Bentuk maksud",
+   "tujuan": "Kamu bisa memakai bentuk maksud untuk ajakan, niat, dan rencana.",
+   "perlu": [
+    "A9"
+   ],
+   "topik": "bentuk maksud · 〜ようと思います · 〜ようか",
+   "pelajaran": [
+    {
+     "judul": "Ajakan dan niat (bentuk maksud)",
+     "tujuan": "Kamu bisa mengubah kata kerja ke bentuk maksud dan memakainya untuk ajakan, niat, dan rencana.",
+     "istilah": [
+      "将来",
+      "来年",
+      "休む",
+      "帰る",
+      "一緒",
+      "夢"
+     ],
+     "poin": [
+      "Kelompok I: akhiran **u → お + う** (行{い}く → 行{い}こう). Kelompok II: **る → よう** (食{た}べる → 食{た}べよう). する → しよう, 来{く}る → 来{こ}よう.",
+      "**〜ようと思{おも}います** = berniat; **〜ようと思{おも}っています** = sudah berencana.",
+      "**〜ようか** = bagaimana kalau kita ...? (teman dekat)."
+     ],
+     "pola": [
+      {
        "r": "[bentuk maksud]",
        "a": "Ayo ... / akan ....",
        "c": [
@@ -4708,10 +4693,11 @@
          "一緒{いっしょ}に昼{ひる}ご飯{はん}を食{た}べよう。",
          "Ayo makan siang bersama."
         ]
-       ]
+       ],
+       "w": "Santai; ke atasan pakai ましょう."
       },
       {
-       "r": "[bentuk maksud] + と 思{おも}います / と 思{おも}っています",
+       "r": "[bentuk maksud] + と 思{おも}います / 思{おも}っています",
        "a": "Berniat .... / Sudah berencana ....",
        "c": [
         [
@@ -4722,8 +4708,7 @@
          "将来{しょうらい}、自分{じぶん}の店{みせ}を開{ひら}こうと思{おも}っています。",
          "Saya berencana membuka toko sendiri."
         ]
-       ],
-       "w": "と思っています = rencana yang sudah lama dipikirkan."
+       ]
       },
       {
        "r": "[bentuk maksud] + か",
@@ -4737,100 +4722,299 @@
       }
      ],
      "situasi": {
-      "tanya": "Terjemahkan ke bahasa Jepang: \"Saya bisa berbicara bahasa Jepang. Saya berencana membuka toko sendiri di masa depan.\" Pakai: 〜ます (potensial) · 〜ようと思っています.",
-      "jawab": "日本語{にほんご}が話{はな}せます。将来{しょうらい}、自分{じぶん}の店{みせ}を開{ひら}こうと思{おも}っています。",
-      "alasan": "Bisa: bentuk potensial. Rencana: ようと思っています.",
+      "tanya": "Terjemahkan ke bahasa Jepang: \"Tahun depan saya berniat ke Jepang. Bagaimana kalau kita istirahat sebentar?\" Pakai: 〜ようと思います · 〜ようか.",
+      "jawab": "来年{らいねん}、日本{にほん}へ行{い}こうと思{おも}います。ちょっと休{やす}もうか。",
+      "alasan": "Niat: ようと思います. Ajakan santai: ようか.",
       "terjemah": true,
-      "kalimat": "Saya bisa berbicara bahasa Jepang. Saya berencana membuka toko sendiri di masa depan.",
-      "petunjuk": "bentuk potensial · 〜ようと思っています",
+      "kalimat": "Tahun depan saya berniat ke Jepang. Bagaimana kalau kita istirahat sebentar?",
+      "petunjuk": "〜ようと思います · 〜ようか",
       "kata": [
        [
-        "話{はな}せます",
-        "bisa bicara"
+        "来年{らいねん}",
+        "tahun depan"
        ],
        [
-        "将来{しょうらい}",
-        "masa depan"
-       ],
-       [
-        "店{みせ}",
-        "toko"
+        "休{やす}みます",
+        "istirahat"
        ]
       ]
      },
      "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
      "cek": [
       {
-       "q": "日本語{にほんご}が 話{はな}せます。",
-       "a": true,
-       "why": "Potensial 話せる.",
-       "maksud": "Bisa berbahasa Jepang."
-      },
-      {
        "q": "もう 帰{かえ}ろう。",
        "a": true,
-       "why": "Bentuk maksud 帰ろう.",
+       "why": "Kelompok I: 帰る → 帰ろう.",
        "maksud": "Ayo pulang."
       },
       {
-       "q": "来年{らいねん}、日本{にほん}へ 行{い}きよう と 思{おも}います。",
+       "q": "一緒{いっしょ}に 食{た}べろう。",
        "a": false,
-       "why": "Maksud 行く → 行こう.",
+       "why": "Kelompok II: 食べよう.",
+       "maksud": "Ayo makan bersama."
+      },
+      {
+       "q": "来年{らいねん}、日本{にほん}へ 行{い}こうと 思{おも}います。",
+       "a": true,
+       "why": "Maksud + と思います.",
        "maksud": "Berniat ke Jepang tahun depan."
       },
       {
-       "q": "漢字{かんじ}が 読{よ}める ように なりました。",
+       "q": "ちょっと 休{やす}もうか。",
        "a": true,
-       "why": "ようになりました = jadi bisa.",
-       "maksud": "Sudah bisa membaca kanji."
+       "why": "Maksud + か.",
+       "maksud": "Bagaimana kalau istirahat?"
       }
      ],
      "ringkas": [
-      "Potensial = bisa; ようになりました = jadi bisa.",
-      "Bentuk maksud = ayo / akan; + と思います = berniat.",
-      "Bentuk maksud + か = bagaimana kalau ...?"
+      "Kelompok I: u → おう; kelompok II: る → よう.",
+      "Maksud + と思います = berniat; + と思っています = sudah berencana.",
+      "Maksud + か = bagaimana kalau ...?"
      ]
     }
    ]
   },
   {
-   "kode": "B19",
-   "judul": "Dikenai dan disuruh (pasif, kausatif)",
-   "tujuan": "Kamu bisa membedakan kalimat pasif (dikenai tindakan) dan kausatif (menyuruh / mengizinkan).",
+   "kode": "B10",
+   "judul": "Bentuk imperatif",
+   "tujuan": "Kamu bisa mengenali bentuk perintah keras yang kamu dengar dari atasan atau rambu.",
    "perlu": [
-    "A11",
-    "B4"
+    "A11"
    ],
-   "topik": "bentuk pasif · 〜で作られます · bentuk kausatif · 〜させていただけませんか",
+   "topik": "bentuk imperatif (書け, 来い)",
    "pelajaran": [
     {
-     "judul": "Dikenai dan disuruh (pasif, kausatif)",
-     "tujuan": "Kamu bisa membedakan kalimat pasif (dikenai tindakan) dan kausatif (menyuruh / mengizinkan).",
+     "judul": "Perintah keras (bentuk imperatif)",
+     "tujuan": "Kamu bisa mengenali bentuk perintah keras yang kamu dengar dari atasan atau rambu.",
+     "istilah": [
+      "早い",
+      "急ぐ",
+      "書く",
+      "止まる",
+      "注意",
+      "来る"
+     ],
+     "poin": [
+      "Kelompok I: akhiran **u → e** (書{か}く → 書{か}け). Kelompok II: **る → ろ** (食{た}べる → 食{た}べろ).",
+      "する → **しろ**, 来{く}る → **来{こ}い**.",
+      "Bentuk ini **kasar**. Kenali untuk mendengar; jangan dipakai ke orang lain."
+     ],
+     "pola": [
+      {
+       "r": "[bentuk imperatif]",
+       "a": "Lakukan! (keras)",
+       "c": [
+        [
+         "早{はや}く来{こ}い。",
+         "Cepat datang!"
+        ],
+        [
+         "ここに名前{なまえ}を書{か}け。",
+         "Tulis nama di sini!"
+        ]
+       ],
+       "w": "Dipakai atasan yang marah, pelatih, rambu \"止{と}まれ\" (berhenti)."
+      }
+     ],
+     "situasi": {
+      "tanya": "Kamu mendengar bos berteriak \"急{いそ}げ!\". Apa artinya, dan sopan atau kasar?",
+      "jawab": "急{いそ}げ = \"Cepat!\" (kasar). Versi sopan: 急{いそ}いでください。",
+      "alasan": "Imperatif 急ぐ → 急げ; sopan memakai て + ください.",
+      "terjemah": true,
+      "kalimat": "Cepat! (kasar). Versi sopan: tolong cepat.",
+      "petunjuk": "bentuk imperatif",
+      "kata": [
+       [
+        "急{いそ}げ",
+        "Cepat!"
+       ],
+       [
+        "急{いそ}いでください",
+        "tolong cepat"
+       ]
+      ]
+     },
+     "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
+     "cek": [
+      {
+       "q": "早{はや}く 来{こ}い。",
+       "a": true,
+       "why": "来る → 来い.",
+       "maksud": "Cepat datang!"
+      },
+      {
+       "q": "ここに 書{か}け。",
+       "a": true,
+       "why": "書く → 書け.",
+       "maksud": "Tulis di sini!"
+      },
+      {
+       "q": "食{た}べるろ。",
+       "a": false,
+       "why": "Kelompok II: 食べろ (る diganti ろ).",
+       "maksud": "Makan!"
+      },
+      {
+       "q": "社長{しゃちょう}に 「来{こ}い」と 言{い}います。",
+       "a": false,
+       "why": "Ke atasan jangan pakai imperatif.",
+       "maksud": "Berkata \"datang\" ke direktur."
+      }
+     ],
+     "ringkas": [
+      "Kelompok I: u → e; kelompok II: る → ろ; する → しろ; 来る → 来い.",
+      "Bentuk ini kasar.",
+      "Kenali saja; jangan dipakai ke orang lain."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B11",
+   "judul": "Bentuk larangan",
+   "tujuan": "Kamu bisa mengenali larangan keras 〜な di rambu dan tempat kerja.",
+   "perlu": [
+    "A5"
+   ],
+   "topik": "〜な (入るな, 触るな)",
+   "pelajaran": [
+    {
+     "judul": "Larangan keras (〜な)",
+     "tujuan": "Kamu bisa mengenali larangan keras 〜な yang sering terlihat di rambu dan terdengar di tempat kerja.",
+     "istilah": [
+      "入る",
+      "危ない",
+      "規則",
+      "守る",
+      "止まる",
+      "注意"
+     ],
+     "poin": [
+      "**[bentuk kamus]な** = jangan ...! (keras).",
+      "Contoh rambu: 入{はい}るな (jangan masuk), 触{さわ}るな (jangan sentuh).",
+      "Lebih sopan: **〜ないでください** (lihat Bab 3)."
+     ],
+     "pola": [
+      {
+       "r": "[bentuk kamus] + な",
+       "a": "Jangan ...! (keras)",
+       "c": [
+        [
+         "ここに入{はい}るな。",
+         "Jangan masuk ke sini!"
+        ],
+        [
+         "触{さわ}るな。",
+         "Jangan sentuh!"
+        ]
+       ],
+       "w": "Mirip bentuk perintah: kasar. Cukup kenali."
+      }
+     ],
+     "situasi": {
+      "tanya": "Di mesin tertulis 「触{さわ}るな」. Apa artinya, dan apa versi sopannya?",
+      "jawab": "Artinya \"Jangan sentuh!\". Versi sopan: 触{さわ}らないでください。",
+      "alasan": "Larangan keras: kamus + な. Sopan: ない + でください.",
+      "terjemah": true,
+      "kalimat": "Artinya \"Jangan sentuh!\". Versi sopan: tolong jangan menyentuh.",
+      "petunjuk": "〜な · 〜ないでください",
+      "kata": [
+       [
+        "触{さわ}ります",
+        "menyentuh"
+       ],
+       [
+        "入{はい}ります",
+        "masuk"
+       ]
+      ]
+     },
+     "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
+     "cek": [
+      {
+       "q": "ここに 入{はい}るな。",
+       "a": true,
+       "why": "Kamus + な.",
+       "maksud": "Jangan masuk!"
+      },
+      {
+       "q": "触{さわ}りますな。",
+       "a": false,
+       "why": "Pakai bentuk kamus: 触るな.",
+       "maksud": "Jangan sentuh!"
+      },
+      {
+       "q": "社長{しゃちょう}に 「行{い}くな」と 言{い}います。",
+       "a": false,
+       "why": "Terlalu kasar ke atasan.",
+       "maksud": "Berkata \"jangan pergi\" ke direktur."
+      },
+      {
+       "q": "ここに 入{はい}らないで ください。",
+       "a": true,
+       "why": "Versi sopan larangan.",
+       "maksud": "Tolong jangan masuk."
+      }
+     ],
+     "ringkas": [
+      "Kamus + な = jangan! (keras).",
+      "Dilihat di rambu dan didengar dari atasan marah.",
+      "Versi sopan: 〜ないでください."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B12",
+   "judul": "Bentuk pasif",
+   "tujuan": "Kamu bisa membentuk kalimat pasif dan membedakan pelaku (に) dari yang dikenai.",
+   "perlu": [
+    "A8"
+   ],
+   "topik": "bentuk pasif · 〜で / から作られます",
+   "pelajaran": [
+    {
+     "judul": "Dikenai tindakan (bentuk pasif)",
+     "tujuan": "Kamu bisa membentuk kalimat pasif dan membedakan pelaku (に) dari yang dikenai.",
      "istilah": [
       "叱る",
       "褒める",
       "建てる",
-      "早退",
-      "休む",
-      "会議室"
+      "読む",
+      "使う",
+      "作る"
      ],
      "poin": [
-      "**Pasif**: pelaku pakai に. 私{わたし}は先生{せんせい}にほめられました = saya dipuji guru.",
-      "**Benda dikenai tindakan**: この建物{たてもの}は建{た}てられました (bangunan ini dibangun).",
-      "**Kausatif**: A は B を / に 〜させます = A menyuruh / membiarkan B. **〜させていただけませんか** = bolehkah saya ...? (meminta izin)."
+      "Kelompok I: **u → a + れる** (叱{しか}る → 叱{しか}られる). Kelompok II: **る → られる** (褒{ほ}める → 褒{ほ}められる).",
+      "Pelaku pakai **に**: 先生{せんせい}にほめられました.",
+      "Benda yang dikenai bisa jadi subjek: 建物{たてもの}は建{た}てられました."
      ],
      "pola": [
       {
-       "r": "[bentuk pasif]",
-       "a": "Dikenai ... (oleh).",
+       "r": "[orang] は [pelaku] に + [bentuk pasif]",
+       "a": "Saya dikenai tindakan (oleh pelaku).",
        "c": [
         [
          "私{わたし}は先生{せんせい}にほめられました。",
          "Saya dipuji guru."
         ],
         [
+         "私{わたし}は弟{おとうと}にパソコンを使{つか}われました。",
+         "Komputer saya dipakai adik (saya terganggu)."
+        ]
+       ]
+      },
+      {
+       "r": "[benda] は + [bentuk pasif]",
+       "a": "Benda dikenai tindakan.",
+       "c": [
+        [
          "この建物{たてもの}は200年{ねん}前{まえ}に建{た}てられました。",
          "Bangunan ini dibangun 200 tahun lalu."
+        ],
+        [
+         "この本{ほん}は多{おお}くの人{ひと}に読{よ}まれています。",
+         "Buku ini dibaca banyak orang."
         ]
        ]
       },
@@ -4841,51 +5025,34 @@
         [
          "ワインはぶどうから作{つく}られます。",
          "Anggur dibuat dari buah anggur."
+        ],
+        [
+         "この机{つくえ}は木{き}で作{つく}られています。",
+         "Meja ini dibuat dari kayu."
         ]
        ],
        "w": "から = bahan berubah wujud; で = bahan masih terlihat."
-      },
-      {
-       "r": "[bentuk kausatif]",
-       "a": "Menyuruh / membiarkan ....",
-       "c": [
-        [
-         "母{はは}は子{こ}どもに野菜{やさい}を食{た}べさせました。",
-         "Ibu menyuruh anak makan sayur."
-        ]
-       ]
-      },
-      {
-       "r": "[kausatif て] + いただけませんか",
-       "a": "Bolehkah saya ...?",
-       "c": [
-        [
-         "今日{きょう}は早退{そうたい}させていただけませんか。",
-         "Bolehkah saya pulang lebih awal hari ini?"
-        ],
-        [
-         "少{すこ}し休{やす}ませていただけませんか。",
-         "Bolehkah saya istirahat sebentar?"
-        ]
-       ],
-       "w": "Dipakai ke atasan; sangat sopan."
       }
      ],
      "situasi": {
-      "tanya": "Terjemahkan ke bahasa Jepang (ke atasan): \"Maaf, bolehkah saya pulang lebih awal hari ini?\" Pakai: 〜させていただけませんか.",
-      "jawab": "すみません、今日{きょう}は早退{そうたい}させていただけませんか。",
-      "alasan": "Meminta izin ke atasan: kausatif て + いただけませんか.",
+      "tanya": "Terjemahkan ke bahasa Jepang: \"Saya dimarahi atasan. Meja ini dibuat dari kayu.\" Pakai: 〜られます.",
+      "jawab": "私{わたし}は上司{じょうし}に叱{しか}られました。この机{つくえ}は木{き}で作{つく}られています。",
+      "alasan": "Dimarahi: 叱られる (pelaku に). Dibuat dari: 作られる.",
       "terjemah": true,
-      "kalimat": "Maaf, bolehkah saya pulang lebih awal hari ini?",
-      "petunjuk": "〜させていただけませんか",
+      "kalimat": "Saya dimarahi atasan. Meja ini dibuat dari kayu.",
+      "petunjuk": "〜られます",
       "kata": [
        [
-        "早退{そうたい}",
-        "pulang lebih awal"
+        "叱{しか}られます",
+        "dimarahi"
        ],
        [
         "上司{じょうし}",
         "atasan"
+       ],
+       [
+        "作{つく}られます",
+        "dibuat"
        ]
       ]
      },
@@ -4898,54 +5065,166 @@
        "maksud": "Saya dipuji guru."
       },
       {
-       "q": "母{はは}は 子{こ}どもに 野菜{やさい}を 食{た}べさせました。",
-       "a": true,
-       "why": "Kausatif = menyuruh.",
-       "maksud": "Ibu menyuruh anak makan sayur."
-      },
-      {
-       "q": "少{すこ}し 休{やす}ませて いただけませんか。",
-       "a": true,
-       "why": "Meminta izin: kausatif て いただけませんか.",
-       "maksud": "Bolehkah saya istirahat sebentar?"
-      },
-      {
-       "q": "この 建物{たてもの}は 200年{ねん}前{まえ}に 建{た}てました。",
+       "q": "この 建物{たてもの}は 建{た}てました。",
        "a": false,
-       "why": "Benda dikenai tindakan: 建てられました.",
-       "maksud": "Bangunan ini dibangun 200 tahun lalu."
+       "why": "Benda dikenai: 建てられました.",
+       "maksud": "Bangunan ini dibangun."
+      },
+      {
+       "q": "ワインは ぶどうから 作{つく}られます。",
+       "a": true,
+       "why": "から = bahan berubah.",
+       "maksud": "Anggur dibuat dari buah anggur."
+      },
+      {
+       "q": "私{わたし}は 先生{せんせい}を ほめられました。",
+       "a": false,
+       "why": "Pelaku pakai に: 先生に.",
+       "maksud": "Saya dipuji guru."
       }
      ],
      "ringkas": [
-      "Pasif = dikenai (pelaku に); kausatif = menyuruh / mengizinkan.",
-      "Bahan: から (berubah) / で (tetap).",
-      "させていただけませんか = bolehkah saya ...?"
+      "Kelompok I: u → aれる; kelompok II: る → られる.",
+      "Pelaku pakai に.",
+      "Dibuat dari: から (berubah) / で (tetap)."
      ]
     }
    ]
   },
   {
-   "kode": "B20",
-   "judul": "Bahasa hormat, perintah, dan larangan keras",
-   "tujuan": "Kamu bisa mengenali bentuk hormat dan merendah, serta perintah dan larangan keras yang sering kamu dengar.",
+   "kode": "B13",
+   "judul": "Bentuk kausatif",
+   "tujuan": "Kamu bisa memakai bentuk kausatif untuk menyuruh, membiarkan, dan meminta izin dengan sopan.",
    "perlu": [
-    "A11",
-    "B1"
+    "A11"
    ],
-   "topik": "お〜になります · お〜します · kata kerja khusus · bentuk perintah · 〜な",
+   "topik": "bentuk kausatif · 〜させていただけませんか",
    "pelajaran": [
     {
-     "judul": "Bahasa hormat, perintah, dan larangan keras",
-     "tujuan": "Kamu bisa mengenali bentuk hormat dan merendah, serta perintah dan larangan keras yang sering kamu dengar.",
+     "judul": "Menyuruh dan meminta izin (bentuk kausatif)",
+     "tujuan": "Kamu bisa membentuk kalimat kausatif untuk menyuruh, membiarkan, dan meminta izin dengan sopan.",
+     "istilah": [
+      "食べる",
+      "野菜",
+      "早退",
+      "休む",
+      "帰る",
+      "会議室"
+     ],
+     "poin": [
+      "Kelompok I: **u → a + せる** (帰{かえ}る → 帰{かえ}らせる). Kelompok II: **る → させる** (食{た}べる → 食{た}べさせる).",
+      "する → **させる**, 来{く}る → **来{こ}させる**.",
+      "**〜させていただけませんか** = bolehkah saya ...? (izin ke atasan)."
+     ],
+     "pola": [
+      {
+       "r": "[bentuk kausatif]",
+       "a": "Menyuruh / membiarkan ....",
+       "c": [
+        [
+         "母{はは}は子{こ}どもに野菜{やさい}を食{た}べさせました。",
+         "Ibu menyuruh anak makan sayur."
+        ],
+        [
+         "先生{せんせい}は学生{がくせい}を早{はや}く帰{かえ}らせました。",
+         "Guru membiarkan murid pulang lebih awal."
+        ]
+       ],
+       "w": "Artinya menyuruh atau mengizinkan, tergantung hubungan dan konteks."
+      },
+      {
+       "r": "[kausatif て] + いただけませんか",
+       "a": "Bolehkah saya ...?",
+       "c": [
+        [
+         "今日{きょう}は早{はや}く帰{かえ}らせていただけませんか。",
+         "Bolehkah saya pulang lebih awal hari ini?"
+        ],
+        [
+         "少{すこ}し休{やす}ませていただけませんか。",
+         "Bolehkah saya istirahat sebentar?"
+        ]
+       ],
+       "w": "Sangat sopan; dipakai ke atasan."
+      }
+     ],
+     "situasi": {
+      "tanya": "Terjemahkan ke bahasa Jepang (ke atasan): \"Bolehkah saya istirahat sebentar? Hari ini saya ingin pulang lebih awal.\" Pakai: 〜させていただけませんか.",
+      "jawab": "少{すこ}し休{やす}ませていただけませんか。今日{きょう}は早{はや}く帰{かえ}らせていただけませんか。",
+      "alasan": "Meminta izin ke atasan: kausatif て + いただけませんか.",
+      "terjemah": true,
+      "kalimat": "Bolehkah saya istirahat sebentar? Hari ini saya ingin pulang lebih awal.",
+      "petunjuk": "〜させていただけませんか",
+      "kata": [
+       [
+        "休{やす}ませます",
+        "membiarkan istirahat"
+       ],
+       [
+        "帰{かえ}らせます",
+        "membiarkan pulang"
+       ]
+      ]
+     },
+     "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
+     "cek": [
+      {
+       "q": "母{はは}は 子{こ}どもに 野菜{やさい}を 食{た}べさせました。",
+       "a": true,
+       "why": "Kausatif kelompok II.",
+       "maksud": "Ibu menyuruh anak makan sayur."
+      },
+      {
+       "q": "今日{きょう}は 早{はや}く 帰{かえ}らせて いただけませんか。",
+       "a": true,
+       "why": "Meminta izin sopan.",
+       "maksud": "Bolehkah pulang lebih awal hari ini?"
+      },
+      {
+       "q": "野菜{やさい}を 食{た}べられせました。",
+       "a": false,
+       "why": "Kausatif 食べる → 食べさせる.",
+       "maksud": "Menyuruh makan sayur."
+      },
+      {
+       "q": "上司{じょうし}に 「休{やす}んで いただけませんか」と 言{い}います。",
+       "a": false,
+       "why": "Izin untuk diri sendiri: 休ませていただけませんか.",
+       "maksud": "Meminta izin istirahat ke atasan."
+      }
+     ],
+     "ringkas": [
+      "Kelompok I: u → aせる; kelompok II: る → させる.",
+      "Kausatif = menyuruh / mengizinkan.",
+      "Ke atasan: させていただけませんか."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B14",
+   "judul": "Bahasa hormat dan merendah",
+   "tujuan": "Kamu bisa memakai pola hormat dan merendah untuk berbicara dengan atasan dan tamu.",
+   "perlu": [
+    "A1"
+   ],
+   "topik": "お〜になります · お〜します · いらっしゃいます · 伺います",
+   "pelajaran": [
+    {
+     "judul": "Bahasa hormat dan merendah (敬語)",
+     "tujuan": "Kamu bisa memakai pola hormat dan merendah untuk berbicara dengan atasan dan tamu.",
      "istilah": [
       "社長",
       "案内",
-      "持つ"
+      "持つ",
+      "帰る",
+      "言う",
+      "行く"
      ],
      "poin": [
-      "**お + ます- + になります** = hormat untuk orang yang dihormati. **お + ます- + します** = merendah (tindakan saya).",
-      "**Kata khusus**: いらっしゃいます (datang/ada), 召{め}し上{あ}がります (makan), 申{もう}します (berkata, saya), 伺{うかが}います (datang, saya).",
-      "**Perintah** (早{はや}く来{こ}い) dan **larangan** (入{はい}るな) kasar. Kamu cukup mengenalinya (rambu, atasan marah)."
+      "**お + ます- + になります** = tindakan orang yang dihormati. **お + ます- + します** = tindakan saya sendiri (merendah).",
+      "Kata khusus: いらっしゃいます (datang / ada), 召{め}し上{あ}がります (makan), 申{もう}します (berkata, saya), 伺{うかが}います (datang, saya).",
+      "Pakai hormat untuk **orang lain**, merendah untuk **diri sendiri**. Jangan dibalik."
      ],
      "pola": [
       {
@@ -4970,7 +5249,8 @@
          "私{わたし}がご案内{あんない}します。",
          "Saya yang akan mengantar."
         ]
-       ]
+       ],
+       "w": "Kata benda Tionghoa pakai ご (ご案内{あんない})."
       },
       {
        "r": "Kata kerja khusus",
@@ -4983,29 +5263,18 @@
         [
          "私{わたし}が申{もう}します。",
          "Saya yang menyampaikan."
-        ]
-       ]
-      },
-      {
-       "r": "[perintah] / [kamus] + な",
-       "a": "Lakukan! / Jangan!",
-       "c": [
-        [
-         "早{はや}く来{こ}い。",
-         "Cepat datang!"
         ],
         [
-         "ここに入{はい}るな。",
-         "Jangan masuk ke sini!"
+         "私{わたし}が伺{うかが}います。",
+         "Saya yang akan datang / bertanya."
         ]
-       ],
-       "w": "Kasar. Kenali saja; jangan dipakai ke orang lain."
+       ]
       }
      ],
      "situasi": {
       "tanya": "Terjemahkan ke bahasa Jepang (ke tamu): \"Pak Direktur sudah pulang. Saya yang akan mengantar Anda.\" Pakai: お〜になります · お〜します.",
       "jawab": "社長{しゃちょう}はもうお帰{かえ}りになりました。私{わたし}がご案内{あんない}します。",
-      "alasan": "Orang dihormati: おになります. Tindakan saya: おします / ご〜します.",
+      "alasan": "Orang dihormati: おになります. Tindakan saya: お / ご〜します.",
       "terjemah": true,
       "kalimat": "Pak Direktur sudah pulang. Saya yang akan mengantar Anda.",
       "petunjuk": "お〜になります · お〜します",
@@ -5016,11 +5285,11 @@
        ],
        [
         "案内{あんない}",
-        "mengantar, memandu"
+        "mengantar"
        ],
        [
-        "お客様{きゃくさま}",
-        "tamu"
+        "お帰{かえ}りになります",
+        "pulang (hormat)"
        ]
       ]
      },
@@ -5035,26 +5304,158 @@
       {
        "q": "私{わたし}が お持{も}ちに なります。",
        "a": false,
-       "why": "Tindakan saya = お持ちします.",
+       "why": "Tindakan saya: お持ちします.",
        "maksud": "Saya yang bawakan."
       },
       {
-       "q": "先生{せんせい}は 来{き}ます。(ke tamu: sopan sekali)",
-       "a": false,
-       "why": "Hormat: いらっしゃいます.",
-       "maksud": "Guru datang."
+       "q": "先生{せんせい}は いらっしゃいます。",
+       "a": true,
+       "why": "Kata khusus hormat.",
+       "maksud": "Guru datang / ada."
       },
       {
-       "q": "ここに 入{はい}るな。",
-       "a": true,
-       "why": "Larangan keras bentuk kamus + な.",
-       "maksud": "Jangan masuk."
+       "q": "私{わたし}が いらっしゃいます。",
+       "a": false,
+       "why": "Untuk diri sendiri: 伺います / 参ります.",
+       "maksud": "Saya datang."
       }
      ],
      "ringkas": [
       "お〜になります = hormat; お〜します = merendah.",
       "Kata khusus: いらっしゃる, 召し上がる, 申す, 伺う.",
-      "Perintah dan 〜な kasar; cukup dikenali."
+      "Hormat untuk orang lain; merendah untuk diri sendiri."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B15",
+   "judul": "Ajakan, tawaran, dan kalimat sopan",
+   "tujuan": "Kamu bisa mengajak, menawarkan bantuan, dan membuat kalimat sopan dengan ましょう, ましょうか, ませんか.",
+   "perlu": [
+    "A1"
+   ],
+   "topik": "〜ましょう · 〜ましょうか · 〜ませんか · 〜ません · 〜ました",
+   "pelajaran": [
+    {
+     "judul": "Ajakan, tawaran, dan kalimat sopan",
+     "tujuan": "Kamu bisa mengajak, menawarkan, dan membuat kalimat sopan dengan ましょう, ましょうか, ませんか, ません, ました.",
+     "istilah": [
+      "一緒",
+      "持つ",
+      "手伝う",
+      "週末",
+      "昨日",
+      "朝ご飯"
+     ],
+     "poin": [
+      "**〜ましょう** = ayo .... **〜ませんか** = maukah ...? (mengajak sopan).",
+      "**〜ましょうか** = bagaimana kalau saya ...? (menawarkan bantuan).",
+      "Empat wujud ます: **ます** (sekarang), **ません** (tidak), **ました** (sudah), **ませんでした** (tidak, lampau)."
+     ],
+     "pola": [
+      {
+       "r": "[ます-] + ましょう",
+       "a": "Ayo ....",
+       "c": [
+        [
+         "一緒{いっしょ}に行{い}きましょう。",
+         "Mari pergi bersama."
+        ]
+       ]
+      },
+      {
+       "r": "[ます-] + ませんか",
+       "a": "Maukah ...?",
+       "c": [
+        [
+         "一緒{いっしょ}に映画{えいが}を見{み}ませんか。",
+         "Mau nonton film bersama?"
+        ]
+       ]
+      },
+      {
+       "r": "[ます-] + ましょうか",
+       "a": "Bagaimana kalau saya ...?",
+       "c": [
+        [
+         "荷物{にもつ}を持{も}ちましょうか。",
+         "Mau saya bawakan barangnya?"
+        ]
+       ]
+      },
+      {
+       "r": "ません / ました / ませんでした",
+       "a": "Tidak / sudah / tidak (lampau).",
+       "c": [
+        [
+         "私{わたし}は朝{あさ}ご飯{はん}を食{た}べません。",
+         "Saya tidak sarapan."
+        ],
+        [
+         "昨日{きのう}、映画{えいが}を見{み}ました。",
+         "Kemarin saya menonton film."
+        ],
+        [
+         "昨日{きのう}、勉強{べんきょう}しませんでした。",
+         "Kemarin saya tidak belajar."
+        ]
+       ]
+      }
+     ],
+     "situasi": {
+      "tanya": "Terjemahkan ke bahasa Jepang: \"Akhir pekan mau nonton film bersama? Mau saya bawakan barangmu?\" Pakai: 〜ませんか · 〜ましょうか.",
+      "jawab": "週末{しゅうまつ}、一緒{いっしょ}に映画{えいが}を見{み}ませんか。荷物{にもつ}を持{も}ちましょうか。",
+      "alasan": "Mengajak: ませんか. Menawarkan bantuan: ましょうか.",
+      "terjemah": true,
+      "kalimat": "Akhir pekan mau nonton film bersama? Mau saya bawakan barangmu?",
+      "petunjuk": "〜ませんか · 〜ましょうか",
+      "kata": [
+       [
+        "週末{しゅうまつ}",
+        "akhir pekan"
+       ],
+       [
+        "一緒{いっしょ}に",
+        "bersama"
+       ],
+       [
+        "持{も}ちます",
+        "membawa"
+       ]
+      ]
+     },
+     "perintah": "Baca maksudnya, lalu nilai: apakah kalimat Jepangnya tepat? ○ = tepat, × = keliru.",
+     "cek": [
+      {
+       "q": "一緒{いっしょ}に 行{い}きましょう。",
+       "a": true,
+       "why": "ましょう = ayo.",
+       "maksud": "Mari pergi bersama."
+      },
+      {
+       "q": "荷物{にもつ}を 持{も}ちましょうか。",
+       "a": true,
+       "why": "ましょうか = menawarkan.",
+       "maksud": "Mau saya bawakan?"
+      },
+      {
+       "q": "昨日{きのう}、勉強{べんきょう}しません。",
+       "a": false,
+       "why": "Lampau: 勉強しませんでした.",
+       "maksud": "Kemarin tidak belajar."
+      },
+      {
+       "q": "一緒{いっしょ}に 食{た}べますか。",
+       "a": false,
+       "why": "Ajakan: 食べませんか (bukan 食べますか).",
+       "maksud": "Mau makan bersama?"
+      }
+     ],
+     "ringkas": [
+      "ませんか = mengajak; ましょう = ayo; ましょうか = menawarkan.",
+      "ます / ません / ました / ませんでした.",
+      "Ajakan sopan lebih halus dengan ませんか."
      ]
     }
    ]
@@ -5086,11 +5487,6 @@
   "B12",
   "B13",
   "B14",
-  "B15",
-  "B16",
-  "B17",
-  "B18",
-  "B19",
-  "B20"
+  "B15"
  ]
 }
