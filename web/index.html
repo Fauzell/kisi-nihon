@@ -352,8 +352,8 @@ footer .lockup{display:flex;--c:30px}
 .vk-credit{font-size:11px;color:var(--muted);letter-spacing:.06em}
 .vk-card.nofuri rt{display:none}
 #modulgh.nofuri rt,#modulbaca.nofuri rt{display:none}
-.md-furi-btn{width:var(--tap);height:var(--tap);border-radius:var(--r-1);border:1px solid rgba(243,239,230,.35);font:700 var(--t-md)/1 var(--f-jp)}
-.md-furi-btn[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.md-furi-btn{font:700 var(--t-lg)/1 var(--f-jp);color:var(--on-dark);opacity:.75}
+.md-furi-btn[aria-pressed="true"]{color:var(--on-dark-acc);opacity:1}
 /* penjelasan kata setelah menjawab */
 .vk-exp{margin-top:var(--s-3);padding:var(--s-3);border-radius:var(--r-1);background:var(--sunken);display:grid;gap:6px;font-size:var(--t-sm);line-height:1.6}
 .vk-exp p{margin:0}
@@ -486,6 +486,11 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 #modulgh .page-title,#modulbaca .page-title{margin-bottom:var(--s-4)}
 #modulbaca .md-bar{margin-bottom:var(--s-4)}
 .md-nav{margin-top:var(--s-4)}
+#modulgh .md-pick{margin-bottom:var(--s-2)}
+#mg-list{gap:var(--s-3)}
+#modulgh .vk-lock{margin-top:var(--s-3)}
+#modulgh .app-main,#modulbaca .app-main{padding-bottom:var(--s-7)}
+.md-step .md-kw .w{margin-bottom:var(--s-1)}
 .md-kset{gap:var(--s-4);padding:var(--s-5) var(--s-4)}
 .md-lead{font-size:var(--t-lg);font-weight:700;line-height:1.4}
 .md-muted{color:var(--muted);font-size:var(--t-sm)}
@@ -517,8 +522,6 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .kt-det[open]>summary .chev{transform:rotate(180deg)}
 .kt-body{display:grid;gap:var(--s-3);padding:0 var(--s-4) var(--s-4)}
 .kt-ar{font:500 var(--t-sm)/1.4 var(--f-body)}
-.kt-per{display:flex;align-items:center;gap:var(--s-2)}
-.kt-per select{min-height:var(--tap);padding:0 var(--s-3);border:1px solid var(--line);border-radius:var(--r-1);background:var(--card);color:var(--ink);font:700 var(--t-md)/1 var(--f-body)}
 .kt-rng{font-variant-numeric:tabular-nums}
 .kt-h{margin:0;font:800 var(--t-md)/1.3 var(--f-head);color:var(--ink)}
 .kt-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-1);background:var(--card);-webkit-overflow-scrolling:touch}
@@ -3372,10 +3375,10 @@ body.ovl-open{overflow:hidden}
     document.getElementById('mg-baca').setAttribute('aria-pressed', md.tab === 'baca');
     document.getElementById('mg-kata').setAttribute('aria-pressed', md.tab === 'kata');
     var prog = mdProg(), h = '';
-    var kunci = document.querySelector('#modulgh .vk-lock'); if (kunci) kunci.hidden = false;
     document.getElementById('modulgh').classList.remove('kt-lebar');
     var CHEV = '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
     var tutup = M.bab.filter(function(b){ return !b.buka; });
+    var kunci = document.querySelector('#modulgh .vk-lock'); if (kunci) kunci.hidden = !tutup.length;   /* pemilik semua bab: ajakan beli disembunyikan */
     /* Bacaan materi dan Kosakata memakai pola yang sama: bab terbuka = satu kartu dengan satu tombol utama,
        semua bab terkunci digabung jadi satu kartu yang dilipat di awal (progressive disclosure). */
     function mdTutup(n, satuan){
@@ -3432,8 +3435,7 @@ body.ovl-open{overflow:hidden}
   }
   /* Kosakata JFT (tab Kosakata): cari kata, tabel perubahan kata kerja per kelompok (bentuk ます jadi acuan), daftar kata benda.
      Data: assets/kosakata-jft-kata.js (dibuat tools/kata-jft.mjs). Bentuk kata kerja dibuat dengan aturan, bukan ditulis tangan. */
-  var kt = { q: '', urut: 'abjad', hal: { 1: 0, 2: 0, 3: 0, b: 0, s: 0 }, per: { 1: 20, 2: 20, 3: 20, b: 20, s: 15 }, buka: {} }, KT_OPSI = [10, 20, 40, 60, 100];
-  try { var kp = JSON.parse(localStorage.getItem('kisi-kt-per') || '{}'); Object.keys(kt.per).forEach(function(k){ if (KT_OPSI.indexOf(kp[k]) >= 0) kt.per[k] = kp[k]; }); } catch(e){}
+  var kt = { q: '', urut: 'abjad', hal: { 1: 0, 2: 0, 3: 0, b: 0, s: 0 }, per: { 1: 10, 2: 10, 3: 10, b: 10, s: 10 }, buka: {} };
   var KT_KOL = [['masu', 'ます'], ['arti', 'Arti'], ['kanji', 'Kanji'], ['kamus', 'Kamus'], ['te', 'て'], ['ta', 'た'], ['nai', 'ない'], ['maksud', 'Maksud'], ['syarat', 'Syarat'], ['potensial', 'Potensial']];
   function ktK(){ return md.bidang === '宿泊' ? window.KATA_HOTEL : window.KATA_JFT; }
   function ktT(x){ return window.KN ? KN.t(x) : x; }
@@ -3444,12 +3446,11 @@ body.ovl-open{overflow:hidden}
   }
   function ktPager(kunciHal, total){
     var per = kt.per[kunciHal], n = Math.max(1, Math.ceil(total / per)), h = Math.min(kt.hal[kunciHal], n - 1); kt.hal[kunciHal] = h;
-    if (total <= KT_OPSI[0]) return '';
+    if (n < 2) return '';
     var dari = h * per + 1, ke = Math.min(total, (h + 1) * per);
-    var sel = '<label class="kt-per"><span>' + esc(ktT('Tampil')) + '</span><select aria-label="' + esc(ktT('Baris per halaman')) + '">' + KT_OPSI.map(function(o){ return '<option value="' + o + '"' + (o === per ? ' selected' : '') + '>' + o + '</option>'; }).join('') + '</select></label>';
     var pg = n < 2 ? '' : '<div class="kt-pn"><button type="button" data-d="-1"' + (h === 0 ? ' disabled' : '') + ' aria-label="' + esc(ktT('Halaman sebelumnya')) + '">‹</button>'
       + '<label class="kt-go"><input type="number" inputmode="numeric" min="1" max="' + n + '" value="' + (h + 1) + '" aria-label="' + esc(ktT('Lompat ke halaman')) + '"><span>/ ' + n + '</span></label><button type="button" data-d="1"' + (h >= n - 1 ? ' disabled' : '') + ' aria-label="' + esc(ktT('Halaman berikutnya')) + '">›</button></div>';
-    return '<div class="kt-pg" data-g="' + kunciHal + '"><span class="kt-rng">' + dari + '–' + ke + ' / ' + total + '</span>' + sel + pg + '</div>';
+    return '<div class="kt-pg" data-g="' + kunciHal + '"><span class="kt-rng">' + dari + '–' + ke + ' / ' + total + '</span>' + pg + '</div>';
   }
   /* Kosakata bidang SSW bagi pemilik akses: pencarian + daftar semua istilah bab yang terbuka, berhalaman (KS_PER per halaman) */
   var ksData = [];
@@ -3529,11 +3530,6 @@ body.ovl-open{overflow:hidden}
   document.getElementById('mg-list').addEventListener('change', function(e){
     var pg = e.target.closest('.kt-pg'); if (!pg) return;
     var g = pg.getAttribute('data-g');
-    if (e.target.tagName === 'SELECT'){
-      kt.per[g] = +e.target.value; kt.hal[g] = 0;
-      try { localStorage.setItem('kisi-kt-per', JSON.stringify(kt.per)); } catch(err){}
-      return ktPaint();
-    }
     if (!e.target.closest('.kt-go')) return;
     var v = parseInt(e.target.value, 10);
     if (isNaN(v)) v = kt.hal[g] + 1;
