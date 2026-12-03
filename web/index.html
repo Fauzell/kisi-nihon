@@ -508,10 +508,11 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .kt-tb .kt-1{position:sticky;left:0;z-index:1;background:var(--card);border-right:1px solid var(--line)}
 .kt-tb thead .kt-1{background:var(--sunken)}
 .kt-tb th[scope=row] b{display:block;font:700 var(--t-md)/1.3 var(--f-jp);color:var(--acc)}
-.kt-tb th[scope=row] small{display:block;font:400 var(--t-xs)/1.4 var(--f-body);color:var(--muted);white-space:normal;max-width:160px}
 .kt-pg{display:flex;align-items:center;justify-content:center;gap:var(--s-3);font:600 var(--t-sm)/1 var(--f-body);color:var(--muted)}
 .kt-pg button,.kt-urut button{min-width:var(--tap);min-height:var(--tap);border:1px solid var(--line);border-radius:var(--r-1);background:var(--card);color:var(--ink);font:700 var(--t-md)/1 var(--f-body);cursor:pointer}
 .kt-pg button:disabled{opacity:.4;cursor:default}
+.kt-go{display:flex;align-items:center;gap:var(--s-2)}
+.kt-go input{width:64px;min-height:var(--tap);padding:0 var(--s-2);border:1px solid var(--line);border-radius:var(--r-1);background:var(--card);color:var(--ink);font:700 var(--t-md)/1 var(--f-body);text-align:center}
 .kt-urut{display:flex;gap:var(--s-2)}
 .kt-urut button{flex:1;padding:0 var(--s-3);font-size:var(--t-sm)}
 .kt-urut button[aria-pressed=true]{background:var(--dark);border-color:var(--dark);color:var(--on-dark,#fff)}
@@ -526,7 +527,6 @@ html[lang="ja"] .md-kbk .md-id{display:none}
   #modulgh.kt-lebar .kt-q{grid-column:1/-1}
   #modulgh.kt-lebar .kt-tb{min-width:0}
   #modulgh.kt-lebar .kt-tb th,#modulgh.kt-lebar .kt-tb td{padding:var(--s-2)}
-  #modulgh.kt-lebar .kt-tb th[scope=row] small{max-width:120px}
   #modulgh.kt-lebar .kt-nl li{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 }
 .md-idx-kunci svg{flex:none}
@@ -1727,7 +1727,7 @@ body.ovl-open{overflow:hidden}
       <p id="mg-info"></p>
     </section>
     <div class="md-pick" role="group" aria-label="Pilih isi">
-      <button type="button" class="md-opt" id="mg-baca" aria-pressed="true"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="t"><b>Bacaan materi</b><small>Penjelasan, situasi kerja, cek cepat</small></span></button>
+      <button type="button" class="md-opt" id="mg-baca" aria-pressed="true"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="t"><b>Bacaan materi</b><small>Penjelasan dan latihan</small></span></button>
       <button type="button" class="md-opt" id="mg-kata" aria-pressed="false"><span class="vk-ico"><span class="glyph" lang="ja">語</span></span><span class="t"><b>Kosakata</b><small id="mg-kata-sub">Istilah kerja per bab</small></span></button>
     </div>
     <div class="vk-list" id="mg-list" aria-live="polite"></div>
@@ -3339,7 +3339,7 @@ body.ovl-open{overflow:hidden}
     var J = MD_JUDUL[md.bidang] || [M.nama, ''];
     document.getElementById('mg-kicker').innerHTML = '<span lang="ja">' + esc(md.bidang) + '</span>' + (J[1] ? ' · ' + esc(J[1]) : '');
     document.getElementById('mg-h1').textContent = J[0];
-    document.getElementById('mg-kata-sub').textContent = M.bidang === 'JFT' ? 'Kosakata per bab' : 'Istilah kerja per bab';
+    document.getElementById('mg-kata-sub').textContent = M.bidang === 'JFT' ? (mdMilik('JFT') ? 'Kata kerja dan kata benda' : 'Kosakata per bab') : 'Istilah kerja per bab';
     var nKata = 0; M.bab.forEach(function(b){ nKata += b.nIstilah; });
     document.getElementById('mg-info').textContent = md.tab === 'baca' ? M.bab.length + ' bab' : M.bab.length + ' bab · ' + nKata + ' istilah';
     document.getElementById('mg-baca').setAttribute('aria-pressed', md.tab === 'baca');
@@ -3405,7 +3405,7 @@ body.ovl-open{overflow:hidden}
   /* Kosakata JFT (tab Kosakata): cari kata, tabel perubahan kata kerja per kelompok (bentuk ます jadi acuan), daftar kata benda.
      Data: assets/kosakata-jft-kata.js (dibuat tools/kata-jft.mjs). Bentuk kata kerja dibuat dengan aturan, bukan ditulis tangan. */
   var kt = { q: '', urut: 'abjad', hal: { 1: 0, 2: 0, 3: 0, b: 0 } }, KT_PER = 8, KT_PERB = 20;
-  var KT_KOL = [['masu', 'ます'], ['kamus', 'Kamus'], ['te', 'て'], ['ta', 'た'], ['nai', 'ない'], ['maksud', 'Maksud'], ['syarat', 'Syarat'], ['potensial', 'Potensial']];
+  var KT_KOL = [['masu', 'ます'], ['kanji', 'Kanji'], ['kamus', 'Kamus'], ['te', 'て'], ['ta', 'た'], ['nai', 'ない'], ['maksud', 'Maksud'], ['syarat', 'Syarat'], ['potensial', 'Potensial']];
   function ktT(x){ return window.KN ? KN.t(x) : x; }
   function ktCocok(teks){
     var q = kt.q.trim().toLowerCase(); if (!q) return true;
@@ -3416,7 +3416,7 @@ body.ovl-open{overflow:hidden}
     var n = Math.max(1, Math.ceil(total / per)), h = Math.min(kt.hal[kunciHal], n - 1); kt.hal[kunciHal] = h;
     if (n < 2) return '';
     return '<div class="kt-pg" data-g="' + kunciHal + '"><button type="button" data-d="-1"' + (h === 0 ? ' disabled' : '') + ' aria-label="' + esc(ktT('Halaman sebelumnya')) + '">‹</button>'
-      + '<span>' + (h + 1) + ' / ' + n + '</span><button type="button" data-d="1"' + (h >= n - 1 ? ' disabled' : '') + ' aria-label="' + esc(ktT('Halaman berikutnya')) + '">›</button></div>';
+      + '<label class="kt-go"><input type="number" inputmode="numeric" min="1" max="' + n + '" value="' + (h + 1) + '" aria-label="' + esc(ktT('Lompat ke halaman')) + '"><span>/ ' + n + '</span></label><button type="button" data-d="1"' + (h >= n - 1 ? ' disabled' : '') + ' aria-label="' + esc(ktT('Halaman berikutnya')) + '">›</button></div>';
   }
   function ktPaint(){
     var K = window.KATA_JFT; if (!K) return;
@@ -3430,7 +3430,7 @@ body.ovl-open{overflow:hidden}
       if (!all.length){ h += '<p class="md-muted">' + esc(ktT('Tidak ketemu. Coba ejaan lain.')) + '</p></div>'; return; }
       h += '<div class="kt-scroll" tabindex="0" role="region" aria-label="' + esc(ktT('Kelompok')) + ' ' + GR[g] + '"><table class="kt-tb" data-no-i18n><thead><tr>' + KT_KOL.map(function(c, i){ return '<th scope="col"' + (i === 0 ? ' class="kt-1"' : '') + '>' + esc(c[1]) + '</th>'; }).join('') + '</tr></thead><tbody>'
         + rows.map(function(x){
-          return '<tr><th scope="row" class="kt-1" lang="ja"><b>' + esc(x[4]) + '</b><small>' + (x[1] !== x[2] ? esc(x[1]) + ' · ' : '') + esc(x[3]) + '</small></th>'
+          return '<tr><th scope="row" class="kt-1" lang="ja"><b>' + esc(x[4]) + '</b></th><td lang="ja">' + (x[1] !== x[2] ? esc(x[1]) : '–') + '</td>'
             + x.slice(5).map(function(f){ return '<td lang="ja">' + (f ? esc(f) : '–') + '</td>'; }).join('') + '</tr>';
         }).join('') + '</tbody></table></div>' + ktPager(g, all.length, KT_PER) + '</div>';
     });
@@ -3468,6 +3468,12 @@ body.ovl-open{overflow:hidden}
   document.getElementById('mg-list').addEventListener('input', function(e){
     if (e.target.id !== 'kt-q') return;
     kt.q = e.target.value; kt.hal = { 1: 0, 2: 0, 3: 0, b: 0 }; ktPaint();
+  });
+  document.getElementById('mg-list').addEventListener('change', function(e){
+    if (!e.target.closest('.kt-go')) return;
+    var g = e.target.closest('.kt-pg').getAttribute('data-g'), v = parseInt(e.target.value, 10);
+    if (isNaN(v)) v = kt.hal[g] + 1;
+    kt.hal[g] = Math.max(0, Math.min(+e.target.max - 1, v - 1)); ktPaint();
   });
   document.getElementById('mg-list').addEventListener('click', function(e){
     var pg = e.target.closest('.kt-pg button'), u = e.target.closest('#kt-urut button');

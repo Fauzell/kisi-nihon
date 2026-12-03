@@ -7,7 +7,7 @@ window.KN_DATA = function(tr){
     // --- Modul SSW ---
     ['Cari kata, bacaan, atau arti','単語・読み・意味で探す','Search by word, reading, or meaning'], ['Kata kerja','動詞','Verbs'], ['Kata benda','名詞','Nouns'], ['Kelompok','グループ','Group'],
     ['Bentuk ます jadi acuan. Geser tabel ke samping.','ます形が基準です。表は横にスクロールできます。','The ます form is the base. Scroll the table sideways.'], ['Tidak ketemu. Coba ejaan lain.','見つかりません。別の綴りで試してください。','Nothing found. Try another spelling.'],
-    ['Abjad A–Z','A–Z順','A–Z'], ['Bacaan あいう','読み順（あいう）','By reading (あいう)'], ['Urutkan','並べ替え','Sort'], ['Halaman sebelumnya','前のページ','Previous page'], ['Halaman berikutnya','次のページ','Next page'], ['kata kerja','動詞','verbs'], ['kata benda','名詞','nouns'],
+    ['Abjad A–Z','A–Z順','A–Z'], ['Bacaan あいう','読み順（あいう）','By reading (あいう)'], ['Urutkan','並べ替え','Sort'], ['Kata kerja dan kata benda','動詞と名詞','Verbs and nouns'], ['Penjelasan dan latihan','解説と練習','Lessons and practice'], ['Lompat ke halaman','ページへ移動','Jump to page'], ['Halaman sebelumnya','前のページ','Previous page'], ['Halaman berikutnya','次のページ','Next page'], ['kata kerja','動詞','verbs'], ['kata benda','名詞','nouns'],
     ['Belum bisa masuk dengan Google. Cek koneksimu, lalu coba lagi.','Googleでログインできませんでした。接続を確認して、もう一度お試しください。','Could not sign in with Google. Check your connection and try again.'],
     ['Akun ini sedang dipakai di perangkat lain. Pindah perangkat baru bisa 30 hari sekali.','このアカウントは別の端末で使用中です。端末の変更は30日に1回までです。','This account is in use on another device. You can switch devices once every 30 days.'],
     ['Dimiliki','購入済み','Owned'],
