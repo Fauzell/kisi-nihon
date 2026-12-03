@@ -1,0 +1,76 @@
+# kanji|bacaan|kelompok|arti  (bentuk kamus). Diambil dari buku teks 飲食料品製造業技能測定試験 (耕種・畜産共通, versi Indonesia) dan daftar kata kerja ladang; arti ditulis sendiri. PERLU DICEK.
+起き上がる|おきあがる|1|bangun, bangkit
+つかまる|つかまる|1|berpegangan
+支える|ささえる|2|menopang
+咳込む|せきこむ|1|terbatuk-batuk
+むせる|むせる|2|tersedak
+飲み込む|のみこむ|1|menelan
+着替える|きがえる|2|berganti pakaian
+下げる|さげる|2|menurunkan
+拭く|ふく|1|menyeka, mengelap
+乾かす|かわかす|1|mengeringkan
+乾く|かわく|1|kering
+片付ける|かたづける|2|membereskan
+たたむ|たたむ|1|melipat
+干す|ほす|1|menjemur
+濡れる|ぬれる|2|basah
+吐く|はく|1|muntah
+外す|はずす|1|melepas
+診る|みる|2|memeriksa pasien
+見守る|みまもる|1|mengawasi dengan saksama
+申し送る|もうしおくる|1|menyerahterimakan
+かく|かく|1|berkeringat (汗をかく)
+起こす|おこす|1|membangunkan, menegakkan
+立つ|たつ|1|berdiri
+歩く|あるく|1|berjalan
+食べる|たべる|2|makan
+飲む|のむ|1|minum
+着る|きる|2|memakai (baju)
+脱ぐ|ぬぐ|1|melepas (baju)
+押す|おす|1|mendorong, menekan
+引く|ひく|1|menarik
+話す|はなす|1|berbicara
+聞く|きく|1|mendengar, bertanya
+呼ぶ|よぶ|1|memanggil
+乗る|のる|1|naik, menumpang
+温める|あたためる|2|menghangatkan
+冷やす|ひやす|1|mendinginkan
+眠る|ねむる|1|tidur
+磨く|みがく|1|menggosok, menyikat
+確認する|かくにんする|3|memeriksa, memastikan
+観察する|かんさつする|3|mengamati
+記録する|きろくする|3|mencatat
+報告する|ほうこくする|3|melapor
+禁止する|きんしする|3|melarang
+掲示する|けいじする|3|menempelkan pengumuman
+参加する|さんかする|3|ikut serta
+使用する|しようする|3|memakai
+移動する|いどうする|3|berpindah
+移乗する|いじょうする|3|berpindah dari satu tempat duduk atau tidur ke yang lain
+誘導する|ゆうどうする|3|menuntun
+離床する|りしょうする|3|bangun dari tempat tidur
+排泄する|はいせつする|3|buang air
+入浴する|にゅうよくする|3|mandi berendam
+洗髪する|せんぱつする|3|keramas
+清拭する|せいしきする|3|menyeka tubuh
+洗面する|せんめんする|3|cuci muka
+消毒する|しょうどくする|3|mendisinfeksi
+洗濯する|せんたくする|3|mencuci pakaian
+掃除する|そうじする|3|membersihkan
+清掃する|せいそうする|3|membersihkan
+調理する|ちょうりする|3|memasak
+換気する|かんきする|3|mengganti udara
+出勤する|しゅっきんする|3|berangkat kerja
+退勤する|たいきんする|3|pulang kerja
+就寝する|しゅうしんする|3|tidur malam
+起床する|きしょうする|3|bangun tidur
+巡視する|じゅんしする|3|berkeliling memeriksa
+転倒する|てんとうする|3|jatuh
+服薬する|ふくやくする|3|minum obat
+面会する|めんかいする|3|menjenguk
+更衣する|こういする|3|berganti pakaian
+嘔吐する|おうとする|3|muntah
+発熱する|はつねつする|3|demam
+失禁する|しっきんする|3|tidak tertahan buang air
+骨折する|こっせつする|3|patah tulang
+自立する|じりつする|3|mandiri

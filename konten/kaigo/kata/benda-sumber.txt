@@ -1,0 +1,217 @@
+あたま|頭|kepala|頭
+ひたい|額|dahi|額
+め|目|mata|目
+みみ|耳|telinga|耳
+はな|鼻|hidung|鼻
+くち|口|mulut|口
+くちびる|唇|bibir|唇
+あご|顎|dagu|顎
+くび|首|leher|首
+のど|喉|tenggorokan|喉
+うで|腕|lengan|腕
+ひじ|肘|siku|肘
+こし|腰|pinggang|腰
+てくび|手首|pergelangan tangan|手首
+てのひら|手のひら|telapak tangan|手のひら
+ゆび|指|jari|指
+ゆびさき|指先|ujung jari|指先
+てのこう|手の甲|punggung tangan|手の甲
+あしくび|足首|pergelangan kaki|足首
+つまさき|つま先|ujung jari kaki|つま先
+かた|肩|bahu|肩
+せなか|背中|punggung|背中
+むね|胸|dada|胸
+でんぶ|殿部|pantat, bokong|殿部
+はら|腹|perut|腹
+ひざ|膝|lutut|膝
+かかと|踵|tumit|踵
+そくてい|足底|telapak kaki|足底
+かおいろ|顔色|warna wajah, air muka|顔色
+かんそく|患側|sisi yang sakit|患側
+けんそく|健側|sisi yang sehat|健側
+けんこう|健康|kesehatan|健康
+たいちょう|体調|kondisi tubuh|体調
+ばいたるさいん||tanda-tanda vital|バイタルサイン
+ぎょうがい|仰臥位|posisi telentang|仰臥位
+そくがい|側臥位|posisi miring|側臥位
+ふくがい|腹臥位|posisi tengkurap|腹臥位
+たんざい|端座位|duduk di tepi tempat tidur|端座位
+りつい|立位|posisi berdiri|立位
+いざい|椅座位|duduk di kursi|椅座位
+たいい|体位|posisi tubuh|体位
+たいいへんかん|体位変換|mengubah posisi tubuh|体位変換
+しせい|姿勢|sikap tubuh, postur|姿勢
+いんふるえんざ||influenza|インフルエンザ
+かいせん|疥癬|kudis, skabies|疥癬
+かぜ|風邪|masuk angin, pilek|風邪
+こうけつあつしょう|高血圧症|tekanan darah tinggi|高血圧症
+しょくちゅうどく|食中毒|keracunan makanan|食中毒
+にんちしょう|認知症|demensia, pikun|認知症
+のろういるす||norovirus|ノロウイルス
+はくないしょう|白内障|katarak|白内障
+おうと|嘔吐|muntah|嘔吐
+かたまひ|片麻痺|lumpuh separuh badan|片麻痺
+げり|下痢|diare|下痢
+こうしゅく|拘縮|sendi kaku, kontraktur|拘縮
+こっせつ|骨折|patah tulang|骨折
+しょうじょう|症状|gejala|症状
+じょくそう|褥瘡|luka tekan, dekubitus|褥瘡
+せき|咳|batuk|咳
+はきけ|吐き気|mual|吐き気
+はっかん|発汗|berkeringat|発汗
+ほっしん|発疹|ruam kulit|発疹
+はつねつ|発熱|demam|発熱
+べんぴ|便秘|sembelit|便秘
+めまい||pusing|めまい
+いじょう|移乗|pindah dari satu tempat duduk atau tidur ke yang lain|移乗
+いどう|移動|berpindah|移動
+がしょう|臥床|berbaring di tempat tidur|臥床
+くるまいす|車いす|kursi roda|車いす
+こえかけ|声かけ|menyapa dan memberi aba-aba|声かけ
+つえ|杖|tongkat|杖
+てすり|手すり|pegangan|手すり
+ぶれーき||rem|ブレーキ
+ほこうき|歩行器|alat bantu jalan|歩行器
+ゆうどう|誘導|menuntun, mengarahkan|誘導
+りしょう|離床|bangun dari tempat tidur|離床
+かいごしょく|介護職|petugas perawat lansia|介護職
+えぷろん||celemek|エプロン
+えんげ|嚥下|menelan|嚥下
+ごえん|誤嚥|makanan masuk ke saluran napas|誤嚥
+しょくひん|食品|bahan makanan|食品
+すいぶんほきゅう|水分補給|menambah asupan cairan|水分補給
+とろみ||kekentalan|とろみ
+のみこみ|飲み込み|menelan|飲み込み
+りょう|量|jumlah, takaran|量
+りーだー||ketua tim|リーダー
+あげもの|揚げ物|gorengan|あげもの
+いためもの|炒め物|tumisan|いためもの
+おちゃ|お茶|teh hijau|お茶
+かれーらいす||nasi kari|カレーライス
+ごはん|ご飯|nasi|ご飯
+こんだて|献立|daftar menu makan|献立
+こんだてひょう|献立表|tabel menu|献立表
+しゅしょく|主食|makanan pokok|主食
+しるもの|汁物|makanan berkuah, sup|汁物
+つけもの|漬物|acar|漬物
+とうふ|豆腐|tahu|豆腐
+どんぶり|丼|nasi mangkuk|丼
+につけ|煮付け|ikan atau sayur rebus berbumbu|煮付け
+にもの|煮物|rebusan|煮物
+ふくしょく|副食|lauk|副食
+むぎちゃ|麦茶|teh gandum|麦茶
+めにゅー||menu|メニュー
+やきざかな|焼き魚|ikan bakar|焼き魚
+よーぐると||yoghurt|ヨーグルト
+あしもと|足元|area di sekitar kaki|足元
+いんぶ|陰部|area kemaluan|陰部
+かんちょう|浣腸|enema, huknah|浣腸
+しっきん|失禁|tidak bisa menahan buang air|失禁
+しゅうちしん|羞恥心|rasa malu|羞恥心
+つかいすててぶくろ|使い捨て手袋|sarung tangan sekali pakai|使い捨て手袋
+にょう|尿|air seni|尿
+にょうい|尿意|keinginan buang air kecil|尿意
+はいせつ|排泄|buang air|排泄
+べん|便|tinja|便
+べんい|便意|keinginan buang air besar|便意
+べんざ|便座|dudukan kloset|便座
+ぽーたぶるといれ||toilet portabel|ポータブルトイレ
+かんごしょく|看護職|tenaga perawat medis|看護職
+しょくいん|職員|pegawai, staf|職員
+ぱじゃま||piyama|パジャマ
+よびだしボタン|呼び出しボタン|tombol panggil|呼び出しボタン
+いるい|衣類|pakaian|衣類
+いれば|入れ歯|gigi tiruan|入れ歯
+うがい||berkumur|うがい
+うわぎ|上着|baju atasan|上着
+きがえ|着替え|ganti baju|着替え
+ぎし|義歯|gigi palsu|義歯
+きしょう|起床|bangun tidur|起床
+くし||sisir|くし
+こうい|更衣|ganti pakaian|更衣
+こうくうケア|口腔ケア|perawatan mulut|口腔ケア
+したぎ|下着|pakaian dalam|下着
+すかーと||rok|スカート
+はいしゃ|歯医者|dokter gigi|歯医者
+はブラシ|歯ブラシ|sikat gigi|歯ブラシ
+はみがき|歯磨き|menyikat gigi|歯磨き
+ぱんつ||celana dalam|パンツ
+ひげそり|ひげ剃り|mencukur kumis dan jenggot|ひげ剃り
+みじたく||berdandan, bersiap|みじたく
+ようふく|洋服|pakaian|洋服
+しんさつ|診察|pemeriksaan dokter|診察
+ひだりがわ|左側|sisi kiri|左側
+みぎがわ|右側|sisi kanan|右側
+よなか|夜中|tengah malam|夜中
+おんど|温度|suhu|温度
+しゃんぷー||sampo|シャンプー
+しょうどく|消毒|disinfeksi|消毒
+しょうどくえき|消毒液|cairan disinfektan|消毒液
+せいけつほじ|清潔保持|menjaga kebersihan|清潔保持
+せいしき|清拭|mandi seka|清拭
+せんぱつ|洗髪|keramas|洗髪
+せんめん|洗面|cuci muka|洗面
+せんめんき|洗面器|baskom|洗面器
+だついしつ|脱衣室|ruang ganti|脱衣室
+にゅうよく|入浴|mandi berendam|入浴
+よくしつ|浴室|kamar mandi|浴室
+よくそう|浴槽|bak mandi|浴槽
+りんす||kondisioner rambut|リンス
+かくにん|確認|memeriksa, memastikan|確認
+おしぼり||handuk tangan basah|おしぼり
+かーてん||tirai|カーテン
+かじ|家事|pekerjaan rumah|家事
+かんき|換気|pergantian udara|換気
+ごみばこ|ごみ箱|tempat sampah|ごみ箱
+せいそう|清掃|membersihkan|清掃
+せんたく|洗濯|mencuci pakaian|洗濯
+せんたくもの|洗濯物|cucian|洗濯物
+そうじ|掃除|bersih-bersih|掃除
+ちょうり|調理|memasak|調理
+ふとん|布団|kasur lipat|布団
+まくら|枕|bantal|枕
+あるこーる||alkohol|アルコール
+かんさつ|観察|pengamatan|観察
+ぎょうじ|行事|acara, kegiatan|行事
+きろく|記録|catatan|記録
+きんえん|禁煙|dilarang merokok|禁煙
+きんし|禁止|larangan|禁止
+けいかく|計画|rencana|計画
+けいじ|掲示|pengumuman yang ditempel|掲示
+けーす||kasus|ケース
+けん|県|prefektur|県
+げんかん|玄関|pintu masuk|玄関
+さんかしゃ|参加者|peserta|参加者
+さんか|参加|ikut serta|参加
+じこ|事故|kecelakaan|事故
+しせつ|施設|fasilitas, panti|施設
+しゅうしん|就寝|tidur malam|就寝
+しゅっきん|出勤|berangkat kerja|出勤
+じゅんし|巡視|keliling memeriksa|巡視
+しよう|使用|pemakaian|使用
+じょうきょう|状況|keadaan|状況
+しょーとすてい||menginap jangka pendek|ショートステイ
+じりつ|自立|mandiri|自立
+すけじゅーる||jadwal|スケジュール
+そうげいしゃ|送迎車|mobil antar jemput|送迎車
+たいきん|退勤|pulang kerja|退勤
+たいや||ban, roda|タイヤ
+たてもの|建物|gedung|建物
+たんとうしゃ|担当者|penanggung jawab|担当者
+ちょうりいん|調理員|juru masak|調理員
+てんとう|転倒|jatuh terjungkal|転倒
+なーすこーる||tombol panggil perawat|ナースコール
+にっきん|日勤|shift siang|日勤
+ひじょうベル|非常ベル|bel darurat|非常ベル
+ひゃくじゅうきゅうばん|119番|nomor darurat 119|119番
+ふくやく|服薬|minum obat|服薬
+ほうこく|報告|laporan|報告
+ほーる||aula|ホール
+まつり||festival|まつり
+みーてぃんぐ||pertemuan singkat|ミーティング
+みまもり|見守り|mengawasi dengan saksama|見守り
+めんかい|面会|kunjungan|面会
+もうしおくり|申し送り|serah terima antar shift|申し送り
+やきん|夜勤|shift malam|夜勤
+りゅうこう|流行|wabah, tren|流行
+りようしゃ|利用者|pengguna layanan, lansia yang dirawat|利用者

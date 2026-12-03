@@ -1,0 +1,75 @@
+起き上がる|おきあがる|1|bangun, bangkit|起き上がる
+つかまる|つかまる|1|berpegangan|つかまる
+支える|ささえる|2|menopang|支える
+咳込む|せきこむ|1|terbatuk-batuk|咳込む
+むせる|むせる|2|tersedak|むせる
+飲み込む|のみこむ|1|menelan|飲み込
+着替える|きがえる|2|berganti pakaian|着替える
+下げる|さげる|2|menurunkan|下げる
+拭く|ふく|1|menyeka, mengelap|拭く
+乾かす|かわかす|1|mengeringkan|乾かす
+乾く|かわく|1|kering|乾く
+片付ける|かたづける|2|membereskan|片付ける
+たたむ|たたむ|1|melipat|たたむ
+干す|ほす|1|menjemur|干す
+濡れる|ぬれる|2|basah|濡れる
+吐く|はく|1|muntah|吐く
+外す|はずす|1|melepas|外す
+診る|みる|2|memeriksa pasien|診る
+見守る|みまもる|1|mengawasi dengan saksama|見守り
+申し送る|もうしおくる|1|menyerahterimakan|申し送り
+かく|かく|1|berkeringat (汗をかく)|かく
+起こす|おこす|1|membangunkan, menegakkan|起こす
+立つ|たつ|1|berdiri|立つ
+歩く|あるく|1|berjalan|歩く
+食べる|たべる|2|makan|食べる
+飲む|のむ|1|minum|飲む
+着る|きる|2|memakai (baju)|着る
+脱ぐ|ぬぐ|1|melepas (baju)|脱ぐ
+押す|おす|1|mendorong, menekan|押す
+引く|ひく|1|menarik|引く
+話す|はなす|1|berbicara|話す
+聞く|きく|1|mendengar, bertanya|聞く
+呼ぶ|よぶ|1|memanggil|呼ぶ
+乗る|のる|1|naik, menumpang|乗る
+温める|あたためる|2|menghangatkan|温める
+冷やす|ひやす|1|mendinginkan|冷やす
+眠る|ねむる|1|tidur|眠る
+磨く|みがく|1|menggosok, menyikat|磨く
+確認する|かくにんする|3|memeriksa, memastikan|確認
+観察する|かんさつする|3|mengamati|観察
+記録する|きろくする|3|mencatat|記録
+報告する|ほうこくする|3|melapor|報告
+禁止する|きんしする|3|melarang|禁止
+掲示する|けいじする|3|menempelkan pengumuman|掲示
+参加する|さんかする|3|ikut serta|参加
+使用する|しようする|3|memakai|使用
+移動する|いどうする|3|berpindah|移動
+移乗する|いじょうする|3|berpindah dari satu tempat duduk atau tidur ke yang lain|移乗
+誘導する|ゆうどうする|3|menuntun|誘導
+離床する|りしょうする|3|bangun dari tempat tidur|離床
+排泄する|はいせつする|3|buang air|排泄
+入浴する|にゅうよくする|3|mandi berendam|入浴
+洗髪する|せんぱつする|3|keramas|洗髪
+清拭する|せいしきする|3|menyeka tubuh|清拭
+洗面する|せんめんする|3|cuci muka|洗面
+消毒する|しょうどくする|3|mendisinfeksi|消毒
+洗濯する|せんたくする|3|mencuci pakaian|洗濯
+掃除する|そうじする|3|membersihkan|掃除
+清掃する|せいそうする|3|membersihkan|清掃
+調理する|ちょうりする|3|memasak|調理
+換気する|かんきする|3|mengganti udara|換気
+出勤する|しゅっきんする|3|berangkat kerja|出勤
+退勤する|たいきんする|3|pulang kerja|退勤
+就寝する|しゅうしんする|3|tidur malam|就寝
+起床する|きしょうする|3|bangun tidur|起床
+巡視する|じゅんしする|3|berkeliling memeriksa|巡視
+転倒する|てんとうする|3|jatuh|転倒
+服薬する|ふくやくする|3|minum obat|服薬
+面会する|めんかいする|3|menjenguk|面会
+更衣する|こういする|3|berganti pakaian|更衣
+嘔吐する|おうとする|3|muntah|嘔吐
+発熱する|はつねつする|3|demam|発熱
+失禁する|しっきんする|3|tidak tertahan buang air|失禁
+骨折する|こっせつする|3|patah tulang|骨折
+自立する|じりつする|3|mandiri|自立

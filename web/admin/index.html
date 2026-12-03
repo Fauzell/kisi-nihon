@@ -58,11 +58,11 @@
 <script>
 (function(){
   var root = document.getElementById('adm'), keluar = document.getElementById('keluar'), c = null;
-  var PRODUK = [['jft', 'JFT-Basic A2'], ['ssw:koukuu', 'Penerbangan'], ['ssw:jidousha', 'Perawatan Mobil'], ['ssw:chikusan', 'Peternakan'], ['ssw:shukuhaku', 'Akomodasi'], ['ssw:nogyo', 'Pertanian'], ['ssw:inshoku', 'Pengolahan Makanan'], ['ssw:truk', 'Angkutan Truk']];
+  var PRODUK = [['jft', 'JFT-Basic A2'], ['ssw:koukuu', 'Penerbangan'], ['ssw:jidousha', 'Perawatan Mobil'], ['ssw:chikusan', 'Peternakan'], ['ssw:shukuhaku', 'Akomodasi'], ['ssw:nogyo', 'Pertanian'], ['ssw:inshoku', 'Pengolahan Makanan'], ['ssw:truk', 'Angkutan Truk'], ['ssw:kaigo', 'Perawatan Lansia']];
   var NAMA = {}; PRODUK.forEach(function(p){ NAMA[p[0]] = p[1]; });
   /* jumlah bab tiap modul; build gagal bila tidak sama dengan data modul */
-  var MD_JUMLAH = { 'JFT': 26, '宿泊': 27, '畜産': 27, '農業': 25, '飲食料品製造業': 24, '自動車運送業': 31 };
-  var MD_NAMA = { 'JFT': 'JFT-Basic A2', '宿泊': 'Akomodasi', '畜産': 'Peternakan', '農業': 'Pertanian', '飲食料品製造業': 'Pengolahan Makanan', '自動車運送業': 'Angkutan Truk' };
+  var MD_JUMLAH = { 'JFT': 26, '宿泊': 27, '畜産': 27, '農業': 25, '飲食料品製造業': 24, '自動車運送業': 31, '介護': 26 };
+  var MD_NAMA = { 'JFT': 'JFT-Basic A2', '宿泊': 'Akomodasi', '畜産': 'Peternakan', '農業': 'Pertanian', '飲食料品製造業': 'Pengolahan Makanan', '自動車運送業': 'Angkutan Truk', '介護': 'Perawatan Lansia' };
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(x){ return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[x]; }); }
   function tgl(t){ return t ? new Date(t).toLocaleString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '-'; }
   function pct(a, b){ return b ? Math.min(100, Math.round(a / b * 100)) : 0; }

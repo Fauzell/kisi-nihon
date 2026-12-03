@@ -1,0 +1,218 @@
+# bacaan|kanji (boleh kosong)|arti  (bentuk kamus). Diambil dari buku teks 飲食料品製造業技能測定試験 (耕種・畜産共通, versi Indonesia) dan daftar kata kerja ladang; arti ditulis sendiri. PERLU DICEK.
+あたま|頭|kepala
+ひたい|額|dahi
+め|目|mata
+みみ|耳|telinga
+はな|鼻|hidung
+くち|口|mulut
+くちびる|唇|bibir
+あご|顎|dagu
+くび|首|leher
+のど|喉|tenggorokan
+うで|腕|lengan
+ひじ|肘|siku
+こし|腰|pinggang
+てくび|手首|pergelangan tangan
+てのひら|手のひら|telapak tangan
+ゆび|指|jari
+ゆびさき|指先|ujung jari
+てのこう|手の甲|punggung tangan
+あしくび|足首|pergelangan kaki
+つまさき|つま先|ujung jari kaki
+かた|肩|bahu
+せなか|背中|punggung
+むね|胸|dada
+でんぶ|殿部|pantat, bokong
+はら|腹|perut
+ひざ|膝|lutut
+かかと|踵|tumit
+そくてい|足底|telapak kaki
+かおいろ|顔色|warna wajah, air muka
+かんそく|患側|sisi yang sakit
+けんそく|健側|sisi yang sehat
+けんこう|健康|kesehatan
+たいちょう|体調|kondisi tubuh
+バイタルサイン||tanda-tanda vital
+ぎょうがい|仰臥位|posisi telentang
+そくがい|側臥位|posisi miring
+ふくがい|腹臥位|posisi tengkurap
+たんざい|端座位|duduk di tepi tempat tidur
+りつい|立位|posisi berdiri
+いざい|椅座位|duduk di kursi
+たいい|体位|posisi tubuh
+たいいへんかん|体位変換|mengubah posisi tubuh
+しせい|姿勢|sikap tubuh, postur
+インフルエンザ||influenza
+かいせん|疥癬|kudis, skabies
+かぜ|風邪|masuk angin, pilek
+こうけつあつしょう|高血圧症|tekanan darah tinggi
+しょくちゅうどく|食中毒|keracunan makanan
+にんちしょう|認知症|demensia, pikun
+ノロウイルス||norovirus
+はくないしょう|白内障|katarak
+おうと|嘔吐|muntah
+かたまひ|片麻痺|lumpuh separuh badan
+げり|下痢|diare
+こうしゅく|拘縮|sendi kaku, kontraktur
+こっせつ|骨折|patah tulang
+しょうじょう|症状|gejala
+じょくそう|褥瘡|luka tekan, dekubitus
+せき|咳|batuk
+はきけ|吐き気|mual
+はっかん|発汗|berkeringat
+ほっしん|発疹|ruam kulit
+はつねつ|発熱|demam
+べんぴ|便秘|sembelit
+めまい||pusing
+いじょう|移乗|pindah dari satu tempat duduk atau tidur ke yang lain
+いどう|移動|berpindah
+がしょう|臥床|berbaring di tempat tidur
+くるまいす|車いす|kursi roda
+こえかけ|声かけ|menyapa dan memberi aba-aba
+つえ|杖|tongkat
+てすり|手すり|pegangan
+ブレーキ||rem
+ほこうき|歩行器|alat bantu jalan
+ゆうどう|誘導|menuntun, mengarahkan
+りしょう|離床|bangun dari tempat tidur
+かいごしょく|介護職|petugas perawat lansia
+エプロン||celemek
+えんげ|嚥下|menelan
+ごえん|誤嚥|makanan masuk ke saluran napas
+しょくひん|食品|bahan makanan
+すいぶんほきゅう|水分補給|menambah asupan cairan
+とろみ||kekentalan
+のみこみ|飲み込み|menelan
+りょう|量|jumlah, takaran
+リーダー||ketua tim
+あげもの|揚げ物|gorengan
+いためもの|炒め物|tumisan
+おちゃ|お茶|teh hijau
+カレーライス||nasi kari
+ごはん|ご飯|nasi
+こんだて|献立|daftar menu makan
+こんだてひょう|献立表|tabel menu
+しゅしょく|主食|makanan pokok
+しるもの|汁物|makanan berkuah, sup
+つけもの|漬物|acar
+とうふ|豆腐|tahu
+どんぶり|丼|nasi mangkuk
+につけ|煮付け|ikan atau sayur rebus berbumbu
+にもの|煮物|rebusan
+ふくしょく|副食|lauk
+むぎちゃ|麦茶|teh gandum
+メニュー||menu
+やきざかな|焼き魚|ikan bakar
+ヨーグルト||yoghurt
+あしもと|足元|area di sekitar kaki
+いんぶ|陰部|area kemaluan
+かんちょう|浣腸|enema, huknah
+しっきん|失禁|tidak bisa menahan buang air
+しゅうちしん|羞恥心|rasa malu
+つかいすててぶくろ|使い捨て手袋|sarung tangan sekali pakai
+にょう|尿|air seni
+にょうい|尿意|keinginan buang air kecil
+はいせつ|排泄|buang air
+べん|便|tinja
+べんい|便意|keinginan buang air besar
+べんざ|便座|dudukan kloset
+ポータブルトイレ||toilet portabel
+かんごしょく|看護職|tenaga perawat medis
+しょくいん|職員|pegawai, staf
+パジャマ||piyama
+よびだしボタン|呼び出しボタン|tombol panggil
+いるい|衣類|pakaian
+いれば|入れ歯|gigi tiruan
+うがい||berkumur
+うわぎ|上着|baju atasan
+きがえ|着替え|ganti baju
+ぎし|義歯|gigi palsu
+きしょう|起床|bangun tidur
+くし||sisir
+こうい|更衣|ganti pakaian
+こうくうケア|口腔ケア|perawatan mulut
+したぎ|下着|pakaian dalam
+スカート||rok
+はいしゃ|歯医者|dokter gigi
+はブラシ|歯ブラシ|sikat gigi
+はみがき|歯磨き|menyikat gigi
+パンツ||celana dalam
+ひげそり|ひげ剃り|mencukur kumis dan jenggot
+みじたく||berdandan, bersiap
+ようふく|洋服|pakaian
+しんさつ|診察|pemeriksaan dokter
+ひだりがわ|左側|sisi kiri
+みぎがわ|右側|sisi kanan
+よなか|夜中|tengah malam
+おんど|温度|suhu
+シャンプー||sampo
+しょうどく|消毒|disinfeksi
+しょうどくえき|消毒液|cairan disinfektan
+せいけつほじ|清潔保持|menjaga kebersihan
+せいしき|清拭|mandi seka
+せんぱつ|洗髪|keramas
+せんめん|洗面|cuci muka
+せんめんき|洗面器|baskom
+だついしつ|脱衣室|ruang ganti
+にゅうよく|入浴|mandi berendam
+よくしつ|浴室|kamar mandi
+よくそう|浴槽|bak mandi
+リンス||kondisioner rambut
+かくにん|確認|memeriksa, memastikan
+おしぼり||handuk tangan basah
+カーテン||tirai
+かじ|家事|pekerjaan rumah
+かんき|換気|pergantian udara
+ごみばこ|ごみ箱|tempat sampah
+せいそう|清掃|membersihkan
+せんたく|洗濯|mencuci pakaian
+せんたくもの|洗濯物|cucian
+そうじ|掃除|bersih-bersih
+ちょうり|調理|memasak
+ふとん|布団|kasur lipat
+まくら|枕|bantal
+アルコール||alkohol
+かんさつ|観察|pengamatan
+ぎょうじ|行事|acara, kegiatan
+きろく|記録|catatan
+きんえん|禁煙|dilarang merokok
+きんし|禁止|larangan
+けいかく|計画|rencana
+けいじ|掲示|pengumuman yang ditempel
+ケース||kasus
+けん|県|prefektur
+げんかん|玄関|pintu masuk
+さんかしゃ|参加者|peserta
+さんか|参加|ikut serta
+じこ|事故|kecelakaan
+しせつ|施設|fasilitas, panti
+しゅうしん|就寝|tidur malam
+しゅっきん|出勤|berangkat kerja
+じゅんし|巡視|keliling memeriksa
+しよう|使用|pemakaian
+じょうきょう|状況|keadaan
+ショートステイ||menginap jangka pendek
+じりつ|自立|mandiri
+スケジュール||jadwal
+そうげいしゃ|送迎車|mobil antar jemput
+たいきん|退勤|pulang kerja
+タイヤ||ban, roda
+たてもの|建物|gedung
+たんとうしゃ|担当者|penanggung jawab
+ちょうりいん|調理員|juru masak
+てんとう|転倒|jatuh terjungkal
+ナースコール||tombol panggil perawat
+にっきん|日勤|shift siang
+ひじょうベル|非常ベル|bel darurat
+ひゃくじゅうきゅうばん|119番|nomor darurat 119
+ふくやく|服薬|minum obat
+ほうこく|報告|laporan
+ホール||aula
+まつり||festival
+ミーティング||pertemuan singkat
+みまもり|見守り|mengawasi dengan saksama
+めんかい|面会|kunjungan
+もうしおくり|申し送り|serah terima antar shift
+やきん|夜勤|shift malam
+りゅうこう|流行|wabah, tren
+りようしゃ|利用者|pengguna layanan, lansia yang dirawat
