@@ -1,6 +1,5 @@
 /* Cek modul bidang SSW lalu buat file pilot untuk web.
-   Pakai: node tools/modul-pilot.mjs konten/ssw/koukuu-gh-modul.json konten/ssw/koukuu-gh-istilah.js,konten/ssw/umum-istilah.js web/assets/kosakata-modul-gh.js
-          node tools/modul-pilot.mjs konten/ssw/jidousha-modul.json konten/ssw/jidousha-istilah.js,konten/ssw/umum-istilah.js web/assets/kosakata-modul-jidousha.js VK_MODUL_JD
+   Pakai: node tools/modul-pilot.mjs konten/jft/jft-modul.json konten/jft/jft-istilah.js web/assets/kosakata-modul-jft.js VK_MODUL_JFT
    Argumen ke-4 = nama variabel global (bawaan VK_MODUL). Tiap bidang wajib nama sendiri, karena build
    menyandikan tiap file kosakata-*.js terpisah per nama variabel (tools/build.mjs); daftar di MD_FILES (web/index.html).
    - Cek: tiap bab punya tujuan + pelajaran; tiap pelajaran punya tujuan, 1–3 poin... (≤ 3 poin, template 6 langkah),

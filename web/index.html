@@ -2844,10 +2844,10 @@ body.ovl-open{overflow:hidden}
      ditambah satu contoh kalimat. Data (±60 KB setelah dikompres) baru dimuat saat kartu pertama kali dijawab.
      Data di assets/kosakata-asal.js dan assets/kosakata-contoh.js (PERLU DICEK). Kata seru tanpa penjelasan. */
   /* Modul per bidang: [file data, nama variabel global] (tools/modul-pilot.mjs) dan judul halaman [Indonesia, sub]. */
-  var MD_FILES = { 'JFT': ['assets/kosakata-modul-jft.js', 'VK_MODUL_JFT'], '航空': ['assets/kosakata-modul-gh.js', 'VK_MODUL'], '自動車整備': ['assets/kosakata-modul-jidousha.js', 'VK_MODUL_JD'], '畜産': ['assets/kosakata-modul-chikusan.js', 'VK_MODUL_CK'], '宿泊': ['assets/kosakata-modul-shukuhaku.js', 'VK_MODUL_SK'] };
+  var MD_FILES = { 'JFT': ['assets/kosakata-modul-jft.js', 'VK_MODUL_JFT'] };
   /* jumlah bab tiap modul (dipakai Profil untuk persen); build gagal bila tidak sama dengan data */
-  var MD_JUMLAH = { 'JFT': 68, '航空': 17, '自動車整備': 15, '畜産': 32, '宿泊': 33 };
-  var MD_JUDUL = { 'JFT': ['JFT-Basic A2', 'Bahasa Jepang'], '航空': ['Penerbangan', 'Ground Handling'], '自動車整備': ['Perawatan Mobil', ''], '畜産': ['Peternakan', ''], '宿泊': ['Akomodasi', ''] };
+  var MD_JUMLAH = { 'JFT': 68 };
+  var MD_JUDUL = { 'JFT': ['JFT-Basic A2', 'Bahasa Jepang'] };
   function mdData1(k){ return MD_FILES[k] ? window[MD_FILES[k][1]] : null; }
   var vkDataState = 0, vkDataWait = [];
   function vkLoadData(cb){
@@ -3121,7 +3121,7 @@ body.ovl-open{overflow:hidden}
      Kemajuan hanya disimpan di perangkat ini (localStorage kisi-modul); Tahap 2 pindah ke akun. */
   var mdList = document.getElementById('modul'), mdGh = document.getElementById('modulgh'), mdBaca = document.getElementById('modulbaca');
   var MD_STEP = ['Tujuan', 'Istilah kunci', 'Penjelasan', 'Situasi kerja', 'Cek cepat', 'Ringkasan'];
-  var MD_KEY = 'kisi-modul', md = { tab: 'baca', bidang: '航空', bab: null, pel: 0, step: 0, jawab: [], lihat: false };
+  var MD_KEY = 'kisi-modul', md = { tab: 'baca', bidang: 'JFT', bab: null, pel: 0, step: 0, jawab: [], lihat: false };
   try { var mdB = localStorage.getItem('kisi-modul-bidang'); if (MD_FILES[mdB]) md.bidang = mdB; } catch(e){}
   function mdM(){ return mdData1(md.bidang); }
   function mdPK(kode){ return md.bidang === '航空' ? kode : md.bidang + ':' + kode; }
@@ -3274,8 +3274,7 @@ body.ovl-open{overflow:hidden}
     return '<a href="#p" class="vk-item locked"><span class="vk-ico">' + MD_LOCK + '</span>' + t + '<span class="pill">Berbayar</span></a>';
   }
   /* bidang yang sudah ada modulnya di atas yang masih "Segera", urutan laris tetap jadi tie-break (sort stabil) */
-  /* 畜産 = jalur peternakan dari bidang 農業, tampil sendiri di Modul (bukan satu dari 15 bidang resmi di VK_SSW) */
-  var MD_EXTRA = [['Peternakan', '畜産']];
+  var MD_EXTRA = [];
   var mdSemua = [['JFT-Basic A2', 'JFT']].concat(vkSswUrut.concat(MD_EXTRA).sort(function(a, b){
     return (MD_FILES[a[1]] ? 0 : 1) - (MD_FILES[b[1]] ? 0 : 1);
   })), mdMilikHtml = [], mdLainHtml = [];
