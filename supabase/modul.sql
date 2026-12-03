@@ -18,15 +18,17 @@ create policy modul_bab_baca on public.modul_bab for select to authenticated usi
 -- punya coba gratis). 1 bidang bergilir tiap minggu (pekan UTC), hanya 1 bab pertamanya (Buku 1 ·
 -- Bab 1) yang terbuka gratis minggu itu. Daftar bidang diambil otomatis dari modul_bab
 -- (bidang <> 'JFT'), jadi bidang SSW baru ikut giliran tanpa ubah fungsi ini.
+-- security definer + nullif: tanpa itu fungsi memanggil dirinya lewat RLS dan error "division by zero" saat belum ada bidang SSW,
+-- yang membuat SEMUA pembacaan modul_bab gagal (3 Des 2026).
 drop policy if exists modul_bab_gratis on public.modul_bab;
 drop function if exists public.modul_gratis();
 create or replace function public.modul_gratis_minggu()
-returns table(bidang text, kode text) language sql stable as $$
+returns table(bidang text, kode text) language sql stable security definer set search_path = public as $$
   with b as (
     select distinct bidang from public.modul_bab where bidang <> 'JFT' order by bidang
   ), pilih as (
     select bidang from b
-    offset mod(floor(extract(epoch from now()) / 604800)::bigint, (select count(*) from b))
+    offset coalesce(mod(floor(extract(epoch from now()) / 604800)::bigint, nullif((select count(*) from b), 0)), 0)
     limit 1
   )
   select pilih.bidang, m.kode
