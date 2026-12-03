@@ -20,7 +20,16 @@ grant select on public.paket_harga to authenticated;
 drop policy if exists paket_harga_baca on public.paket_harga;
 create policy paket_harga_baca on public.paket_harga for select to authenticated using (true);
 insert into public.paket_harga (kode, produk, harga, nama) values
-  ('jft', array['jft'], 35000, 'JFT-Basic A2')
+  ('jft', array['jft'], 35000, 'JFT-Basic A2'),
+  ('ssw:koukuu', array['ssw:koukuu'], 40000, '1 bidang SSW: Penerbangan'),
+  ('ssw:jidousha', array['ssw:jidousha'], 40000, '1 bidang SSW: Perawatan Mobil'),
+  ('ssw:chikusan', array['ssw:chikusan'], 40000, '1 bidang SSW: Peternakan'),
+  ('ssw:shukuhaku', array['ssw:shukuhaku'], 40000, '1 bidang SSW: Akomodasi'),
+  ('paket1:koukuu', array['jft','ssw:koukuu'], 60000, 'JFT + 1 bidang SSW: Penerbangan'),
+  ('paket1:jidousha', array['jft','ssw:jidousha'], 60000, 'JFT + 1 bidang SSW: Perawatan Mobil'),
+  ('paket1:chikusan', array['jft','ssw:chikusan'], 60000, 'JFT + 1 bidang SSW: Peternakan'),
+  ('paket1:shukuhaku', array['jft','ssw:shukuhaku'], 60000, 'JFT + 1 bidang SSW: Akomodasi'),
+  ('paket2', array['ssw:koukuu','ssw:jidousha'], 70000, '2 bidang SSW: Penerbangan dan Perawatan Mobil')
 on conflict (kode) do update set produk = excluded.produk, harga = excluded.harga, nama = excluded.nama;
 
 -- Pesanan: 1 baris per percobaan bayar. id = order_id kami sendiri; external_id = transactionId dari

@@ -1,6 +1,6 @@
 /* Langkah 2–3 SOP istilah kerja: hitung kata di korpus buku resmi, lalu ukur cakupan daftar istilah.
    Pakai:  npm i --no-save kuromoji@0.1.2      (pemotong kata bahasa Jepang, tidak masuk package.json)
-           node tools/korpus-istilah.mjs <istilah.js> <korpus.json,...>
+           node tools/korpus-istilah.mjs konten/ssw/koukuu-gh-istilah.js konten/korpus/anzen.json konten/korpus/gh.json
    Hasil:  konten/korpus/laporan-<bidang>.md (cakupan + daftar kandidat yang belum ada)
 
    Cara hitung:

@@ -946,7 +946,7 @@ body.ovl-open{overflow:hidden}
       <details class="faq-i"><summary>Soalnya dari mana?</summary><p>Semua soal latihan orisinal buatan Tim KISI NIHON, mengikuti format ujian. Bukan soal ujian resmi.</p></details>
       <details class="faq-i"><summary>Bisa latihan gratis?</summary><p>Bisa. Daftar gratis, lalu dapat 20 soal kosakata sehari dan 2 demo Simulasi JFT.</p></details>
       <details class="faq-i"><summary>Bayarnya langganan?</summary><p>Nggak. Sekali bayar, akses selamanya. Harga lengkapnya ada di halaman Paket.</p></details>
-      <details class="faq-i"><summary>Ada latihan buat ujian skill SSW?</summary><p>Istilah kerja Kaigo (介護) sudah siap, bidang lain menyusul.</p></details>
+      <details class="faq-i"><summary>Ada latihan buat ujian skill SSW?</summary><p>Ada Paket Materi per bidang SSW. Istilah kerja Kaigo (介護) sudah siap, bidang lain menyusul.</p></details>
       <details class="faq-i"><summary>Bisa dipakai di laptop?</summary><p>Bisa. Cukup buka lewat browser di HP atau laptop.</p></details>
     </div>
   </section>
@@ -1042,31 +1042,39 @@ body.ovl-open{overflow:hidden}
 
     <section class="promo" aria-label="Info dan promo" aria-roledescription="carousel">
       <div class="pr-track" id="pr-track" tabindex="0">
-        <div class="pr-slide pr-light" role="group" aria-roledescription="slide" aria-label="1 dari 2">
+        <div class="pr-slide pr-light" role="group" aria-roledescription="slide" aria-label="1 dari 3">
           <span class="pr-k">Gratis</span>
           <b class="pr-h">Coba Demo Simulasi JFT</b>
           <span class="pr-d">4 sesi · 12 soal · 15 menit. Gratis, tanpa daftar.</span>
           <a href="x/?d=1" class="pr-cta">Coba Demo</a>
         </div>
-        <div class="pr-slide pr-dark" role="group" aria-roledescription="slide" aria-label="2 dari 2">
-          <span class="pr-k">JFT-Basic A2</span>
-          <b class="pr-h">Simulasi JFT lengkap</b>
-          <span class="pr-d">Semua paket dengan pembahasan. Sekali bayar, akses selamanya.</span>
+        <div class="pr-slide pr-dark" role="group" aria-roledescription="slide" aria-label="2 dari 3">
+          <span class="pr-k">Paket 1</span>
+          <b class="pr-h">JFT + 1 bidang SSW</b>
+          <span class="pr-d">Simulasi JFT lengkap + materi 1 bidang SSW pilihanmu.</span>
+          <a href="#p" class="pr-cta">Lihat paket</a>
+        </div>
+        <div class="pr-slide pr-red" role="group" aria-roledescription="slide" aria-label="3 dari 3">
+          <span class="pr-k">Paket 2</span>
+          <b class="pr-h">2 bidang SSW: utama dan cadangan</b>
+          <span class="pr-d">Jaga-jaga kalau bidang utamamu lagi tutup.</span>
           <a href="#p" class="pr-cta">Lihat paket</a>
         </div>
       </div>
-      <div class="dots" id="pr-dots"><button type="button" class="pr-dot" data-i="0" aria-label="Promo 1" aria-current="true"></button><button type="button" class="pr-dot" data-i="1" aria-label="Promo 2"></button></div>
+      <div class="dots" id="pr-dots"><button type="button" class="pr-dot" data-i="0" aria-label="Promo 1" aria-current="true"></button><button type="button" class="pr-dot" data-i="1" aria-label="Promo 2"></button><button type="button" class="pr-dot" data-i="2" aria-label="Promo 3"></button></div>
     </section>
 
     <section class="panel" style="padding:var(--s-3) var(--s-4)">
       <button type="button" class="wa-toggle" id="wa-toggle" aria-expanded="true" aria-controls="wa-list">
         <span class="wa-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></span>
-        <span class="t"><b>Grup Belajar Saya</b><small>[1] grup sesuai akses kamu</small></span>
+        <span class="t"><b>Grup Belajar Saya</b><small>[3] grup sesuai akses kamu</small></span>
         <span class="wa-state" id="wa-state">Tutup ▲</span>
       </button>
       <div id="wa-list">
         <div class="wa-groups">
           <button type="button" class="wa-chip" data-soon="Grup JFT-Basic A2">JFT-Basic A2</button>
+          <button type="button" class="wa-chip" data-soon="Grup bidang SSW">[Bidang SSW 1]</button>
+          <button type="button" class="wa-chip" data-soon="Grup bidang SSW">[Bidang SSW 2]</button>
         </div>
         <button type="button" class="wa-join" data-soon="Grup umum">Gabung Grup
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
@@ -1211,10 +1219,50 @@ body.ovl-open{overflow:hidden}
       <h1>Pilih paket belajar</h1>
     </section>
 
+    <div class="pk-deck" id="pk-deck" tabindex="0" aria-label="Pilih paket: geser kiri atau kanan, atau tekan panah kiri dan kanan">
+    <section class="panel pk-card" aria-labelledby="pk-a">
+      <span class="pk-top"><span class="pill on">Paling hemat</span></span>
+      <h2 id="pk-a">JFT + 1 bidang SSW</h2>
+      <p>Siap JFT-Basic A2 dan ujian skill satu bidang SSW sekaligus.</p>
+      <ul class="prem-list pk-list">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Semua paket Simulasi JFT-Basic A2, lengkap dengan pembahasan</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Paket Materi 1 bidang SSW pilihanmu: istilah kerja dan latihan soal SSW</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Grup WhatsApp komunitas JFT dan bidang SSW pilihanmu</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Latihan kosakata N5–N4 tanpa batas harian</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Sekali bayar, akses selamanya</b></span></li>
+      </ul>
+      <div class="pk-harga">
+        <span class="pk-was"><s>Rp75.000</s> <span>kalau beli terpisah</span></span>
+        <b class="pk-now" aria-label="Rp60.000"><span class="rp" aria-hidden="true">Rp</span><span aria-hidden="true">60</span><span class="rb" aria-hidden="true">.000</span></b>
+        <span class="pk-save">Hemat Rp15.000 (20%)</span>
+      </div>
+      <button type="button" class="prem-btn" data-beli="JFT + 1 bidang SSW" data-harga="Rp60.000" data-kode="paket1:{b}" data-bidang="1">Beli paket</button>
+    </section>
+
+    <section class="panel pk-card" aria-labelledby="pk-b">
+      <h2 id="pk-b">2 bidang SSW: utama dan cadangan</h2>
+      <p>Cadangan berguna kalau bidang utama ditutup atau kuotanya penuh.</p>
+      <ul class="prem-list pk-list">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Paket Materi bidang SSW utama: istilah kerja dan latihan soal SSW</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Paket Materi bidang SSW cadangan: istilah kerja dan latihan soal SSW</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Grup WhatsApp komunitas untuk kedua bidang SSW</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Latihan kosakata N5–N4 tanpa batas harian</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Sekali bayar, akses selamanya</b></span></li>
+      </ul>
+      <div class="pk-harga">
+        <span class="pk-was"><s>Rp80.000</s> <span>kalau beli terpisah</span></span>
+        <b class="pk-now" aria-label="Rp70.000"><span class="rp" aria-hidden="true">Rp</span><span aria-hidden="true">70</span><span class="rb" aria-hidden="true">.000</span></b>
+        <span class="pk-save">Hemat Rp10.000</span>
+      </div>
+      <button type="button" class="prem-btn" data-beli="2 bidang SSW: utama dan cadangan" data-harga="Rp70.000" data-kode="paket2">Beli paket</button>
+    </section>
+    </div>
+
     <section class="pk-sec" aria-labelledby="pk-satuan">
       <h2 class="section-title dim" id="pk-satuan">Beli satuan</h2>
       <div class="panel pf-list">
         <button type="button" class="pf-row" data-beli="JFT-Basic A2" data-harga="Rp35.000" data-kode="jft"><span class="pf-k">JFT-Basic A2<small>Semua paket simulasi</small></span><span class="pf-v pk-v" aria-label="Rp35.000"><span class="rp" aria-hidden="true">Rp</span><span aria-hidden="true">35</span><span class="rb" aria-hidden="true">.000</span></span></button>
+        <button type="button" class="pf-row" data-beli="1 bidang SSW" data-harga="Rp40.000" data-kode="ssw:{b}" data-bidang="1"><span class="pf-k">1 bidang SSW<small>Paket Materi per bidang</small></span><span class="pf-v pk-v" aria-label="Rp40.000"><span class="rp" aria-hidden="true">Rp</span><span aria-hidden="true">40</span><span class="rb" aria-hidden="true">.000</span></span></button>
       </div>
       <p class="pk-note">Semua harga sekali bayar, akses selamanya.</p>
     </section>
@@ -1274,7 +1322,7 @@ body.ovl-open{overflow:hidden}
         <h3>4. Versi uji coba</h3>
         <p>Situs ini masih versi uji coba. Login dengan Google sudah aktif, pembayaran belum aktif. Fitur dan isi dapat berubah sewaktu-waktu.</p>
         <h3>5. Pembelian Paket Materi (nanti)</h3>
-        <p>Harga sekali bayar dengan akses selamanya: JFT-Basic A2 Rp35.000. Cara bayar dan ketentuan pengembalian dana ([KETENTUAN PENGEMBALIAN DANA]) diumumkan di halaman ini sebelum pembelian dibuka.</p>
+        <p>Harga sekali bayar dengan akses selamanya: JFT-Basic A2 Rp35.000, 1 bidang SSW Rp40.000, Paket JFT + 1 bidang SSW Rp60.000, Paket 2 bidang SSW Rp70.000. Cara bayar dan ketentuan pengembalian dana ([KETENTUAN PENGEMBALIAN DANA]) diumumkan di halaman ini sebelum pembelian dibuka.</p>
         <h3>5a. Aturan akun dan pemblokiran</h3>
         <p>Satu akun hanya untuk satu orang dan satu perangkat pada satu waktu. Berbagi akun, menyalin atau menyebarkan materi, menguras isi situs secara otomatis, dan menyalahgunakan formulir Saran dan masukan adalah pelanggaran. Pelanggaran pertama mendapat peringatan di akunmu; pelanggaran berikutnya membuat akun diblokir. Kalau merasa keliru, hubungi Tim KISI NIHON untuk peninjauan ulang.</p>
       </div>
@@ -1755,7 +1803,7 @@ body.ovl-open{overflow:hidden}
       <div class="panel pf-list">
         <div class="pf-row pf-ro"><span class="pf-k" id="ck-nama" data-no-i18n></span><span class="pf-v" id="ck-harga" data-no-i18n></span></div>
         <!-- reset gaya native <select> sengaja inline (sekali pakai, bukan angka token): biar nyatu dengan .pf-v -->
-        <div class="pf-row" id="ck-bidang-row" hidden><span class="pf-k">Pilih bidang SSW</span><select class="pf-v pk-v" id="ck-bidang" style="border:0;background:none;font:inherit;color:inherit"></select></div>
+        <div class="pf-row" id="ck-bidang-row" hidden><span class="pf-k">Pilih bidang SSW</span><select class="pf-v pk-v" id="ck-bidang" style="border:0;background:none;font:inherit;color:inherit"><option value="koukuu">Penerbangan</option><option value="jidousha">Perawatan Mobil</option><option value="chikusan">Peternakan</option><option value="shukuhaku">Akomodasi</option></select></div>
       </div>
       <p class="ovl-note">Sekali bayar, akses selamanya. Tidak ada biaya berulang.</p>
       <p class="ovl-note ck-err" id="ck-err1" hidden></p>
@@ -1942,8 +1990,8 @@ body.ovl-open{overflow:hidden}
   /* ---------- Akses yang dibeli (tabel entitlements di server, terhubung ke akun Google) ----------
      Produk: jft = Akses JFT-Basic A2, ssw:<bidang> = Paket Materi bidang itu. Salinan di perangkat (kisi-akses) hanya
      mempercepat tampilan; yang membuka materi berbayar tetap server (RLS di tabel modul_bab). */
-  var AK_BIDANG = { 'jft': 'JFT' };
-  var AK_NAMA = { 'jft': 'JFT-Basic A2' };
+  var AK_BIDANG = { 'jft': 'JFT', 'ssw:koukuu': '航空', 'ssw:jidousha': '自動車整備', 'ssw:chikusan': '畜産', 'ssw:shukuhaku': '宿泊' };
+  var AK_NAMA = { 'jft': 'JFT-Basic A2', 'ssw:koukuu': 'Penerbangan', 'ssw:jidousha': 'Perawatan Mobil', 'ssw:chikusan': 'Peternakan', 'ssw:shukuhaku': 'Akomodasi' };
   function akList(){ return window.KISI_PROTOTIPE || !window.kisiAkun ? [] : kisiAkun.aksesLokal(); }
   function akPaint(){
     var own = akList(), tk = document.getElementById('vk-terkunci'), al = document.getElementById('vk-akses-list');
@@ -2099,7 +2147,7 @@ body.ovl-open{overflow:hidden}
   }
   /* Riwayat pembayaran (2 Des 2026, permintaan pemilik "tiap user berhak lihat apa yg dibayar"),
      halaman tersendiri #rp (lihat komentar HTML di atas markup #riwayatbayar untuk UI/UX laws yang dipakai). */
-  var PF_KODE_NAMA = { jft: 'JFT-Basic A2' };
+  var PF_KODE_NAMA = { jft: 'JFT-Basic A2', 'ssw:koukuu': '1 bidang SSW: Penerbangan', 'ssw:jidousha': '1 bidang SSW: Perawatan Mobil', 'ssw:chikusan': '1 bidang SSW: Peternakan', 'ssw:shukuhaku': '1 bidang SSW: Akomodasi', 'paket1:koukuu': 'JFT + 1 bidang SSW: Penerbangan', 'paket1:jidousha': 'JFT + 1 bidang SSW: Perawatan Mobil', 'paket1:chikusan': 'JFT + 1 bidang SSW: Peternakan', 'paket1:shukuhaku': 'JFT + 1 bidang SSW: Akomodasi', paket2: '2 bidang SSW' };
   var PF_STATUS_NAMA = { paid: 'Lunas', pending: 'Menunggu', expired: 'Kedaluwarsa', gagal: 'Gagal' };
   var PF_STATUS_KELAS = { paid: 'good', pending: 'acc', expired: 'bad', gagal: 'bad' };
   function pfBayarCnt(){
