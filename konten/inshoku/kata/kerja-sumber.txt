@@ -1,0 +1,58 @@
+増殖する|ぞうしょくする|3|berkembang biak|ぞうしょく
+報告する|ほうこくする|3|melapor|ほうこく
+消毒する|しょうどくする|3|mendisinfeksi|しょうどく
+認識する|にんしきする|3|mengenali|にんしき
+混入する|こんにゅうする|3|tercampur masuk|こんにゅう
+判断する|はんだんする|3|memutuskan, menilai|はんだん
+冷却する|れいきゃくする|3|mendinginkan|れいきゃく
+記録する|きろくする|3|mencatat|きろく
+確保する|かくほする|3|memastikan, mengamankan|かくほ
+意識する|いしきする|3|menyadari|いしき
+感電する|かんでんする|3|tersengat listrik|かんでん
+火傷する|やけどする|3|terbakar, luka bakar|やけど
+安心する|あんしんする|3|merasa tenang|あんしん
+提供する|ていきょうする|3|menyediakan|ていきょう
+購入する|こうにゅうする|3|membeli|こうにゅう
+徹底する|てっていする|3|menjalankan sepenuhnya|てってい
+掲示する|けいじする|3|menempel, memasang pengumuman|けいじ
+製造する|せいぞうする|3|memproduksi|せいぞう
+着用する|ちゃくようする|3|memakai (pakaian)|ちゃくよう
+使用する|しようする|3|menggunakan|しよう
+確認する|かくにんする|3|memeriksa, memastikan|かくにん
+注意する|ちゅういする|3|berhati-hati, mengingatkan|ちゅうい
+乾燥する|かんそうする|3|mengering|かんそう
+洗濯する|せんたくする|3|mencuci pakaian|せんたく
+設定する|せっていする|3|mengatur, menetapkan|せってい
+死滅する|しめつする|3|mati, musnah|しめつ
+劣化する|れっかする|3|menurun mutunya|れっか
+作成する|さくせいする|3|membuat (dokumen)|さくせい
+避難する|ひなんする|3|mengungsi|ひなん
+色分けする|いろわけする|3|membedakan dengan warna|いろわけ
+防ぐ|ふせぐ|1|mencegah|ふせ
+守る|まもる|1|melindungi, menaati|まもる
+求める|もとめる|2|menuntut, meminta|もとめる
+高める|たかめる|2|meningkatkan|たかめる
+与える|あたえる|2|memberi|あたえる
+起こす|おこす|1|menimbulkan|おこす
+洗い流す|あらいながす|1|membilas|あらいなが
+及ぼす|およぼす|1|memengaruhi|およぼす
+外す|はずす|1|melepas|はずす
+冷やす|ひやす|1|mendinginkan|ひやす
+定める|さだめる|2|menetapkan|さだめ
+使い分ける|つかいわける|2|memakai sesuai fungsi|つかいわけ
+重ねる|かさねる|2|menumpuk|かさね
+落ちる|おちる|2|jatuh|おちる
+転ぶ|ころぶ|1|jatuh terguling|ころぶ
+倒れる|たおれる|2|roboh|たおれる
+漏れる|もれる|2|bocor|もれる
+濡れる|ぬれる|2|basah|ぬれる
+燃える|もえる|2|terbakar|もえる
+飛ぶ|とぶ|1|terbang|とぶ
+当たる|あたる|1|terkena, terbentur|あたる
+拭き取る|ふきとる|1|mengelap|ふきとり
+助ける|たすける|2|menolong|たすけ
+任せる|まかせる|2|menyerahkan|まかせる
+組み合わせる|くみあわせる|2|menggabungkan|くみあ
+行う|おこなう|1|melakukan|おこない
+従う|したがう|1|menaati|したがい
+保管する|ほかんする|3|menyimpan|ほかん

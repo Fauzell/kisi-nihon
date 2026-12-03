@@ -31,7 +31,7 @@ $$;
 
 -- daftar produk yang dijual (satu-satunya tempat; perbarui saat produk bertambah)
 create or replace function public.produk_daftar() returns text[]
-language sql immutable as $$ select array['jft', 'ssw:koukuu', 'ssw:jidousha', 'ssw:chikusan', 'ssw:shukuhaku', 'ssw:nogyo']::text[] $$;
+language sql immutable as $$ select array['jft', 'ssw:koukuu', 'ssw:jidousha', 'ssw:chikusan', 'ssw:shukuhaku', 'ssw:nogyo', 'ssw:inshoku']::text[] $$;
 
 -- admin boleh meninjau situs sebagai pengguna 'berbayar' (semua paket, bawaan) atau 'gratis' (tanpa paket)
 create table if not exists public.admin_mode (

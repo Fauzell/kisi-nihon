@@ -1,0 +1,1229 @@
+{
+ "_catatan": "Modul 飲食料品製造業 · Pengolahan makanan dan minuman, 4 buku, dibuat 4 Des 2026 dengan skill EBLA. Acuan topik dan kosakata: buku teks resmi 飲食料品製造業 (OTAFF) dan daftar kata Kotoba Pengolahan Makanan 1 dan 2; kalimat dan soal ditulis sendiri. Furigana: 漢字{かな}. PERLU DICEK (fakta, bahasa Jepang) oleh praktisi pengolahan makanan dan penutur Jepang.",
+ "bidang": "飲食料品製造業",
+ "nama": "Pengolahan Makanan",
+ "buku": {
+  "A": [
+   "食品衛生の基本",
+   "Dasar sanitasi pangan"
+  ],
+  "B": [
+   "身だしなみと作業ルール",
+   "Kebersihan diri dan aturan kerja"
+  ],
+  "C": [
+   "HACCPと工程",
+   "HACCP dan proses produksi"
+  ],
+  "D": [
+   "労働安全",
+   "Keselamatan kerja"
+  ]
+ },
+ "pilot": [
+  "A1"
+ ],
+ "bab": [
+  {
+   "kode": "A1",
+   "judul": "Apa itu eisei dan kenapa penting",
+   "tujuan": "Kamu bisa menjelaskan arti 衛生 dan 食品衛生 dalam satu kalimat dan menyebut 2 akibat bila kebersihan pangan buruk (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Apa itu eisei dan kenapa penting",
+     "tujuan": "Kamu bisa menjelaskan arti 衛生 dan 食品衛生 dalam satu kalimat dan menyebut 2 akibat bila kebersihan pangan buruk (tuntas ≥ 80%).",
+     "istilah": [
+      "衛生",
+      "食品衛生",
+      "衛生管理",
+      "消費者",
+      "信用",
+      "食中毒"
+     ],
+     "poin": [
+      "**衛生{えいせい}** berarti menjaga hidup. **食品衛生{しょくひんえいせい}** berarti orang tidak sakit atau terluka setelah makan makanan yang kamu buat.",
+      "Bila **衛生管理{えいせいかんり}** kurang, orang jatuh sakit, **信用{しんよう}** perusahaan hilang, dan produk tidak laku.",
+      "**消費者{しょうひしゃ}** ingin makanan yang aman. Kerjamu melindungi mereka."
+     ],
+     "situasi": {
+      "tanya": "Temanmu menyentuh makanan tanpa cuci tangan. Apa yang kamu pikirkan?",
+      "jawab": "Itu bisa menimbulkan 食中毒{しょくちゅうどく}, jadi aku mengingatkan dia",
+      "alasan": "Kebersihan buruk bisa menyebabkan keracunan makanan."
+     },
+     "cek": [
+      {
+       "q": "食品衛生{しょくひんえいせい}は、食{た}べた人{ひと}が病気{き}にならないことです。",
+       "a": true,
+       "why": "Itu arti 食品衛生{しょくひんえいせい}."
+      },
+      {
+       "q": "衛生管理{えいせいかんり}が悪{わる}くても、会社{かいしゃ}の信用{しんよう}は下{さ}がりません。",
+       "a": false,
+       "why": "Kepercayaan perusahaan bisa hilang."
+      },
+      {
+       "q": "消費者{しょうひしゃ}は、食品{しょくひん}を食{た}べる人{ひと}のことです。",
+       "a": true,
+       "why": "消費者{しょうひしゃ} = konsumen."
+      }
+     ],
+     "ringkas": [
+      "衛生{えいせい} = menjaga hidup.",
+      "衛生管理{えいせいかんり} kurang → sakit dan hilang 信用{しんよう}.",
+      "消費者{しょうひしゃ} butuh makanan aman."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A2",
+   "judul": "Tiga jenis bahaya pada makanan",
+   "tujuan": "Kamu bisa menyebut 3 jenis 危害要因 (fisik, kimia, biologis) dan memberi 1 contoh tiap jenis (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Tiga jenis bahaya pada makanan",
+     "tujuan": "Kamu bisa menyebut 3 jenis 危害要因 (fisik, kimia, biologis) dan memberi 1 contoh tiap jenis (tuntas ≥ 80%).",
+     "istilah": [
+      "危害要因",
+      "物理的危害要因",
+      "化学的危害要因",
+      "生物的危害要因",
+      "異物",
+      "硬質異物"
+     ],
+     "poin": [
+      "Bahaya pada pangan ada tiga: **物理的{ぶつりてき}** (fisik: batu, logam, kaca), **化学的{かがくてき}** (kimia: bahan alergi, pembersih), **生物的{せいぶつてき}** (biologis: bakteri, virus, jamur).",
+      "**異物{いぶつ}** adalah benda yang tidak boleh ada di makanan. Yang keras seperti logam, kaca, atau batu disebut **硬質異物{こうしついぶつ}**.",
+      "Bila menemukan benda asing, segera lapor ke penanggung jawab. Jangan dibiarkan."
+     ],
+     "situasi": {
+      "tanya": "Kamu menemukan pecahan kaca di bahan baku. Termasuk jenis bahaya apa?",
+      "jawab": "物理的危害要因{ぶつりてききがいよういん} (bahaya fisik)",
+      "alasan": "Kaca adalah benda keras, jadi bahaya fisik."
+     },
+     "cek": [
+      {
+       "q": "バクテリアは、生物的危害要因{せいぶつてききがいよういん}です。",
+       "a": true,
+       "why": "Bakteri termasuk bahaya biologis."
+      },
+      {
+       "q": "石{いし}は、化学的危害要因{かがくてききがいよういん}です。",
+       "a": false,
+       "why": "Batu adalah bahaya fisik."
+      },
+      {
+       "q": "異物{いぶつ}を見{み}つけたら、すぐ報告{ほうこく}します。",
+       "a": true,
+       "why": "Segera laporkan ke penanggung jawab."
+      }
+     ],
+     "ringkas": [
+      "3 bahaya: 物理的{ぶつりてき}, 化学的{かがくてき}, 生物的{せいぶつてき}.",
+      "異物{いぶつ} = benda asing; 硬質異物{こうしついぶつ} = yang keras.",
+      "Temukan → lapor."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A3",
+   "judul": "Mikroba dan keracunan makanan",
+   "tujuan": "Kamu bisa menyebut 4 jenis mikroorganisme penyebab keracunan makanan dan 2 gejalanya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Mikroba dan keracunan makanan",
+     "tujuan": "Kamu bisa menyebut 4 jenis mikroorganisme penyebab keracunan makanan dan 2 gejalanya (tuntas ≥ 80%).",
+     "istilah": [
+      "微生物",
+      "細菌",
+      "ウイルス",
+      "カビ",
+      "増殖",
+      "下痢"
+     ],
+     "poin": [
+      "Penyebab keracunan makanan: **細菌{さいきん}** (misalnya サルモネラ), **ウイルス** (ノロウイルス), **カビ**. Semuanya **微生物{びせいぶつ}**.",
+      "Mikroba **増殖{ぞうしょく}** cepat bila ada suhu cocok, air (**水分{すいぶん}**), dan nutrisi (**栄養分{えいようぶん}**).",
+      "Gejala umum: **下痢{げり}**, mual (吐気{き}), muntah (嘔吐{おうと}), dan sakit perut. Segera lapor bila sakit."
+     ],
+     "situasi": {
+      "tanya": "Kamu diare dan mual di pagi hari sebelum kerja. Apa yang kamu lakukan?",
+      "jawab": "責任者{せきにんしゃ}に報告{ほうこく}する",
+      "alasan": "Orang sakit tidak boleh mengolah makanan. Lapor dulu."
+     },
+     "cek": [
+      {
+       "q": "ノロウイルスは、ウイルスです。",
+       "a": true,
+       "why": "Norovirus termasuk virus."
+      },
+      {
+       "q": "微生物{びせいぶつ}は、目{め}に見{み}える大{おお}きさです。",
+       "a": false,
+       "why": "Mikroba tidak terlihat mata."
+      },
+      {
+       "q": "温度{おんど}が高{たか}いと、細菌{さいきん}は増殖{ぞうしょく}しやすいです。",
+       "a": true,
+       "why": "Suhu hangat mempercepat pertumbuhan."
+      }
+     ],
+     "ringkas": [
+      "Penyebab: 細菌{さいきん}, ウイルス, カビ.",
+      "Mikroba 増殖{ぞうしょく}: suhu, 水分{すいぶん}, 栄養分{えいようぶん}.",
+      "Sakit → lapor, jangan kerja."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A4",
+   "judul": "Alergi makanan",
+   "tujuan": "Kamu bisa menyebut 7 bahan penyebab alergi umum dan arti 表示 pada kemasan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Alergi makanan",
+     "tujuan": "Kamu bisa menyebut 7 bahan penyebab alergi umum dan arti 表示 pada kemasan (tuntas ≥ 80%).",
+     "istilah": [
+      "アレルギー",
+      "小麦",
+      "落花生",
+      "卵",
+      "乳",
+      "海老",
+      "表示"
+     ],
+     "poin": [
+      "Bahan alergi yang harus diwaspadai: **卵{たまご}**, **乳{にゅう}**, **小麦{こむぎ}**, **そば**, **落花生{らっかせい}**, **えび**, **かに**, dan lainnya.",
+      "Pada kemasan wajib ada **表示{ひょうじ}** (label) bahan alergi. Periksa bahwa label cocok dengan isi produk.",
+      "Kalau ganti bahan atau produk, bersihkan alat agar bahan alergi tidak ikut tercampur."
+     ],
+     "situasi": {
+      "tanya": "Kamu mengganti produk dari yang mengandung kacang ke yang tidak. Apa yang kamu lakukan pada alat?",
+      "jawab": "Mencuci alat dengan baik agar tidak tercampur",
+      "alasan": "Sisa bahan alergi bisa mencemari produk berikutnya."
+     },
+     "cek": [
+      {
+       "q": "卵{たまご}は、アレルギーの原因{げんいん}になることがあります。",
+       "a": true,
+       "why": "Telur termasuk penyebab alergi."
+      },
+      {
+       "q": "表示{ひょうじ}は、食品{しょくひん}の名前{なまえ}を消{け}すことです。",
+       "a": false,
+       "why": "表示{ひょうじ} = label atau keterangan."
+      },
+      {
+       "q": "落花生{らっかせい}は、アレルギーの原因{げんいん}になります。",
+       "a": true,
+       "why": "Kacang tanah termasuk penyebab alergi."
+      }
+     ],
+     "ringkas": [
+      "Alergi: 卵{たまご}, 乳{にゅう}, 小麦{こむぎ}, そば, 落花生{らっかせい}, えび, かに.",
+      "表示{ひょうじ} = label wajib dan harus benar.",
+      "Ganti produk → bersihkan alat."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A5",
+   "judul": "Suhu, air, dan nutrisi pemicu mikroba",
+   "tujuan": "Kamu bisa menyebut 3 syarat berkembangnya mikroba dan 3 cara mencegahnya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Suhu, air, dan nutrisi pemicu mikroba",
+     "tujuan": "Kamu bisa menyebut 3 syarat berkembangnya mikroba dan 3 cara mencegahnya (tuntas ≥ 80%).",
+     "istilah": [
+      "温度",
+      "水分",
+      "保存",
+      "加熱",
+      "冷却"
+     ],
+     "poin": [
+      "Mikroba berkembang karena **温度{おんど}**, **水分{すいぶん}**, dan **栄養分{えいようぶん}** yang cocok. Tiga hal ini harus diatur.",
+      "Tiga prinsip pencegahan: **つけない** (jangan tercemar), **増{ふ}やさない** (jangan dibiarkan bertambah), **殺{ころ}す** (matikan dengan **加熱{かねつ}** atau pemanasan).",
+      "Makanan matang: **冷却{れいきゃく}** dengan cepat, lalu **保存{ほぞん}** pada suhu yang tepat."
+     ],
+     "situasi": {
+      "tanya": "Makanan rebus yang sudah matang akan dibiarkan di ruangan semalaman. Apa yang salah?",
+      "jawab": "Seharusnya segera didinginkan dan disimpan di lemari pendingin",
+      "alasan": "Suhu ruangan membuat bakteri cepat berkembang biak."
+     },
+     "cek": [
+      {
+       "q": "温度{おんど}が高{たか}いと、細菌{さいきん}は増{ふ}えやすいです。",
+       "a": true,
+       "why": "Suhu hangat memudahkan bakteri berkembang."
+      },
+      {
+       "q": "食品{しょくひん}は、室温{しつおん}で長{なが}く置{お}いてもいいです。",
+       "a": false,
+       "why": "Jangan lama di suhu ruangan."
+      },
+      {
+       "q": "加熱{かねつ}は、細菌{さいきん}を殺{ころ}す方法{ほうほう}の一{いち}つです。",
+       "a": true,
+       "why": "Pemanasan membunuh bakteri."
+      }
+     ],
+     "ringkas": [
+      "Mikroba butuh 温度{おんど}, 水分{すいぶん}, 栄養分{えいようぶん}.",
+      "Cegah: つけない, 増{ふ}やさない, 殺{ころ}す.",
+      "Matang → 冷却{れいきゃく} → 保存{ほぞん}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B1",
+   "judul": "Kebersihan diri sebelum kerja",
+   "tujuan": "Kamu bisa menyebut 4 hal yang dicek sebelum masuk ruang produksi (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kebersihan diri sebelum kerja",
+     "tujuan": "Kamu bisa menyebut 4 hal yang dicek sebelum masuk ruang produksi (tuntas ≥ 80%).",
+     "istilah": [
+      "作業服",
+      "帽子",
+      "マスク",
+      "爪",
+      "体調"
+     ],
+     "poin": [
+      "Sebelum masuk, cek **身{み}だしなみ**: **作業服{さぎょうふく}** bersih, **帽子{ぼうし}** menutup semua rambut, **マスク** terpasang, **爪{つめ}** pendek.",
+      "Perhiasan dan jam tangan dilepas. Barang pribadi tidak dibawa ke ruang produksi.",
+      "Cek juga **体調{たいちょう}**. Bila demam, diare, atau luka terinfeksi, lapor dulu sebelum bekerja."
+     ],
+     "situasi": {
+      "tanya": "Rambutmu keluar sedikit dari topi. Apa yang kamu lakukan?",
+      "jawab": "Dirapikan lagi sampai semua masuk ke dalam topi",
+      "alasan": "Rambut yang jatuh adalah benda asing."
+     },
+     "cek": [
+      {
+       "q": "作業中{さぎょうちゅう}に、爪{つめ}は長{なが}くてもいいです。",
+       "a": false,
+       "why": "Kuku harus pendek."
+      },
+      {
+       "q": "体調{たいちょう}が悪{わる}いとき、報告{ほうこく}します。",
+       "a": true,
+       "why": "Orang sakit tidak boleh bekerja dengan makanan."
+      },
+      {
+       "q": "帽子{ぼうし}は、髪{かみ}を全部入{はい}れるためにつけます。",
+       "a": true,
+       "why": "Agar rambut tidak jatuh."
+      }
+     ],
+     "ringkas": [
+      "Cek 作業服{さぎょうふく}, 帽子{ぼうし}, マスク, 爪{つめ}.",
+      "Lepas perhiasan.",
+      "体調{たいちょう} buruk → lapor."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B2",
+   "judul": "Cuci tangan yang benar",
+   "tujuan": "Kamu bisa menyebut urutan 4 langkah cuci tangan dan kapan harus mencuci (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Cuci tangan yang benar",
+     "tujuan": "Kamu bisa menyebut urutan 4 langkah cuci tangan dan kapan harus mencuci (tuntas ≥ 80%).",
+     "istilah": [
+      "手洗い",
+      "消毒",
+      "アルコール",
+      "トイレ"
+     ],
+     "poin": [
+      "Urutan: basahi tangan, pakai **石{せっ}けん**, gosok sela jari dan **爪{つめ}** dengan **爪{つめ}ブラシ**, bilas, keringkan, lalu **消毒{しょうどく}** dengan **アルコール**.",
+      "Cuci tangan saat masuk ruang produksi, setelah **トイレ**, setelah menyentuh barang kotor, dan setelah istirahat.",
+      "Kuku dan sela jari sering terlewat. Gosok dengan teliti."
+     ],
+     "situasi": {
+      "tanya": "Kamu baru kembali dari toilet. Mau kembali ke lini produksi. Apa yang kamu lakukan?",
+      "jawab": "Cuci tangan dulu dengan sabun, lalu disinfeksi",
+      "alasan": "Tangan setelah dari toilet bisa membawa kuman."
+     },
+     "cek": [
+      {
+       "q": "トイレのあと、手洗{てあら}いをします。",
+       "a": true,
+       "why": "Wajib cuci tangan."
+      },
+      {
+       "q": "爪{つめ}の間{あいだ}は、洗{あら}わなくてもいいです。",
+       "a": false,
+       "why": "Kuku dan sela jari harus dicuci."
+      },
+      {
+       "q": "最後{さいご}に、アルコールで消毒{しょうどく}します。",
+       "a": true,
+       "why": "Langkah terakhir: disinfeksi."
+      }
+     ],
+     "ringkas": [
+      "石{せっ}けん, gosok teliti, bilas, 消毒{しょうどく}.",
+      "Cuci setelah トイレ.",
+      "Jangan lewatkan 爪{つめ}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B3",
+   "judul": "Ruang kerja bersih dengan 5S",
+   "tujuan": "Kamu bisa menyebut 5 kata 5S dan arti singkatnya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Ruang kerja bersih dengan 5S",
+     "tujuan": "Kamu bisa menyebut 5 kata 5S dan arti singkatnya (tuntas ≥ 80%).",
+     "istilah": [
+      "整理",
+      "整頓",
+      "清掃",
+      "清潔",
+      "習慣",
+      "5S"
+     ],
+     "poin": [
+      "5S dalam bahasa Jepang: **整理{せいり}** (pilah), **整頓{せいとん}** (tata), **清掃{せいそう}** (bersih-bersih), **清潔{せいけつ}** (jaga bersih), **習慣{しゅうかん}** (jadikan kebiasaan).",
+      "Tempat kerja yang rapi mengurangi benda asing, kecelakaan, dan salah ambil alat.",
+      "Letakkan alat di tempatnya setelah dipakai."
+     ],
+     "situasi": {
+      "tanya": "Selesai kerja, alatmu masih di meja. Apa yang kamu lakukan?",
+      "jawab": "Membersihkan alat dan mengembalikannya ke tempatnya",
+      "alasan": "Itu 整頓{せいとん} dan 清掃{せいそう}."
+     },
+     "cek": [
+      {
+       "q": "整頓{せいとん}は、道具{どうぐ}を決{き}まった場所{ばしょ}に置{お}くことです。",
+       "a": true,
+       "why": "整頓{せいとん} = menata alat."
+      },
+      {
+       "q": "清掃{せいそう}は、使{つか}わない物{もの}を決{き}めることです。",
+       "a": false,
+       "why": "Itu 整理{せいり}."
+      },
+      {
+       "q": "5Sは、習慣{しゅうかん}にすることが大{おお}切{き}です。",
+       "a": true,
+       "why": "Konsistensi penting."
+      }
+     ],
+     "ringkas": [
+      "整理{せいり}・整頓{せいとん}・清掃{せいそう}・清潔{せいけつ}・習慣{しゅうかん}.",
+      "Alat balik ke tempatnya.",
+      "Rapi = aman."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B4",
+   "judul": "Benda terlarang di ruang produksi",
+   "tujuan": "Kamu bisa menyebut 5 benda yang tidak boleh dibawa ke ruang produksi (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Benda terlarang di ruang produksi",
+     "tujuan": "Kamu bisa menyebut 5 benda yang tidak boleh dibawa ke ruang produksi (tuntas ≥ 80%).",
+     "istilah": [
+      "私物",
+      "アクセサリー",
+      "時計",
+      "ロッカー",
+      "禁止"
+     ],
+     "poin": [
+      "Di ruang produksi dilarang membawa **私物{しぶつ}**: **アクセサリー**, **時計{とけい}**, ponsel, dan permen.",
+      "Simpan di **ロッカー**. Barang kecil bisa jatuh dan menjadi benda asing.",
+      "Alat tulis atau pena harus yang disediakan perusahaan, bukan dari rumah."
+     ],
+     "situasi": {
+      "tanya": "Ada peniti di bajumu. Mau masuk ruang produksi. Bagaimana?",
+      "jawab": "Dilepas dulu dan disimpan di loker",
+      "alasan": "Peniti bisa jatuh dan menjadi benda asing logam."
+     },
+     "cek": [
+      {
+       "q": "時計{とけい}は、作業中{さぎょうちゅう}も外{がい}さなくていいです。",
+       "a": false,
+       "why": "Jam dilepas."
+      },
+      {
+       "q": "私物{しぶつ}は、ロッカーに入{はい}れます。",
+       "a": true,
+       "why": "Disimpan di loker."
+      },
+      {
+       "q": "ここは持{も}ち込{こ}み禁止{きんし}です。",
+       "a": true,
+       "why": "禁止{きんし} = dilarang."
+      }
+     ],
+     "ringkas": [
+      "私物{しぶつ} → ロッカー.",
+      "アクセサリー, 時計{とけい} dilepas.",
+      "禁止{きんし} = dilarang."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B5",
+   "judul": "Alat kebersihan dan pembersihan benda asing",
+   "tujuan": "Kamu bisa menyebut 3 alat bantu kebersihan dan cara memakainya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Alat kebersihan dan pembersihan benda asing",
+     "tujuan": "Kamu bisa menyebut 3 alat bantu kebersihan dan cara memakainya (tuntas ≥ 80%).",
+     "istilah": [
+      "粘着ローラー",
+      "埃",
+      "髪の毛",
+      "長靴",
+      "手袋"
+     ],
+     "poin": [
+      "Sebelum masuk, gulirkan **粘着{ねんちゃく}ローラー** pada baju untuk mengangkat **髪{かみ}の毛{け}** dan **埃{ほこり}**.",
+      "Lalu masuk ke **エアシャワー** untuk melepas debu yang tersisa.",
+      "**長靴{ながぐつ}** dicuci dan didisinfeksi sebelum masuk. **手袋{てぶくろ}** harus utuh, tanpa sobekan."
+     ],
+     "situasi": {
+      "tanya": "Sarung tanganmu ada robekan kecil. Apa yang kamu lakukan?",
+      "jawab": "Ganti dengan yang baru, dan bila ada potongan, lapor",
+      "alasan": "Potongan sarung tangan bisa masuk ke makanan."
+     },
+     "cek": [
+      {
+       "q": "粘着{ねんちゃく}ローラーは、髪{かみ}の毛{け}を取{と}るために使{つか}います。",
+       "a": true,
+       "why": "Rambut dan debu terangkat."
+      },
+      {
+       "q": "手袋{てぶくろ}が破{やぶ}れても、そのまま使{つか}います。",
+       "a": false,
+       "why": "Harus diganti."
+      },
+      {
+       "q": "エアシャワーは、埃{ほこり}を落{お}とします。",
+       "a": true,
+       "why": "Itu fungsinya."
+      }
+     ],
+     "ringkas": [
+      "粘着{ねんちゃく}ローラー lalu エアシャワー.",
+      "長靴{ながぐつ} dicuci.",
+      "手袋{てぶくろ} utuh."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B6",
+   "judul": "Aturan kerja: lapor, hubungi, konsultasi",
+   "tujuan": "Kamu bisa menyebut 3 langkah komunikasi kerja dan memakainya pada satu contoh (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Aturan kerja: lapor, hubungi, konsultasi",
+     "tujuan": "Kamu bisa menyebut 3 langkah komunikasi kerja dan memakainya pada satu contoh (tuntas ≥ 80%).",
+     "istilah": [
+      "報告",
+      "連絡",
+      "責任者",
+      "手順",
+      "確認"
+     ],
+     "poin": [
+      "Tiga kebiasaan penting: **報告{ほうこく}** (laporkan), **連絡{れんらく}** (kabari), **相談{そうだん}** (tanya sebelum menebak).",
+      "Ikuti **手順{てじゅん}** yang sudah ditentukan. Jangan mengubah urutan sendiri.",
+      "Bila ragu, **確認{かくにん}** dulu pada **責任者{せきにんしゃ}**."
+     ],
+     "situasi": {
+      "tanya": "Mesin berbunyi aneh dan kamu tidak tahu sebabnya. Apa yang kamu lakukan?",
+      "jawab": "Menghentikan mesin dan melapor ke penanggung jawab",
+      "alasan": "Tidak menebak. Laporan cepat mencegah kecelakaan."
+     },
+     "cek": [
+      {
+       "q": "問題{もんだい}があったら、すぐ報告{ほうこく}します。",
+       "a": true,
+       "why": "Laporan cepat penting."
+      },
+      {
+       "q": "手順{てじゅん}は、自分{じぶん}で変{か}えてもいいです。",
+       "a": false,
+       "why": "Tanya dulu."
+      },
+      {
+       "q": "わからないときは、相談{そうだん}します。",
+       "a": true,
+       "why": "Itu kebiasaan baik."
+      }
+     ],
+     "ringkas": [
+      "報告{ほうこく}・連絡{れんらく}・相談{そうだん}.",
+      "Ikuti 手順{てじゅん}.",
+      "Ragu → 確認{かくにん}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C1",
+   "judul": "Apa itu HACCP",
+   "tujuan": "Kamu bisa menjelaskan HACCP dalam satu kalimat dan menyebut 2 contoh titik kendali (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Apa itu HACCP",
+     "tujuan": "Kamu bisa menjelaskan HACCP dalam satu kalimat dan menyebut 2 contoh titik kendali (tuntas ≥ 80%).",
+     "istilah": [
+      "HACCP",
+      "危害要因分析",
+      "重要管理点",
+      "管理基準",
+      "記録",
+      "工程"
+     ],
+     "poin": [
+      "**HACCP** adalah sistem untuk menemukan **危害要因{きがいよういん}** di tiap **工程{こうてい}** dan mengendalikannya, bukan hanya mengecek produk akhir.",
+      "Titik yang paling menentukan keamanan disebut **重要管理点{じゅうようかんりてん}** (CCP), misalnya pemanasan dan pendeteksian logam.",
+      "Setiap CCP punya **管理基準{かんりきじゅん}** dan harus dicatat dalam **記録{きろく}**."
+     ],
+     "situasi": {
+      "tanya": "Suhu pemanasan tidak mencapai batas. Apa yang kamu lakukan?",
+      "jawab": "Menghentikan, lapor, dan memanaskan ulang sesuai prosedur",
+      "alasan": "Batas kendali tidak tercapai berarti produk belum aman."
+     },
+     "cek": [
+      {
+       "q": "HACCPは、危害要因{きがいよういん}を管理{かんり}する方法{ほうほう}です。",
+       "a": true,
+       "why": "Itu inti HACCP."
+      },
+      {
+       "q": "記録{きろく}は、書{か}かなくてもいいです。",
+       "a": false,
+       "why": "Catatan wajib."
+      },
+      {
+       "q": "管理基準{かんりきじゅん}は、守{まも}らなければなりません。",
+       "a": true,
+       "why": "Batas kendali harus dipenuhi."
+      }
+     ],
+     "ringkas": [
+      "HACCP: temukan bahaya di tiap 工程{こうてい}.",
+      "CCP = 重要管理点{じゅうようかんりてん}.",
+      "Catat 記録{きろく}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C2",
+   "judul": "Bahan baku dan penerimaan",
+   "tujuan": "Kamu bisa menyebut 4 hal yang dicek saat bahan baku datang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Bahan baku dan penerimaan",
+     "tujuan": "Kamu bisa menyebut 4 hal yang dicek saat bahan baku datang (tuntas ≥ 80%).",
+     "istilah": [
+      "原材料",
+      "受け入れ",
+      "賞味期限",
+      "消費期限",
+      "検査"
+     ],
+     "poin": [
+      "Saat **原材料{げんざいりょう}** datang (**受{う}け入{い}れ**), cek: kemasan, suhu, **賞味期限{しょうみきげん}** atau **消費期限{しょうひきげん}**, dan benda asing.",
+      "**賞味期限{しょうみきげん}** = batas kualitas terbaik. **消費期限{しょうひきげん}** = batas aman dimakan. Yang melewati **消費期限{しょうひきげん}** tidak dipakai.",
+      "Bahan dingin atau beku harus segera masuk ke penyimpanan sesuai **温度管理{おんどかんり}**."
+     ],
+     "situasi": {
+      "tanya": "Daging yang datang terasa hangat. Apa yang kamu lakukan?",
+      "jawab": "Tidak diterima dulu, lapor ke penanggung jawab",
+      "alasan": "Suhu yang salah membuat bakteri berkembang."
+     },
+     "cek": [
+      {
+       "q": "消費期限{しょうひきげん}が切{き}れた原材料{げんざいりょう}は、使{つか}いません。",
+       "a": true,
+       "why": "Tidak aman."
+      },
+      {
+       "q": "温度{おんど}が高{たか}くても、受{う}け入{い}れます。",
+       "a": false,
+       "why": "Suhu harus sesuai."
+      },
+      {
+       "q": "賞味期限{しょうみきげん}は、品質{ひんしつ}の目安{めやす}です。",
+       "a": true,
+       "why": "Itu batas kualitas."
+      }
+     ],
+     "ringkas": [
+      "Cek kemasan, suhu, tanggal.",
+      "消費期限{しょうひきげん} lewat → jangan pakai.",
+      "Dingin → segera simpan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C3",
+   "judul": "Memanaskan dan mendinginkan",
+   "tujuan": "Kamu bisa menjelaskan kenapa memanaskan dan mendinginkan harus sesuai batas (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Memanaskan dan mendinginkan",
+     "tujuan": "Kamu bisa menjelaskan kenapa memanaskan dan mendinginkan harus sesuai batas (tuntas ≥ 80%).",
+     "istilah": [
+      "中心温度",
+      "温度計",
+      "殺菌",
+      "冷凍",
+      "冷蔵"
+     ],
+     "poin": [
+      "Ukur **中心温度{ちゅうしんおんど}** pakai **温度計{おんどけい}**. Bagian luar panas belum tentu bagian tengah panas.",
+      "**加熱{かねつ}** membuat **殺菌{さっきん}**. Setelah itu **急冷{きゅうれい}** agar tidak lama di suhu bahaya.",
+      "Simpan **冷蔵{れいぞう}** atau **冷凍{れいとう}** sesuai jenisnya, dan catat suhunya."
+     ],
+     "situasi": {
+      "tanya": "Bagian luar sudah matang, tapi tengahnya belum diukur. Apa yang kamu lakukan?",
+      "jawab": "Mengukur 中心温度{ちゅうしんおんど} dengan termometer",
+      "alasan": "Suhu tengah menentukan apakah kuman sudah mati."
+     },
+     "cek": [
+      {
+       "q": "中心温度{ちゅうしんおんど}を測{はか}ることが大{おお}切{き}です。",
+       "a": true,
+       "why": "Bagian tengah paling dingin."
+      },
+      {
+       "q": "加熱{かねつ}したら、ゆっくり冷{さ}ましてもいいです。",
+       "a": false,
+       "why": "Harus cepat didinginkan."
+      },
+      {
+       "q": "殺菌{さっきん}は、細菌{さいきん}をなくすことです。",
+       "a": true,
+       "why": "Itu artinya."
+      }
+     ],
+     "ringkas": [
+      "Ukur 中心温度{ちゅうしんおんど}.",
+      "加熱{かねつ} → 急冷{きゅうれい}.",
+      "冷蔵{れいぞう}・冷凍{れいとう} + catat."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C4",
+   "judul": "Pencampuran silang dan pemisahan",
+   "tujuan": "Kamu bisa menjelaskan 交差汚染 dan 3 cara mencegahnya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Pencampuran silang dan pemisahan",
+     "tujuan": "Kamu bisa menjelaskan 交差汚染 dan 3 cara mencegahnya (tuntas ≥ 80%).",
+     "istilah": [
+      "交差汚染",
+      "区分",
+      "汚染区",
+      "使い分け",
+      "まな板"
+     ],
+     "poin": [
+      "**交差汚染{こうさおせん}** terjadi saat kuman atau bahan alergi berpindah dari satu benda ke benda lain.",
+      "Cegah dengan **区分{くぶん}** (area dipisah: **汚染区{おせんく}** dan **清潔区{せいけつく}**), **使{つか}い分{わ}け** alat (pisau dan **まな板{いた}** berbeda warna), dan cuci tangan.",
+      "Ganti baju atau sepatu bila pindah area sesuai aturan pabrik."
+     ],
+     "situasi": {
+      "tanya": "Kamu memakai talenan yang sama untuk daging mentah dan sayur siap makan. Apa salahnya?",
+      "jawab": "Terjadi 交差汚染{こうさおせん}",
+      "alasan": "Kuman dari daging mentah pindah ke sayur yang tidak dimasak."
+     },
+     "cek": [
+      {
+       "q": "汚染区{おせんく}と清潔区{せいけつく}は、分{わ}けます。",
+       "a": true,
+       "why": "Pemisahan area mencegah kontaminasi."
+      },
+      {
+       "q": "まな板{いた}は、全部同{おな}じでいいです。",
+       "a": false,
+       "why": "Harus dibedakan."
+      },
+      {
+       "q": "交差汚染{こうさおせん}は、汚{よご}れが移{うつ}ることです。",
+       "a": true,
+       "why": "Itu artinya."
+      }
+     ],
+     "ringkas": [
+      "交差汚染{こうさおせん} = pindahnya cemaran.",
+      "Pisah 汚染区{おせんく} dan 清潔区{せいけつく}.",
+      "Alat dibedakan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C5",
+   "judul": "Alat deteksi logam dan sinar X",
+   "tujuan": "Kamu bisa menjelaskan fungsi 金属探知機 dan 3 hal yang dicek saat alarm berbunyi (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Alat deteksi logam dan sinar X",
+     "tujuan": "Kamu bisa menjelaskan fungsi 金属探知機 dan 3 hal yang dicek saat alarm berbunyi (tuntas ≥ 80%).",
+     "istilah": [
+      "金属探知機",
+      "X線異物検出機",
+      "金属",
+      "テストピース"
+     ],
+     "poin": [
+      "**金属探知機{きんぞくたんちき}** dan **X線{せん}異物{いぶつ}検出{けんしゅつ}機{き}** mencari **異物{いぶつ}** di dalam kemasan yang tidak terlihat.",
+      "Setiap hari cek **感度{かんど}** memakai **テストピース**. Bila alat tidak sensitif, produk tidak aman.",
+      "Bila alarm bunyi, **排除{はいじょ}** produk itu dan lapor. Jangan dilewatkan lagi."
+     ],
+     "situasi": {
+      "tanya": "Alarm detektor logam berbunyi pada satu kemasan. Apa yang kamu lakukan?",
+      "jawab": "Mengeluarkan kemasan itu, melapor ke penanggung jawab",
+      "alasan": "Ada kemungkinan logam di dalamnya."
+     },
+     "cek": [
+      {
+       "q": "金属探知機{きんぞくたんちき}は、金属{きんぞく}を探{さが}す機械{きかい}です。",
+       "a": true,
+       "why": "Itu fungsinya."
+      },
+      {
+       "q": "アラームが鳴{な}っても、そのまま出荷{しゅっか}します。",
+       "a": false,
+       "why": "Harus disingkirkan."
+      },
+      {
+       "q": "テストピースで感度{かんど}を確認{かくにん}します。",
+       "a": true,
+       "why": "Dicek tiap hari."
+      }
+     ],
+     "ringkas": [
+      "金属探知機{きんぞくたんちき} cari logam.",
+      "Cek 感度{かんど} pakai テストピース.",
+      "Alarm → 排除{はいじょ} + lapor."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C6",
+   "judul": "Label dan kemasan",
+   "tujuan": "Kamu bisa menyebut 4 hal yang harus benar di label kemasan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Label dan kemasan",
+     "tujuan": "Kamu bisa menyebut 4 hal yang harus benar di label kemasan (tuntas ≥ 80%).",
+     "istilah": [
+      "包装",
+      "ラベル",
+      "保存方法"
+     ],
+     "poin": [
+      "Label harus benar: **原材料名{げんざいりょうめい}**, **アレルギー表示{ひょうじ}**, **内容量{ないようりょう}**, tanggal kedaluwarsa, **保存方法{ほぞんほうほう}**.",
+      "**誤表示{ごひょうじ}** (misalnya alergen tidak tertulis) bisa membahayakan konsumen dan menyebabkan penarikan produk.",
+      "Cek bahwa label cocok dengan isi sebelum **包装{ほうそう}**."
+     ],
+     "situasi": {
+      "tanya": "Kamu salah menempel label produk bertelur ke produk tanpa telur. Apa yang kamu lakukan?",
+      "jawab": "Segera melapor dan memisahkan produknya",
+      "alasan": "Itu 誤表示{ごひょうじ} yang berbahaya bagi penderita alergi."
+     },
+     "cek": [
+      {
+       "q": "誤表示{ごひょうじ}は、小{ちい}さな問題{もんだい}です。",
+       "a": false,
+       "why": "Bisa berbahaya."
+      },
+      {
+       "q": "ラベルが商品{しょうひん}と合{あ}っているか確認{かくにん}します。",
+       "a": true,
+       "why": "Label harus cocok."
+      },
+      {
+       "q": "原材料名{げんざいりょうめい}を書{か}くことは大{おお}切{き}です。",
+       "a": true,
+       "why": "Wajib ada."
+      }
+     ],
+     "ringkas": [
+      "Cek 原材料名{げんざいりょうめい}, アレルギー, 内容量{ないようりょう}, tanggal, 保存方法{ほぞんほうほう}.",
+      "誤表示{ごひょうじ} berbahaya.",
+      "Cocokkan label dan isi."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C7",
+   "judul": "Bahan kimia dan penyimpanan",
+   "tujuan": "Kamu bisa menyebut 3 aturan menyimpan bahan kimia di pabrik makanan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Bahan kimia dan penyimpanan",
+     "tujuan": "Kamu bisa menyebut 3 aturan menyimpan bahan kimia di pabrik makanan (tuntas ≥ 80%).",
+     "istilah": [
+      "薬剤",
+      "洗剤",
+      "保管",
+      "表示",
+      "混ぜる"
+     ],
+     "poin": [
+      "Simpan **薬剤{やくざい}** terpisah dari bahan makanan, di tempat yang ditentukan dan berkunci.",
+      "Setiap wadah diberi **表示{ひょうじ}** nama yang jelas. Jangan memindahkan ke botol minuman.",
+      "Jangan **混{ま}ぜる** dua jenis **洗剤{せんざい}** sendiri, karena bisa timbul gas berbahaya."
+     ],
+     "situasi": {
+      "tanya": "Ada botol deterjen tanpa label. Apa yang kamu lakukan?",
+      "jawab": "Tidak dipakai, lapor ke penanggung jawab",
+      "alasan": "Isi tidak jelas dan berbahaya."
+     },
+     "cek": [
+      {
+       "q": "薬剤{やくざい}は、食品{しょくひん}の近{ちか}くに置{お}いてもいいです。",
+       "a": false,
+       "why": "Harus terpisah."
+      },
+      {
+       "q": "洗剤{せんざい}を混{ま}ぜてはいけません。",
+       "a": true,
+       "why": "Bisa menghasilkan gas."
+      },
+      {
+       "q": "容器{ようき}には、名前{なまえ}の表示{ひょうじ}をします。",
+       "a": true,
+       "why": "Label jelas penting."
+      }
+     ],
+     "ringkas": [
+      "薬剤{やくざい} terpisah + 保管{ほかん} berkunci.",
+      "Wadah diberi 表示{ひょうじ}.",
+      "Jangan 混{ま}ぜる."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D1",
+   "judul": "Kecelakaan kerja dan jenisnya",
+   "tujuan": "Kamu bisa menyebut 5 jenis kecelakaan kerja di pabrik makanan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kecelakaan kerja dan jenisnya",
+     "tujuan": "Kamu bisa menyebut 5 jenis kecelakaan kerja di pabrik makanan (tuntas ≥ 80%).",
+     "istilah": [
+      "労働災害",
+      "転倒",
+      "切れ・こすれ",
+      "やけど",
+      "腰痛"
+     ],
+     "poin": [
+      "Kecelakaan umum di pabrik makanan: **転倒{てんとう}**, **挟{はさ}まれ**, **切{き}れ**, **やけど**, dan **腰痛{ようつう}**.",
+      "Sebagian besar terjadi karena lantai basah, terburu-buru, atau tidak memakai alat pengaman.",
+      "Segera lapor bila terjadi kecelakaan, sekecil apa pun."
+     ],
+     "situasi": {
+      "tanya": "Lantai di depanmu basah dan licin. Apa yang kamu lakukan?",
+      "jawab": "Melaporkan dan memberi tanda, lalu mengeringkan",
+      "alasan": "Mencegah 転倒{てんとう}."
+     },
+     "cek": [
+      {
+       "q": "濡{ぬ}れた床{ゆか}は、転倒{てんとう}の原因{げんいん}になります。",
+       "a": true,
+       "why": "Lantai licin berbahaya."
+      },
+      {
+       "q": "小{ちい}さな怪我{けが}は、報告{ほうこく}しなくていいです。",
+       "a": false,
+       "why": "Tetap dilaporkan."
+      },
+      {
+       "q": "やけどは、熱{あつ}い物{もの}で起{お}こります。",
+       "a": true,
+       "why": "Itu penyebabnya."
+      }
+     ],
+     "ringkas": [
+      "Jenis: 転倒{てんとう}, 挟{はさ}まれ, 切{き}れ, やけど, 腰痛{ようつう}.",
+      "Lantai basah → hati-hati.",
+      "Kecelakaan → lapor."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D2",
+   "judul": "Alat pelindung diri",
+   "tujuan": "Kamu bisa menyebut 5 alat pelindung diri dan fungsinya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Alat pelindung diri",
+     "tujuan": "Kamu bisa menyebut 5 alat pelindung diri dan fungsinya (tuntas ≥ 80%).",
+     "istilah": [
+      "保護具",
+      "保護メガネ",
+      "安全靴"
+     ],
+     "poin": [
+      "**保護具{ほごぐ}** dipakai sesuai pekerjaan: **保護{ほご}メガネ** untuk mata, **耳栓{みみせん}** untuk bising, **安全靴{あんぜんぐつ}** untuk kaki, **耐熱手袋{たいねつてぶくろ}** untuk benda panas.",
+      "Periksa kondisi **保護具{ほごぐ}** sebelum dipakai. Yang rusak harus diganti.",
+      "Memakai **保護具{ほごぐ}** adalah kewajiban, bukan pilihan."
+     ],
+     "situasi": {
+      "tanya": "Kamu akan mengambil tray dari oven panas. Alat apa yang kamu pakai?",
+      "jawab": "耐熱手袋{たいねつてぶくろ}",
+      "alasan": "Sarung tangan biasa bisa terbakar."
+     },
+     "cek": [
+      {
+       "q": "うるさい場所{ばしょ}では、耳栓{みみせん}をします。",
+       "a": true,
+       "why": "Menjaga pendengaran."
+      },
+      {
+       "q": "保護具{ほごぐ}が壊{こわ}れても、使{つか}い続{つづ}けます。",
+       "a": false,
+       "why": "Harus diganti."
+      },
+      {
+       "q": "耐熱手袋{たいねつてぶくろ}は、熱{あつ}い物{もの}を持{も}つときに使{つか}います。",
+       "a": true,
+       "why": "Itu fungsinya."
+      }
+     ],
+     "ringkas": [
+      "保護{ほご}メガネ, 耳栓{みみせん}, 安全靴{あんぜんぐつ}, 耐熱手袋{たいねつてぶくろ}.",
+      "Cek 保護具{ほごぐ} sebelum pakai.",
+      "Wajib dipakai."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D3",
+   "judul": "Mesin dan kunci pengaman",
+   "tujuan": "Kamu bisa menjelaskan 3 aturan aman saat mendekati mesin (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Mesin dan kunci pengaman",
+     "tujuan": "Kamu bisa menjelaskan 3 aturan aman saat mendekati mesin (tuntas ≥ 80%).",
+     "istilah": [
+      "機械",
+      "非常停止",
+      "安全装置",
+      "電源",
+      "点検",
+      "危険"
+     ],
+     "poin": [
+      "Sebelum memakai **機械{きかい}**, **点検{てんけん}** dulu. Cek **安全装置{あんぜんそうち}** terpasang.",
+      "Jangan bersihkan atau perbaiki mesin yang masih menyala. Matikan **電源{でんげん}** lebih dulu.",
+      "Bila ada bahaya, tekan **非常停止{ひじょうていし}**. Segera lapor."
+     ],
+     "situasi": {
+      "tanya": "Tanganmu hampir terjepit mesin. Apa yang kamu lakukan?",
+      "jawab": "Menekan tombol 非常停止{ひじょうていし}",
+      "alasan": "Menghentikan mesin dulu, lalu melapor."
+     },
+     "cek": [
+      {
+       "q": "掃除{そうじ}の前{まえ}に、電源{でんげん}を切{き}ります。",
+       "a": true,
+       "why": "Mencegah terjepit."
+      },
+      {
+       "q": "安全装置{あんぜんそうち}は、外{はず}してもいいです。",
+       "a": false,
+       "why": "Dilarang."
+      },
+      {
+       "q": "危険{きけん}な時{とき}は、非常停止{ひじょうていし}を押{お}します。",
+       "a": true,
+       "why": "Tombol darurat."
+      }
+     ],
+     "ringkas": [
+      "点検{てんけん} sebelum pakai.",
+      "電源{でんげん} mati sebelum bersihkan.",
+      "Bahaya → 非常停止{ひじょうていし}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D4",
+   "judul": "Panas, uap, dan sengatan panas",
+   "tujuan": "Kamu bisa menyebut 3 gejala sengatan panas dan 3 cara pertolongannya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Panas, uap, dan sengatan panas",
+     "tujuan": "Kamu bisa menyebut 3 gejala sengatan panas dan 3 cara pertolongannya (tuntas ≥ 80%).",
+     "istilah": [
+      "熱中症",
+      "水分補給",
+      "休憩",
+      "めまい",
+      "冷やす"
+     ],
+     "poin": [
+      "Tempat kerja bisa panas oleh oven dan **蒸気{じょうき}**. Waspada **熱中症{ねっちゅうしょう}**: **めまい**, mual, kram, kulit sangat panas.",
+      "Cegah dengan **水分補給{すいぶんほきゅう}** teratur dan **休憩{きゅうけい}** cukup.",
+      "Pertolongan: pindah ke tempat sejuk, **冷{ひ}やす** badan, beri minum, lapor."
+     ],
+     "situasi": {
+      "tanya": "Temanmu pusing dan berkeringat banyak di dekat oven. Apa yang kamu lakukan?",
+      "jawab": "Membawanya ke tempat sejuk, memberi minum, melapor",
+      "alasan": "Itu tanda 熱中症{ねっちゅうしょう}."
+     },
+     "cek": [
+      {
+       "q": "暑{あつ}い時{とき}は、水分補給{すいぶんほきゅう}をします。",
+       "a": true,
+       "why": "Cegah sengatan panas."
+      },
+      {
+       "q": "めまいがしても、休{やす}まなくてもいいです。",
+       "a": false,
+       "why": "Harus istirahat."
+      },
+      {
+       "q": "熱中症{ねっちゅうしょう}の時{とき}は、体{からだ}を冷{ひ}やします。",
+       "a": true,
+       "why": "Pertolongan awal."
+      }
+     ],
+     "ringkas": [
+      "Gejala: めまい, mual, kram.",
+      "水分補給{すいぶんほきゅう} + 休憩{きゅうけい}.",
+      "Pindah sejuk + 冷{ひ}やす."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D5",
+   "judul": "Angkat barang berat tanpa cedera",
+   "tujuan": "Kamu bisa menyebut 3 aturan mengangkat barang berat (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Angkat barang berat tanpa cedera",
+     "tujuan": "Kamu bisa menyebut 3 aturan mengangkat barang berat (tuntas ≥ 80%).",
+     "istilah": [
+      "持ち上げる",
+      "重い",
+      "姿勢",
+      "台車",
+      "二人",
+      "膝"
+     ],
+     "poin": [
+      "Angkat dengan **膝{ひざ}** ditekuk dan punggung lurus, bukan membungkuk.",
+      "Dekatkan barang ke badan. **姿勢{しせい}** yang benar mencegah **腰痛{ようつう}**.",
+      "Bila terlalu **重{おも}い**, pakai **台車{だいしゃ}** atau minta bantuan **二人{ふたり}**."
+     ],
+     "situasi": {
+      "tanya": "Kamu harus memindahkan karung berat. Apa yang kamu lakukan?",
+      "jawab": "Memakai troli atau meminta bantuan",
+      "alasan": "Mencegah sakit pinggang."
+     },
+     "cek": [
+      {
+       "q": "膝{ひざ}を曲{ま}げて持{も}ち上{あ}げます。",
+       "a": true,
+       "why": "Postur yang benar."
+      },
+      {
+       "q": "重{おも}い物{もの}は、一人{ひとり}で無理{むり}に持{も}ちます。",
+       "a": false,
+       "why": "Pakai troli atau minta bantu."
+      },
+      {
+       "q": "台車{だいしゃ}は、重{おも}い物{もの}を運{はこ}ぶ道具{どうぐ}です。",
+       "a": true,
+       "why": "Itu fungsinya."
+      }
+     ],
+     "ringkas": [
+      "膝{ひざ} ditekuk, punggung lurus.",
+      "Dekat badan.",
+      "Berat → 台車{だいしゃ} atau 二人{ふたり}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D6",
+   "judul": "Keadaan darurat dan cara menghubungi",
+   "tujuan": "Kamu bisa menyebut nomor darurat Jepang dan 3 hal yang disampaikan saat menelepon (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Keadaan darurat dan cara menghubungi",
+     "tujuan": "Kamu bisa menyebut nomor darurat Jepang dan 3 hal yang disampaikan saat menelepon (tuntas ≥ 80%).",
+     "istilah": [
+      "救急車",
+      "火災",
+      "避難"
+     ],
+     "poin": [
+      "Nomor darurat Jepang: **119番{ばん}** untuk **救急車{きゅうきゅうしゃ}** dan kebakaran, 110 untuk polisi.",
+      "Saat menelepon, sebut: apa yang terjadi, **住所{じゅうしょ}**, dan kondisi korban. Tetap tenang.",
+      "Saat **火災{かさい}**, lakukan **避難{ひなん}** lewat jalur yang ditentukan. Jangan kembali mengambil barang."
+     ],
+     "situasi": {
+      "tanya": "Temanmu pingsan di pabrik. Apa yang kamu lakukan?",
+      "jawab": "Menelepon 119 dan melapor ke penanggung jawab",
+      "alasan": "Butuh ambulans segera."
+     },
+     "cek": [
+      {
+       "q": "救急車{きゅうきゅうしゃ}は、119番{ばん}で呼{よ}びます。",
+       "a": true,
+       "why": "Nomor yang benar."
+      },
+      {
+       "q": "火災{かさい}の時{とき}、荷物{にもつ}を取{と}りに戻{もど}ります。",
+       "a": false,
+       "why": "Langsung mengungsi."
+      },
+      {
+       "q": "電話{でんわ}では、住所{じゅうしょ}を伝{つた}えます。",
+       "a": true,
+       "why": "Alamat penting."
+      }
+     ],
+     "ringkas": [
+      "119番{ばん} = ambulans + kebakaran.",
+      "Sebut kejadian + 住所{じゅうしょ}.",
+      "火災{かさい} → 避難{ひなん}."
+     ]
+    }
+   ]
+  }
+ ]
+}

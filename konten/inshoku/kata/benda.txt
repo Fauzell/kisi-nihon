@@ -1,0 +1,143 @@
+# bacaan|kanji (boleh kosong)|arti  (bentuk kamus). Diambil dari buku teks 飲食料品製造業技能測定試験 (耕種・畜産共通, versi Indonesia) dan daftar kata kerja ladang; arti ditulis sendiri. PERLU DICEK.
+ほうほう|方法|cara, metode
+しょくひん|食品|makanan
+しょくひんあんぜん|食品安全|keamanan pangan
+かんり|管理|manajemen, pengelolaan
+ちしき|知識|pengetahuan
+たいせつ|大切|penting
+しょくちゅうどく|食中毒|keracunan makanan
+ぼうし|防止|pencegahan
+げんそく|原則|prinsip
+びせいぶつ|微生物|mikroorganisme
+しゃかい|社会|masyarakat
+おんど|温度|suhu
+すいぶん|水分|kadar air
+げんざいりょう|原材料|bahan baku
+せいぞう|製造|produksi
+もんだい|問題|masalah
+あんしん|安心|tenang, merasa aman
+しょうひしゃ|消費者|konsumen
+ふあん|不安|cemas
+ふしんかん|不信感|ketidakpercayaan
+けっか|結果|hasil
+えいきょう|影響|dampak
+しょくば|職場|tempat kerja
+かび|カビ|jamur
+ういるす||virus
+さるもねら||bakteri salmonela
+かんぴろばくたー||bakteri kampilobakter
+のろういるす||norovirus
+えいせい|衛生|kebersihan
+じょうけん|条件|syarat, kondisi
+えいせいかんり|衛生管理|manajemen kebersihan
+かがくぶっしつ|化学物質|zat kimia
+げり|下痢|diare
+げんいん|原因|penyebab
+さいきん|細菌|bakteri
+しょうじょう|症状|gejala
+ふくつう|腹痛|sakit perut
+はつねつ|発熱|demam
+れいきゃく|冷却|pendinginan
+こうおん|高温|suhu tinggi
+ていおん|低温|suhu rendah
+しつおん|室温|suhu ruangan
+きぐ|器具|peralatan
+そうち|装置|perangkat, alat
+きかい|機械|mesin
+かんし|監視|pengawasan
+たいちょう|体調|kondisi badan
+せきにんしゃ|責任者|penanggung jawab
+しじ|指示|instruksi
+つめ|爪|kuku
+さぎょうふく|作業服|baju kerja
+ますく||masker
+ほこり|埃|debu
+じゅうぶん|十分|cukup
+せんざい|洗剤|deterjen
+まにゅある||buku panduan
+せんじょう|洗浄|pencucian
+さぎょうちゅう|作業中|saat bekerja
+あいず|合図|tanda, isyarat
+きけん|危険|bahaya
+すいっち||saklar
+せいひん|製品|produk
+せいり|整理|memilah
+せいとん|整頓|menata
+せいそう|清掃|membersihkan
+せいけつ|清潔|kebersihan
+しゅうかん|習慣|kebiasaan
+いぶつこんにゅう|異物混入|masuknya benda asing
+きんぞく|金属|logam
+がらす||kaca
+かみのけ|髪の毛|rambut
+きがい|危害|bahaya, hazard
+しりょう|資料|dokumen
+れいぞうこ|冷蔵庫|lemari pendingin
+れいとうこ|冷凍庫|lemari pembeku
+しょくひんえいせいほう|食品衛生法|undang-undang sanitasi pangan
+たいしょう|対象|sasaran
+れいすい|冷水|air dingin
+とうけつ|凍結|pembekuan
+ふうみ|風味|cita rasa
+ほうそう|包装|pengemasan
+いし|石|batu
+きじゅん|基準|standar
+ほうりつ|法律|hukum
+くれーむ||klaim, keluhan
+あれるぎー||alergi
+にゅう|乳|susu
+らっかせい|落花生|kacang tanah
+ごま||wijen
+だいず|大豆|kedelai
+こうさおせん|交差汚染|kontaminasi silang
+くぶん|区分|pemisahan, kategori
+ようき|容器|wadah
+かのうせい|可能性|kemungkinan
+やくざい|薬剤|bahan kimia
+ひょうじ|表示|label, keterangan
+きんすう|菌数|jumlah bakteri
+かんりてん|管理点|titik kendali
+しゅっか|出荷|pengiriman
+じゅうようかんりてん|重要管理点|titik kendali kritis
+かんりきじゅん|管理基準|batas kendali
+けんしょうほうほう|検証方法|cara verifikasi
+しゅうせいそち|修正措置|tindakan perbaikan
+けいかく|計画|rencana
+ろうどう|労働|pekerjaan
+ろうどうしゃ|労働者|pekerja
+けいけん|経験|pengalaman
+さいがい|災害|bencana, kecelakaan
+てんとう|転倒|terjatuh
+あんぜんそうち|安全装置|alat pengaman
+ばくはつ|爆発|ledakan
+ふくそう|服装|pakaian
+ながそで|長袖|lengan panjang
+へるめっと||helm
+ほごぐ|保護具|alat pelindung
+ゆか|床|lantai
+つうろ|通路|lorong
+ていし|停止|berhenti
+ほうちょう|包丁|pisau dapur
+ねっちゅうしょう|熱中症|sengatan panas
+きゅうけい|休憩|istirahat
+ずつう|頭痛|sakit kepala
+えんぶん|塩分|kadar garam
+ようつう|腰痛|sakit pinggang
+どうさ|動作|gerakan
+しせい|姿勢|postur
+しょくひんこうじょう|食品工場|pabrik makanan
+けんこう|健康|kesehatan
+しんよう|信用|kepercayaan
+きろく|記録|catatan
+ぞうしょく|増殖|perkembangbiakan
+けんしゅつき|検出器|alat deteksi
+えび|海老|udang
+そば||soba (buckwheat)
+たまご|卵|telur
+ぎゅうにく|牛肉|daging sapi
+とりにく|鶏肉|daging ayam
+ぶたにく|豚肉|daging babi
+りんご||apel
+くるみ||kenari
+さば||ikan kembung
+ぜらちん||gelatin

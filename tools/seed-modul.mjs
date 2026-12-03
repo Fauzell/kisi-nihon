@@ -20,6 +20,7 @@ const MODUL = [
   ['konten/hotel/modul.json', 'konten/hotel/istilah.js', 'VK_MODUL_HOTEL', '宿泊', 'ssw:shukuhaku'],
   ['konten/chikusan/modul.json', 'konten/chikusan/istilah.js', 'VK_MODUL_CHIKUSAN', '畜産', 'ssw:chikusan'],
   ['konten/nogyo/modul.json', 'konten/nogyo/istilah.js', 'VK_MODUL_NOGYO', '農業', 'ssw:nogyo'],
+  ['konten/inshoku/modul.json', 'konten/inshoku/istilah.js', 'VK_MODUL_INSHOKU', '飲食料品製造業', 'ssw:inshoku'],
 ];
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'kisi-seed-'));
 const baris = [];
