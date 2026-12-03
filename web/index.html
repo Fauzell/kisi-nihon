@@ -352,7 +352,11 @@ footer .lockup{display:flex;--c:30px}
 .vk-credit{font-size:11px;color:var(--muted);letter-spacing:.06em}
 .vk-card.nofuri rt{display:none}
 #modulgh.nofuri rt,#modulbaca.nofuri rt{display:none}
-.md-furi{margin:0 0 var(--s-2);font-size:var(--t-xs)}
+.md-furi-btn{font:700 var(--t-md)/1 var(--f-jp)}
+.md-furi-btn ruby{ruby-position:over}
+.md-furi-btn rt{font-size:.5em;font-weight:600}
+.md-furi-btn[aria-pressed="true"]{background:rgba(243,239,230,.16)}
+.md-furi-btn[aria-pressed="false"] rt{visibility:hidden}
 /* penjelasan kata setelah menjawab */
 .vk-exp{margin-top:var(--s-3);padding:var(--s-3);border-radius:var(--r-1);background:var(--sunken);display:grid;gap:6px;font-size:var(--t-sm);line-height:1.6}
 .vk-exp p{margin:0}
@@ -475,9 +479,17 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .md-kw rt,.md-jp rt{font-size:.5em;color:var(--muted);font-weight:400}
 .md-bar{height:4px;border-radius:var(--r-pill);background:var(--line);overflow:hidden}
 .md-bar i{display:block;height:100%;width:0;background:var(--red);transition:width .2s ease-out}
-.md-step{display:grid;gap:var(--s-3)}
-.md-step ul{margin:0;padding-left:1.2em;display:grid;gap:var(--s-2)}
+.md-step{display:grid;gap:var(--s-4);padding:var(--s-5) var(--s-4)}
+.md-step ul{margin:0;padding-left:1.2em;display:grid;gap:var(--s-4)}
+.md-step li,.md-step p{line-height:1.9}
 .md-step p{margin:0}
+.md-step .md-q{gap:var(--s-3);padding:var(--s-4)}
+.md-step .md-ans{gap:var(--s-2);padding:var(--s-4)}
+.md-step .md-kw{gap:var(--s-1);padding:var(--s-4)}
+#modulgh .page-title,#modulbaca .page-title{margin-bottom:var(--s-4)}
+#modulbaca .md-bar{margin-bottom:var(--s-4)}
+.md-nav{margin-top:var(--s-4)}
+.md-kset{gap:var(--s-4);padding:var(--s-5) var(--s-4)}
 .md-lead{font-size:var(--t-lg);font-weight:700;line-height:1.4}
 .md-muted{color:var(--muted);font-size:var(--t-sm)}
 .md-jp{font:500 var(--t-lg)/2 var(--f-q)}
@@ -1716,6 +1728,7 @@ body.ovl-open{overflow:hidden}
         <svg class="kn-mark" viewBox="0 0 64 84" aria-hidden="true"><use href="#logo-on-dark"/></svg>
         <svg class="kn-wm" viewBox="0 0 4221 1652" aria-hidden="true"><use href="#logo-wm2"/></svg>
       </span>
+      <button type="button" class="round-btn md-furi-btn" aria-pressed="true" aria-label="Furigana" title="Furigana"><ruby lang="ja" data-no-i18n>漢<rt>かん</rt></ruby></button>
       <button type="button" id="theme-btn-mg" class="round-btn theme-btn">
         <svg class="ic-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
         <svg class="ic-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -1728,7 +1741,6 @@ body.ovl-open{overflow:hidden}
       <h1 id="mg-h1"></h1>
       <p id="mg-info"></p>
     </section>
-    <label class="vk-tg md-furi"><input type="checkbox" class="md-furi-cb" checked> Furigana</label>
     <div class="md-pick" role="group" aria-label="Pilih isi">
       <button type="button" class="md-opt" id="mg-baca" aria-pressed="true"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="t"><b>Bacaan materi</b><small>Penjelasan dan latihan</small></span></button>
       <button type="button" class="md-opt" id="mg-kata" aria-pressed="false"><span class="vk-ico"><span class="glyph" lang="ja">語</span></span><span class="t"><b>Kosakata</b><small id="mg-kata-sub">Istilah kerja per bab</small></span></button>
@@ -1750,6 +1762,7 @@ body.ovl-open{overflow:hidden}
         <svg class="kn-mark" viewBox="0 0 64 84" aria-hidden="true"><use href="#logo-on-dark"/></svg>
         <svg class="kn-wm" viewBox="0 0 4221 1652" aria-hidden="true"><use href="#logo-wm2"/></svg>
       </span>
+      <button type="button" class="round-btn md-furi-btn" aria-pressed="true" aria-label="Furigana" title="Furigana"><ruby lang="ja" data-no-i18n>漢<rt>かん</rt></ruby></button>
       <button type="button" id="theme-btn-mb" class="round-btn theme-btn">
         <svg class="ic-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
         <svg class="ic-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -1762,7 +1775,6 @@ body.ovl-open{overflow:hidden}
       <h1 id="mb-judul" data-no-i18n></h1>
       <p><span id="mb-langkah"></span> · <b id="mb-nama"></b></p>
     </section>
-    <label class="vk-tg md-furi"><input type="checkbox" class="md-furi-cb" checked> Furigana</label>
     <div class="md-bar" aria-hidden="true"><i id="mb-bar"></i></div>
     <section class="panel md-step" id="mb-step" aria-live="polite"></section>
     <div class="md-nav">
@@ -3515,8 +3527,11 @@ body.ovl-open{overflow:hidden}
   /* furigana hidup/mati di semua halaman modul (disimpan di perangkat) */
   (function(){
     var on = true; try { on = localStorage.getItem('kisi-md-furi') !== '0'; } catch(e){}
-    function pasang(){ ['modulgh', 'modulbaca'].forEach(function(id){ document.getElementById(id).classList.toggle('nofuri', !on); }); document.querySelectorAll('.md-furi-cb').forEach(function(c){ c.checked = on; }); }
-    document.addEventListener('change', function(e){ if (!e.target.classList.contains('md-furi-cb')) return; on = e.target.checked; try { localStorage.setItem('kisi-md-furi', on ? '1' : '0'); } catch(err){} pasang(); });
+    function pasang(){
+      ['modulgh', 'modulbaca'].forEach(function(id){ document.getElementById(id).classList.toggle('nofuri', !on); });
+      document.querySelectorAll('.md-furi-btn').forEach(function(c){ c.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+    }
+    document.addEventListener('click', function(e){ if (!e.target.closest('.md-furi-btn')) return; on = !on; try { localStorage.setItem('kisi-md-furi', on ? '1' : '0'); } catch(err){} pasang(); });
     pasang();
   })();
   document.getElementById('mg-baca').addEventListener('click', function(){ md.tab = 'baca'; mdGhPaint(); });

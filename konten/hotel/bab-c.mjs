@@ -34,7 +34,7 @@ export default [
    ['熱い','あつい','panas','Kata sifat; dipakai untuk peringatan.','お皿{さら}が熱{あつ}いのでお気{き}をつけください。|Piringnya panas, hati-hati.'],
    ['食器','しょっき','peralatan makan','食 (makan) + 器 (wadah).','食器{しょっき}を丁寧{ていねい}に扱{あつか}います。|Saya memperlakukan peralatan makan dengan hati-hati.'],
   ],
-  poin:['Sajikan hidangan dari sisi yang tidak mengganggu tamu, sebut nama masakan dengan **お待たせいたしました**, dan beri peringatan bila piringnya **熱い**.','Hidangan yang sudah dipesan disajikan sesuai urutan. Jangan menjatuhkan barang atau menumpuk piring di dekat tamu.','**下膳**: tanya dulu **お下げしてよろしいですか** sebelum mengangkat. Angkat piring dengan hati-hati supaya tidak berisik.'],
+  poin:['Sajikan hidangan dari sisi yang tidak mengganggu tamu, sebut nama masakan dengan **お待たせいたしました**, dan beri peringatan bila piringnya **熱い**.','Hidangan yang sudah dipesan disajikan sesuai urutan. Jangan menjatuhkan barang atau menumpuk piring di dekat tamu.','**下膳**: tanya dulu **お下{さ}げしてよろしいですか** sebelum mengangkat. Angkat piring dengan hati-hati supaya tidak berisik.'],
   sit:{tanya:'Tamu masih makan, tapi satu piring tampak kosong. Bolehkah kamu mengangkatnya langsung?',jawab:'Tidak. Tanya dulu: 「お下{さ}げしてよろしいですか」',alasan:'Piring milik tamu. Izin tamu dulu.'},
   cek:[['料理{りょうり}を出{だ}す時{とき}、「お待{ま}たせいたしました」と言{い}います。',true,'Sapaan standar saat menyajikan.'],['お客様{きゃくさま}が食事中{しょくじちゅう}でも、食器{しょっき}は黙{だま}って下{さ}げます。',false,'Tanya izin dulu.'],['熱{あつ}い料理{りょうり}の時{とき}は、お客様{きゃくさま}に伝{つた}えます。',true,'Beri peringatan.']],
   ringkas:['Sajikan dengan salam, beri peringatan bila panas.','Jangan menumpuk piring di dekat tamu.','Tanya izin sebelum mengangkat piring.'] },

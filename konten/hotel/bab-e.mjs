@@ -31,10 +31,10 @@ export default [
    ['稼働率','かどうりつ','tingkat hunian kamar','稼働 (beroperasi) + 率 (persentase).','稼働率{かどうりつ}が高{たか}いです。|Tingkat huniannya tinggi.'],
    ['ダイナミックプライシング','だいなみっくぷらいしんぐ','harga yang berubah menurut permintaan','Dari bahasa Inggris dynamic pricing; harga naik atau turun sesuai kamar kosong dan reservasi.','ダイナミックプライシングで料金{りょうきん}が変{か}わります。|Tarif berubah dengan harga dinamis.'],
   ],
-  poin:['Paket: **１泊２食** (dua kali makan, di ryokan), **ベッド＆ブレックファースト** (hanya sarapan, di hotel), dan **連泊** (dua malam atau lebih, sering ada diskon).','Tamu dan pemesanan: **ウォークイン** (tanpa reservasi), **預り金** (jaminan), **ダイレクトブッキング** (langsung), **OTA** (agen online yang meminta komisi), dan **リピーター** (tamu yang kembali).','Angka penjualan: **稼働率** (tingkat hunian) dan **ダイナミックプライシング** (tarif berubah sesuai permintaan). Dipakai untuk menetapkan tarif.'],
+  poin:['Paket: **一泊{いっぱく}二食{にしょく}** (dua kali makan, di ryokan), **ベッド＆ブレックファースト** (hanya sarapan, di hotel), dan **連泊** (dua malam atau lebih, sering ada diskon).','Tamu dan pemesanan: **ウォークイン** (tanpa reservasi), **預り金** (jaminan), **ダイレクトブッキング** (langsung), **OTA** (agen online yang meminta komisi), dan **リピーター** (tamu yang kembali).','Angka penjualan: **稼働率** (tingkat hunian) dan **ダイナミックプライシング** (tarif berubah sesuai permintaan). Dipakai untuk menetapkan tarif.'],
   sit:{tanya:'Tamu datang tanpa reservasi dan menanyakan kamar kosong. Apa istilah untuk tamu seperti ini?',jawab:'ウォークイン',alasan:'ウォークイン = tamu yang datang langsung tanpa reservasi.'},
   cek:[['一泊{いっぱく}二食{にしょく}のプランには、夕食{ゆうしょく}と朝食{ちょうしょく}が入{はい}っています。',true,'Dua kali makan: makan malam dan sarapan.'],['ウォークインは、予約{よやく}をしてから来{く}るお客様{きゃくさま}です。',false,'Walk-in = tanpa reservasi.'],['OTAを使{つか}うと、宿{やど}は手数料{てすうりょう}を払{はら}います。',true,'Penginapan membayar komisi ke OTA.']],
-  ringkas:['１泊２食 = dua kali makan; B&B = hanya sarapan.','ウォークイン = tanpa reservasi; 預り金 = jaminan.','OTA = agen online (komisi); 稼働率 = tingkat hunian.'] },
+  ringkas:['一泊{いっぱく}二食{にしょく} = dua kali makan; B&B = hanya sarapan.','ウォークイン = tanpa reservasi; 預り金 = jaminan.','OTA = agen online (komisi); 稼働率 = tingkat hunian.'] },
 
 { k:'E4', j:'Istilah promosi penginapan', t:'Kamu bisa menyebut arti 4 istilah promosi dari buku sumber dan memberi satu contoh untuk tiap istilah (tuntas ≥ 80%).',
   kata:[

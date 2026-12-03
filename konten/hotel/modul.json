@@ -46,8 +46,8 @@
      ],
      "poin": [
       "**いらっしゃいませ** dipakai saat tamu datang ke hotel, ryokan, atau restoran. **ありがとうございました** dipakai saat tamu pulang.",
-      "**かしこまりました** menjawab permintaan tamu. **申し訳ございません** dipakai untuk meminta maaf; setelah itu langsung lapor ke penanggung jawab tim.",
-      "**少々お待ちください** dipakai sebelum tamu menunggu. **失礼します** dipakai saat masuk atau keluar dari kamar tamu atau meja restoran."
+      "**かしこまりました** menjawab permintaan tamu. **申{もう}し訳{わけ}ございません** dipakai untuk meminta maaf; setelah itu langsung lapor ke penanggung jawab tim.",
+      "**少々{しょうしょう}お待{ま}ちください** dipakai sebelum tamu menunggu. **失礼{しつれい}します** dipakai saat masuk atau keluar dari kamar tamu atau meja restoran."
      ],
      "situasi": {
       "tanya": "Tamu minta handuk tambahan. Kamu harus pergi mengambilnya. Apa yang kamu ucapkan?",
@@ -63,18 +63,18 @@
       {
        "q": "お客様{きゃくさま}が帰{かえ}ります。「申{もう}し訳{わけ}ございません」と言{い}います。",
        "a": false,
-       "why": "Saat tamu pulang, ucapannya ありがとうございました. 申し訳ございません untuk meminta maaf."
+       "why": "Saat tamu pulang, ucapannya ありがとうございました. 申{もう}し訳{わけ}ございません untuk meminta maaf."
       },
       {
        "q": "お客様{きゃくさま}の部屋{へや}に入{はい}る時{とき}、「失礼{しつれい}します」と言{い}います。",
        "a": true,
-       "why": "失礼します dipakai saat masuk kamar tamu."
+       "why": "失礼{しつれい}します dipakai saat masuk kamar tamu."
       }
      ],
      "ringkas": [
       "Datang: いらっしゃいませ. Pulang: ありがとうございました.",
-      "Menerima permintaan: かしこまりました. Minta maaf: 申し訳ございません, lalu lapor.",
-      "Meminta tamu menunggu: 少々お待ちください. Masuk atau keluar ruangan tamu: 失礼します."
+      "Menerima permintaan: かしこまりました. Minta maaf: 申{もう}し訳{わけ}ございません, lalu lapor.",
+      "Meminta tamu menunggu: 少々{しょうしょう}お待{ま}ちください. Masuk atau keluar ruangan tamu: 失礼{しつれい}します."
      ]
     }
    ]
@@ -95,14 +95,14 @@
       "責任者"
      ],
      "poin": [
-      "Saat tiba untuk bekerja, ucapkan **おはようございます**, apa pun jamnya. Saat pulang duluan, ucapkan **お先に失礼します**.",
-      "Kepada rekan yang pulang, ucapkan **お疲れさまでした**. Sebelum istirahat, beri tahu rekan dengan **休憩に入ります**.",
-      "Panggil rekan dengan nama keluarga + **さん**, misalnya 山田さん. Tidak memakai nama depan."
+      "Saat tiba untuk bekerja, ucapkan **おはようございます**, apa pun jamnya. Saat pulang duluan, ucapkan **お先{さき}に失礼{しつれい}します**.",
+      "Kepada rekan yang pulang, ucapkan **お疲{つか}れさまでした**. Sebelum istirahat, beri tahu rekan dengan **休憩{きゅうけい}に入{はい}ります**.",
+      "Panggil rekan dengan nama keluarga + **さん**, misalnya 山田{やまだ}さん. Tidak memakai nama depan."
      ],
      "situasi": {
       "tanya": "Jam kerjamu sudah selesai, tapi rekan masih bekerja. Apa yang kamu ucapkan sebelum keluar?",
       "jawab": "「お先{さき}に失礼{しつれい}します」",
-      "alasan": "Kamu pulang lebih dulu dari rekan yang masih bekerja. Rekan membalas dengan お疲れさまでした."
+      "alasan": "Kamu pulang lebih dulu dari rekan yang masih bekerja. Rekan membalas dengan お疲{つか}れさまでした."
      },
      "cek": [
       {
@@ -118,12 +118,12 @@
       {
        "q": "同僚{どうりょう}は名前{なまえ}で呼{よ}びます。例{たと}えば「太郎{たろう}」です。",
        "a": false,
-       "why": "Panggil dengan nama keluarga + さん, misalnya 山田さん."
+       "why": "Panggil dengan nama keluarga + さん, misalnya 山田{やまだ}さん."
       }
      ],
      "ringkas": [
-      "Tiba: おはようございます. Pulang duluan: お先に失礼します.",
-      "Rekan pulang: お疲れさまでした. Istirahat: 休憩に入ります.",
+      "Tiba: おはようございます. Pulang duluan: お先{さき}に失礼{しつれい}します.",
+      "Rekan pulang: お疲{つか}れさまでした. Istirahat: 休憩{きゅうけい}に入{はい}ります.",
       "Panggil rekan dengan nama keluarga + さん."
      ]
     }
@@ -146,8 +146,8 @@
      ],
      "poin": [
       "Sikap dasar: punggung tegak, tumit rapat dengan ujung kaki sedikit terbuka, bahu rileks, tangan saling menumpuk di bawah perut (tangan kanan di bawah), wajah tersenyum.",
-      "**会釈** (±15°) dipakai saat berpapasan dengan tamu, mendatangi meja tamu yang sedang makan, atau meninggalkan meja. **普通礼** (±30°) paling sering dipakai, antara lain saat menyambut tamu.",
-      "**最敬礼** (±45°) dipakai saat mengantar tamu pulang dan saat meminta maaf. Tatap mata tamu dulu, baru membungkuk."
+      "**会釈{えしゃく}** (±15°) dipakai saat berpapasan dengan tamu, mendatangi meja tamu yang sedang makan, atau meninggalkan meja. **普通礼{ふつうれい}** (±30°) paling sering dipakai, antara lain saat menyambut tamu.",
+      "**最敬礼{さいけいれい}** (±45°) dipakai saat mengantar tamu pulang dan saat meminta maaf. Tatap mata tamu dulu, baru membungkuk."
      ],
      "situasi": {
       "tanya": "Kamu mengantar tamu yang check-out sampai pintu. Bungkukan apa yang kamu pakai?",
@@ -158,12 +158,12 @@
       {
        "q": "お客様{きゃくさま}とすれ違{ちが}う時{とき}は、会釈{えしゃく}をします。",
        "a": true,
-       "why": "会釈 (±15°) dipakai saat berpapasan."
+       "why": "会釈{えしゃく} (±15°) dipakai saat berpapasan."
       },
       {
        "q": "お見送{みおく}りの時{とき}は、会釈{えしゃく}だけをします。",
        "a": false,
-       "why": "Saat mengantar tamu pulang, pakai 最敬礼 (±45°)."
+       "why": "Saat mengantar tamu pulang, pakai 最敬礼{さいけいれい} (±45°)."
       },
       {
        "q": "おじぎをする時{とき}は、先{さき}にお客様{きゃくさま}の目{め}を見{み}ます。",
@@ -172,7 +172,7 @@
       }
      ],
      "ringkas": [
-      "会釈 ±15° (berpapasan), 普通礼 ±30° (menyambut), 最敬礼 ±45° (mengantar, meminta maaf).",
+      "会釈{えしゃく} ±15° (berpapasan), 普通礼{ふつうれい} ±30° (menyambut), 最敬礼{さいけいれい} ±45° (mengantar, meminta maaf).",
       "Sikap berdiri: punggung tegak, tangan menumpuk di bawah perut, tersenyum.",
       "Tatap mata tamu dulu, baru membungkuk."
      ]
@@ -194,7 +194,7 @@
       "優先"
      ],
      "poin": [
-      "Tamu tampak mencari sesuatu: tanyakan **何かお探しですか**. Tamu memanggil: jawab dengan **ご用でしょうか** (ada yang bisa dibantu?). Saat berpapasan, berhenti dan membungkuk sampai tamu lewat.",
+      "Tamu tampak mencari sesuatu: tanyakan **何{なに}かお探{さが}しですか**. Tamu memanggil: jawab dengan **ご用{よう}でしょうか** (ada yang bisa dibantu?). Saat berpapasan, berhenti dan membungkuk sampai tamu lewat.",
       "Memandu tamu: berjalan 2 sampai 3 langkah di depan, sedikit ke sisi kiri, dengan kecepatan tamu. Menunjuk arah pada peta: telapak tangan terbuka menghadap atas, empat jari dirapatkan.",
       "Barang tamu dibawa dengan hati-hati. Kunci kamar diserahkan menghadap tamu dengan dua tangan. Di lift, tamu didahulukan."
      ],
@@ -243,8 +243,8 @@
      ],
      "poin": [
       "Pelayanan **バリアフリー** dimaksudkan supaya semua tamu, apa pun kondisinya, bisa menginap dengan nyaman. Tanyakan dulu apa yang dibutuhkan tamu sebelum membantu.",
-      "Tamu **車椅子**: bicara dengan posisi badan sejajar mata tamu. Arahkan ke tempat parkir yang lebar dan dekat gedung. Tamu **杖**: tawarkan tempat duduk dekat pintu masuk restoran.",
-      "Tamu tunanetra bersama **盲導犬**: anjing pemandu harus selalu diterima, tidak boleh ditolak."
+      "Tamu **車椅子{くるまいす}**: bicara dengan posisi badan sejajar mata tamu. Arahkan ke tempat parkir yang lebar dan dekat gedung. Tamu **杖{つえ}**: tawarkan tempat duduk dekat pintu masuk restoran.",
+      "Tamu tunanetra bersama **盲導犬{もうどうけん}**: anjing pemandu harus selalu diterima, tidak boleh ditolak."
      ],
      "situasi": {
       "tanya": "Tamu tunanetra datang bersama anjing pemandunya. Apa yang kamu lakukan?",
@@ -291,8 +291,8 @@
       "メモ"
      ],
      "poin": [
-      "Sebelum mengangkat telepon, siapkan **メモ** dan alat tulis. Setelah mengangkat, langsung **名乗る**. Saat menyambungkan telepon, pastikan nama penelepon (atau nama perusahaannya).",
-      "Bicara jelas dan pelan. Kalau tamu memesan makanan atau minuman lewat telepon, **復唱** pesanannya supaya tidak keliru.",
+      "Sebelum mengangkat telepon, siapkan **メモ** dan alat tulis. Setelah mengangkat, langsung **名乗{なの}る**. Saat menyambungkan telepon, pastikan nama penelepon (atau nama perusahaannya).",
+      "Bicara jelas dan pelan. Kalau tamu memesan makanan atau minuman lewat telepon, **復唱{ふくしょう}** pesanannya supaya tidak keliru.",
       "Untuk telepon dari tamu, tunggu sampai penelepon menutup lebih dulu. Baru kamu menaruh gagang."
      ],
      "situasi": {
@@ -391,7 +391,7 @@
       "宿泊料金"
      ],
      "poin": [
-      "Dari reservasi, catat: **宿泊日**, **人数**, jenis kamar, **宿泊料金**, dan **連絡先**. Tanyakan juga permintaan khusus seperti alergi.",
+      "Dari reservasi, catat: **宿泊日{しゅくはくび}**, **人数{にんずう}**, jenis kamar, **宿泊料金{しゅくはくりょうきん}**, dan **連絡先{れんらくさき}**. Tanyakan juga permintaan khusus seperti alergi.",
       "Setelah mencatat, **ulangi isi reservasi** ke tamu supaya tidak ada salah dengar, lalu ucapkan terima kasih.",
       "Reservasi lewat telepon, situs, atau agen perjalanan tetap dicatat dengan cara yang sama. Kalau tidak yakin, tanya atasan, jangan menebak."
      ],
@@ -441,9 +441,9 @@
       "朝食"
      ],
      "poin": [
-      "Langkah check-in: sapa tamu, cek nama di reservasi, minta tamu mengisi **宿泊者名簿**, jelaskan fasilitas, lalu serahkan kunci dengan dua tangan.",
+      "Langkah check-in: sapa tamu, cek nama di reservasi, minta tamu mengisi **宿泊者名簿{しゅくはくしゃめいぼ}**, jelaskan fasilitas, lalu serahkan kunci dengan dua tangan.",
       "Untuk tamu dari luar negeri, **パスポート** harus diperiksa dan salinannya disimpan sesuai aturan hotel. Tanyakan prosedur ke atasan.",
-      "Jelaskan jam **朝食**, lokasi lift, dan jam check-out. Setelah itu antar ke kamar bila hotelnya memberi layanan itu."
+      "Jelaskan jam **朝食{ちょうしょく}**, lokasi lift, dan jam check-out. Setelah itu antar ke kamar bila hotelnya memberi layanan itu."
      ],
      "situasi": {
       "tanya": "Tamu asing check-in tanpa membawa paspor di tangan. Apa yang kamu minta?",
@@ -491,9 +491,9 @@
       "忘れ物"
      ],
      "poin": [
-      "Langkah check-out: terima kunci, cek tagihan bersama tamu, terima pembayaran, lalu serahkan **領収書** bila diminta.",
-      "Saat terima uang, **ucapkan jumlahnya**, hitung di depan tamu, dan sebut jumlah **お釣り** saat mengembalikan.",
-      "Tanyakan **お忘れ物** sebelum tamu pergi. Antar tamu sampai pintu dan bungkuk paling hormat."
+      "Langkah check-out: terima kunci, cek tagihan bersama tamu, terima pembayaran, lalu serahkan **領収書{りょうしゅうしょ}** bila diminta.",
+      "Saat terima uang, **ucapkan jumlahnya**, hitung di depan tamu, dan sebut jumlah **お釣{つ}り** saat mengembalikan.",
+      "Tanyakan **お忘{わす}れ物{もの}** sebelum tamu pergi. Antar tamu sampai pintu dan bungkuk paling hormat."
      ],
      "situasi": {
       "tanya": "Tagihan 12.300 yen. Tamu menyerahkan 15.000 yen. Berapa kembaliannya, dan apa yang kamu ucapkan?",
@@ -539,9 +539,9 @@
       "地図"
      ],
      "poin": [
-      "Barang titipan: cek isi bersama tamu, beri label atau **引換証**, simpan di tempat aman. Saat diambil, cocokkan nomor.",
-      "**貴重品** (uang, dokumen) sebaiknya tidak dititipkan di penitipan biasa. Sarankan tamu memakai brankas.",
-      "Memberi informasi: kenali tempat wisata dan transportasi sekitar, lalu jelaskan dengan **地図**. Kalau tidak tahu, cari tahu dan sampaikan kemudian, jangan mengarang."
+      "Barang titipan: cek isi bersama tamu, beri label atau **引換証{ひきかえしょう}**, simpan di tempat aman. Saat diambil, cocokkan nomor.",
+      "**貴重品{きちょうひん}** (uang, dokumen) sebaiknya tidak dititipkan di penitipan biasa. Sarankan tamu memakai brankas.",
+      "Memberi informasi: kenali tempat wisata dan transportasi sekitar, lalu jelaskan dengan **地図{ちず}**. Kalau tidak tahu, cari tahu dan sampaikan kemudian, jangan mengarang."
      ],
      "situasi": {
       "tanya": "Tamu menitipkan tas berisi dompet. Apa yang kamu sarankan?",
@@ -589,7 +589,7 @@
      "poin": [
       "Urutan umum: ketuk dan beri salam sebelum masuk, kumpulkan sampah dan handuk bekas, ganti **シーツ**, bersihkan kamar mandi, isi ulang **アメニティ**, lalu sedot debu.",
       "Barang milik tamu **tidak dipindahkan** tanpa perlu. Kalau ada barang tertinggal, laporkan ke penanggung jawab.",
-      "Terakhir, **点検**: apakah lampu menyala, air mengalir, dan tidak ada yang rusak. Laporkan kerusakan."
+      "Terakhir, **点検{てんけん}**: apakah lampu menyala, air mengalir, dan tidak ada yang rusak. Laporkan kerusakan."
      ],
      "situasi": {
       "tanya": "Di kamar kosong kamu menemukan jam tangan. Apa yang kamu lakukan?",
@@ -634,9 +634,9 @@
       "メニュー"
      ],
      "poin": [
-      "Saat tamu masuk, tanyakan **何名様** dan apakah mau **禁煙席**. Antar ke meja, berjalan di depan, dan tarik kursi bila perlu.",
-      "Setelah tamu duduk, serahkan **メニュー** dengan dua tangan dan bawakan **お水**. Beri tahu bahwa kamu akan kembali untuk menerima pesanan.",
-      "Kalau restoran penuh, bilang **少々お待ちください** dan tulis nama tamu di daftar tunggu."
+      "Saat tamu masuk, tanyakan **何名様{なんめいさま}** dan apakah mau **禁煙席{きんえんせき}**. Antar ke meja, berjalan di depan, dan tarik kursi bila perlu.",
+      "Setelah tamu duduk, serahkan **メニュー** dengan dua tangan dan bawakan **お水{みず}**. Beri tahu bahwa kamu akan kembali untuk menerima pesanan.",
+      "Kalau restoran penuh, bilang **少々{しょうしょう}お待{ま}ちください** dan tulis nama tamu di daftar tunggu."
      ],
      "situasi": {
       "tanya": "Tamu datang bertiga tapi meja penuh. Apa yang kamu lakukan?",
@@ -682,8 +682,8 @@
       "おすすめ"
      ],
      "poin": [
-      "Pesanan diterima setelah tamu selesai melihat menu. Jangan memburu tamu. Pakai kalimat seperti **ご注文はお決まりですか**.",
-      "Tulis di **伝票**, lalu **繰り返す** supaya tamu bisa memeriksa: menu, jumlah, tingkat pedas, dan alergi.",
+      "Pesanan diterima setelah tamu selesai melihat menu. Jangan memburu tamu. Pakai kalimat seperti **ご注文{ちゅうもん}はお決{き}まりですか**.",
+      "Tulis di **伝票{でんぴょう}**, lalu **繰{く}り返{かえ}す** supaya tamu bisa memeriksa: menu, jumlah, tingkat pedas, dan alergi.",
       "Kalau tamu bertanya **おすすめ**, jawab sesuai pengetahuan menu. Kalau tidak yakin, tanyakan ke dapur."
      ],
      "situasi": {
@@ -730,9 +730,9 @@
       "食器"
      ],
      "poin": [
-      "Sajikan hidangan dari sisi yang tidak mengganggu tamu, sebut nama masakan dengan **お待たせいたしました**, dan beri peringatan bila piringnya **熱い**.",
+      "Sajikan hidangan dari sisi yang tidak mengganggu tamu, sebut nama masakan dengan **お待{ま}たせいたしました**, dan beri peringatan bila piringnya **熱{あつ}い**.",
       "Hidangan yang sudah dipesan disajikan sesuai urutan. Jangan menjatuhkan barang atau menumpuk piring di dekat tamu.",
-      "**下膳**: tanya dulu **お下げしてよろしいですか** sebelum mengangkat. Angkat piring dengan hati-hati supaya tidak berisik."
+      "**下膳{げぜん}**: tanya dulu **お下{さ}げしてよろしいですか** sebelum mengangkat. Angkat piring dengan hati-hati supaya tidak berisik."
      ],
      "situasi": {
       "tanya": "Tamu masih makan, tapi satu piring tampak kosong. Bolehkah kamu mengangkatnya langsung?",
@@ -780,9 +780,9 @@
       "調理場"
      ],
      "poin": [
-      "Tanyakan **アレルギー** sebelum pesanan, terutama pada **卵**, **小麦**, susu, kacang, soba, udang, dan kepiting.",
-      "Jangan menebak kandungan makanan. Cek **食材** di dapur atau ke atasan dan sampaikan jawabannya ke tamu.",
-      "Tulis alergi di slip pesanan dan **sampaikan ke 調理場**. Satu kesalahan bisa membahayakan nyawa."
+      "Tanyakan **アレルギー** sebelum pesanan, terutama pada **卵{たまご}**, **小麦{こむぎ}**, susu, kacang, soba, udang, dan kepiting.",
+      "Jangan menebak kandungan makanan. Cek **食材{しょくざい}** di dapur atau ke atasan dan sampaikan jawabannya ke tamu.",
+      "Tulis alergi di slip pesanan dan **sampaikan ke 調理場{ちょうりば}**. Satu kesalahan bisa membahayakan nyawa."
      ],
      "situasi": {
       "tanya": "Tamu bilang alergi telur dan bertanya apakah sup ini aman. Kamu tidak yakin. Apa yang kamu lakukan?",
@@ -830,9 +830,9 @@
       "領収書"
      ],
      "poin": [
-      "Di **レジ**, sebut total, lalu tanya cara bayar: **現金** atau **カード**. Pastikan tamu mendengar jumlahnya.",
-      "Saat menerima uang, ucapkan **お預かりします** dan jumlahnya. Hitung kembalian di depan tamu, sebut jumlahnya, lalu serahkan dengan dua tangan.",
-      "Tanyakan **領収書** kalau tamu minta. Selesai bayar, ucapkan ありがとうございました dan bungkuk."
+      "Di **レジ**, sebut total, lalu tanya cara bayar: **現金{げんきん}** atau **カード**. Pastikan tamu mendengar jumlahnya.",
+      "Saat menerima uang, ucapkan **お預{あず}かりします** dan jumlahnya. Hitung kembalian di depan tamu, sebut jumlahnya, lalu serahkan dengan dua tangan.",
+      "Tanyakan **領収書{りょうしゅうしょ}** kalau tamu minta. Selesai bayar, ucapkan ありがとうございました dan bungkuk."
      ],
      "situasi": {
       "tanya": "Total 1.850 yen dan tamu memberi 2.000 yen. Berapa kembaliannya, dan apa yang diucapkan?",
@@ -880,9 +880,9 @@
       "閉店作業"
      ],
      "poin": [
-      "Sebelum buka: bersihkan lantai, lap **テーブル**, atur kursi, **補充** (sendok, serbet, bumbu), dan cek kebersihan.",
+      "Sebelum buka: bersihkan lantai, lap **テーブル**, atur kursi, **補充{ほじゅう}** (sendok, serbet, bumbu), dan cek kebersihan.",
       "Pastikan menu, daftar alergen, dan hidangan khusus hari itu sudah diketahui seluruh petugas.",
-      "Saat menutup, lakukan **閉店作業**: bersihkan meja dan lantai, buang sampah, matikan alat listrik, dan kunci."
+      "Saat menutup, lakukan **閉店作業{へいてんさぎょう}**: bersihkan meja dan lantai, buang sampah, matikan alat listrik, dan kunci."
      ],
      "situasi": {
       "tanya": "Lima menit sebelum buka, kamu menemukan noda di meja. Apa yang kamu lakukan?",
@@ -936,7 +936,7 @@
      ],
      "poin": [
       "Alat dan penyajian: **シルバー** (pisau dan garpu), **カスターセット** (bumbu di meja), **ウェルカムドリンク**, dan **メインディッシュ** dipakai saat menata meja dan menyajikan.",
-      "Jenis layanan: **ブッフェ料理** (ambil sendiri), **アラカルト** (pesan per hidangan), dan **テイクアウト** (dibawa pulang). **ソムリエ** menyarankan anggur.",
+      "Jenis layanan: **ブッフェ料理{りょうり}** (ambil sendiri), **アラカルト** (pesan per hidangan), dan **テイクアウト** (dibawa pulang). **ソムリエ** menyarankan anggur.",
       "Makanan khusus: **ハラール** (tanpa babi dan alkohol) dan **ベジタリアン** (tanpa daging). Tanyakan ke dapur sebelum menjawab tamu."
      ],
      "situasi": {
@@ -985,9 +985,9 @@
       "体調"
      ],
      "poin": [
-      "Rapikan **身だしなみ**: seragam bersih, rambut rapi atau diikat, **爪** pendek, tanpa perhiasan atau parfum kuat.",
+      "Rapikan **身{み}だしなみ**: seragam bersih, rambut rapi atau diikat, **爪{つめ}** pendek, tanpa perhiasan atau parfum kuat.",
       "Cuci tangan dengan sabun saat mulai bekerja, setelah dari toilet, setelah memegang sampah, sebelum menyentuh makanan, dan setelah mengganti tugas.",
-      "Kalau **体調** tidak baik (demam, diare, luka terbuka), jangan menyentuh makanan dan beri tahu penanggung jawab."
+      "Kalau **体調{たいちょう}** tidak baik (demam, diare, luka terbuka), jangan menyentuh makanan dan beri tahu penanggung jawab."
      ],
      "situasi": {
       "tanya": "Pagi ini kamu diare tapi harus melayani sarapan. Apa yang kamu lakukan?",
@@ -1032,8 +1032,8 @@
       "冷蔵庫"
      ],
      "poin": [
-      "Tiga prinsip: **tidak membawa** bakteri (cuci tangan, pisau dan talenan terpisah), **tidak membiarkannya berkembang** (simpan di **冷蔵庫**), dan **membunuhnya** (**加熱** sampai matang).",
-      "Periksa **賞味期限** dan **消費期限**. Yang sudah melewati batas konsumsi tidak boleh disajikan. Kalau ragu, tanya atasan.",
+      "Tiga prinsip: **tidak membawa** bakteri (cuci tangan, pisau dan talenan terpisah), **tidak membiarkannya berkembang** (simpan di **冷蔵庫{れいぞうこ}**), dan **membunuhnya** (**加熱{かねつ}** sampai matang).",
+      "Periksa **賞味期限{しょうみきげん}** dan **消費期限{しょうひきげん}**. Yang sudah melewati batas konsumsi tidak boleh disajikan. Kalau ragu, tanya atasan.",
       "Tanda tidak aman: bau tidak biasa, warna atau tekstur berubah, kemasan menggembung. Laporkan dan jangan disajikan."
      ],
      "situasi": {
@@ -1081,9 +1081,9 @@
       "消火器"
      ],
      "poin": [
-      "Saat menemukan api: **berteriak memberi tahu**, **通報** ke 119 atau atasan, dan **避難**. Memadamkan dengan **消火器** hanya bila api masih kecil dan jalur keluar aman.",
-      "Pandu tamu ke **非常口** dengan tenang, jangan pakai lift, rendahkan badan bila ada asap.",
-      "Pelajari lokasi **非常口** dan **消火器** sejak hari pertama, dan ikut latihan evakuasi."
+      "Saat menemukan api: **berteriak memberi tahu**, **通報{つうほう}** ke 119 atau atasan, dan **避難{ひなん}**. Memadamkan dengan **消火器{しょうかき}** hanya bila api masih kecil dan jalur keluar aman.",
+      "Pandu tamu ke **非常口{ひじょうぐち}** dengan tenang, jangan pakai lift, rendahkan badan bila ada asap.",
+      "Pelajari lokasi **非常口{ひじょうぐち}** dan **消火器{しょうかき}** sejak hari pertama, dan ikut latihan evakuasi."
      ],
      "situasi": {
       "tanya": "Alarm kebakaran berbunyi di lantai 4. Tamu bingung. Apa yang kamu lakukan?",
@@ -1128,9 +1128,9 @@
       "津波"
      ],
      "poin": [
-      "Saat gempa, **tetap tenang**, berlindung di bawah meja atau jauh dari kaca, dan **頭を守る**. Tamu diminta tenang dan menunggu instruksi.",
-      "Setelah goyangan berhenti, ikuti petunjuk atasan dan siaran resmi. Dekat pantai, ada kemungkinan **津波**, jadi pindah ke tempat tinggi.",
-      "Pelajari **避難所** terdekat dan jalur evakuasi. Ikuti perintah dari pemilik atau atasan, jangan bertindak sendiri."
+      "Saat gempa, **tetap tenang**, berlindung di bawah meja atau jauh dari kaca, dan **頭{あたま}を守{まも}る**. Tamu diminta tenang dan menunggu instruksi.",
+      "Setelah goyangan berhenti, ikuti petunjuk atasan dan siaran resmi. Dekat pantai, ada kemungkinan **津波{つなみ}**, jadi pindah ke tempat tinggi.",
+      "Pelajari **避難所{ひなんじょ}** terdekat dan jalur evakuasi. Ikuti perintah dari pemilik atau atasan, jangan bertindak sendiri."
      ],
      "situasi": {
       "tanya": "Gempa terjadi saat kamu menyajikan makanan. Apa yang kamu lakukan?",
@@ -1175,8 +1175,8 @@
       "おすすめ"
      ],
      "poin": [
-      "Tamu biasanya bertanya tentang **名所**, tempat makan, dan **交通機関**. Siapkan informasi dasar dan peta.",
-      "Sebelum menjelaskan, pastikan **営業時間** dan hari libur. Informasi yang salah merepotkan tamu.",
+      "Tamu biasanya bertanya tentang **名所{めいしょ}**, tempat makan, dan **交通機関{こうつうきかん}**. Siapkan informasi dasar dan peta.",
+      "Sebelum menjelaskan, pastikan **営業時間{えいぎょうじかん}** dan hari libur. Informasi yang salah merepotkan tamu.",
       "Sampaikan **おすすめ** secukupnya (2 sampai 3 pilihan), tanyakan minat tamu dulu, dan beri brosur atau peta."
      ],
      "situasi": {
@@ -1222,8 +1222,8 @@
       "文化"
      ],
      "poin": [
-      "Pakai **やさしい日本語**: kalimat pendek, kata mudah, bicara pelan dan jelas. Gunakan gesture, **ピクトグラム**, atau aplikasi **通訳** bila perlu.",
-      "Hargai **文化** dan kebiasaan tamu, termasuk soal makanan yang tidak dimakan karena agama atau pantangan.",
+      "Pakai **やさしい日本語{にほんご}**: kalimat pendek, kata mudah, bicara pelan dan jelas. Gunakan gesture, **ピクトグラム**, atau aplikasi **通訳{つうやく}** bila perlu.",
+      "Hargai **文化{ぶんか}** dan kebiasaan tamu, termasuk soal makanan yang tidak dimakan karena agama atau pantangan.",
       "Jangan mengira tamu mengerti hanya karena mengangguk. Pastikan dengan menunjuk atau mengulang."
      ],
      "situasi": {
@@ -1277,9 +1277,9 @@
       "ダイナミックプライシング"
      ],
      "poin": [
-      "Paket: **１泊２食** (dua kali makan, di ryokan), **ベッド＆ブレックファースト** (hanya sarapan, di hotel), dan **連泊** (dua malam atau lebih, sering ada diskon).",
-      "Tamu dan pemesanan: **ウォークイン** (tanpa reservasi), **預り金** (jaminan), **ダイレクトブッキング** (langsung), **OTA** (agen online yang meminta komisi), dan **リピーター** (tamu yang kembali).",
-      "Angka penjualan: **稼働率** (tingkat hunian) dan **ダイナミックプライシング** (tarif berubah sesuai permintaan). Dipakai untuk menetapkan tarif."
+      "Paket: **一泊{いっぱく}二食{にしょく}** (dua kali makan, di ryokan), **ベッド＆ブレックファースト** (hanya sarapan, di hotel), dan **連泊{れんぱく}** (dua malam atau lebih, sering ada diskon).",
+      "Tamu dan pemesanan: **ウォークイン** (tanpa reservasi), **預{あずか}り金{きん}** (jaminan), **ダイレクトブッキング** (langsung), **OTA** (agen online yang meminta komisi), dan **リピーター** (tamu yang kembali).",
+      "Angka penjualan: **稼働率{かどうりつ}** (tingkat hunian) dan **ダイナミックプライシング** (tarif berubah sesuai permintaan). Dipakai untuk menetapkan tarif."
      ],
      "situasi": {
       "tanya": "Tamu datang tanpa reservasi dan menanyakan kamar kosong. Apa istilah untuk tamu seperti ini?",
@@ -1304,9 +1304,9 @@
       }
      ],
      "ringkas": [
-      "１泊２食 = dua kali makan; B&B = hanya sarapan.",
-      "ウォークイン = tanpa reservasi; 預り金 = jaminan.",
-      "OTA = agen online (komisi); 稼働率 = tingkat hunian."
+      "一泊{いっぱく}二食{にしょく} = dua kali makan; B&B = hanya sarapan.",
+      "ウォークイン = tanpa reservasi; 預{あずか}り金{きん} = jaminan.",
+      "OTA = agen online (komisi); 稼働率{かどうりつ} = tingkat hunian."
      ]
     }
    ]
@@ -1328,7 +1328,7 @@
      ],
      "poin": [
       "**ブランディング** menonjolkan nilai khas penginapan dengan pesan yang konsisten, supaya tamu kembali dan tidak hanya memilih karena harga.",
-      "**プレスリリース** adalah pengumuman resmi ke media, misalnya paket baru atau acara. **口コミ** adalah ulasan tamu di OTA atau media sosial.",
+      "**プレスリリース** adalah pengumuman resmi ke media, misalnya paket baru atau acara. **口{くち}コミ** adalah ulasan tamu di OTA atau media sosial.",
       "**セグメンテーション** membagi pasar menjadi kelompok. **ターゲティング** memilih kelompok sasaran dari hasil segmentasi."
      ],
      "situasi": {
@@ -1356,7 +1356,7 @@
      "ringkas": [
       "ブランディング = citra merek konsisten.",
       "セグメンテーション = membagi; ターゲティング = memilih sasaran.",
-      "プレスリリース = siaran pers; 口コミ = ulasan tamu."
+      "プレスリリース = siaran pers; 口{くち}コミ = ulasan tamu."
      ]
     }
    ]
