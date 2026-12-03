@@ -520,6 +520,15 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .kt-nl .w b{display:block;font:700 var(--t-md)/1.4 var(--f-jp)}
 .kt-nl .w small{color:var(--muted);font-size:var(--t-xs)}
 .kt-nl .m{color:var(--ink);font-size:var(--t-sm);line-height:1.4}
+@media (min-width:1024px){
+  #modulgh.kt-lebar>.app-main{max-width:1120px}
+  #modulgh.kt-lebar .kt-wrap{grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);align-items:start}
+  #modulgh.kt-lebar .kt-q{grid-column:1/-1}
+  #modulgh.kt-lebar .kt-tb{min-width:0}
+  #modulgh.kt-lebar .kt-tb th,#modulgh.kt-lebar .kt-tb td{padding:var(--s-2)}
+  #modulgh.kt-lebar .kt-tb th[scope=row] small{max-width:120px}
+  #modulgh.kt-lebar .kt-nl li{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
 .md-idx-kunci svg{flex:none}
 .md-next{border-color:var(--red)}
 .md-next-k{color:var(--acc);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
@@ -3337,6 +3346,7 @@ body.ovl-open{overflow:hidden}
     document.getElementById('mg-kata').setAttribute('aria-pressed', md.tab === 'kata');
     var prog = mdProg(), h = '';
     var kunci = document.querySelector('#modulgh .vk-lock'); if (kunci) kunci.hidden = false;
+    document.getElementById('modulgh').classList.remove('kt-lebar');
     var CHEV = '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
     var tutup = M.bab.filter(function(b){ return !b.buka; });
     /* Bacaan materi dan Kosakata memakai pola yang sama: bab terbuka = satu kartu dengan satu tombol utama,
@@ -3437,6 +3447,7 @@ body.ovl-open{overflow:hidden}
   }
   function ktTampil(){
     var box = document.getElementById('mg-list'), kunci = document.querySelector('#modulgh .vk-lock'); if (kunci) kunci.hidden = true;
+    document.getElementById('modulgh').classList.add('kt-lebar');
     var buat = function(){
       var K = window.KATA_JFT;
       document.getElementById('mg-info').textContent = K.kk.length + ' ' + ktT('kata kerja') + ' · ' + K.kb.length + ' ' + ktT('kata benda');
