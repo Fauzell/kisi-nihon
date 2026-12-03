@@ -42,12 +42,12 @@
       "かしこまりました",
       "申し訳ございません",
       "少々お待ちください",
-      "失礼いたします"
+      "失礼します"
      ],
      "poin": [
       "**いらっしゃいませ** dipakai saat tamu datang ke hotel, ryokan, atau restoran. **ありがとうございました** dipakai saat tamu pulang.",
       "**かしこまりました** menjawab permintaan tamu. **申し訳ございません** dipakai untuk meminta maaf; setelah itu langsung lapor ke penanggung jawab tim.",
-      "**少々お待ちください** dipakai sebelum tamu menunggu. **失礼いたします** dipakai saat masuk atau keluar dari kamar tamu atau meja restoran."
+      "**少々お待ちください** dipakai sebelum tamu menunggu. **失礼します** dipakai saat masuk atau keluar dari kamar tamu atau meja restoran."
      ],
      "situasi": {
       "tanya": "Tamu minta handuk tambahan. Kamu harus pergi mengambilnya. Apa yang kamu ucapkan?",
@@ -66,15 +66,15 @@
        "why": "Saat tamu pulang, ucapannya ありがとうございました. 申し訳ございません untuk meminta maaf."
       },
       {
-       "q": "お客様{きゃくさま}の部屋{へや}に入{はい}る時{とき}、「失礼{しつれい}いたします」と言{い}います。",
+       "q": "お客様{きゃくさま}の部屋{へや}に入{はい}る時{とき}、「失礼{しつれい}します」と言{い}います。",
        "a": true,
-       "why": "失礼いたします dipakai saat masuk kamar tamu."
+       "why": "失礼します dipakai saat masuk kamar tamu."
       }
      ],
      "ringkas": [
       "Datang: いらっしゃいませ. Pulang: ありがとうございました.",
       "Menerima permintaan: かしこまりました. Minta maaf: 申し訳ございません, lalu lapor.",
-      "Meminta tamu menunggu: 少々お待ちください. Masuk atau keluar ruangan tamu: 失礼いたします."
+      "Meminta tamu menunggu: 少々お待ちください. Masuk atau keluar ruangan tamu: 失礼します."
      ]
     }
    ]
@@ -191,8 +191,7 @@
       "案内",
       "荷物",
       "鍵",
-      "優先",
-      "何かお探しですか"
+      "優先"
      ],
      "poin": [
       "Tamu tampak mencari sesuatu: tanyakan **何かお探しですか**. Tamu memanggil: jawab dengan **ご用でしょうか** (ada yang bisa dibantu?). Saat berpapasan, berhenti dan membungkuk sampai tamu lewat.",
@@ -238,11 +237,9 @@
      "judul": "Tamu yang butuh bantuan khusus",
      "tujuan": "Kamu bisa menyebut cara melayani 3 jenis tamu: pengguna kursi roda, pengguna tongkat, dan tamu tunanetra dengan anjing pemandu (tuntas ≥ 80%).",
      "istilah": [
-      "車椅子",
       "杖",
       "盲導犬",
-      "バリアフリー",
-      "高齢者"
+      "バリアフリー"
      ],
      "poin": [
       "Pelayanan **バリアフリー** dimaksudkan supaya semua tamu, apa pun kondisinya, bisa menginap dengan nyaman. Tanyakan dulu apa yang dibutuhkan tamu sebelum membantu.",
@@ -291,8 +288,7 @@
       "電話",
       "名乗る",
       "取り次ぐ",
-      "メモ",
-      "復唱"
+      "メモ"
      ],
      "poin": [
       "Sebelum mengangkat telepon, siapkan **メモ** dan alat tulis. Setelah mengangkat, langsung **名乗る**. Saat menyambungkan telepon, pastikan nama penelepon (atau nama perusahaannya).",
@@ -539,8 +535,6 @@
      "tujuan": "Kamu bisa menyebut cara menerima barang titipan dan 3 hal yang dicek sebelum memberi informasi sekitar hotel (tuntas ≥ 80%).",
      "istilah": [
       "お預かり",
-      "引換証",
-      "貴重品",
       "観光地",
       "地図"
      ],
@@ -590,9 +584,7 @@
      "istilah": [
       "客室",
       "清掃",
-      "シーツ",
-      "アメニティ",
-      "点検"
+      "アメニティ"
      ],
      "poin": [
       "Urutan umum: ketuk dan beri salam sebelum masuk, kumpulkan sampah dan handuk bekas, ganti **シーツ**, bersihkan kamar mandi, isi ulang **アメニティ**, lalu sedot debu.",
@@ -638,11 +630,8 @@
      "judul": "Menyambut dan mengantar tamu ke meja",
      "tujuan": "Kamu bisa menyebut 4 hal yang ditanyakan saat tamu masuk restoran dan cara mengantar ke meja (tuntas ≥ 80%).",
      "istilah": [
-      "何名様",
       "席",
-      "禁煙席",
-      "メニュー",
-      "お水"
+      "メニュー"
      ],
      "poin": [
       "Saat tamu masuk, tanyakan **何名様** dan apakah mau **禁煙席**. Antar ke meja, berjalan di depan, dan tarik kursi bila perlu.",
@@ -689,9 +678,7 @@
      "tujuan": "Kamu bisa menyebut 4 langkah menerima pesanan dan mengulangnya ke tamu (tuntas ≥ 80%).",
      "istilah": [
       "注文",
-      "お決まり",
       "繰り返す",
-      "伝票",
       "おすすめ"
      ],
      "poin": [
@@ -739,13 +726,11 @@
      "tujuan": "Kamu bisa menyebut 4 aturan menyajikan dan 3 aturan membersihkan piring dari meja (tuntas ≥ 80%).",
      "istilah": [
       "配膳",
-      "下膳",
-      "お待たせしました",
-      "熱い",
+      "お待たせいたしました",
       "食器"
      ],
      "poin": [
-      "Sajikan hidangan dari sisi yang tidak mengganggu tamu, sebut nama masakan dengan **お待たせしました**, dan beri peringatan bila piringnya **熱い**.",
+      "Sajikan hidangan dari sisi yang tidak mengganggu tamu, sebut nama masakan dengan **お待たせいたしました**, dan beri peringatan bila piringnya **熱い**.",
       "Hidangan yang sudah dipesan disajikan sesuai urutan. Jangan menjatuhkan barang atau menumpuk piring di dekat tamu.",
       "**下膳**: tanya dulu **お下げしてよろしいですか** sebelum mengangkat. Angkat piring dengan hati-hati supaya tidak berisik."
      ],
@@ -756,7 +741,7 @@
      },
      "cek": [
       {
-       "q": "料理{りょうり}を出{だ}す時{とき}、「お待{ま}たせしました」と言{い}います。",
+       "q": "料理{りょうり}を出{だ}す時{とき}、「お待{ま}たせいたしました」と言{い}います。",
        "a": true,
        "why": "Sapaan standar saat menyajikan."
       },
@@ -930,6 +915,61 @@
    ]
   },
   {
+   "kode": "C7",
+   "judul": "Istilah restoran",
+   "tujuan": "Kamu bisa menyebut arti 6 istilah restoran dari buku sumber dan memakainya saat melayani tamu (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Istilah restoran",
+     "tujuan": "Kamu bisa menyebut arti 6 istilah restoran dari buku sumber dan memakainya saat melayani tamu (tuntas ≥ 80%).",
+     "istilah": [
+      "シルバー",
+      "カスターセット",
+      "ウェルカムドリンク",
+      "メインディッシュ",
+      "ブッフェ料理",
+      "アラカルト",
+      "ソムリエ",
+      "テイクアウト",
+      "ハラール",
+      "ベジタリアン"
+     ],
+     "poin": [
+      "Alat dan penyajian: **シルバー** (pisau dan garpu), **カスターセット** (bumbu di meja), **ウェルカムドリンク**, dan **メインディッシュ** dipakai saat menata meja dan menyajikan.",
+      "Jenis layanan: **ブッフェ料理** (ambil sendiri), **アラカルト** (pesan per hidangan), dan **テイクアウト** (dibawa pulang). **ソムリエ** menyarankan anggur.",
+      "Makanan khusus: **ハラール** (tanpa babi dan alkohol) dan **ベジタリアン** (tanpa daging). Tanyakan ke dapur sebelum menjawab tamu."
+     ],
+     "situasi": {
+      "tanya": "Tamu Muslim bertanya apakah sup hari ini ハラール. Kamu tidak tahu bahannya. Apa yang kamu lakukan?",
+      "jawab": "Menanyakan bahan dan cara masak ke dapur, lalu menjawab tamu.",
+      "alasan": "Halal berarti tanpa babi dan alkohol, jadi bahan harus dicek."
+     },
+     "cek": [
+      {
+       "q": "ブッフェ料理{りょうり}は、お客様{きゃくさま}が自分{じぶん}で料理{りょうり}を取{と}るスタイルです。",
+       "a": true,
+       "why": "Prasmanan = ambil sendiri."
+      },
+      {
+       "q": "アラカルトは、決{き}まったコースだけを食{た}べる注文{ちゅうもん}です。",
+       "a": false,
+       "why": "Alacarte = pesan per hidangan dari menu."
+      },
+      {
+       "q": "ハラールの料理{りょうり}には、豚肉{ぶたにく}を使{つか}いません。",
+       "a": true,
+       "why": "Halal tanpa babi dan alkohol."
+      }
+     ],
+     "ringkas": [
+      "Alat makan: シルバー; bumbu meja: カスターセット.",
+      "Prasmanan, alacarte, dan bawa pulang adalah gaya layanan.",
+      "Halal dan vegetarian: cek bahan ke dapur."
+     ]
+    }
+   ]
+  },
+  {
    "kode": "D1",
    "judul": "Kebersihan diri dan cuci tangan",
    "tujuan": "Kamu bisa menyebut 4 aturan penampilan petugas dan 5 saat wajib mencuci tangan (tuntas ≥ 80%).",
@@ -989,9 +1029,6 @@
      "tujuan": "Kamu bisa menyebut 3 prinsip mencegah keracunan makanan dan 3 tanda makanan tidak aman (tuntas ≥ 80%).",
      "istilah": [
       "食中毒",
-      "賞味期限",
-      "消費期限",
-      "加熱",
       "冷蔵庫"
      ],
      "poin": [
@@ -1041,8 +1078,7 @@
       "火事",
       "非常口",
       "避難",
-      "消火器",
-      "通報"
+      "消火器"
      ],
      "poin": [
       "Saat menemukan api: **berteriak memberi tahu**, **通報** ke 119 atau atasan, dan **避難**. Memadamkan dengan **消火器** hanya bila api masih kecil dan jalur keluar aman.",
@@ -1089,9 +1125,6 @@
      "tujuan": "Kamu bisa menyebut 3 hal yang dilakukan saat gempa terjadi dan satu hal yang disampaikan ke tamu (tuntas ≥ 80%).",
      "istilah": [
       "地震",
-      "落ち着く",
-      "頭を守る",
-      "避難所",
       "津波"
      ],
      "poin": [
@@ -1139,9 +1172,6 @@
      "tujuan": "Kamu bisa menyebut 3 jenis informasi yang diminta tamu dan cara menyampaikannya dengan peta (tuntas ≥ 80%).",
      "istilah": [
       "名所",
-      "特産品",
-      "交通機関",
-      "営業時間",
       "おすすめ"
      ],
      "poin": [
@@ -1189,9 +1219,6 @@
      "tujuan": "Kamu bisa menyebut 4 cara memudahkan tamu asing dan satu hal yang tidak dilakukan (tuntas ≥ 80%).",
      "istilah": [
       "外国人観光客",
-      "やさしい日本語",
-      "ピクトグラム",
-      "通訳",
       "文化"
      ],
      "poin": [
@@ -1225,6 +1252,111 @@
       "Bahasa Jepang sederhana, pelan, jelas.",
       "Pakai gambar, gesture, atau aplikasi.",
       "Anggukan belum tentu paham."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E3",
+   "judul": "Istilah perencanaan penginapan",
+   "tujuan": "Kamu bisa menyebut arti 8 istilah perencanaan dan penjualan penginapan dari buku sumber (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Istilah perencanaan penginapan",
+     "tujuan": "Kamu bisa menyebut arti 8 istilah perencanaan dan penjualan penginapan dari buku sumber (tuntas ≥ 80%).",
+     "istilah": [
+      "１泊２食",
+      "ベッド＆ブレックファースト",
+      "連泊",
+      "ウォークイン",
+      "預り金",
+      "ダイレクトブッキング",
+      "OTA",
+      "リピーター",
+      "稼働率",
+      "ダイナミックプライシング"
+     ],
+     "poin": [
+      "Paket: **１泊２食** (dua kali makan, di ryokan), **ベッド＆ブレックファースト** (hanya sarapan, di hotel), dan **連泊** (dua malam atau lebih, sering ada diskon).",
+      "Tamu dan pemesanan: **ウォークイン** (tanpa reservasi), **預り金** (jaminan), **ダイレクトブッキング** (langsung), **OTA** (agen online yang meminta komisi), dan **リピーター** (tamu yang kembali).",
+      "Angka penjualan: **稼働率** (tingkat hunian) dan **ダイナミックプライシング** (tarif berubah sesuai permintaan). Dipakai untuk menetapkan tarif."
+     ],
+     "situasi": {
+      "tanya": "Tamu datang tanpa reservasi dan menanyakan kamar kosong. Apa istilah untuk tamu seperti ini?",
+      "jawab": "ウォークイン",
+      "alasan": "ウォークイン = tamu yang datang langsung tanpa reservasi."
+     },
+     "cek": [
+      {
+       "q": "一泊{いっぱく}二食{にしょく}のプランには、夕食{ゆうしょく}と朝食{ちょうしょく}が入{はい}っています。",
+       "a": true,
+       "why": "Dua kali makan: makan malam dan sarapan."
+      },
+      {
+       "q": "ウォークインは、予約{よやく}をしてから来{く}るお客様{きゃくさま}です。",
+       "a": false,
+       "why": "Walk-in = tanpa reservasi."
+      },
+      {
+       "q": "OTAを使{つか}うと、宿{やど}は手数料{てすうりょう}を払{はら}います。",
+       "a": true,
+       "why": "Penginapan membayar komisi ke OTA."
+      }
+     ],
+     "ringkas": [
+      "１泊２食 = dua kali makan; B&B = hanya sarapan.",
+      "ウォークイン = tanpa reservasi; 預り金 = jaminan.",
+      "OTA = agen online (komisi); 稼働率 = tingkat hunian."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E4",
+   "judul": "Istilah promosi penginapan",
+   "tujuan": "Kamu bisa menyebut arti 4 istilah promosi dari buku sumber dan memberi satu contoh untuk tiap istilah (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Istilah promosi penginapan",
+     "tujuan": "Kamu bisa menyebut arti 4 istilah promosi dari buku sumber dan memberi satu contoh untuk tiap istilah (tuntas ≥ 80%).",
+     "istilah": [
+      "ブランディング",
+      "プレスリリース",
+      "セグメンテーション",
+      "ターゲティング",
+      "口コミ"
+     ],
+     "poin": [
+      "**ブランディング** menonjolkan nilai khas penginapan dengan pesan yang konsisten, supaya tamu kembali dan tidak hanya memilih karena harga.",
+      "**プレスリリース** adalah pengumuman resmi ke media, misalnya paket baru atau acara. **口コミ** adalah ulasan tamu di OTA atau media sosial.",
+      "**セグメンテーション** membagi pasar menjadi kelompok. **ターゲティング** memilih kelompok sasaran dari hasil segmentasi."
+     ],
+     "situasi": {
+      "tanya": "Penginapan memilih fokus pada wisatawan keluarga setelah membagi pasar. Tahap mana yang baru dilakukan?",
+      "jawab": "ターゲティング",
+      "alasan": "Segmentasi membagi pasar; targeting memilih kelompok yang dituju."
+     },
+     "cek": [
+      {
+       "q": "プレスリリースは、メディアに送{おく}る公式{こうしき}の発表{はっぴょう}です。",
+       "a": true,
+       "why": "Pengumuman resmi ke media."
+      },
+      {
+       "q": "ターゲティングは、市場{しじょう}を細{こま}かく分{わ}ける作業{さぎょう}です。",
+       "a": false,
+       "why": "Itu segmentasi. Targeting memilih sasaran."
+      },
+      {
+       "q": "口{くち}コミは、宿泊{しゅくはく}したお客様{きゃくさま}の感想{かんそう}も含{ふく}みます。",
+       "a": true,
+       "why": "Ulasan tamu."
+      }
+     ],
+     "ringkas": [
+      "ブランディング = citra merek konsisten.",
+      "セグメンテーション = membagi; ターゲティング = memilih sasaran.",
+      "プレスリリース = siaran pers; 口コミ = ulasan tamu."
      ]
     }
    ]

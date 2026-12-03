@@ -8,6 +8,11 @@ const les = [];
 for (const f of fs.readdirSync(dir).filter((x) => /^bab-.*\.mjs$/.test(x)).sort()) les.push(...(await import(path.resolve(dir, f))).default);
 const num = (k) => +k.slice(1);
 les.sort((a, b) => a.k[0].localeCompare(b.k[0]) || num(a.k) - num(b.k));
+/* hanya istilah yang tercantum di buku sumber (konten/hotel/sumber-istilah.txt, hasil pencocokan ke file Perhotelan 1 dan 2) */
+const SUMBER = new Set(fs.readFileSync(`${dir}/sumber-istilah.txt`, 'utf8').split('\n').filter(Boolean));
+const buang = [];
+for (const l of les) l.kata = l.kata.filter((x) => SUMBER.has(x[0]) || (buang.push(x[0]), false));
+console.log('Dibuang (tidak ada di sumber):', buang.join(' '));
 const seen = new Map();
 const bab = les.map((l) => {
   for (const x of l.kata) if (!seen.has(x[0])) seen.set(x[0], [...x, l.k]);

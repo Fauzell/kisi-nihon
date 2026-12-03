@@ -7,12 +7,12 @@ export default [
    ['かしこまりました','かしこまりました','baik, saya mengerti','Jawaban sopan untuk permintaan tamu.','「水{みず}をください」「かしこまりました」|"Tolong air." "Baik, saya mengerti."'],
    ['申し訳ございません','もうしわけございません','mohon maaf','Bentuk sopan untuk meminta maaf kepada tamu.','ご迷惑{めいわく}をかけて、申{もう}し訳{わけ}ございません。|Mohon maaf telah merepotkan Anda.'],
    ['少々お待ちください','しょうしょうおまちください','mohon tunggu sebentar','少々 (sebentar) + お待ちください (silakan tunggu).','少々{しょうしょう}お待{ま}ちください。|Mohon tunggu sebentar.'],
-   ['失礼いたします','しつれいいたします','permisi','失礼 (tidak sopan) + いたします: "maaf mengganggu", dipakai saat masuk atau keluar.','失礼{しつれい}いたします。お水{みず}をお持{も}ちしました。|Permisi. Saya membawakan air.'],
+   ['失礼します','しつれいします','permisi','失礼 (tidak sopan) + いたします: "maaf mengganggu", dipakai saat masuk atau keluar.','失礼{しつれい}します。お水{みず}をお持{も}ちしました。|Permisi. Saya membawakan air.'],
   ],
-  poin:['**いらっしゃいませ** dipakai saat tamu datang ke hotel, ryokan, atau restoran. **ありがとうございました** dipakai saat tamu pulang.','**かしこまりました** menjawab permintaan tamu. **申し訳ございません** dipakai untuk meminta maaf; setelah itu langsung lapor ke penanggung jawab tim.','**少々お待ちください** dipakai sebelum tamu menunggu. **失礼いたします** dipakai saat masuk atau keluar dari kamar tamu atau meja restoran.'],
+  poin:['**いらっしゃいませ** dipakai saat tamu datang ke hotel, ryokan, atau restoran. **ありがとうございました** dipakai saat tamu pulang.','**かしこまりました** menjawab permintaan tamu. **申し訳ございません** dipakai untuk meminta maaf; setelah itu langsung lapor ke penanggung jawab tim.','**少々お待ちください** dipakai sebelum tamu menunggu. **失礼します** dipakai saat masuk atau keluar dari kamar tamu atau meja restoran.'],
   sit:{tanya:'Tamu minta handuk tambahan. Kamu harus pergi mengambilnya. Apa yang kamu ucapkan?',jawab:'「かしこまりました。少々{しょうしょう}お待{ま}ちください」',alasan:'Pertama jawab permintaannya (かしこまりました), lalu minta tamu menunggu sebentar.'},
-  cek:[['お客様{きゃくさま}が入口{いりぐち}に来{き}ました。「いらっしゃいませ」と言{い}います。',true,'いらっしゃいませ dipakai saat tamu datang.'],['お客様{きゃくさま}が帰{かえ}ります。「申{もう}し訳{わけ}ございません」と言{い}います。',false,'Saat tamu pulang, ucapannya ありがとうございました. 申し訳ございません untuk meminta maaf.'],['お客様{きゃくさま}の部屋{へや}に入{はい}る時{とき}、「失礼{しつれい}いたします」と言{い}います。',true,'失礼いたします dipakai saat masuk kamar tamu.']],
-  ringkas:['Datang: いらっしゃいませ. Pulang: ありがとうございました.','Menerima permintaan: かしこまりました. Minta maaf: 申し訳ございません, lalu lapor.','Meminta tamu menunggu: 少々お待ちください. Masuk atau keluar ruangan tamu: 失礼いたします.'] },
+  cek:[['お客様{きゃくさま}が入口{いりぐち}に来{き}ました。「いらっしゃいませ」と言{い}います。',true,'いらっしゃいませ dipakai saat tamu datang.'],['お客様{きゃくさま}が帰{かえ}ります。「申{もう}し訳{わけ}ございません」と言{い}います。',false,'Saat tamu pulang, ucapannya ありがとうございました. 申し訳ございません untuk meminta maaf.'],['お客様{きゃくさま}の部屋{へや}に入{はい}る時{とき}、「失礼{しつれい}します」と言{い}います。',true,'失礼します dipakai saat masuk kamar tamu.']],
+  ringkas:['Datang: いらっしゃいませ. Pulang: ありがとうございました.','Menerima permintaan: かしこまりました. Minta maaf: 申し訳ございません, lalu lapor.','Meminta tamu menunggu: 少々お待ちください. Masuk atau keluar ruangan tamu: 失礼します.'] },
 
 { k:'A2', j:'Sapaan di antara petugas', t:'Kamu bisa memilih ucapan yang tepat untuk 4 saat di tempat kerja: tiba, pulang duluan, rekan pulang, dan istirahat (tuntas ≥ 80%).',
   kata:[
