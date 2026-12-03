@@ -2886,10 +2886,10 @@ body.ovl-open{overflow:hidden}
      ditambah satu contoh kalimat. Data (±60 KB setelah dikompres) baru dimuat saat kartu pertama kali dijawab.
      Data di assets/kosakata-asal.js dan assets/kosakata-contoh.js (PERLU DICEK). Kata seru tanpa penjelasan. */
   /* Modul per bidang: [file data, nama variabel global] (tools/modul-pilot.mjs) dan judul halaman [Indonesia, sub]. */
-  var MD_FILES = { 'JFT': ['assets/kosakata-modul-jft.js', 'VK_MODUL_JFT'] };
+  var MD_FILES = { 'JFT': ['assets/kosakata-modul-jft.js', 'VK_MODUL_JFT'], '宿泊': ['assets/kosakata-modul-hotel.js', 'VK_MODUL_HOTEL'] };
   /* jumlah bab tiap modul (dipakai Profil untuk persen); build gagal bila tidak sama dengan data */
-  var MD_JUMLAH = { 'JFT': 26 };
-  var MD_JUDUL = { 'JFT': ['JFT-Basic A2', 'Bahasa Jepang'] };
+  var MD_JUMLAH = { 'JFT': 26, '宿泊': 24 };
+  var MD_JUDUL = { 'JFT': ['JFT-Basic A2', 'Bahasa Jepang'], '宿泊': ['Akomodasi', 'Perhotelan'] };
   function mdData1(k){ return MD_FILES[k] ? window[MD_FILES[k][1]] : null; }
   var vkDataState = 0, vkDataWait = [];
   function vkLoadData(cb){
@@ -3379,7 +3379,8 @@ body.ovl-open{overflow:hidden}
       if (tutup.length) h += mdTutup(0, 'pelajaran');
     } else {
       /* Kosakata JFT bagi pemilik akses: pencarian + tabel perubahan kata kerja + daftar kata benda (data dari buku sumber) */
-      if (M.bidang === 'JFT' && mdMilik('JFT')){ ktTampil(); return; }
+      if (M.bidang === 'JFT' && mdMilik('JFT')){ kt.mode = 'jft'; ktTampil(); return; }
+      if (M.bidang !== 'JFT' && mdMilik(M.bidang) && buka.length > 1){ kt.mode = 'ks'; ksTampil(buka); return; }
       var nTutup = 0;
       tutup.forEach(function(b){ nTutup += b.nIstilah; });
       var banyak = buka.length > 1, nBuka = 0;
@@ -3404,7 +3405,7 @@ body.ovl-open{overflow:hidden}
   }
   /* Kosakata JFT (tab Kosakata): cari kata, tabel perubahan kata kerja per kelompok (bentuk ます jadi acuan), daftar kata benda.
      Data: assets/kosakata-jft-kata.js (dibuat tools/kata-jft.mjs). Bentuk kata kerja dibuat dengan aturan, bukan ditulis tangan. */
-  var kt = { q: '', urut: 'abjad', hal: { 1: 0, 2: 0, 3: 0, b: 0 } }, KT_PER = 8, KT_PERB = 20;
+  var kt = { q: '', urut: 'abjad', hal: { 1: 0, 2: 0, 3: 0, b: 0, s: 0 } }, KT_PER = 8, KT_PERB = 20;
   var KT_KOL = [['masu', 'ます'], ['kanji', 'Kanji'], ['kamus', 'Kamus'], ['te', 'て'], ['ta', 'た'], ['nai', 'ない'], ['maksud', 'Maksud'], ['syarat', 'Syarat'], ['potensial', 'Potensial']];
   function ktT(x){ return window.KN ? KN.t(x) : x; }
   function ktCocok(teks){
@@ -3418,7 +3419,30 @@ body.ovl-open{overflow:hidden}
     return '<div class="kt-pg" data-g="' + kunciHal + '"><button type="button" data-d="-1"' + (h === 0 ? ' disabled' : '') + ' aria-label="' + esc(ktT('Halaman sebelumnya')) + '">‹</button>'
       + '<label class="kt-go"><input type="number" inputmode="numeric" min="1" max="' + n + '" value="' + (h + 1) + '" aria-label="' + esc(ktT('Lompat ke halaman')) + '"><span>/ ' + n + '</span></label><button type="button" data-d="1"' + (h >= n - 1 ? ' disabled' : '') + ' aria-label="' + esc(ktT('Halaman berikutnya')) + '">›</button></div>';
   }
+  /* Kosakata bidang SSW bagi pemilik akses: pencarian + daftar semua istilah bab yang terbuka, berhalaman (KS_PER per halaman) */
+  var KS_PER = 15, ksData = [];
+  function ksPaint(){
+    var CHEV = '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>', a = ksData.filter(function(x){ return ktCocok(x.slice(0, 4).join(' ').toLowerCase()); });
+    var h = Math.min(kt.hal.s, Math.max(0, Math.ceil(a.length / KS_PER) - 1)); kt.hal.s = h;
+    var el = document.getElementById('ks-list');
+    el.innerHTML = a.length ? '<ul class="md-klist" data-no-i18n>' + a.slice(h * KS_PER, (h + 1) * KS_PER).map(function(x){
+      var ex = String(x[4] || '').split('|');
+      return '<li><details><summary><span class="w" lang="ja">' + mdWord(x) + '</span><span class="m">' + esc(x[2]) + '</span>' + CHEV + '</summary>'
+        + '<div class="md-kmore"><p class="x">' + esc(x[3]) + '</p>' + (ex[0] ? '<p class="ex"><span lang="ja">' + vkFuri(ex[0]) + '</span><span>' + esc(ex[1] || '') + '</span></p>' : '') + '</div></details></li>';
+    }).join('') + '</ul>' + ktPager('s', a.length, KS_PER) : '<p class="md-muted">' + esc(ktT('Tidak ketemu. Coba ejaan lain.')) + '</p>';
+    document.getElementById('ks-n').textContent = a.length;
+  }
+  function ksTampil(buka){
+    var kunci = document.querySelector('#modulgh .vk-lock'); if (kunci) kunci.hidden = true;
+    var lihat = {}; ksData = [];
+    buka.forEach(function(b){ (b.kata || []).forEach(function(x){ if (x && !lihat[x[0]]){ lihat[x[0]] = 1; ksData.push(x); } }); });
+    document.getElementById('mg-info').textContent = ksData.length + ' ' + ktT('istilah');
+    document.getElementById('mg-list').innerHTML = '<div class="kt-wrap"><input type="search" class="kt-q" id="kt-q" value="' + esc(kt.q) + '" placeholder="' + esc(ktT('Cari kata, bacaan, atau arti')) + '" aria-label="' + esc(ktT('Cari kata, bacaan, atau arti')) + '" autocomplete="off">'
+      + '<section class="panel kt-card"><h2 class="section-title">' + esc(ktT('Istilah kerja')) + ' <small id="ks-n"></small></h2><p class="md-hint">' + esc(ktT('Ketuk istilah untuk melihat asal kata dan contoh.')) + '</p><div id="ks-list"></div></section></div>';
+    ksPaint();
+  }
   function ktPaint(){
+    if (kt.mode === 'ks') return ksPaint();
     var K = window.KATA_JFT; if (!K) return;
     var kk = K.kk.filter(function(x){ return ktCocok(x.slice(1).join(' ').toLowerCase()); });
     var kb = K.kb.filter(function(x){ return ktCocok(x.join(' ').toLowerCase()); });
@@ -3467,7 +3491,7 @@ body.ovl-open{overflow:hidden}
   }
   document.getElementById('mg-list').addEventListener('input', function(e){
     if (e.target.id !== 'kt-q') return;
-    kt.q = e.target.value; kt.hal = { 1: 0, 2: 0, 3: 0, b: 0 }; ktPaint();
+    kt.q = e.target.value; kt.hal = { 1: 0, 2: 0, 3: 0, b: 0, s: 0 }; ktPaint();
   });
   document.getElementById('mg-list').addEventListener('change', function(e){
     if (!e.target.closest('.kt-go')) return;

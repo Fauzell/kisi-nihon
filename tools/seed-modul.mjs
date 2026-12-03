@@ -17,6 +17,7 @@ if (!CEK && !KEY) { console.error('Isi SB_KEY dulu (lihat komentar di atas berka
 
 const MODUL = [
   ['konten/jft/jft-modul.json', 'konten/jft/jft-istilah.js', 'VK_MODUL_JFT', 'JFT', 'jft'],
+  ['konten/hotel/modul.json', 'konten/hotel/istilah.js', 'VK_MODUL_HOTEL', '宿泊', 'ssw:shukuhaku'],
 ];
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'kisi-seed-'));
 const baris = [];

@@ -58,6 +58,7 @@ tulis('x/app.js', ganti(baca('x/app.js'), 'paid=!p.demo,', 'paid=!p.demo&&!windo
 /* 3. Modul: isi semua bab dari konten/, bab non-pilot dibuka hanya saat akses penuh (satu file per bidang, lihat MD_FILES) */
 const MODUL = [
   ['konten/jft/jft-modul.json', 'konten/jft/jft-istilah.js', 'assets/kosakata-modul-jft.js', 'VK_MODUL_JFT'],
+  ['konten/hotel/modul.json', 'konten/hotel/istilah.js', 'assets/kosakata-modul-hotel.js', 'VK_MODUL_HOTEL'],
 ];
 for (const [mf, isf, out, nama] of MODUL) {
   const M = JSON.parse(fs.readFileSync(mf, 'utf8'));
