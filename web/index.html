@@ -494,6 +494,32 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .md-idx-list .r{flex:1;font-family:var(--f-jp)}
 .md-idx-list small{color:var(--muted);white-space:nowrap}
 .md-idx-kunci{color:var(--muted)}
+.kt-wrap{display:grid;gap:var(--s-4)}
+.kt-q{width:100%;min-height:var(--tap);padding:0 var(--s-3);border:1px solid var(--line);border-radius:var(--r-1);background:var(--card);color:var(--ink);font:inherit}
+.kt-card{display:grid;gap:var(--s-3)}
+.kt-card .section-title small,.kt-h small{margin-left:var(--s-2);font:600 var(--t-sm)/1 var(--f-body);color:var(--muted)}
+.kt-grp{display:grid;gap:var(--s-2)}
+.kt-h{margin:0;font:800 var(--t-md)/1.3 var(--f-head);color:var(--ink)}
+.kt-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-1);background:var(--card);-webkit-overflow-scrolling:touch}
+.kt-tb{border-collapse:separate;border-spacing:0;width:100%;min-width:640px;font:500 var(--t-md)/1.4 var(--f-jp)}
+.kt-tb th,.kt-tb td{padding:var(--s-2) var(--s-3);text-align:left;white-space:nowrap;border-bottom:1px solid var(--line)}
+.kt-tb thead th{font:700 var(--t-xs)/1.2 var(--f-body);color:var(--muted);background:var(--sunken)}
+.kt-tb tbody tr:last-child>*{border-bottom:0}
+.kt-tb .kt-1{position:sticky;left:0;z-index:1;background:var(--card);border-right:1px solid var(--line)}
+.kt-tb thead .kt-1{background:var(--sunken)}
+.kt-tb th[scope=row] b{display:block;font:700 var(--t-md)/1.3 var(--f-jp);color:var(--acc)}
+.kt-tb th[scope=row] small{display:block;font:400 var(--t-xs)/1.4 var(--f-body);color:var(--muted);white-space:normal;max-width:160px}
+.kt-pg{display:flex;align-items:center;justify-content:center;gap:var(--s-3);font:600 var(--t-sm)/1 var(--f-body);color:var(--muted)}
+.kt-pg button,.kt-urut button{min-width:var(--tap);min-height:var(--tap);border:1px solid var(--line);border-radius:var(--r-1);background:var(--card);color:var(--ink);font:700 var(--t-md)/1 var(--f-body);cursor:pointer}
+.kt-pg button:disabled{opacity:.4;cursor:default}
+.kt-urut{display:flex;gap:var(--s-2)}
+.kt-urut button{flex:1;padding:0 var(--s-3);font-size:var(--t-sm)}
+.kt-urut button[aria-pressed=true]{background:var(--dark);border-color:var(--dark);color:var(--on-dark,#fff)}
+.kt-nl{list-style:none;margin:0;padding:0;display:grid;gap:var(--s-1)}
+.kt-nl li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:var(--s-3);align-items:center;min-height:var(--tap);padding:var(--s-1) var(--s-3);border-radius:var(--r-1);background:var(--card)}
+.kt-nl .w b{display:block;font:700 var(--t-md)/1.4 var(--f-jp)}
+.kt-nl .w small{color:var(--muted);font-size:var(--t-xs)}
+.kt-nl .m{color:var(--ink);font-size:var(--t-sm);line-height:1.4}
 .md-idx-kunci svg{flex:none}
 .md-next{border-color:var(--red)}
 .md-next-k{color:var(--acc);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
@@ -3310,6 +3336,7 @@ body.ovl-open{overflow:hidden}
     document.getElementById('mg-baca').setAttribute('aria-pressed', md.tab === 'baca');
     document.getElementById('mg-kata').setAttribute('aria-pressed', md.tab === 'kata');
     var prog = mdProg(), h = '';
+    var kunci = document.querySelector('#modulgh .vk-lock'); if (kunci) kunci.hidden = false;
     var CHEV = '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
     var tutup = M.bab.filter(function(b){ return !b.buka; });
     /* Bacaan materi dan Kosakata memakai pola yang sama: bab terbuka = satu kartu dengan satu tombol utama,
@@ -3341,7 +3368,8 @@ body.ovl-open{overflow:hidden}
       });
       if (tutup.length) h += mdTutup(0, 'pelajaran');
     } else {
-      /* Kosakata: baris ringkas istilah + arti; asal kata dan contoh dibuka saat diketuk; ajakan utama "Latihan" di atas daftar. */
+      /* Kosakata JFT bagi pemilik akses: pencarian + tabel perubahan kata kerja + daftar kata benda (data dari buku sumber) */
+      if (M.bidang === 'JFT' && mdMilik('JFT')){ ktTampil(); return; }
       var nTutup = 0;
       tutup.forEach(function(b){ nTutup += b.nIstilah; });
       var banyak = buka.length > 1, nBuka = 0;
@@ -3364,6 +3392,77 @@ body.ovl-open{overflow:hidden}
     }
     document.getElementById('mg-list').innerHTML = h;
   }
+  /* Kosakata JFT (tab Kosakata): cari kata, tabel perubahan kata kerja per kelompok (bentuk ます jadi acuan), daftar kata benda.
+     Data: assets/kosakata-jft-kata.js (dibuat tools/kata-jft.mjs). Bentuk kata kerja dibuat dengan aturan, bukan ditulis tangan. */
+  var kt = { q: '', urut: 'abjad', hal: { 1: 0, 2: 0, 3: 0, b: 0 } }, KT_PER = 8, KT_PERB = 20;
+  var KT_KOL = [['masu', 'ます'], ['kamus', 'Kamus'], ['te', 'て'], ['ta', 'た'], ['nai', 'ない'], ['maksud', 'Maksud'], ['syarat', 'Syarat'], ['potensial', 'Potensial']];
+  function ktT(x){ return window.KN ? KN.t(x) : x; }
+  function ktCocok(teks){
+    var q = kt.q.trim().toLowerCase(); if (!q) return true;
+    var h = /^[a-z\s]+$/.test(q) ? mdHira(q) : '';
+    return teks.indexOf(q) > -1 || (h && teks.indexOf(h) > -1);
+  }
+  function ktPager(kunciHal, total, per){
+    var n = Math.max(1, Math.ceil(total / per)), h = Math.min(kt.hal[kunciHal], n - 1); kt.hal[kunciHal] = h;
+    if (n < 2) return '';
+    return '<div class="kt-pg" data-g="' + kunciHal + '"><button type="button" data-d="-1"' + (h === 0 ? ' disabled' : '') + ' aria-label="' + esc(ktT('Halaman sebelumnya')) + '">‹</button>'
+      + '<span>' + (h + 1) + ' / ' + n + '</span><button type="button" data-d="1"' + (h >= n - 1 ? ' disabled' : '') + ' aria-label="' + esc(ktT('Halaman berikutnya')) + '">›</button></div>';
+  }
+  function ktPaint(){
+    var K = window.KATA_JFT; if (!K) return;
+    var kk = K.kk.filter(function(x){ return ktCocok(x.slice(1).join(' ').toLowerCase()); });
+    var kb = K.kb.filter(function(x){ return ktCocok(x.join(' ').toLowerCase()); });
+    var h = '', GR = ['', 'I', 'II', 'III'];
+    [1, 2, 3].forEach(function(g){
+      var all = kk.filter(function(x){ return x[0] === g; }), a = Math.min(kt.hal[g], Math.max(0, Math.ceil(all.length / KT_PER) - 1)); kt.hal[g] = a;
+      var rows = all.slice(a * KT_PER, (a + 1) * KT_PER);
+      h += '<div class="kt-grp"><h3 class="kt-h">' + esc(ktT('Kelompok')) + ' ' + GR[g] + ' <small>' + all.length + '</small></h3>';
+      if (!all.length){ h += '<p class="md-muted">' + esc(ktT('Tidak ketemu. Coba ejaan lain.')) + '</p></div>'; return; }
+      h += '<div class="kt-scroll" tabindex="0" role="region" aria-label="' + esc(ktT('Kelompok')) + ' ' + GR[g] + '"><table class="kt-tb" data-no-i18n><thead><tr>' + KT_KOL.map(function(c, i){ return '<th scope="col"' + (i === 0 ? ' class="kt-1"' : '') + '>' + esc(c[1]) + '</th>'; }).join('') + '</tr></thead><tbody>'
+        + rows.map(function(x){
+          return '<tr><th scope="row" class="kt-1" lang="ja"><b>' + esc(x[4]) + '</b><small>' + (x[1] !== x[2] ? esc(x[1]) + ' · ' : '') + esc(x[3]) + '</small></th>'
+            + x.slice(5).map(function(f){ return '<td lang="ja">' + (f ? esc(f) : '–') + '</td>'; }).join('') + '</tr>';
+        }).join('') + '</tbody></table></div>' + ktPager(g, all.length, KT_PER) + '</div>';
+    });
+    var el = document.getElementById('kt-kerja'); el.innerHTML = h;
+    kb = kb.slice().sort(function(a, b){ return kt.urut === 'abjad' ? a[2].localeCompare(b[2], 'id') : a[0].localeCompare(b[0], 'ja'); });
+    var ab = Math.min(kt.hal.b, Math.max(0, Math.ceil(kb.length / KT_PERB) - 1)); kt.hal.b = ab;
+    var hb = kb.length ? '<ul class="kt-nl" data-no-i18n>' + kb.slice(ab * KT_PERB, (ab + 1) * KT_PERB).map(function(x){
+      return '<li><span class="w" lang="ja"><b>' + esc(x[1] || x[0]) + '</b>' + (x[1] ? '<small>' + esc(x[0]) + '</small>' : '') + '</span><span class="m">' + esc(x[2]) + '</span></li>';
+    }).join('') + '</ul>' + ktPager('b', kb.length, KT_PERB) : '<p class="md-muted">' + esc(ktT('Tidak ketemu. Coba ejaan lain.')) + '</p>';
+    document.getElementById('kt-benda').innerHTML = hb;
+    document.getElementById('kt-n-kerja').textContent = kk.length;
+    document.getElementById('kt-n-benda').textContent = kb.length;
+    document.querySelectorAll('#kt-urut button').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-u') === kt.urut); });
+  }
+  function ktTampil(){
+    var box = document.getElementById('mg-list'), kunci = document.querySelector('#modulgh .vk-lock'); if (kunci) kunci.hidden = true;
+    var buat = function(){
+      var K = window.KATA_JFT;
+      document.getElementById('mg-info').textContent = K.kk.length + ' ' + ktT('kata kerja') + ' · ' + K.kb.length + ' ' + ktT('kata benda');
+      box.innerHTML = '<div class="kt-wrap">'
+        + '<input type="search" class="kt-q" id="kt-q" value="' + esc(kt.q) + '" placeholder="' + esc(ktT('Cari kata, bacaan, atau arti')) + '" aria-label="' + esc(ktT('Cari kata, bacaan, atau arti')) + '" autocomplete="off">'
+        + '<section class="panel kt-card"><h2 class="section-title">' + esc(ktT('Kata kerja')) + ' <small id="kt-n-kerja"></small></h2>'
+        + '<p class="md-hint">' + esc(ktT('Bentuk ます jadi acuan. Geser tabel ke samping.')) + '</p><div id="kt-kerja"></div></section>'
+        + '<section class="panel kt-card"><h2 class="section-title">' + esc(ktT('Kata benda')) + ' <small id="kt-n-benda"></small></h2>'
+        + '<div class="kt-urut" id="kt-urut" role="group" aria-label="' + esc(ktT('Urutkan')) + '"><button type="button" data-u="abjad" aria-pressed="true">' + esc(ktT('Abjad A–Z')) + '</button><button type="button" data-u="bacaan" aria-pressed="false">' + esc(ktT('Bacaan あいう')) + '</button></div>'
+        + '<div id="kt-benda"></div></section></div>';
+      ktPaint();
+    };
+    if (window.KATA_JFT) return buat();
+    var sc = document.createElement('script'); sc.src = 'assets/kosakata-jft-kata.js'; sc.onload = buat;
+    sc.onerror = function(){ box.innerHTML = '<p class="md-muted">' + esc(ktT('Materi belum bisa dimuat. Cek koneksimu, lalu muat ulang.')) + '</p>'; };
+    document.head.appendChild(sc);
+  }
+  document.getElementById('mg-list').addEventListener('input', function(e){
+    if (e.target.id !== 'kt-q') return;
+    kt.q = e.target.value; kt.hal = { 1: 0, 2: 0, 3: 0, b: 0 }; ktPaint();
+  });
+  document.getElementById('mg-list').addEventListener('click', function(e){
+    var pg = e.target.closest('.kt-pg button'), u = e.target.closest('#kt-urut button');
+    if (pg){ var g = pg.parentNode.getAttribute('data-g'); kt.hal[g] += +pg.getAttribute('data-d'); ktPaint(); }
+    else if (u){ kt.urut = u.getAttribute('data-u'); kt.hal.b = 0; ktPaint(); }
+  });
   document.getElementById('mg-baca').addEventListener('click', function(){ md.tab = 'baca'; mdGhPaint(); });
   document.getElementById('mg-kata').addEventListener('click', function(){ md.tab = 'kata'; mdGhPaint(); });
   document.getElementById('mg-list').addEventListener('input', function(e){

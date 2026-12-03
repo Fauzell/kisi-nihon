@@ -1,0 +1,432 @@
+# bacaan|kanji (boleh kosong)|arti. Daftar kata dari Minna no Nihongo I-II; bacaan dan arti ditulis sendiri. PERLU DICEK.
+わたし|私|saya
+あなた||Anda; kamu
+かれ|彼|dia (laki-laki); pacar
+かのじょ|彼女|dia (perempuan); pacar
+ともだち|友達|teman
+ひと|人|orang
+かぞく|家族|keluarga
+りょうしん|両親|orang tua
+きょうだい|兄弟|saudara kandung
+ちち|父|ayah (saya)
+はは|母|ibu (saya)
+あに|兄|kakak laki-laki (saya)
+あね|姉|kakak perempuan (saya)
+おとうと|弟|adik laki-laki (saya)
+いもうと|妹|adik perempuan (saya)
+むすこ|息子|anak laki-laki
+むすめ|娘|anak perempuan
+こども|子供|anak
+おとな|大人|orang dewasa
+おじいさん|お祖父さん|kakek
+おばあさん|お祖母さん|nenek
+おじさん|伯父さん|paman
+おばさん|伯母さん|bibi
+せんせい|先生|guru; dokter (sapaan)
+きょうし|教師|guru (profesi)
+がくせい|学生|pelajar; mahasiswa
+かいしゃいん|会社員|karyawan perusahaan
+しゃいん|社員|karyawan (perusahaan tertentu)
+ぎんこういん|銀行員|pegawai bank
+いしゃ|医者|dokter
+けんきゅうしゃ|研究者|peneliti
+エンジニア||insinyur
+かんごし|看護師|perawat
+うんてんしゅ|運転手|sopir
+てんいん|店員|pegawai toko
+かいしゃ|会社|perusahaan
+じむしょ|事務所|kantor
+しごと|仕事|pekerjaan
+がっこう|学校|sekolah
+だいがく|大学|universitas
+びょういん|病院|rumah sakit
+ぎんこう|銀行|bank
+ゆうびんきょく|郵便局|kantor pos
+としょかん|図書館|perpustakaan
+びじゅつかん|美術館|museum seni
+えき|駅|stasiun
+くうこう|空港|bandara
+こうばん|交番|pos polisi
+デパート||toko serba ada
+スーパー||supermarket
+コンビニ||minimarket
+レストラン||restoran
+きっさてん|喫茶店|kedai kopi
+しょくどう|食堂|kantin; rumah makan
+みせ|店|toko
+やおや|八百屋|toko sayur
+にくや|肉屋|toko daging
+パンや|パン屋|toko roti
+こうえん|公園|taman
+うち|家|rumah
+いえ|家|rumah
+へや|部屋|kamar
+きょうしつ|教室|ruang kelas
+かいぎしつ|会議室|ruang rapat
+うけつけ|受付|resepsionis
+ロビー||lobi
+トイレ||toilet
+かいだん|階段|tangga
+エレベーター||lift
+エスカレーター||eskalator
+じどうはんばいき|自動販売機|mesin penjual otomatis
+だいどころ|台所|dapur
+げんかん|玄関|pintu masuk rumah
+ろうか|廊下|lorong
+にわ|庭|halaman
+まど|窓|jendela
+ドア||pintu
+かべ|壁|dinding
+ゆか|床|lantai
+てんじょう|天井|langit-langit
+でんわ|電話|telepon
+けいたいでんわ|携帯電話|ponsel
+テレビ||televisi
+ラジオ||radio
+カメラ||kamera
+コンピューター||komputer
+パソコン||komputer pribadi
+とけい|時計|jam
+かばん|鞄|tas
+かさ|傘|payung
+くつ|靴|sepatu
+くつした|靴下|kaus kaki
+ぼうし|帽子|topi
+めがね|眼鏡|kacamata
+さいふ|財布|dompet
+かぎ|鍵|kunci
+つくえ|机|meja belajar
+いす|椅子|kursi
+テーブル||meja
+ベッド||tempat tidur
+たな|棚|rak
+れいぞうこ|冷蔵庫|kulkas
+せんたくき|洗濯機|mesin cuci
+エアコン||AC
+でんき|電気|listrik; lampu
+ごみ||sampah
+ほん|本|buku
+じしょ|辞書|kamus
+ざっし|雑誌|majalah
+しんぶん|新聞|koran
+ノート||buku catatan
+てちょう|手帳|buku agenda
+めいし|名刺|kartu nama
+えんぴつ|鉛筆|pensil
+ボールペン||bolpoin
+シャープペンシル||pensil mekanik
+けしゴム|消しゴム|penghapus
+はさみ||gunting
+のり||lem
+じ|字|huruf; tulisan
+てがみ|手紙|surat
+はがき||kartu pos
+きって|切手|perangko
+ふうとう|封筒|amplop
+にもつ|荷物|barang bawaan
+おみやげ|お土産|oleh-oleh
+プレゼント||hadiah
+カード||kartu
+きっぷ|切符|tiket (kereta)
+チケット||tiket (acara)
+パスポート||paspor
+しゃしん|写真|foto
+えいが|映画|film
+おんがく|音楽|musik
+うた|歌|lagu
+スポーツ||olahraga
+サッカー||sepak bola
+やきゅう|野球|bisbol
+テニス||tenis
+すいえい|水泳|renang
+りょこう|旅行|perjalanan; wisata
+さんぽ|散歩|jalan-jalan
+かいもの|買い物|belanja
+しゅくだい|宿題|pekerjaan rumah
+しけん|試験|ujian
+テスト||tes
+レポート||laporan
+しつもん|質問|pertanyaan
+こたえ|答え|jawaban
+もんだい|問題|soal; masalah
+れんしゅう|練習|latihan
+かいわ|会話|percakapan
+さくぶん|作文|karangan
+じゅぎょう|授業|pelajaran (di kelas)
+かいぎ|会議|rapat
+しゅっちょう|出張|dinas luar
+やくそく|約束|janji
+ようじ|用事|urusan
+やすみ|休み|libur; istirahat
+ひるやすみ|昼休み|istirahat siang
+なつやすみ|夏休み|libur musim panas
+ゴールデンウイーク||Golden Week
+きょう|今日|hari ini
+きのう|昨日|kemarin
+あした|明日|besok
+おととい||lusa kemarin
+あさって||lusa
+あさ|朝|pagi
+ひる|昼|siang
+ばん|晩|malam
+ゆうがた|夕方|sore
+よる|夜|malam hari
+けさ|今朝|pagi ini
+こんばん|今晩|malam ini
+まいあさ|毎朝|setiap pagi
+まいばん|毎晩|setiap malam
+まいにち|毎日|setiap hari
+せんしゅう|先週|minggu lalu
+こんしゅう|今週|minggu ini
+らいしゅう|来週|minggu depan
+せんげつ|先月|bulan lalu
+こんげつ|今月|bulan ini
+らいげつ|来月|bulan depan
+きょねん|去年|tahun lalu
+ことし|今年|tahun ini
+らいねん|来年|tahun depan
+げつようび|月曜日|hari Senin
+かようび|火曜日|hari Selasa
+すいようび|水曜日|hari Rabu
+もくようび|木曜日|hari Kamis
+きんようび|金曜日|hari Jumat
+どようび|土曜日|hari Sabtu
+にちようび|日曜日|hari Minggu
+しゅうまつ|週末|akhir pekan
+たんじょうび|誕生日|ulang tahun
+じかん|時間|waktu; jam
+ばんごう|番号|nomor
+でんわばんごう|電話番号|nomor telepon
+じゅうしょ|住所|alamat
+なまえ|名前|nama
+くに|国|negara
+ことば|言葉|kata; bahasa
+にほんご|日本語|bahasa Jepang
+えいご|英語|bahasa Inggris
+インドネシア||Indonesia
+にほん|日本|Jepang
+とうきょう|東京|Tokyo
+おおさか|大阪|Osaka
+ごはん|ご飯|nasi; makan
+あさごはん|朝ご飯|sarapan
+ひるごはん|昼ご飯|makan siang
+ばんごはん|晩ご飯|makan malam
+パン||roti
+たまご|卵|telur
+にく|肉|daging
+とりにく|鶏肉|daging ayam
+ぎゅうにく|牛肉|daging sapi
+ぶたにく|豚肉|daging babi
+さかな|魚|ikan
+やさい|野菜|sayur
+くだもの|果物|buah
+りんご||apel
+みかん||jeruk mandarin
+バナナ||pisang
+たべもの|食べ物|makanan
+のみもの|飲み物|minuman
+みず|水|air
+おちゃ|お茶|teh (hijau)
+こうちゃ|紅茶|teh hitam
+コーヒー||kopi
+ぎゅうにゅう|牛乳|susu
+ジュース||jus
+ビール||bir
+さけ|お酒|sake; minuman beralkohol
+ワイン||anggur (wine)
+たばこ||rokok
+りょうり|料理|masakan
+しお|塩|garam
+さとう|砂糖|gula
+しょうゆ||kecap asin
+こめ|米|beras
+おべんとう|お弁当|bekal makan
+でんしゃ|電車|kereta listrik
+ちかてつ|地下鉄|kereta bawah tanah
+しんかんせん|新幹線|Shinkansen
+バス||bus
+タクシー||taksi
+ひこうき|飛行機|pesawat terbang
+ふね|船|kapal
+くるま|車|mobil
+じてんしゃ|自転車|sepeda
+バイク||sepeda motor
+みち|道|jalan
+しんごう|信号|lampu lalu lintas
+はし|橋|jembatan
+みなと|港|pelabuhan
+むら|村|desa
+まち|町|kota kecil
+しま|島|pulau
+やま|山|gunung
+かわ|川|sungai
+うみ|海|laut
+そら|空|langit
+き|木|pohon
+はな|花|bunga
+さくら|桜|sakura
+てんき|天気|cuaca
+あめ|雨|hujan
+ゆき|雪|salju
+かぜ|風|angin
+くもり|曇り|berawan
+はる|春|musim semi
+なつ|夏|musim panas
+あき|秋|musim gugur
+ふゆ|冬|musim dingin
+きせつ|季節|musim
+からだ|体|tubuh
+あたま|頭|kepala
+かお|顔|wajah
+め|目|mata
+みみ|耳|telinga
+はな|鼻|hidung
+くち|口|mulut
+は|歯|gigi
+て|手|tangan
+あし|足|kaki
+おなか||perut
+せ|背|punggung; tinggi badan
+こえ|声|suara
+かぜ|風邪|flu
+ねつ|熱|demam
+くすり|薬|obat
+びょうき|病気|penyakit
+けが||luka
+いのち|命|nyawa
+いろ|色|warna
+あか|赤|merah
+あお|青|biru
+しろ|白|putih
+くろ|黒|hitam
+きいろ|黄色|kuning
+みどり|緑|hijau
+ふく|服|pakaian
+シャツ||kemeja
+セーター||sweter
+うわぎ|上着|jaket
+コート||mantel
+ズボン||celana
+スカート||rok
+きもの|着物|kimono
+てぶくろ|手袋|sarung tangan
+ネクタイ||dasi
+したぎ|下着|pakaian dalam
+せっけん||sabun
+タオル||handuk
+はみがき|歯磨き|pasta gigi
+かがみ|鏡|cermin
+ひきだし|引き出し|laci
+ふくろ|袋|kantong
+はこ|箱|kotak
+かびん|花瓶|vas bunga
+さら|皿|piring
+コップ||gelas
+ちゃわん|茶碗|mangkuk nasi
+はし|箸|sumpit
+スプーン||sendok
+フォーク||garpu
+ナイフ||pisau (meja)
+ほうちょう|包丁|pisau dapur
+なべ|鍋|panci
+おかね|お金|uang
+おつり|お釣り|uang kembalian
+さつ|札|uang kertas
+ねだん|値段|harga
+きゅうりょう|給料|gaji
+ボーナス||bonus
+ぜいきん|税金|pajak
+りょうきん|料金|biaya; tarif
+たからくじ|宝くじ|lotre
+ちず|地図|peta
+しゅと|首都|ibu kota
+せかい|世界|dunia
+しゃかい|社会|masyarakat
+けいざい|経済|ekonomi
+せいじ|政治|politik
+ぶんか|文化|budaya
+れきし|歴史|sejarah
+かがく|科学|sains
+ぎじゅつ|技術|teknologi
+きかい|機械|mesin
+こうじょう|工場|pabrik
+せつび|設備|fasilitas
+どうぐ|道具|alat
+ねじ||sekrup
+でんち|電池|baterai
+ガソリン||bensin
+ボタン||tombol
+スイッチ||saklar
+きかい|機会|kesempatan
+けいけん|経験|pengalaman
+きもち|気持ち|perasaan
+かんがえ|考え|pikiran
+じぶん|自分|diri sendiri
+みんな||semuanya
+ひとり|一人|satu orang
+ふたり|二人|dua orang
+ぜんぶ|全部|semuanya
+はんぶん|半分|setengah
+ほか|他|yang lain
+なか|中|dalam
+そと|外|luar
+うえ|上|atas
+した|下|bawah
+まえ|前|depan; sebelum
+うしろ|後ろ|belakang
+みぎ|右|kanan
+ひだり|左|kiri
+よこ|横|samping
+となり|隣|sebelah
+ちかく|近く|dekat
+あいだ|間|antara
+まわり|周り|sekeliling
+むかし|昔|dahulu
+いま|今|sekarang
+さいしょ|最初|pertama; awal
+おわり|終わり|akhir
+はじめ|初め|awal
+ばしょ|場所|tempat
+ところ|所|tempat; bagian
+りゆう|理由|alasan
+げんいん|原因|penyebab
+じゅんび|準備|persiapan
+ようい|用意|persiapan
+れんらく|連絡|kontak; kabar
+そうだん|相談|konsultasi
+しょうたい|招待|undangan
+あんない|案内|panduan
+せつめい|説明|penjelasan
+かいしゃ|会社|perusahaan
+ちゅうもん|注文|pesanan
+よやく|予約|reservasi
+ざんぎょう|残業|lembur
+アルバイト||kerja paruh waktu
+ボランティア||sukarelawan
+じこ|事故|kecelakaan
+かじ|火事|kebakaran
+じしん|地震|gempa bumi
+どろぼう|泥棒|pencuri
+けいさつ|警察|polisi
+しょうぼうしょ|消防署|kantor pemadam kebakaran
+けんこう|健康|kesehatan
+うんどう|運動|olahraga; gerak badan
+ゆめ|夢|mimpi
+しゅみ|趣味|hobi
+アニメ||animasi Jepang
+まんが|漫画|komik
+ゲーム||permainan
+パーティー||pesta
+まつり|祭り|festival
+おしょうがつ|お正月|Tahun Baru
+けっこんしき|結婚式|pernikahan
+そうしき|葬式|pemakaman
+おいわい|お祝い|ucapan selamat; hadiah
+てんらんかい|展覧会|pameran
+コンサート||konser
+かぶき|歌舞伎|kabuki
+カラオケ||karaoke
+ハンカチ||saputangan
+とこや|床屋|tukang cukur
+びよういん|美容院|salon kecantikan
+せんたくや|洗濯屋|binatu
