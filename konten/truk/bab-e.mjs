@@ -1,0 +1,58 @@
+/* Buku E · 危険予知 KYT (prediksi bahaya). PERLU DICEK. */
+export default [
+{ k:'E1', j:'Apa itu KYT', t:'Kamu bisa menjelaskan KYT dan menyebut 3 langkah memakainya (tuntas ≥ 80%).',
+  kata:[
+   ['危険予知','きけんよち','prediksi bahaya','危険 (bahaya) + 予知 (memperkirakan).','危険予知をしてから運転します。|Memperkirakan bahaya sebelum mengemudi.','危険予知'],
+   ['危険要因','きけんよういん','faktor bahaya','危険 + 要因 (faktor).','どんな危険要因がありますか。|Faktor bahaya apa yang ada?','危険要因'],
+   ['危険','きけん','bahaya','危 + 険.','危険を考えます。|Memikirkan bahaya.','危険'],
+   ['対策','たいさく','tindakan penanggulangan','対 + 策 (rencana).','危険への対策を決めます。|Menentukan tindakan terhadap bahaya.','対策'],
+   ['指差呼称','しさこしょう','menunjuk dan menyebut keras','指差 (menunjuk) + 呼称 (menyebut).','指差呼称で確認します。|Memeriksa dengan menunjuk dan menyebut.','指差呼称'],
+   ['安全運転','あんぜんうんてん','mengemudi aman','安全 + 運転.','安全運転の方法を考えます。|Memikirkan cara mengemudi aman.','安全運転'],
+  ],
+  poin:['**危険予知** (KYT): lihat gambar atau situasi, cari **危険要因**, lalu pikirkan **対策**.','Tiga langkah: temukan bahaya, putuskan apa yang dilakukan, dan ucapkan komitmen. Itu mirip **指差呼称**.','Tujuan KYT adalah **安全運転** dengan memikirkan bahaya sebelum terjadi.'],
+  sit:{tanya:'Kamu melihat gambar jalan sempit dengan anak bermain. Apa yang dilakukan KYT?',jawab:'Menyebut bahaya anak berlari keluar, lalu memutuskan melambat',alasan:'Itu 危険要因 dan 対策.'},
+  cek:[['危険予知は、事故を防ぐための練習です。',true,'Itu tujuannya.'],['対策は、考えなくてもいいです。',false,'Harus diputuskan.'],['指差呼称で、確認します。',true,'Menunjuk dan menyebut.']],
+  ringkas:['危険要因 → 対策.','指差呼称.','Tujuan: 安全運転.'] },
+
+{ k:'E2', j:'KYT: persimpangan dan belok kiri', t:'Kamu bisa menyebut 3 bahaya dan 1 tindakan di persimpangan berlampu (tuntas ≥ 80%).',
+  kata:[
+   ['信号機','しんごうき','tiang lampu lalu lintas','信号 + 機.','信号機のある交差点で左折します。|Belok kiri di persimpangan berlampu.','信号機'],
+   ['左折','させつ','belok kiri','左 + 折.','左折するとき、巻き込みに注意します。|Saat belok kiri, waspada terlindas.','左折'],
+   ['見通し','みとおし','pandangan ke depan','見 + 通し.','見通しの悪い交差点では、徐行します。|Di persimpangan dengan pandangan buruk, pelan-pelan.','見通し'],
+   ['減速','げんそく','mengurangi kecepatan','減 (berkurang) + 速.','交差点の手前で減速します。|Mengurangi kecepatan sebelum persimpangan.','減速'],
+   ['横断','おうだん','menyeberang','横 + 断.','歩行者が横断するかもしれません。|Pejalan kaki mungkin menyeberang.','横断'],
+   ['飛び出し','とびだし','muncul tiba-tiba','飛 + 出し.','子どもの飛び出しに注意します。|Waspada anak yang tiba-tiba keluar.','飛び出し'],
+  ],
+  poin:['Di persimpangan berlampu, pejalan kaki bisa **横断** dan sepeda bisa lewat di sisi kiri saat **左折**.','Pada **黄信号**, ada kendaraan yang ingin menerobos. **減速** lebih awal.','Bila **見通し** buruk, **徐行** dan periksa kiri kanan.'],
+  sit:{tanya:'Lampu kuning menyala dan kamu masih 30 meter dari garis. Apa yang kamu lakukan?',jawab:'Mengurangi kecepatan dan berhenti',alasan:'Truk berat butuh jarak panjang.'},
+  cek:[['左折のとき、巻き込みに注意します。',true,'Waspada sisi kiri.'],['黄信号は、加速して通ります。',false,'Harus berhenti.'],['見通しが悪い交差点では、徐行します。',true,'Pelan-pelan.']],
+  ringkas:['左折 → 巻き込み.','黄信号 → 減速.','見通し buruk → 徐行.'] },
+
+{ k:'E3', j:'KYT: hujan, salju, dan malam', t:'Kamu bisa menyebut 3 bahaya pada hujan, salju, dan malam hari beserta tindakannya (tuntas ≥ 80%).',
+  kata:[
+   ['雨','あめ','hujan','Kata asli untuk hujan.','雨の日は速度を落とします。|Saat hujan, kurangi kecepatan.','雨'],
+   ['夜間','やかん','malam hari','夜 (malam) + 間 (waktu).','夜間は視界が悪くなります。|Pada malam hari pandangan memburuk.','夜間'],
+   ['視界','しかい','jarak pandang','視 (melihat) + 界 (batas).','視界が悪いときは、ライトをつけます。|Saat jarak pandang buruk, nyalakan lampu.','視界'],
+   ['路面','ろめん','permukaan jalan','路 + 面.','路面が凍っているかもしれません。|Mungkin permukaan jalan membeku.','路面'],
+   ['スリップ','すりっぷ','selip','Dari kata Inggris "slip".','スリップに注意します。|Waspada selip.','スリップ'],
+   ['ライト','らいと','lampu','Dari kata Inggris "light".','夜はライトをつけます。|Malam hari menyalakan lampu.','ライト'],
+  ],
+  poin:['Saat **雨**, **路面** licin dan jarak henti panjang. **速度** diturunkan, jarak ditambah.','**夜間** dan di **高速道路**, pejalan kaki atau kendaraan berhenti sulit terlihat. Pakai **ライト** dan jangan terlalu cepat.','Di jalan bersalju, waspadai **スリップ**: rem pelan, setir halus.'],
+  sit:{tanya:'Hujan lebat di jalan tol pada malam hari. Apa yang kamu lakukan?',jawab:'Melambat, menambah jarak, menyalakan lampu',alasan:'Pandangan dan cengkeraman buruk.'},
+  cek:[['雨の日は、速度を落とします。',true,'Jarak henti panjang.'],['夜間は、昼と同じ速度で走ります。',false,'Harus lebih hati-hati.'],['スリップに注意します。',true,'Rem halus.']],
+  ringkas:['雨 → lambat, jarak.','夜間 → ライト.','雪 → スリップ.'] },
+
+{ k:'E4', j:'KYT: halte bus, lajur, dan sepeda', t:'Kamu bisa menyebut 3 bahaya di dekat halte bus dan lajur sepeda (tuntas ≥ 80%).',
+  kata:[
+   ['停留所','ていりゅうじょ','halte','停 + 留 + 所.','バスの停留所の近くでは、歩行者に注意します。|Dekat halte bus, waspada pejalan kaki.','停留所'],
+   ['自転車レーン','じてんしゃれーん','lajur sepeda','自転車 + レーン.','自転車レーンのある道路を走ります。|Berkendara di jalan yang punya lajur sepeda.','自転車レーン'],
+   ['車線','しゃせん','lajur','車 + 線.','片側二車線の道路を走ります。|Berkendara di jalan dua lajur satu arah.','車線'],
+   ['追い越し','おいこし','menyalip','Kata asli: menyalip.','バスを追い越すときは、注意します。|Saat menyalip bus, waspada.','追越'],
+   ['発進','はっしん','mulai bergerak','発 + 進.','バスが発進するかもしれません。|Bus mungkin mulai jalan.','発進'],
+   ['歩行者','ほこうしゃ','pejalan kaki','歩行 + 者.','バスの陰から歩行者が出てきます。|Pejalan kaki keluar dari balik bus.','歩行者'],
+  ],
+  poin:['Di dekat **停留所**, bus bisa **発進** dan **歩行者** keluar dari balik bus. Jangan **追い越し** sembarangan.','Di jalan dengan **自転車レーン**, sepeda bisa mendadak keluar atau lewat sisi kiri.','Di jalan dua **車線**, periksa kendaraan di lajur lain sebelum pindah.'],
+  sit:{tanya:'Bus berhenti di halte di depanmu. Apa yang kamu lakukan?',jawab:'Melambat dan tidak menyalip sembarangan',alasan:'Penumpang mungkin menyeberang.'},
+  cek:[['バスの陰から、歩行者が出ることがあります。',true,'Waspada.'],['停留所の近くでは、速く走ります。',false,'Harus pelan.'],['自転車レーンでは、自転車に注意します。',true,'Waspada sepeda.']],
+  ringkas:['停留所: 歩行者.','自転車レーン: sepeda.','車線 pindah: periksa.'] },
+]

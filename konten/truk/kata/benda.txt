@@ -1,0 +1,118 @@
+# bacaan|kanji (boleh kosong)|arti  (bentuk kamus). Diambil dari buku teks 自動車運送業技能測定試験 (耕種・畜産共通, versi Indonesia) dan daftar kata kerja ladang; arti ditulis sendiri. PERLU DICEK.
+とらっく||truk
+うんてんしゃ|運転者|pengemudi
+にもつ|荷物|barang bawaan
+うんそう|運送|angkutan
+ゆそう|輸送|transportasi barang
+じこ|事故|kecelakaan
+ついとつ|追突|tabrak belakang
+こうさてん|交差点|persimpangan
+けんこう|健康|kesehatan
+すいみん|睡眠|tidur
+たいちょう|体調|kondisi badan
+ひろう|疲労|kelelahan
+みだしなみ|身だしなみ|kerapian penampilan
+せいそう|清掃|membersihkan
+せいりせいとん|整理整頓|merapikan dan menata
+いんしゅうんてん|飲酒運転|mengemudi setelah minum
+さけ|酒|minuman keras
+さいこうそくど|最高速度|kecepatan maksimum
+せいげんそくど|制限速度|batas kecepatan
+そくど|速度|kecepatan
+こうそくどうろ|高速道路|jalan tol
+させつ|左折|belok kiri
+うせつ|右折|belok kanan
+ちょくしん|直進|lurus
+じょこう|徐行|berjalan pelan
+しゃかんきょり|車間距離|jarak antar kendaraan
+ていしきょり|停止距離|jarak henti
+せいどうきょり|制動距離|jarak pengereman
+がめん|画面|layar
+ほこうしゃ|歩行者|pejalan kaki
+じてんしゃ|自転車|sepeda
+おうだんほどう|横断歩道|zebra cross
+いちじていし|一時停止|berhenti sejenak
+ほご|保護|perlindungan
+ゆうせん|優先|prioritas
+きんきゅうじどうしゃ|緊急自動車|kendaraan darurat
+きゅうきゅうしゃ|救急車|ambulans
+ふみきり|踏切|perlintasan kereta
+けいほうき|警報機|alarm peringatan
+おいこし|追い越し|menyalip
+さかみち|坂道|jalan menanjak/menurun
+くだりざか|下り坂|turunan
+えんじんぶれーき||rem mesin
+しんごう|信号|lampu lalu lintas
+きしんごう|黄信号|lampu kuning
+ひょうしき|標識|rambu
+どうろひょうじ|道路標示|marka jalan
+つうこうどめ|通行止め|jalan ditutup
+てんこ|点呼|apel
+うんこうかんりしゃ|運行管理者|manajer operasi
+うんこうかんり|運行管理|manajemen operasi
+ぎょうむまえ|業務前|sebelum bekerja
+きゅうけい|休憩|istirahat
+ふしょうしゃ|負傷者|korban luka
+きゅうご|救護|pertolongan
+けいさつ|警察|polisi
+もくげきしゃ|目撃者|saksi mata
+いじょうきしょう|異常気象|cuaca ekstrem
+おおあめ|大雨|hujan deras
+ゆき|雪|salju
+きり|霧|kabut
+ろめん|路面|permukaan jalan
+じしん|地震|gempa
+つなみ|津波|tsunami
+ゆれ|揺れ|guncangan
+しかく|死角|titik buta
+みらー||kaca spion
+こうほう|後方|arah belakang
+ばっく||mundur
+ゆうどう|誘導|pemanduan
+にくずれ|荷崩れ|muatan runtuh
+じゅうしん|重心|titik berat
+じゅうりょう|重量|berat
+こてい|固定|pengikatan
+つみつけ|積み付け|penataan muatan
+にだい|荷台|bak muatan
+ろーぷ||tali
+べると||sabuk pengikat
+すきま|すき間|celah
+てんけん|点検|pemeriksaan
+にちじょうてんけん|日常点検|pemeriksaan harian
+たいや||ban
+ぶれーき||rem
+らいと||lampu
+いじょう|異常|kelainan
+にやく|荷役|bongkar muat
+ふぉーくりふと||forklift
+つみおろし|積卸し|muat bongkar
+こし|腰|pinggang
+らっか|落下|jatuh
+しょうこう|昇降|naik turun
+かせきさい|過積載|muatan berlebih
+せきさいりょう|積載量|kapasitas muatan
+そうじゅうりょう|総重量|berat total
+どうろ|道路|jalan
+はし|橋|jembatan
+いはん|違反|pelanggaran
+きけんよち|危険予知|prediksi bahaya
+きけんよういん|危険要因|faktor bahaya
+たいさく|対策|tindakan penanggulangan
+しんごうき|信号機|tiang lampu lalu lintas
+みとおし|見通し|pandangan ke depan
+しかい|視界|jarak pandang
+やかん|夜間|malam hari
+ていりゅうじょ|停留所|halte
+しゃせん|車線|lajur
+じてんしゃれーん|自転車レーン|lajur sepeda
+うんてんめんきょ|運転免許|SIM
+じぎょうよう|事業用|untuk usaha
+じかよう|自家用|untuk pribadi
+やくわり|役割|peran
+えいきょう|影響|dampak
+うんてんせき|運転席|kursi pengemudi
+あしもと|足元|area kaki
+しゃない|車内|di dalam kendaraan
+げんいん|原因|penyebab
+じょうたい|状態|keadaan

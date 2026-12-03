@@ -1,0 +1,53 @@
+運ぶ|はこぶ|1|mengangkut|運ぶ
+届ける|とどける|2|mengantar, menyampaikan|届ける
+守る|まもる|1|menaati, melindungi|守る
+起こす|おこす|1|menimbulkan|起こす
+止まる|とまる|1|berhenti|止まる
+止める|とめる|2|menghentikan|止める
+走る|はしる|1|berlari, berjalan (kendaraan)|走る
+曲がる|まがる|1|membelok|曲が
+渡る|わたる|1|menyeberang|渡る
+譲る|ゆずる|1|mengalah, memberi jalan|譲る
+確認する|かくにんする|3|memeriksa, memastikan|確認
+報告する|ほうこくする|3|melapor|報告
+連絡する|れんらくする|3|menghubungi|連絡
+注意する|ちゅういする|3|berhati-hati|注意
+運転する|うんてんする|3|mengemudi|運転
+停車する|ていしゃする|3|menghentikan kendaraan|停車
+減速する|げんそくする|3|mengurangi kecepatan|減速
+加速する|かそくする|3|menambah kecepatan|加速
+点検する|てんけんする|3|memeriksa|点検
+記録する|きろくする|3|mencatat|記録
+固定する|こていする|3|mengikat, mengunci|固定
+保持する|ほじする|3|mempertahankan|保持
+優先する|ゆうせんする|3|mengutamakan|優先
+発進する|はっしんする|3|mulai bergerak|発進
+追突する|ついとつする|3|menabrak dari belakang|追突
+徐行する|じょこうする|3|berjalan sangat pelan|徐行
+遵守する|じゅんしゅする|3|menaati|遵守
+予測する|よそくする|3|memperkirakan|予測
+避ける|さける|2|menghindari|避ける
+防ぐ|ふせぐ|1|mencegah|防ぐ
+積む|つむ|1|memuat, menumpuk|積む
+降ろす|おろす|1|menurunkan|降ろす
+縛る|しばる|1|mengikat|縛
+締める|しめる|2|mengencangkan|締め
+崩れる|くずれる|2|runtuh|崩れる
+落ちる|おちる|2|jatuh|落ちる
+倒れる|たおれる|2|roboh|倒れる
+滑る|すべる|1|tergelincir|滑る
+踏む|ふむ|1|menginjak|踏む
+寄せる|よせる|2|menepikan|寄せ
+開ける|あける|2|membuka|開ける
+閉める|しめる|2|menutup|閉める
+見る|みる|2|melihat|見る
+聞く|きく|1|mendengar, bertanya|聞く
+伝える|つたえる|2|menyampaikan|伝える
+従う|したがう|1|menaati, mengikuti|従う
+休む|やすむ|1|beristirahat|休む
+眠る|ねむる|1|tidur|眠る
+疲れる|つかれる|2|lelah|疲れ
+飲む|のむ|1|minum|飲む
+持つ|もつ|1|memegang, membawa|持つ
+使う|つかう|1|memakai|使う
+気をつける|きをつける|2|berhati-hati|気をつけ

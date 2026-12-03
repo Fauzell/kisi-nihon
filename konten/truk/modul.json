@@ -1,0 +1,1603 @@
+{
+ "_catatan": "Modul 自動車運送業 · Angkutan truk, 5 buku, dibuat 4 Des 2026 dengan skill EBLA. Acuan topik dan kosakata: buku teks resmi 自動車運送業 (OTAFF) dan daftar kata Kotoba Pengolahan Makanan 1 dan 2; kalimat dan soal ditulis sendiri. Furigana: 漢字{かな}. PERLU DICEK (fakta, bahasa Jepang) oleh praktisi angkutan truk dan penutur Jepang.",
+ "bidang": "自動車運送業",
+ "nama": "Angkutan Truk",
+ "buku": {
+  "A": [
+   "基本と心構え",
+   "Dasar dan sikap pengemudi"
+  ],
+  "B": [
+   "安全運転の基本",
+   "Dasar berkendara aman"
+  ],
+  "C": [
+   "運行管理と緊急時",
+   "Manajemen operasi dan keadaan darurat"
+  ],
+  "D": [
+   "積み荷と荷役",
+   "Muatan dan bongkar muat"
+  ],
+  "E": [
+   "危険予知",
+   "Prediksi bahaya (KYT)"
+  ]
+ },
+ "pilot": [
+  "A1"
+ ],
+ "bab": [
+  {
+   "kode": "A1",
+   "judul": "Peran truk dalam hidup sehari-hari",
+   "tujuan": "Kamu bisa menyebut 3 barang yang diantar truk dan 1 akibat bila angkutan truk berhenti (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Peran truk dalam hidup sehari-hari",
+     "tujuan": "Kamu bisa menyebut 3 barang yang diantar truk dan 1 akibat bila angkutan truk berhenti (tuntas ≥ 80%).",
+     "istilah": [
+      "トラック",
+      "運転者",
+      "荷物",
+      "運送",
+      "輸送",
+      "役割"
+     ],
+     "poin": [
+      "**トラック** membawa makanan, obat, dan bahan pabrik. Hidup sehari-hari bergantung pada **輸送{ゆそう}**.",
+      "Bila **輸送{ゆそう}** berhenti, toko kosong dan pabrik berhenti.",
+      "Jadi pekerjaan **運転者{うんてんしゃ}** penting. Kamu menjaga **荷物{にもつ}** sampai tujuan."
+     ],
+     "situasi": {
+      "tanya": "Temanmu bilang pekerjaan sopir truk tidak penting. Apa jawabanmu?",
+      "jawab": "Truk membawa barang yang dipakai semua orang",
+      "alasan": "Tanpa truk, toko dan pabrik berhenti."
+     },
+     "cek": [
+      {
+       "q": "トラックは、人々{ひとびと}の生活{せいかつ}を支{ささ}えています。",
+       "a": true,
+       "why": "Truk menopang kehidupan."
+      },
+      {
+       "q": "輸送{ゆそう}が止{と}まっても、店{みせ}は困{こま}りません。",
+       "a": false,
+       "why": "Toko kehabisan barang."
+      },
+      {
+       "q": "運転者{うんてんしゃ}は、荷物{にもつ}を運{はこ}びます。",
+       "a": true,
+       "why": "Itu tugasnya."
+      }
+     ],
+     "ringkas": [
+      "トラック = urat nadi barang.",
+      "輸送{ゆそう} berhenti → hidup terganggu.",
+      "運転者{うんてんしゃ} menjaga 荷物{にもつ}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A2",
+   "judul": "Truk usaha dan truk pribadi",
+   "tujuan": "Kamu bisa menjelaskan beda 事業用 dan 自家用 dalam satu kalimat (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Truk usaha dan truk pribadi",
+     "tujuan": "Kamu bisa menjelaskan beda 事業用 dan 自家用 dalam satu kalimat (tuntas ≥ 80%).",
+     "istilah": [
+      "事業用",
+      "自家用",
+      "運転免許",
+      "プロ",
+      "免許証",
+      "職業"
+     ],
+     "poin": [
+      "**事業用{じぎょうよう}** truk dipakai untuk pekerjaan mengangkut barang orang lain. **自家用{じかよう}** untuk barang sendiri.",
+      "Pengemudi **事業用{じぎょうよう}** harus sadar sebagai **プロ**. Standar kehati-hatiannya lebih tinggi daripada pengemudi biasa.",
+      "Bawa **免許証{めんきょしょう}** setiap berkendara. Pastikan jenis **運転免許{うんてんめんきょ}** cocok dengan ukuran truk."
+     ],
+     "situasi": {
+      "tanya": "Kamu lupa membawa SIM saat berangkat. Apa yang kamu lakukan?",
+      "jawab": "Kembali mengambil sebelum berangkat",
+      "alasan": "Mengemudi tanpa membawa SIM melanggar aturan."
+     },
+     "cek": [
+      {
+       "q": "事業用{じぎょうよう}の運転者{うんてんしゃ}は、プロです。",
+       "a": true,
+       "why": "Harus bersikap profesional."
+      },
+      {
+       "q": "免許証{めんきょしょう}は、持{も}たなくてもいいです。",
+       "a": false,
+       "why": "Harus dibawa."
+      },
+      {
+       "q": "自家用{じかよう}トラックは、自分{じぶん}の荷物{にもつ}を運{はこ}びます。",
+       "a": true,
+       "why": "Itu artinya."
+      }
+     ],
+     "ringkas": [
+      "事業用{じぎょうよう} = komersial; 自家用{じかよう} = pribadi.",
+      "Pengemudi = プロ.",
+      "Selalu bawa 免許証{めんきょしょう}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A3",
+   "judul": "Dampak kecelakaan truk",
+   "tujuan": "Kamu bisa menyebut 2 jenis kecelakaan truk yang paling sering dan 2 akibat dari kecelakaan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Dampak kecelakaan truk",
+     "tujuan": "Kamu bisa menyebut 2 jenis kecelakaan truk yang paling sering dan 2 akibat dari kecelakaan (tuntas ≥ 80%).",
+     "istilah": [
+      "事故",
+      "追突事故",
+      "交差点",
+      "影響",
+      "損失",
+      "信念"
+     ],
+     "poin": [
+      "Truk besar dan berat. Satu **事故{じこ}** bisa melukai banyak orang dan menimbulkan **損失{そんしつ}** besar.",
+      "Yang paling sering: **追突事故{ついとつじこ}** di ujung kemacetan dan kecelakaan di **交差点{こうさてん}**.",
+      "Satu kecelakaan memengaruhi nama perusahaan dan sesama pengemudi. Pegang **信念{しんねん}** untuk tidak menyebabkan kecelakaan."
+     ],
+     "situasi": {
+      "tanya": "Jalan macet dan kamu mendekati ekor antrean. Apa yang kamu lakukan?",
+      "jawab": "Memperlambat dari jauh dan menjaga jarak",
+      "alasan": "Mencegah 追突事故{ついとつじこ}."
+     },
+     "cek": [
+      {
+       "q": "追突事故{ついとつじこ}は、渋滞{じゅうたい}の最後{さいご}で起{お}きやすいです。",
+       "a": true,
+       "why": "Itu pola umum."
+      },
+      {
+       "q": "事故{じこ}は、会社{かいしゃ}に影響{えいきょう}がありません。",
+       "a": false,
+       "why": "Berdampak besar."
+      },
+      {
+       "q": "交差点{こうさてん}は、事故{じこ}が多{おお}い場所{ばしょ}です。",
+       "a": true,
+       "why": "Hati-hati di persimpangan."
+      }
+     ],
+     "ringkas": [
+      "2 pola: 追突{ついとつ} dan 交差点{こうさてん}.",
+      "事故{じこ} → 損失{そんしつ} dan 影響{えいきょう}.",
+      "Pegang 信念{しんねん} aman."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A4",
+   "judul": "Kesehatan dan kecelakaan",
+   "tujuan": "Kamu bisa menyebut 3 kebiasaan menjaga kesehatan pengemudi (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kesehatan dan kecelakaan",
+     "tujuan": "Kamu bisa menyebut 3 kebiasaan menjaga kesehatan pengemudi (tuntas ≥ 80%).",
+     "istilah": [
+      "健康",
+      "睡眠",
+      "体調",
+      "病気",
+      "休日",
+      "疲労"
+     ],
+     "poin": [
+      "Sebagian kecelakaan terjadi karena **病気{びょうき}** atau **疲労{ひろう}** si pengemudi, bukan karena kesalahan jalan.",
+      "Jaga **睡眠{すいみん}**, makan teratur, dan istirahat penuh di **休日{きゅうじつ}**.",
+      "Bila **体調{たいちょう}** buruk, katakan kepada atasan. Jangan memaksa berangkat."
+     ],
+     "situasi": {
+      "tanya": "Kamu pusing dan kurang tidur pagi ini. Apa yang kamu lakukan?",
+      "jawab": "Melapor kepada atasan sebelum berangkat",
+      "alasan": "Mengemudi dalam keadaan ini berisiko."
+     },
+     "cek": [
+      {
+       "q": "睡眠{すいみん}は、運{はこ}転{ころ}に関係{かんけい}ありません。",
+       "a": false,
+       "why": "Kurang tidur menimbulkan kecelakaan."
+      },
+      {
+       "q": "体調{たいちょう}が悪{わる}いとき、報告{ほうこく}します。",
+       "a": true,
+       "why": "Melapor itu benar."
+      },
+      {
+       "q": "休日{きゅうじつ}は、しっかり休{やす}みます。",
+       "a": true,
+       "why": "Pulihkan tenaga."
+      }
+     ],
+     "ringkas": [
+      "Jaga 睡眠{すいみん}.",
+      "疲労{ひろう} → kecelakaan.",
+      "体調{たいちょう} buruk → lapor."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A5",
+   "judul": "Penampilan dan cara bicara",
+   "tujuan": "Kamu bisa menyebut 3 hal penampilan yang dijaga dan 2 kebiasaan cara bicara sopan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Penampilan dan cara bicara",
+     "tujuan": "Kamu bisa menyebut 3 hal penampilan yang dijaga dan 2 kebiasaan cara bicara sopan (tuntas ≥ 80%).",
+     "istilah": [
+      "身だしなみ",
+      "清潔",
+      "挨拶",
+      "言葉づかい",
+      "協調性"
+     ],
+     "poin": [
+      "Jaga **身{み}だしなみ**: **制服{せいふく}** bersih, rambut dan janggut rapi, sepatu aman untuk menyetir.",
+      "Mulailah hari dengan **挨拶{あいさつ}**. Pakai **言葉{ことば}づかい** yang sopan pada pelanggan dan rekan.",
+      "**協調性{きょうちょうせい}** penting: kerja sama dengan atasan, rekan, dan gudang."
+     ],
+     "situasi": {
+      "tanya": "Kamu tiba di tempat pelanggan. Apa yang pertama kamu lakukan?",
+      "jawab": "Memberi salam dengan sopan",
+      "alasan": "Itu dasar sikap profesional."
+     },
+     "cek": [
+      {
+       "q": "制服{せいふく}は、清潔{せいけつ}にします。",
+       "a": true,
+       "why": "Penampilan menunjukkan sikap."
+      },
+      {
+       "q": "挨拶{あいさつ}は、しなくてもいいです。",
+       "a": false,
+       "why": "Salam penting."
+      },
+      {
+       "q": "協調性{きょうちょうせい}は、仕事{しごと}に大{おお}切{き}です。",
+       "a": true,
+       "why": "Kerja sama dibutuhkan."
+      }
+     ],
+     "ringkas": [
+      "身{み}だしなみ + 清潔{せいけつ}.",
+      "挨拶{あいさつ} dan 言葉{ことば}づかい.",
+      "協調性{きょうちょうせい}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A6",
+   "judul": "Menjaga bersih dan rapi di dalam truk",
+   "tujuan": "Kamu bisa menyebut 3 area truk yang dirapikan dan alasannya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Menjaga bersih dan rapi di dalam truk",
+     "tujuan": "Kamu bisa menyebut 3 area truk yang dirapikan dan alasannya (tuntas ≥ 80%).",
+     "istilah": [
+      "整理整頓",
+      "清掃",
+      "車内",
+      "運転席",
+      "足元"
+     ],
+     "poin": [
+      "Jaga **車内{しゃない}** bersih. Barang di **足元{あしもと}** bisa menyangkut pedal dan membahayakan.",
+      "**整理整頓{せいりせいとん}** barang kerja, dokumen, dan minuman agar mudah diambil dan tidak jatuh.",
+      "**清掃{せいそう}** kabin dan kaca juga membantu pandangan. Cek **忘{わす}れ物{もの}** sebelum turun."
+     ],
+     "situasi": {
+      "tanya": "Ada botol menggelinding di dekat pedal. Apa yang kamu lakukan?",
+      "jawab": "Berhenti di tempat aman dan menyingkirkannya",
+      "alasan": "Botol bisa menghalangi pedal rem."
+     },
+     "cek": [
+      {
+       "q": "足元{あしもと}に物{もの}があると、危険{きけん}です。",
+       "a": true,
+       "why": "Bisa menyangkut pedal."
+      },
+      {
+       "q": "車内{しゃない}は、汚{よご}れたままでもいいです。",
+       "a": false,
+       "why": "Harus bersih."
+      },
+      {
+       "q": "整理整頓{せいりせいとん}は、安全運転{あんぜんうんてん}のために大{おお}切{き}です。",
+       "a": true,
+       "why": "Itu tujuannya."
+      }
+     ],
+     "ringkas": [
+      "車内{しゃない} bersih.",
+      "足元{あしもと} kosong.",
+      "整理整頓{せいりせいとん} + 清掃{せいそう}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B1",
+   "judul": "Dilarang mengemudi setelah minum alkohol",
+   "tujuan": "Kamu bisa menyebut 2 alasan 飲酒運転 dilarang dan 1 aturan yang kamu pegang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Dilarang mengemudi setelah minum alkohol",
+     "tujuan": "Kamu bisa menyebut 2 alasan 飲酒運転 dilarang dan 1 aturan yang kamu pegang (tuntas ≥ 80%).",
+     "istilah": [
+      "飲酒運転",
+      "アルコール",
+      "禁止",
+      "罰則",
+      "酒",
+      "判断力"
+     ],
+     "poin": [
+      "**アルコール** menurunkan **判断力{はんだんりょく}** dan waktu reaksi. Hasilnya kecelakaan berat.",
+      "**飲酒運転{いんしゅうんてん}** **禁止{きんし}**, dengan **罰則{ばっそく}** berat untuk pengemudi, pemilik truk, dan yang menawarkan **酒{さけ}**.",
+      "Alkohol masih tersisa di tubuh keesokan harinya. Jangan minum berlebihan sehari sebelum bekerja."
+     ],
+     "situasi": {
+      "tanya": "Semalam kamu minum banyak dan pagi ini harus berangkat. Apa yang kamu lakukan?",
+      "jawab": "Melapor dan tidak mengemudi",
+      "alasan": "Alkohol bisa masih ada di tubuh."
+     },
+     "cek": [
+      {
+       "q": "飲酒運転{いんしゅうんてん}は、禁止{きんし}です。",
+       "a": true,
+       "why": "Larangan keras."
+      },
+      {
+       "q": "朝{あさ}になれば、アルコールは必{かなら}ずなくなります。",
+       "a": false,
+       "why": "Bisa masih tersisa."
+      },
+      {
+       "q": "アルコールは、判断力{はんだんりょく}を下{さ}げます。",
+       "a": true,
+       "why": "Itu bahayanya."
+      }
+     ],
+     "ringkas": [
+      "飲酒運転{いんしゅうんてん} = 禁止{きんし}.",
+      "アルコール → 判断力{はんだんりょく} turun.",
+      "Sehari sebelumnya: batasi 酒{さけ}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B2",
+   "judul": "Patuhi batas kecepatan",
+   "tujuan": "Kamu bisa menyebut 2 jenis batas kecepatan dan alasan menaatinya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Patuhi batas kecepatan",
+     "tujuan": "Kamu bisa menyebut 2 jenis batas kecepatan dan alasan menaatinya (tuntas ≥ 80%).",
+     "istilah": [
+      "最高速度",
+      "制限速度",
+      "規制速度",
+      "速度",
+      "超過",
+      "高速道路"
+     ],
+     "poin": [
+      "Ada **最高速度{さいこうそくど}** dari hukum dan **規制速度{きせいそくど}** dari rambu. Ikuti yang lebih rendah.",
+      "**速度{そくど}超過{ちょうか}** memperpanjang jarak berhenti dan membuat truk berat sulit dikendalikan.",
+      "Di **高速道路{こうそくどうろ}** juga ada batas khusus untuk truk. Cek rambu dan tipe kendaraan."
+     ],
+     "situasi": {
+      "tanya": "Rambu menunjukkan 40 km/jam, jalanan sepi. Apa yang kamu lakukan?",
+      "jawab": "Tetap 40 km/jam atau lebih rendah",
+      "alasan": "Batas harus dipatuhi walau sepi."
+     },
+     "cek": [
+      {
+       "q": "制限速度{せいげんそくど}は、守{まも}らなければなりません。",
+       "a": true,
+       "why": "Wajib."
+      },
+      {
+       "q": "道{みち}が空{す}いていれば、速度{そくど}超過{ちょうか}してもいいです。",
+       "a": false,
+       "why": "Tetap tidak boleh."
+      },
+      {
+       "q": "標識{ひょうしき}で規制速度{きせいそくど}を確認{かくにん}します。",
+       "a": true,
+       "why": "Rambu menunjukkan batas."
+      }
+     ],
+     "ringkas": [
+      "Ikuti 最高速度{さいこうそくど} dan 規制速度{きせいそくど}.",
+      "速度{そくど}超過{ちょうか} berbahaya.",
+      "Truk di 高速道路{こうそくどうろ} punya batas."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B3",
+   "judul": "Melewati persimpangan dengan aman",
+   "tujuan": "Kamu bisa menyebut 3 langkah aman saat belok kiri di persimpangan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Melewati persimpangan dengan aman",
+     "tujuan": "Kamu bisa menyebut 3 langkah aman saat belok kiri di persimpangan (tuntas ≥ 80%).",
+     "istilah": [
+      "左折",
+      "右折",
+      "直進",
+      "徐行",
+      "巻き込み",
+      "確認"
+     ],
+     "poin": [
+      "Di **交差点{こうさてん}**, **徐行{じょこう}** dan **確認{かくにん}** kiri kanan sebelum maju.",
+      "Saat **左折{させつ}**, hati-hati **巻{ま}き込{こ}み** motor, sepeda, dan pejalan kaki di sisi kiri.",
+      "Saat **右折{うせつ}**, tunggu **直進{ちょくしん}** dan kendaraan dari depan lewat dulu."
+     ],
+     "situasi": {
+      "tanya": "Kamu mau belok kiri dan ada sepeda di sisi kiri. Apa yang kamu lakukan?",
+      "jawab": "Menunggu sepeda lewat lalu belok pelan",
+      "alasan": "Mencegah 巻{ま}き込{こ}み."
+     },
+     "cek": [
+      {
+       "q": "左折{させつ}のとき、巻{ま}き込{こ}みに注意{ちゅうい}します。",
+       "a": true,
+       "why": "Itu bahaya utama."
+      },
+      {
+       "q": "交差点{こうさてん}は、速度{そくど}を上{あ}げて通{とお}ります。",
+       "a": false,
+       "why": "Harus pelan."
+      },
+      {
+       "q": "右折{うせつ}のとき、直進{ちょくしん}車{くるま}を先{さき}に行{い}かせます。",
+       "a": true,
+       "why": "Kendaraan lurus didahulukan."
+      }
+     ],
+     "ringkas": [
+      "交差点{こうさてん} → 徐行{じょこう}.",
+      "左折{させつ} → 巻{ま}き込{こ}み.",
+      "右折{うせつ} → tunggu 直進{ちょくしん}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B4",
+   "judul": "Menjaga jarak antar kendaraan",
+   "tujuan": "Kamu bisa menyebut 3 komponen jarak berhenti dan alasan menjaga jarak (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Menjaga jarak antar kendaraan",
+     "tujuan": "Kamu bisa menyebut 3 komponen jarak berhenti dan alasan menjaga jarak (tuntas ≥ 80%).",
+     "istilah": [
+      "車間距離",
+      "停止距離",
+      "空走距離",
+      "制動距離",
+      "追突",
+      "保持"
+     ],
+     "poin": [
+      "**停止距離{ていしきょり}** = **空走距離{くうそうきょり}** + **制動距離{せいどうきょり}**. Truk berat butuh jarak lebih panjang.",
+      "Jaga **車間距離{しゃかんきょり}** supaya tidak **追突{ついとつ}**. Tambah saat hujan, turun, atau membawa muatan berat.",
+      "**保持{ほじ}** jarak aman setiap saat, terutama di jalan tol."
+     ],
+     "situasi": {
+      "tanya": "Jalan basah karena hujan. Apa yang kamu lakukan pada jarak ke depan?",
+      "jawab": "Menambah 車間距離{しゃかんきょり}",
+      "alasan": "Rem lebih lambat bekerja di jalan basah."
+     },
+     "cek": [
+      {
+       "q": "停止距離{ていしきょり}は、空走距離{くうそうきょり}と制動距離{せいどうきょり}の合計{ごうけい}です。",
+       "a": true,
+       "why": "Itu rumusnya."
+      },
+      {
+       "q": "雨{あめ}の日{にち}は、車間距離{しゃかんきょり}を短{みじか}くします。",
+       "a": false,
+       "why": "Harus diperpanjang."
+      },
+      {
+       "q": "追突{ついとつ}を防{ふせ}ぐために、車間距離{しゃかんきょり}を保持{ほじ}します。",
+       "a": true,
+       "why": "Tujuan menjaga jarak."
+      }
+     ],
+     "ringkas": [
+      "停止距離{ていしきょり} = 空走{くうそう} + 制動{せいどう}.",
+      "車間距離{しゃかんきょり} → cegah 追突{ついとつ}.",
+      "Hujan/berat → lebih panjang."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B5",
+   "judul": "Dilarang memakai ponsel saat mengemudi",
+   "tujuan": "Kamu bisa menjelaskan kenapa ponsel dilarang dan 2 tindakan yang benar (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Dilarang memakai ponsel saat mengemudi",
+     "tujuan": "Kamu bisa menjelaskan kenapa ponsel dilarang dan 2 tindakan yang benar (tuntas ≥ 80%).",
+     "istilah": [
+      "スマートフォン",
+      "携帯電話",
+      "画面",
+      "運転中",
+      "使用",
+      "停車"
+     ],
+     "poin": [
+      "Melihat **画面{がめん}** sebentar saja membuat mata lepas dari jalan. Pada 60 km/jam, kendaraan menempuh puluhan meter.",
+      "**運転中{うんてんちゅう}** jangan menjawab **携帯電話{けいたいでんわ}** atau memakai **スマートフォン**. Matikan notifikasi.",
+      "Bila mendesak, **停車{ていしゃ}** di tempat aman dulu."
+     ],
+     "situasi": {
+      "tanya": "Telepon berdering saat kamu menyetir. Apa yang kamu lakukan?",
+      "jawab": "Tidak menjawab, berhenti di tempat aman bila perlu",
+      "alasan": "Pemakaian ponsel saat mengemudi dilarang."
+     },
+     "cek": [
+      {
+       "q": "運転中{うんてんちゅう}に画面{がめん}を見{み}てはいけません。",
+       "a": true,
+       "why": "Berbahaya."
+      },
+      {
+       "q": "短{みじか}い電話{でんわ}なら、運転中{うんてんちゅう}に出{で}てもいいです。",
+       "a": false,
+       "why": "Tetap dilarang."
+      },
+      {
+       "q": "安全{あんぜん}な場所{ばしょ}に停車{ていしゃ}してから使{つか}います。",
+       "a": true,
+       "why": "Cara benar."
+      }
+     ],
+     "ringkas": [
+      "Jangan lihat 画面{がめん}.",
+      "運転中{うんてんちゅう} = tanpa 携帯電話{けいたいでんわ}.",
+      "Perlu → 停車{ていしゃ}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B6",
+   "judul": "Lindungi pejalan kaki dan pesepeda",
+   "tujuan": "Kamu bisa menyebut 3 perilaku untuk melindungi pejalan kaki dan pesepeda (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Lindungi pejalan kaki dan pesepeda",
+     "tujuan": "Kamu bisa menyebut 3 perilaku untuk melindungi pejalan kaki dan pesepeda (tuntas ≥ 80%).",
+     "istilah": [
+      "歩行者",
+      "自転車",
+      "横断歩道",
+      "一時停止",
+      "保護",
+      "優先"
+     ],
+     "poin": [
+      "Di **横断歩道{おうだんほどう}**, berhenti dan **優先{ゆうせん}** **歩行者{ほこうしゃ}**. Jangan menyalip kendaraan yang berhenti di depan zebra cross.",
+      "Beri jarak lateral saat melewati **自転車{じてんしゃ}**. Truk menimbulkan angin besar.",
+      "Selalu **一時停止{いちじていし}** di rambu berhenti, lalu cek pejalan kaki."
+     ],
+     "situasi": {
+      "tanya": "Ada orang menunggu di zebra cross. Apa yang kamu lakukan?",
+      "jawab": "Berhenti dan mempersilakan menyeberang",
+      "alasan": "Pejalan kaki diutamakan."
+     },
+     "cek": [
+      {
+       "q": "横断歩道{おうだんほどう}では、歩行者{ほこうしゃ}が優先{ゆうせん}です。",
+       "a": true,
+       "why": "Wajib berhenti."
+      },
+      {
+       "q": "自転車{じてんしゃ}の近{ちか}くを速{はや}く通{とお}ります。",
+       "a": false,
+       "why": "Beri jarak dan pelan."
+      },
+      {
+       "q": "一時停止{いちじていし}では、必{かなら}ず止{と}まります。",
+       "a": true,
+       "why": "Itu aturannya."
+      }
+     ],
+     "ringkas": [
+      "歩行者{ほこうしゃ} + 横断歩道{おうだんほどう} = 優先{ゆうせん}.",
+      "自転車{じてんしゃ}: jarak aman.",
+      "一時停止{いちじていし} = berhenti penuh."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B7",
+   "judul": "Kendaraan darurat dan perlintasan kereta",
+   "tujuan": "Kamu bisa menyebut cara memberi jalan kepada kendaraan darurat dan 3 langkah melewati perlintasan kereta (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kendaraan darurat dan perlintasan kereta",
+     "tujuan": "Kamu bisa menyebut cara memberi jalan kepada kendaraan darurat dan 3 langkah melewati perlintasan kereta (tuntas ≥ 80%).",
+     "istilah": [
+      "緊急自動車",
+      "救急車",
+      "踏切",
+      "警報機",
+      "遮断機",
+      "譲る"
+     ],
+     "poin": [
+      "Bila **緊急自動車{きんきゅうじどうしゃ}** dengan sirene mendekat, minggir ke sisi jalan dan berhenti. Itu cara **譲{ゆず}る**.",
+      "Di **踏切{ふみきり}**, selalu **一時停止{いちじていし}**, cek kiri kanan, lalu lewat sekaligus tanpa pindah gigi.",
+      "Jangan masuk bila **警報機{けいほうき}** berbunyi atau **遮断機{しゃだんき}** turun, dan jangan masuk bila di seberang tidak ada ruang."
+     ],
+     "situasi": {
+      "tanya": "Alarm perlintasan mulai berbunyi saat kamu mendekat. Apa yang kamu lakukan?",
+      "jawab": "Berhenti sebelum garis",
+      "alasan": "Kereta segera lewat."
+     },
+     "cek": [
+      {
+       "q": "緊急自動車{きんきゅうじどうしゃ}が来{く}たら、道{みち}を譲{ゆず}ります。",
+       "a": true,
+       "why": "Minggir dan berhenti."
+      },
+      {
+       "q": "遮断機{しゃだんき}が下{お}りていても、入{はい}っていいです。",
+       "a": false,
+       "why": "Dilarang."
+      },
+      {
+       "q": "踏切{ふみきり}の前{まえ}で、一時停止{いちじていし}します。",
+       "a": true,
+       "why": "Wajib."
+      }
+     ],
+     "ringkas": [
+      "緊急自動車{きんきゅうじどうしゃ} → 譲{ゆず}る.",
+      "踏切{ふみきり}: 一時停止{いちじていし}, cek.",
+      "警報機{けいほうき} bunyi → berhenti."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B8",
+   "judul": "Jalan tol, tanjakan, dan turunan",
+   "tujuan": "Kamu bisa menyebut 3 aturan di jalan tol dan 1 cara aman di turunan panjang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Jalan tol, tanjakan, dan turunan",
+     "tujuan": "Kamu bisa menyebut 3 aturan di jalan tol dan 1 cara aman di turunan panjang (tuntas ≥ 80%).",
+     "istilah": [
+      "追い越し",
+      "坂道",
+      "エンジンブレーキ",
+      "下り坂"
+     ],
+     "poin": [
+      "Di **高速道路{こうそくどうろ}**, cek belakang saat **合流{ごうりゅう}** dan sebelum **車線変更{しゃせんへんこう}**. Beri isyarat lebih awal.",
+      "Sebelum **追{お}い越{こ}し**, pastikan ada ruang di depan dan belakang. Jangan mendesak.",
+      "Di **下{くだ}り坂{ざか}** panjang, pakai **エンジンブレーキ** agar rem tidak panas dan blong."
+     ],
+     "situasi": {
+      "tanya": "Turunan panjang di depanmu dengan muatan penuh. Apa yang kamu lakukan?",
+      "jawab": "Menurunkan gigi dan memakai rem mesin",
+      "alasan": "Rem tidak boleh dipakai terus-menerus."
+     },
+     "cek": [
+      {
+       "q": "下{くだ}り坂{ざか}では、エンジンブレーキを使{つか}います。",
+       "a": true,
+       "why": "Rem tidak panas."
+      },
+      {
+       "q": "車線変更{しゃせんへんこう}は、合図{あいず}なしでします。",
+       "a": false,
+       "why": "Selalu pakai isyarat."
+      },
+      {
+       "q": "合流{ごうりゅう}のとき、後{うし}ろを確認{かくにん}します。",
+       "a": true,
+       "why": "Periksa kendaraan di belakang."
+      }
+     ],
+     "ringkas": [
+      "Isyarat dini sebelum 車線変更{しゃせんへんこう}.",
+      "追{お}い越{こ}し hati-hati.",
+      "下{くだ}り坂{ざか} → エンジンブレーキ."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B9",
+   "judul": "Taati lampu lalu lintas dan rambu",
+   "tujuan": "Kamu bisa menjelaskan arti lampu kuning dan 3 rambu penting (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Taati lampu lalu lintas dan rambu",
+     "tujuan": "Kamu bisa menjelaskan arti lampu kuning dan 3 rambu penting (tuntas ≥ 80%).",
+     "istilah": [
+      "信号",
+      "黄信号",
+      "標識",
+      "道路標示",
+      "遵守",
+      "通行止め"
+     ],
+     "poin": [
+      "**信号{しんごう}** harus **遵守{じゅんしゅ}**. **黄信号{きしんごう}** berarti berhenti, bukan \"bergegas\"; lanjut hanya bila tidak bisa berhenti aman.",
+      "Baca **標識{ひょうしき}** dan **道路標示{どうろひょうじ}** lebih dulu, terutama batas tinggi dan berat untuk truk.",
+      "Bila ada **通行止{つうこうど}め**, putar atau tanya atasan, jangan menerobos."
+     ],
+     "situasi": {
+      "tanya": "Lampu berubah kuning saat kamu masih agak jauh. Apa yang kamu lakukan?",
+      "jawab": "Berhenti dengan aman",
+      "alasan": "Truk berat sulit berhenti mendadak, jadi atur dari awal."
+     },
+     "cek": [
+      {
+       "q": "黄信号{きしんごう}は、急{きゅう}いで進{すす}む合図{あいず}ではありません。",
+       "a": true,
+       "why": "Artinya berhenti."
+      },
+      {
+       "q": "標識{ひょうしき}は、見{み}なくてもいいです。",
+       "a": false,
+       "why": "Wajib dibaca."
+      },
+      {
+       "q": "通行止{つうこうど}めの道{みち}には、入{はい}りません。",
+       "a": true,
+       "why": "Dilarang."
+      }
+     ],
+     "ringkas": [
+      "信号{しんごう} 遵守{じゅんしゅ}.",
+      "黄信号{きしんごう} = berhenti.",
+      "Baca 標識{ひょうしき} truk."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C1",
+   "judul": "Apel sebelum bekerja",
+   "tujuan": "Kamu bisa menyebut 4 hal yang dilaporkan saat 点呼 (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Apel sebelum bekerja",
+     "tujuan": "Kamu bisa menyebut 4 hal yang dilaporkan saat 点呼 (tuntas ≥ 80%).",
+     "istilah": [
+      "点呼",
+      "業務前",
+      "運行管理者",
+      "報告",
+      "免許証",
+      "異常"
+     ],
+     "poin": [
+      "Pada **点呼{てんこ}**, laporkan **体調{たいちょう}**, tidur, dan alkohol kepada **運行管理者{うんこうかんりしゃ}**. Tunjukkan **免許証{めんきょしょう}** bila diminta.",
+      "Jawab jelas dan jujur. Sampaikan **異常{いじょう}** pada kendaraan.",
+      "**業務前{ぎょうむまえ}** dan sesudah bekerja ada **点呼{てんこ}**. Jangan dilewatkan."
+     ],
+     "situasi": {
+      "tanya": "Kamu merasa agak pusing saat apel. Apa yang kamu katakan?",
+      "jawab": "Mengatakan keadaan dengan jujur",
+      "alasan": "Manajer menilai apakah aman berangkat."
+     },
+     "cek": [
+      {
+       "q": "点呼{てんこ}で、体調{たいちょう}を報告{ほうこく}します。",
+       "a": true,
+       "why": "Itu salah satu isinya."
+      },
+      {
+       "q": "調子{ちょうし}が悪{わる}くても、言{い}わなくていいです。",
+       "a": false,
+       "why": "Harus jujur."
+      },
+      {
+       "q": "運行管理者{うんこうかんりしゃ}は、点呼{てんこ}をします。",
+       "a": true,
+       "why": "Itu tugasnya."
+      }
+     ],
+     "ringkas": [
+      "点呼{てんこ} sebelum dan sesudah kerja.",
+      "Lapor 体調{たいちょう} jujur.",
+      "異常{いじょう} → sampaikan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C2",
+   "judul": "Catatan harian dan istirahat",
+   "tujuan": "Kamu bisa menyebut 3 hal yang dicatat di 日報 dan kenapa istirahat penting (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Catatan harian dan istirahat",
+     "tujuan": "Kamu bisa menyebut 3 hal yang dicatat di 日報 dan kenapa istirahat penting (tuntas ≥ 80%).",
+     "istilah": [
+      "運行管理",
+      "休憩",
+      "運転時間",
+      "走行距離",
+      "記録"
+     ],
+     "poin": [
+      "Di **日報{にっぽう}** catat **運転時間{うんてんじかん}**, **走行距離{そうこうきょり}**, dan **休憩{きゅうけい}**. Isi dengan benar.",
+      "**運行管理{うんこうかんり}** memakai catatan ini agar pengemudi tidak kelelahan.",
+      "Ambil **休憩{きゅうけい}** teratur. Berhenti di tempat aman sebelum mengantuk."
+     ],
+     "situasi": {
+      "tanya": "Kamu mulai mengantuk di jalan. Apa yang kamu lakukan?",
+      "jawab": "Berhenti di tempat aman dan istirahat",
+      "alasan": "Mengantuk bisa menyebabkan kecelakaan."
+     },
+     "cek": [
+      {
+       "q": "日報{にっぽう}には、走行距離{そうこうきょり}を書{か}きます。",
+       "a": true,
+       "why": "Itu salah satu isinya."
+      },
+      {
+       "q": "眠{ねむ}くても、休憩{きゅうけい}しないで走{はし}ります。",
+       "a": false,
+       "why": "Harus berhenti."
+      },
+      {
+       "q": "運転時間{うんてんじかん}には、限度{げんど}があります。",
+       "a": true,
+       "why": "Ada batas."
+      }
+     ],
+     "ringkas": [
+      "日報{にっぽう} benar.",
+      "休憩{きゅうけい} teratur.",
+      "Mengantuk → berhenti."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C3",
+   "judul": "Bila terjadi kecelakaan",
+   "tujuan": "Kamu bisa menyebut 4 langkah yang dilakukan setelah kecelakaan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Bila terjadi kecelakaan",
+     "tujuan": "Kamu bisa menyebut 4 langkah yang dilakukan setelah kecelakaan (tuntas ≥ 80%).",
+     "istilah": [
+      "事故",
+      "負傷者",
+      "救護",
+      "警察",
+      "目撃者"
+     ],
+     "poin": [
+      "Pertama **停車{ていしゃ}** dan matikan mesin. Pasang tanda untuk mencegah **二次災害{にじさいがい}**.",
+      "Beri **救護{きゅうご}** kepada **負傷者{ふしょうしゃ}** dan panggil ambulans. Lalu hubungi **警察{けいさつ}** dan atasan.",
+      "Catat nama dan kontak **目撃者{もくげきしゃ}**. Jangan putuskan sendiri soal kesalahan atau uang."
+     ],
+     "situasi": {
+      "tanya": "Kamu menabrak ringan mobil lain dan tidak ada yang luka. Apa yang kamu lakukan?",
+      "jawab": "Berhenti, menghubungi polisi dan atasan",
+      "alasan": "Harus lapor walau kecil."
+     },
+     "cek": [
+      {
+       "q": "事故{じこ}のあと、警察{けいさつ}に連絡{れんらく}します。",
+       "a": true,
+       "why": "Wajib lapor."
+      },
+      {
+       "q": "小{ちい}さな事故{じこ}なら、報告{ほうこく}しなくていいです。",
+       "a": false,
+       "why": "Tetap lapor."
+      },
+      {
+       "q": "二次災害{にじさいがい}を防{ふせ}ぐために、安全{あんぜん}を確保{かくほ}します。",
+       "a": true,
+       "why": "Itu tujuan."
+      }
+     ],
+     "ringkas": [
+      "停車{ていしゃ} dulu.",
+      "救護{きゅうご} + 警察{けいさつ} + atasan.",
+      "Cegah 二次災害{にじさいがい}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C4",
+   "judul": "Cuaca buruk",
+   "tujuan": "Kamu bisa menyebut 3 tindakan saat hujan deras, salju, atau kabut (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Cuaca buruk",
+     "tujuan": "Kamu bisa menyebut 3 tindakan saat hujan deras, salju, atau kabut (tuntas ≥ 80%).",
+     "istilah": [
+      "異常気象",
+      "大雨",
+      "雪",
+      "霧",
+      "スリップ",
+      "路面"
+     ],
+     "poin": [
+      "Saat **大雨{おおあめ}**, **霧{きり}**, atau **雪{ゆき}**, kurangi kecepatan dan tambah jarak.",
+      "**路面{ろめん}** basah atau beku membuat **スリップ**. Hindari rem mendadak dan setir tiba-tiba.",
+      "Bila **異常気象{いじょうきしょう}** parah, hentikan perjalanan di tempat aman dan hubungi atasan."
+     ],
+     "situasi": {
+      "tanya": "Salju turun dan jalan mulai licin. Apa yang kamu lakukan?",
+      "jawab": "Melambat dan menghubungi atasan bila perlu",
+      "alasan": "Jalan licin mudah membuat selip."
+     },
+     "cek": [
+      {
+       "q": "雪{ゆき}道{みち}では、急{きゅう}ブレーキを使{つか}いません。",
+       "a": true,
+       "why": "Bisa selip."
+      },
+      {
+       "q": "大雨{おおあめ}のときも、いつもの速度{そくど}で走{はし}ります。",
+       "a": false,
+       "why": "Harus melambat."
+      },
+      {
+       "q": "霧{きり}のときは、ライトをつけます。",
+       "a": true,
+       "why": "Agar terlihat."
+      }
+     ],
+     "ringkas": [
+      "Hujan/salju/kabut → lambat.",
+      "路面{ろめん} licin → スリップ.",
+      "Parah → berhenti, lapor."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C5",
+   "judul": "Bila terjadi gempa",
+   "tujuan": "Kamu bisa menyebut 3 langkah saat gempa terjadi saat mengemudi (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Bila terjadi gempa",
+     "tujuan": "Kamu bisa menyebut 3 langkah saat gempa terjadi saat mengemudi (tuntas ≥ 80%).",
+     "istilah": [
+      "地震",
+      "揺れ",
+      "津波",
+      "発生",
+      "対応"
+     ],
+     "poin": [
+      "Saat **地震{じしん}** terjadi, kurangi kecepatan pelan-pelan, hidupkan lampu hazard, dan **停車{ていしゃ}** di sisi jalan.",
+      "Dengarkan radio. Bila ada kekhawatiran **津波{つなみ}**, **避難{ひなん}** ke tempat tinggi.",
+      "Tinggalkan kunci di truk dan hubungi atasan untuk **対応{たいおう}** selanjutnya."
+     ],
+     "situasi": {
+      "tanya": "Gempa kuat terjadi saat kamu di jalan tol. Apa yang kamu lakukan?",
+      "jawab": "Melambat, berhenti di sisi jalan, mendengarkan informasi",
+      "alasan": "Mengerem mendadak berbahaya."
+     },
+     "cek": [
+      {
+       "q": "地震{じしん}のとき、急{きゅう}ブレーキは危険{きけん}です。",
+       "a": true,
+       "why": "Pelan-pelan."
+      },
+      {
+       "q": "津波{つなみ}の心配{しんぱい}があっても、車{くるま}の中{なか}にいます。",
+       "a": false,
+       "why": "Harus mengungsi."
+      },
+      {
+       "q": "会社{かいしゃ}の指示{しじ}に従{したが}って対応{たいおう}します。",
+       "a": true,
+       "why": "Ikuti instruksi."
+      }
+     ],
+     "ringkas": [
+      "Pelan dan 停車{ていしゃ}.",
+      "Dengar informasi.",
+      "津波{つなみ} → 避難{ひなん}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C6",
+   "judul": "Titik buta dan cermin",
+   "tujuan": "Kamu bisa menyebut 3 area titik buta truk dan 2 cara memeriksanya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Titik buta dan cermin",
+     "tujuan": "Kamu bisa menyebut 3 area titik buta truk dan 2 cara memeriksanya (tuntas ≥ 80%).",
+     "istilah": [
+      "死角",
+      "ミラー",
+      "後方",
+      "バック",
+      "誘導",
+      "巻き込み"
+     ],
+     "poin": [
+      "**死角{しかく}** truk ada di depan bawah, sisi kiri, dan **後方{こうほう}**. Orang dan sepeda bisa tidak terlihat.",
+      "Periksa **ミラー** dan kamera, dan lihat langsung bila perlu.",
+      "Saat **バック**, turun dan periksa atau minta **誘導{ゆうどう}**. Jangan mundur sendirian tanpa melihat."
+     ],
+     "situasi": {
+      "tanya": "Kamu mau mundur di tempat sempit tanpa kamera belakang. Apa yang kamu lakukan?",
+      "jawab": "Turun melihat, atau minta orang memandu",
+      "alasan": "Belakang adalah titik buta."
+     },
+     "cek": [
+      {
+       "q": "トラックには、死角{しかく}があります。",
+       "a": true,
+       "why": "Besar dan banyak."
+      },
+      {
+       "q": "バックのとき、確認{かくにん}しなくてもいいです。",
+       "a": false,
+       "why": "Harus memeriksa."
+      },
+      {
+       "q": "誘導{ゆうどう}してもらうと、安全{あんぜん}です。",
+       "a": true,
+       "why": "Dipandu lebih aman."
+      }
+     ],
+     "ringkas": [
+      "死角{しかく}: depan, kiri, 後方{こうほう}.",
+      "ミラー + lihat langsung.",
+      "バック → 誘導{ゆうどう}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D1",
+   "judul": "Kenapa muatan harus ditata benar",
+   "tujuan": "Kamu bisa menyebut 3 bahaya akibat muatan yang ditata salah (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kenapa muatan harus ditata benar",
+     "tujuan": "Kamu bisa menyebut 3 bahaya akibat muatan yang ditata salah (tuntas ≥ 80%).",
+     "istilah": [
+      "積み荷",
+      "荷崩れ",
+      "重心",
+      "重量",
+      "固定"
+     ],
+     "poin": [
+      "Muatan salah tata bisa **荷崩{にくず}れ**, menimpa kendaraan lain, dan truk bisa terguling.",
+      "Letakkan barang berat di bawah agar **重心{じゅうしん}** rendah. Hindari **偏{かたよ}り** ke satu sisi.",
+      "Selalu **固定{こてい}** dengan benar dan cek **重量{じゅうりょう}**."
+     ],
+     "situasi": {
+      "tanya": "Muatan berat ada di atas dan ringan di bawah. Apa yang kamu lakukan?",
+      "jawab": "Menata ulang: yang berat di bawah",
+      "alasan": "Titik berat tinggi mudah terguling."
+     },
+     "cek": [
+      {
+       "q": "重{おも}い荷物{にもつ}は、下{した}に積{つ}みます。",
+       "a": true,
+       "why": "Titik berat rendah."
+      },
+      {
+       "q": "荷物{にもつ}は、固定{こてい}しなくてもいいです。",
+       "a": false,
+       "why": "Wajib diikat."
+      },
+      {
+       "q": "荷崩{にくず}れは、事故{じこ}の原因{げんいん}になります。",
+       "a": true,
+       "why": "Bisa menimpa orang."
+      }
+     ],
+     "ringkas": [
+      "Berat di bawah.",
+      "固定{こてい} kuat.",
+      "Cegah 荷崩{にくず}れ."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D2",
+   "judul": "Cara menata muatan agar tidak runtuh",
+   "tujuan": "Kamu bisa menyebut 4 cara menata dan mengikat muatan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Cara menata muatan agar tidak runtuh",
+     "tujuan": "Kamu bisa menyebut 4 cara menata dan mengikat muatan (tuntas ≥ 80%).",
+     "istilah": [
+      "積み付け",
+      "荷台",
+      "ロープ",
+      "ベルト",
+      "すき間",
+      "縛る"
+     ],
+     "poin": [
+      "Tata rapat ke depan, tanpa **すき間{ま}**. Isi celah dengan bahan peredam.",
+      "Ikat dengan **ロープ** atau **ベルト** sekencang mungkin dan cek simpul.",
+      "Cek lagi setelah berjalan sebentar; ikatan bisa kendor."
+     ],
+     "situasi": {
+      "tanya": "Ada celah besar di bak. Apa yang kamu lakukan?",
+      "jawab": "Mengisi celah atau menata ulang",
+      "alasan": "Muatan bergeser bila ada celah."
+     },
+     "cek": [
+      {
+       "q": "ロープは、しっかり縛{しば}ります。",
+       "a": true,
+       "why": "Cek simpul."
+      },
+      {
+       "q": "荷台{にだい}に、すき間{ま}があってもいいです。",
+       "a": false,
+       "why": "Celah membuat muatan bergeser."
+      },
+      {
+       "q": "走{はし}ったあと、ベルトを確認{かくにん}します。",
+       "a": true,
+       "why": "Bisa kendor."
+      }
+     ],
+     "ringkas": [
+      "Rapat, tanpa すき間{ま}.",
+      "ロープ/ベルト kencang.",
+      "Cek ulang."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D3",
+   "judul": "Periksa truk dan muatan",
+   "tujuan": "Kamu bisa menyebut 4 komponen yang diperiksa sebelum berangkat (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Periksa truk dan muatan",
+     "tujuan": "Kamu bisa menyebut 4 komponen yang diperiksa sebelum berangkat (tuntas ≥ 80%).",
+     "istilah": [
+      "点検",
+      "日常点検",
+      "タイヤ",
+      "ブレーキ",
+      "ライト",
+      "異常"
+     ],
+     "poin": [
+      "**日常点検{にちじょうてんけん}** meliputi **タイヤ**, **ブレーキ**, **ライト**, oli, dan air.",
+      "Periksa juga **積{つ}み荷{に}**: terikat, tidak melebihi batas, dan tidak menghalangi pandangan.",
+      "Bila ada **異常{いじょう}**, laporkan dan jangan berangkat sebelum diperbaiki."
+     ],
+     "situasi": {
+      "tanya": "Pedal rem terasa lembek saat pemeriksaan. Apa yang kamu lakukan?",
+      "jawab": "Tidak berangkat, melapor ke atasan",
+      "alasan": "Rem adalah komponen keselamatan."
+     },
+     "cek": [
+      {
+       "q": "出発前{しゅっぱつまえ}に、点検{てんけん}します。",
+       "a": true,
+       "why": "Wajib."
+      },
+      {
+       "q": "異常{いじょう}があっても、そのまま走{はし}ります。",
+       "a": false,
+       "why": "Harus dilaporkan."
+      },
+      {
+       "q": "タイヤも、点検{てんけん}します。",
+       "a": true,
+       "why": "Salah satu komponen."
+      }
+     ],
+     "ringkas": [
+      "日常点検{にちじょうてんけん} harian.",
+      "タイヤ, ブレーキ, ライト.",
+      "異常{いじょう} → jangan berangkat."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D4",
+   "judul": "Pekerjaan bongkar muat yang aman",
+   "tujuan": "Kamu bisa menyebut 4 aturan aman saat bongkar muat (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Pekerjaan bongkar muat yang aman",
+     "tujuan": "Kamu bisa menyebut 4 aturan aman saat bongkar muat (tuntas ≥ 80%).",
+     "istilah": [
+      "荷役",
+      "フォークリフト",
+      "腰",
+      "保護具",
+      "合図"
+     ],
+     "poin": [
+      "Saat **荷役{にやく}**, pakai **保護具{ほごぐ}** (sarung tangan, sepatu). Jangan berdiri di bawah muatan.",
+      "Jauhi **フォークリフト**. Tentukan **合図{あいず}** dan pastikan operator melihat kamu.",
+      "Hindari angkat sendirian beban berat. Lindungi **腰{こし}** dengan lutut ditekuk."
+     ],
+     "situasi": {
+      "tanya": "Forklift mendekat saat kamu membongkar. Apa yang kamu lakukan?",
+      "jawab": "Menyingkir dan memberi isyarat",
+      "alasan": "Menghindari tertabrak."
+     },
+     "cek": [
+      {
+       "q": "フォークリフトの近{ちか}くは、危険{きけん}です。",
+       "a": true,
+       "why": "Jauhi."
+      },
+      {
+       "q": "重{おも}い物{もの}は、一人{ひとり}で無理{むり}に持{も}ちます。",
+       "a": false,
+       "why": "Minta bantuan."
+      },
+      {
+       "q": "荷役{にやく}のとき、保護具{ほごぐ}をつけます。",
+       "a": true,
+       "why": "Wajib."
+      }
+     ],
+     "ringkas": [
+      "保護具{ほごぐ} dipakai.",
+      "Jauhi フォークリフト.",
+      "Lindungi 腰{こし}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D5",
+   "judul": "Truk boks dan pintu belakang",
+   "tujuan": "Kamu bisa menyebut 3 bahaya saat membuka pintu belakang dan menurunkan barang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Truk boks dan pintu belakang",
+     "tujuan": "Kamu bisa menyebut 3 bahaya saat membuka pintu belakang dan menurunkan barang (tuntas ≥ 80%).",
+     "istilah": [
+      "バン",
+      "積卸し",
+      "扉",
+      "落下",
+      "昇降",
+      "転落"
+     ],
+     "poin": [
+      "Sebelum membuka **扉{とびら}**, waspada muatan yang bergeser dan **落下{らっか}**.",
+      "Saat **昇降{しょうこう}**, gunakan pegangan dan hindari melompat. Cegah **転落{てんらく}**.",
+      "Saat **積卸{つみおろ}し**, perhatikan jalan dan orang sekitar."
+     ],
+     "situasi": {
+      "tanya": "Kamu mau membuka pintu belakang yang muatannya miring. Apa yang kamu lakukan?",
+      "jawab": "Membuka pelan-pelan dari samping",
+      "alasan": "Menghindari tertimpa."
+     },
+     "cek": [
+      {
+       "q": "扉{とびら}を開{あ}ける前{まえ}に、荷物{にもつ}を確認{かくにん}します。",
+       "a": true,
+       "why": "Antisipasi落下{らっか}."
+      },
+      {
+       "q": "荷台{にだい}から飛{と}び降{お}りてもいいです。",
+       "a": false,
+       "why": "Berisiko."
+      },
+      {
+       "q": "昇降{しょうこう}のとき、手{て}すりを使{つか}います。",
+       "a": true,
+       "why": "Pegangan."
+      }
+     ],
+     "ringkas": [
+      "Buka 扉{とびら} hati-hati.",
+      "昇降{しょうこう} pakai pegangan.",
+      "Cegah 転落{てんらく}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D6",
+   "judul": "Muatan berlebih dan pengaruhnya pada jalan",
+   "tujuan": "Kamu bisa menyebut 3 akibat muatan berlebih (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Muatan berlebih dan pengaruhnya pada jalan",
+     "tujuan": "Kamu bisa menyebut 3 akibat muatan berlebih (tuntas ≥ 80%).",
+     "istilah": [
+      "過積載",
+      "積載量",
+      "総重量",
+      "道路",
+      "橋",
+      "違反"
+     ],
+     "poin": [
+      "**過積載{かせきさい}** memperpanjang jarak henti, merusak **道路{どうろ}** dan **橋{はし}**, dan merupakan **違反{いはん}**.",
+      "Patuhi **積載量{せきさいりょう}** dan cek **総重量{そうじゅうりょう}**.",
+      "Bila diminta muatan berlebih, tolak dan lapor atasan."
+     ],
+     "situasi": {
+      "tanya": "Pelanggan minta menambah muatan melebihi batas. Apa yang kamu lakukan?",
+      "jawab": "Menolak dan melapor kepada atasan",
+      "alasan": "Itu 過積載{かせきさい}, pelanggaran."
+     },
+     "cek": [
+      {
+       "q": "過積載{かせきさい}は、違反{いはん}です。",
+       "a": true,
+       "why": "Dilarang."
+      },
+      {
+       "q": "積載量{せきさいりょう}は、守{まも}らなくてもいいです。",
+       "a": false,
+       "why": "Harus ditaati."
+      },
+      {
+       "q": "重{おも}い車{くるま}は、橋{はし}や道路{どうろ}に影響{えいきょう}します。",
+       "a": true,
+       "why": "Merusak."
+      }
+     ],
+     "ringkas": [
+      "過積載{かせきさい} = 違反{いはん}.",
+      "Patuhi 積載量{せきさいりょう}.",
+      "Berat → 橋{はし}, 道路{どうろ}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E1",
+   "judul": "Apa itu KYT",
+   "tujuan": "Kamu bisa menjelaskan KYT dan menyebut 3 langkah memakainya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Apa itu KYT",
+     "tujuan": "Kamu bisa menjelaskan KYT dan menyebut 3 langkah memakainya (tuntas ≥ 80%).",
+     "istilah": [
+      "危険予知",
+      "危険要因",
+      "危険",
+      "対策",
+      "安全運転"
+     ],
+     "poin": [
+      "**危険予知{きけんよち}** (KYT): lihat gambar atau situasi, cari **危険要因{きけんよういん}**, lalu pikirkan **対策{たいさく}**.",
+      "Tiga langkah: temukan bahaya, putuskan apa yang dilakukan, dan ucapkan komitmen. Itu mirip **指差呼称{しさこしょう}**.",
+      "Tujuan KYT adalah **安全運転{あんぜんうんてん}** dengan memikirkan bahaya sebelum terjadi."
+     ],
+     "situasi": {
+      "tanya": "Kamu melihat gambar jalan sempit dengan anak bermain. Apa yang dilakukan KYT?",
+      "jawab": "Menyebut bahaya anak berlari keluar, lalu memutuskan melambat",
+      "alasan": "Itu 危険要因{きけんよういん} dan 対策{たいさく}."
+     },
+     "cek": [
+      {
+       "q": "危険予知{きけんよち}は、事故{じこ}を防{ふせ}ぐための練習{れんしゅう}です。",
+       "a": true,
+       "why": "Itu tujuannya."
+      },
+      {
+       "q": "対策{たいさく}は、考{かんが}えなくてもいいです。",
+       "a": false,
+       "why": "Harus diputuskan."
+      },
+      {
+       "q": "指差呼称{しさこしょう}で、確認{かくにん}します。",
+       "a": true,
+       "why": "Menunjuk dan menyebut."
+      }
+     ],
+     "ringkas": [
+      "危険要因{きけんよういん} → 対策{たいさく}.",
+      "指差呼称{しさこしょう}.",
+      "Tujuan: 安全運転{あんぜんうんてん}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E2",
+   "judul": "KYT: persimpangan dan belok kiri",
+   "tujuan": "Kamu bisa menyebut 3 bahaya dan 1 tindakan di persimpangan berlampu (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "KYT: persimpangan dan belok kiri",
+     "tujuan": "Kamu bisa menyebut 3 bahaya dan 1 tindakan di persimpangan berlampu (tuntas ≥ 80%).",
+     "istilah": [
+      "信号機",
+      "左折",
+      "見通し",
+      "減速",
+      "横断",
+      "飛び出し"
+     ],
+     "poin": [
+      "Di persimpangan berlampu, pejalan kaki bisa **横断{おうだん}** dan sepeda bisa lewat di sisi kiri saat **左折{させつ}**.",
+      "Pada **黄信号{きしんごう}**, ada kendaraan yang ingin menerobos. **減速{げんそく}** lebih awal.",
+      "Bila **見通{みとお}し** buruk, **徐行{じょこう}** dan periksa kiri kanan."
+     ],
+     "situasi": {
+      "tanya": "Lampu kuning menyala dan kamu masih 30 meter dari garis. Apa yang kamu lakukan?",
+      "jawab": "Mengurangi kecepatan dan berhenti",
+      "alasan": "Truk berat butuh jarak panjang."
+     },
+     "cek": [
+      {
+       "q": "左折{させつ}のとき、巻{ま}き込{こ}みに注意{ちゅうい}します。",
+       "a": true,
+       "why": "Waspada sisi kiri."
+      },
+      {
+       "q": "黄信号{きしんごう}は、加速{かそく}して通{とお}ります。",
+       "a": false,
+       "why": "Harus berhenti."
+      },
+      {
+       "q": "見通{みとお}しが悪{わる}い交差点{こうさてん}では、徐行{じょこう}します。",
+       "a": true,
+       "why": "Pelan-pelan."
+      }
+     ],
+     "ringkas": [
+      "左折{させつ} → 巻{ま}き込{こ}み.",
+      "黄信号{きしんごう} → 減速{げんそく}.",
+      "見通{みとお}し buruk → 徐行{じょこう}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E3",
+   "judul": "KYT: hujan, salju, dan malam",
+   "tujuan": "Kamu bisa menyebut 3 bahaya pada hujan, salju, dan malam hari beserta tindakannya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "KYT: hujan, salju, dan malam",
+     "tujuan": "Kamu bisa menyebut 3 bahaya pada hujan, salju, dan malam hari beserta tindakannya (tuntas ≥ 80%).",
+     "istilah": [
+      "雨",
+      "夜間",
+      "視界",
+      "路面",
+      "スリップ",
+      "ライト"
+     ],
+     "poin": [
+      "Saat **雨{あめ}**, **路面{ろめん}** licin dan jarak henti panjang. **速度{そくど}** diturunkan, jarak ditambah.",
+      "**夜間{やかん}** dan di **高速道路{こうそくどうろ}**, pejalan kaki atau kendaraan berhenti sulit terlihat. Pakai **ライト** dan jangan terlalu cepat.",
+      "Di jalan bersalju, waspadai **スリップ**: rem pelan, setir halus."
+     ],
+     "situasi": {
+      "tanya": "Hujan lebat di jalan tol pada malam hari. Apa yang kamu lakukan?",
+      "jawab": "Melambat, menambah jarak, menyalakan lampu",
+      "alasan": "Pandangan dan cengkeraman buruk."
+     },
+     "cek": [
+      {
+       "q": "雨{あめ}の日{にち}は、速度{そくど}を落{お}とします。",
+       "a": true,
+       "why": "Jarak henti panjang."
+      },
+      {
+       "q": "夜間{やかん}は、昼{ひる}と同{おな}じ速度{そくど}で走{はし}ります。",
+       "a": false,
+       "why": "Harus lebih hati-hati."
+      },
+      {
+       "q": "スリップに注意{ちゅうい}します。",
+       "a": true,
+       "why": "Rem halus."
+      }
+     ],
+     "ringkas": [
+      "雨{あめ} → lambat, jarak.",
+      "夜間{やかん} → ライト.",
+      "雪{ゆき} → スリップ."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E4",
+   "judul": "KYT: halte bus, lajur, dan sepeda",
+   "tujuan": "Kamu bisa menyebut 3 bahaya di dekat halte bus dan lajur sepeda (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "KYT: halte bus, lajur, dan sepeda",
+     "tujuan": "Kamu bisa menyebut 3 bahaya di dekat halte bus dan lajur sepeda (tuntas ≥ 80%).",
+     "istilah": [
+      "停留所",
+      "自転車レーン",
+      "車線",
+      "追い越し",
+      "発進",
+      "歩行者"
+     ],
+     "poin": [
+      "Di dekat **停留所{ていりゅうじょ}**, bus bisa **発進{はっしん}** dan **歩行者{ほこうしゃ}** keluar dari balik bus. Jangan **追{お}い越{こ}し** sembarangan.",
+      "Di jalan dengan **自転車{じてんしゃ}レーン**, sepeda bisa mendadak keluar atau lewat sisi kiri.",
+      "Di jalan dua **車線{しゃせん}**, periksa kendaraan di lajur lain sebelum pindah."
+     ],
+     "situasi": {
+      "tanya": "Bus berhenti di halte di depanmu. Apa yang kamu lakukan?",
+      "jawab": "Melambat dan tidak menyalip sembarangan",
+      "alasan": "Penumpang mungkin menyeberang."
+     },
+     "cek": [
+      {
+       "q": "バスの陰{かげ}から、歩行者{ほこうしゃ}が出{で}ることがあります。",
+       "a": true,
+       "why": "Waspada."
+      },
+      {
+       "q": "停留所{ていりゅうじょ}の近{ちか}くでは、速{はや}く走{はし}ります。",
+       "a": false,
+       "why": "Harus pelan."
+      },
+      {
+       "q": "自転車{じてんしゃ}レーンでは、自転車{じてんしゃ}に注意{ちゅうい}します。",
+       "a": true,
+       "why": "Waspada sepeda."
+      }
+     ],
+     "ringkas": [
+      "停留所{ていりゅうじょ}: 歩行者{ほこうしゃ}.",
+      "自転車{じてんしゃ}レーン: sepeda.",
+      "車線{しゃせん} pindah: periksa."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+とらっく||truk|トラック
+うんてんしゃ|運転者|pengemudi|運転者
+にもつ|荷物|barang bawaan|荷物
+うんそう|運送|angkutan|運送
+ゆそう|輸送|transportasi barang|輸送
+じこ|事故|kecelakaan|事故
+ついとつ|追突|tabrak belakang|追突
+こうさてん|交差点|persimpangan|交差点
+けんこう|健康|kesehatan|健康
+すいみん|睡眠|tidur|睡眠
+たいちょう|体調|kondisi badan|体調
+ひろう|疲労|kelelahan|疲労
+みだしなみ|身だしなみ|kerapian penampilan|身だしなみ
+せいそう|清掃|membersihkan|清掃
+せいりせいとん|整理整頓|merapikan dan menata|整理整頓
+いんしゅうんてん|飲酒運転|mengemudi setelah minum|飲酒運転
+さけ|酒|minuman keras|酒
+さいこうそくど|最高速度|kecepatan maksimum|最高速度
+せいげんそくど|制限速度|batas kecepatan|制限速度
+そくど|速度|kecepatan|速度
+こうそくどうろ|高速道路|jalan tol|高速道路
+させつ|左折|belok kiri|左折
+うせつ|右折|belok kanan|右折
+ちょくしん|直進|lurus|直進
+じょこう|徐行|berjalan pelan|徐行
+まきこみ|巻き込み|terlindas masuk|巻き込み
+しゃかんきょり|車間距離|jarak antar kendaraan|車間距離
+ていしきょり|停止距離|jarak henti|停止距離
+くうそうきょり|空走距離|jarak reaksi|空走距離
+せいどうきょり|制動距離|jarak pengereman|制動距離
+けいたいでんわ|携帯電話|telepon seluler|携帯電話
+がめん|画面|layar|画面
+ほこうしゃ|歩行者|pejalan kaki|歩行者
+じてんしゃ|自転車|sepeda|自転車
+おうだんほどう|横断歩道|zebra cross|横断歩道
+いちじていし|一時停止|berhenti sejenak|一時停止
+ほご|保護|perlindungan|保護
+ゆうせん|優先|prioritas|優先
+きんきゅうじどうしゃ|緊急自動車|kendaraan darurat|緊急自動車
+きゅうきゅうしゃ|救急車|ambulans|救急車
+ふみきり|踏切|perlintasan kereta|踏切
+けいほうき|警報機|alarm peringatan|警報機
+しゃだんき|遮断機|palang pintu|遮断機
+おいこし|追い越し|menyalip|追越
+さかみち|坂道|jalan menanjak/menurun|坂道
+くだりざか|下り坂|turunan|下り坂
+えんじんぶれーき||rem mesin|エンジンブレーキ
+しんごう|信号|lampu lalu lintas|信号
+きしんごう|黄信号|lampu kuning|黄信号
+ひょうしき|標識|rambu|標識
+どうろひょうじ|道路標示|marka jalan|道路標示
+つうこうどめ|通行止め|jalan ditutup|通行止め
+てんこ|点呼|apel|点呼
+うんこうかんりしゃ|運行管理者|manajer operasi|運行管理者
+うんこうかんり|運行管理|manajemen operasi|運行管理
+ぎょうむまえ|業務前|sebelum bekerja|業務前
+きゅうけい|休憩|istirahat|休憩
+ふしょうしゃ|負傷者|korban luka|負傷者
+きゅうご|救護|pertolongan|救護
+けいさつ|警察|polisi|警察
+もくげきしゃ|目撃者|saksi mata|目撃者
+いじょうきしょう|異常気象|cuaca ekstrem|異常気象
+おおあめ|大雨|hujan deras|大雨
+ゆき|雪|salju|雪
+きり|霧|kabut|霧
+すりっぷ||selip|スリップ
+ろめん|路面|permukaan jalan|路面
+じしん|地震|gempa|地震
+つなみ|津波|tsunami|津波
+ゆれ|揺れ|guncangan|揺れ
+しかく|死角|titik buta|死角
+みらー||kaca spion|ミラー
+こうほう|後方|arah belakang|後方
+ばっく||mundur|バック
+ゆうどう|誘導|pemanduan|誘導
+つみに|積荷|muatan|積荷
+にくずれ|荷崩れ|muatan runtuh|荷崩れ
+じゅうしん|重心|titik berat|重心
+じゅうりょう|重量|berat|重量
+こてい|固定|pengikatan|固定
+つみつけ|積み付け|penataan muatan|積み付け
+にだい|荷台|bak muatan|荷台
+ろーぷ||tali|ロープ
+べると||sabuk pengikat|ベルト
+すきま|すき間|celah|すき間
+てんけん|点検|pemeriksaan|点検
+にちじょうてんけん|日常点検|pemeriksaan harian|日常点検
+たいや||ban|タイヤ
+ぶれーき||rem|ブレーキ
+らいと||lampu|ライト
+いじょう|異常|kelainan|異常
+にやく|荷役|bongkar muat|荷役
+ふぉーくりふと||forklift|フォークリフト
+つみおろし|積卸し|muat bongkar|積卸し
+こし|腰|pinggang|腰
+とびら|扉|pintu|扉
+らっか|落下|jatuh|落下
+しょうこう|昇降|naik turun|昇降
+てんらく|転落|jatuh dari ketinggian|転落
+かせきさい|過積載|muatan berlebih|過積載
+せきさいりょう|積載量|kapasitas muatan|積載量
+そうじゅうりょう|総重量|berat total|総重量
+どうろ|道路|jalan|道路
+はし|橋|jembatan|橋
+いはん|違反|pelanggaran|違反
+きけんよち|危険予知|prediksi bahaya|危険予知
+きけんよういん|危険要因|faktor bahaya|危険要因
+たいさく|対策|tindakan penanggulangan|対策
+しんごうき|信号機|tiang lampu lalu lintas|信号機
+みとおし|見通し|pandangan ke depan|見通し
+しかい|視界|jarak pandang|視界
+やかん|夜間|malam hari|夜間
+ていりゅうじょ|停留所|halte|停留所
+しゃせん|車線|lajur|車線
+じてんしゃれーん|自転車レーン|lajur sepeda|自転車レーン
+うんてんめんきょ|運転免許|SIM|運転免許
+じぎょうよう|事業用|untuk usaha|事業用
+じかよう|自家用|untuk pribadi|自家用
+やくわり|役割|peran|役割
+そんしつ|損失|kerugian|損失
+えいきょう|影響|dampak|影響
+しんねん|信念|keyakinan|信念
+うんてんせき|運転席|kursi pengemudi|運転席
+あしもと|足元|area kaki|足元
+しゃない|車内|di dalam kendaraan|車内
+げんいん|原因|penyebab|原因
+じょうたい|状態|keadaan|状態
