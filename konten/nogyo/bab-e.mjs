@@ -1,0 +1,57 @@
+/* Buku E · 野菜の仕事 (pekerjaan ladang sayur: bibit, tanam, gulma, panen). Acuan: daftar kata kerja ladang (レタス・白菜) versi Indonesia + buku teks 農業技能測定試験. PERLU DICEK. */
+export default [
+{ k:'E1', j:'Menyiapkan bibit dan menanam', t:'Kamu bisa menyebut 6 alat dan bahan pembibitan dan mengerti perintah menanam bibit dengan kedalaman yang benar (tuntas ≥ 80%).',
+  kata:[
+   ['苗作り','なえつくり','pembuatan bibit','苗 (bibit) + 作り (membuat).','苗作{なえつく}りは三月{さんがつ}に始{はじ}めます。|Pembuatan bibit dimulai bulan Maret.','苗作'],
+   ['種蒔き','たねまき','menabur benih','種 (benih) + 蒔き (menabur).','種蒔{たねま}きは、浅{あさ}く土{つち}をかけます。|Menabur benih: tutup tipis dengan tanah.','種蒔'],
+   ['ポット','ぽっと','pot semai','Dari kata Inggris "pot".','ポットに土{つち}を入{い}れます。|Saya mengisi pot dengan tanah.','ポット'],
+   ['トレイ','とれい','baki semai','Dari kata Inggris "tray".','トレイを並{なら}べてください。|Tolong tata baki.','トレイ'],
+   ['培土','ばいど','tanah olahan untuk semai','培 (memelihara) + 土 (tanah).','培土{ばいど}をトレイに入{い}れます。|Saya mengisi baki dengan tanah olahan.','培土'],
+   ['植える','うえる','menanam','Kata kerja kelompok II.','苗{なえ}を植{う}えます。|Saya menanam bibit.','植え'],
+  ],
+  poin:['Urutan awal: **苗作り** (pembibitan) → **種蒔き** (menabur benih) di **ポット** atau **トレイ** berisi **培土** → **植える** (menanam ke ladang).','**苗の首** (leher bibit) harus sama tinggi dengan lubang plastik penutup. Kedalaman tanam adalah hal yang paling penting.','Terlalu dalam atau terlalu dangkal sama-sama ダメ (tidak boleh). Tanam akar lurus (まっすぐ), jangan hancurkan akar.'],
+  sit:{tanya:'Kamu menanam bibit, tapi bagian lehernya terkubur dalam. Apa yang harus kamu lakukan?',jawab:'Atur lagi supaya leher bibit sama tinggi dengan lubang plastik',alasan:'Tinggi leher bibit dengan lubang harus sama.'},
+  cek:[['苗の首は、マルチの穴と同じ高さにします。',true,'Leher bibit harus sama tinggi dengan lubang.'],['深く植えても大丈夫です。',false,'Terlalu dalam tidak boleh.'],['培土は、苗作りに使う土です。',true,'培土 = tanah olahan untuk pembibitan.']],
+  ringkas:['苗作り → 種蒔き → 植える.','ポット, トレイ, 培土.','Kedalaman tanam: leher bibit = tinggi lubang.'] },
+
+{ k:'E2', j:'Membuat lubang dan kedalaman tanam', t:'Kamu bisa memakai 6 kata untuk membuat lubang tanam dan menilai kedalamannya (tuntas ≥ 80%).',
+  kata:[
+   ['穴','あな','lubang','Kata asli untuk lubang.','マルチの印{しるし}の上{うえ}に穴{あな}をあけてください。|Buat lubang di atas tanda plastik penutup.','あな'],
+   ['深い','ふかい','dalam','Kata sifat い; lawan あさい.','深{ふか}くてもダメです。|Terlalu dalam juga tidak boleh.','ふかい'],
+   ['浅い','あさい','dangkal','Kata sifat い; lawan ふかい.','浅{あさ}くてもダメです。|Terlalu dangkal juga tidak boleh.','あさい'],
+   ['根','ね','akar','Kata asli untuk akar.','根{ね}をまっすぐに植{う}えてください。|Tanam akar dengan lurus.','根'],
+   ['指','ゆび','jari','Kata asli untuk jari.','指{ゆび}を入{い}れて確認{かくにん}しながらあけてください。|Buat lubang sambil mengecek dengan jari.','ゆび'],
+   ['畝','うね','bedengan','Gundukan tanah memanjang untuk menanam.','ローラーで畝{うね}を平{たいら}にしてください。|Ratakan bedengan dengan rol.','うね'],
+  ],
+  poin:['Buat **穴** di atas tanda plastik penutup. **深さ** (kedalaman) mengikuti panjang **根** bibit.','Cek kedalaman dengan memasukkan **指** saat melubangi. Bila sudah terbiasa, lakukan dengan cepat.','**畝** harus rata; ratakan dengan rol sebelum menanam.'],
+  sit:{tanya:'Kamu ragu apakah lubang sudah cukup dalam. Apa yang kamu lakukan?',jawab:'Masukkan jari untuk mengecek',alasan:'Cek kedalaman dengan jari sambil melubangi.'},
+  cek:[['穴は、苗の根の深さにあけます。',true,'Kedalaman lubang mengikuti panjang akar bibit.'],['浅いは、「ふかい」という意味です。',false,'浅い = dangkal.'],['畝は、土を高くした細長い所です。',true,'畝 = bedengan.']],
+  ringkas:['穴 di atas tanda plastik penutup.','深い ⇄ 浅い: keduanya salah bila berlebihan.','Cek kedalaman dengan 指.'] },
+
+{ k:'E3', j:'Rumput dan pupuk tambahan', t:'Kamu bisa menyebut 5 pekerjaan perawatan ladang (cabut rumput, pupuk tambahan, pemasangan plastik) dan hati-hati pupuk tidak mengenai sayur (tuntas ≥ 80%).',
+  kata:[
+   ['草取り','くさとり','mencabut rumput','草 (rumput) + 取り (mengambil).','草取{くさと}りをします。|Saya mencabut rumput.','草取'],
+   ['追肥','ついひ','pupuk tambahan','追 (menambah) + 肥 (pupuk).','追肥{ついひ}をしてください。|Tolong beri pupuk tambahan.','追肥'],
+   ['マルチ','まるち','plastik penutup bedengan','Dari kata Inggris "mulch".','マルチの穴{あな}の中{なか}の草{くさ}に気{き}をつけてください。|Perhatikan rumput di dalam lubang plastik.','マルチ'],
+   ['ローラー','ろーらー','rol','Dari kata Inggris "roller".','ローラーで畝{うね}を平{たいら}にしてください。|Ratakan bedengan dengan rol.','ローラー'],
+   ['草','くさ','rumput','Kata asli untuk rumput.','マルチの歩{ある}く所{ところ}も草{くさ}を取{と}ってください。|Cabut juga rumput di jalur jalan plastik.','草'],
+  ],
+  poin:['**草取り**: cabut rumput di lubang plastik dan di jalur jalan di sekitar plastik.','**追肥**: beri **肥料** ke dalam lubang. Hati-hati agar pupuk tidak mengenai tanaman.','Kantong plastik yang penuh sampah diletakkan di luar ladang.'],
+  sit:{tanya:'Kamu memberi pupuk tambahan. Apa yang harus kamu jaga?',jawab:'Pupuk jangan mengenai sayur',alasan:'Pupuk di dalam lubang, jangan sampai mengenai tanaman.'},
+  cek:[['追肥は、あとから足す肥料です。',true,'追肥 = pupuk tambahan.'],['草取りは、草を植えることです。',false,'草取り = mencabut rumput.'],['ローラーは、畝を平らにするときに使います。',true,'ローラー = rol untuk meratakan.']],
+  ringkas:['草取り = cabut rumput.','追肥 = pupuk tambahan di dalam lubang.','ローラー meratakan 畝.'] },
+
+{ k:'E4', j:'Panen dan pengiriman', t:'Kamu bisa menyebut 6 hal untuk panen dan pengiriman sayur (selada dan kubis cina) dan memuat truk dengan benar (tuntas ≥ 80%).',
+  kata:[
+   ['出荷','しゅっか','pengiriman hasil panen','出 (keluar) + 荷 (muatan).','出荷{しゅっか}をします。|Kami melakukan pengiriman hasil panen.','出荷'],
+   ['集荷場','しゅうかじょう','tempat pengumpulan hasil panen','集 (mengumpulkan) + 荷 (muatan) + 場 (tempat).','集荷場{しゅうかじょう}へレタスを下{お}ろします。|Saya menurunkan selada di tempat pengumpulan.','集荷場'],
+   ['切り口','きりくち','bagian potongan','切る (memotong) + 口 (mulut/bukaan).','切{き}り口{くち}を上{うえ}にして並{なら}べてください。|Tata dengan bagian potongan menghadap atas.','切り口'],
+   ['白菜','はくさい','kubis cina','白 (putih) + 菜 (sayuran).','白菜{はくさい}の入{はい}ったコンテナを運{はこ}びます。|Saya mengangkut kontainer berisi kubis cina.','白菜'],
+   ['コンテナ','こんてな','kontainer, peti','Dari kata Inggris "container".','コンテナを並{なら}べてください。|Tolong tata kontainer.','コンテナ'],
+   ['事故','じこ','kecelakaan','事 (hal) + 故 (sebab).','車{くるま}が来{く}るので、事故{じこ}に気{き}をつけてください。|Banyak mobil lewat, hati-hati kecelakaan.','事故'],
+  ],
+  poin:['Alur panen: potong → tata di **コンテナ** / kardus dengan **切り口** menghadap atas → siram potongan → muat di truk → bawa ke **集荷場**.','Saat memuat truk, tumpuk dengan rapi supaya jumlahnya mudah dihitung; setelah selesai, **確認** jumlah. Saat hujan, kardus tidak boleh basah.','Di **集荷場** banyak mobil lalu-lalang, jadi hati-hati **事故**. Kerjakan dengan cepat dan benar.'],
+  sit:{tanya:'Selesai memuat truk, apa yang harus kamu lakukan sebelum berangkat?',jawab:'数を確認する',alasan:'Setelah memuat, cek jumlah dengan benar.'},
+  cek:[['出荷は、育てたやさいを送ることです。',true,'出荷 = mengirim hasil panen.'],['雨の日は、ダンボールをぬらしてもいいです。',false,'Kardus tidak boleh basah saat hujan.'],['集荷場には、車がたくさん通ります。',true,'Banyak mobil lewat, jadi hati-hati.']],
+  ringkas:['Potong → tata → muat → bawa ke 集荷場.','切り口 menghadap atas; kardus jangan basah.','Hati-hati 事故 di 集荷場.'] },
+]

@@ -1,0 +1,63 @@
+# kanji|bacaan|kelompok|arti  (bentuk kamus). Diambil dari buku teks 農業技能測定試験 (耕種・畜産共通, versi Indonesia) dan daftar kata kerja ladang; arti ditulis sendiri. PERLU DICEK.
+洗う|あらう|1|mencuci
+有る|ある|1|ada (benda mati)
+開ける|あける|2|membuka
+行く|いく|1|pergi
+居る|いる|2|ada (orang, hewan)
+入れる|いれる|2|memasukkan
+起きる|おきる|2|bangun
+置く|おく|1|meletakkan
+下ろす|おろす|1|menurunkan
+買う|かう|1|membeli
+帰る|かえる|1|pulang
+書く|かく|1|menulis
+掛ける|かける|2|menggantung, memasang
+片付ける|かたづける|2|merapikan
+被る|かぶる|1|memakai (di kepala)
+着る|きる|2|memakai (pakaian)
+来る|くる|3|datang
+切る|きる|1|memotong
+気をつける|きをつける|2|berhati-hati
+消す|けす|1|mematikan, menghapus
+触る|さわる|1|menyentuh
+閉める|しめる|2|menutup
+締める|しめる|2|mengencangkan (sabuk)
+する|する|3|melakukan
+捨てる|すてる|2|membuang
+食べる|たべる|2|makan
+出す|だす|1|mengeluarkan
+出来る|できる|2|bisa, selesai
+使う|つかう|1|memakai
+作る|つくる|1|membuat
+付ける|つける|2|menyalakan, memasang
+取る|とる|1|mengambil, memetik
+脱ぐ|ぬぐ|1|melepas (pakaian)
+寝る|ねる|2|tidur
+載せる|のせる|2|menaruh di atas, memuat
+飲む|のむ|1|minum
+履く|はく|1|memakai (celana, sepatu)
+運ぶ|はこぶ|1|mengangkut
+外す|はずす|1|melepas
+話す|はなす|1|berbicara
+降る|ふる|1|turun (hujan, salju)
+見せる|みせる|2|memperlihatkan
+見る|みる|2|melihat
+持って行く|もっていく|1|membawa (ke sana)
+持って来る|もってくる|3|membawa (ke sini)
+休む|やすむ|1|beristirahat, libur
+止む|やむ|1|berhenti (hujan)
+読む|よむ|1|membaca
+分かる|わかる|1|mengerti
+植える|うえる|2|menanam
+蒔く|まく|1|menabur
+掘る|ほる|1|menggali
+組み立てる|くみたてる|2|merakit
+上げる|あげる|2|mengangkat, menaikkan
+押す|おす|1|mendorong, menekan
+移す|うつす|1|memindahkan
+取り付ける|とりつける|2|memasang
+並べる|ならべる|2|menata, menjajarkan
+積む|つむ|1|menumpuk, memuat
+敷く|しく|1|menghamparkan, mengalasi
+確認する|かくにんする|3|memastikan, mengecek
+出荷する|しゅっかする|3|mengirim hasil panen

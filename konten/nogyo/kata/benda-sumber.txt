@@ -1,0 +1,139 @@
+あめ|雨|hujan|あめ
+あき|秋|musim gugur|あき
+あさ|朝|pagi|朝
+あさごはん|朝ご飯|sarapan|あさごはん
+あし|足|kaki|あし
+あした|明日|besok|あした
+あたま|頭|kepala|あたま
+いえ|家|rumah|いえ
+いす|椅子|kursi|いす
+いちりんしゃ|一輪車|gerobak sorong|いちりんしゃ
+いま|今|sekarang|いま
+いね|稲|padi|イネ
+うち|家|rumah, kediaman|うち
+うわぎ|上着|jaket|うわぎ
+えんぴつ|鉛筆|pensil|えんぴつ
+おかね|お金|uang|おかね
+おちゃ|お茶|teh|おちゃ
+かいだん|階段|tangga|かいだん
+かお|顔|wajah|かお
+かぎ|鍵|kunci|かぎ
+かぜ|風邪|masuk angin, flu|かぜ
+かぞく|家族|keluarga|かぞく
+かばん|鞄|tas|かばん
+かま|鎌|sabit|かま
+かみ|紙|kertas|かみ
+かん|缶|kaleng|かん
+くすり|薬|obat|くすり
+くだもの|果物|buah|くだもの
+くち|口|mulut|くち
+くつ|靴|sepatu|くつ
+くつした|靴下|kaus kaki|くつした
+くに|国|negara|くに
+くび|首|leher|くび
+くるま|車|mobil|くるま
+くわ|鍬|cangkul|くわ
+ごはん|ご飯|nasi, makan|ごはん
+ごみ||sampah|ごみ
+さいふ|財布|dompet|さいふ
+さかな|魚|ikan|さかな
+さぎょうふく|作業服|baju kerja|さぎょうふく
+さら|皿|piring|さら
+しごと|仕事|pekerjaan|しごと
+じてんしゃ|自転車|sepeda|じてんしゃ
+しゃしん|写真|foto|しゃしん
+そうこ|倉庫|gudang|そうこ
+そうじ|掃除|membersihkan|そうじ
+そと|外|luar|そと
+たまご|卵|telur|たまご
+たんぼ|田んぼ|sawah|たんぼ
+ちゃわん|茶碗|mangkuk nasi|ちゃわん
+つくえ|机|meja|つくえ
+つち|土|tanah|つち
+て|手|tangan|手
+てぶくろ|手袋|sarung tangan|てぶくろ
+でんき|電気|listrik, lampu|でんき
+でんしゃ|電車|kereta listrik|でんしゃ
+でんわ|電話|telepon|でんわ
+とけい|時計|jam, arloji|とけい
+なえ|苗|bibit|なえ
+なつ|夏|musim panas|なつ
+なまえ|名前|nama|なまえ
+にく|肉|daging|にく
+にほん|日本|Jepang|にほん
+にわとり|鶏|ayam|ニワトリ
+ねつ|熱|demam|ねつ
+はこ|箱|kotak|はこ
+はさみ|鋏|gunting|はさみ
+はし|箸|sumpit|はし
+はたけ|畑|ladang, kebun|はたけ
+はな|鼻|hidung|鼻
+はる|春|musim semi|はる
+ひだり|左|kiri|ひだり
+ひりょう|肥料|pupuk|ひりょう
+びょういん|病院|rumah sakit|びょういん
+びょうき|病気|sakit, penyakit|びょうき
+ふくろ|袋|kantong|ふくろ
+ふゆ|冬|musim dingin|ふゆ
+ふろ|風呂|kamar mandi, bak mandi|ふろ
+へや|部屋|kamar|へや
+ぼうし|帽子|topi|ぼうし
+まど|窓|jendela|まど
+まんなか|真ん中|tengah|まんなか
+みぎ|右|kanan|みぎ
+みず|水|air|みず
+みせ|店|toko|みせ
+みみ|耳|telinga|みみ
+め|目|mata|目
+めがね|眼鏡|kacamata|めがね
+やさい|野菜|sayur|やさい
+ゆき|雪|salju|ゆき
+ゆび|指|jari|ゆび
+よる|夜|malam|よる
+れいぞうこ|冷蔵庫|kulkas|れいぞうこ
+くさ|草|rumput|くさ
+ね|根|akar|根
+うね|畝|bedengan|うね
+あな|穴|lubang|あな
+きりくち|切り口|bagian potongan|きりくち
+しゅっか|出荷|pengiriman hasil panen|しゅっか
+しゅうかじょう|集荷場|tempat pengumpulan hasil panen|しゅうかじょう
+じこ|事故|kecelakaan|じこ
+ひじょうぐち|非常口|pintu darurat|ひじょうぐち
+はくさい|白菜|kubis cina|はくさい
+レタス||selada|レタス
+スコップ||sekop|スコップ
+バケツ||ember|バケツ
+パン||roti|パン
+ハウス||rumah kaca|ハウス
+スーパー||supermarket|スーパー
+ガス||gas|ガス
+コップ||gelas|コップ
+スプーン||sendok|スプーン
+フォーク||garpu|フォーク
+シャツ||kemeja|シャツ
+ズボン||celana panjang|ズボン
+マスク||masker|マスク
+ベルト||ikat pinggang|ベルト
+ヘルメット||helm|ヘルメット
+ゴーグル||kacamata pelindung|ゴーグル
+テープ||selotip, pita perekat|テープ
+スイッチ||saklar|スイッチ
+ドア||pintu|ドア
+シャワー||pancuran|シャワー
+カーテン||gorden|カーテン
+ブドウ||anggur|ブドウ
+トウモロコシ||jagung|トウモロコシ
+トマト||tomat|トマト
+トラック||truk|トラック
+トラクター||traktor|トラクター
+バス||bus|バス
+スマホ||ponsel pintar|スマホ
+ペン||pena|ペン
+トイレ||toilet|トイレ
+ポット||pot semai|ポット
+トレイ||baki semai|トレイ
+マルチ||plastik penutup bedengan|マルチ
+ローラー||rol|ローラー
+コンテナ||kontainer, peti|コンテナ
+ダンボール||kardus|ダンボール

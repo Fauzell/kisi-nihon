@@ -1,0 +1,19 @@
+/* Menyaring daftar kata kerja dan kata benda 農業 menurut kemunculannya di buku sumber (Kotoba_Pertanian.md + ASAT_JP_id_1.md).
+   Kata kerja: kunci muncul >= 1x. Kata benda: kunci muncul >= 2x (sama dengan aturan modul 宿泊).
+   Masukan: konten/nogyo/kata/kerja-sumber.txt (kanji|bacaan|kelompok|arti|kunci) dan benda-sumber.txt (bacaan|kanji|arti|kunci).
+   Keluaran: kerja.txt dan benda.txt (format tools/kata-jft.mjs). Pakai: node tools/nogyo-kata.mjs <sumber1.md> <sumber2.md> */
+import fs from 'node:fs';
+const nf = (t) => t.normalize('NFKC').toLowerCase();
+const md = process.argv.slice(2).map((f) => nf(fs.readFileSync(f, 'utf8'))).join('\n');
+const cnt = (k) => md.split(nf(k)).length - 1;
+const dir = 'konten/nogyo/kata';
+const baca = (f) => fs.readFileSync(`${dir}/${f}`, 'utf8').split('\n').filter((l) => l && l[0] !== '#').map((l) => l.split('|'));
+const head = '(bentuk kamus). Diambil dari buku teks 農業技能測定試験 (耕種・畜産共通, versi Indonesia) dan daftar kata kerja ladang; arti ditulis sendiri. PERLU DICEK.';
+const out = (f, h, rows) => fs.writeFileSync(`${dir}/${f}`, h + '\n' + rows.join('\n') + '\n');
+const drop = [];
+const kerja = baca('kerja-sumber.txt').filter((r) => (cnt(r[4]) >= 1 ? true : (drop.push(r[0]), false)));
+const benda = []; const seen = new Set();
+for (const r of baca('benda-sumber.txt')) { const key = (r[1] || r[0]); if (seen.has(key + '|' + r[0])) continue; seen.add(key + '|' + r[0]); if (cnt(r[3]) >= 2) benda.push(r); else drop.push(r[1] || r[0]); }
+out('kerja.txt', '# kanji|bacaan|kelompok|arti  ' + head, kerja.map((r) => r.slice(0, 4).join('|')));
+out('benda.txt', '# bacaan|kanji (boleh kosong)|arti  ' + head, benda.map((r) => r.slice(0, 3).join('|')));
+console.log('kata kerja', kerja.length, '| kata benda', benda.length, '| dibuang:', drop.join(' '));

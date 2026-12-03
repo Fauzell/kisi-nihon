@@ -1,0 +1,132 @@
+# bacaan|kanji (boleh kosong)|arti  (bentuk kamus). Diambil dari buku teks 農業技能測定試験 (耕種・畜産共通, versi Indonesia) dan daftar kata kerja ladang; arti ditulis sendiri. PERLU DICEK.
+あめ|雨|hujan
+あき|秋|musim gugur
+あさ|朝|pagi
+あさごはん|朝ご飯|sarapan
+あし|足|kaki
+あした|明日|besok
+あたま|頭|kepala
+いえ|家|rumah
+いす|椅子|kursi
+いちりんしゃ|一輪車|gerobak sorong
+いま|今|sekarang
+いね|稲|padi
+うち|家|rumah, kediaman
+うわぎ|上着|jaket
+えんぴつ|鉛筆|pensil
+おかね|お金|uang
+おちゃ|お茶|teh
+かいだん|階段|tangga
+かお|顔|wajah
+かぎ|鍵|kunci
+かぜ|風邪|masuk angin, flu
+かぞく|家族|keluarga
+かばん|鞄|tas
+かま|鎌|sabit
+かみ|紙|kertas
+かん|缶|kaleng
+くすり|薬|obat
+くだもの|果物|buah
+くち|口|mulut
+くつ|靴|sepatu
+くつした|靴下|kaus kaki
+くに|国|negara
+くび|首|leher
+くるま|車|mobil
+くわ|鍬|cangkul
+ごはん|ご飯|nasi, makan
+ごみ||sampah
+さいふ|財布|dompet
+さかな|魚|ikan
+さぎょうふく|作業服|baju kerja
+さら|皿|piring
+しごと|仕事|pekerjaan
+じてんしゃ|自転車|sepeda
+しゃしん|写真|foto
+そうこ|倉庫|gudang
+そうじ|掃除|membersihkan
+そと|外|luar
+たまご|卵|telur
+たんぼ|田んぼ|sawah
+ちゃわん|茶碗|mangkuk nasi
+つくえ|机|meja
+つち|土|tanah
+て|手|tangan
+てぶくろ|手袋|sarung tangan
+でんき|電気|listrik, lampu
+でんしゃ|電車|kereta listrik
+でんわ|電話|telepon
+とけい|時計|jam, arloji
+なえ|苗|bibit
+なつ|夏|musim panas
+なまえ|名前|nama
+にく|肉|daging
+にほん|日本|Jepang
+にわとり|鶏|ayam
+ねつ|熱|demam
+はこ|箱|kotak
+はさみ|鋏|gunting
+はし|箸|sumpit
+はたけ|畑|ladang, kebun
+はる|春|musim semi
+ひだり|左|kiri
+ひりょう|肥料|pupuk
+びょういん|病院|rumah sakit
+びょうき|病気|sakit, penyakit
+ふくろ|袋|kantong
+ふゆ|冬|musim dingin
+ふろ|風呂|kamar mandi, bak mandi
+へや|部屋|kamar
+ぼうし|帽子|topi
+まど|窓|jendela
+まんなか|真ん中|tengah
+みぎ|右|kanan
+みず|水|air
+みせ|店|toko
+みみ|耳|telinga
+めがね|眼鏡|kacamata
+やさい|野菜|sayur
+ゆき|雪|salju
+ゆび|指|jari
+よる|夜|malam
+れいぞうこ|冷蔵庫|kulkas
+くさ|草|rumput
+ね|根|akar
+うね|畝|bedengan
+あな|穴|lubang
+しゅっか|出荷|pengiriman hasil panen
+ひじょうぐち|非常口|pintu darurat
+レタス||selada
+スコップ||sekop
+バケツ||ember
+パン||roti
+ハウス||rumah kaca
+スーパー||supermarket
+ガス||gas
+コップ||gelas
+スプーン||sendok
+フォーク||garpu
+シャツ||kemeja
+ズボン||celana panjang
+マスク||masker
+ベルト||ikat pinggang
+ヘルメット||helm
+ゴーグル||kacamata pelindung
+テープ||selotip, pita perekat
+スイッチ||saklar
+ドア||pintu
+シャワー||pancuran
+カーテン||gorden
+ブドウ||anggur
+トウモロコシ||jagung
+トマト||tomat
+トラック||truk
+トラクター||traktor
+バス||bus
+スマホ||ponsel pintar
+ペン||pena
+トイレ||toilet
+マルチ||plastik penutup bedengan
+ローラー||rol
+コンテナ||kontainer, peti
+ダンボール||kardus

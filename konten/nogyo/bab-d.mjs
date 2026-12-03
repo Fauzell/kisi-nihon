@@ -1,0 +1,58 @@
+/* Buku D · 動作 (kata kerja kerja). Acuan: buku teks 農業技能測定試験 (bab kata kerja) + daftar kata kerja ladang (versi Indonesia). PERLU DICEK. */
+export default [
+{ k:'D1', j:'Membuka, menutup, menyalakan', t:'Kamu bisa memakai 6 kata kerja buka-tutup-nyala dalam perintah 「～てください」 dan larangan 「～ないでください」 (tuntas ≥ 80%).',
+  kata:[
+   ['開ける','あける','membuka','Kata kerja kelompok II; lawan しめる.','窓{まど}を開{あ}けてください。|Tolong buka jendela.','あけます'],
+   ['閉める','しめる','menutup','Kata kerja kelompok II; lawan あける.','ドアを閉{し}めてください。|Tolong tutup pintu.','しめます'],
+   ['付ける','つける','menyalakan, memasang','Kata kerja kelompok II; juga dibaca つく untuk "menyala".','電気{でんき}を付{つ}けてください。|Tolong nyalakan lampu.','つけます'],
+   ['消す','けす','mematikan','Kata kerja kelompok I; lawan つける.','スイッチを消{け}しましたか。|Apakah kamu sudah mematikan saklar?','けします'],
+   ['出す','だす','mengeluarkan','Kata kerja kelompok I; lawan いれる.','箱{はこ}から苗{なえ}を出{だ}します。|Saya mengeluarkan bibit dari kotak.','だします'],
+   ['入れる','いれる','memasukkan','Kata kerja kelompok II; lawan だす.','バケツに水{みず}を入{い}れてください。|Tolong isi ember dengan air.','いれます'],
+  ],
+  poin:['Pasangan lawan kata: **開ける** ⇄ **閉める**, **付ける** ⇄ **消す**, **出す** ⇄ **入れる**. Hafalkan sepasang-sepasang.','Bentuk **て**: あけて, しめて, つけて, けして, だして, いれて. Tambah **ください** untuk meminta.','Larangan: bentuk **ない** + でください. Contoh: 「あけないでください」 (jangan dibuka).'],
+  sit:{tanya:'Atasan: 「かぎをしめてください」. Apa yang kamu lakukan?',jawab:'kunci ditutup',alasan:'閉める = menutup.'},
+  cek:[['消すは、あかりをつけることです。',false,'消す = mematikan, lawan dari つける.'],['開けるは、閉めるの反対です。',true,'あける (buka) adalah lawan しめる (tutup).'],['入れるは、中に置くことです。',true,'入れる = memasukkan.']],
+  ringkas:['あける ⇄ しめる; つける ⇄ けす; だす ⇄ いれる.','～てください = tolong ～.','～ないでください = jangan ～.'] },
+
+{ k:'D2', j:'Mengangkut dan memindahkan', t:'Kamu bisa memakai 6 kata kerja mengangkut dan memindahkan barang dalam perintah di lokasi kerja (tuntas ≥ 80%).',
+  kata:[
+   ['運ぶ','はこぶ','mengangkut, membawa','Kata kerja kelompok I; 運 = mengangkut.','重{おも}い箱{はこ}は二人{ふたり}で運{はこ}びます。|Kotak berat diangkut berdua.','はこびます'],
+   ['持って来る','もってくる','membawa (ke sini)','持つ (memegang) + 来る (datang).','スコップを持{も}って来{き}てください。|Tolong bawa sekop ke sini.','もってきます'],
+   ['持って行く','もっていく','membawa (ke sana)','持つ (memegang) + 行く (pergi).','倉庫{そうこ}へ肥料{ひりょう}を持{も}って行{い}きます。|Saya membawa pupuk ke gudang.','もっていきます'],
+   ['下ろす','おろす','menurunkan','Kata kerja kelompok I.','集荷場{しゅうかじょう}へレタスを下{お}ろします。|Saya menurunkan selada di tempat pengumpulan.','おろします'],
+   ['載せる','のせる','menaruh di atas, memuat','Kata kerja kelompok II.','トラックに箱{はこ}を載{の}せます。|Saya menaruh kotak di truk.','のせます'],
+   ['置く','おく','meletakkan','Kata kerja kelompok I.','ここに箱{はこ}を置{お}いてください。|Tolong taruh kotak di sini.','おきます'],
+  ],
+  poin:['Alur angkut: **持って来る** (bawa ke sini) → **載せる** (muat ke truk) → **運ぶ** (angkut) → **下ろす** (turunkan) → **置く** (letakkan).','**持って来る** dan **持って行く** berlawanan arah: ke arah pembicara atau menjauh dari pembicara.','Barang berat: angkut berdua, jangan memaksakan. Katakan 「てつだってください」 bila perlu.'],
+  sit:{tanya:'Atasan di gudang: 「ひりょうをもってきてください」. Kamu harus bagaimana?',jawab:'membawa pupuk ke atasan',alasan:'もってくる = membawa ke arah pembicara.'},
+  cek:[['運ぶは、ものを持って別の場所へ移すことです。',true,'運ぶ = mengangkut.'],['下ろすは、ものを高い所へ上げることです。',false,'下ろす = menurunkan.'],['載せるは、ものを上に置くことです。',true,'載せる = menaruh di atas.']],
+  ringkas:['はこぶ, おろす, のせる, おく.','もってくる (ke sini) ⇄ もっていく (ke sana).','Barang berat: berdua.'] },
+
+{ k:'D3', j:'Memotong, mencuci, merapikan', t:'Kamu bisa memakai 6 kata kerja memotong, mencuci, dan merapikan dalam urutan kerja harian (tuntas ≥ 80%).',
+  kata:[
+   ['切る','きる','memotong','Kata kerja kelompok I.','この鋏{はさみ}で切{き}ってください。|Tolong potong dengan gunting ini.','きります'],
+   ['洗う','あらう','mencuci','Kata kerja kelompok I.','茶碗{ちゃわん}を洗{あら}ってください。|Tolong cuci mangkuk.','あらいます'],
+   ['片付ける','かたづける','merapikan, membereskan','Kata kerja kelompok II.','使{つか}った鎌{かま}を片付{かたづ}けてください。|Bereskan sabit yang sudah dipakai.','かたづけます'],
+   ['捨てる','すてる','membuang','Kata kerja kelompok II.','ここにごみを捨{す}てないでください。|Jangan buang sampah di sini.','すてます'],
+   ['使う','つかう','memakai','Kata kerja kelompok I.','このバケツは使{つか}わないでください。|Jangan pakai ember ini.','つかいます'],
+   ['作る','つくる','membuat, menanam (hasil)','Kata kerja kelompok I.','おいしい野菜{やさい}を作{つく}りたいです。|Saya ingin menanam sayur yang enak.','つくります'],
+  ],
+  poin:['Urutan pekerjaan rapi: **使う** (pakai) → **洗う** (cuci) → **片付ける** (rapikan). Biasakan setiap hari.','**切る** dipakai untuk memotong sayur atau tali; alatnya: 鋏 (gunting), ナイフ (pisau), 鎌 (sabit).','**捨てる** hanya di tempat sampah. Pilah sesuai 缶, 瓶, 紙.'],
+  sit:{tanya:'Kamu selesai memakai sabit. Apa yang kamu lakukan?',jawab:'洗って片付ける',alasan:'Sabit dicuci dan dibereskan setelah dipakai.'},
+  cek:[['洗うは、水できれいにすることです。',true,'洗う = mencuci.'],['捨てるは、ものを大切にしまうことです。',false,'捨てる = membuang.'],['片付けるは、つかったあとにきれいにしまうことです。',true,'片付ける = membereskan.']],
+  ringkas:['切る, 洗う, 片付ける, 捨てる.','Pakai → cuci → rapikan.','Buang sesuai jenis sampah.'] },
+
+{ k:'D4', j:'Pergi, datang, bangun, istirahat', t:'Kamu bisa memakai 6 kata kerja pergi-datang dan jam hidup untuk menceritakan jadwal harian dalam bentuk ます (tuntas ≥ 80%).',
+  kata:[
+   ['行く','いく','pergi','Kata kerja kelompok I.','明日{あした}は東京{とうきょう}へ行{い}きます。|Besok saya pergi ke Tokyo.','いきます'],
+   ['来る','くる','datang','Kata kerja kelompok III (tidak beraturan).','日本{にほん}へ来{き}ました。|Saya datang ke Jepang.','きます'],
+   ['帰る','かえる','pulang','Kata kerja kelompok I.','五時{ごじ}に家{うち}へ帰{かえ}ります。|Jam 5 saya pulang.','かえります'],
+   ['起きる','おきる','bangun','Kata kerja kelompok II.','毎日{まいにち}六時{ろくじ}に起{お}きます。|Setiap hari saya bangun jam 6.','おきます'],
+   ['寝る','ねる','tidur','Kata kerja kelompok II.','夜{よる}は十時{じゅうじ}に寝{ね}ます。|Malam saya tidur jam 10.','ねます'],
+   ['休む','やすむ','beristirahat, libur','Kata kerja kelompok I.','日曜日{にちようび}は休{やす}みます。|Hari Minggu saya libur.','やすみます'],
+  ],
+  poin:['Jadwal harian: **起きる** (bangun) → **行く** (pergi bekerja) → **休む** (istirahat) → **帰る** (pulang) → **寝る** (tidur).','Bentuk ます adalah bentuk sopan: いきます, きます, かえります, おきます, ねます, やすみます.','**来る** tidak beraturan: きます / きました / きません. **行く** menjauh, **来る** mendekat.'],
+  sit:{tanya:'Kamu mau bilang "Setiap hari saya bangun jam 6". Apa katamu?',jawab:'毎日六時に起きます',alasan:'起きる = bangun; 毎日 = setiap hari.'},
+  cek:[['休むは、仕事をしないことです。',true,'休む = beristirahat atau libur.'],['来るは、遠くへ行くことです。',false,'来る = datang ke arah pembicara.'],['帰るは、うちにもどることです。',true,'帰る = pulang.']],
+  ringkas:['いきます, きます, かえります.','おきます, ねます, やすみます.','きます tidak beraturan.'] },
+]

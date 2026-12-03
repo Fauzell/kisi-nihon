@@ -1,0 +1,62 @@
+洗う|あらう|1|mencuci|あらいます
+有る|ある|1|ada (benda mati)|あります
+開ける|あける|2|membuka|あけます
+行く|いく|1|pergi|いきます
+居る|いる|2|ada (orang, hewan)|います
+入れる|いれる|2|memasukkan|いれます
+起きる|おきる|2|bangun|おきます
+置く|おく|1|meletakkan|おきます
+下ろす|おろす|1|menurunkan|おろします
+買う|かう|1|membeli|かいます
+帰る|かえる|1|pulang|かえります
+書く|かく|1|menulis|かきます
+掛ける|かける|2|menggantung, memasang|かけます
+片付ける|かたづける|2|merapikan|かたづけます
+被る|かぶる|1|memakai (di kepala)|かぶります
+着る|きる|2|memakai (pakaian)|きます
+来る|くる|3|datang|きます
+切る|きる|1|memotong|きります
+気をつける|きをつける|2|berhati-hati|きをつけます
+消す|けす|1|mematikan, menghapus|けします
+触る|さわる|1|menyentuh|さわります
+閉める|しめる|2|menutup|しめます
+締める|しめる|2|mengencangkan (sabuk)|しめます
+する|する|3|melakukan|します
+捨てる|すてる|2|membuang|すてます
+食べる|たべる|2|makan|たべます
+出す|だす|1|mengeluarkan|だします
+出来る|できる|2|bisa, selesai|できます
+使う|つかう|1|memakai|つかいます
+作る|つくる|1|membuat|つくります
+付ける|つける|2|menyalakan, memasang|つけます
+取る|とる|1|mengambil, memetik|とります
+脱ぐ|ぬぐ|1|melepas (pakaian)|ぬぎます
+寝る|ねる|2|tidur|ねます
+載せる|のせる|2|menaruh di atas, memuat|のせます
+飲む|のむ|1|minum|のみます
+履く|はく|1|memakai (celana, sepatu)|はきます
+運ぶ|はこぶ|1|mengangkut|はこびます
+外す|はずす|1|melepas|はずします
+話す|はなす|1|berbicara|はなします
+降る|ふる|1|turun (hujan, salju)|ふります
+見せる|みせる|2|memperlihatkan|みせます
+見る|みる|2|melihat|みます
+持って行く|もっていく|1|membawa (ke sana)|もっていきます
+持って来る|もってくる|3|membawa (ke sini)|もってきます
+休む|やすむ|1|beristirahat, libur|やすみます
+止む|やむ|1|berhenti (hujan)|やみます
+読む|よむ|1|membaca|よみます
+分かる|わかる|1|mengerti|わかります
+植える|うえる|2|menanam|植え
+蒔く|まく|1|menabur|蒔
+掘る|ほる|1|menggali|ほる
+組み立てる|くみたてる|2|merakit|くみたて
+上げる|あげる|2|mengangkat, menaikkan|あげる
+押す|おす|1|mendorong, menekan|おす
+移す|うつす|1|memindahkan|うつす
+取り付ける|とりつける|2|memasang|とりつけ
+並べる|ならべる|2|menata, menjajarkan|並べて
+積む|つむ|1|menumpuk, memuat|積み
+敷く|しく|1|menghamparkan, mengalasi|しいて
+確認する|かくにんする|3|memastikan, mengecek|確認
+出荷する|しゅっかする|3|mengirim hasil panen|出荷

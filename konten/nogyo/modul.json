@@ -1,0 +1,1323 @@
+{
+ "_catatan": "Modul 農業 · Pertanian, 6 buku, dibuat 4 Des 2026 dengan skill EBLA. Acuan topik dan kosakata: buku teks bahasa Jepang 農業技能測定試験 (耕種・畜産共通, versi Indonesia) dan daftar kata kerja ladang; kalimat dan soal ditulis sendiri. Furigana: 漢字{かな}. PERLU DICEK (fakta, bahasa Jepang) oleh praktisi pertanian dan penutur Jepang.",
+ "bidang": "農業",
+ "nama": "Pertanian",
+ "buku": {
+  "A": [
+   "数と時間",
+   "Angka dan waktu"
+  ],
+  "B": [
+   "暮らし",
+   "Hidup sehari-hari"
+  ],
+  "C": [
+   "畑と道具",
+   "Ladang, alat, dan tanaman"
+  ],
+  "D": [
+   "動作",
+   "Kata kerja di tempat kerja"
+  ],
+  "E": [
+   "野菜の仕事",
+   "Pekerjaan ladang sayur"
+  ],
+  "F": [
+   "安全と会話",
+   "Keselamatan dan percakapan"
+  ]
+ },
+ "pilot": [
+  "A1"
+ ],
+ "bab": [
+  {
+   "kode": "A1",
+   "judul": "Angka dan harga",
+   "tujuan": "Kamu bisa membaca 4 satuan angka (1, 100, 1.000, 10.000) dan menanyakan harga dengan いくら (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Angka dan harga",
+     "tujuan": "Kamu bisa membaca 4 satuan angka (1, 100, 1.000, 10.000) dan menanyakan harga dengan いくら (tuntas ≥ 80%).",
+     "istilah": [
+      "円",
+      "百",
+      "千",
+      "万",
+      "いくら"
+     ],
+     "poin": [
+      "Sebut harga dengan **円{えん}** di belakang angka: 150円{えん} dibaca ひゃくごじゅうえん, 3000円{えん} dibaca さんぜんえん.",
+      "Satuan besar: **百{ひゃく}** (100), **千{せん}** (1.000), **万{まん}** (10.000). Perhatikan bunyi khusus seperti ろっぴゃく (600) dan はっせん (8.000).",
+      "Tanya harga dengan **いくら**: 「これはいくらですか。」"
+     ],
+     "situasi": {
+      "tanya": "Kamu mau tahu harga sarung tangan di toko. Apa yang kamu tanyakan?",
+      "jawab": "これはいくらですか",
+      "alasan": "いくら dipakai untuk menanyakan harga."
+     },
+     "cek": [
+      {
+       "q": "3000円{えん}は、さんぜんえんと読{よ}みます。",
+       "a": true,
+       "why": "3000 dibaca さんぜん, lalu えん."
+      },
+      {
+       "q": "万{まん}は、千{せん}の十倍{じゅうばい}です。",
+       "a": true,
+       "why": "万{まん} = 10.000, 千{せん} = 1.000."
+      },
+      {
+       "q": "いくらは、「だれ」という意味{いみ}です。",
+       "a": false,
+       "why": "いくら artinya berapa harganya, bukan siapa."
+      }
+     ],
+     "ringkas": [
+      "円{えん} = yen; 百{ひゃく}・千{せん}・万{まん} = 100, 1.000, 10.000.",
+      "Bunyi khusus: ろっぴゃく, さんぜん, はっせん.",
+      "Tanya harga: いくらですか."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A2",
+   "judul": "Nama hari dalam seminggu",
+   "tujuan": "Kamu bisa menyebut 7 nama hari dalam bahasa Jepang dan membaca jadwal kerja mingguan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Nama hari dalam seminggu",
+     "tujuan": "Kamu bisa menyebut 7 nama hari dalam bahasa Jepang dan membaca jadwal kerja mingguan (tuntas ≥ 80%).",
+     "istilah": [
+      "月曜日",
+      "火曜日",
+      "水曜日",
+      "木曜日",
+      "金曜日",
+      "土曜日",
+      "日曜日"
+     ],
+     "poin": [
+      "Tujuh hari memakai unsur alam: **月{げつ}** (bulan), **火{か}** (api), **水{すい}** (air), **木{もく}** (pohon), **金{きん}** (emas), **土{ど}** (tanah), **日{にち}** (matahari), lalu ditambah 曜日{にち} (ようび).",
+      "Hari ke-1 minggu di kalender Jepang bisa Senin atau Minggu. Cek kalender tempat kerjamu.",
+      "Dalam jadwal kerja, hari sering ditulis satu huruf kanji saja: 月{げつ}, 火{か}, 水{すい}, 木{もく}, 金{きん}, 土{ど}, 日{にち}."
+     ],
+     "situasi": {
+      "tanya": "Di jadwal tertulis 「金{きん}」 untuk pengiriman hasil panen. Hari apa itu?",
+      "jawab": "金曜日{きんようび}",
+      "alasan": "金{きん} = きんようび, yaitu hari Jumat."
+     },
+     "cek": [
+      {
+       "q": "土曜日{どようび}は、どようびと読{よ}みます。",
+       "a": true,
+       "why": "土{つち} = tanah, dibaca ど di sini."
+      },
+      {
+       "q": "水曜日{すいようび}は、月曜日{げつようび}の次{つぎ}の日{にち}です。",
+       "a": false,
+       "why": "Setelah Senin adalah Selasa (火曜日{かようび}), bukan Rabu."
+      },
+      {
+       "q": "日曜日{にちようび}は、にちようびです。",
+       "a": true,
+       "why": "日曜日{にちようび} = hari Minggu."
+      }
+     ],
+     "ringkas": [
+      "月{げつ}火{か}水{すい}木{もく}金{きん}土{ど}日{にち} = Senin sampai Minggu.",
+      "Tambahkan 曜日{にち} (ようび) di belakang.",
+      "Di jadwal sering hanya 1 huruf kanji."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A3",
+   "judul": "Tanggal dalam sebulan",
+   "tujuan": "Kamu bisa membaca 5 tanggal khusus (1, 2, 8, 10, 20) dan menyebut tanggal kerja (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Tanggal dalam sebulan",
+     "tujuan": "Kamu bisa membaca 5 tanggal khusus (1, 2, 8, 10, 20) dan menyebut tanggal kerja (tuntas ≥ 80%).",
+     "istilah": [
+      "一日",
+      "二日",
+      "八日",
+      "十日",
+      "二十日"
+     ],
+     "poin": [
+      "Tanggal 1 sampai 10 dan tanggal 14, 20, 24 punya **bacaan khusus** yang harus dihafal: ついたち, ふつか, みっか, よっか, いつか, むいか, なのか, ようか, ここのか, とおか.",
+      "Tanggal 11 dan seterusnya (kecuali 14, 20, 24) memakai angka + **日{にち}**: じゅういちにち, じゅうさんにち.",
+      "Tanya tanggal dengan **なんにち**. Urutan menulis tanggal: 年{ねん} (tahun), 月{がつ} (bulan), 日{にち} (tanggal)."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang 「はつかにしゅっかです」. Tanggal berapa pengiriman?",
+      "jawab": "20日{にち}",
+      "alasan": "はつか = tanggal 20."
+     },
+     "cek": [
+      {
+       "q": "八日{ようか}は、ようかと読{よ}みます。",
+       "a": true,
+       "why": "Tanggal 8 dibaca ようか."
+      },
+      {
+       "q": "二十日{はつか}は、にじゅうにちとだけ読{よ}みます。",
+       "a": false,
+       "why": "Tanggal 20 punya bacaan khusus はつか."
+      },
+      {
+       "q": "一日{ついたち}は、ついたちと読{よ}みます。",
+       "a": true,
+       "why": "Tanggal 1 dibaca ついたち."
+      }
+     ],
+     "ringkas": [
+      "Tanggal 1–10, 14, 20, 24: bacaan khusus.",
+      "Lainnya: angka + にち.",
+      "Tanya: なんにち."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A4",
+   "judul": "Kemarin, hari ini, besok",
+   "tujuan": "Kamu bisa menyebut 6 kata waktu (kemarin, hari ini, besok, minggu ini, setiap hari, sekarang) di kalimat (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kemarin, hari ini, besok",
+     "tujuan": "Kamu bisa menyebut 6 kata waktu (kemarin, hari ini, besok, minggu ini, setiap hari, sekarang) di kalimat (tuntas ≥ 80%).",
+     "istilah": [
+      "昨日",
+      "今日",
+      "明日",
+      "今週",
+      "毎日",
+      "今"
+     ],
+     "poin": [
+      "Urutan waktu: **昨日{きのう}** (kemarin) → **今日{きょう}** (hari ini) → **明日{あした}** (besok). Minggu: 先週{せんしゅう} → **今週{こんしゅう}** → 来週{らいしゅう}.",
+      "**毎日{まいにち}** = setiap hari. **今{いま}** = sekarang; tanya jam dengan 「いま なんじですか」.",
+      "Kata kerja ikut waktu: ～ました untuk lampau (きのう), ～ます untuk sekarang/akan datang (きょう, あした)."
+     ],
+     "situasi": {
+      "tanya": "Kamu mau bilang \"Besok saya libur\". Kata waktu apa yang dipakai?",
+      "jawab": "あした",
+      "alasan": "明日{あした} (あした) berarti besok."
+     },
+     "cek": [
+      {
+       "q": "昨日{きのう}は、「あした」という意味{いみ}です。",
+       "a": false,
+       "why": "昨日{きのう} (きのう) = kemarin. Besok = 明日{あした}."
+      },
+      {
+       "q": "毎日{まいにち}は、「ぜんぶの日{にち}」という意味{いみ}です。",
+       "a": true,
+       "why": "毎日{まいにち} = setiap hari."
+      },
+      {
+       "q": "今週{こんしゅう}は、このしゅうです。",
+       "a": true,
+       "why": "今週{こんしゅう} = minggu ini."
+      }
+     ],
+     "ringkas": [
+      "きのう, きょう, あした = kemarin, hari ini, besok.",
+      "まいにち = setiap hari.",
+      "いま = sekarang."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B1",
+   "judul": "Makanan dan minuman",
+   "tujuan": "Kamu bisa menyebut 8 makanan dan minuman sehari-hari dan memakainya dalam kalimat 「～をください」 (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Makanan dan minuman",
+     "tujuan": "Kamu bisa menyebut 8 makanan dan minuman sehari-hari dan memakainya dalam kalimat 「～をください」 (tuntas ≥ 80%).",
+     "istilah": [
+      "ご飯",
+      "牛乳",
+      "お茶",
+      "魚",
+      "肉",
+      "卵",
+      "野菜",
+      "果物"
+     ],
+     "poin": [
+      "Bahan pangan yang sering kamu temui di pertanian: **野菜{やさい}**, **果物{くだもの}**, **卵{たまご}**, **牛乳{ぎゅうにゅう}**. Ini juga hasil kerjamu.",
+      "Tiga waktu makan: 朝{あさ}ご飯{はん} (sarapan), 昼{ひる}ご飯{はん} (makan siang), 晩{ばん}ご飯{はん} (makan malam). **ご飯{はん}** juga berarti nasi.",
+      "Pola minta: 「～をください」. Contoh: 「お茶{ちゃ}をください。」"
+     ],
+     "situasi": {
+      "tanya": "Saat istirahat kamu mau minta teh. Apa katamu?",
+      "jawab": "お茶{ちゃ}をください",
+      "alasan": "「～をください」dipakai untuk meminta sesuatu."
+     },
+     "cek": [
+      {
+       "q": "卵{たまご}は、にわとりが産{う}みます。",
+       "a": true,
+       "why": "Telur dihasilkan ayam."
+      },
+      {
+       "q": "野菜{やさい}は、くだもののことです。",
+       "a": false,
+       "why": "野菜{やさい} = sayur; buah = 果物{くだもの}."
+      },
+      {
+       "q": "牛乳{ぎゅうにゅう}は、ぎゅうにゅうと読{よ}みます。",
+       "a": true,
+       "why": "牛乳{ぎゅうにゅう} dibaca ぎゅうにゅう."
+      }
+     ],
+     "ringkas": [
+      "野菜{やさい} = sayur, 果物{くだもの} = buah, 卵{たまご} = telur.",
+      "ご飯{はん} = nasi sekaligus makan.",
+      "Minta: ～をください."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B2",
+   "judul": "Kamar, pintu, dan lampu",
+   "tujuan": "Kamu bisa menyebut 7 benda di rumah dan tempat kerja dan memakai 「あけてください／しめてください」 (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kamar, pintu, dan lampu",
+     "tujuan": "Kamu bisa menyebut 7 benda di rumah dan tempat kerja dan memakai 「あけてください／しめてください」 (tuntas ≥ 80%).",
+     "istilah": [
+      "部屋",
+      "窓",
+      "非常口",
+      "階段",
+      "電気",
+      "風呂",
+      "トイレ"
+     ],
+     "poin": [
+      "Benda di tempat tinggal: **部屋{へや}**, **窓{まど}**, **電気{でんき}**, **風呂{ふろ}**, **トイレ**. Banyak perusahaan pertanian menyediakan asrama.",
+      "**非常口{ひじょうぐち}** dan **階段{かいだん}** penting untuk keselamatan. Cari tahu letak pintu darurat di hari pertama.",
+      "Perintah halus: 「あけてください」 (tolong buka), 「しめてください」 (tolong tutup), 「つけてください」 (tolong nyalakan)."
+     ],
+     "situasi": {
+      "tanya": "Kamu masuk bangunan baru. Hal apa yang perlu kamu cari tahu lebih dulu demi keselamatan?",
+      "jawab": "非常口{ひじょうぐち}",
+      "alasan": "Letak pintu darurat harus diketahui sejak awal."
+     },
+     "cek": [
+      {
+       "q": "窓{まど}は、まどと読{よ}みます。",
+       "a": true,
+       "why": "窓{まど} dibaca まど."
+      },
+      {
+       "q": "電気{でんき}は、「ごはん」という意味{いみ}です。",
+       "a": false,
+       "why": "電気{でんき} = listrik atau lampu."
+      },
+      {
+       "q": "非常口{ひじょうぐち}は、きんきゅうのときに使{つか}います。",
+       "a": true,
+       "why": "非常口{ひじょうぐち} = pintu darurat."
+      }
+     ],
+     "ringkas": [
+      "部屋{へや}, 窓{まど}, 電気{でんき}, 風呂{ふろ}, トイレ.",
+      "非常口{ひじょうぐち} = pintu darurat; cari tahu letaknya.",
+      "～てください = tolong ～."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B3",
+   "judul": "Pakaian dan pelindung kerja",
+   "tujuan": "Kamu bisa menyebut 7 pakaian dan pelindung kerja dan mengerti perintah memakai atau melepasnya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Pakaian dan pelindung kerja",
+     "tujuan": "Kamu bisa menyebut 7 pakaian dan pelindung kerja dan mengerti perintah memakai atau melepasnya (tuntas ≥ 80%).",
+     "istilah": [
+      "作業服",
+      "帽子",
+      "マスク",
+      "手袋",
+      "長靴",
+      "ヘルメット",
+      "ズボン"
+     ],
+     "poin": [
+      "Pelindung wajib di banyak pekerjaan: **帽子{ぼうし}**, **マスク**, **手袋{てぶくろ}**, **長靴{ながぐつ}**, **ヘルメット**. Pakai sebelum mulai kerja.",
+      "Kata kerja memakai berbeda menurut bagian tubuh: かぶる (topi, helm), はく (celana, sepatu), つける (masker, sarung tangan).",
+      "Larangan: 「ぬがないでください」 (jangan dilepas), 「とらないでください」 (jangan dicopot)."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang 「ヘルメットをかぶってください」. Apa yang harus kamu lakukan?",
+      "jawab": "ヘルメットをかぶる",
+      "alasan": "かぶる = memakai di kepala."
+     },
+     "cek": [
+      {
+       "q": "長靴{ながぐつ}は、足{あし}にはきます。",
+       "a": true,
+       "why": "長靴{ながぐつ} dipakai di kaki."
+      },
+      {
+       "q": "手袋{てぶくろ}は、あたまにかぶります。",
+       "a": false,
+       "why": "手袋{てぶくろ} dipakai di tangan."
+      },
+      {
+       "q": "作業服{さぎょうふく}は、仕事{しごと}のときに着{き}る服{ふく}です。",
+       "a": true,
+       "why": "作業服{さぎょうふく} = baju kerja."
+      }
+     ],
+     "ringkas": [
+      "作業服{さぎょうふく}, 帽子{ぼうし}, マスク, 手袋{てぶくろ}, 長靴{ながぐつ}, ヘルメット.",
+      "かぶる (kepala), はく (kaki), つける (muka/tangan).",
+      "Larangan: ～ないでください."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B4",
+   "judul": "Tubuh dan sakit",
+   "tujuan": "Kamu bisa menyebut 7 bagian tubuh dan kata sakit, lalu melapor \"kepala saya sakit\" kepada atasan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Tubuh dan sakit",
+     "tujuan": "Kamu bisa menyebut 7 bagian tubuh dan kata sakit, lalu melapor \"kepala saya sakit\" kepada atasan (tuntas ≥ 80%).",
+     "istilah": [
+      "頭",
+      "体",
+      "手",
+      "足",
+      "病気",
+      "熱",
+      "薬"
+     ],
+     "poin": [
+      "Bagian tubuh yang sering dipakai kerja: **頭{あたま}**, **手{て}**, **足{あし}**. Tubuh seluruhnya: **体{からだ}**.",
+      "Lapor sakit: 「あたまがいたいです」, 「ねつがあります」. Sebut bagian yang sakit dulu, lalu いたい (sakit).",
+      "**病気{びょうき}** = sakit; **薬{くすり}** = obat. Bila perlu berobat, bilang ke atasan sebelum pulang."
+     ],
+     "situasi": {
+      "tanya": "Badanmu panas 38 derajat pagi ini. Apa yang kamu katakan?",
+      "jawab": "ねつがあります",
+      "alasan": "「ねつがあります」 = saya demam. Laporkan segera."
+     },
+     "cek": [
+      {
+       "q": "頭{あたま}は、あたまと読{よ}みます。",
+       "a": true,
+       "why": "頭{あたま} dibaca あたま."
+      },
+      {
+       "q": "薬{くすり}は、飲{の}むものです。",
+       "a": true,
+       "why": "Obat diminum."
+      },
+      {
+       "q": "熱{ねつ}は、足{あし}のことです。",
+       "a": false,
+       "why": "熱{ねつ} = demam."
+      }
+     ],
+     "ringkas": [
+      "頭{あたま}, 手{て}, 足{あし}, 体{からだ}.",
+      "熱{ねつ} = demam; 病気{びょうき} = sakit; 薬{くすり} = obat.",
+      "Lapor: ～がいたいです／ねつがあります."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C1",
+   "judul": "Tempat kerja pertanian",
+   "tujuan": "Kamu bisa menyebut 6 tempat kerja pertanian (ladang, sawah, rumah kaca, gudang) dan tanah serta pupuk (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Tempat kerja pertanian",
+     "tujuan": "Kamu bisa menyebut 6 tempat kerja pertanian (ladang, sawah, rumah kaca, gudang) dan tanah serta pupuk (tuntas ≥ 80%).",
+     "istilah": [
+      "畑",
+      "田んぼ",
+      "ハウス",
+      "倉庫",
+      "土",
+      "肥料"
+     ],
+     "poin": [
+      "Tempat kerja: **畑{はたけ}** (ladang), **田{た}んぼ** (sawah, air digenangi), **ハウス** (rumah kaca), **倉庫{そうこ}** (gudang alat dan pupuk).",
+      "**土{つち}** adalah modal petani. **肥料{ひりょう}** diberi supaya tanah subur; perhatikan jumlahnya.",
+      "Perintah umum: 「そうこからひりょうをもってきて」 (bawakan pupuk dari gudang)."
+     ],
+     "situasi": {
+      "tanya": "Atasan menyuruh mengambil pupuk. Kamu harus ke mana?",
+      "jawab": "倉庫{そうこ}",
+      "alasan": "Pupuk dan alat biasanya disimpan di 倉庫{そうこ}."
+     },
+     "cek": [
+      {
+       "q": "田{た}んぼは、水{みず}をためて米{こめ}を作{つく}る所{ところ}です。",
+       "a": true,
+       "why": "Sawah digenangi air untuk menanam padi."
+      },
+      {
+       "q": "ハウスは、牛{うし}を飼{か}う小屋{こや}のことです。",
+       "a": false,
+       "why": "ハウス = rumah kaca atau rumah plastik."
+      },
+      {
+       "q": "肥料{ひりょう}は、土{つち}を元気{げんき}にするものです。",
+       "a": true,
+       "why": "Pupuk menyuburkan tanah."
+      }
+     ],
+     "ringkas": [
+      "畑{はたけ}, 田{た}んぼ, ハウス, 倉庫{そうこ}.",
+      "土{つち} = tanah; 肥料{ひりょう} = pupuk.",
+      "Ambil dari gudang: そうこから."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C2",
+   "judul": "Alat dan mesin ladang",
+   "tujuan": "Kamu bisa menyebut 6 alat atau mesin ladang dan mengerti perintah mengambilnya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Alat dan mesin ladang",
+     "tujuan": "Kamu bisa menyebut 6 alat atau mesin ladang dan mengerti perintah mengambilnya (tuntas ≥ 80%).",
+     "istilah": [
+      "鍬",
+      "鎌",
+      "スコップ",
+      "バケツ",
+      "トラクター",
+      "一輪車"
+     ],
+     "poin": [
+      "Alat tangan: **鍬{くわ}**, **鎌{かま}**, **スコップ**, **バケツ**. Cek kondisi sebelum dipakai dan taruh kembali setelah selesai.",
+      "Mesin dan kendaraan ladang: **トラクター**, **一輪車{いちりんしゃ}**. Jangan memakai mesin sebelum diajari.",
+      "Pola perintah: 「～をもってきてください」 (tolong bawakan ～), 「かたづけてください」 (tolong bereskan)."
+     ],
+     "situasi": {
+      "tanya": "Atasan: 「スコップをもってきてください」. Alat apa yang kamu bawa?",
+      "jawab": "スコップ (sekop)",
+      "alasan": "スコップ = sekop."
+     },
+     "cek": [
+      {
+       "q": "鎌{かま}は、草{くさ}を刈{か}るときに使{つか}います。",
+       "a": true,
+       "why": "Sabit dipakai memotong rumput."
+      },
+      {
+       "q": "トラクターは、手{て}で押{お}す道具{どうぐ}です。",
+       "a": false,
+       "why": "トラクター = traktor, mesin."
+      },
+      {
+       "q": "バケツは、水{みず}を入{い}れるものです。",
+       "a": true,
+       "why": "バケツ = ember."
+      }
+     ],
+     "ringkas": [
+      "鍬{くわ}, 鎌{かま}, スコップ, バケツ.",
+      "トラクター, 一輪車{いちりんしゃ} = mesin dan kendaraan ladang.",
+      "Perintah: もってきて, かたづけて."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C3",
+   "judul": "Tanaman dan hewan ternak",
+   "tujuan": "Kamu bisa menyebut 7 tanaman atau ternak di pertanian Jepang dan bibit (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Tanaman dan hewan ternak",
+     "tujuan": "Kamu bisa menyebut 7 tanaman atau ternak di pertanian Jepang dan bibit (tuntas ≥ 80%).",
+     "istilah": [
+      "イネ",
+      "トウモロコシ",
+      "ブドウ",
+      "トマト",
+      "茄子",
+      "苗",
+      "ニワトリ"
+     ],
+     "poin": [
+      "Tanaman yang sering muncul: **イネ**, **トウモロコシ**, **ブドウ**, **トマト**, **茄子{なす}**. Nama tanaman sering ditulis katakana.",
+      "**苗{なえ}** = bibit. Penanaman bibit adalah pekerjaan inti di ladang sayur (lihat Buku E).",
+      "**ニワトリ** = ayam ternak; telurnya (**卵{たまご}**) dikumpulkan setiap hari."
+     ],
+     "situasi": {
+      "tanya": "Atasan: 「この苗{なえ}は元気{げんき}ですね」. Apa yang sedang dikatakan atasan?",
+      "jawab": "bibit ini sehat",
+      "alasan": "苗{なえ} = bibit; 元気{げんき} = sehat."
+     },
+     "cek": [
+      {
+       "q": "苗{なえ}は、植{う}える前{まえ}の小{ちい}さい植物{しょくぶつ}です。",
+       "a": true,
+       "why": "苗{なえ} = bibit."
+      },
+      {
+       "q": "ニワトリは、さかなのことです。",
+       "a": false,
+       "why": "ニワトリ = ayam."
+      },
+      {
+       "q": "トマトは、野菜{やさい}です。",
+       "a": true,
+       "why": "Tomat termasuk sayur."
+      }
+     ],
+     "ringkas": [
+      "イネ, トウモロコシ, ブドウ, トマト, 茄子{なす}.",
+      "苗{なえ} = bibit.",
+      "ニワトリ = ayam."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C4",
+   "judul": "Wadah dan bahan pengemas",
+   "tujuan": "Kamu bisa menyebut 6 wadah atau bahan pengemas dan meletakkan hasil panen di wadah yang tepat (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Wadah dan bahan pengemas",
+     "tujuan": "Kamu bisa menyebut 6 wadah atau bahan pengemas dan meletakkan hasil panen di wadah yang tepat (tuntas ≥ 80%).",
+     "istilah": [
+      "箱",
+      "袋",
+      "瓶",
+      "缶",
+      "紙",
+      "テープ"
+     ],
+     "poin": [
+      "Hasil panen dikemas di **箱{はこ}** (kardus) atau **袋{ふくろ}** (kantong). Hitung jumlahnya sebelum dikirim.",
+      "Sampah dipilah: **缶{かん}** (kaleng), **瓶{びん}** (botol), **紙{かみ}** (kertas). Buang pada tempatnya.",
+      "Hitung kertas dan benda tipis dengan まい; tanya jumlahnya dengan **なんまい**."
+     ],
+     "situasi": {
+      "tanya": "Kamu menemukan kaleng kosong di ladang. Bagaimana menanganinya?",
+      "jawab": "缶{かん}のごみ箱{はこ}に捨{す}てる",
+      "alasan": "缶{かん} dibuang di tempat sampah yang sesuai."
+     },
+     "cek": [
+      {
+       "q": "箱{はこ}は、はこと読{よ}みます。",
+       "a": true,
+       "why": "箱{はこ} dibaca はこ."
+      },
+      {
+       "q": "瓶{びん}は、紙{かみ}のことです。",
+       "a": false,
+       "why": "瓶{びん} = botol; kertas = 紙{かみ}."
+      },
+      {
+       "q": "テープは、ものをくっつけるために使{つか}います。",
+       "a": true,
+       "why": "テープ dipakai merekatkan."
+      }
+     ],
+     "ringkas": [
+      "箱{はこ}, 袋{ふくろ}, 瓶{びん}, 缶{かん}, 紙{かみ}, テープ.",
+      "Pilah sampah: 缶{かん}, 瓶{びん}, 紙{かみ}.",
+      "Tanya jumlah: なんまい."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D1",
+   "judul": "Membuka, menutup, menyalakan",
+   "tujuan": "Kamu bisa memakai 6 kata kerja buka-tutup-nyala dalam perintah 「～てください」 dan larangan 「～ないでください」 (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Membuka, menutup, menyalakan",
+     "tujuan": "Kamu bisa memakai 6 kata kerja buka-tutup-nyala dalam perintah 「～てください」 dan larangan 「～ないでください」 (tuntas ≥ 80%).",
+     "istilah": [
+      "開ける",
+      "閉める",
+      "付ける",
+      "消す",
+      "出す",
+      "入れる"
+     ],
+     "poin": [
+      "Pasangan lawan kata: **開{あ}ける** ⇄ **閉{し}める**, **付{つ}ける** ⇄ **消{け}す**, **出{だ}す** ⇄ **入{い}れる**. Hafalkan sepasang-sepasang.",
+      "Bentuk **て**: あけて, しめて, つけて, けして, だして, いれて. Tambah **ください** untuk meminta.",
+      "Larangan: bentuk **ない** + でください. Contoh: 「あけないでください」 (jangan dibuka)."
+     ],
+     "situasi": {
+      "tanya": "Atasan: 「かぎをしめてください」. Apa yang kamu lakukan?",
+      "jawab": "kunci ditutup",
+      "alasan": "閉{し}める = menutup."
+     },
+     "cek": [
+      {
+       "q": "消{け}すは、あかりをつけることです。",
+       "a": false,
+       "why": "消{け}す = mematikan, lawan dari つける."
+      },
+      {
+       "q": "開{あ}けるは、閉{し}めるの反対{はんたい}です。",
+       "a": true,
+       "why": "あける (buka) adalah lawan しめる (tutup)."
+      },
+      {
+       "q": "入{い}れるは、中{なか}に置{お}くことです。",
+       "a": true,
+       "why": "入{い}れる = memasukkan."
+      }
+     ],
+     "ringkas": [
+      "あける ⇄ しめる; つける ⇄ けす; だす ⇄ いれる.",
+      "～てください = tolong ～.",
+      "～ないでください = jangan ～."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D2",
+   "judul": "Mengangkut dan memindahkan",
+   "tujuan": "Kamu bisa memakai 6 kata kerja mengangkut dan memindahkan barang dalam perintah di lokasi kerja (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Mengangkut dan memindahkan",
+     "tujuan": "Kamu bisa memakai 6 kata kerja mengangkut dan memindahkan barang dalam perintah di lokasi kerja (tuntas ≥ 80%).",
+     "istilah": [
+      "運ぶ",
+      "持って来る",
+      "持って行く",
+      "下ろす",
+      "載せる",
+      "置く"
+     ],
+     "poin": [
+      "Alur angkut: **持{も}って来{く}る** (bawa ke sini) → **載{の}せる** (muat ke truk) → **運{はこ}ぶ** (angkut) → **下{お}ろす** (turunkan) → **置{お}く** (letakkan).",
+      "**持{も}って来{く}る** dan **持{も}って行{い}く** berlawanan arah: ke arah pembicara atau menjauh dari pembicara.",
+      "Barang berat: angkut berdua, jangan memaksakan. Katakan 「てつだってください」 bila perlu."
+     ],
+     "situasi": {
+      "tanya": "Atasan di gudang: 「ひりょうをもってきてください」. Kamu harus bagaimana?",
+      "jawab": "membawa pupuk ke atasan",
+      "alasan": "もってくる = membawa ke arah pembicara."
+     },
+     "cek": [
+      {
+       "q": "運{はこ}ぶは、ものを持{も}って別{べつ}の場所{ばしょ}へ移{うつ}すことです。",
+       "a": true,
+       "why": "運{はこ}ぶ = mengangkut."
+      },
+      {
+       "q": "下{お}ろすは、ものを高{たか}い所{ところ}へ上{うえ}げることです。",
+       "a": false,
+       "why": "下{お}ろす = menurunkan."
+      },
+      {
+       "q": "載{の}せるは、ものを上{うえ}に置{お}くことです。",
+       "a": true,
+       "why": "載{の}せる = menaruh di atas."
+      }
+     ],
+     "ringkas": [
+      "はこぶ, おろす, のせる, おく.",
+      "もってくる (ke sini) ⇄ もっていく (ke sana).",
+      "Barang berat: berdua."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D3",
+   "judul": "Memotong, mencuci, merapikan",
+   "tujuan": "Kamu bisa memakai 6 kata kerja memotong, mencuci, dan merapikan dalam urutan kerja harian (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Memotong, mencuci, merapikan",
+     "tujuan": "Kamu bisa memakai 6 kata kerja memotong, mencuci, dan merapikan dalam urutan kerja harian (tuntas ≥ 80%).",
+     "istilah": [
+      "切る",
+      "洗う",
+      "片付ける",
+      "捨てる",
+      "使う",
+      "作る"
+     ],
+     "poin": [
+      "Urutan pekerjaan rapi: **使{つか}う** (pakai) → **洗{あら}う** (cuci) → **片付{かたづ}ける** (rapikan). Biasakan setiap hari.",
+      "**切{き}る** dipakai untuk memotong sayur atau tali; alatnya: 鋏{はさみ} (gunting), ナイフ (pisau), 鎌{かま} (sabit).",
+      "**捨{す}てる** hanya di tempat sampah. Pilah sesuai 缶{かん}, 瓶{びん}, 紙{かみ}."
+     ],
+     "situasi": {
+      "tanya": "Kamu selesai memakai sabit. Apa yang kamu lakukan?",
+      "jawab": "洗{あら}って片付{かたづ}ける",
+      "alasan": "Sabit dicuci dan dibereskan setelah dipakai."
+     },
+     "cek": [
+      {
+       "q": "洗{あら}うは、水{みず}できれいにすることです。",
+       "a": true,
+       "why": "洗{あら}う = mencuci."
+      },
+      {
+       "q": "捨{す}てるは、ものを大{おお}切{き}にしまうことです。",
+       "a": false,
+       "why": "捨{す}てる = membuang."
+      },
+      {
+       "q": "片付{かたづ}けるは、つかったあとにきれいにしまうことです。",
+       "a": true,
+       "why": "片付{かたづ}ける = membereskan."
+      }
+     ],
+     "ringkas": [
+      "切{き}る, 洗{あら}う, 片付{かたづ}ける, 捨{す}てる.",
+      "Pakai → cuci → rapikan.",
+      "Buang sesuai jenis sampah."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D4",
+   "judul": "Pergi, datang, bangun, istirahat",
+   "tujuan": "Kamu bisa memakai 6 kata kerja pergi-datang dan jam hidup untuk menceritakan jadwal harian dalam bentuk ます (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Pergi, datang, bangun, istirahat",
+     "tujuan": "Kamu bisa memakai 6 kata kerja pergi-datang dan jam hidup untuk menceritakan jadwal harian dalam bentuk ます (tuntas ≥ 80%).",
+     "istilah": [
+      "行く",
+      "来る",
+      "帰る",
+      "起きる",
+      "寝る",
+      "休む"
+     ],
+     "poin": [
+      "Jadwal harian: **起{お}きる** (bangun) → **行{い}く** (pergi bekerja) → **休{やす}む** (istirahat) → **帰{かえ}る** (pulang) → **寝{ね}る** (tidur).",
+      "Bentuk ます adalah bentuk sopan: いきます, きます, かえります, おきます, ねます, やすみます.",
+      "**来{く}る** tidak beraturan: きます / きました / きません. **行{い}く** menjauh, **来{く}る** mendekat."
+     ],
+     "situasi": {
+      "tanya": "Kamu mau bilang \"Setiap hari saya bangun jam 6\". Apa katamu?",
+      "jawab": "毎日{まいにち}六時{ろくじ}に起{お}きます",
+      "alasan": "起{お}きる = bangun; 毎日{まいにち} = setiap hari."
+     },
+     "cek": [
+      {
+       "q": "休{やす}むは、仕事{しごと}をしないことです。",
+       "a": true,
+       "why": "休{やす}む = beristirahat atau libur."
+      },
+      {
+       "q": "来{く}るは、遠{とお}くへ行{い}くことです。",
+       "a": false,
+       "why": "来{く}る = datang ke arah pembicara."
+      },
+      {
+       "q": "帰{かえ}るは、うちにもどることです。",
+       "a": true,
+       "why": "帰{かえ}る = pulang."
+      }
+     ],
+     "ringkas": [
+      "いきます, きます, かえります.",
+      "おきます, ねます, やすみます.",
+      "きます tidak beraturan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E1",
+   "judul": "Menyiapkan bibit dan menanam",
+   "tujuan": "Kamu bisa menyebut 6 alat dan bahan pembibitan dan mengerti perintah menanam bibit dengan kedalaman yang benar (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Menyiapkan bibit dan menanam",
+     "tujuan": "Kamu bisa menyebut 6 alat dan bahan pembibitan dan mengerti perintah menanam bibit dengan kedalaman yang benar (tuntas ≥ 80%).",
+     "istilah": [
+      "苗作り",
+      "種蒔き",
+      "ポット",
+      "トレイ",
+      "培土",
+      "植える"
+     ],
+     "poin": [
+      "Urutan awal: **苗作{なえつく}り** (pembibitan) → **種蒔{たねま}き** (menabur benih) di **ポット** atau **トレイ** berisi **培土{ばいど}** → **植{う}える** (menanam ke ladang).",
+      "**苗{なえ}の首{くび}** (leher bibit) harus sama tinggi dengan lubang plastik penutup. Kedalaman tanam adalah hal yang paling penting.",
+      "Terlalu dalam atau terlalu dangkal sama-sama ダメ (tidak boleh). Tanam akar lurus (まっすぐ), jangan hancurkan akar."
+     ],
+     "situasi": {
+      "tanya": "Kamu menanam bibit, tapi bagian lehernya terkubur dalam. Apa yang harus kamu lakukan?",
+      "jawab": "Atur lagi supaya leher bibit sama tinggi dengan lubang plastik",
+      "alasan": "Tinggi leher bibit dengan lubang harus sama."
+     },
+     "cek": [
+      {
+       "q": "苗{なえ}の首{くび}は、マルチの穴{あな}と同{おな}じ高{たか}さにします。",
+       "a": true,
+       "why": "Leher bibit harus sama tinggi dengan lubang."
+      },
+      {
+       "q": "深{ふか}く植{う}えても大{おお}丈夫{じょうぶ}です。",
+       "a": false,
+       "why": "Terlalu dalam tidak boleh."
+      },
+      {
+       "q": "培土{ばいど}は、苗作{なえつく}りに使{つか}う土{つち}です。",
+       "a": true,
+       "why": "培土{ばいど} = tanah olahan untuk pembibitan."
+      }
+     ],
+     "ringkas": [
+      "苗作{なえつく}り → 種蒔{たねま}き → 植{う}える.",
+      "ポット, トレイ, 培土{ばいど}.",
+      "Kedalaman tanam: leher bibit = tinggi lubang."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E2",
+   "judul": "Membuat lubang dan kedalaman tanam",
+   "tujuan": "Kamu bisa memakai 6 kata untuk membuat lubang tanam dan menilai kedalamannya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Membuat lubang dan kedalaman tanam",
+     "tujuan": "Kamu bisa memakai 6 kata untuk membuat lubang tanam dan menilai kedalamannya (tuntas ≥ 80%).",
+     "istilah": [
+      "穴",
+      "深い",
+      "浅い",
+      "根",
+      "指",
+      "畝"
+     ],
+     "poin": [
+      "Buat **穴{あな}** di atas tanda plastik penutup. **深{ふか}さ** (kedalaman) mengikuti panjang **根{ね}** bibit.",
+      "Cek kedalaman dengan memasukkan **指{ゆび}** saat melubangi. Bila sudah terbiasa, lakukan dengan cepat.",
+      "**畝{うね}** harus rata; ratakan dengan rol sebelum menanam."
+     ],
+     "situasi": {
+      "tanya": "Kamu ragu apakah lubang sudah cukup dalam. Apa yang kamu lakukan?",
+      "jawab": "Masukkan jari untuk mengecek",
+      "alasan": "Cek kedalaman dengan jari sambil melubangi."
+     },
+     "cek": [
+      {
+       "q": "穴{あな}は、苗{なえ}の根{ね}の深{ふか}さにあけます。",
+       "a": true,
+       "why": "Kedalaman lubang mengikuti panjang akar bibit."
+      },
+      {
+       "q": "浅{あさ}いは、「ふかい」という意味{いみ}です。",
+       "a": false,
+       "why": "浅{あさ}い = dangkal."
+      },
+      {
+       "q": "畝{うね}は、土{つち}を高{たか}くした細長{なが}い所{ところ}です。",
+       "a": true,
+       "why": "畝{うね} = bedengan."
+      }
+     ],
+     "ringkas": [
+      "穴{あな} di atas tanda plastik penutup.",
+      "深{ふか}い ⇄ 浅{あさ}い: keduanya salah bila berlebihan.",
+      "Cek kedalaman dengan 指{ゆび}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E3",
+   "judul": "Rumput dan pupuk tambahan",
+   "tujuan": "Kamu bisa menyebut 5 pekerjaan perawatan ladang (cabut rumput, pupuk tambahan, pemasangan plastik) dan hati-hati pupuk tidak mengenai sayur (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Rumput dan pupuk tambahan",
+     "tujuan": "Kamu bisa menyebut 5 pekerjaan perawatan ladang (cabut rumput, pupuk tambahan, pemasangan plastik) dan hati-hati pupuk tidak mengenai sayur (tuntas ≥ 80%).",
+     "istilah": [
+      "草取り",
+      "追肥",
+      "マルチ",
+      "ローラー",
+      "草"
+     ],
+     "poin": [
+      "**草取{くさと}り**: cabut rumput di lubang plastik dan di jalur jalan di sekitar plastik.",
+      "**追肥{ついひ}**: beri **肥料{ひりょう}** ke dalam lubang. Hati-hati agar pupuk tidak mengenai tanaman.",
+      "Kantong plastik yang penuh sampah diletakkan di luar ladang."
+     ],
+     "situasi": {
+      "tanya": "Kamu memberi pupuk tambahan. Apa yang harus kamu jaga?",
+      "jawab": "Pupuk jangan mengenai sayur",
+      "alasan": "Pupuk di dalam lubang, jangan sampai mengenai tanaman."
+     },
+     "cek": [
+      {
+       "q": "追肥{ついひ}は、あとから足{あし}す肥料{ひりょう}です。",
+       "a": true,
+       "why": "追肥{ついひ} = pupuk tambahan."
+      },
+      {
+       "q": "草取{くさと}りは、草{くさ}を植{う}えることです。",
+       "a": false,
+       "why": "草取{くさと}り = mencabut rumput."
+      },
+      {
+       "q": "ローラーは、畝{うね}を平{たいら}らにするときに使{つか}います。",
+       "a": true,
+       "why": "ローラー = rol untuk meratakan."
+      }
+     ],
+     "ringkas": [
+      "草取{くさと}り = cabut rumput.",
+      "追肥{ついひ} = pupuk tambahan di dalam lubang.",
+      "ローラー meratakan 畝{うね}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E4",
+   "judul": "Panen dan pengiriman",
+   "tujuan": "Kamu bisa menyebut 6 hal untuk panen dan pengiriman sayur (selada dan kubis cina) dan memuat truk dengan benar (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Panen dan pengiriman",
+     "tujuan": "Kamu bisa menyebut 6 hal untuk panen dan pengiriman sayur (selada dan kubis cina) dan memuat truk dengan benar (tuntas ≥ 80%).",
+     "istilah": [
+      "出荷",
+      "集荷場",
+      "切り口",
+      "白菜",
+      "コンテナ",
+      "事故"
+     ],
+     "poin": [
+      "Alur panen: potong → tata di **コンテナ** / kardus dengan **切{き}り口{くち}** menghadap atas → siram potongan → muat di truk → bawa ke **集荷場{しゅうかじょう}**.",
+      "Saat memuat truk, tumpuk dengan rapi supaya jumlahnya mudah dihitung; setelah selesai, **確認{かくにん}** jumlah. Saat hujan, kardus tidak boleh basah.",
+      "Di **集荷場{しゅうかじょう}** banyak mobil lalu-lalang, jadi hati-hati **事故{じこ}**. Kerjakan dengan cepat dan benar."
+     ],
+     "situasi": {
+      "tanya": "Selesai memuat truk, apa yang harus kamu lakukan sebelum berangkat?",
+      "jawab": "数{かず}を確認{かくにん}する",
+      "alasan": "Setelah memuat, cek jumlah dengan benar."
+     },
+     "cek": [
+      {
+       "q": "出荷{しゅっか}は、育{そだ}てたやさいを送{おく}ることです。",
+       "a": true,
+       "why": "出荷{しゅっか} = mengirim hasil panen."
+      },
+      {
+       "q": "雨{あめ}の日{にち}は、ダンボールをぬらしてもいいです。",
+       "a": false,
+       "why": "Kardus tidak boleh basah saat hujan."
+      },
+      {
+       "q": "集荷場{しゅうかじょう}には、車{くるま}がたくさん通{とお}ります。",
+       "a": true,
+       "why": "Banyak mobil lewat, jadi hati-hati."
+      }
+     ],
+     "ringkas": [
+      "Potong → tata → muat → bawa ke 集荷場{しゅうかじょう}.",
+      "切{き}り口{くち} menghadap atas; kardus jangan basah.",
+      "Hati-hati 事故{じこ} di 集荷場{しゅうかじょう}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "F1",
+   "judul": "Awas dan hati-hati",
+   "tujuan": "Kamu bisa menyebut 6 kata tentang bahaya dan keselamatan dan memahami peringatan 「あぶない！」 (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Awas dan hati-hati",
+     "tujuan": "Kamu bisa menyebut 6 kata tentang bahaya dan keselamatan dan memahami peringatan 「あぶない！」 (tuntas ≥ 80%).",
+     "istilah": [
+      "危ない",
+      "気をつける",
+      "痛い",
+      "忙しい",
+      "難しい",
+      "休憩"
+     ],
+     "poin": [
+      "**あぶない！** adalah peringatan spontan. Bila mendengarnya, berhenti dulu lalu lihat sekeliling.",
+      "Pesan umum: 「きをつけてください」. Contoh: 「じこにきをつけてください」 (hati-hati kecelakaan).",
+      "**休憩{きゅうけい}** penting untuk menjaga tubuh. Minum air dan istirahat di panas musim panas."
+     ],
+     "situasi": {
+      "tanya": "Rekan berteriak 「あぶない！」saat truk mundur. Apa yang kamu lakukan?",
+      "jawab": "Berhenti dan menjauh dari truk",
+      "alasan": "あぶない = awas; segera berhenti dan menjauh."
+     },
+     "cek": [
+      {
+       "q": "危{あぶ}ないは、「あぶない」と読{よ}みます。",
+       "a": true,
+       "why": "危{あぶ}ない dibaca あぶない."
+      },
+      {
+       "q": "気{き}をつけるは、ふつうにしていてよいという意味{いみ}です。",
+       "a": false,
+       "why": "気{き}をつける = berhati-hati."
+      },
+      {
+       "q": "休憩{きゅうけい}は、仕事{しごと}の間{あいだ}の休{やす}みです。",
+       "a": true,
+       "why": "休憩{きゅうけい} = istirahat."
+      }
+     ],
+     "ringkas": [
+      "あぶない = awas.",
+      "きをつけてください = tolong hati-hati.",
+      "休憩{きゅうけい} = istirahat."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "F2",
+   "judul": "Sifat benda: besar, kecil, berat",
+   "tujuan": "Kamu bisa memakai 8 kata sifat い untuk menilai benda di ladang dan mengubahnya ke bentuk 「～くないです」 (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Sifat benda: besar, kecil, berat",
+     "tujuan": "Kamu bisa memakai 8 kata sifat い untuk menilai benda di ladang dan mengubahnya ke bentuk 「～くないです」 (tuntas ≥ 80%).",
+     "istilah": [
+      "大きい",
+      "小さい",
+      "重い",
+      "軽い",
+      "長い",
+      "短い",
+      "新しい",
+      "古い"
+     ],
+     "poin": [
+      "Pasangan lawan: **大{おお}きい** ⇄ **小{ちい}さい**, **重{おも}い** ⇄ **軽{かる}い**, **長{なが}い** ⇄ **短{みじか}い**, **新{あたら}しい** ⇄ **古{ふる}い**.",
+      "Bentuk: ～いです (positif), ～くないです (negatif), ～かったです (lampau), ～くなかったです (lampau negatif). Contoh: おもいです → おもくないです.",
+      "Kata sifat い langsung ditaruh di depan benda: 「おもい箱{はこ}」 (kotak berat), 「あたらしい手袋{てぶくろ}」 (sarung tangan baru)."
+     ],
+     "situasi": {
+      "tanya": "Kamu mau bilang \"Kotak ini tidak berat\". Apa katamu?",
+      "jawab": "この箱{はこ}は重{おも}くないです",
+      "alasan": "Bentuk negatif: おもい → おもくない."
+     },
+     "cek": [
+      {
+       "q": "軽{かる}いは、おもいの反対{はんたい}です。",
+       "a": true,
+       "why": "軽{かる}い = ringan, lawan dari 重{おも}い."
+      },
+      {
+       "q": "古{ふる}いは、あたらしいという意味{いみ}です。",
+       "a": false,
+       "why": "古{ふる}い = lama; baru = 新{あたら}しい."
+      },
+      {
+       "q": "長{なが}いは、ながいと読{よ}みます。",
+       "a": true,
+       "why": "長{なが}い dibaca ながい."
+      }
+     ],
+     "ringkas": [
+      "Pasangan lawan: おおきい ⇄ ちいさい, おもい ⇄ かるい.",
+      "ながい ⇄ みじかい, あたらしい ⇄ ふるい.",
+      "Negatif: ～くないです."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "F3",
+   "judul": "Warna dan kondisi baik-buruk",
+   "tujuan": "Kamu bisa menyebut 6 warna dasar, serta 綺麗 (bersih) dan 元気 (sehat), untuk menggambarkan sayur dan tanaman (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Warna dan kondisi baik-buruk",
+     "tujuan": "Kamu bisa menyebut 6 warna dasar, serta 綺麗 (bersih) dan 元気 (sehat), untuk menggambarkan sayur dan tanaman (tuntas ≥ 80%).",
+     "istilah": [
+      "赤",
+      "青",
+      "白",
+      "黒",
+      "黄色",
+      "綺麗"
+     ],
+     "poin": [
+      "Enam warna: **赤{あか}**, **青{あお}**, **白{しろ}**, **黒{くろ}**, **黄色{きいろ}**, dan **緑{みどり}** (みどり, hijau). Bentuk い: あかい, あおい, しろい, くろい, きいろい.",
+      "**綺麗{きれい}** adalah kata sifat な: きれいな+benda, きれいです. Bisa berarti indah atau bersih.",
+      "Selotip warna sering dipakai sebagai penanda: 「あかいテープ」 (selotip merah)."
+     ],
+     "situasi": {
+      "tanya": "Atasan: 「あかいテープをもってきてください」. Selotip warna apa yang kamu bawa?",
+      "jawab": "merah",
+      "alasan": "赤{あか}い = merah."
+     },
+     "cek": [
+      {
+       "q": "赤{あか}は、あかと読{よ}みます。",
+       "a": true,
+       "why": "赤{あか} dibaca あか."
+      },
+      {
+       "q": "黒{くろ}は、白{しろ}の反対{はんたい}の色{いろ}です。",
+       "a": true,
+       "why": "黒{くろ} = hitam, lawan dari 白{しろ}."
+      },
+      {
+       "q": "綺麗{きれい}は、とても汚{よご}れていることです。",
+       "a": false,
+       "why": "綺麗{きれい} = indah atau bersih."
+      }
+     ],
+     "ringkas": [
+      "あか, あお, しろ, くろ, きいろ, みどり.",
+      "きれい = bersih, indah (な).",
+      "Tambah い untuk di depan benda: あかい."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "F4",
+   "judul": "Kata tanya dan kata tunjuk",
+   "tujuan": "Kamu bisa memakai 9 kata tanya dan kata tunjuk untuk menanyakan benda, tempat, dan orang di lokasi kerja (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kata tanya dan kata tunjuk",
+     "tujuan": "Kamu bisa memakai 9 kata tanya dan kata tunjuk untuk menanyakan benda, tempat, dan orang di lokasi kerja (tuntas ≥ 80%).",
+     "istilah": [
+      "これ",
+      "それ",
+      "あれ",
+      "どれ",
+      "どこ",
+      "誰",
+      "何",
+      "いつ",
+      "どうして"
+     ],
+     "poin": [
+      "Tiga kata tunjuk benda: **これ** (dekat saya), **それ** (dekat kamu), **あれ** (jauh dari kita). Pertanyaannya: **どれ**.",
+      "Tempat: ここ, そこ, あそこ, **どこ**. Orang: **誰{だれ}**. Benda: **何{なに}**. Waktu: **いつ**. Alasan: **どうして**.",
+      "Jawab pertanyaan dengan kata yang sama: 「これは何{なに}ですか。」→「それは肥料{ひりょう}です。」"
+     ],
+     "situasi": {
+      "tanya": "Kamu mau menanyakan lokasi gudang. Apa katamu?",
+      "jawab": "そうこはどこですか",
+      "alasan": "どこ = di mana."
+     },
+     "cek": [
+      {
+       "q": "どれは、「どの物{もの}」という意味{いみ}です。",
+       "a": true,
+       "why": "どれ = yang mana."
+      },
+      {
+       "q": "誰{だれ}は、「いつ」の意味{いみ}です。",
+       "a": false,
+       "why": "誰{だれ} = siapa; いつ = kapan."
+      },
+      {
+       "q": "あれは、遠{とお}いものをさします。",
+       "a": true,
+       "why": "あれ = itu yang jauh."
+      }
+     ],
+     "ringkas": [
+      "これ, それ, あれ, どれ.",
+      "どこ, 誰{だれ}, 何{なに}, いつ, どうして.",
+      "Jawab dengan kata tunjuk yang sesuai."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "F5",
+   "judul": "Letak dan arah",
+   "tujuan": "Kamu bisa menyebut 9 kata letak dan arah (atas, bawah, depan, belakang, dalam, luar, kiri, kanan, tengah) dan menjelaskan posisi benda di lokasi kerja (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Letak dan arah",
+     "tujuan": "Kamu bisa menyebut 9 kata letak dan arah (atas, bawah, depan, belakang, dalam, luar, kiri, kanan, tengah) dan menjelaskan posisi benda di lokasi kerja (tuntas ≥ 80%).",
+     "istilah": [
+      "上",
+      "下",
+      "前",
+      "後ろ",
+      "中",
+      "外",
+      "左",
+      "右",
+      "真ん中"
+     ],
+     "poin": [
+      "Pola: 「(benda)の + kata letak + に + あります」. Contoh: 「はこのなかにトマトがあります」.",
+      "Tambahan: **一番上{うえ}** (paling atas), **一番下{した}** (paling bawah), **真{ま}ん中{なか}** (tengah). Saat menjelaskan lokasi, mulai dari patokan yang jelas.",
+      "Arah kiri-kanan dari sudut pandang orang yang bicara: **左{ひだり}** dan **右{みぎ}**. Sebut patokan agar tidak salah paham."
+     ],
+     "situasi": {
+      "tanya": "Kamu menjelaskan: \"Sekop ada di dalam gudang.\" Apa katamu?",
+      "jawab": "スコップは倉庫{そうこ}の中{なか}にあります",
+      "alasan": "中{なか} = dalam; pola: ～の中{なか}にあります."
+     },
+     "cek": [
+      {
+       "q": "外{そと}は、物{もの}の中{なか}のことです。",
+       "a": false,
+       "why": "外{そと} = luar; 中{なか} = dalam."
+      },
+      {
+       "q": "右{みぎ}は、みぎと読{よ}みます。",
+       "a": true,
+       "why": "右{みぎ} dibaca みぎ."
+      },
+      {
+       "q": "真{ま}ん中{なか}は、まんなかと読{よ}みます。",
+       "a": true,
+       "why": "真{ま}ん中{なか} dibaca まんなか."
+      }
+     ],
+     "ringkas": [
+      "上{うえ} 下{した} 前{まえ} 後{うし}ろ 中{なか} 外{そと} 左{ひだり} 右{みぎ} 真{ま}ん中{なか}.",
+      "Pola: ～の＋kata letak＋に あります.",
+      "Sebut patokan agar jelas."
+     ]
+    }
+   ]
+  }
+ ]
+}

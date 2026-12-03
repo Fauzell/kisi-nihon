@@ -1,0 +1,57 @@
+/* Buku A · 数と時間 (angka dan waktu). Acuan: buku teks bahasa Jepang 農業技能測定試験 (耕種・畜産共通, versi Indonesia). PERLU DICEK. */
+export default [
+{ k:'A1', j:'Angka dan harga', t:'Kamu bisa membaca 4 satuan angka (1, 100, 1.000, 10.000) dan menanyakan harga dengan いくら (tuntas ≥ 80%).',
+  kata:[
+   ['円','えん','yen (satuan uang)','Satuan uang Jepang; dibaca えん.','この箱{はこ}は三百円{さんびゃくえん}です。|Kotak ini 300 yen.','えん'],
+   ['百','ひゃく','seratus','Angka 100.','百円{ひゃくえん}のテープを買{か}います。|Saya membeli selotip 100 yen.','ひゃく'],
+   ['千','せん','seribu','Angka 1.000.','千円{せんえん}でバケツを買{か}いました。|Saya membeli ember dengan 1.000 yen.','せん'],
+   ['万','まん','sepuluh ribu','Angka 10.000.','一万円{いちまんえん}ありますか。|Apakah ada 10.000 yen?','まん'],
+   ['いくら','いくら','berapa harganya','Kata tanya harga.','この野菜{やさい}はいくらですか。|Sayur ini berapa harganya?','いくら'],
+  ],
+  poin:['Sebut harga dengan **円** di belakang angka: 150円 dibaca ひゃくごじゅうえん, 3000円 dibaca さんぜんえん.','Satuan besar: **百** (100), **千** (1.000), **万** (10.000). Perhatikan bunyi khusus seperti ろっぴゃく (600) dan はっせん (8.000).','Tanya harga dengan **いくら**: 「これはいくらですか。」'],
+  sit:{tanya:'Kamu mau tahu harga sarung tangan di toko. Apa yang kamu tanyakan?',jawab:'これはいくらですか',alasan:'いくら dipakai untuk menanyakan harga.'},
+  cek:[['3000円は、さんぜんえんと読みます。',true,'3000 dibaca さんぜん, lalu えん.'],['万は、千の十倍です。',true,'万 = 10.000, 千 = 1.000.'],['いくらは、「だれ」という意味です。',false,'いくら artinya berapa harganya, bukan siapa.']],
+  ringkas:['円 = yen; 百・千・万 = 100, 1.000, 10.000.','Bunyi khusus: ろっぴゃく, さんぜん, はっせん.','Tanya harga: いくらですか.'] },
+
+{ k:'A2', j:'Nama hari dalam seminggu', t:'Kamu bisa menyebut 7 nama hari dalam bahasa Jepang dan membaca jadwal kerja mingguan (tuntas ≥ 80%).',
+  kata:[
+   ['月曜日','げつようび','hari Senin','月 (bulan) + 曜日 (hari dalam minggu).','月曜日{げつようび}は八時{はちじ}から仕事{しごと}です。|Hari Senin kerja mulai jam 8.','げつようび'],
+   ['火曜日','かようび','hari Selasa','火 (api) + 曜日.','火曜日{かようび}は畑{はたけ}で仕事{しごと}をします。|Hari Selasa saya bekerja di ladang.','かようび'],
+   ['水曜日','すいようび','hari Rabu','水 (air) + 曜日.','水曜日{すいようび}は休{やす}みです。|Hari Rabu libur.','すいようび'],
+   ['木曜日','もくようび','hari Kamis','木 (pohon) + 曜日.','木曜日{もくようび}に肥料{ひりょう}が来{き}ます。|Hari Kamis pupuk datang.','もくようび'],
+   ['金曜日','きんようび','hari Jumat','金 (emas) + 曜日.','金曜日{きんようび}は出荷{しゅっか}があります。|Hari Jumat ada pengiriman hasil panen.','きんようび'],
+   ['土曜日','どようび','hari Sabtu','土 (tanah) + 曜日.','土曜日{どようび}は午前{ごぜん}だけ働{はたら}きます。|Hari Sabtu hanya kerja pagi.','どようび'],
+   ['日曜日','にちようび','hari Minggu','日 (matahari) + 曜日.','日曜日{にちようび}は休{やす}みです。|Hari Minggu libur.','にちようび'],
+  ],
+  poin:['Tujuh hari memakai unsur alam: **月{げつ}** (bulan), **火{か}** (api), **水{すい}** (air), **木{もく}** (pohon), **金{きん}** (emas), **土{ど}** (tanah), **日{にち}** (matahari), lalu ditambah 曜日 (ようび).','Hari ke-1 minggu di kalender Jepang bisa Senin atau Minggu. Cek kalender tempat kerjamu.','Dalam jadwal kerja, hari sering ditulis satu huruf kanji saja: 月{げつ}, 火{か}, 水{すい}, 木{もく}, 金{きん}, 土{ど}, 日{にち}.'],
+  sit:{tanya:'Di jadwal tertulis 「金」 untuk pengiriman hasil panen. Hari apa itu?',jawab:'金曜日',alasan:'金 = きんようび, yaitu hari Jumat.'},
+  cek:[['土曜日は、どようびと読みます。',true,'土 = tanah, dibaca ど di sini.'],['水曜日は、月曜日の次の日です。',false,'Setelah Senin adalah Selasa (火曜日), bukan Rabu.'],['日曜日は、にちようびです。',true,'日曜日 = hari Minggu.']],
+  ringkas:['月{げつ}火{か}水{すい}木{もく}金{きん}土{ど}日{にち} = Senin sampai Minggu.','Tambahkan 曜日 (ようび) di belakang.','Di jadwal sering hanya 1 huruf kanji.'] },
+
+{ k:'A3', j:'Tanggal dalam sebulan', t:'Kamu bisa membaca 5 tanggal khusus (1, 2, 8, 10, 20) dan menyebut tanggal kerja (tuntas ≥ 80%).',
+  kata:[
+   ['一日','ついたち','tanggal 1','Bacaan khusus untuk tanggal 1.','毎月{まいつき}の一日{ついたち}は休{やす}みです。|Setiap tanggal 1 libur.','ついたち'],
+   ['二日','ふつか','tanggal 2','Bacaan khusus untuk tanggal 2 (juga "dua hari").','二日{ふつか}に肥料{ひりょう}をやります。|Tanggal 2 saya memberi pupuk.','ふつか'],
+   ['八日','ようか','tanggal 8','Bacaan khusus untuk tanggal 8.','八日{ようか}に出荷{しゅっか}します。|Tanggal 8 saya mengirim hasil panen.','ようか'],
+   ['十日','とおか','tanggal 10','Bacaan khusus untuk tanggal 10.','十日{とおか}は給料日{きゅうりょうび}です。|Tanggal 10 hari gajian.','とおか'],
+   ['二十日','はつか','tanggal 20','Bacaan khusus untuk tanggal 20.','二十日{はつか}に東京{とうきょう}へ行{い}きます。|Tanggal 20 saya pergi ke Tokyo.','はつか'],
+  ],
+  poin:['Tanggal 1 sampai 10 dan tanggal 14, 20, 24 punya **bacaan khusus** yang harus dihafal: ついたち, ふつか, みっか, よっか, いつか, むいか, なのか, ようか, ここのか, とおか.','Tanggal 11 dan seterusnya (kecuali 14, 20, 24) memakai angka + **日{にち}**: じゅういちにち, じゅうさんにち.','Tanya tanggal dengan **なんにち**. Urutan menulis tanggal: 年{ねん} (tahun), 月{がつ} (bulan), 日{にち} (tanggal).'],
+  sit:{tanya:'Atasan bilang 「はつかにしゅっかです」. Tanggal berapa pengiriman?',jawab:'20日',alasan:'はつか = tanggal 20.'},
+  cek:[['八日は、ようかと読みます。',true,'Tanggal 8 dibaca ようか.'],['二十日は、にじゅうにちとだけ読みます。',false,'Tanggal 20 punya bacaan khusus はつか.'],['一日は、ついたちと読みます。',true,'Tanggal 1 dibaca ついたち.']],
+  ringkas:['Tanggal 1–10, 14, 20, 24: bacaan khusus.','Lainnya: angka + にち.','Tanya: なんにち.'] },
+
+{ k:'A4', j:'Kemarin, hari ini, besok', t:'Kamu bisa menyebut 6 kata waktu (kemarin, hari ini, besok, minggu ini, setiap hari, sekarang) di kalimat (tuntas ≥ 80%).',
+  kata:[
+   ['昨日','きのう','kemarin','昨 (lalu) + 日 (hari).','昨日{きのう}は六時{ろくじ}まで仕事{しごと}をしました。|Kemarin saya bekerja sampai jam 6.','きのう'],
+   ['今日','きょう','hari ini','今 (sekarang) + 日 (hari).','今日{きょう}は八時{はちじ}から仕事{しごと}をします。|Hari ini saya bekerja mulai jam 8.','きょう'],
+   ['明日','あした','besok','明 (terang) + 日 (hari). Juga dibaca あす.','明日{あした}は休{やす}みです。|Besok libur.','あした'],
+   ['今週','こんしゅう','minggu ini','今 (sekarang) + 週 (minggu).','今週{こんしゅう}は外{そと}で仕事{しごと}をします。|Minggu ini saya bekerja di luar.','こんしゅう'],
+   ['毎日','まいにち','setiap hari','毎 (setiap) + 日 (hari).','毎日{まいにち}牛乳{ぎゅうにゅう}を飲{の}みます。|Saya minum susu setiap hari.','まいにち'],
+   ['今','いま','sekarang','Kata waktu "sekarang".','今{いま}、何時{なんじ}ですか。|Sekarang jam berapa?','いま'],
+  ],
+  poin:['Urutan waktu: **昨日** (kemarin) → **今日** (hari ini) → **明日** (besok). Minggu: 先週 → **今週** → 来週.','**毎日** = setiap hari. **今** = sekarang; tanya jam dengan 「いま なんじですか」.','Kata kerja ikut waktu: ～ました untuk lampau (きのう), ～ます untuk sekarang/akan datang (きょう, あした).'],
+  sit:{tanya:'Kamu mau bilang "Besok saya libur". Kata waktu apa yang dipakai?',jawab:'あした',alasan:'明日 (あした) berarti besok.'},
+  cek:[['昨日は、「あした」という意味です。',false,'昨日 (きのう) = kemarin. Besok = 明日.'],['毎日は、「ぜんぶの日」という意味です。',true,'毎日 = setiap hari.'],['今週は、このしゅうです。',true,'今週 = minggu ini.']],
+  ringkas:['きのう, きょう, あした = kemarin, hari ini, besok.','まいにち = setiap hari.','いま = sekarang.'] },
+]
