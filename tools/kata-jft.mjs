@@ -26,9 +26,11 @@ export function bentuk(r, g) {
     nai: nai1, maksud: h + O[l] + 'う', syarat: h + E[l] + 'ば', potensial: h + E[l] + 'る',
   };
 }
-const kerja = fs.readFileSync('konten/jft/kata/kerja.txt', 'utf8').split('\n').filter((l) => l && l[0] !== '#').map((l) => l.split('|'));
-const benda = fs.readFileSync('konten/jft/kata/benda.txt', 'utf8').split('\n').filter((l) => l && l[0] !== '#').map((l) => l.split('|'));
-const src = process.argv.slice(2).map((f) => fs.readFileSync(f, 'utf8')).join('\n');
+const OPT = Object.fromEntries(process.argv.slice(2).filter((a) => a.startsWith('--')).map((a) => a.slice(2).split('=')));
+const DIR = OPT.dir || 'konten/jft/kata', OUT = OPT.out || 'web/assets/kosakata-jft-kata.js', VAR = OPT.var || 'KATA_JFT';
+const kerja = fs.readFileSync(DIR + '/kerja.txt', 'utf8').split('\n').filter((l) => l && l[0] !== '#').map((l) => l.split('|'));
+const benda = fs.readFileSync(DIR + '/benda.txt', 'utf8').split('\n').filter((l) => l && l[0] !== '#').map((l) => l.split('|'));
+const src = process.argv.slice(2).filter((a) => !a.startsWith('--')).map((f) => fs.readFileSync(f, 'utf8')).join('\n');
 const tak = [];
 const cek = (w) => !src || w.some((x) => x && src.includes(x));
 /* bentuk ます versi kanji, untuk dicocokkan dengan sumber (sumber memuat bentuk ます, bukan bentuk kamus) */
@@ -38,7 +40,7 @@ function masuK(k, g) {
 }
 const kk = [], kb = [], seen = new Set();
 for (const [k, r, g, a] of kerja) {
-  if (!cek([masuK(k, +g), bentuk(r, +g).masu])) { tak.push('kerja ' + k); continue; }
+  if (!cek(OPT.longgar ? [k.endsWith('する') ? k.slice(0, -2) : k.slice(0, -1)] : [masuK(k, +g), bentuk(r, +g).masu])) { tak.push('kerja ' + k); continue; }
   const key = k + '|' + r; if (seen.has(key)) continue; seen.add(key);
   const f = bentuk(r, +g);
   /* bentuk ber-kanji: ganti bagian depan yang sama dengan bacaan */
@@ -54,8 +56,8 @@ for (const [r, k, a] of benda) {
   kb.push([r, k, a]);
 }
 if (tak.length) console.log('Tidak ditemukan di sumber (' + tak.length + '):', tak.join(' '));
-fs.writeFileSync('web/assets/kosakata-jft-kata.js', `/* DIBUAT OTOMATIS oleh tools/kata-jft.mjs dari konten/jft/kata/. Jangan diedit manual. PERLU DICEK.
+fs.writeFileSync(OUT, `/* DIBUAT OTOMATIS oleh tools/kata-jft.mjs dari ${DIR}/. Jangan diedit manual. PERLU DICEK.
    kk: [kelompok, kanji, bacaan, arti, masu, kamus, te, ta, nai, maksud, syarat, potensial]; kb: [bacaan, kanji, arti] */
-var KATA_JFT = ${JSON.stringify({ kk, kb })};
+var ${VAR} = ${JSON.stringify({ kk, kb })};
 `);
 console.log(`kata kerja ${kk.length} (${[1, 2, 3].map((g) => kk.filter((x) => x[0] === g).length).join('/')}), kata benda ${kb.length}`);

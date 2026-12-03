@@ -1,0 +1,248 @@
+# kanji|bacaan|kelompok|arti  (bentuk kamus). Diambil dari buku sumber Perhotelan 1 dan 2 (2024); bacaan dan arti ditulis sendiri. PERLU DICEK.
+行う|おこなう|1|melakukan, menjalankan
+使う|つかう|1|memakai
+入る|はいる|1|masuk
+持つ|もつ|1|membawa, memegang
+言う|いう|1|berkata
+含む|ふくむ|1|mengandung, termasuk
+指す|さす|1|menunjuk, berarti
+付ける|つける|2|memasang, menempelkan
+置く|おく|1|meletakkan
+出る|でる|2|keluar
+応じる|おうじる|2|menanggapi, menyesuaikan
+伝える|つたえる|2|menyampaikan
+空く|あく|1|kosong, tersedia
+知る|しる|1|tahu
+定める|さだめる|2|menetapkan
+見る|みる|2|melihat
+働く|はたらく|1|bekerja
+行く|いく|1|pergi
+求める|もとめる|2|meminta, menuntut
+食べる|たべる|2|makan
+起こる|おこる|1|terjadi
+来る|くる|3|datang
+話す|はなす|1|berbicara
+心がける|こころがける|2|berusaha menjaga, memperhatikan
+切る|きる|1|memotong, menutup (telepon)
+得る|える|2|memperoleh
+備える|そなえる|2|menyiapkan, melengkapi
+払う|はらう|1|membayar
+呼ぶ|よぶ|1|memanggil
+決める|きめる|2|memutuskan
+覚える|おぼえる|2|mengingat, menghafal
+示す|しめす|1|menunjukkan
+表す|あらわす|1|menyatakan, mengungkapkan
+運ぶ|はこぶ|1|membawa, mengantar
+選ぶ|えらぶ|1|memilih
+忘れる|わすれる|2|lupa
+繰り返す|くりかえす|1|mengulang
+減らす|へらす|1|mengurangi
+引く|ひく|1|menarik; mengurangi
+合わせる|あわせる|2|menyesuaikan, menggabungkan
+待つ|まつ|1|menunggu
+探す|さがす|1|mencari
+取る|とる|1|mengambil
+分ける|わける|2|membagi, memisahkan
+生じる|しょうじる|2|timbul, terjadi
+努める|つとめる|2|berusaha
+書く|かく|1|menulis
+受ける|うける|2|menerima
+聞く|きく|1|mendengar, bertanya
+与える|あたえる|2|memberi
+泊まる|とまる|1|menginap
+届ける|とどける|2|mengantarkan, melaporkan
+訪れる|おとずれる|2|mengunjungi
+支払う|しはらう|1|membayar
+見つける|みつける|2|menemukan
+すれ違う|すれちがう|1|berpapasan
+考える|かんがえる|2|memikirkan
+取り次ぐ|とりつぐ|1|menyambungkan, meneruskan
+接する|せっする|3|menghadapi, melayani
+避ける|さける|2|menghindari
+異なる|ことなる|1|berbeda
+持ち帰る|もちかえる|1|membawa pulang
+基づく|もとづく|1|berdasarkan
+分かる|わかる|1|mengerti
+触れる|ふれる|2|menyentuh, menyinggung
+高める|たかめる|2|meningkatkan
+立てる|たてる|2|mendirikan, menyusun (rencana)
+言える|いえる|2|bisa dikatakan
+過ごす|すごす|1|menghabiskan waktu
+欠かす|かかす|1|melewatkan, kekurangan
+通じる|つうじる|2|tersambung, dipahami
+出す|だす|1|mengeluarkan, menyajikan
+聞き取る|ききとる|1|menangkap ucapan
+立つ|たつ|1|berdiri
+鳴らす|ならす|1|membunyikan
+立ち寄る|たちよる|1|mampir
+取り組む|とりくむ|1|menangani, berusaha
+集める|あつめる|2|mengumpulkan
+合う|あう|1|cocok
+届く|とどく|1|sampai, tiba
+恐れ入る|おそれいる|1|mohon maaf, terima kasih (sopan)
+離れる|はなれる|2|menjauh, meninggalkan
+下げる|さげる|2|menurunkan, mengangkat piring
+歩く|あるく|1|berjalan
+呼び止める|よびとめる|2|menghentikan dengan memanggil
+預かる|あずかる|1|menerima titipan
+渡す|わたす|1|menyerahkan
+出来る|できる|2|bisa, jadi
+含める|ふくめる|2|memasukkan, menyertakan
+名乗る|なのる|1|menyebut nama sendiri
+築く|きずく|1|membangun
+整える|ととのえる|2|merapikan, menyiapkan
+揃える|そろえる|2|melengkapi, menyejajarkan
+繋がる|つながる|1|terhubung
+並ぶ|ならぶ|1|berbaris, berjajar
+取り分ける|とりわける|2|membagi ke piring
+広がる|ひろがる|1|menyebar, meluas
+配る|くばる|1|membagikan
+尽くす|つくす|1|mengabdi, mengerahkan
+燃える|もえる|2|terbakar
+断る|ことわる|1|menolak
+移る|うつる|1|pindah
+増す|ます|1|bertambah
+果たす|はたす|1|menunaikan
+目指す|めざす|1|menargetkan
+行える|おこなえる|2|dapat dilakukan
+見える|みえる|2|terlihat
+取れる|とれる|2|bisa diambil, lepas
+終える|おえる|2|menyelesaikan
+進める|すすめる|2|memajukan, melanjutkan
+見せる|みせる|2|menunjukkan
+受け取る|うけとる|1|menerima
+喜ぶ|よろこぶ|1|senang
+生かす|いかす|1|memanfaatkan
+計る|はかる|1|mengukur
+上がる|あがる|1|naik
+下がる|さがる|1|turun, mundur
+売る|うる|1|menjual
+作る|つくる|1|membuat
+応える|こたえる|2|menanggapi, memenuhi
+伸ばす|のばす|1|memperpanjang, mengembangkan
+開ける|あける|2|membuka
+抜く|ぬく|1|mencabut, menghilangkan
+重ねる|かさねる|2|menumpuk, mengulang
+使いこなす|つかいこなす|1|menguasai pemakaian
+使い分ける|つかいわける|2|memakai sesuai keperluan
+立ち止まる|たちどまる|1|berhenti sejenak
+込める|こめる|2|menyertakan (perasaan)
+溜まる|たまる|1|menumpuk
+用いる|もちいる|2|menggunakan
+着ける|つける|2|memakai, mengenakan
+見かける|みかける|2|melihat sekilas
+親しむ|したしむ|1|akrab dengan
+施す|ほどこす|1|menerapkan, memberikan
+寄り添う|よりそう|1|mendampingi
+組み合わせる|くみあわせる|2|menggabungkan
+感じる|かんじる|2|merasakan
+引き起こす|ひきおこす|1|menimbulkan
+死ぬ|しぬ|1|meninggal
+誤る|あやまる|1|keliru
+洗う|あらう|1|mencuci
+図る|はかる|1|berupaya, merencanakan
+向かう|むかう|1|menuju
+勧める|すすめる|2|menyarankan
+漏らす|もらす|1|membocorkan
+連れる|つれる|2|membawa serta
+保つ|たもつ|1|menjaga, mempertahankan
+捨てる|すてる|2|membuang
+営む|いとなむ|1|menjalankan (usaha)
+満たす|みたす|1|memenuhi
+超える|こえる|2|melampaui
+受け入れる|うけいれる|2|menerima, menampung
+続く|つづく|1|berlanjut
+戻る|もどる|1|kembali
+役立つ|やくだつ|1|berguna
+受け付ける|うけつける|2|menerima (pendaftaran)
+送る|おくる|1|mengirim, mengantar
+上げる|あげる|2|menaikkan
+売れ残る|うれのこる|1|tidak terjual
+組む|くむ|1|menyusun
+盛り上げる|もりあげる|2|memeriahkan
+増やす|ふやす|1|menambah
+見込める|みこめる|2|dapat diharapkan
+当てる|あてる|2|mengenakan, menempelkan
+止まる|とまる|1|berhenti
+返る|かえる|1|kembali
+気づく|きづく|1|menyadari
+つぎ足す|つぎたす|1|menambah isi
+落とす|おとす|1|menjatuhkan, menghilangkan
+生み出す|うみだす|1|menghasilkan
+占める|しめる|2|menempati, memegang porsi
+成り立つ|なりたつ|1|terbentuk, berlaku
+止める|とめる|2|menghentikan
+疑う|うたがう|1|meragukan
+除く|のぞく|1|mengecualikan
+塗る|ぬる|1|mengoles
+入れる|いれる|2|memasukkan
+確認する|かくにんする|3|memeriksa, memastikan
+案内する|あんないする|3|memandu, menunjukkan
+説明する|せつめいする|3|menjelaskan
+紹介する|しょうかいする|3|memperkenalkan
+提供する|ていきょうする|3|menyediakan, menyajikan
+提案する|ていあんする|3|mengusulkan
+対応する|たいおうする|3|menanggapi, menangani
+接客する|せっきゃくする|3|melayani tamu
+管理する|かんりする|3|mengelola
+予約する|よやくする|3|memesan, reservasi
+宿泊する|しゅくはくする|3|menginap
+利用する|りようする|3|menggunakan, memanfaatkan
+使用する|しようする|3|memakai
+理解する|りかいする|3|memahami
+確保する|かくほする|3|menjamin, mengamankan
+把握する|はあくする|3|menangkap, memahami
+連絡する|れんらくする|3|menghubungi
+報告する|ほうこくする|3|melapor
+清掃する|せいそうする|3|membersihkan
+消毒する|しょうどくする|3|mendisinfeksi
+補充する|ほじゅうする|3|mengisi ulang
+準備する|じゅんびする|3|menyiapkan
+用意する|よういする|3|menyiapkan
+注文する|ちゅうもんする|3|memesan (makanan)
+請求する|せいきゅうする|3|menagih
+変更する|へんこうする|3|mengubah
+注意する|ちゅういする|3|berhati-hati, mengingatkan
+避難する|ひなんする|3|mengungsi
+発生する|はっせいする|3|terjadi
+実施する|じっしする|3|melaksanakan
+維持する|いじする|3|memelihara
+保管する|ほかんする|3|menyimpan
+保存する|ほぞんする|3|menyimpan, mengawetkan
+設置する|せっちする|3|memasang
+掲載する|けいさいする|3|memuat, memasang (iklan)
+販売する|はんばいする|3|menjual
+滞在する|たいざいする|3|tinggal sementara
+到着する|とうちゃくする|3|tiba
+出発する|しゅっぱつする|3|berangkat
+退勤する|たいきんする|3|pulang kerja
+休憩する|きゅうけいする|3|beristirahat
+整理する|せいりする|3|merapikan
+整頓する|せいとんする|3|menata
+調整する|ちょうせいする|3|menyesuaikan
+担当する|たんとうする|3|menangani, bertanggung jawab
+手配する|てはいする|3|mengatur, menyiapkan
+許可する|きょかする|3|mengizinkan
+質問する|しつもんする|3|bertanya
+返信する|へんしんする|3|membalas
+発行する|はっこうする|3|menerbitkan
+発信する|はっしんする|3|menyebarkan informasi
+投稿する|とうこうする|3|mengunggah
+更新する|こうしんする|3|memperbarui
+作成する|さくせいする|3|membuat (dokumen)
+実行する|じっこうする|3|menjalankan
+訓練する|くんれんする|3|berlatih
+消火する|しょうかする|3|memadamkan api
+予防する|よぼうする|3|mencegah
+防止する|ぼうしする|3|mencegah
+回避する|かいひする|3|menghindari
+改善する|かいぜんする|3|memperbaiki
+向上する|こうじょうする|3|meningkat
+強化する|きょうかする|3|memperkuat
+活用する|かつようする|3|memanfaatkan
+着用する|ちゃくようする|3|mengenakan
+会釈する|えしゃくする|3|membungkuk ringan
+謝罪する|しゃざいする|3|meminta maaf
+歓迎する|かんげいする|3|menyambut
+出迎える|でむかえる|2|menjemput, menyambut
+見送る|みおくる|1|mengantar pergi

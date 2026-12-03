@@ -102,6 +102,7 @@ window.KN_DATA = function(tr){
     ['Soal lain →','次の問題 →','Next question →'],
     ['Soal berikutnya →','次の問題へ →','Next question →'],
     ['Istilah kerja','仕事用語','Work terms'],
+    ['Furigana','ふりがな','Furigana'],
     ['Materi latihan','練習する内容','Practice material'],
     ['Level JLPT','JLPTレベル','JLPT level'],
     ['N5 + N4 (semua)','N5＋N4（すべて）','N5 + N4 (all)'],

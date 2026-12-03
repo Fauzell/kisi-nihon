@@ -351,6 +351,8 @@ footer .lockup{display:flex;--c:30px}
 }
 .vk-credit{font-size:11px;color:var(--muted);letter-spacing:.06em}
 .vk-card.nofuri rt{display:none}
+#modulgh.nofuri rt,#modulbaca.nofuri rt{display:none}
+.md-furi{margin:0 0 var(--s-2);font-size:var(--t-xs)}
 /* penjelasan kata setelah menjawab */
 .vk-exp{margin-top:var(--s-3);padding:var(--s-3);border-radius:var(--r-1);background:var(--sunken);display:grid;gap:6px;font-size:var(--t-sm);line-height:1.6}
 .vk-exp p{margin:0}
@@ -1726,6 +1728,7 @@ body.ovl-open{overflow:hidden}
       <h1 id="mg-h1"></h1>
       <p id="mg-info"></p>
     </section>
+    <label class="vk-tg md-furi"><input type="checkbox" class="md-furi-cb" checked> Furigana</label>
     <div class="md-pick" role="group" aria-label="Pilih isi">
       <button type="button" class="md-opt" id="mg-baca" aria-pressed="true"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="t"><b>Bacaan materi</b><small>Penjelasan dan latihan</small></span></button>
       <button type="button" class="md-opt" id="mg-kata" aria-pressed="false"><span class="vk-ico"><span class="glyph" lang="ja">語</span></span><span class="t"><b>Kosakata</b><small id="mg-kata-sub">Istilah kerja per bab</small></span></button>
@@ -1759,6 +1762,7 @@ body.ovl-open{overflow:hidden}
       <h1 id="mb-judul" data-no-i18n></h1>
       <p><span id="mb-langkah"></span> · <b id="mb-nama"></b></p>
     </section>
+    <label class="vk-tg md-furi"><input type="checkbox" class="md-furi-cb" checked> Furigana</label>
     <div class="md-bar" aria-hidden="true"><i id="mb-bar"></i></div>
     <section class="panel md-step" id="mb-step" aria-live="polite"></section>
     <div class="md-nav">
@@ -2037,6 +2041,7 @@ body.ovl-open{overflow:hidden}
   function akList(){ return window.KISI_PROTOTIPE || !window.kisiAkun ? [] : kisiAkun.aksesLokal(); }
   function akPaint(){
     var own = akList(), tk = document.getElementById('vk-terkunci'), al = document.getElementById('vk-akses-list');
+    try { if (vkDataState === 2) vkSrcBuild(); } catch(e){}
     if (!own.length) return;
     var demo = al.querySelector('a[href="x/?d"]'), ikJft = demo ? demo.querySelector('.vk-ico').innerHTML : '';
     if (demo) demo.hidden = true;                       /* Demo hanya untuk yang belum membeli apa pun */
@@ -2847,7 +2852,7 @@ body.ovl-open{overflow:hidden}
     ['Manufaktur Makanan dan Minuman','飲食料品製造業'],['Angkutan Mobil','自動車運送業'],['Kereta Api','鉄道'],
     ['Kehutanan','林業'],['Industri Kayu','木材産業']
   ];
-  var VK_SSW_SIAP = ['介護'];   /* bidang yang istilah kerjanya sudah ada di assets/kosakata-ssw.js */
+  var VK_SSW_SIAP = ['介護', '宿泊'];   /* bidang yang istilah kerjanya sudah ada di assets/kosakata-ssw.js */
   /* urutan bidang di "Akses terkunci": dari yang paling banyak dibeli. Sebelum ada data penjualan (Tahap 2)
      dipakai urutan VK_SSW. Isi dengan nama Jepang bidang, mis. ['介護', 'ビルクリーニング', ...]. */
   var VK_SSW_LARIS = [];
@@ -3108,7 +3113,8 @@ body.ovl-open{overflow:hidden}
       var siap = VK_SSW.filter(function(s){ return VK_SSWDATA[s[1]]; }), belum = VK_SSW.length - siap.length;
       h += '<optgroup label="' + esc(T('Istilah kerja SSW')) + '">' + siap.map(function(s){
         /* SSW yang belum dibeli: terlihat di pilihan tapi tidak bisa dipilih (keputusan pemilik) */
-        return '<option value="s:' + esc(s[1]) + '" disabled>' + esc(s[1]) + (window.KN && KN.lang === 'ja' ? '' : ' · ' + esc(T(s[0]))) + ' (' + esc(T('Berbayar')) + ')</option>';
+        var punya = akList().some(function(k){ return AK_BIDANG[k] === s[1]; });
+        return '<option value="s:' + esc(s[1]) + '"' + (punya ? '' : ' disabled') + '>' + esc(s[1]) + (window.KN && KN.lang === 'ja' ? '' : ' · ' + esc(T(s[0]))) + (punya ? '' : ' (' + esc(T('Berbayar')) + ')') + '</option>';
       }).join('') + (belum ? '<option disabled>' + esc(T('+ ' + belum + ' bidang lain segera hadir')) + '</option>' : '') + '</optgroup>';
     }
     vkSrc.innerHTML = h; vkSrc.value = cur; if (vkSrc.value !== cur) vkSrc.value = 'all';
@@ -3124,7 +3130,8 @@ body.ovl-open{overflow:hidden}
     var a = vkSrcPool(v); if (!a.length){ v = 'all'; a = VK_JLPT; }
     vkSrc.value = v;
     try { localStorage.setItem(VK_SRC_KEY, v); } catch(e){}
-    vkHub.setPool(a, v.indexOf('s:') === 0);
+    var milik = v.indexOf('s:') === 0 && akList().some(function(k){ return AK_BIDANG[k] === v.slice(2); });
+    vkHub.setPool(a, v.indexOf('s:') === 0 && !milik);
   }
   vkSrc.addEventListener('change', function(){ vkSrcApply(this.value); });
   document.getElementById('vk-terkunci').addEventListener('click', vkSswClick);
@@ -3379,7 +3386,7 @@ body.ovl-open{overflow:hidden}
       if (tutup.length) h += mdTutup(0, 'pelajaran');
     } else {
       /* Kosakata JFT bagi pemilik akses: pencarian + tabel perubahan kata kerja + daftar kata benda (data dari buku sumber) */
-      if (M.bidang === 'JFT' && mdMilik('JFT')){ kt.mode = 'jft'; ktTampil(); return; }
+      if ((M.bidang === 'JFT' || M.bidang === '宿泊') && mdMilik(M.bidang)){ kt.mode = 'jft'; ktTampil(); return; }
       if (M.bidang !== 'JFT' && mdMilik(M.bidang) && buka.length > 1){ kt.mode = 'ks'; ksTampil(buka); return; }
       var nTutup = 0;
       tutup.forEach(function(b){ nTutup += b.nIstilah; });
@@ -3407,6 +3414,7 @@ body.ovl-open{overflow:hidden}
      Data: assets/kosakata-jft-kata.js (dibuat tools/kata-jft.mjs). Bentuk kata kerja dibuat dengan aturan, bukan ditulis tangan. */
   var kt = { q: '', urut: 'abjad', hal: { 1: 0, 2: 0, 3: 0, b: 0, s: 0 } }, KT_PER = 8, KT_PERB = 20;
   var KT_KOL = [['masu', 'ます'], ['kanji', 'Kanji'], ['kamus', 'Kamus'], ['te', 'て'], ['ta', 'た'], ['nai', 'ない'], ['maksud', 'Maksud'], ['syarat', 'Syarat'], ['potensial', 'Potensial']];
+  function ktK(){ return md.bidang === '宿泊' ? window.KATA_HOTEL : window.KATA_JFT; }
   function ktT(x){ return window.KN ? KN.t(x) : x; }
   function ktCocok(teks){
     var q = kt.q.trim().toLowerCase(); if (!q) return true;
@@ -3443,7 +3451,7 @@ body.ovl-open{overflow:hidden}
   }
   function ktPaint(){
     if (kt.mode === 'ks') return ksPaint();
-    var K = window.KATA_JFT; if (!K) return;
+    var K = ktK(); if (!K) return;
     var kk = K.kk.filter(function(x){ return ktCocok(x.slice(1).join(' ').toLowerCase()); });
     var kb = K.kb.filter(function(x){ return ktCocok(x.join(' ').toLowerCase()); });
     var h = '', GR = ['', 'I', 'II', 'III'];
@@ -3473,7 +3481,7 @@ body.ovl-open{overflow:hidden}
     var box = document.getElementById('mg-list'), kunci = document.querySelector('#modulgh .vk-lock'); if (kunci) kunci.hidden = true;
     document.getElementById('modulgh').classList.add('kt-lebar');
     var buat = function(){
-      var K = window.KATA_JFT;
+      var K = ktK();
       document.getElementById('mg-info').textContent = K.kk.length + ' ' + ktT('kata kerja') + ' · ' + K.kb.length + ' ' + ktT('kata benda');
       box.innerHTML = '<div class="kt-wrap">'
         + '<input type="search" class="kt-q" id="kt-q" value="' + esc(kt.q) + '" placeholder="' + esc(ktT('Cari kata, bacaan, atau arti')) + '" aria-label="' + esc(ktT('Cari kata, bacaan, atau arti')) + '" autocomplete="off">'
@@ -3484,8 +3492,8 @@ body.ovl-open{overflow:hidden}
         + '<div id="kt-benda"></div></section></div>';
       ktPaint();
     };
-    if (window.KATA_JFT) return buat();
-    var sc = document.createElement('script'); sc.src = 'assets/kosakata-jft-kata.js'; sc.onload = buat;
+    if (ktK()) return buat();
+    var sc = document.createElement('script'); sc.src = md.bidang === '宿泊' ? 'assets/kosakata-hotel-kata.js' : 'assets/kosakata-jft-kata.js'; sc.onload = buat;
     sc.onerror = function(){ box.innerHTML = '<p class="md-muted">' + esc(ktT('Materi belum bisa dimuat. Cek koneksimu, lalu muat ulang.')) + '</p>'; };
     document.head.appendChild(sc);
   }
@@ -3504,6 +3512,13 @@ body.ovl-open{overflow:hidden}
     if (pg){ var g = pg.parentNode.getAttribute('data-g'); kt.hal[g] += +pg.getAttribute('data-d'); ktPaint(); }
     else if (u){ kt.urut = u.getAttribute('data-u'); kt.hal.b = 0; ktPaint(); }
   });
+  /* furigana hidup/mati di semua halaman modul (disimpan di perangkat) */
+  (function(){
+    var on = true; try { on = localStorage.getItem('kisi-md-furi') !== '0'; } catch(e){}
+    function pasang(){ ['modulgh', 'modulbaca'].forEach(function(id){ document.getElementById(id).classList.toggle('nofuri', !on); }); document.querySelectorAll('.md-furi-cb').forEach(function(c){ c.checked = on; }); }
+    document.addEventListener('change', function(e){ if (!e.target.classList.contains('md-furi-cb')) return; on = e.target.checked; try { localStorage.setItem('kisi-md-furi', on ? '1' : '0'); } catch(err){} pasang(); });
+    pasang();
+  })();
   document.getElementById('mg-baca').addEventListener('click', function(){ md.tab = 'baca'; mdGhPaint(); });
   document.getElementById('mg-kata').addEventListener('click', function(){ md.tab = 'kata'; mdGhPaint(); });
   document.getElementById('mg-list').addEventListener('input', function(e){
