@@ -1671,7 +1671,7 @@ body.ovl-open{overflow:hidden}
         <!--  Simulasi JFT berbayar (seperti SSW): terkunci tapi bisa diklik; yang gratis hanya Demo -->
         <a href="x/" class="vk-item locked">
           <span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
-          <span class="t"><b>JFT-Basic A2</b><small id="jft-info">2 paket · 46–48 soal/paket · 60 menit</small></span>
+          <span class="t"><b>JFT-Basic A2</b><small id="jft-info">2 paket · 60 menit/paket</small></span>
           <span class="pill">Berbayar</span>
         </a>
       </div>
@@ -2605,14 +2605,16 @@ body.ovl-open{overflow:hidden}
   /* Latihan: keterangan paket JFT dan Demo dihitung dari daftar paket (jumlah paket aktif, soal per paket, menit) */
   (function(){
     if (!window.KD) return;
+    var jftList = null;
     function info(list){
       if (!list.length) return null;
       var n = list.map(function(p){ return p.jumlah; }), lo = Math.min.apply(null, n), hi = Math.max.apply(null, n);
-      return list.length + ' paket · ' + (lo === hi ? lo : lo + '–' + hi) + ' soal/paket · ' + (list[0].menit || 60) + ' menit';
+      return list === jftList ? list.length + ' paket · ' + (list[0].menit || 60) + ' menit/paket' : list.length + ' paket · ' + (lo === hi ? lo : lo + '–' + hi) + ' soal/paket · ' + (list[0].menit || 60) + ' menit';
     }
     function paint(P){
       var on = P.filter(function(p){ return p.on && p.jumlah; });
-      [['jft-info', on.filter(function(p){ return !p.demo; })], ['demo-info', on.filter(function(p){ return p.demo; })]].forEach(function(x){
+      jftList = on.filter(function(p){ return !p.demo && !p.bidang; });
+      [['jft-info', jftList], ['demo-info', on.filter(function(p){ return p.demo; })]].forEach(function(x){
         var el = document.getElementById(x[0]), s = info(x[1]); if (el && s) el.textContent = window.KN ? KN.t(s) : s;
       });
     }
@@ -3226,15 +3228,9 @@ body.ovl-open{overflow:hidden}
   function msPaint(){
     [].slice.call(document.querySelectorAll('[data-ms]')).forEach(function(el){
       var kode = el.getAttribute('data-ms'), b = AK_BIDANG[kode], jml = MD_JUMLAH[b], t = el.querySelector('.t');
-      var lat = !!el.closest('#vk-akses-list');   /* menu Latihan: ukuran latihan (kata dikuasai), bukan bab modul */
+      if (el.closest('#vk-akses-list')) return;   /* menu Latihan: keterangan = jumlah paket dan waktu per paket (#jft-info) */
       var pct, txt;
-      if (lat){
-        if (kode !== 'jft' || !t) return;
-        var m = vkMap(), dk = 0, tot = 0;
-        VK.forEach(function(it){ if (it.l === 5 || it.l === 4){ tot++; if ((m[vkHash(it)] || [0])[0] >= VK_KUASAI) dk++; } });
-        if (!tot) return;
-        pct = Math.round(dk / tot * 100); txt = dk + ' ' + nfT('dari') + ' ' + tot + ' ' + nfT('kata dikuasai');
-      } else {
+      {
         if (!jml || !t) return;
         var s = Math.min(mdSelesai(b).n, jml); pct = Math.round(s / jml * 100);
         txt = s + ' ' + nfT('dari') + ' ' + jml + ' ' + nfT('bab selesai');
