@@ -135,5 +135,14 @@
   "bidang": "nogyo",
   "menit": 20,
   "gratis": 1
+ },
+ {
+  "n": "Pertanian Bagian 2",
+  "on": 1,
+  "jumlah": 25,
+  "file": "nogyo-2.json",
+  "bidang": "nogyo",
+  "menit": 25,
+  "gratis": 1
  }
 ]
