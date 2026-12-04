@@ -1,162 +1,8 @@
 {
-"n": "Kaigo Bagian 2",
+"n": "Paket 2",
 "bidang": "kaigo",
 "s": [
 [
-{
-"q": "Cara berpikir tentang hidup yang mencakup kekayaan batin, seperti rasa puas dan bahagia, disebut…",
-"o": [
-"Quality of life",
-"Quantity of life",
-"Quaranty of life"
-],
-"a": 0,
-"e": "Quality of life (QOL) menilai mutu hidup, bukan sekadar lamanya.",
-"src": "B2 no.1"
-},
-{
-"q": "Dukungan kemandirian membantu pengguna menjalani hidup sesuai pilihannya, berdasarkan…",
-"o": [
-"Keputusan orang lain",
-"Keputusan perawat",
-"Keputusan dirinya sendiri"
-],
-"a": 2,
-"e": "Pengguna memilih dan memutuskan sendiri cara hidupnya.",
-"src": "B2 no.2"
-},
-{
-"q": "Mana yang BUKAN contoh pembatasan fisik?",
-"o": [
-"Mengikat tubuh agar tidak bisa bergerak",
-"Memagari tempat tidur agar tidak bisa turun",
-"Memberi obat psikotropika sesuai dosis dokter"
-],
-"a": 2,
-"e": "Obat sesuai resep dokter bukan pembatasan fisik.",
-"src": "B2 no.4"
-},
-{
-"q": "Mana yang BUKAN jenis kekerasan yang dilindungi HAM?",
-"o": [
-"Kekerasan fisik dan psikis",
-"Kekerasan ekonomi dan penelantaran",
-"Kekerasan media sosial"
-],
-"a": 2,
-"e": "Jenis kekerasan terhadap lansia: fisik, psikis, seksual, ekonomi, penelantaran.",
-"src": "B2 no.5"
-},
-{
-"q": "Kekerasan fisik melanggar…",
-"o": [
-"Kualitas hidup",
-"Hak asasi manusia",
-"Kerahasiaan"
-],
-"a": 1,
-"e": "Kekerasan fisik melanggar hak asasi manusia.",
-"src": "B2 no.6"
-},
-{
-"q": "Ucapan dan tindakan yang melukai batin pengguna termasuk kekerasan…",
-"o": [
-"Fisik",
-"Psikis",
-"Ekonomi"
-],
-"a": 1,
-"e": "Melukai kejiwaan = kekerasan psikis.",
-"src": "B2 no.7"
-},
-{
-"q": "Mengambil keuntungan dari aset pengguna secara sewenang-wenang termasuk kekerasan…",
-"o": [
-"Psikis",
-"Fisik",
-"Ekonomi"
-],
-"a": 2,
-"e": "Itu kekerasan ekonomi.",
-"src": "B2 no.8"
-},
-{
-"q": "Urutan dasar proses perawatan yang benar:",
-"o": [
-"Penilaian – rencana – evaluasi – pelaksanaan",
-"Penilaian – evaluasi – pelaksanaan – rencana",
-"Penilaian – rencana – pelaksanaan – evaluasi"
-],
-"a": 2,
-"e": "Nilai, rencanakan, laksanakan, evaluasi.",
-"src": "B2 no.9"
-},
-{
-"q": "Penyebab penyakit, KECUALI…",
-"o": [
-"Virus",
-"Bakteri",
-"Parasut"
-],
-"a": 2,
-"e": "Parasut bukan penyebab penyakit. Yang benar: parasit.",
-"src": "B2 no.10"
-},
-{
-"q": "Pengguna demam, muntah, diare, sakit perut, ruam, dan wajah pucat. Apa yang harus dilakukan?",
-"o": [
-"Dibiarkan saja",
-"Ditangani sendiri",
-"Melapor ke tenaga medis profesional"
-],
-"a": 2,
-"e": "Gejala seperti ini dilaporkan ke tenaga medis.",
-"src": "B2 no.11"
-},
-{
-"q": "Tiga dasar pengendalian penyakit menular, KECUALI…",
-"o": [
-"Tidak membawa masuk",
-"Tidak membawa keluar",
-"Tidak menyimpan"
-],
-"a": 2,
-"e": "Tiga dasarnya: tidak membawa masuk, tidak menyebarkan, tidak membawa keluar.",
-"src": "B2 no.13"
-},
-{
-"q": "Contoh penyakit menular lewat udara:",
-"o": [
-"Influenza",
-"Tuberkulosis",
-"Norovirus"
-],
-"a": 1,
-"e": "TBC menular lewat udara (airborne).",
-"src": "B2 no.14"
-},
-{
-"q": "Penyakit menular lewat kontak dengan benda tercemar:",
-"o": [
-"Norovirus",
-"Campak",
-"Influenza"
-],
-"a": 0,
-"e": "Norovirus menyebar lewat kontak dan benda tercemar.",
-"src": "B2 no.15"
-},
-{
-"q": "TBC dan campak menular lewat…",
-"o": [
-"Udara",
-"Urine",
-"Darah"
-],
-"a": 0,
-"e": "Keduanya infeksi lewat udara.",
-"src": "B2 no.16"
-},
 {
 "q": "Tiga perlengkapan yang tidak boleh dilepas saat merawat lansia:",
 "o": [
@@ -167,28 +13,6 @@
 "a": 1,
 "e": "Sarung tangan, celemek plastik, dan masker menjaga dari infeksi.",
 "src": "B2 no.17"
-},
-{
-"q": "Cara mengganti sarung tangan sekali pakai, KECUALI…",
-"o": [
-"Ganti setiap tindakan",
-"Buang di tempat yang ditentukan",
-"Buang tanpa membaliknya"
-],
-"a": 2,
-"e": "Balik sisi kotor ke dalam sebelum membuang.",
-"src": "B2 no.18"
-},
-{
-"q": "Diare, muntah, dan kurang minum menyebabkan…",
-"o": [
-"Dehidrasi",
-"Demam",
-"Konstipasi"
-],
-"a": 0,
-"e": "Cairan tubuh berkurang: dehidrasi.",
-"src": "B2 no.19"
 },
 {
 "q": "Frustrasi, lelah, dan penat adalah gejala…",
@@ -202,81 +26,72 @@
 "src": "B2 no.20"
 },
 {
-"q": "Tanda hipertensi, KECUALI…",
+"q": "Ciri orang depresi, KECUALI…",
 "o": [
-"Emosional dan tegang",
-"Bahagia dan senang",
-"Kejang saat dehidrasi"
-],
-"a": 1,
-"e": "Senang dan bahagia bukan tanda hipertensi.",
-"src": "B2 no.21"
-},
-{
-"q": "Hipertensi, diabetes, dan perubahan arteri koroner menyebabkan penyakit…",
-"o": [
-"Kardiovaskular",
-"Pneumonia",
-"Serebrovaskular"
-],
-"a": 0,
-"e": "Faktor-faktor itu merusak pembuluh jantung.",
-"src": "B2 no.23"
-},
-{
-"q": "Berkomunikasi dengan pengguna gangguan penglihatan, KECUALI…",
-"o": [
-"Menyentuh pengguna tanpa memberi tahu",
-"Memakai informasi selain penglihatan",
-"Menyapa dengan menyebut nama"
-],
-"a": 0,
-"e": "Sapa dulu dengan nama, jangan menyentuh tiba-tiba.",
-"src": "B2 no.25"
-},
-{
-"q": "Tindakan tidak senonoh terhadap pengguna termasuk kekerasan…",
-"o": [
-"Fisik",
-"Seksual",
-"Psikis"
-],
-"a": 1,
-"e": "Itu kekerasan seksual.",
-"src": "B2 no.26"
-},
-{
-"q": "Berjalan 3 gerakan dengan tongkat bagi pengguna yang satu sisinya sakit:",
-"o": [
-"Tongkat – sisi sakit – sisi sehat",
-"Tongkat – sisi sehat – sisi sakit",
-"Sisi sehat – sisi sakit – tongkat"
-],
-"a": 0,
-"e": "Tongkat dulu, lalu kaki sisi sakit, lalu kaki sisi sehat.",
-"src": "B2 no.27"
-},
-{
-"q": "Menyisir kulit kepala berguna untuk…",
-"o": [
-"Meluruskan rambut",
-"Melancarkan aliran darah",
-"Melembapkan kulit kepala"
-],
-"a": 1,
-"e": "Menyisir merangsang peredaran darah kulit kepala.",
-"src": "B2 no.28"
-},
-{
-"q": "Bentuk tulang belakang manusia dilihat dari samping:",
-"o": [
-"X",
-"O",
-"S"
+"Marah dan tertekan",
+"Murung",
+"Ceria"
 ],
 "a": 2,
-"e": "Tulang belakang melengkung seperti huruf S.",
-"src": "B2 no.29"
+"e": "Depresi ditandai murung, bukan ceria.",
+"src": "B3 no.20"
+},
+{
+"q": "Konsultasi dengan pengguna dan koordinasi dengan keluarganya adalah tugas…",
+"o": [
+"Terapis okupasi",
+"Ahli gizi",
+"Manajer perawatan (care manager)",
+"Perawat lansia"
+],
+"a": 2,
+"e": "Care manager mengoordinasikan layanan.",
+"src": "B6 no.17"
+},
+{
+"q": "Dukungan kemandirian membantu pengguna menjalani hidup sesuai pilihannya, berdasarkan…",
+"o": [
+"Keputusan orang lain",
+"Keputusan perawat",
+"Keputusan dirinya sendiri"
+],
+"a": 2,
+"e": "Pengguna memilih dan memutuskan sendiri cara hidupnya.",
+"src": "B2 no.2"
+},
+{
+"q": "Contoh penyakit menular lewat udara:",
+"o": [
+"Influenza",
+"Tuberkulosis",
+"Norovirus"
+],
+"a": 1,
+"e": "TBC menular lewat udara (airborne).",
+"src": "B2 no.14"
+},
+{
+"q": "O157 menular lewat…",
+"o": [
+"Infeksi droplet",
+"Infeksi udara",
+"Infeksi kontak"
+],
+"a": 2,
+"e": "O157 (E. coli) menyebar lewat kontak.",
+"src": "B3 no.16"
+},
+{
+"q": "Afasia (gangguan bahasa) disebabkan oleh…",
+"o": [
+"Pecah pembuluh darah otak",
+"Pembuluh jantung tersumbat",
+"Cedera pada otak besar",
+"Pembuluh jantung menyempit"
+],
+"a": 2,
+"e": "Kerusakan area bahasa di otak besar.",
+"src": "B4 no.10"
 },
 {
 "q": "Fungsi utama tulang:",
@@ -288,6 +103,426 @@
 "a": 0,
 "e": "Tulang menopang tubuh dan melindungi organ.",
 "src": "B2 no.30"
+},
+{
+"q": "Aktivitas instrumental kehidupan sehari-hari disingkat…",
+"o": [
+"IADL",
+"ADL",
+"QOL",
+"AIDL"
+],
+"a": 0,
+"e": "IADL = Instrumental Activity of Daily Living.",
+"src": "B4 no.5"
+},
+{
+"q": "Poin penting merawat lansia dengan diabetes adalah…",
+"o": [
+"Menganjurkan makanan kaya kalsium",
+"Mengurangi asupan cairan saat makan",
+"Membatasi asupan kalori saat makan",
+"Membuat pengguna kurang puas dengan makanannya"
+],
+"a": 2,
+"e": "Pengendalian kalori dan gula darah adalah inti terapi makan diabetes.",
+"src": "B1 no.23"
+},
+{
+"q": "Frekuensi buang air kecil normal pada siang hari:",
+"o": [
+"1–3 kali/hari",
+"4–6 kali/hari",
+"4–8 kali/hari"
+],
+"a": 1,
+"e": "Normalnya sekitar 4–6 kali sehari.",
+"src": "B3 no.12"
+},
+{
+"q": "Rasa cemas dan bingung pada penderita demensia dapat memicu…",
+"o": [
+"Halusinasi dan delusi",
+"Depresi saja",
+"Disorientasi saja",
+"Emosi saja"
+],
+"a": 0,
+"e": "Kecemasan dan kebingungan sering memunculkan halusinasi dan delusi.",
+"src": "B1 no.6"
+},
+{
+"q": "Bagian otak yang menopang hidup (detak jantung, napas, menelan):",
+"o": [
+"Batang otak",
+"Otak kecil",
+"Otak besar"
+],
+"a": 0,
+"e": "Itu fungsi batang otak.",
+"src": "B3 no.18"
+},
+{
+"q": "Fungsi lobus oksipital:",
+"o": [
+"Penglihatan",
+"Pendengaran, bahasa, memori",
+"Perasa dan pemahaman"
+],
+"a": 0,
+"e": "Lobus oksipital mengolah penglihatan.",
+"src": "B3 no.29"
+},
+{
+"q": "Selain menjaga kesehatan tubuh, perawatan diri bertujuan…",
+"o": [
+"Mendorong kemandirian psikologis lewat ekspresi jati diri",
+"Mempertahankan hubungan dengan staf",
+"Menghindari gangguan mental",
+"Agar lebih disukai orang"
+],
+"a": 0,
+"e": "Penampilan diri mendukung rasa jati diri dan mandiri.",
+"src": "B5 no.1"
+},
+{
+"q": "Bagian otak besar untuk pengendalian gerak, emosi, penciuman, semangat, dan kemauan adalah…",
+"o": [
+"Lobus parietal",
+"Lobus frontal",
+"Lobus temporal",
+"Lobus oksipital"
+],
+"a": 1,
+"e": "Itu fungsi lobus frontal.",
+"src": "B1 no.13"
+},
+{
+"q": "Bengkak atau berat badan naik: kurangi garam dan cairan. Ini poin merawat penyakit…",
+"o": [
+"Kardiovaskular",
+"Serebrovaskular",
+"Diabetes"
+],
+"a": 0,
+"e": "Penyakit jantung menahan cairan, jadi garam dan cairan dibatasi.",
+"src": "B3 no.5"
+},
+{
+"q": "Kekerasan fisik melanggar…",
+"o": [
+"Kualitas hidup",
+"Hak asasi manusia",
+"Kerahasiaan"
+],
+"a": 1,
+"e": "Kekerasan fisik melanggar hak asasi manusia.",
+"src": "B2 no.6"
+},
+{
+"q": "Dalam merawat lansia dengan demensia, mana yang TIDAK dianjurkan?",
+"o": [
+"Sering mengganti lingkungan kamar dan sekitarnya",
+"Menata ritme hidup dari bangun sampai tidur",
+"Bicara dengan kata-kata yang mudah dipahami",
+"Menerima ucapan dan tindakan pengguna tanpa membantah"
+],
+"a": 0,
+"e": "Lingkungan yang berubah-ubah membingungkan. Jaga lingkungan tetap sama.",
+"src": "B1 no.4"
+},
+{
+"q": "Mana yang BUKAN gejala demam pada lansia?",
+"o": [
+"Wajah memerah",
+"Nafsu makan hilang",
+"Sering buang air besar",
+"Suhu tubuh naik"
+],
+"a": 2,
+"e": "Sering buang air besar tidak khas demam.",
+"src": "B1 no.42"
+},
+{
+"q": "Kegiatan yang menjaga kesehatan mental perawat:",
+"o": [
+"Berdiam di kamar seharian",
+"Olahraga sesukanya",
+"Makan minum sesuka hati tanpa memikirkan gizi",
+"Bicara dan berkonsultasi dengan senior dan rekan kerja"
+],
+"a": 3,
+"e": "Berbagi dan berkonsultasi mengurangi beban batin.",
+"src": "B6 no.11"
+},
+{
+"q": "Menelantarkan orang yang butuh perawatan termasuk…",
+"o": [
+"Kekerasan fisik",
+"Kekerasan psikis",
+"Penelantaran (neglect)"
+],
+"a": 2,
+"e": "Itu penelantaran perawatan.",
+"src": "B3 no.6"
+},
+{
+"q": "Mana yang BUKAN aktivitas IADL?",
+"o": [
+"Mengelola uang",
+"Mencuci pakaian",
+"Memakai alat komunikasi",
+"Buang air (ekskresi)"
+],
+"a": 3,
+"e": "Buang air termasuk ADL dasar.",
+"src": "B4 no.3"
+},
+{
+"q": "Perawat harus tahu informasi pengguna, tetapi tidak boleh menceritakannya ke orang lain. Itu prinsip…",
+"o": [
+"Larangan pembatasan fisik",
+"Menjaga kerahasiaan",
+"Menjaga keamanan"
+],
+"a": 1,
+"e": "Itu kewajiban menjaga kerahasiaan.",
+"src": "B3 no.15"
+},
+{
+"q": "Berkomunikasi dengan pengguna gangguan penglihatan:",
+"o": [
+"Memakai informasi selain penglihatan",
+"Membaca gerak mulut",
+"Tulisan",
+"Bahasa isyarat"
+],
+"a": 0,
+"e": "Pakai suara dan sentuhan, bukan isyarat visual.",
+"src": "B4 no.12"
+},
+{
+"q": "Pernyataan yang benar tentang pneumonia:",
+"o": [
+"Terjadi karena pembuluh darah otak tersumbat",
+"Terjadi karena kulit kering",
+"Terjadi karena menahan buang air besar",
+"Terjadi karena patogen masuk ke paru-paru"
+],
+"a": 3,
+"e": "Pneumonia = radang paru karena patogen.",
+"src": "B1 no.29"
+},
+{
+"q": "Gejala yang sering ditemukan pada lansia adalah…",
+"o": [
+"Dehidrasi, sembelit, pusing",
+"Edema, insomnia, konstipasi",
+"Dekubitus, sakit perut, insomnia",
+"Pusing, insomnia, sakit perut"
+],
+"a": 1,
+"e": "Edema, susah tidur, dan sembelit termasuk gejala yang lazim pada lansia.",
+"src": "B1 no.44"
+},
+{
+"q": "Makanan biasanya keluar sebagai feses dalam waktu sekitar…",
+"o": [
+"1–3 hari",
+"1 minggu",
+"23 jam",
+"20 jam"
+],
+"a": 0,
+"e": "Lama normal transit makanan: 1–3 hari.",
+"src": "B1 no.41"
+},
+{
+"q": "Siapa yang melatih tindakan untuk aktivitas sehari-hari?",
+"o": [
+"Terapis fisik",
+"Terapis wicara",
+"Terapis okupasi"
+],
+"a": 2,
+"e": "Terapis okupasi melatih kegiatan sehari-hari.",
+"src": "B3 no.13"
+},
+{
+"q": "Diabetes yang paling lazim pada lansia adalah…",
+"o": [
+"Diabetes tipe 1",
+"Diabetes tipe 2",
+"Infark miokard",
+"Infark serebral"
+],
+"a": 1,
+"e": "Pada lansia umumnya diabetes tipe 2.",
+"src": "B1 no.25"
+},
+{
+"q": "Angka tekanan darah, suhu tubuh, dan hasil pemeriksaan adalah…",
+"o": [
+"Fakta aktual",
+"Fakta non-verbal",
+"Fakta subjektif",
+"Fakta objektif"
+],
+"a": 3,
+"e": "Data terukur disebut fakta objektif.",
+"src": "B4 no.6"
+},
+{
+"q": "Poin penting merawat lansia dengan penyakit kardiovaskular:",
+"o": [
+"Memperhatikan postur saat makan",
+"Memberi cairan dan melunakkan makanan",
+"Bila sesak napas, istirahatkan dan atur posisi agar jantung tidak terbebani",
+"Mengamati bagian dan tingkat keparahan edema saja"
+],
+"a": 2,
+"e": "Saat sesak napas, istirahat dan posisi yang meringankan jantung adalah langkah utama.",
+"src": "B1 no.30"
+},
+{
+"q": "Perawat berkomunikasi dengan pengguna, keluarga, dan tenaga profesional agar pengguna dapat…",
+"o": [
+"Menjalani hidup yang lebih baik",
+"Hidup mandiri",
+"Beraktivitas sendiri",
+"Mendapat penghargaan hidup"
+],
+"a": 0,
+"e": "Tujuan akhir: hidup lebih baik.",
+"src": "B4 no.20"
+},
+{
+"q": "Manakah yang BUKAN gejala inti demensia?",
+"o": [
+"Rasa cemas dan tidak sabar",
+"Disorientasi",
+"Gangguan memori",
+"Disfungsi eksekutif"
+],
+"a": 0,
+"e": "Gejala inti: gangguan memori, disorientasi, gangguan memahami dan menilai, disfungsi eksekutif. Cemas dan tidak sabar termasuk gejala perilaku dan mental.",
+"src": "B1 no.2"
+},
+{
+"q": "Gejala gangguan mental, KECUALI…",
+"o": [
+"Delusi",
+"Depresi",
+"Hipertensi"
+],
+"a": 2,
+"e": "Hipertensi adalah gangguan tekanan darah.",
+"src": "B3 no.19"
+},
+{
+"q": "Tulang yang rapuh karena osteoporosis lebih mudah mengalami…",
+"o": [
+"Kontraktur",
+"Fraktur",
+"Dekubitus",
+"Skabies"
+],
+"a": 1,
+"e": "Tulang rapuh mudah patah (fraktur).",
+"src": "B1 no.19"
+},
+{
+"q": "Diare, muntah, dan kurang minum menyebabkan…",
+"o": [
+"Dehidrasi",
+"Demam",
+"Konstipasi"
+],
+"a": 0,
+"e": "Cairan tubuh berkurang: dehidrasi.",
+"src": "B2 no.19"
+},
+{
+"q": "Penyebab penyakit kardiovaskular, KECUALI…",
+"o": [
+"Hipertensi",
+"Diabetes",
+"Demam"
+],
+"a": 2,
+"e": "Demam bukan penyebab penyakit jantung.",
+"src": "B3 no.24"
+},
+{
+"q": "Pernyataan benar tentang etika profesi perawat lansia:",
+"o": [
+"Boleh mengunggah informasi pengguna di media sosial",
+"Pengguna harus patuh pada perawat",
+"Perawat perlu tahu informasi pengguna agar perawatan tepat",
+"Perawat boleh membicarakan informasi pribadi pengguna tanpa izin"
+],
+"a": 2,
+"e": "Informasi dipakai untuk perawatan, tidak disebarkan.",
+"src": "B6 no.24"
+},
+{
+"q": "Siapa yang paling rentan osteoporosis karena turunnya hormon estrogen?",
+"o": [
+"Pria",
+"Wanita",
+"Remaja",
+"Anak-anak"
+],
+"a": 1,
+"e": "Setelah menopause estrogen turun, tulang wanita lebih mudah rapuh.",
+"src": "B1 no.20"
+},
+{
+"q": "Lobus temporal pada otak besar berfungsi untuk…",
+"o": [
+"Pengecapan, penilaian, pemahaman",
+"Penglihatan",
+"Penciuman, emosi, gerak, kemauan",
+"Pendengaran, bahasa, pengetahuan, memori"
+],
+"a": 3,
+"e": "Lobus temporal: pendengaran, pemahaman bahasa, memori.",
+"src": "B1 no.12"
+},
+{
+"q": "Pertanyaan tertutup adalah…",
+"o": [
+"Bisa dijawab bebas",
+"Bisa dijawab spontan",
+"Mudah dijawab dengan 'ya' atau 'tidak'",
+"Dijawab tidak langsung"
+],
+"a": 2,
+"e": "Jawaban singkat 'ya/tidak'.",
+"src": "B4 no.18"
+},
+{
+"q": "Urutan dasar proses perawatan yang benar:",
+"o": [
+"Penilaian – rencana – evaluasi – pelaksanaan",
+"Penilaian – evaluasi – pelaksanaan – rencana",
+"Penilaian – rencana – pelaksanaan – evaluasi"
+],
+"a": 2,
+"e": "Nilai, rencanakan, laksanakan, evaluasi.",
+"src": "B2 no.9"
+},
+{
+"q": "Salah satu penyebab pneumonia aspirasi adalah…",
+"o": [
+"Makanan atau cairan masuk ke trakea, bukan esofagus",
+"Infeksi virus dan bakteri biasa",
+"Perubahan arteri koroner",
+"Kulit kering karena penuaan"
+],
+"a": 0,
+"e": "Aspirasi: makanan atau cairan salah jalan ke saluran napas.",
+"src": "B1 no.27"
 }
 ]
 ]

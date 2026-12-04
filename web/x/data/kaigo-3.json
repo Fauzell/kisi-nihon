@@ -1,95 +1,81 @@
 {
-"n": "Kaigo Bagian 3",
+"n": "Paket 3",
 "bidang": "kaigo",
 "s": [
 [
 {
-"q": "Contoh penyakit yang menular lewat droplet:",
+"q": "Rasa gatal pada kulit disebut juga…",
 "o": [
-"Tuberkulosis",
-"Influenza",
-"Campak"
-],
-"a": 1,
-"e": "Influenza menyebar lewat percikan batuk atau bersin (droplet).",
-"src": "B3 no.1"
-},
-{
-"q": "Saat memotong kuku:",
-"o": [
-"Potong saat kuku lunak setelah mandi",
-"Potong sedalam-dalamnya",
-"Beri cairan disinfektan"
-],
-"a": 0,
-"e": "Kuku lunak setelah mandi lebih mudah dan aman dipotong.",
-"src": "B3 no.2"
-},
-{
-"q": "Fungsi usus halus:",
-"o": [
-"Menyerap zat gizi makanan",
-"Menyerap karbon dioksida",
-"Menyerap pankreas"
-],
-"a": 0,
-"e": "Usus halus menyerap zat gizi.",
-"src": "B3 no.3"
-},
-{
-"q": "Yang dapat menurunkan kekebalan tubuh, KECUALI…",
-"o": [
-"Olahraga berat",
-"Kurang tidur",
-"Makan teratur"
+"Konstipasi",
+"Dekubitus",
+"Pruritus",
+"Edema"
 ],
 "a": 2,
-"e": "Makan teratur menjaga kekebalan.",
-"src": "B3 no.4"
+"e": "Pruritus berarti gatal.",
+"src": "B1 no.39"
 },
 {
-"q": "Bengkak atau berat badan naik: kurangi garam dan cairan. Ini poin merawat penyakit…",
+"q": "Tiga dasar pengendalian penyakit menular, KECUALI…",
 "o": [
-"Kardiovaskular",
-"Serebrovaskular",
-"Diabetes"
-],
-"a": 0,
-"e": "Penyakit jantung menahan cairan, jadi garam dan cairan dibatasi.",
-"src": "B3 no.5"
-},
-{
-"q": "Menelantarkan orang yang butuh perawatan termasuk…",
-"o": [
-"Kekerasan fisik",
-"Kekerasan psikis",
-"Penelantaran (neglect)"
+"Tidak membawa masuk",
+"Tidak membawa keluar",
+"Tidak menyimpan"
 ],
 "a": 2,
-"e": "Itu penelantaran perawatan.",
-"src": "B3 no.6"
+"e": "Tiga dasarnya: tidak membawa masuk, tidak menyebarkan, tidak membawa keluar.",
+"src": "B2 no.13"
 },
 {
-"q": "Mana yang BUKAN cara komunikasi dengan pengguna gangguan pendengaran?",
+"q": "Mana yang BUKAN penyebab penyakit kardiovaskular?",
 "o": [
-"Berbicara sekeras-kerasnya",
-"Tulisan",
-"Bahasa isyarat"
+"Penyempitan pembuluh darah jantung",
+"Penyumbatan pembuluh darah jantung",
+"Penurunan fungsi jantung",
+"Pecahnya pembuluh darah otak"
+],
+"a": 3,
+"e": "Pecahnya pembuluh darah otak termasuk penyakit serebrovaskular.",
+"src": "B1 no.31"
+},
+{
+"q": "Dasar membuat catatan perawatan, KECUALI…",
+"o": [
+"Mencatat kapan saja",
+"Mencatat tanggal dan waktu yang tepat",
+"Mencatat fakta",
+"Mencatat yang dilihat, dialami, dan dikeluhkan pengguna"
 ],
 "a": 0,
-"e": "Berteriak tidak membantu. Pakai tulisan, isyarat, atau gerak bibir.",
-"src": "B3 no.7"
+"e": "Catat dengan tanggal dan waktu akurat, bukan kapan saja.",
+"src": "B4 no.7"
 },
 {
-"q": "Urutan dasar proses perawatan yang benar:",
+"q": "Lansia tiba-tiba tidak tahu cara memasak lagi. Ini gejala inti demensia berupa…",
 "o": [
-"Penilaian – evaluasi – rencana – pelaksanaan",
-"Evaluasi – penilaian – rencana – pelaksanaan",
-"Penilaian – rencana – pelaksanaan – evaluasi"
+"Disorientasi",
+"Gangguan memori",
+"Gangguan memahami dan menilai",
+"Disfungsi eksekutif"
 ],
-"a": 2,
-"e": "Nilai, rencanakan, laksanakan, evaluasi.",
-"src": "B3 no.8"
+"a": 3,
+"e": "Tidak mampu menyusun langkah kerja (merencanakan dan mengurutkan) adalah disfungsi eksekutif.",
+"src": "B1 no.3"
+},
+{
+"q": "Manakah postur yang benar saat berbicara dengan lansia?",
+"o": [
+"Gambar A",
+"Gambar B",
+"Gambar C",
+"Gambar D"
+],
+"a": 3,
+"e": "Mencondongkan badan dan sejajar dengan mata lansia. Tidak menyilangkan kaki atau tangan.",
+"src": "B4 no.14",
+"g": "kaigo-4-14.webp",
+"ga": "Empat gambar orang berkomunikasi: A, B, C, D",
+"gc": "Sumber: Latihan Soal SSW Kaigo (JLPT Bookstore), ilustrasi Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang"
 },
 {
 "q": "Contoh alat bantu komunikasi untuk penderita afasia:",
@@ -103,103 +89,195 @@
 "src": "B3 no.10"
 },
 {
-"q": "Frekuensi buang air kecil normal pada siang hari:",
+"q": "Manakah gambar yang menunjukkan pandangan orang dengan penyempitan bidang pandang?",
 "o": [
-"1–3 kali/hari",
-"4–6 kali/hari",
-"4–8 kali/hari"
+"Gambar A",
+"Gambar B",
+"Gambar C"
 ],
 "a": 1,
-"e": "Normalnya sekitar 4–6 kali sehari.",
-"src": "B3 no.12"
+"e": "Penyempitan bidang pandang: bagian tepi gelap, bagian tengah masih terlihat.",
+"src": "B1 no.16",
+"g": "kaigo-1-16.webp",
+"ga": "Tiga gambar pemandangan dengan bagian gelap berbeda: A, B, C",
+"gc": "Sumber: Latihan Soal SSW Kaigo (JLPT Bookstore), ilustrasi Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang"
 },
 {
-"q": "Siapa yang melatih tindakan untuk aktivitas sehari-hari?",
+"q": "Yang dapat menurunkan kekebalan tubuh, KECUALI…",
 "o": [
-"Terapis fisik",
-"Terapis wicara",
-"Terapis okupasi"
+"Olahraga berat",
+"Kurang tidur",
+"Makan teratur"
 ],
 "a": 2,
-"e": "Terapis okupasi melatih kegiatan sehari-hari.",
-"src": "B3 no.13"
+"e": "Makan teratur menjaga kekebalan.",
+"src": "B3 no.4"
 },
 {
-"q": "Kulit pengguna terlihat saat mandi dan buang air. Mengapa privasi penting?",
+"q": "Mengambil keuntungan dari aset pengguna secara sewenang-wenang termasuk kekerasan…",
 "o": [
-"Agar aman",
-"Agar tidak merasa malu",
-"Agar bebas"
-],
-"a": 1,
-"e": "Menjaga privasi menghindarkan rasa malu.",
-"src": "B3 no.14"
-},
-{
-"q": "Perawat harus tahu informasi pengguna, tetapi tidak boleh menceritakannya ke orang lain. Itu prinsip…",
-"o": [
-"Larangan pembatasan fisik",
-"Menjaga kerahasiaan",
-"Menjaga keamanan"
-],
-"a": 1,
-"e": "Itu kewajiban menjaga kerahasiaan.",
-"src": "B3 no.15"
-},
-{
-"q": "O157 menular lewat…",
-"o": [
-"Infeksi droplet",
-"Infeksi udara",
-"Infeksi kontak"
+"Psikis",
+"Fisik",
+"Ekonomi"
 ],
 "a": 2,
-"e": "O157 (E. coli) menyebar lewat kontak.",
-"src": "B3 no.16"
+"e": "Itu kekerasan ekonomi.",
+"src": "B2 no.8"
 },
 {
-"q": "Alat bantu rusak bisa memicu kecelakaan. Cara mencegahnya:",
+"q": "Waktu terbaik mencuci muka untuk membersihkan kotoran dan menyegarkan kulit:",
 "o": [
-"Memeriksa lingkungan sekitar",
-"Mengamati kondisi pengguna",
-"Memeriksa alat bantu sebelum dipakai"
-],
-"a": 2,
-"e": "Cek alat sebelum dipakai.",
-"src": "B3 no.17"
-},
-{
-"q": "Bagian otak yang menopang hidup (detak jantung, napas, menelan):",
-"o": [
-"Batang otak",
-"Otak kecil",
-"Otak besar"
+"Setelah bangun tidur",
+"Saat mandi",
+"Setelah mandi",
+"Saat akan tidur"
 ],
 "a": 0,
-"e": "Itu fungsi batang otak.",
-"src": "B3 no.18"
+"e": "Setelah bangun tidur.",
+"src": "B5 no.4"
 },
 {
-"q": "Gejala gangguan mental, KECUALI…",
+"q": "Berkomunikasi dengan pengguna gangguan penglihatan, KECUALI…",
 "o": [
+"Menyentuh pengguna tanpa memberi tahu",
+"Memakai informasi selain penglihatan",
+"Menyapa dengan menyebut nama"
+],
+"a": 0,
+"e": "Sapa dulu dengan nama, jangan menyentuh tiba-tiba.",
+"src": "B2 no.25"
+},
+{
+"q": "Ucapan dan tindakan yang melukai batin pengguna termasuk kekerasan…",
+"o": [
+"Fisik",
+"Psikis",
+"Ekonomi"
+],
+"a": 1,
+"e": "Melukai kejiwaan = kekerasan psikis.",
+"src": "B2 no.7"
+},
+{
+"q": "Gambar ini menunjukkan pandangan orang dengan gangguan…",
+"o": [
+"Penyempitan bidang pandang",
+"Retinopati",
+"Hemianopia",
+"Skotoma sentral"
+],
+"a": 3,
+"e": "Bagian tengah pandangan gelap: skotoma sentral.",
+"src": "B1 no.17",
+"g": "kaigo-1-17.webp",
+"ga": "Pemandangan pantai dengan bagian tengah gelap",
+"gc": "Sumber: Latihan Soal SSW Kaigo (JLPT Bookstore), ilustrasi Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang"
+},
+{
+"q": "Gejala diabetes, KECUALI…",
+"o": [
+"Merasa haus",
+"Berat badan turun",
+"Punggung membulat",
+"Cepat lelah"
+],
+"a": 2,
+"e": "Punggung membulat adalah gejala osteoporosis.",
+"src": "B1 no.24"
+},
+{
+"q": "Mana yang termasuk gejala perilaku dan mental (BPSD) pada demensia?",
+"o": [
+"Disfungsi eksekutif",
+"Gangguan memori",
+"Gangguan memahami dan menilai",
+"Berkeliaran"
+],
+"a": 3,
+"e": "BPSD (perilaku dan mental) mencakup berkeliaran, halusinasi, delusi, depresi. Tiga lainnya gejala inti.",
+"src": "B1 no.8"
+},
+{
+"q": "Cara memakai sarung tangan sekali pakai yang benar:",
+"o": [
+"Balik sisi kotor ke luar, buang, pakai untuk 2 tindakan",
+"Balik sisi kotor ke luar sebelum dibuang, buang di tempat yang ditentukan, ganti tiap tindakan",
+"Balik sisi kotor ke dalam sebelum dibuang, buang di tempat yang ditentukan, ganti tiap tindakan",
+"Balik sisi kotor ke dalam, buang di tempat yang ditentukan, pakai 2–3 kali"
+],
+"a": 2,
+"e": "Sisi kotor ke dalam supaya kotoran tidak menyebar. Satu pasang untuk satu tindakan.",
+"src": "B6 no.7"
+},
+{
+"q": "Penyakit yang lazim pada lansia, KECUALI…",
+"o": [
+"Serebrovaskular",
+"Kardiovaskular",
+"Luka bakar",
+"Pneumonia"
+],
+"a": 2,
+"e": "Luka bakar bukan penyakit khas lansia.",
+"src": "B1 no.35"
+},
+{
+"q": "Saat membantu pengguna mengambil keputusan, mana yang TIDAK tepat?",
+"o": [
+"Menunjukkan pilihan yang ada",
+"Menjelaskan untung rugi tiap pilihan",
+"Memberi kesempatan memilih sendiri",
+"Menegaskan bahwa perawatlah yang menentukan"
+],
+"a": 3,
+"e": "Keputusan tetap di tangan pengguna.",
+"src": "B4 no.13"
+},
+{
+"q": "Hipertensi, diabetes, dan perubahan arteri koroner menyebabkan penyakit…",
+"o": [
+"Kardiovaskular",
+"Pneumonia",
+"Serebrovaskular"
+],
+"a": 0,
+"e": "Faktor-faktor itu merusak pembuluh jantung.",
+"src": "B2 no.23"
+},
+{
+"q": "Pengertian patogen yang benar:",
+"o": [
+"Infeksi penyakit menular",
+"Sumber infeksi",
+"Mikroorganisme penyebab penyakit",
+"Sumber penyakit"
+],
+"a": 2,
+"e": "Patogen = mikroorganisme penyebab penyakit.",
+"src": "B6 no.10"
+},
+{
+"q": "Meyakini hal yang tidak terjadi sebagai kenyataan disebut…",
+"o": [
+"Halusinasi",
+"Disorientasi",
 "Delusi",
-"Depresi",
-"Hipertensi"
+"Depresi"
 ],
 "a": 2,
-"e": "Hipertensi adalah gangguan tekanan darah.",
-"src": "B3 no.19"
+"e": "Delusi adalah keyakinan salah yang dianggap nyata. Halusinasi adalah melihat atau mendengar sesuatu yang tidak ada.",
+"src": "B1 no.5"
 },
 {
-"q": "Ciri orang depresi, KECUALI…",
+"q": "Saat memotong kuku:",
 "o": [
-"Marah dan tertekan",
-"Murung",
-"Ceria"
+"Potong saat kuku lunak setelah mandi",
+"Potong sedalam-dalamnya",
+"Beri cairan disinfektan"
 ],
-"a": 2,
-"e": "Depresi ditandai murung, bukan ceria.",
-"src": "B3 no.20"
+"a": 0,
+"e": "Kuku lunak setelah mandi lebih mudah dan aman dipotong.",
+"src": "B3 no.2"
 },
 {
 "q": "Gejala osteoporosis:",
@@ -213,59 +291,98 @@
 "src": "B3 no.21"
 },
 {
-"q": "Penyebab penyakit kardiovaskular, KECUALI…",
+"q": "Tugas terapis fisik antara lain:",
 "o": [
-"Hipertensi",
-"Diabetes",
-"Demam"
+"Melatih pengguna yang sulit bicara",
+"Melatih pengguna yang sulit buang air",
+"Melatih kemampuan gerak seperti berjalan",
+"Melatih tindakan untuk aktivitas sehari-hari"
 ],
 "a": 2,
-"e": "Demam bukan penyebab penyakit jantung.",
-"src": "B3 no.24"
+"e": "Terapis fisik melatih gerak dasar. Bicara: terapis wicara. Aktivitas harian: terapis okupasi.",
+"src": "B6 no.18"
 },
 {
-"q": "Fungsi lobus frontal:",
+"q": "Gerak tubuh dan ekspresi wajah adalah komunikasi…",
 "o": [
-"Penciuman, gerak, emosi, semangat, kemauan",
-"Penglihatan",
-"Perasa dan pemahaman"
-],
-"a": 0,
-"e": "Itu fungsi lobus frontal.",
-"src": "B3 no.26"
-},
-{
-"q": "Fungsi lobus parietal:",
-"o": [
-"Penciuman, gerak, emosi, semangat, kemauan",
-"Penglihatan",
-"Perasa dan pemahaman"
-],
-"a": 2,
-"e": "Lobus parietal mengolah rasa dan pemahaman.",
-"src": "B3 no.27"
-},
-{
-"q": "Fungsi lobus temporal:",
-"o": [
-"Perasa dan pemahaman",
-"Pendengaran, bahasa, memori",
-"Penglihatan"
+"Verbal",
+"Non-verbal",
+"Formal",
+"Non-formal"
 ],
 "a": 1,
-"e": "Itu fungsi lobus temporal.",
-"src": "B3 no.28"
+"e": "Tanpa kata-kata: non-verbal.",
+"src": "B4 no.21"
 },
 {
-"q": "Fungsi lobus oksipital:",
+"q": "Sindrom disuse adalah…",
 "o": [
-"Penglihatan",
-"Pendengaran, bahasa, memori",
-"Perasa dan pemahaman"
+"Kondisi mental dan fisik yang timbul karena lama beristirahat atau kurang aktif",
+"Turunnya fungsi pengaturan tekanan darah",
+"Turunnya fungsi organ dalam",
+"Turunnya fungsi jantung dan paru-paru"
 ],
 "a": 0,
-"e": "Lobus oksipital mengolah penglihatan.",
-"src": "B3 no.29"
+"e": "Kurang bergerak lama menurunkan fungsi tubuh dan mental.",
+"src": "B4 no.2"
+},
+{
+"q": "Pernyataan benar tentang postur dan gerak tangan dalam komunikasi non-verbal:",
+"o": [
+"Menimpali dengan 'iya, iya'",
+"Bicara sopan, tenang, jeda cukup",
+"Melakukan kontak mata",
+"Tidak menyilangkan kaki atau bersandar saat berbicara"
+],
+"a": 3,
+"e": "Postur terbuka menunjukkan perhatian.",
+"src": "B4 no.15"
+},
+{
+"q": "Mana yang BUKAN jenis kekerasan yang dilindungi HAM?",
+"o": [
+"Kekerasan fisik dan psikis",
+"Kekerasan ekonomi dan penelantaran",
+"Kekerasan media sosial"
+],
+"a": 2,
+"e": "Jenis kekerasan terhadap lansia: fisik, psikis, seksual, ekonomi, penelantaran.",
+"src": "B2 no.5"
+},
+{
+"q": "Informasi perawatan dan medis disampaikan kepada…",
+"o": [
+"Keluarga",
+"Tim medis",
+"Tenaga ahli terkait",
+"Semua anggota tim perawatan"
+],
+"a": 3,
+"e": "Dibagikan ke seluruh tim agar layanan lebih baik.",
+"src": "B4 no.8"
+},
+{
+"q": "Perubahan pembuluh darah karena penuaan dan gaya hidup, serta penyakit jantung dan ginjal, menyebabkan…",
+"o": [
+"Edema",
+"Pruritus",
+"Hipertensi",
+"Konstipasi"
+],
+"a": 2,
+"e": "Penyebab hipertensi: penuaan, gaya hidup, penyakit jantung dan ginjal.",
+"src": "B1 no.36"
+},
+{
+"q": "Alat bantu rusak bisa memicu kecelakaan. Cara mencegahnya:",
+"o": [
+"Memeriksa lingkungan sekitar",
+"Mengamati kondisi pengguna",
+"Memeriksa alat bantu sebelum dipakai"
+],
+"a": 2,
+"e": "Cek alat sebelum dipakai.",
+"src": "B3 no.17"
 }
 ]
 ]
