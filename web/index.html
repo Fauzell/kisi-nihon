@@ -3226,13 +3226,23 @@ body.ovl-open{overflow:hidden}
   function msPaint(){
     [].slice.call(document.querySelectorAll('[data-ms]')).forEach(function(el){
       var kode = el.getAttribute('data-ms'), b = AK_BIDANG[kode], jml = MD_JUMLAH[b], t = el.querySelector('.t');
-      if (!jml || !t) return;
-      var s = Math.min(mdSelesai(b).n, jml), pct = Math.round(s / jml * 100);
-      var txt = s + ' ' + nfT('dari') + ' ' + jml + ' ' + nfT('bab selesai');
-      if (kode === 'jft'){
-        var m = vkMap(), dk = 0;
-        VK.forEach(function(it){ if ((it.l === 5 || it.l === 4) && (m[vkHash(it)] || [0])[0] >= VK_KUASAI) dk++; });
-        txt += ' · ' + dk + ' ' + nfT('kata dikuasai');
+      var lat = !!el.closest('#vk-akses-list');   /* menu Latihan: ukuran latihan (kata dikuasai), bukan bab modul */
+      var pct, txt;
+      if (lat){
+        if (kode !== 'jft' || !t) return;
+        var m = vkMap(), dk = 0, tot = 0;
+        VK.forEach(function(it){ if (it.l === 5 || it.l === 4){ tot++; if ((m[vkHash(it)] || [0])[0] >= VK_KUASAI) dk++; } });
+        if (!tot) return;
+        pct = Math.round(dk / tot * 100); txt = dk + ' ' + nfT('dari') + ' ' + tot + ' ' + nfT('kata dikuasai');
+      } else {
+        if (!jml || !t) return;
+        var s = Math.min(mdSelesai(b).n, jml); pct = Math.round(s / jml * 100);
+        txt = s + ' ' + nfT('dari') + ' ' + jml + ' ' + nfT('bab selesai');
+        if (kode === 'jft'){
+          var m2 = vkMap(), dk2 = 0;
+          VK.forEach(function(it){ if ((it.l === 5 || it.l === 4) && (m2[vkHash(it)] || [0])[0] >= VK_KUASAI) dk2++; });
+          txt += ' · ' + dk2 + ' ' + nfT('kata dikuasai');
+        }
       }
       var box = el.querySelector('.ms');
       if (!box){ box = document.createElement('span'); box.className = 'ms'; box.setAttribute('data-no-i18n', ''); t.appendChild(box); }
