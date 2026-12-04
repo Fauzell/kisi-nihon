@@ -173,6 +173,18 @@ window.kisiAkun = (function(){
       .then(function(r){ return r && !r.error ? (r.data || []) : null; }).catch(function(){ return null; });
   }
 
+  /* ---- soal Simulasi JFT berbayar dari server (supabase/soal.sql): soal tanpa kunci, kunci dikirim setelah ujian selesai ----
+     Galat: 'tidak_punya_akses' | 'terlalu_sering' | 'galat' */
+  function rpcSoal(nama, args){
+    return muat().then(function(c){ return c.rpc(nama, args); }).then(function(r){
+      if (r && !r.error && r.data) return r.data;
+      var m = (r && r.error && r.error.message) || '';
+      throw new Error(/tidak_punya_akses/.test(m) ? 'tidak_punya_akses' : /terlalu_sering/.test(m) ? 'terlalu_sering' : 'galat');
+    });
+  }
+  function soal(paket){ return rpcSoal('soal_ambil', { p_paket: paket }); }
+  function kunci(paket, jawaban){ return rpcSoal('soal_kunci', { p_paket: paket, p_jawaban: jawaban }); }
+
   /* ---- akses yang dibeli: baris milik akun ini di tabel entitlements; salinan di perangkat hanya untuk tampilan cepat ---- */
   function aksesLokal(){ try { return JSON.parse(localStorage.getItem('kisi-akses')) || []; } catch(e){ return []; } }
   function simpanAkses(a){ try { localStorage.setItem('kisi-akses', JSON.stringify(a)); } catch(e){} return a; }
@@ -310,5 +322,5 @@ window.kisiAkun = (function(){
       }).catch(function(){ return 'galat'; });
   }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, riwayatBayar: riwayatBayar, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, pesananBatal: pesananBatal, simpanStreak: simpanStreak, kirimSaran: kirimSaran, rest: URL + '/rest/v1/', key: KEY };
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, riwayatBayar: riwayatBayar, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, pesananBatal: pesananBatal, simpanStreak: simpanStreak, kirimSaran: kirimSaran, soal: soal, kunci: kunci, rest: URL + '/rest/v1/', key: KEY };
 })();

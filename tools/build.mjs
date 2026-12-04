@@ -53,11 +53,24 @@ const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.
 const rel = (f) => path.relative(OUT, f);
 const report = [];
 
+/* 2-0. paket Simulasi berbayar (index.json "srv":1) hanya ada di server (supabase/soal.sql, diisi tools/seed-soal.mjs):
+        tidak ikut ke dist, supaya soal dan kunci jawabannya tidak bisa diunduh tanpa membeli. */
+const idxSoal = JSON.parse(fs.readFileSync(path.join(SRC, 'x', 'data', 'index.json'), 'utf8'));
+for (const e of idxSoal) if (e.srv) {
+  fs.rmSync(path.join(OUT, 'x', 'data', e.file), { force: true });
+  report.push('server ' + 'x/data/' + e.file);
+}
+
 /* 2a. data soal JSON → .dat (file .json dihapus dari hasil deploy) */
 for (const f of walk(path.join(OUT, 'x', 'data')).filter((f) => f.endsWith('.json'))) {
   fs.writeFileSync(f.replace(/\.json$/, '.dat'), xs(JSON.parse(fs.readFileSync(f, 'utf8'))));
   fs.rmSync(f);
   report.push('sandi  ' + rel(f));
+}
+
+for (const e of idxSoal) if (e.srv) {
+  const sisa = [e.file, e.file.replace(/\.json$/, '.dat')].filter((n) => fs.existsSync(path.join(OUT, 'x', 'data', n)));
+  if (sisa.length) throw new Error('soal berbayar masih ada di dist: ' + sisa.join(', '));
 }
 
 /* 2b. data kosakata: jalankan file di sandbox, ambil variabel globalnya, tulis ulang tersandi */

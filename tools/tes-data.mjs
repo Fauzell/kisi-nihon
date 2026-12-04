@@ -34,6 +34,7 @@ for (const e of indeks) {
     }
   });
 }
+for (const e of indeks) if (e.srv) cek(!e.demo && !e.bidang && !e.gratis, `index.json: ${e.n} bertanda srv padahal demo/gratis/bidang (hanya paket JFT berbayar yang dikirim dari server)`);
 /* gambar yatim (ada berkas, tidak dipakai soal mana pun) */
 const dipakai = new Set();
 for (const e of indeks) if (e.file) for (const q of JSON.parse(baca(path.join(DATA, e.file))).s.flat()) if (q && q.g) dipakai.add(q.g);

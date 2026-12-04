@@ -6,7 +6,7 @@ const MENIT=p=>p.menit||60;
 let P=[];                 // daftar paket dari data/index.json
 const PK={};              // cache paket yang sudah dimuat
 async function loadIndex(){P=await KD.json("data/index.json",{cache:"no-cache"})}
-async function loadPack(e){if(PK[e.n])return PK[e.n];const p=await KD.json("data/"+e.file,{cache:"no-cache"});p.on=e.on;p.menit=e.menit;p.demo=e.demo;p.bidang=e.bidang;p.gratis=e.gratis;PK[e.n]=p;return p}
+async function loadPack(e){if(PK[e.n])return PK[e.n];const nm=e.file.replace(/\.json$/,""),p=e.srv&&!window.KISI_PROTOTIPE?Object.assign(await kisiAkun.soal(nm),{srv:1,paket:nm}):await KD.json("data/"+e.file,{cache:"no-cache"});p.on=e.on;p.menit=e.menit;p.demo=e.demo;p.bidang=e.bidang;p.gratis=e.gratis;PK[e.n]=p;return p}
 const SN=["Moji","Kaiwa","Chōkai","Dokkai"];
 const L0=["Sesi 1 · 文字と語彙 / Moji to Goi","Sesi 2 · 会話と表現 / Kaiwa to Hyōgen","Sesi 3 · 聴解 / Chōkai","Sesi 4 · 読解 / Dokkai"];
 const SNx=()=>cur&&cur.bidang?["Bagian"]:SN,Lx=x=>cur&&cur.bidang?"Bagian "+(x+1):L0[x];
@@ -62,7 +62,7 @@ const qg=q=>q.g?`<figure class="qf"><img src="data/img/${ex(q.g)}" alt="${ex(q.g
 const qh=(q,z)=>qg(q)+(q.r?num(sp(q.q).replace(/「(.+?)」/,"<u>$1</u>")):fg(q.q,z));
 /* data lembar hasil: diisi pengguna sendiri lewat "Lengkapi lembar hasil", disimpan di perangkat ini saja (kisi-lembar) */
 const LK="kisi-lembar",ACCOUNT=Object.assign({nama:"",email:"",foto:"",negara:"",lahir:"",jk:"",lokasi:""},(()=>{try{return JSON.parse(localStorage.getItem(LK))||{}}catch(e){return{}}})());const ft=v=>String(v||"-").replace(/[<>&]/g,"");/* nanti diisi dari akun yang login */
-async function go(p){if(!p.s){try{p=await loadPack(p)}catch(e){alertLoad();return}}cur=p;rules()}
+async function go(p){if(!p.s){try{p=await loadPack(p)}catch(e){if(e&&e.message==="tidak_punya_akses"){locked(p);return}alertLoad();return}}cur=p;rules()}
 function locked(p){
  const o=document.getElementById("paid");if(o)o.remove();
  app.querySelector(".page-title").insertAdjacentHTML("afterend",`<div class="rsm" id="paid" role="status"><b>Paket ${p.n} berbayar</b><small>Simulasi lengkap ada di Akses JFT-Basic A2: Rp35.000, sekali bayar, akses selamanya. Coba Demo gratis dulu.</small><div class="cb"><a class="btn" href="?d">Coba Demo</a><a class="btn ghost" href="../#p">Lihat paket</a></div></div>`);
@@ -150,7 +150,21 @@ function confirmSess(){
  o.querySelector("#n1").focus({preventScroll:true})
 }
 const SJ=[["文字と語彙","Script and Vocabulary"],["会話と表現","Conversation and Expression"],["聴解","Listening Comprehension"],["読解","Reading Comprehension"]];
-function res(){
+/* paket berbayar dari server: soal datang tanpa kunci; kunci dan pembahasan diminta sekali setelah ujian selesai, lalu hasil dihitung seperti biasa */
+function res(){if(cur&&cur.srv&&!cur.kunci){resKunci();return}res0()}
+async function resKunci(){
+ clearInterval(S.tid);app.className="";document.querySelectorAll(".ov").forEach(e=>e.remove());
+ app.innerHTML=`<div class="rsm" role="status"><b>Memeriksa jawabanmu...</b></div>`;
+ try{
+  const jw=S.R.map(r=>(r||[]).map(v=>v==null?-1:v)),k=await kisiAkun.kunci(cur.paket,jw.length?jw:[[]]);
+  cur.s.forEach((d,x)=>d.forEach((q,i)=>{q.a=k.a[x][i];q.e=k.e[x][i]}));cur.kunci=1;S.sets=build(S.perm);res0()
+ }catch(e){
+  const t=e&&e.message==="terlalu_sering"?"Kunci paket ini sudah kamu buka 3 kali dalam 12 jam. Coba lagi nanti.":"Cek internetmu, lalu coba lagi.";
+  app.innerHTML=`<div class="rsm"><b>Jawabanmu belum bisa diperiksa</b><small>${t}</small><div class="cb"><button class="btn" id="kc">Coba lagi</button><button class="btn ghost" id="kh">Kembali ke daftar</button></div></div>`;
+  document.getElementById("kc").onclick=resKunci;document.getElementById("kh").onclick=()=>home()
+ }
+}
+function res0(){
  clearInterval(S.tid);clearSave();app.className="";document.querySelectorAll(".ov").forEach(e=>e.remove());
  let ok=0,tot=0,kor="";const bars=[];
  S.sets.forEach((d,x)=>{
@@ -283,7 +297,7 @@ function focus(queue,st){
  });
  scrollTo(0,0)
 }
-const res2=()=>{const R=S.R,k=S.kor;res();S.R=R;S.kor=k};
+const res2=()=>{const R=S.R,k=S.kor;res0();S.R=R;S.kor=k};
 /* gerbang akun (prototipe, sama dengan halaman utama): tanpa tanda sesi, arahkan ke Daftar */
 const AKUN=window.kisiSesi?(window.KISI_PROTOTIPE||kisiAkun.punyaToken())&&kisiSesi.ok():true;   /* tanda masuk 7 hari, lihat lindung.js */
 if(!AKUN)location.replace("../#l");   /* #l (Latihan) terkunci → halaman utama mengarahkan ke Daftar dengan pesan */

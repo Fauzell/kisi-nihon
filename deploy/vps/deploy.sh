@@ -15,6 +15,9 @@ git merge -q --ff-only "origin/$CABANG"
 npm ci --no-audit --no-fund
 npm run build
 
+# soal berbayar sudah tidak ada di build: pastikan sudah di server SEBELUM rilis baru tayang (menghentikan deploy bila gagal)
+[ "$LINGKUNGAN" = "staging" ] || bash "$(dirname "$0")/seed-soal.sh"
+
 REL="$WEB/releases/$(date +%Y%m%d-%H%M%S)"
 mkdir -p "$REL"
 rsync -a --delete dist/ "$REL"/

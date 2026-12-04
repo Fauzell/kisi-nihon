@@ -19,73 +19,85 @@
   "n": "Kuroi",
   "on": 1,
   "jumlah": 48,
-  "file": "kuroi.json"
+  "file": "kuroi.json",
+  "srv": 1
  },
  {
   "n": "Saifu",
   "on": 0,
   "jumlah": 4,
-  "file": "saifu.json"
+  "file": "saifu.json",
+  "srv": 1
  },
  {
   "n": "Kudamono",
   "on": 0,
   "jumlah": 4,
-  "file": "kudamono.json"
+  "file": "kudamono.json",
+  "srv": 1
  },
  {
   "n": "Kutsushita",
   "on": 1,
   "jumlah": 46,
-  "file": "kutsushita.json"
+  "file": "kutsushita.json",
+  "srv": 1
  },
  {
   "n": "Okimasu",
   "on": 0,
   "jumlah": 5,
-  "file": "okimasu.json"
+  "file": "okimasu.json",
+  "srv": 1
  },
  {
   "n": "Jitensha",
   "on": 0,
   "jumlah": 4,
-  "file": "jitensha.json"
+  "file": "jitensha.json",
+  "srv": 1
  },
  {
   "n": "Jimushitsu",
   "on": 0,
   "jumlah": 10,
-  "file": "jimushitsu.json"
+  "file": "jimushitsu.json",
+  "srv": 1
  },
  {
   "n": "Kawaii",
   "on": 0,
   "jumlah": 6,
-  "file": "kawaii.json"
+  "file": "kawaii.json",
+  "srv": 1
  },
  {
   "n": "Shatsu",
   "on": 0,
   "jumlah": 7,
-  "file": "shatsu.json"
+  "file": "shatsu.json",
+  "srv": 1
  },
  {
   "n": "Soba",
   "on": 0,
   "jumlah": 6,
-  "file": "soba.json"
+  "file": "soba.json",
+  "srv": 1
  },
  {
   "n": "Sarada",
   "on": 0,
   "jumlah": 6,
-  "file": "sarada.json"
+  "file": "sarada.json",
+  "srv": 1
  },
  {
   "n": "Tana",
   "on": 0,
   "jumlah": 6,
-  "file": "tana.json"
+  "file": "tana.json",
+  "srv": 1
  },
  {
   "n": "Chichi",
