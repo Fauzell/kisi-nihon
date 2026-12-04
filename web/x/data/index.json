@@ -144,5 +144,68 @@
   "bidang": "nogyo",
   "menit": 25,
   "gratis": 1
+ },
+ {
+  "n": "Pertanian Bagian 3",
+  "on": 1,
+  "jumlah": 30,
+  "file": "nogyo-3.json",
+  "bidang": "nogyo",
+  "menit": 30,
+  "gratis": 1
+ },
+ {
+  "n": "Pertanian Bagian 4",
+  "on": 1,
+  "jumlah": 24,
+  "file": "nogyo-4.json",
+  "bidang": "nogyo",
+  "menit": 25,
+  "gratis": 1
+ },
+ {
+  "n": "Pertanian Bagian 5 (Kotoba)",
+  "on": 1,
+  "jumlah": 24,
+  "file": "nogyo-5.json",
+  "bidang": "nogyo",
+  "menit": 15,
+  "gratis": 1
+ },
+ {
+  "n": "Pertanian Bagian 6 (Kata sifat)",
+  "on": 1,
+  "jumlah": 30,
+  "file": "nogyo-6.json",
+  "bidang": "nogyo",
+  "menit": 20,
+  "gratis": 1
+ },
+ {
+  "n": "Pertanian Bagian 7",
+  "on": 1,
+  "jumlah": 13,
+  "file": "nogyo-7.json",
+  "bidang": "nogyo",
+  "menit": 15,
+  "gratis": 1
+ },
+ {
+  "n": "Pertanian Bagian 8",
+  "on": 1,
+  "jumlah": 8,
+  "file": "nogyo-8.json",
+  "bidang": "nogyo",
+  "menit": 15,
+  "gratis": 1
+ },
+ {
+  "n": "Pertanian Bagian 9",
+  "on": 1,
+  "jumlah": 11,
+  "file": "nogyo-9.json",
+  "bidang": "nogyo",
+  "menit": 15,
+  "gratis": 1
  }
 ]
