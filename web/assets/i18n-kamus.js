@@ -346,7 +346,10 @@ window.KN_DATA = function(tr){
 
     // --- simulasi JFT: menu & aturan ---
     ['4 sesi · 60 menit · pembahasan dan terjemahan Indonesia','4セクション・60分・解説とインドネシア語訳つき','4 sections · 60 min · explanations and Indonesian translations'],
-    ['Latihan ujian SSW Pertanian','SSW農業 練習試験','SSW Agriculture practice exam'], ['Uji coba · 10 paket','お試し・10パック','Trial · 10 packages'],
+    ['Latihan ujian SSW Pertanian','SSW農業 練習試験','SSW Agriculture practice exam'],
+    ['Latihan ujian','練習試験','Practice exam'],
+    ['Latihan ujian ini ada di Akses Pertanian','この練習試験は農業アクセスに含まれます','This practice exam is part of the Agriculture access'],
+    ['Akses Pertanian membuka semua paket ujian, modul, dan kuis istilah kerja. Sekali bayar, akses selamanya.','農業アクセスで、すべての練習試験パック・モジュール・用語クイズが開きます。1回払い、ずっと使えます。','Agriculture access unlocks every practice exam pack, the module, and the work-term quiz. One payment, access forever.'],
     ['Soal latihan orisinal · pembahasan bahasa Indonesia','オリジナル練習問題・インドネシア語解説','Original practice questions · explanations in Indonesian'],
     ['Waktu 20 menit.','制限時間は20分です。','Time limit: 20 minutes.'], ['Jawaban boleh ditinjau selama waktu masih ada.','時間内であれば解答を見直せます。','You can review answers while time remains.'],
     ['Struktur sesi dan waktu masih sementara. Belum mengikuti aturan resmi.','セッション構成と時間は暫定です。公式ルールにはまだ準拠していません。','Session structure and time are provisional and do not yet follow the official rules.'],

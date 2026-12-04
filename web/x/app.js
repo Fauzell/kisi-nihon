@@ -46,7 +46,7 @@ function home(f=""){
   /* Simulasi lengkap berbayar (seperti SSW): paket tampil terkunci tapi bisa diklik. Yang gratis hanya Demo,
      untuk pengguna yang belum membeli akses atau paket apa pun. Cek pembeli dilakukan di server (Tahap 2). */
   const n=p.on?p.jumlah:0,paid=!p.demo&&!p.gratis&&!OWN().includes(p.bidang?"ssw:"+p.bidang:"jft"),b=document.createElement("button");b.className="pk"+(paid&&n?" locked":"");b.disabled=!n;
-  b.innerHTML=`<span class="tag">${p.demo?"DEMO":p.bidang?"SSW":"JFT"}</span><b>${p.n}</b><small>${n?(p.demo||p.gratis?n+" soal · "+MENIT(p)+" menit"+(p.gratis?" · Uji coba":""):n+" soal · Berbayar"):"Segera hadir"}</small>`;
+  b.innerHTML=`<span class="tag">${p.demo?"DEMO":p.bidang?"SSW":"JFT"}</span><b>${p.n}</b><small>${n?(p.demo||p.gratis||(p.bidang&&!paid)?n+" soal · "+MENIT(p)+" menit"+(p.gratis?" · Uji coba":""):n+" soal · Berbayar"):"Segera hadir"}</small>`;
   b.onclick=()=>paid?locked(p):go(p);g.append(b)});
  const rs=document.getElementById("rs");if(rs){rs.onclick=resume;document.getElementById("rd").onclick=()=>{clearSave();home()}}
  const s=document.getElementById("s");s.oninput=()=>{home(s.value);document.getElementById("s").focus()}
@@ -65,7 +65,7 @@ const LK="kisi-lembar",ACCOUNT=Object.assign({nama:"",email:"",foto:"",negara:""
 async function go(p){if(!p.s){try{p=await loadPack(p)}catch(e){if(e&&e.message==="tidak_punya_akses"){locked(p);return}alertLoad();return}}cur=p;rules()}
 function locked(p){
  const o=document.getElementById("paid");if(o)o.remove();
- app.querySelector(".page-title").insertAdjacentHTML("afterend",`<div class="rsm" id="paid" role="status"><b>Paket ${p.n} berbayar</b><small>Simulasi lengkap ada di Akses JFT-Basic A2: Rp35.000, sekali bayar, akses selamanya. Coba Demo gratis dulu.</small><div class="cb"><a class="btn" href="?d">Coba Demo</a><a class="btn ghost" href="../#p">Lihat paket</a></div></div>`);
+ app.querySelector(".page-title").insertAdjacentHTML("afterend",`<div class="rsm" id="paid" role="status">${p.bidang?`<b>Latihan ujian ini ada di Akses Pertanian</b><small>Akses Pertanian membuka semua paket ujian, modul, dan kuis istilah kerja. Sekali bayar, akses selamanya.</small><div class="cb"><a class="btn" href="../#p">Lihat paket</a></div>`:`<b>Paket ${p.n} berbayar</b><small>Simulasi lengkap ada di Akses JFT-Basic A2: Rp35.000, sekali bayar, akses selamanya. Coba Demo gratis dulu.</small><div class="cb"><a class="btn" href="?d">Coba Demo</a><a class="btn ghost" href="../#p">Lihat paket</a></div>`}</div>`);
  document.getElementById("paid").scrollIntoView({behavior:"smooth",block:"center"})}
 function alertLoad(){app.insertAdjacentHTML("afterbegin",`<div class="rsm"><b>Paket soal belum bisa dimuat</b><small>Cek internetmu, lalu muat ulang.</small></div>`)}
 function rules(){

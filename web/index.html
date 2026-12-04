@@ -1678,11 +1678,6 @@ body.ovl-open{overflow:hidden}
           <span class="t"><b>Demo</b><small id="demo-info">2 paket · 12 soal/paket · 15 menit</small></span>
           <span class="pill on">Mulai</span>
         </a>
-        <a href="x/?b=nogyo" class="vk-item">
-          <span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></span>
-          <span class="t"><b>Latihan ujian SSW Pertanian</b><small>Uji coba · 10 paket</small></span>
-          <span class="pill on">Mulai</span>
-        </a>
       </div>
 
       <h2 class="section-title">Akses terkunci</h2>
@@ -2086,6 +2081,8 @@ body.ovl-open{overflow:hidden}
      mempercepat tampilan; yang membuka materi berbayar tetap server (RLS di tabel modul_bab). */
   var AK_BIDANG = { 'jft': 'JFT', 'ssw:koukuu': '航空', 'ssw:jidousha': '自動車整備', 'ssw:chikusan': '畜産', 'ssw:shukuhaku': '宿泊', 'ssw:nogyo': '農業', 'ssw:inshoku': '飲食料品製造業', 'ssw:truk': '自動車運送業', 'ssw:kaigo': '介護', 'ssw:manufaktur': '工業製品製造業' };
   var AK_NAMA = { 'jft': 'JFT-Basic A2', 'ssw:koukuu': 'Penerbangan', 'ssw:jidousha': 'Perawatan Mobil', 'ssw:chikusan': 'Peternakan', 'ssw:shukuhaku': 'Akomodasi', 'ssw:nogyo': 'Pertanian', 'ssw:inshoku': 'Pengolahan Makanan', 'ssw:truk': 'Angkutan Truk', 'ssw:kaigo': 'Perawatan Lansia', 'ssw:manufaktur': 'Manufaktur' };
+  /* bidang SSW yang sudah punya paket latihan ujian di Simulasi (x/data/index.json "bidang"): baris bidangnya di Akses kamu membuka paket itu bagi pemilik akses */
+  var VK_SSW_UJIAN = { '農業': 'x/?b=nogyo' };
   function akList(){ return window.KISI_PROTOTIPE || !window.kisiAkun ? [] : kisiAkun.aksesLokal(); }
   function akPaint(){
     var own = akList(), tk = document.getElementById('vk-terkunci'), al = document.getElementById('vk-akses-list');
@@ -2098,6 +2095,14 @@ body.ovl-open{overflow:hidden}
         : Object.keys(AK_BIDANG).filter(function(k){ return jp && AK_BIDANG[k] === jp.textContent; })[0];
       if (!kode || own.indexOf(kode) < 0) return;
       /* bidang SSW tanpa latihan ujian = "Segera" (keputusan pemilik 4 Des 2026); hanya JFT dan paket yang ada isinya dipindah */
+      if (kode !== 'jft' && VK_SSW_UJIAN[AK_BIDANG[kode]]) {
+        it.classList.remove('locked'); it.setAttribute('href', VK_SSW_UJIAN[AK_BIDANG[kode]]);
+        it.querySelector('.vk-ico').innerHTML = ikJft;
+        var uj = document.createElement('small'); uj.textContent = 'Latihan ujian'; it.querySelector('.t').appendChild(uj);
+        var pu = it.querySelector('.pill'); pu.textContent = 'Dimiliki'; pu.className = 'pill on';
+        al.appendChild(it);
+        return;
+      }
       if (kode !== 'jft') {
         it.removeAttribute('href'); it.setAttribute('data-soon', it.querySelector('b').textContent); it.setAttribute('aria-disabled', 'true');
         var ps = it.querySelector('.pill'); if (ps) ps.textContent = 'Segera';
