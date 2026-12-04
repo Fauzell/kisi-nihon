@@ -207,5 +207,14 @@
   "bidang": "nogyo",
   "menit": 15,
   "gratis": 1
+ },
+ {
+  "n": "Pertanian Bagian 10 (Alat dan benda)",
+  "on": 1,
+  "jumlah": 29,
+  "file": "nogyo-10.json",
+  "bidang": "nogyo",
+  "menit": 30,
+  "gratis": 1
  }
 ]
