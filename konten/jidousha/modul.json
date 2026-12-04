@@ -1,0 +1,1612 @@
+{
+ "_catatan": "Modul 自動車整備 · Perawatan mobil, 5 buku, dibuat 4 Des 2026 dengan skill EBLA. Acuan: buku JICA 自動車整備の日本語, daftar kata Kotoba (JB), modul Pekerjaan Dasar Otomotif SMK. Semua kalimat ditulis sendiri. PERLU DICEK.",
+ "bidang": "自動車整備",
+ "nama": "Perawatan Mobil",
+ "buku": {
+  "A": [
+   "車の名前",
+   "Nama bagian mobil"
+  ],
+  "B": [
+   "道具と測定",
+   "Alat kerja dan alat ukur"
+  ],
+  "C": [
+   "整備の動詞",
+   "Kata kerja di bengkel"
+  ],
+  "D": [
+   "部品としくみ",
+   "Komponen dan sistem"
+  ],
+  "E": [
+   "安全と作業のルール",
+   "Keselamatan dan aturan kerja"
+  ]
+ },
+ "pilot": [
+  "A1"
+ ],
+ "bab": [
+  {
+   "kode": "A1",
+   "judul": "Kursi dan setir di dalam mobil",
+   "tujuan": "Kamu bisa menyebut 5 bagian dalam mobil dalam bahasa Jepang dan menunjuknya di gambar (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kursi dan setir di dalam mobil",
+     "tujuan": "Kamu bisa menyebut 5 bagian dalam mobil dalam bahasa Jepang dan menunjuknya di gambar (tuntas ≥ 80%).",
+     "istilah": [
+      "運転席",
+      "助手席",
+      "後部座席",
+      "ハンドル",
+      "シートベルト",
+      "エアバッグ"
+     ],
+     "poin": [
+      "**運転席{うんてんせき}** untuk pengemudi, **助手席{じょしゅせき}** di sebelahnya, **後部座席{こうぶざせき}** di belakang.",
+      "**ハンドル** untuk membelok. **シートベルト** dan **エアバッグ** melindungi orang di dalam.",
+      "Nama di tempat kerja bisa berbeda. Kalau ragu, tanyakan ke rekan kerja."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"助手席{じょしゅせき}のシートベルトを見{み}て.\" Kursi mana yang kamu periksa?",
+      "jawab": "Kursi penumpang depan",
+      "alasan": "助手席{じょしゅせき} adalah kursi penumpang di sebelah pengemudi."
+     },
+     "cek": [
+      {
+       "q": "運転席{うんてんせき}は、運転{うんてん}する人{ひと}の席{せき}です。",
+       "a": true,
+       "why": "Betul, itu kursi pengemudi."
+      },
+      {
+       "q": "後部座席{こうぶざせき}は、車{くるま}の前{まえ}にあります。",
+       "a": false,
+       "why": "後部{こうぶ} berarti bagian belakang."
+      },
+      {
+       "q": "エアバッグは、事故{じこ}のときに人{ひと}を守{まも}ります。",
+       "a": true,
+       "why": "Ia mengembang untuk melindungi."
+      }
+     ],
+     "ringkas": [
+      "運転席{うんてんせき} = kursi pengemudi, 助手席{じょしゅせき} = kursi penumpang depan.",
+      "後部座席{こうぶざせき} = kursi belakang.",
+      "シートベルト dan エアバッグ melindungi orang."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A2",
+   "judul": "Mengenal meter dan lampu peringatan",
+   "tujuan": "Kamu bisa menyebut 4 lampu peringatan di dasbor dan arti tiap lampu (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Mengenal meter dan lampu peringatan",
+     "tujuan": "Kamu bisa menyebut 4 lampu peringatan di dasbor dan arti tiap lampu (tuntas ≥ 80%).",
+     "istilah": [
+      "メーター",
+      "警告灯",
+      "エンジン警告灯",
+      "充電警告灯",
+      "油圧警告灯",
+      "半ドア"
+     ],
+     "poin": [
+      "**メーター** menunjukkan kecepatan dan keadaan mobil.",
+      "**警告灯{けいこくとう}** menyala saat ada masalah: **エンジン**, **充電{じゅうでん}**, **油圧{ゆあつ}**, **半{はん}ドア**.",
+      "Lampu menyala = berhenti dan periksa. Jangan dibiarkan."
+     ],
+     "situasi": {
+      "tanya": "Pemilik mobil bilang, \"Lampu aki menyala.\" Lampu apa yang ia lihat?",
+      "jawab": "充電警告灯{じゅうでんけいこくとう}",
+      "alasan": "充電警告灯{じゅうでんけいこくとう} menyala bila aki tidak bisa diisi."
+     },
+     "cek": [
+      {
+       "q": "警告灯{けいこくとう}は、車{くるま}に問題{もんだい}があるときにつきます。",
+       "a": true,
+       "why": "Itu fungsinya."
+      },
+      {
+       "q": "半{はん}ドア警告灯{けいこくとう}は、エンジンの異常{いじょう}を知{し}らせます。",
+       "a": false,
+       "why": "半{はん}ドア menandakan pintu belum rapat."
+      },
+      {
+       "q": "油圧警告灯{ゆあつけいこくとう}は、オイルの圧力{あつりょく}に関係{かんけい}します。",
+       "a": true,
+       "why": "油圧{ゆあつ} = tekanan oli."
+      }
+     ],
+     "ringkas": [
+      "警告灯{けいこくとう} = lampu peringatan.",
+      "充電{じゅうでん} → aki, 油圧{ゆあつ} → oli, 半{はん}ドア → pintu.",
+      "Lampu menyala: periksa dulu."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A3",
+   "judul": "Pedal dan tuas yang dipakai pengemudi",
+   "tujuan": "Kamu bisa menyebut 5 pedal atau tuas dan fungsinya dalam bahasa Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Pedal dan tuas yang dipakai pengemudi",
+     "tujuan": "Kamu bisa menyebut 5 pedal atau tuas dan fungsinya dalam bahasa Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "アクセルペダル",
+      "ブレーキペダル",
+      "クラッチペダル",
+      "シフトレバー",
+      "パーキングブレーキ",
+      "ハザードスイッチ"
+     ],
+     "poin": [
+      "Kaki: **アクセルペダル** (gas), **ブレーキペダル** (rem), **クラッチペダル** (kopling, hanya mobil manual).",
+      "Tangan: **シフトレバー** dan **パーキングブレーキ**.",
+      "**ハザードスイッチ** menyalakan semua lampu sein untuk darurat."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"ブレーキペダルを踏{ふ}んで.\" Pedal mana yang kamu injak?",
+      "jawab": "Pedal rem",
+      "alasan": "ブレーキ berarti rem, ペダル berarti pedal."
+     },
+     "cek": [
+      {
+       "q": "アクセルペダルを踏{ふ}むと、車{くるま}は加速{かそく}します。",
+       "a": true,
+       "why": "Pedal gas menambah kecepatan."
+      },
+      {
+       "q": "マニュアル車{くるま}にもオートマ車{くるま}にも、クラッチペダルがあります。",
+       "a": false,
+       "why": "Mobil otomatis tidak punya pedal kopling."
+      },
+      {
+       "q": "パーキングブレーキは、止{と}めた車{くるま}が動{うご}かないようにします。",
+       "a": true,
+       "why": "Itu fungsinya."
+      }
+     ],
+     "ringkas": [
+      "ペダル = pedal: アクセル, ブレーキ, クラッチ.",
+      "シフトレバー = tuas persneling.",
+      "パーキングブレーキ menahan mobil yang berhenti."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A4",
+   "judul": "Bagian luar mobil: depan, samping, belakang",
+   "tujuan": "Kamu bisa menyebut 6 bagian luar mobil dalam bahasa Jepang dan menunjuk letaknya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Bagian luar mobil: depan, samping, belakang",
+     "tujuan": "Kamu bisa menyebut 6 bagian luar mobil dalam bahasa Jepang dan menunjuk letaknya (tuntas ≥ 80%).",
+     "istilah": [
+      "ボンネット",
+      "ヘッドライト",
+      "バンパー",
+      "ナンバープレート",
+      "サイドミラー",
+      "フロントガラス"
+     ],
+     "poin": [
+      "Depan: **ボンネット**, **ヘッドライト**, **フロントガラス**, **バンパー**.",
+      "Samping: **サイドミラー**, pintu, roda.",
+      "Belakang ada pelat nomor, lampu belakang, bagasi. Lihat bab berikutnya untuk nama-nama itu."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"ボンネットを開{あ}けて.\" Bagian mana yang kamu buka?",
+      "jawab": "Kap mesin",
+      "alasan": "ボンネット = tutup ruang mesin di depan."
+     },
+     "cek": [
+      {
+       "q": "ヘッドライトは、車{くるま}の前{まえ}にあります。",
+       "a": true,
+       "why": "Ia lampu depan."
+      },
+      {
+       "q": "バンパーは、車{くるま}の中{なか}にあります。",
+       "a": false,
+       "why": "Bumper ada di luar, depan dan belakang."
+      },
+      {
+       "q": "ナンバープレートは、車{くるま}の番号{ばんごう}を示{しめ}します。",
+       "a": true,
+       "why": "Itu pelat nomor."
+      }
+     ],
+     "ringkas": [
+      "ボンネット = kap mesin.",
+      "ヘッドライト = lampu depan, バンパー = bumper.",
+      "サイドミラー = spion samping."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A5",
+   "judul": "Bagian belakang dan bawah mobil",
+   "tujuan": "Kamu bisa menyebut 5 bagian belakang atau bawah mobil dan menjelaskan satu fungsinya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Bagian belakang dan bawah mobil",
+     "tujuan": "Kamu bisa menyebut 5 bagian belakang atau bawah mobil dan menjelaskan satu fungsinya (tuntas ≥ 80%).",
+     "istilah": [
+      "トランク",
+      "給油口",
+      "足回り",
+      "下回り",
+      "サスペンション",
+      "マフラー"
+     ],
+     "poin": [
+      "**足回{あしまわ}り** = roda, ban, suspensi. **下回{したまわ}り** = bagian bawah: knalpot, oli, rangka.",
+      "**トランク** bagasi, **給油口{きゅうゆこう}** lubang bensin.",
+      "Memeriksa bawah mobil memakai lift atau dongkrak. Lihat Buku E untuk keselamatan."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"足回{あしまわ}りを点検{てんけん}して.\" Bagian mana yang kamu periksa?",
+      "jawab": "Ban, roda, suspensi",
+      "alasan": "足回{あしまわ}り = bagian di sekitar kaki mobil."
+     },
+     "cek": [
+      {
+       "q": "足回{あしまわ}りには、タイヤやサスペンションが入{はい}ります。",
+       "a": true,
+       "why": "Itu bagian kaki-kaki."
+      },
+      {
+       "q": "マフラーは、車{くるま}の上{うえ}にあります。",
+       "a": false,
+       "why": "Knalpot ada di bawah mobil."
+      },
+      {
+       "q": "給油口{きゅうゆこう}から、ガソリンを入{い}れます。",
+       "a": true,
+       "why": "Itu lubang pengisian."
+      }
+     ],
+     "ringkas": [
+      "足回{あしまわ}り = kaki-kaki, 下回{したまわ}り = bawah mobil.",
+      "トランク = bagasi, 給油口{きゅうゆこう} = lubang tangki.",
+      "サスペンション meredam getaran."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B1",
+   "judul": "Kunci pas, soket, dan obeng",
+   "tujuan": "Kamu bisa menyebut 5 alat untuk mengencang dan melonggarkan baut dan menyatakan satu fungsinya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kunci pas, soket, dan obeng",
+     "tujuan": "Kamu bisa menyebut 5 alat untuk mengencang dan melonggarkan baut dan menyatakan satu fungsinya (tuntas ≥ 80%).",
+     "istilah": [
+      "スパナ",
+      "モンキーレンチ",
+      "ソケット",
+      "ラチェット",
+      "ドライバー",
+      "六角レンチ"
+     ],
+     "poin": [
+      "**スパナ**, **モンキーレンチ**, **ソケット** dipakai untuk baut dan mur.",
+      "**ラチェット** dipasang dengan **ソケット**. **ドライバー** untuk sekrup (plus dan minus).",
+      "**六角{ろっかく}レンチ** untuk baut berlubang segi enam. Pilih alat yang pas ukurannya."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"ラチェットを取{と}って.\" Alat apa yang kamu ambil?",
+      "jawab": "Ratchet, gagang untuk soket",
+      "alasan": "ラチェット dipasangi ソケット untuk memutar baut."
+     },
+     "cek": [
+      {
+       "q": "ソケットは、ラチェットにつけて使{つか}います。",
+       "a": true,
+       "why": "Keduanya dipakai bersama."
+      },
+      {
+       "q": "ドライバーは、ボルトを回{まわ}すためだけの道具{どうぐ}です。",
+       "a": false,
+       "why": "Obeng untuk sekrup."
+      },
+      {
+       "q": "六角{ろっかく}レンチは、六角{ろっかく}の穴{あな}のボルトに使{つか}います。",
+       "a": true,
+       "why": "Betul."
+      }
+     ],
+     "ringkas": [
+      "スパナ, ソケット, ラチェット untuk baut dan mur.",
+      "ドライバー untuk sekrup.",
+      "Pilih ukuran yang pas."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B2",
+   "judul": "Palu, tang, dan alat potong",
+   "tujuan": "Kamu bisa menyebut 5 alat pukul, jepit, atau potong dan fungsinya dalam bahasa Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Palu, tang, dan alat potong",
+     "tujuan": "Kamu bisa menyebut 5 alat pukul, jepit, atau potong dan fungsinya dalam bahasa Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "ハンマー",
+      "ペンチ",
+      "プライヤー",
+      "ニッパ",
+      "やすり",
+      "ドリル"
+     ],
+     "poin": [
+      "**ハンマー** memukul. **ペンチ**, **プライヤー**, **ニッパ** menjepit atau memotong.",
+      "**やすり** menghaluskan. **ドリル** membuat lubang.",
+      "Tiap jenis palu berbeda bahan: kayu, karet, tembaga, plastik."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"ニッパで電線{でんせん}を切{き}って.\" Alat apa yang kamu pakai?",
+      "jawab": "Nippa, tang potong kecil",
+      "alasan": "ニッパ cocok untuk kawat dan kabel."
+     },
+     "cek": [
+      {
+       "q": "ドリルは、穴{あな}をあける道具{どうぐ}です。",
+       "a": true,
+       "why": "Itu fungsinya."
+      },
+      {
+       "q": "やすりは、部品{ぶひん}を切{き}る道具{どうぐ}です。",
+       "a": false,
+       "why": "やすり menghaluskan."
+      },
+      {
+       "q": "ハンマーは、たたく道具{どうぐ}です。",
+       "a": true,
+       "why": "Betul."
+      }
+     ],
+     "ringkas": [
+      "ハンマー = palu.",
+      "ペンチ, プライヤー, ニッパ = tang.",
+      "やすり = kikir, ドリル = bor."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B3",
+   "judul": "Alat ukur ukuran: penggaris sampai mikrometer",
+   "tujuan": "Kamu bisa menyebut 5 alat ukur panjang atau celah dan memilih satu untuk tugas tertentu (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Alat ukur ukuran: penggaris sampai mikrometer",
+     "tujuan": "Kamu bisa menyebut 5 alat ukur panjang atau celah dan memilih satu untuk tugas tertentu (tuntas ≥ 80%).",
+     "istilah": [
+      "スケール",
+      "ノギス",
+      "マイクロメーター",
+      "ダイヤルゲージ",
+      "シックネスゲージ",
+      "測定"
+     ],
+     "poin": [
+      "**ノギス** ukur dalam dan luar. **マイクロメーター** lebih teliti untuk diameter luar.",
+      "**ダイヤルゲージ** melihat olengan. **シックネスゲージ** mengukur celah.",
+      "Hasil **測定{そくてい}** selalu dicatat. Cocokkan dengan nilai standar."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"ピストンの外径{がいけい}をマイクロメーターで測{はか}って.\" Alat mana yang kamu pakai?",
+      "jawab": "Mikrometer",
+      "alasan": "Ia teliti untuk ukuran luar."
+     },
+     "cek": [
+      {
+       "q": "ノギスは、内径{ないけい}も外径{がいけい}も測{はか}れます。",
+       "a": true,
+       "why": "Jangka sorong bisa keduanya."
+      },
+      {
+       "q": "シックネスゲージは、すきまを測{はか}る道具{どうぐ}です。",
+       "a": true,
+       "why": "Itu fungsinya."
+      },
+      {
+       "q": "測定{そくてい}の結果{けっか}は、記録{きろく}しなくてもいいです。",
+       "a": false,
+       "why": "Hasil harus dicatat."
+      }
+     ],
+     "ringkas": [
+      "ノギス, マイクロメーター = ukuran panjang.",
+      "シックネスゲージ = celah.",
+      "Catat hasil 測定{そくてい}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B4",
+   "judul": "Alat periksa mesin dan listrik",
+   "tujuan": "Kamu bisa menyebut 4 alat periksa mesin atau listrik dan satu besaran yang diukur tiap alat (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Alat periksa mesin dan listrik",
+     "tujuan": "Kamu bisa menyebut 4 alat periksa mesin atau listrik dan satu besaran yang diukur tiap alat (tuntas ≥ 80%).",
+     "istilah": [
+      "テスター",
+      "コンプレッションゲージ",
+      "電圧",
+      "電流",
+      "抵抗",
+      "クーラント"
+     ],
+     "poin": [
+      "**テスター** mengukur **電圧{でんあつ}**, **電流{でんりゅう}**, **抵抗{ていこう}**.",
+      "**コンプレッションゲージ** mengukur tekanan kompresi mesin.",
+      "Sebelum mengukur, pilih mode yang tepat di tester."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"バッテリーの電圧{でんあつ}を測{はか}って.\" Alat apa yang kamu pakai?",
+      "jawab": "Tester",
+      "alasan": "テスター mengukur 電圧{でんあつ}."
+     },
+     "cek": [
+      {
+       "q": "テスターで、電圧{でんあつ}や電流{でんりゅう}を測{はか}れます。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "コンプレッションゲージは、ブレーキの油{あぶら}を測{はか}る道具{どうぐ}です。",
+       "a": false,
+       "why": "Ia mengukur kompresi mesin."
+      },
+      {
+       "q": "抵抗{ていこう}は、電気{でんき}の流{なが}れにくさを表{あらわ}します。",
+       "a": true,
+       "why": "Itu arti 抵抗{ていこう}."
+      }
+     ],
+     "ringkas": [
+      "テスター = 電圧{でんあつ}, 電流{でんりゅう}, 抵抗{ていこう}.",
+      "コンプレッションゲージ = kompresi mesin.",
+      "Pilih mode ukur dulu."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B5",
+   "judul": "Alat ban, aki, oli, dan angkat",
+   "tujuan": "Kamu bisa menyebut 6 alat bengkel untuk ban, aki, pelumasan, dan pengangkatan beserta fungsinya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Alat ban, aki, oli, dan angkat",
+     "tujuan": "Kamu bisa menyebut 6 alat bengkel untuk ban, aki, pelumasan, dan pengangkatan beserta fungsinya (tuntas ≥ 80%).",
+     "istilah": [
+      "エアゲージ",
+      "デプスゲージ",
+      "充電器",
+      "グリースガン",
+      "ジャッキ",
+      "リフト"
+     ],
+     "poin": [
+      "Ban: **エアゲージ** (tekanan), **デプスゲージ** (alur).",
+      "Aki dan pelumasan: **充電器{じゅうでんき}**, **グリースガン**.",
+      "Angkat: **ジャッキ** dan **リフト**. Selalu pasang penyangga sebelum masuk ke bawah mobil."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"タイヤの溝{みぞ}をデプスゲージで測{はか}って.\" Apa yang kamu periksa?",
+      "jawab": "Kedalaman alur ban",
+      "alasan": "溝{みぞ} = alur. デプスゲージ mengukur kedalaman."
+     },
+     "cek": [
+      {
+       "q": "エアゲージは、空気圧{くうきあつ}を測{はか}ります。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "グリースガンは、バッテリーを充電{じゅうでん}する道具{どうぐ}です。",
+       "a": false,
+       "why": "Ia untuk mengisi gemuk."
+      },
+      {
+       "q": "ジャッキは、車{くるま}を持{も}ち上{あ}げる道具{どうぐ}です。",
+       "a": true,
+       "why": "Itu fungsinya."
+      }
+     ],
+     "ringkas": [
+      "エアゲージ = tekanan, デプスゲージ = alur ban.",
+      "充電器{じゅうでんき} = aki, グリースガン = gemuk.",
+      "ジャッキ, リフト = angkat mobil."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B6",
+   "judul": "Alat listrik dan alat khusus",
+   "tujuan": "Kamu bisa membedakan alat tangan, alat listrik, dan alat khusus dengan satu contoh masing-masing (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Alat listrik dan alat khusus",
+     "tujuan": "Kamu bisa membedakan alat tangan, alat listrik, dan alat khusus dengan satu contoh masing-masing (tuntas ≥ 80%).",
+     "istilah": [
+      "手工具",
+      "電動工具",
+      "特殊工具",
+      "コンプレッサー",
+      "インパクトレンチ"
+     ],
+     "poin": [
+      "**手工具{てこうぐ}** = alat tangan. **電動工具{でんどうこうぐ}** = alat listrik, lebih cepat tetapi lebih berbahaya.",
+      "**特殊工具{とくしゅこうぐ}** = alat khusus untuk satu pekerjaan, misalnya melepas pegas katup.",
+      "**コンプレッサー** menyimpan udara untuk **インパクトレンチ**."
+     ],
+     "situasi": {
+      "tanya": "Temanmu bertanya, \"Alat khusus itu apa?\"",
+      "jawab": "特殊工具{とくしゅこうぐ}: alat untuk satu jenis pekerjaan",
+      "alasan": "Alat biasa tidak cukup untuk komponen tertentu."
+     },
+     "cek": [
+      {
+       "q": "電動工具{でんどうこうぐ}は、手{て}の力{ちから}だけで動{うご}きます。",
+       "a": false,
+       "why": "Ia memakai listrik."
+      },
+      {
+       "q": "特殊工具{とくしゅこうぐ}は、決{き}まった作業{さぎょう}に使{つか}います。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "インパクトレンチは、コンプレッサーの空気{くうき}でも動{うご}きます。",
+       "a": true,
+       "why": "Model pneumatik memakai udara."
+      }
+     ],
+     "ringkas": [
+      "手工具{てこうぐ}, 電動工具{でんどうこうぐ}, 特殊工具{とくしゅこうぐ}: tiga golongan.",
+      "コンプレッサー = kompresor udara.",
+      "Alat listrik: ikuti aturan keselamatan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C1",
+   "judul": "Kata kerja untuk bersih-bersih dan keselamatan",
+   "tujuan": "Kamu bisa memahami 6 perintah kebersihan atau keselamatan dari atasan dan menjawab dengan tindakan yang tepat (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kata kerja untuk bersih-bersih dan keselamatan",
+     "tujuan": "Kamu bisa memahami 6 perintah kebersihan atau keselamatan dari atasan dan menjawab dengan tindakan yang tepat (tuntas ≥ 80%).",
+     "istilah": [
+      "気を付ける",
+      "戻す",
+      "磨く",
+      "片付ける",
+      "掃除する",
+      "洗う"
+     ],
+     "poin": [
+      "**気{き}を付{つ}ける** dipakai untuk bahaya, misalnya mengangkat komponen berat.",
+      "**戻{もど}す**, **片付{かたづ}ける**: kembalikan alat ke tempatnya.",
+      "**掃除{そうじ}する**, **洗{あら}う**, **磨{みが}く**: bersihkan setelah kerja. Di daerah lain, kata untuk \"merapikan\" bisa berbeda."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"ジャッキ、戻{もど}しといて.\" Apa yang kamu lakukan?",
+      "jawab": "Mengembalikan dongkrak ke tempatnya",
+      "alasan": "戻{もど}す = mengembalikan. しといて = tolong lakukan."
+     },
+     "cek": [
+      {
+       "q": "「片付{かたづ}けて」は、使{つか}った工具{こうぐ}を元{もと}の場所{ばしょ}に置{お}く意味{いみ}です。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "「磨{みが}いて」は、床{ゆか}を拭{ふ}く意味{いみ}です。",
+       "a": false,
+       "why": "磨{みが}く = menggosok sampai mengkilap."
+      },
+      {
+       "q": "「気{き}を付{つ}けて」は、危{あぶ}ないから注意{ちゅうい}するときに使{つか}います。",
+       "a": true,
+       "why": "Betul."
+      }
+     ],
+     "ringkas": [
+      "気{き}を付{つ}ける = hati-hati.",
+      "戻{もど}す, 片付{かたづ}ける = kembalikan, rapikan.",
+      "掃除{そうじ}する, 洗{あら}う, 磨{みが}く = bersihkan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C2",
+   "judul": "Kata kerja untuk memeriksa ruang mesin",
+   "tujuan": "Kamu bisa memahami 6 perintah di ruang mesin dan memilih tindakan yang benar (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kata kerja untuk memeriksa ruang mesin",
+     "tujuan": "Kamu bisa memahami 6 perintah di ruang mesin dan memilih tindakan yang benar (tuntas ≥ 80%).",
+     "istilah": [
+      "替える",
+      "捨てる",
+      "冷ます",
+      "張る",
+      "調整する",
+      "点検する"
+     ],
+     "poin": [
+      "**替{か}える** untuk mengganti oli, wiper, filter. **捨{す}てる** untuk yang lama.",
+      "**冷{さ}ます** mendinginkan mesin sebelum kerja. **張{は}る** untuk belt.",
+      "**調整{ちょうせい}する** menyetel nilai, **点検{てんけん}する** memeriksa. Dua kata ini paling sering."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"エンジン、冷{さ}まして.\" Apa yang kamu lakukan?",
+      "jawab": "Menunggu mesin dingin",
+      "alasan": "冷{さ}ます = mendinginkan. Mesin panas berbahaya."
+     },
+     "cek": [
+      {
+       "q": "「オイル替{か}えて」は、オイルを新{あたら}しくする意味{いみ}です。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "「エンジン冷{さ}まして」は、エンジンを熱{あつ}くする意味{いみ}です。",
+       "a": false,
+       "why": "冷{さ}ます = mendinginkan."
+      },
+      {
+       "q": "「点検{てんけん}して」は、確{たし}かめる意味{いみ}です。",
+       "a": true,
+       "why": "Betul."
+      }
+     ],
+     "ringkas": [
+      "替{か}える = mengganti.",
+      "冷{さ}ます = mendinginkan.",
+      "調整{ちょうせい}する, 点検{てんけん}する = menyetel, memeriksa."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C3",
+   "judul": "Kata kerja untuk membuka dan memasang",
+   "tujuan": "Kamu bisa memahami 6 perintah buka-pasang dan menyebut lawan katanya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kata kerja untuk membuka dan memasang",
+     "tujuan": "Kamu bisa memahami 6 perintah buka-pasang dan menyebut lawan katanya (tuntas ≥ 80%).",
+     "istilah": [
+      "開ける",
+      "閉める",
+      "外す",
+      "つなぐ",
+      "ゆるめる",
+      "締める"
+     ],
+     "poin": [
+      "Lawan kata: **開{あ}ける ⇔ 閉{し}める**, **外{はず}す ⇔ つなぐ**, **ゆるめる ⇔ 締{し}める**.",
+      "**閉{し}める** (menutup pintu, kap) dan **締{し}める** (mengencangkan baut) dibaca sama: しめる.",
+      "Perhatikan konteksnya: yang ditutup atau yang dikencangkan."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"ナット、ゆるめて.\" Apa yang kamu lakukan?",
+      "jawab": "Mengendurkan mur",
+      "alasan": "ゆるめる = mengendurkan, kebalikan 締{し}める."
+     },
+     "cek": [
+      {
+       "q": "「ボンネットを閉{し}めて」は、ボンネットを閉{と}じる意味{いみ}です。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "「ゆるめて」は、ナットをきつくする意味{いみ}です。",
+       "a": false,
+       "why": "ゆるめる = mengendurkan."
+      },
+      {
+       "q": "「バッテリーを外{はず}して」は、バッテリーを取{と}る意味{いみ}です。",
+       "a": true,
+       "why": "Betul."
+      }
+     ],
+     "ringkas": [
+      "開{あ}ける ⇔ 閉{し}める.",
+      "外{はず}す ⇔ つなぐ.",
+      "ゆるめる ⇔ 締{し}める."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C4",
+   "judul": "Kata kerja untuk ban dan bawah mobil",
+   "tujuan": "Kamu bisa memahami 6 perintah kerja ban dan bagian bawah, termasuk naik dan turun (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kata kerja untuk ban dan bawah mobil",
+     "tujuan": "Kamu bisa memahami 6 perintah kerja ban dan bagian bawah, termasuk naik dan turun (tuntas ≥ 80%).",
+     "istilah": [
+      "入れ替える",
+      "分解する",
+      "持ち上げる",
+      "上げる",
+      "下ろす",
+      "抜く"
+     ],
+     "poin": [
+      "**入{い}れ替{か}える** = menukar posisi ban depan dan belakang.",
+      "**上{あ}げる ⇔ 下{お}ろす**: naik dan turun. **入{い}れる ⇔ 抜{ぬ}く**: memasukkan dan mengeluarkan oli.",
+      "**分解{ぶんかい}する** = membongkar. Pelajari urutannya sebelum membongkar."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"オイル、抜{ぬ}いて.\" Apa yang kamu lakukan?",
+      "jawab": "Mengeluarkan oli dari mesin",
+      "alasan": "抜{ぬ}く = mengeluarkan, kebalikan 入{い}れる."
+     },
+     "cek": [
+      {
+       "q": "「リフトを下{お}ろして」は、リフトを低{ひく}くする意味{いみ}です。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "「タイヤを入{い}れ替{か}えて」は、ブレーキを交換{こうかん}する意味{いみ}です。",
+       "a": false,
+       "why": "Itu rotasi posisi ban."
+      },
+      {
+       "q": "「オイルを抜{ぬ}く」と「オイルを入{い}れる」は反対{はんたい}の意味{いみ}です。",
+       "a": true,
+       "why": "Betul."
+      }
+     ],
+     "ringkas": [
+      "上{あ}げる ⇔ 下{お}ろす.",
+      "入{い}れる ⇔ 抜{ぬ}く.",
+      "入{い}れ替{か}える = rotasi, 分解{ぶんかい}する = bongkar."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C5",
+   "judul": "Kata kerja umum di bengkel",
+   "tujuan": "Kamu bisa memahami 6 perintah umum seperti mendorong, memutar, mengecek, dan menulis (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kata kerja umum di bengkel",
+     "tujuan": "Kamu bisa memahami 6 perintah umum seperti mendorong, memutar, mengecek, dan menulis (tuntas ≥ 80%).",
+     "istilah": [
+      "押す",
+      "回す",
+      "測る",
+      "固定する",
+      "確認する",
+      "書く"
+     ],
+     "poin": [
+      "**押{お}す**, **回{まわ}す**: gerakan dasar. **測{はか}る** dan **確認{かくにん}する** = periksa dengan alat atau mata.",
+      "**固定{こてい}する** = memasang agar tidak bergerak. **書{か}く** = mencatat hasil di lembar kerja.",
+      "Pola perintah: Benda を + kata kerja て. Contoh: ハンドルを回{まわ}して."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"ブレーキランプ、確認{かくにん}して.\" Apa yang kamu lakukan?",
+      "jawab": "Memastikan lampu rem menyala",
+      "alasan": "確認{かくにん}する = memastikan, mengecek."
+     },
+     "cek": [
+      {
+       "q": "「ハンドルを回{まわ}して」は、ハンドルを動{うご}かす意味{いみ}です。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "「測{はか}って」は、書{か}く意味{いみ}です。",
+       "a": false,
+       "why": "測{はか}る = mengukur."
+      },
+      {
+       "q": "「固定{こてい}して」は、動{うご}かないようにする意味{いみ}です。",
+       "a": true,
+       "why": "Betul."
+      }
+     ],
+     "ringkas": [
+      "押{お}す, 回{まわ}す = gerakan dasar.",
+      "測{はか}る, 確認{かくにん}する = periksa.",
+      "書{か}く = catat hasil."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D1",
+   "judul": "Bagian utama mesin",
+   "tujuan": "Kamu bisa menyebut 6 bagian utama mesin dan menjelaskan gerak piston ke poros engkol (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Bagian utama mesin",
+     "tujuan": "Kamu bisa menyebut 6 bagian utama mesin dan menjelaskan gerak piston ke poros engkol (tuntas ≥ 80%).",
+     "istilah": [
+      "エンジン",
+      "シリンダー",
+      "ピストン",
+      "コンロッド",
+      "クランクシャフト",
+      "プラグ"
+     ],
+     "poin": [
+      "Di **シリンダー**, **ピストン** naik-turun. **コンロッド** menyambungnya ke **クランクシャフト**.",
+      "Gerak naik-turun berubah menjadi putaran di **クランクシャフト**.",
+      "**プラグ** memercikkan api untuk membakar campuran di mesin bensin."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"プラグを見{み}て.\" Bagian apa yang kamu periksa?",
+      "jawab": "Busi",
+      "alasan": "プラグ = busi, pembuat percikan api."
+     },
+     "cek": [
+      {
+       "q": "ピストンは、シリンダーの中{なか}で動{うご}きます。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "クランクシャフトは、ピストンの上下運動{じょうげうんどう}を回転{かいてん}にします。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "プラグは、エンジンを冷{ひ}やす部品{ぶひん}です。",
+       "a": false,
+       "why": "Ia membuat percikan api."
+      }
+     ],
+     "ringkas": [
+      "シリンダー → ピストン → コンロッド → クランクシャフト.",
+      "Naik-turun jadi putaran.",
+      "プラグ = busi."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D2",
+   "judul": "Empat langkah kerja mesin",
+   "tujuan": "Kamu bisa menyebut 4 langkah kerja mesin dalam urutan yang benar (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Empat langkah kerja mesin",
+     "tujuan": "Kamu bisa menyebut 4 langkah kerja mesin dalam urutan yang benar (tuntas ≥ 80%).",
+     "istilah": [
+      "吸入",
+      "圧縮",
+      "燃焼",
+      "排気",
+      "ディーゼルエンジン",
+      "軽油"
+     ],
+     "poin": [
+      "Urutan mesin empat langkah: **吸入{きゅうにゅう} → 圧縮{あっしゅく} → 燃焼{ねんしょう} → 排気{はいき}**.",
+      "Mesin bensin: campuran bahan bakar dan udara dibakar dengan busi.",
+      "**ディーゼルエンジン**: hanya udara yang ditekan, lalu **軽油{けいゆ}** disemprot. Tidak pakai busi."
+     ],
+     "situasi": {
+      "tanya": "Temanmu bertanya, \"Setelah 吸入{きゅうにゅう}, langkah apa?\"",
+      "jawab": "圧縮{あっしゅく}",
+      "alasan": "Urutannya 吸入{きゅうにゅう}, 圧縮{あっしゅく}, 燃焼{ねんしょう}, 排気{はいき}."
+     },
+     "cek": [
+      {
+       "q": "エンジンは、吸入{きゅうにゅう}、圧縮{あっしゅく}、燃焼{ねんしょう}、排気{はいき}の順{じゅん}に動{うご}きます。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "ディーゼルエンジンの燃料{ねんりょう}は、軽油{けいゆ}です。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "排気{はいき}は、空気{くうき}を吸{す}うことです。",
+       "a": false,
+       "why": "排気{はいき} = membuang gas."
+      }
+     ],
+     "ringkas": [
+      "吸入{きゅうにゅう} → 圧縮{あっしゅく} → 燃焼{ねんしょう} → 排気{はいき}.",
+      "ディーゼル = 軽油{けいゆ}.",
+      "排気{はいき} = membuang gas."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D3",
+   "judul": "Sistem bahan bakar",
+   "tujuan": "Kamu bisa menyebut 5 bagian sistem bahan bakar dan alurnya dari tangki ke mesin (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Sistem bahan bakar",
+     "tujuan": "Kamu bisa menyebut 5 bagian sistem bahan bakar dan alurnya dari tangki ke mesin (tuntas ≥ 80%).",
+     "istilah": [
+      "燃料装置",
+      "燃料タンク",
+      "燃料ポンプ",
+      "燃料フィルター",
+      "インジェクター",
+      "ガソリン"
+     ],
+     "poin": [
+      "Alur: **燃料{ねんりょう}タンク → 燃料{ねんりょう}ポンプ → 燃料{ねんりょう}フィルター → インジェクター**.",
+      "**燃料{ねんりょう}フィルター** menahan kotoran. **インジェクター** menyemprotkan bahan bakar ke mesin.",
+      "Saat bekerja dengan **ガソリン**, jauhkan api."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"燃料{ねんりょう}フィルターを替{か}えて.\" Apa yang kamu lakukan?",
+      "jawab": "Mengganti filter bahan bakar",
+      "alasan": "替{か}える = mengganti."
+     },
+     "cek": [
+      {
+       "q": "燃料{ねんりょう}ポンプは、タンクから燃料{ねんりょう}を送{おく}ります。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "インジェクターは、燃料{ねんりょう}をためる部品{ぶひん}です。",
+       "a": false,
+       "why": "Ia menyemprotkan bahan bakar."
+      },
+      {
+       "q": "燃料{ねんりょう}フィルターは、燃料{ねんりょう}の汚{よご}れを取{と}ります。",
+       "a": true,
+       "why": "Betul."
+      }
+     ],
+     "ringkas": [
+      "タンク → ポンプ → フィルター → インジェクター.",
+      "フィルター menahan kotoran.",
+      "ガソリン: jauhkan api."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D4",
+   "judul": "Sistem isap dan buang",
+   "tujuan": "Kamu bisa menyebut 5 bagian sistem isap dan buang dan menjelaskan fungsi katalis (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Sistem isap dan buang",
+     "tujuan": "Kamu bisa menyebut 5 bagian sistem isap dan buang dan menjelaskan fungsi katalis (tuntas ≥ 80%).",
+     "istilah": [
+      "エアクリーナー",
+      "スロットル",
+      "排気管",
+      "触媒",
+      "エキゾーストマニホールド",
+      "排気ガス"
+     ],
+     "poin": [
+      "Isap: **エアクリーナー** menyaring udara, **スロットル** mengatur jumlahnya.",
+      "Buang: **エキゾーストマニホールド → 触媒{しょくばい} → 排気管{はいきかん} → マフラー**.",
+      "**触媒{しょくばい}** mengubah gas berbahaya (CO, HC, NOx) menjadi lebih aman."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"排気{はいき}ガスを測{はか}って.\" Alat apa yang kamu pakai?",
+      "jawab": "Alat uji gas buang (exhaust gas analyzer)",
+      "alasan": "排気{はいき}ガス = gas buang. Alat dari modul SMK: Exhaust Gas Analyzer."
+     },
+     "cek": [
+      {
+       "q": "エアクリーナーは、空気{くうき}をきれいにします。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "触媒{しょくばい}は、有害{ゆうがい}なガスを減{へ}らします。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "スロットルは、排気{はいき}の部品{ぶひん}です。",
+       "a": false,
+       "why": "Ia bagian sistem isap."
+      }
+     ],
+     "ringkas": [
+      "Isap: エアクリーナー, スロットル.",
+      "Buang: マニホールド, 触媒{しょくばい}, 排気管{はいきかん}.",
+      "触媒{しょくばい} mengurangi gas berbahaya."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D5",
+   "judul": "Sistem pelumasan",
+   "tujuan": "Kamu bisa menyebut 4 bagian sistem pelumasan dan mengapa oli dibutuhkan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Sistem pelumasan",
+     "tujuan": "Kamu bisa menyebut 4 bagian sistem pelumasan dan mengapa oli dibutuhkan (tuntas ≥ 80%).",
+     "istilah": [
+      "潤滑装置",
+      "エンジンオイル",
+      "オイルパン",
+      "オイルポンプ",
+      "オイルフィルター",
+      "油圧"
+     ],
+     "poin": [
+      "Alur: **オイルパン → オイルポンプ → オイルフィルター → bagian mesin**.",
+      "**潤滑{じゅんかつ}** = mengurangi gesekan dan panas antar komponen yang bergerak.",
+      "Oli kotor atau kurang membuat mesin cepat rusak. Cek **油圧{ゆあつ}**."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"オイルパンのオイルを抜{ぬ}いて.\" Apa yang kamu lakukan?",
+      "jawab": "Mengeluarkan oli dari karter",
+      "alasan": "オイルパン = karter oli. 抜{ぬ}く = mengeluarkan."
+     },
+     "cek": [
+      {
+       "q": "エンジンオイルは、部品{ぶひん}の摩擦{まさつ}を減{へ}らします。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "オイルフィルターは、オイルをためる部品{ぶひん}です。",
+       "a": false,
+       "why": "Ia menyaring oli."
+      },
+      {
+       "q": "油圧{ゆあつ}が下{した}がると、油圧警告灯{ゆあつけいこくとう}がつくことがあります。",
+       "a": true,
+       "why": "Betul."
+      }
+     ],
+     "ringkas": [
+      "オイルパン → ポンプ → フィルター.",
+      "潤滑{じゅんかつ} = mengurangi gesekan.",
+      "油圧{ゆあつ} turun: periksa."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D6",
+   "judul": "Sistem pendingin",
+   "tujuan": "Kamu bisa menyebut 5 bagian sistem pendingin dan menjelaskan fungsi termostat (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Sistem pendingin",
+     "tujuan": "Kamu bisa menyebut 5 bagian sistem pendingin dan menjelaskan fungsi termostat (tuntas ≥ 80%).",
+     "istilah": [
+      "冷却装置",
+      "ラジエーター",
+      "ウォーターポンプ",
+      "サーモスタット",
+      "冷却ファン",
+      "冷却水"
+     ],
+     "poin": [
+      "Alur: **ウォーターポンプ → エンジン → ラジエーター**. **冷却{れいきゃく}ファン** membantu mendinginkan.",
+      "**サーモスタット** mengatur suhu: dingin = tertutup, panas = terbuka.",
+      "Jangan membuka tutup radiator saat mesin panas."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"エンジンを冷{さ}ましてから、ラジエーターのキャップを開{あ}けて.\" Mengapa?",
+      "jawab": "Air panas bertekanan bisa menyembur",
+      "alasan": "Mesin dan air panas berbahaya."
+     },
+     "cek": [
+      {
+       "q": "ラジエーターは、冷却水{れいきゃくすい}を冷{ひ}やします。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "サーモスタットは、水温{すいおん}を調整{ちょうせい}します。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "ウォーターポンプは、エンジンの熱{ねつ}を作{つく}る部品{ぶひん}です。",
+       "a": false,
+       "why": "Ia mengalirkan air pendingin."
+      }
+     ],
+     "ringkas": [
+      "ポンプ → エンジン → ラジエーター.",
+      "サーモスタット = pengatur suhu.",
+      "Tunggu mesin dingin."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D7",
+   "judul": "Sistem penerus tenaga",
+   "tujuan": "Kamu bisa menyebut 6 bagian penerus tenaga dari mesin ke roda secara berurutan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Sistem penerus tenaga",
+     "tujuan": "Kamu bisa menyebut 6 bagian penerus tenaga dari mesin ke roda secara berurutan (tuntas ≥ 80%).",
+     "istilah": [
+      "クラッチ",
+      "トランスミッション",
+      "プロペラシャフト",
+      "ディファレンシャルギア",
+      "ドライブシャフト",
+      "四輪駆動"
+     ],
+     "poin": [
+      "Tenaga mengalir: **エンジン → クラッチ → トランスミッション → プロペラシャフト → ディファレンシャルギア → ドライブシャフト → タイヤ**.",
+      "**クラッチ** memutus dan menyambung tenaga. **トランスミッション** mengubah gigi.",
+      "**四輪駆動{よんりんくどう} (4WD)**: keempat roda digerakkan."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"ドライブシャフトを外{はず}して.\" Bagian mana yang kamu lepas?",
+      "jawab": "As roda penerus tenaga ke ban",
+      "alasan": "ドライブシャフト menyambung gardan ke roda."
+     },
+     "cek": [
+      {
+       "q": "クラッチは、エンジンの力{ちから}を切{き}ったりつないだりします。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "ディファレンシャルギアは、燃料{ねんりょう}を送{おく}る部品{ぶひん}です。",
+       "a": false,
+       "why": "Ia membedakan putaran roda."
+      },
+      {
+       "q": "四輪駆動{よんりんくどう}は、四{よっ}つのタイヤを動{うご}かします。",
+       "a": true,
+       "why": "Betul."
+      }
+     ],
+     "ringkas": [
+      "クラッチ → トランスミッション → シャフト → タイヤ.",
+      "ディファレンシャル = gardan.",
+      "4WD = empat roda."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D8",
+   "judul": "Setir, roda, dan ban",
+   "tujuan": "Kamu bisa menyebut 5 bagian setir dan roda serta satu fungsinya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Setir, roda, dan ban",
+     "tujuan": "Kamu bisa menyebut 5 bagian setir dan roda serta satu fungsinya (tuntas ≥ 80%).",
+     "istilah": [
+      "ステアリング",
+      "パワステ",
+      "ホイール",
+      "タイヤ",
+      "ハブ",
+      "ショックアブソーバー"
+     ],
+     "poin": [
+      "**ステアリング** dan **パワステ** untuk membelok.",
+      "**ハブ** memegang **ホイール**, dan **タイヤ** dipasang di pelek.",
+      "**ショックアブソーバー** meredam guncangan dari jalan."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"タイヤをホイールから外{はず}して.\" Apa yang kamu lakukan?",
+      "jawab": "Melepas ban dari pelek",
+      "alasan": "タイヤ = ban, ホイール = pelek."
+     },
+     "cek": [
+      {
+       "q": "パワステは、ハンドルを回{まわ}すときの力{ちから}を助{たす}けます。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "ハブは、タイヤの空気{くうき}を入{い}れる場所{ばしょ}です。",
+       "a": false,
+       "why": "Hub adalah poros tempat roda terpasang."
+      },
+      {
+       "q": "ショックアブソーバーは、車{くるま}の揺{ゆ}れを小{ちい}さくします。",
+       "a": true,
+       "why": "Betul."
+      }
+     ],
+     "ringkas": [
+      "ステアリング, パワステ = kemudi.",
+      "ハブ → ホイール → タイヤ.",
+      "ショック = peredam kejut."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D9",
+   "judul": "Sistem rem",
+   "tujuan": "Kamu bisa menyebut 6 bagian sistem rem dan membedakan rem cakram dan rem tromol (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Sistem rem",
+     "tujuan": "Kamu bisa menyebut 6 bagian sistem rem dan membedakan rem cakram dan rem tromol (tuntas ≥ 80%).",
+     "istilah": [
+      "ブレーキ装置",
+      "マスターシリンダー",
+      "ブレーキ液",
+      "ディスクブレーキ",
+      "ドラムブレーキ",
+      "ブレーキシュー"
+     ],
+     "poin": [
+      "Pedal rem → **マスターシリンダー** → **ブレーキ液{えき}** (tekanan) → rem di roda.",
+      "**ディスクブレーキ** menjepit cakram. **ドラムブレーキ** menekan **ブレーキシュー** ke tromol.",
+      "Kampas habis atau minyak kurang berbahaya. Periksa **残量{ざんりょう}** dan **ブレーキ液{えき}**."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"ブレーキ液{えき}、確認{かくにん}して.\" Apa yang kamu periksa?",
+      "jawab": "Jumlah dan keadaan minyak rem",
+      "alasan": "ブレーキ液{えき} = minyak rem."
+     },
+     "cek": [
+      {
+       "q": "ブレーキ液{えき}は、ブレーキに力{ちから}を伝{つた}えます。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "ディスクブレーキとドラムブレーキは、同{おな}じ部品{ぶひん}の名前{なまえ}です。",
+       "a": false,
+       "why": "Keduanya dua jenis rem."
+      },
+      {
+       "q": "ブレーキシューは、ドラムブレーキの部品{ぶひん}です。",
+       "a": true,
+       "why": "Betul."
+      }
+     ],
+     "ringkas": [
+      "ペダル → マスターシリンダー → ブレーキ液{えき}.",
+      "ディスク vs ドラム.",
+      "Cek minyak dan sisa kampas."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D10",
+   "judul": "Listrik dan rangka bodi",
+   "tujuan": "Kamu bisa menyebut 6 bagian sistem listrik dan bodi dan fungsinya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Listrik dan rangka bodi",
+     "tujuan": "Kamu bisa menyebut 6 bagian sistem listrik dan bodi dan fungsinya (tuntas ≥ 80%).",
+     "istilah": [
+      "バッテリー",
+      "ワイヤーハーネス",
+      "センサー",
+      "フレーム",
+      "ボディ",
+      "発電機"
+     ],
+     "poin": [
+      "**バッテリー** menyimpan listrik, **発電機{はつでんき}** menghasilkan listrik saat mesin menyala.",
+      "**ワイヤーハーネス** dan **センサー** mengirim dan membaca sinyal.",
+      "**フレーム** dan **ボディ** menopang mobil. Hati-hati agar tidak tergores."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"発電機{はつでんき}のベルト、張{は}って.\" Apa yang kamu lakukan?",
+      "jawab": "Mengencangkan belt alternator",
+      "alasan": "発電機{はつでんき} = alternator. 張{は}る = mengencangkan."
+     },
+     "cek": [
+      {
+       "q": "バッテリーは、電気{でんき}をためる部品{ぶひん}です。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "センサーは、車{くるま}の形{かたち}を作{つく}る部品{ぶひん}です。",
+       "a": false,
+       "why": "Sensor membaca kondisi."
+      },
+      {
+       "q": "フレームは、車{くるま}を支{ささ}える骨組{ほねぐ}みです。",
+       "a": true,
+       "why": "Betul."
+      }
+     ],
+     "ringkas": [
+      "バッテリー + 発電機{はつでんき} = listrik.",
+      "ハーネス, センサー = sinyal.",
+      "フレーム, ボディ = rangka dan bodi."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E1",
+   "judul": "Menaikkan mobil dengan aman",
+   "tujuan": "Kamu bisa menyebut 5 langkah aman menaikkan mobil dengan dongkrak dan penyangga dalam urutan yang benar (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Menaikkan mobil dengan aman",
+     "tujuan": "Kamu bisa menyebut 5 langkah aman menaikkan mobil dengan dongkrak dan penyangga dalam urutan yang benar (tuntas ≥ 80%).",
+     "istilah": [
+      "ジャッキスタンド",
+      "ウマ",
+      "リジットラック",
+      "輪止め",
+      "荷重",
+      "持ち上げ"
+     ],
+     "poin": [
+      "Urutan: ganjal roda, **パーキングブレーキ**, dongkrak di titik yang benar, lalu pasang **ジャッキスタンド**.",
+      "Jangan masuk ke bawah mobil yang hanya ditopang dongkrak. Pakai **ジャッキスタンド** atau **ウマ**.",
+      "Setelah selesai, angkat sedikit, ambil penyangga, lalu turunkan perlahan."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"ジャッキの前{まえ}に輪止{わど}めをして.\" Mengapa?",
+      "jawab": "Supaya mobil tidak bergerak saat dinaikkan",
+      "alasan": "輪止{わど}め mengganjal roda yang tidak diangkat."
+     },
+     "cek": [
+      {
+       "q": "ジャッキだけで支{ささ}えた車{くるま}の下{した}に入{はい}ってはいけません。",
+       "a": true,
+       "why": "Pakai penyangga."
+      },
+      {
+       "q": "車{くるま}を持{も}ち上{あ}げる前{まえ}に、輪止{わど}めは必要{ひつよう}ありません。",
+       "a": false,
+       "why": "Ganjal wajib dipasang."
+      },
+      {
+       "q": "作業{さぎょう}が終{お}わったら、ジャッキスタンドを外{はず}してから車{くるま}を下{お}ろします。",
+       "a": true,
+       "why": "Urutannya begitu."
+      }
+     ],
+     "ringkas": [
+      "Ganjal roda dan rem parkir dulu.",
+      "Penyangga: ジャッキスタンド, ウマ, リジットラック.",
+      "Jangan masuk bawah mobil tanpa penyangga."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E2",
+   "judul": "Mengangkat barang dengan posisi tubuh benar",
+   "tujuan": "Kamu bisa menyebut 5 aturan mengangkat benda berat dengan tangan agar tidak cedera (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Mengangkat barang dengan posisi tubuh benar",
+     "tujuan": "Kamu bisa menyebut 5 aturan mengangkat benda berat dengan tangan agar tidak cedera (tuntas ≥ 80%).",
+     "istilah": [
+      "腰",
+      "姿勢",
+      "無理",
+      "二人で運ぶ",
+      "持つ",
+      "滑る"
+     ],
+     "poin": [
+      "Dekatkan beban ke badan. **持{も}つ** dengan dua tangan. Jangan memutar badan tiba-tiba.",
+      "Jaga punggung tegak dan beban di tengah badan. Beban terlalu berat: **二人{ふたり}で運{はこ}ぶ**.",
+      "Lantai **滑{すべ}る**: bersihkan dulu. Jangan **無理{むり}** mengangkat."
+     ],
+     "situasi": {
+      "tanya": "Kamu mau mengangkat transmisi yang berat sendirian. Apa yang kamu lakukan?",
+      "jawab": "Minta bantuan, angkat berdua",
+      "alasan": "無理{むり}をしない. Beban berat bisa melukai pinggang."
+     },
+     "cek": [
+      {
+       "q": "重{おも}いものは、体{からだ}から遠{とお}くで持{も}つほうがいいです。",
+       "a": false,
+       "why": "Dekatkan ke badan."
+      },
+      {
+       "q": "重{おも}い部品{ぶひん}は、二人{ふたり}で運{はこ}ぶことがあります。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "姿勢{しせい}をまっすぐにして、腰{こし}を守{まも}ります。",
+       "a": true,
+       "why": "Betul."
+      }
+     ],
+     "ringkas": [
+      "Beban dekat badan, punggung tegak.",
+      "Terlalu berat: 二人{ふたり}で運{はこ}ぶ.",
+      "Lantai licin: bersihkan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E3",
+   "judul": "Bahaya aki dan api",
+   "tujuan": "Kamu bisa menyebut 4 bahaya di sekitar aki (api, gas, asam, pengisian) dan satu tindakan aman untuk tiap bahaya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Bahaya aki dan api",
+     "tujuan": "Kamu bisa menyebut 4 bahaya di sekitar aki (api, gas, asam, pengisian) dan satu tindakan aman untuk tiap bahaya (tuntas ≥ 80%).",
+     "istilah": [
+      "充電中",
+      "水素ガス",
+      "火気",
+      "電解液",
+      "希硫酸",
+      "近づく"
+     ],
+     "poin": [
+      "Aki yang **充電中{じゅうでんちゅう}** mengeluarkan **水素{すいそ}ガス**. Gas ini mudah terbakar. Jauhkan **火気{かき}**.",
+      "**電解液{でんかいえき}** (**希硫酸{きりゅうさん}**) bisa melukai kulit dan mata. Pakai pelindung.",
+      "Pengisian dilakukan di tempat berventilasi, dan jangan **近{ちか}づく** dengan api atau percikan."
+     ],
+     "situasi": {
+      "tanya": "Temanmu mau menyalakan rokok di dekat aki yang sedang diisi. Apa yang kamu katakan?",
+      "jawab": "火気{かき}厳禁{げんきん}。水素{すいそ}ガスが出{だ}るから、近{ちか}づかないで.",
+      "alasan": "Gas hidrogen mudah meledak."
+     },
+     "cek": [
+      {
+       "q": "充電中{じゅうでんちゅう}のバッテリーのそばで、火{ひ}を使{つか}ってはいけません。",
+       "a": true,
+       "why": "Gas hidrogen mudah terbakar."
+      },
+      {
+       "q": "電解液{でんかいえき}は、触{さわ}っても安全{あんぜん}です。",
+       "a": false,
+       "why": "Cairan aki asam kuat."
+      },
+      {
+       "q": "水素{すいそ}ガスは、バッテリーの充電中{じゅうでんちゅう}に出{だ}ることがあります。",
+       "a": true,
+       "why": "Betul."
+      }
+     ],
+     "ringkas": [
+      "充電中{じゅうでんちゅう} → 水素{すいそ}ガス → jauhkan 火気{かき}.",
+      "電解液{でんかいえき} = asam, jangan sentuh.",
+      "Ventilasi dan jangan mendekat dengan api."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E4",
+   "judul": "Pemeriksaan berkala dan dokumen",
+   "tujuan": "Kamu bisa membedakan 日常点検, 定期点検, 車検 dan menyebut dokumen yang dicatat (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Pemeriksaan berkala dan dokumen",
+     "tujuan": "Kamu bisa membedakan 日常点検, 定期点検, 車検 dan menyebut dokumen yang dicatat (tuntas ≥ 80%).",
+     "istilah": [
+      "日常点検",
+      "定期点検",
+      "車検",
+      "指示書",
+      "記録簿",
+      "走行距離"
+     ],
+     "poin": [
+      "**日常点検{にちじょうてんけん}** dilakukan pengemudi tiap hari. **定期点検{ていきてんけん}** dilakukan berkala, sering oleh bengkel.",
+      "**車検{しゃけん}** adalah pemeriksaan wajib agar mobil boleh dipakai di jalan.",
+      "Tulis hasil di **記録簿{きろくぼ}** dan baca **指示書{しじしょ}** sebelum kerja."
+     ],
+     "situasi": {
+      "tanya": "Atasan bilang, \"指示書{しじしょ}を見{み}てから作業{さぎょう}して.\" Apa yang kamu lakukan dulu?",
+      "jawab": "Membaca lembar perintah kerja",
+      "alasan": "指示書{しじしょ} berisi isi dan urutan pekerjaan."
+     },
+     "cek": [
+      {
+       "q": "日常点検{にちじょうてんけん}は、毎日{まいにち}のチェックです。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "車検{しゃけん}は、必要{ひつよう}がない人{ひと}が多{おお}いです。",
+       "a": false,
+       "why": "Shaken wajib."
+      },
+      {
+       "q": "点検{てんけん}の結果{けっか}は、記録簿{きろくぼ}に書{か}きます。",
+       "a": true,
+       "why": "Betul."
+      }
+     ],
+     "ringkas": [
+      "日常点検{にちじょうてんけん} = harian, 定期点検{ていきてんけん} = berkala.",
+      "車検{しゃけん} = pemeriksaan wajib.",
+      "記録簿{きろくぼ} dan 指示書{しじしょ}: catat dan baca."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "E5",
+   "judul": "Aturan dan sikap di tempat kerja",
+   "tujuan": "Kamu bisa menyebut 5 kebiasaan kerja di bengkel Jepang dan alasan di baliknya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Aturan dan sikap di tempat kerja",
+     "tujuan": "Kamu bisa menyebut 5 kebiasaan kerja di bengkel Jepang dan alasan di baliknya (tuntas ≥ 80%).",
+     "istilah": [
+      "朝礼",
+      "ラジオ体操",
+      "身だしなみ",
+      "お客様",
+      "傷",
+      "5S"
+     ],
+     "poin": [
+      "**朝礼{ちょうれい}** dan **ラジオ体操{たいそう}**: mulai kerja bersama, aman, dan fokus.",
+      "**お客様{きゃくさま}** adalah pemilik mobil. Mobil pelanggan lebih berharga daripada mobil sendiri: jangan menaruh komponen di lantai, jangan membuat **傷{きず}**.",
+      "**身{み}だしなみ** dan **5S** menunjukkan sikap kerja yang rapi."
+     ],
+     "situasi": {
+      "tanya": "Kamu melepas bumper pelanggan. Di mana kamu menaruhnya?",
+      "jawab": "Di atas alas, atau tempat aman",
+      "alasan": "Menaruh di lantai bisa membuat 傷{きず}. Orang Jepang sangat menjaga mobil pelanggan."
+     },
+     "cek": [
+      {
+       "q": "お客様{きゃくさま}の車{くるま}に、汚{よご}れた服{ふく}で座{すわ}ってもいいです。",
+       "a": false,
+       "why": "Pakai penutup jok."
+      },
+      {
+       "q": "朝礼{ちょうれい}は、仕事{しごと}の前{まえ}にみんなで確認{かくにん}する時間{じかん}です。",
+       "a": true,
+       "why": "Betul."
+      },
+      {
+       "q": "外{はず}した部品{ぶひん}は、床{ゆか}にそのまま置{お}きません。",
+       "a": true,
+       "why": "Bisa tergores."
+      }
+     ],
+     "ringkas": [
+      "朝礼{ちょうれい}, ラジオ体操{たいそう}: mulai kerja bersama.",
+      "お客様{きゃくさま}の車{くるま} dijaga: tanpa 傷{きず}.",
+      "身{み}だしなみ, 5S: rapi dan bersih."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+# kanji|bacaan|kelompok|arti  (bentuk kamus). Diambil dari buku JICA 自動車整備の日本語, daftar kata Kotoba (JB), dan modul SMK; arti ditulis sendiri. PERLU DICEK.
+気を付ける|きをつける|2|berhati-hati
+戻す|もどす|1|mengembalikan
+磨く|みがく|1|menggosok, memoles
+片付ける|かたづける|2|merapikan, membereskan
+掃除する|そうじする|3|membersihkan
+拭く|ふく|1|mengelap
+洗う|あらう|1|mencuci
+洗車する|せんしゃする|3|mencuci mobil
+替える|かえる|2|mengganti
+捨てる|すてる|2|membuang
+冷ます|さます|1|mendinginkan (membiarkan dingin)
+冷やす|ひやす|1|mendinginkan
+張る|はる|1|mengencangkan (belt)
+調整する|ちょうせいする|3|menyetel
+かける|かける|2|menyalakan (mesin), memasang
+開ける|あける|2|membuka
+閉める|しめる|2|menutup
+止める|とめる|2|menghentikan
+取る|とる|1|mengambil
+取り出す|とりだす|1|mengeluarkan
+つなぐ|つなぐ|1|menyambung
+外す|はずす|1|melepas
+点検する|てんけんする|3|memeriksa
+入れ替える|いれかえる|2|menukar posisi
+付ける|つける|2|memasang, menempelkan
+組む|くむ|1|merakit
+分解する|ぶんかいする|3|membongkar
+ゆるめる|ゆるめる|2|mengendurkan
+締める|しめる|2|mengencangkan
+動かす|うごかす|1|menggerakkan
+持ち上げる|もちあげる|2|mengangkat
+上げる|あげる|2|menaikkan
+下ろす|おろす|1|menurunkan
+下げる|さげる|2|menurunkan
+削る|けずる|1|mengikis
+持つ|もつ|1|memegang
+入れる|いれる|2|memasukkan
+抜く|ぬく|1|mengeluarkan, mencabut
+出す|だす|1|mengeluarkan
+押す|おす|1|mendorong, menekan
+回す|まわす|1|memutar
+ロックする|ろっくする|3|mengunci
+解除する|かいじょする|3|membuka kunci, membatalkan
+触る|さわる|1|menyentuh
+合わせる|あわせる|2|menyesuaikan
+測る|はかる|1|mengukur
+固定する|こていする|3|memasang tetap
+置く|おく|1|menaruh
+急ぐ|いそぐ|1|bergegas
+乗る|のる|1|naik, menaiki
+踏む|ふむ|1|menginjak
+確認する|かくにんする|3|memastikan
+書く|かく|1|menulis
+交換する|こうかんする|3|mengganti
+充電する|じゅうでんする|3|mengisi daya
+運転する|うんてんする|3|mengemudi
+記録する|きろくする|3|mencatat
+使う|つかう|1|memakai
+守る|まもる|1|melindungi, menaati
+切る|きる|1|memotong
+吸う|すう|1|menghisap
+支える|ささえる|2|menopang
+走る|はしる|1|berlari, melaju
+見る|みる|2|melihat
+座る|すわる|1|duduk
+汚れる|よごれる|2|menjadi kotor
+塗る|ぬる|1|mengoleskan
+取り付ける|とりつける|2|memasang
+締め付ける|しめつける|2|mengencangkan
+流す|ながす|1|mengalirkan
+示す|しめす|1|menunjukkan
+取り除く|とりのぞく|1|menghilangkan
+補充する|ほじゅうする|3|mengisi kembali
+感じる|かんじる|2|merasakan

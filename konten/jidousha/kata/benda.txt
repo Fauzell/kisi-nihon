@@ -1,0 +1,99 @@
+# bacaan|kanji (boleh kosong)|arti  (bentuk kamus). Diambil dari buku JICA 自動車整備の日本語, daftar kata Kotoba (JB), dan modul SMK; arti ditulis sendiri. PERLU DICEK.
+くるま|車|mobil
+じどうしゃ|自動車|mobil, kendaraan bermotor
+ぶひん|部品|komponen
+こうぐ|工具|perkakas
+どうぐ|道具|alat
+さぎょう|作業|pekerjaan, operasi
+てんけん|点検|pemeriksaan
+せいび|整備|perawatan, servis
+えんじん||mesin
+どあ||pintu
+たいや||ban
+ほいーる||pelek
+ぶれーき||rem
+ばってりー||aki
+らじえーたー||radiator
+くーらんと||cairan pendingin
+おいる||oli
+ふぃるたー||filter
+ぽんぷ||pompa
+ぼると||baut
+なっと||mur
+べると||belt
+わいぱー||wiper
+ほーす||selang
+くらっち||kopling
+ぎあ||gigi
+しゃふと||poros
+せんさー||sensor
+たんく||tangki
+ぱいぷ||pipa
+ぷらぐ||busi
+ふぁん||kipas
+じゃっき||dongkrak
+りふと||lift
+てすたー||tester
+げーじ||alat ukur (gauge)
+ぼでぃ||bodi
+ふれーむ||rangka
+しーと||jok
+めーたー||meter
+ばんぱー||bumper
+ぼんねっと||kap mesin
+はんどる||setir
+ぺだる||pedal
+ればー||tuas
+すいっち||tombol, saklar
+らんぷ||lampu
+ぴすとん||piston
+しりんだー||silinder
+しゃけん|車検|pemeriksaan wajib kendaraan
+ていき|定期|berkala
+ゆあつ|油圧|tekanan oli, hidrolik
+でんあつ|電圧|tegangan listrik
+ねんりょう|燃料|bahan bakar
+くうき|空気|udara
+はいき|排気|gas buang
+しょくばい|触媒|katalis
+れいきゃく|冷却|pendinginan
+じゅんかつ|潤滑|pelumasan
+せいそう|清掃|pembersihan
+えいせい|衛生|kebersihan, kesehatan
+あんぜん|安全|keselamatan
+けいこくとう|警告灯|lampu peringatan
+いち|位置|posisi
+そくてい|測定|pengukuran
+たんし|端子|terminal listrik
+いおん|異音|bunyi tidak wajar
+ずけい|図|gambar, diagram
+ねんしょうしつ|燃焼室|ruang bakar
+ねんしょう|燃焼|pembakaran
+ふんしゃ|噴射|penyemprotan
+おんど|温度|suhu
+すいろ|水路|jalur air
+てきおん|適温|suhu yang sesuai
+せいのう|性能|kinerja
+でんかいえき|電解液|cairan elektrolit
+きりゅうさん|希硫酸|asam sulfat encer
+じゅんど|純度|kemurnian
+ちょくりゅう|直流|arus searah
+こうりゅう|交流|arus bolak-balik
+じょうようしゃ|乗用車|mobil penumpang
+こうあつ|高圧|tekanan tinggi
+ていあつ|低圧|tekanan rendah
+じょうたい|状態|keadaan
+しっけ|湿気|kelembaban
+めもり|目盛り|skala
+すきま|隙間|celah
+あっしゅく|圧縮|kompresi
+ねんど|粘度|kekentalan
+しんどう|振動|getaran
+ゆるみ|緩み|kelonggaran
+こしょう|故障|kerusakan
+まもう|摩耗|keausan
+もくし|目視|pemeriksaan visual
+みぞ|溝|alur
+ていきてき|定期的|secara berkala
+すいそがす|水素ガス|gas hidrogen
+ひ|火|api

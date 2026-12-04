@@ -63,6 +63,7 @@ const MODUL = [
   ['konten/nogyo/modul.json', 'konten/nogyo/istilah.js', 'assets/kosakata-modul-nogyo.js', 'VK_MODUL_NOGYO'],
   ['konten/inshoku/modul.json', 'konten/inshoku/istilah.js', 'assets/kosakata-modul-inshoku.js', 'VK_MODUL_INSHOKU'],
   ['konten/truk/modul.json', 'konten/truk/istilah.js', 'assets/kosakata-modul-truk.js', 'VK_MODUL_TRUK'],
+  ['konten/jidousha/modul.json', 'konten/jidousha/istilah.js', 'assets/kosakata-modul-jidousha.js', 'VK_MODUL_JIDOUSHA'],
   ['konten/kaigo/modul.json', 'konten/kaigo/istilah.js', 'assets/kosakata-modul-kaigo.js', 'VK_MODUL_KAIGO'],
 ];
 for (const [mf, isf, out, nama] of MODUL) {

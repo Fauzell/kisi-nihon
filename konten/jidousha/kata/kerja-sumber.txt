@@ -1,0 +1,85 @@
+気を付ける|きをつける|2|berhati-hati|きいつけ
+戻す|もどす|1|mengembalikan|もどす
+磨く|みがく|1|menggosok, memoles|みがく
+片付ける|かたづける|2|merapikan, membereskan|かたづける
+掃除する|そうじする|3|membersihkan|そうじ
+拭く|ふく|1|mengelap|ふく
+洗う|あらう|1|mencuci|あらう
+洗車する|せんしゃする|3|mencuci mobil|せんしゃ
+替える|かえる|2|mengganti|かえる
+捨てる|すてる|2|membuang|すてる
+冷ます|さます|1|mendinginkan (membiarkan dingin)|さます
+冷やす|ひやす|1|mendinginkan|ひやす
+張る|はる|1|mengencangkan (belt)|はる
+調整する|ちょうせいする|3|menyetel|ちょうせい
+かける|かける|2|menyalakan (mesin), memasang|かけて
+開ける|あける|2|membuka|あける
+閉める|しめる|2|menutup|しめる
+止める|とめる|2|menghentikan|とめる
+取る|とる|1|mengambil|とる
+取り出す|とりだす|1|mengeluarkan|とりだす
+つなぐ|つなぐ|1|menyambung|つなぐ
+外す|はずす|1|melepas|はずす
+点検する|てんけんする|3|memeriksa|てんけん
+入れ替える|いれかえる|2|menukar posisi|いれかえる
+付ける|つける|2|memasang, menempelkan|つける
+組む|くむ|1|merakit|くむ
+分解する|ぶんかいする|3|membongkar|ぶんかい
+ゆるめる|ゆるめる|2|mengendurkan|ゆるめる
+締める|しめる|2|mengencangkan|しめる
+動かす|うごかす|1|menggerakkan|うごかす
+持ち上げる|もちあげる|2|mengangkat|もちあげる
+上げる|あげる|2|menaikkan|あげる
+下ろす|おろす|1|menurunkan|おろす
+下げる|さげる|2|menurunkan|さげる
+削る|けずる|1|mengikis|けずる
+持つ|もつ|1|memegang|もつ
+入れる|いれる|2|memasukkan|いれる
+抜く|ぬく|1|mengeluarkan, mencabut|ぬく
+出す|だす|1|mengeluarkan|だす
+押す|おす|1|mendorong, menekan|おす
+回す|まわす|1|memutar|まわす
+ロックする|ろっくする|3|mengunci|ろっく
+解除する|かいじょする|3|membuka kunci, membatalkan|かいじょ
+触る|さわる|1|menyentuh|さわる
+合わせる|あわせる|2|menyesuaikan|あわせる
+測る|はかる|1|mengukur|はかる
+固定する|こていする|3|memasang tetap|こてい
+置く|おく|1|menaruh|おく
+急ぐ|いそぐ|1|bergegas|いそぐ
+乗る|のる|1|naik, menaiki|のっ
+踏む|ふむ|1|menginjak|ふむ
+確認する|かくにんする|3|memastikan|かくにん
+書く|かく|1|menulis|かく
+交換する|こうかんする|3|mengganti|こうかん
+充電する|じゅうでんする|3|mengisi daya|じゅうでん
+運転する|うんてんする|3|mengemudi|うんてん
+記録する|きろくする|3|mencatat|きろく
+確かめる|たしかめる|2|memastikan|たしかめる
+調べる|しらべる|2|memeriksa, menyelidiki|しらべる
+運ぶ|はこぶ|1|membawa, mengangkut|はこぶ
+使う|つかう|1|memakai|つかう
+守る|まもる|1|melindungi, menaati|まもる
+切る|きる|1|memotong|きる
+吸う|すう|1|menghisap|すう
+送る|おくる|1|mengirim, menyalurkan|おくる
+伝える|つたえる|2|menyampaikan, meneruskan|つたえる
+流れる|ながれる|2|mengalir|ながれる
+減らす|へらす|1|mengurangi|へらす
+支える|ささえる|2|menopang|ささえる
+近づく|ちかづく|1|mendekat|ちかづく
+滑る|すべる|1|licin, tergelincir|すべる
+走る|はしる|1|berlari, melaju|はしる
+終わる|おわる|1|selesai|おわる
+知らせる|しらせる|2|memberi tahu|しらせる
+見る|みる|2|melihat|みる
+座る|すわる|1|duduk|すわ
+汚れる|よごれる|2|menjadi kotor|よごれ
+塗る|ぬる|1|mengoleskan|mengoleskan
+取り付ける|とりつける|2|memasang|memasangkan
+締め付ける|しめつける|2|mengencangkan|mengencangkan
+流す|ながす|1|mengalirkan|mengalirkan
+示す|しめす|1|menunjukkan|menunjukan
+取り除く|とりのぞく|1|menghilangkan|menghilangkan
+補充する|ほじゅうする|3|mengisi kembali|mengisi kembali
+感じる|かんじる|2|merasakan|merasakan

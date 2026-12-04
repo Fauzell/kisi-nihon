@@ -1,0 +1,109 @@
+くるま|車|mobil|車
+じどうしゃ|自動車|mobil, kendaraan bermotor|自動車
+ぶひん|部品|komponen|部品
+こうぐ|工具|perkakas|工具
+どうぐ|道具|alat|道具
+さぎょう|作業|pekerjaan, operasi|作業
+てんけん|点検|pemeriksaan|点検
+せいび|整備|perawatan, servis|整備
+えんじん||mesin|エンジン
+どあ||pintu|ドア
+たいや||ban|タイヤ
+ほいーる||pelek|ホイール
+ぶれーき||rem|ブレーキ
+ばってりー||aki|バッテリ
+らじえーたー||radiator|ラジエ
+くーらんと||cairan pendingin|クーラント
+おいる||oli|オイル
+ふぃるたー||filter|フィルタ
+ぽんぷ||pompa|ポンプ
+ぼると||baut|ボルト
+なっと||mur|ナット
+べると||belt|ベルト
+わいぱー||wiper|ワイパー
+ほーす||selang|ホース
+くらっち||kopling|クラッチ
+ぎあ||gigi|ギア
+しゃふと||poros|シャフト
+せんさー||sensor|センサー
+たんく||tangki|タンク
+ぱいぷ||pipa|パイプ
+ぷらぐ||busi|プラグ
+ふぁん||kipas|ファン
+じゃっき||dongkrak|ジャッキ
+りふと||lift|リフト
+てすたー||tester|テスタ
+げーじ||alat ukur (gauge)|ゲージ
+ぐりーす||gemuk|グリース
+ぼでぃ||bodi|ボディ
+ふれーむ||rangka|フレーム
+しーと||jok|シート
+めーたー||meter|メーター
+ばんぱー||bumper|バンパー
+ぼんねっと||kap mesin|ボンネット
+はんどる||setir|ハンドル
+ぺだる||pedal|ペダル
+ればー||tuas|レバー
+すいっち||tombol, saklar|スイッチ
+らんぷ||lampu|ランプ
+ぴすとん||piston|ピストン
+しりんだー||silinder|シリンダ
+ひゅーず||sekering|ヒューズ
+しゃけん|車検|pemeriksaan wajib kendaraan|車検
+ていき|定期|berkala|定期
+ゆあつ|油圧|tekanan oli, hidrolik|油圧
+あつりょく|圧力|tekanan|圧力
+でんあつ|電圧|tegangan listrik|電圧
+でんりゅう|電流|arus listrik|電流
+ていこう|抵抗|hambatan|抵抗
+ねんりょう|燃料|bahan bakar|燃料
+くうき|空気|udara|空気
+はいき|排気|gas buang|排気
+きゅうき|吸気|isap udara|吸気
+しょくばい|触媒|katalis|触媒
+れいきゃく|冷却|pendinginan|冷却
+じゅんかつ|潤滑|pelumasan|潤滑
+せいそう|清掃|pembersihan|清掃
+えいせい|衛生|kebersihan, kesehatan|衛生
+あんぜん|安全|keselamatan|安全
+けいこくとう|警告灯|lampu peringatan|警告灯
+かじゅう|荷重|beban|荷重
+いち|位置|posisi|posisi|K
+そくてい|測定|pengukuran|pengukuran|K
+がいけい|外径|diameter luar|外径
+ないけい|内径|diameter dalam|内径
+たんし|端子|terminal listrik|terminal|K
+いおん|異音|bunyi tidak wajar|suara berderak|K
+ずけい|図|gambar, diagram|gambar|K
+ねんしょうしつ|燃焼室|ruang bakar|ruang bakar|K
+ねんしょう|燃焼|pembakaran|燃焼
+ふんしゃ|噴射|penyemprotan|injeksi|K
+おんど|温度|suhu|suhu|K
+すいろ|水路|jalur air|jalan / jalur air|K
+てきおん|適温|suhu yang sesuai|suhu yang sesuai|K
+せいのう|性能|kinerja|kinerja|K
+でんかいえき|電解液|cairan elektrolit|elektrolit|K
+きりゅうさん|希硫酸|asam sulfat encer|asam sulfat encer|K
+じゅんど|純度|kemurnian|kemurnian|K
+ちょくりゅう|直流|arus searah|arus searah|K
+こうりゅう|交流|arus bolak-balik|arus bolak-balik|K
+じょうようしゃ|乗用車|mobil penumpang|mobil penumpang|K
+こうあつ|高圧|tekanan tinggi|tekanan tinggi|K
+ていあつ|低圧|tekanan rendah|tekanan rendah|K
+じょうたい|状態|keadaan|keadaan|K
+しっけ|湿気|kelembaban|kelembaban|K
+れっか|劣化|kemunduran, penurunan mutu|kemunduran|K
+めもり|目盛り|skala|skala|K
+すきま|隙間|celah|celah|K
+あっしゅく|圧縮|kompresi|kompresi|K
+ねんど|粘度|kekentalan|kekentalan|K
+しんどう|振動|getaran|getaran|K
+まさつ|摩擦|gesekan|摩擦
+ゆるみ|緩み|kelonggaran|longgar|K
+こしょう|故障|kerusakan|kerusakan|K
+まもう|摩耗|keausan|keausan|K
+もくし|目視|pemeriksaan visual|visual|K
+みぞ|溝|alur|alur|K
+ていきてき|定期的|secara berkala|berkala|K
+すいそがす|水素ガス|gas hidrogen|gas hydrogen|K
+ひ|火|api|api|K
