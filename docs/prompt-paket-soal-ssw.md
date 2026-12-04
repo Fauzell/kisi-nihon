@@ -1,82 +1,65 @@
-# Prompt: paket soal latihan ujian SSW per bidang (dengan gambar aman)
+# Prompt: paket soal latihan ujian SSW per bidang (soal dan gambar dari sumber yang diberikan)
 
-Versi lengkap prompt paket soal, dengan bagian gambar yang sudah diperketat. Tempel ke Claude, isi bagian `[...]`.
-
-Perubahan dari versi sebelumnya: (1) sumber gambar dibatasi ke yang lisensinya benar-benar bebas (Pixabay dan Unsplash bukan CC0, lisensinya khusus dan membatasi), (2) ada urutan sumber dari yang paling aman, (3) bukti lisensi disimpan per gambar, (4) ada prosedur bila ada keberatan, (5) kredit tampil di bawah gambar dan di halaman khusus, bukan hanya di Syarat.
+Tempel ke Claude, isi bagian `[...]`. Versi 5 Des 2026: soal disusun dari butir di sumber, dan gambar diambil dari sumber yang sama (bukan dicari di internet). Gambar internet hanya cadangan.
 
 ```
-Buat paket soal latihan ujian SSW [BIDANG, mis. Pertanian (農業)] di KISI NIHON. Setiap ujian HARUS mengikuti aturan resmi ujiannya.
+Buat paket soal latihan ujian SSW [BIDANG, mis. Pertanian (農業)] di KISI NIHON dari sumber yang saya berikan. Setiap ujian HARUS mengikuti aturan resmi ujiannya.
 
 BAHAN
-- Soal/materi: [nama file yang saya unggah]
+- Soal/materi (sumber soal DAN sumber gambar): [nama file yang saya unggah, PDF atau md]
 - Aturan resmi ujian: [dokumen aturan yang saya lampirkan, atau ringkasannya saya tempel di bawah]
 - Tampilan ujian resmi (opsional): [tangkapan layar atau panduan CBT]
+- Hak atas bahan: [Saya pemilik bahan ini / Saya punya izin memakainya, termasuk gambarnya]. Kalau pernyataan ini kosong, tanya saya dulu sebelum mengambil gambar apa pun.
 
 TAHAP 1: BACA ATURAN DAN PISAHKAN PAKET (wajib sebelum membuat soal)
 - Dari dokumen aturan, tulis: bahasa soal per sesi (Indonesia / Jepang / campuran), jumlah sesi, nama dan isi tiap sesi, jumlah soal per sesi, jenis soal, waktu (total atau per sesi), cara penilaian bila ada.
 - Bahasa ikut aturan per sesi. Soal Jepang wajib furigana + terjemahan Indonesia di kolom t. Soal Indonesia tanpa terjemahan.
-- Sumber bisa berisi lebih dari satu paket. Pisahkan jadi paket sendiri-sendiri (satu file JSON per paket) sesuai penanda di sumber (Paket 1, Set B, nomor soal mulai lagi dari 1, pergantian sesi). Tampilkan daftar paket dan jumlah soalnya. Tidak ada penanda jelas = tanya saya.
+- Baca SELURUH sumber (semua halaman) dan buat peta butir: nomor butir, bagian/paket, jenis (teks, bergambar, hitungan), kunci jawaban menurut sumber. Sumber bisa berisi lebih dari satu paket: pisahkan jadi paket sendiri-sendiri (satu file JSON per paket) sesuai penanda di sumber (Paket 1, Set B, nomor mulai lagi dari 1, pergantian bagian). Tampilkan daftar paket dan jumlah butirnya. Tidak ada penanda jelas = tanya saya.
 - Aturan tidak ada atau tidak jelas = tanya saya. Dilarang menebak atau mengisi dari ingatan.
 - Tampilkan hasil bacaan ini dalam rencana, tunggu "setuju".
 
-TAHAP 2: ATURAN KONTEN
-- Tulis ulang soal dengan kalimat sendiri. Bahan hanya acuan topik dan fakta. Jangan disalin persis. Jangan beri kesan bocoran atau soal asli.
-- Tiap soal punya pembahasan singkat (kolom e).
-- Semua soal ditandai PERLU DICEK. Jangan mengarang fakta. Ragu = tandai. Kunci jawaban sumber yang janggal: koreksi atau buang soalnya, laporkan.
+TAHAP 2: SOAL DISUSUN DARI SUMBER
+- Setiap soal berasal dari tepat satu butir sumber: topik, fakta, dan kunci jawaban mengikuti butir itu. Jangan menambah soal dari ingatan sendiri dan jangan menggabung butir. Asalnya dicatat di field src (mis. "B2 no.5") supaya bisa ditelusuri.
+- Tulis ulang dengan kalimat sendiri. Jangan disalin persis. Jangan beri kesan bocoran atau soal asli.
+- Kunci jawaban sumber yang janggal (tidak ada di pilihan, bertentangan dengan butir lain, salah fakta): jangan diikuti diam-diam. Koreksi hanya bila yakin, tandai di rencana dan laporan; ragu = tanya saya atau buang butirnya.
+- Butir yang tidak bisa dibuat tanpa gambar dan gambarnya tidak bisa dipakai: jadikan soal deskriptif (Tahap 3).
+- Tiap soal punya pembahasan singkat (kolom e). Semua soal ditandai PERLU DICEK. Jangan mengarang fakta.
 - Tujuan tiap sesi terukur (kata kerja Bloom + ukuran), sesuai skill EBLA.
 - Skor hanya jumlah benar dan persen, "bukan skor resmi".
 
-TAHAP 3: SOAL BERGAMBAR ("Gambar ini adalah...") DAN ATURAN ANTI-TAKEDOWN
-Tujuan: tidak ada gambar yang bisa membuat situs kena takedown. Hukum dasarnya: takedown datang dari pemegang hak cipta ke penyedia VPS, domain, atau Google (DMCA, UU Hak Cipta 28/2014). Gambar tanpa lisensi jelas = risiko. Karena itu:
-
-3.1 Daftar dulu soal yang butuh gambar dan apa yang harus terlihat (satu baris per soal, istilah pencarian dalam Inggris).
-
-3.2 Sumber, urut dari paling aman. Berhenti di sumber pertama yang menghasilkan gambar pas:
-   a. Foto milik saya sendiri (saya unggah).
-   b. Domain publik karya pemerintah AS di Wikimedia Commons (USDA, NRCS, NARA, NASA, FWS). Risiko paling rendah.
-   c. Wikimedia Commons berlisensi CC0 atau domain publik lain.
-   d. Wikimedia Commons berlisensi CC BY (atribusi wajib).
-   Dilarang: CC BY-SA, CC BY-NC, CC BY-ND, "all rights reserved", hasil Google/Bing/Pinterest, Google Form dan contoh soal pihak lain, tangkapan layar, gambar AI yang tidak jelas sumbernya, dan Pixabay/Unsplash/Pexels (lisensi khusus, bukan CC0: ada batasan pemakaian dan lisensi bisa berubah). Satu pengecualian: Pixabay/Unsplash/Pexels boleh dipakai hanya bila saya sendiri yang menyetujui per gambar setelah membaca lisensinya.
-
-3.3 Verifikasi lisensi di halaman berkas (bukan hasil pencarian). Salah unggah di Commons itu mungkin, jadi:
-   - Baca halaman berkas: lisensi, pembuat, "Source", dan riwayat berkas. Curiga bila pengunggah bukan pembuatnya dan tanpa sumber, bila ada watermark, atau bila ada tag "possible copyright violation".
-   - Utamakan berkas dari lembaga (pemerintah, museum, universitas) atau yang punya tiket izin (VRT).
-   - Hindari gambar dengan wajah orang yang jelas, logo/merek yang menonjol, karya seni, dan bangunan modern berhak cipta (hak potret, merek dagang, hak arsitek).
-   - Ragu = tolak.
-
-3.4 Bukti per gambar disimpan di docs/kredit-gambar-[bidang].md: nama berkas kita, judul dan URL halaman Commons, pembuat, lisensi (dengan tautan teks lisensi), tanggal diambil, bagian yang diubah (dikecilkan, dikompres, dipotong). Tangkap juga teks lisensi saat diambil.
-
-3.5 Kecocokan: foto harus jelas menunjukkan jawaban. Ambigu, ada tulisan yang membocorkan jawaban, atau ada beberapa objek yang bisa dibaca sebagai jawaban = tolak.
-
-3.6 Format: WebP, lebar maks 560 px, ≤ 40 KB, di web/x/data/img/. Hapus metadata EXIF (lokasi/kamera). Bukan link luar (hotlink bocorkan IP pengguna dan bisa mati).
-
-3.7 Atribusi (wajib untuk CC BY, dilakukan juga untuk semua lisensi): keterangan di bawah gambar (field gc: pembuat, lisensi, "Wikimedia Commons") dan satu halaman Kredit gambar yang memuat judul, pembuat, lisensi bertautan, dan tautan sumber. Tautkan halaman itu dari Syarat dan privasi.
-
-3.8 Kalau mentok: tidak ada gambar yang lolos 3.2 sampai 3.5 = ubah jadi soal deskriptif (tanpa gambar), tandai field gp supaya bisa diisi nanti. Dilarang memaksa gambar yang kurang pas atau kurang jelas lisensinya.
-
-3.9 Unduhan diblokir atau dibatasi laju = laporkan dan lanjut dengan soal deskriptif. Jangan mengarang gambar dan jangan menggambar ulang dari gambar orang lain.
-
-3.10 Prosedur keberatan (cantumkan di Syarat dan privasi, kontak lewat formulir Saran dan masukan): ada keberatan dari pemilik gambar = hapus berkas di web/x/data/img/, hapus g/ga/gc di soal (kembalikan gp), build, deploy, catat di kredit. Targetnya selesai dalam 24 jam.
+TAHAP 3: SOAL BERGAMBAR, GAMBAR DIAMBIL DARI SUMBER
+3.1 Dari peta butir (Tahap 1), daftar butir yang bergambar: nomor, apa yang harus terlihat, halaman sumber.
+3.2 Ambil gambar dari sumber itu sendiri, bukan dari internet:
+   - PDF: ekstrak gambar tersemat (pdfimages -all) atau render halaman (pdftoppm -r 150) lalu potong (crop) tepat di area gambar butir itu. Potong hanya gambar objeknya: jangan ikut nomor soal, pilihan jawaban, atau tulisan yang membocorkan jawaban.
+   - md: ambil berkas gambar yang dirujuk.
+   - Cocokkan gambar dengan nomor butir dengan MELIHAT gambarnya (jangan hanya menebak dari urutan). Soal bergambar bisa berupa satu gambar atau beberapa gambar sebagai pilihan: perlakukan pilihan bergambar sebagai gambar per pilihan atau satu gambar bernomor, sesuai yang cocok dengan mesin.
+3.3 Kecocokan: gambar harus jelas menunjukkan jawabannya. Buram, terpotong, ambigu, atau beberapa objek yang bisa dibaca sebagai jawaban = jangan dipakai, jadikan soal deskriptif.
+3.4 Watermark, logo, atau hak cipta yang menempel di gambar: JANGAN dihapus, dikaburkan, atau dipotong untuk menghilangkannya (itu menghindari penandaan pemilik dan bisa jadi pelanggaran). Bila gambar bertanda: laporkan (nomor butir, jenis tanda) dan tunggu keputusan saya per gambar. Bila tanda bisa disingkirkan hanya dengan memotong area itu sepenuhnya dari komposisi gambar, jangan lakukan; jadikan soal deskriptif.
+3.5 Format: WebP, lebar maks 560 px, ≤ 40 KB, di web/x/data/img/, nama <paket>-<no>.webp. Hapus metadata. Bukan link luar.
+3.6 Pencatatan asal: docs/kredit-gambar-[bidang].md (berkas kita, nama sumber, halaman dan nomor butir, tanggal diambil, bagian yang diubah: dipotong, dikecilkan, dikompres) dan pernyataan hak dari saya. Keterangan di bawah gambar (field gc): "Sumber: [nama bahan]". Tambah baris di halaman Kredit (bagian "Gambar dan hak cipta" di Syarat, atribut data-kredit); npm run tes gagal bila ada gambar tanpa kredit.
+3.7 Cadangan bila gambar sumber tidak bisa dipakai: cari di Wikimedia Commons (hanya domain publik, CC0, CC BY; verifikasi lisensi di halaman berkas; python3 tools/gambar-commons.py bila ada). Dilarang Google/Pinterest dan gambar dari contoh soal pihak lain di luar sumber yang saya beri. Dari sesi cloud, Commons sering dibatasi laju; jangan memaksa.
+3.8 Tidak ada gambar yang lolos 3.2 sampai 3.7 = soal deskriptif, tandai field gp supaya bisa diisi nanti. Jangan memaksa gambar yang kurang pas.
+3.9 Prosedur keberatan (di Syarat dan privasi): ada keberatan dari pemilik gambar = hapus berkas di web/x/data/img/, hapus g/ga/gc di soal (kembalikan gp), build, deploy, catat di kredit; target 24 jam.
 
 TAHAP 4: TEKNIS
-- Pakai mesin Simulasi yang ada (web/x/app.js, data web/x/data/*.json, format {"n","s":[[{q,o,a,e,t}]]}). Field gambar g/ga/gc dan tampilannya sudah ada (qg() di app.js). Jangan bikin UI baru. Tampilan ujian ikut Simulasi JFT (kepala timer, kartu soal, laci nomor, tinjau jawaban, tanpa umpan benar/salah saat ujian), kecuali aturan resmi atau tampilan CBT yang saya lampirkan menyatakan lain.
+- Pakai mesin Simulasi yang ada (web/x/app.js, data web/x/data/*.json, format {"n","s":[[{q,o,a,e,t,g,ga,gc,src}]]}). Field gambar g/ga/gc sudah didukung (qg() di app.js). Jangan bikin UI baru. Tampilan ujian ikut Simulasi JFT (kepala timer, kartu soal, laci nomor, tinjau jawaban, tanpa umpan benar/salah saat ujian), kecuali aturan resmi atau tampilan CBT yang saya lampirkan menyatakan lain.
 - Sesi, waktu, dan label bahasa fleksibel per paket sesuai Tahap 1. Paket JFT dan Demo tidak boleh berubah.
 - CSP sudah img-src 'self'. Bila diubah, netlify.toml dan deploy/vps/kisi-headers.conf harus sama.
-- Paket masuk web/x/data/index.json dengan "bidang":"[kode]". Pintu masuk dari menu Latihan, ikon papan klip.
-- Kode akses ssw:[kode]. Uji coba: [gratis | berbayar].
+- Paket masuk web/x/data/index.json dengan "bidang":"[kode]". Pintu masuk: satu baris bidang di halaman Latihan (VK_SSW_UJIAN di web/index.html), isi akses ssw:[kode].
+- Uji coba: [gratis | berbayar (tanpa "gratis" di index.json)]. Bila berbayar dan perlu dikunci server: tandai "srv":1 dan kirim ke soal_paket (tools/seed-soal.mjs, produk ssw:[kode]).
 - Teks antarmuka baru masuk KAMUS (ID/日本語/EN), gaya copywriting-apple.
-- Alat bantu gambar: python3 tools/gambar-commons.py cari "<kata kunci>" lalu ambil "File:<judul>" <nama> "<alt>". Alat itu hanya menerima CC0, domain publik, dan CC BY. Tetap lakukan verifikasi 3.3 sebelum memakai hasilnya.
 
 CARA KERJA
-1. Mode rencana dulu. Tampilkan struktur ujian, daftar paket, daftar soal bergambar, dan foto terpilih beserta lisensi dan tautan halaman berkasnya. Tunggu "setuju".
+1. Mode rencana dulu. Tampilkan: struktur ujian, peta butir dan daftar paket, daftar butir bergambar dengan gambar terpilih (lihat hasil potongan), butir yang berwatermark, kunci sumber yang janggal. Tunggu "setuju".
 2. Kerjakan di cabang dev. Jangan gabung ke main sebelum saya bilang "gabung".
-3. Uji: npm run build, Playwright 390 dan 1280, gambar tampil (naturalWidth > 0), kredit tampil, struktur sesi sesuai aturan, paket JFT dan Demo tidak berubah.
-4. Laporan maksimal 10 baris: paket jadi, soal diubah jadi deskriptif, gambar dan lisensinya, PERLU DICEK.
+3. Uji: npm run tes, npm run build, Playwright 390 dan 1280: gambar tampil (naturalWidth > 0), kredit tampil, struktur sesi sesuai aturan, paket JFT dan Demo tidak berubah.
+4. Laporan maksimal 10 baris: paket jadi, jumlah soal per paket, soal bergambar dan asal gambarnya, soal yang dijadikan deskriptif, kunci sumber yang dikoreksi, PERLU DICEK.
 
 Skill: evidence-based-learning-architect, copywriting-apple, humanizer, caveman. Jangan simpan rahasia di repo.
 ```
 
 ## Catatan jujur
-- Tidak ada cara menjamin 100% bebas takedown. Yang bisa dilakukan: sumber paling aman, bukti tersimpan, atribusi benar, dan prosedur hapus cepat. Kalau semuanya dilakukan, risiko praktis sangat kecil.
-- Dari sesi Claude di cloud, hanya Wikimedia Commons yang terjangkau (Pixabay, Unsplash, Flickr diblokir). Unduhan juga dibatasi laju, jadi pencarian lambat dan sering hanya sebagian soal yang dapat gambar. Sisanya tetap deskriptif.
-- Halaman Kredit gambar dan prosedur keberatan di Syarat dan privasi belum ada di situs. Prompt ini memintanya saat paket berikutnya dibuat. Teks hukumnya PERLU DICEK ahli hukum.
+- **Gambar dari sumber berisiko takedown bila pemegang haknya pihak lain.** Sumber soal yang berwatermark (mis. berkas "WM") hampir pasti punya pemilik. Mengunduhnya secara sah tidak sama dengan boleh menayangkannya di situs sendiri. Pernyataan hak di bagian BAHAN sengaja diwajibkan. Paling aman: izin tertulis dari pembuat sumber.
+- Prompt melarang menghapus atau memotong watermark. Itu menghindari penandaan pemilik dan menambah risiko, bukan mengurangi.
+- Bila sumber punya soal dengan gambar sebagai pilihan jawaban (a, b, c berupa gambar), mesin Simulasi sekarang hanya menampilkan satu gambar per soal di atas pertanyaan. Pilihan bergambar perlu satu gambar gabungan bernomor, atau diubah jadi deskriptif.
+- Halaman Kredit gambar dan prosedur keberatan sudah ada di Syarat dan privasi (teksnya PERLU DICEK ahli hukum).
