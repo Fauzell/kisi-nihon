@@ -24,6 +24,7 @@ const MODUL = [
   ['konten/truk/modul.json', 'konten/truk/istilah.js', 'VK_MODUL_TRUK', '自動車運送業', 'ssw:truk'],
   ['konten/jidousha/modul.json', 'konten/jidousha/istilah.js', 'VK_MODUL_JIDOUSHA', '自動車整備', 'ssw:jidousha'],
   ['konten/kaigo/modul.json', 'konten/kaigo/istilah.js', 'VK_MODUL_KAIGO', '介護', 'ssw:kaigo'],
+  ['konten/manufaktur/modul.json', 'konten/manufaktur/istilah.js', 'VK_MODUL_MANUFAKTUR', '工業製品製造業', 'ssw:manufaktur'],
 ];
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'kisi-seed-'));
 const baris = [];

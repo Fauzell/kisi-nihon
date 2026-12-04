@@ -1,0 +1,1046 @@
+{
+ "_catatan": "Modul 工業製品製造業 · Manufaktur, 4 buku, dibuat 4 Des 2026 dengan skill EBLA. Acuan: slide METI Penerimaan Pekerja Berketerampilan Spesifik di Industri Manufaktur (Sep 2023) dan lampiran ujian 飲食料品製造業 (contoh nyaris celaka dan 5S, berlaku juga di pabrik manufaktur); kalimat dan soal ditulis sendiri. Furigana: 漢字{かな}. PERLU DICEK (fakta, bahasa Jepang) oleh praktisi manufaktur dan penutur Jepang.",
+ "bidang": "工業製品製造業",
+ "nama": "Manufaktur",
+ "buku": {
+  "A": [
+   "仕事の種類",
+   "Jenis pekerjaan manufaktur"
+  ],
+  "B": [
+   "試験と資格",
+   "Ujian dan izin tinggal"
+  ],
+  "C": [
+   "ヒヤリ・ハット",
+   "Nyaris celaka"
+  ],
+  "D": [
+   "整理整頓と清掃",
+   "Merapikan dan membersihkan pabrik"
+  ]
+ },
+ "pilot": [
+  "A1"
+ ],
+ "bab": [
+  {
+   "kode": "A1",
+   "judul": "Tiga bidang pekerjaan manufaktur",
+   "tujuan": "Kamu bisa menyebut 3 bidang manufaktur SSW dengan nama Jepangnya dan memberi 1 contoh pekerjaan tiap bidang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Tiga bidang pekerjaan manufaktur",
+     "tujuan": "Kamu bisa menyebut 3 bidang manufaktur SSW dengan nama Jepangnya dan memberi 1 contoh pekerjaan tiap bidang (tuntas ≥ 80%).",
+     "istilah": [
+      "製造業",
+      "機械金属加工",
+      "電気電子機器組立て",
+      "金属表面処理",
+      "区分",
+      "技能"
+     ],
+     "poin": [
+      "Manufaktur SSW dibagi **3 区分{くぶん}**: **機械金属加工{きかいきんぞくかこう}**, **電気電子機器組立{でんきでんしききくみた}て**, dan **金属表面処理{きんぞくひょうめんしょり}**.",
+      "Tiap 区分{くぶん} punya daftar pekerjaan sendiri. Ujian **技能{ぎのう}** juga dipilih per pekerjaan.",
+      "Pilih satu 区分{くぶん} dulu, lalu pelajari kata kerja di pekerjaan itu."
+     ],
+     "situasi": {
+      "tanya": "Kamu ingin memasang papan sirkuit di pabrik. Masuk 区分{くぶん} yang mana?",
+      "jawab": "電気電子機器組立{でんきでんしききくみた}て",
+      "alasan": "Pekerjaan papan sirkuit dan peralatan elektronik masuk perakitan alat listrik dan elektronik."
+     },
+     "cek": [
+      {
+       "q": "SSW manufaktur dibagi menjadi tiga 区分{くぶん}.",
+       "a": true,
+       "why": "Pemesinan dan pengolahan logam, perakitan listrik dan elektronik, perawatan permukaan logam."
+      },
+      {
+       "q": "金属表面処理{きんぞくひょうめんしょり}は、機械{きかい}を組{く}み立{た}てる仕事{しごと}です。",
+       "a": false,
+       "why": "金属表面処理{きんぞくひょうめんしょり} adalah perawatan permukaan logam, misalnya galvanisasi."
+      },
+      {
+       "q": "機械金属加工{きかいきんぞくかこう}は金属{きんぞく}を加工{かこう}する区分{くぶん}です。",
+       "a": true,
+       "why": "加工{かこう} berarti mengolah, jadi 機械金属加工{きかいきんぞくかこう} mengolah logam dengan mesin."
+      }
+     ],
+     "ringkas": [
+      "Manufaktur SSW punya 3 区分{くぶん}.",
+      "機械金属加工{きかいきんぞくかこう} · 電気電子機器組立{でんきでんしききくみた}て · 金属表面処理{きんぞくひょうめんしょり}.",
+      "Ujian dan pekerjaan dipilih per 区分{くぶん}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A2",
+   "judul": "Mengolah logam: cor, tempa, bubut",
+   "tujuan": "Kamu bisa mencocokkan 5 nama pekerjaan logam (pengecoran, penempaan, pengecoran cetak tekan, permesinan, pekerjaan besi) dengan arti Indonesianya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Mengolah logam: cor, tempa, bubut",
+     "tujuan": "Kamu bisa mencocokkan 5 nama pekerjaan logam (pengecoran, penempaan, pengecoran cetak tekan, permesinan, pekerjaan besi) dengan arti Indonesianya (tuntas ≥ 80%).",
+     "istilah": [
+      "鋳造",
+      "鍛造",
+      "ダイカスト",
+      "機械加工",
+      "鉄工",
+      "金属"
+     ],
+     "poin": [
+      "**鋳造{ちゅうぞう}** menuang logam cair ke cetakan. **ダイカスト** menekan logam cair ke cetakan baja.",
+      "**鍛造{たんぞう}** menempa logam yang dipanaskan. **機械加工{きかいかこう}** mengikis logam dengan mesin.",
+      "**鉄工{てっこう}** mengerjakan baja untuk konstruksi dan rangka."
+     ],
+     "situasi": {
+      "tanya": "Logam cair dituang ke cetakan pasir. Pekerjaan apa ini?",
+      "jawab": "鋳造{ちゅうぞう}です",
+      "alasan": "Menuang logam cair ke cetakan adalah 鋳造{ちゅうぞう}."
+     },
+     "cek": [
+      {
+       "q": "鋳造{ちゅうぞう}は、金属{きんぞく}を型{かた}に流{なが}して作{つく}ります。",
+       "a": true,
+       "why": "Logam cair dituang ke cetakan."
+      },
+      {
+       "q": "鍛造{たんぞう}は、金属{きんぞく}を溶{と}かして型{かた}に入{はい}れる仕事{しごと}です。",
+       "a": false,
+       "why": "鍛造{たんぞう} menempa logam, bukan menuang. Yang menuang adalah 鋳造{ちゅうぞう}."
+      },
+      {
+       "q": "機械加工{きかいかこう}は、機械{きかい}で金属{きんぞく}を削{けず}る仕事{しごと}です。",
+       "a": true,
+       "why": "Itu arti permesinan."
+      }
+     ],
+     "ringkas": [
+      "鋳造{ちゅうぞう} = cor, 鍛造{たんぞう} = tempa.",
+      "ダイカスト = cor cetak tekan.",
+      "機械加工{きかいかこう} = permesinan, 鉄工{てっこう} = pekerjaan besi."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A3",
+   "judul": "Lembaran logam, finishing, las, cat",
+   "tujuan": "Kamu bisa menyebut arti 6 pekerjaan logam lain (pengolahan stamping, lembaran logam, finishing, pengelasan, pengecatan, pencetakan plastik) dalam bahasa Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Lembaran logam, finishing, las, cat",
+     "tujuan": "Kamu bisa menyebut arti 6 pekerjaan logam lain (pengolahan stamping, lembaran logam, finishing, pengelasan, pengecatan, pencetakan plastik) dalam bahasa Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "金属プレス加工",
+      "工場板金",
+      "仕上げ",
+      "溶接",
+      "塗装",
+      "プラスチック成形"
+     ],
+     "poin": [
+      "**金属{きんぞく}プレス加工{かこう}** menekan pelat dengan cetakan. **工場板金{こうじょうばんきん}** membengkok dan memotong pelat.",
+      "**溶接{ようせつ}** menyambung logam. **塗装{とそう}** melapisi permukaan dengan cat. **仕上{しあ}げ** merapikan hasil akhir.",
+      "**プラスチック成形{せいけい}** membentuk plastik cair dengan cetakan."
+     ],
+     "situasi": {
+      "tanya": "Dua pelat besi perlu disambung. Pekerjaan apa yang dipakai?",
+      "jawab": "溶接{ようせつ}です",
+      "alasan": "Menyambung logam adalah 溶接{ようせつ}."
+     },
+     "cek": [
+      {
+       "q": "溶接{ようせつ}は金属{きんぞく}をつなぐ仕事{しごと}です。",
+       "a": true,
+       "why": "接{せつ} berarti menyambung."
+      },
+      {
+       "q": "塗装{とそう}は金属{きんぞく}を削{けず}る仕事{しごと}です。",
+       "a": false,
+       "why": "塗装{とそう} adalah mengecat. Yang mengikis adalah 機械加工{きかいかこう}."
+      },
+      {
+       "q": "プラスチック成形{せいけい}は、プラスチックを型{かた}で形{かたち}にします。",
+       "a": true,
+       "why": "成形{せいけい} berarti membentuk."
+      }
+     ],
+     "ringkas": [
+      "金属{きんぞく}プレス加工{かこう} · 工場板金{こうじょうばんきん} = bentuk pelat.",
+      "溶接{ようせつ} = las, 塗装{とそう} = cat, 仕上{しあ}げ = finishing.",
+      "プラスチック成形{せいけい} = cetak plastik."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A4",
+   "judul": "Merakit alat listrik dan elektronik",
+   "tujuan": "Kamu bisa menjelaskan 4 pekerjaan perakitan (alat listrik, peralatan elektronik, papan kabel cetak, pengemasan industri) dengan satu kalimat Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Merakit alat listrik dan elektronik",
+     "tujuan": "Kamu bisa menjelaskan 4 pekerjaan perakitan (alat listrik, peralatan elektronik, papan kabel cetak, pengemasan industri) dengan satu kalimat Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "電気機器組立て",
+      "電子機器組立て",
+      "プリント配線板製造",
+      "工業包装",
+      "部品",
+      "組立て"
+     ],
+     "poin": [
+      "**電気機器組立{でんききくみた}て** dan **電子機器組立{でんしききくみた}て** sama-sama merakit, bedanya listrik atau elektronik.",
+      "**プリント配線板製造{はいせんばんせいぞう}** membuat papan sirkuit tempat **部品{ぶひん}** dipasang.",
+      "**工業包装{こうぎょうほうそう}** mengemas produk industri supaya aman dikirim."
+     ],
+     "situasi": {
+      "tanya": "Kamu memasang komponen di papan sirkuit. Pekerjaan apa yang paling dekat?",
+      "jawab": "電子機器組立{でんしききくみた}てです",
+      "alasan": "Memasang komponen kecil di papan adalah perakitan peralatan elektronik."
+     },
+     "cek": [
+      {
+       "q": "プリント配線{せん}板{いた}は、電子部品{ぶひん}をのせる板{いた}です。",
+       "a": true,
+       "why": "Papan kabel cetak adalah dasar pemasangan komponen elektronik."
+      },
+      {
+       "q": "工業包装{こうぎょうほうそう}は、機械{きかい}を組{く}み立{た}てる仕事{しごと}です。",
+       "a": false,
+       "why": "工業包装{こうぎょうほうそう} adalah pengemasan, bukan perakitan."
+      },
+      {
+       "q": "組立{くみた}ては、部品{ぶひん}を組{く}み合{あ}わせて作{つく}ることです。",
+       "a": true,
+       "why": "組立{くみた}て berarti merakit komponen."
+      }
+     ],
+     "ringkas": [
+      "電気機器組立{でんききくみた}て = alat listrik, 電子機器組立{でんしききくみた}て = elektronik.",
+      "プリント配線板製造{はいせんばんせいぞう} = papan sirkuit.",
+      "工業包装{こうぎょうほうそう} = kemas industri."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A5",
+   "judul": "Merawat permukaan logam",
+   "tujuan": "Kamu bisa menyebut 2 pekerjaan perawatan permukaan logam (galvanisasi, anodisasi aluminium) dan tujuannya dalam bahasa Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Merawat permukaan logam",
+     "tujuan": "Kamu bisa menyebut 2 pekerjaan perawatan permukaan logam (galvanisasi, anodisasi aluminium) dan tujuannya dalam bahasa Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "めっき",
+      "アルミニウム陽極酸化処理",
+      "表面",
+      "処理"
+     ],
+     "poin": [
+      "**めっき** melapisi logam dengan lapisan tipis logam lain, misalnya supaya tahan **さび**.",
+      "**アルミニウム陽極酸化処理{ようきょくさんかしょり}** membuat lapisan oksida di aluminium supaya keras dan awet.",
+      "Dua pekerjaan ini sama-sama merawat **表面{ひょうめん}**, bukan membentuk logam."
+     ],
+     "situasi": {
+      "tanya": "Besi dilapisi seng supaya tidak berkarat. Pekerjaan apa ini?",
+      "jawab": "めっきです",
+      "alasan": "Melapisi logam supaya tahan karat adalah めっき (galvanisasi)."
+     },
+     "cek": [
+      {
+       "q": "めっきは、金属{きんぞく}の表面{ひょうめん}を守{まも}る処理{しょり}です。",
+       "a": true,
+       "why": "Lapisan tipis melindungi permukaan."
+      },
+      {
+       "q": "アルミニウム陽極酸化処理{ようきょくさんかしょり}は、鉄{てつ}を溶接{ようせつ}する仕事{しごと}です。",
+       "a": false,
+       "why": "Itu perawatan permukaan aluminium, bukan pengelasan."
+      },
+      {
+       "q": "金属表面処理{きんぞくひょうめんしょり}は、金属{きんぞく}の形{かたち}を作{つく}る仕事{しごと}です。",
+       "a": false,
+       "why": "Pekerjaan ini merawat permukaan, bukan membentuk."
+      }
+     ],
+     "ringkas": [
+      "めっき = pelapisan, tahan さび.",
+      "アルミニウム陽極酸化処理{ようきょくさんかしょり} = anodisasi.",
+      "Keduanya merawat 表面{ひょうめん}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B1",
+   "judul": "Tingkat 1 dan tingkat 2",
+   "tujuan": "Kamu bisa menyebut 3 beda antara 特定技能 tingkat 1 dan tingkat 2 (masa tinggal, keluarga, ujian bahasa) dalam bahasa Jepang atau Indonesia (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Tingkat 1 dan tingkat 2",
+     "tujuan": "Kamu bisa menyebut 3 beda antara 特定技能 tingkat 1 dan tingkat 2 (masa tinggal, keluarga, ujian bahasa) dalam bahasa Jepang atau Indonesia (tuntas ≥ 80%).",
+     "istilah": [
+      "特定技能",
+      "一号",
+      "二号",
+      "在留資格",
+      "受入れ機関",
+      "家族"
+     ],
+     "poin": [
+      "**一号{いちごう}**: tinggal paling lama 5 tahun, tidak boleh membawa **家族{かぞく}**, harus lulus ujian keterampilan dan bahasa.",
+      "**二号{にごう}**: masa tinggal diperpanjang tanpa batas, **家族{かぞく}** boleh ikut bila memenuhi syarat, ujian bahasa pada dasarnya tidak diperlukan.",
+      "Dengan **一号{いちごう}** ada **受入{うけい}れ機関{きかん}** yang mendukung. Dengan **二号{にごう}** tidak."
+     ],
+     "situasi": {
+      "tanya": "Temanmu ingin membawa istri dan anak ke Jepang. Tingkat mana yang memungkinkan?",
+      "jawab": "二号{にごう}です",
+      "alasan": "Membawa keluarga pada dasarnya hanya boleh di tingkat 2 bila syarat terpenuhi."
+     },
+     "cek": [
+      {
+       "q": "一号{いちごう}は、家族{かぞく}を連{つ}れて行{い}くことができません。",
+       "a": true,
+       "why": "Pada tingkat 1 keluarga pada dasarnya tidak boleh ikut."
+      },
+      {
+       "q": "二号{にごう}は、在留期間{ざいりゅうきかん}の上限{じょうげん}が五年{ねん}です。",
+       "a": false,
+       "why": "Tingkat 2 diperpanjang tanpa batas. Batas 5 tahun adalah tingkat 1."
+      },
+      {
+       "q": "在留資格{ざいりゅうしかく}は、日本{にほん}に住{す}むための資格{しかく}です。",
+       "a": true,
+       "why": "在留資格{ざいりゅうしかく} adalah status izin tinggal."
+      }
+     ],
+     "ringkas": [
+      "一号{いちごう} = maks. 5 tahun, tanpa 家族{かぞく}.",
+      "二号{にごう} = tanpa batas, 家族{かぞく} boleh.",
+      "一号{いちごう} didukung 受入{うけい}れ機関{きかん}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B2",
+   "judul": "Ujian keterampilan: teori dan praktik",
+   "tujuan": "Kamu bisa menyebut isi ujian teori dan praktik manufaktur dan batas kelulusannya (65% dan 60%) dengan kata Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Ujian keterampilan: teori dan praktik",
+     "tujuan": "Kamu bisa menyebut isi ujian teori dan praktik manufaktur dan batas kelulusannya (65% dan 60%) dengan kata Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "技能測定試験",
+      "学科試験",
+      "実技試験",
+      "合格",
+      "正答率",
+      "問題"
+     ],
+     "poin": [
+      "Ujian **学科試験{がっかしけん}** berisi pernyataan yang dijawab benar (○) atau salah (×). **実技試験{じつぎしけん}** memintamu membaca materi proses kerja lalu memilih jawaban.",
+      "Batas **合格{ごうかく}**: teori **正答率{せいとうりつ}** 65% atau lebih, praktik 60% atau lebih. Total waktu 80 menit.",
+      "Pilih satu pekerjaan dari 19 pilihan. Soal umum kategori ditambah soal pilihan pekerjaan itu."
+     ],
+     "situasi": {
+      "tanya": "Kamu menjawab benar 18 dari 30 soal teori. Lulus?",
+      "jawab": "いいえ、六十{ろくじゅう}パーセントなので足{あし}りません",
+      "alasan": "18 dari 30 adalah 60%. Batas teori 65%, jadi belum lulus."
+     },
+     "cek": [
+      {
+       "q": "学科試験{がっかしけん}は、正{ただ}しいか誤{あやま}りかを選{えら}ぶ問題{もんだい}です。",
+       "a": true,
+       "why": "Itu bentuk soal teori."
+      },
+      {
+       "q": "実技試験{じつぎしけん}の合格{ごうかく}は、六十{ろくじゅう}パーセント以上{あ}です。",
+       "a": true,
+       "why": "Batas lulus praktik adalah 60% atau lebih."
+      },
+      {
+       "q": "試験{しけん}時{とき}間{あいだ}は、学科{がっか}と実技{じつぎ}で合{あ}わせて三{さん}十分{ぶん}です。",
+       "a": false,
+       "why": "Total waktu 80 menit."
+      }
+     ],
+     "ringkas": [
+      "学科試験{がっかしけん}: ○ atau ×, lulus ≥ 65%.",
+      "実技試験{じつぎしけん}: baca materi, pilih, lulus ≥ 60%.",
+      "Total 80 menit, 19 pilihan pekerjaan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B3",
+   "judul": "Ujian bahasa Jepang",
+   "tujuan": "Kamu bisa menyebut 2 ujian bahasa Jepang yang diterima (JFT-Basic dan JLPT N4) dan 1 syarat bebas ujian dalam bahasa Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Ujian bahasa Jepang",
+     "tujuan": "Kamu bisa menyebut 2 ujian bahasa Jepang yang diterima (JFT-Basic dan JLPT N4) dan 1 syarat bebas ujian dalam bahasa Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "日本語",
+      "JFT-Basic",
+      "JLPT",
+      "免除",
+      "基準",
+      "日常会話"
+     ],
+     "poin": [
+      "Standarnya: bisa **日常会話{にちじょうかいわ}** dan paham bahasa untuk bekerja, setara A2.",
+      "Ujian yang diterima: **JFT-Basic** atau **JLPT** N4 ke atas.",
+      "Peserta yang lulus Pelatihan Teknis Magang tingkat 2 mendapat **免除{めんじょ}** ujian bahasa dan ujian keterampilan."
+     ],
+     "situasi": {
+      "tanya": "Kamu lulus JLPT N3. Bahasa Jepangmu cukup untuk syarat SSW?",
+      "jawab": "はい、N4以上{あ}なので大{おお}丈夫{じょうぶ}です",
+      "alasan": "JLPT N4 atau lebih tinggi diterima sebagai bukti."
+     },
+     "cek": [
+      {
+       "q": "JFT-Basicは、日本語{にほんご}の試験{しけん}です。",
+       "a": true,
+       "why": "Itu ujian bahasa Jepang dasar."
+      },
+      {
+       "q": "JLPTはN3だけ使{つか}えます。",
+       "a": false,
+       "why": "N4 atau lebih tinggi bisa dipakai."
+      },
+      {
+       "q": "技能{ぎのう}実習二号{にごう}を終{お}えた人{ひと}は、日本語{にほんご}試験{しけん}が免除{めんじょ}されます。",
+       "a": true,
+       "why": "Sudah lulus Pelatihan Teknis Magang (ii) berarti dibebaskan."
+      }
+     ],
+     "ringkas": [
+      "Standar bahasa: setara A2.",
+      "JFT-Basic atau JLPT N4+.",
+      "免除{めんじょ} bagi lulusan magang tingkat 2."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B4",
+   "judul": "Dari lulus ujian sampai bekerja",
+   "tujuan": "Kamu bisa menyebut 5 langkah dari lulus ujian sampai mulai bekerja, memakai kata Jepang bila ada (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Dari lulus ujian sampai bekerja",
+     "tujuan": "Kamu bisa menyebut 5 langkah dari lulus ujian sampai mulai bekerja, memakai kata Jepang bila ada (tuntas ≥ 80%).",
+     "istilah": [
+      "雇用契約",
+      "在留資格認定証明書",
+      "ビザ",
+      "健康診断",
+      "入国",
+      "給料"
+     ],
+     "poin": [
+      "Alur: lulus ujian, **雇用契約{こようけいやく}** dengan perusahaan, ajukan **在留資格認定証明書{ざいりゅうしかくにんていしょうめいしょ}**, ambil **ビザ**, **入国{にゅうこく}**.",
+      "Sebelum bekerja: ikut **健康診断{けんこうしんだん}** dan orientasi hidup dari organisasi penerima.",
+      "Setelah tiba: daftar penduduk, buka rekening bank untuk **給料{きゅうりょう}**."
+     ],
+     "situasi": {
+      "tanya": "Kamu sudah lulus ujian dan punya kontrak. Apa yang diajukan perusahaan?",
+      "jawab": "在留資格認定証明書{ざいりゅうしかくにんていしょうめいしょ}です",
+      "alasan": "Setelah kontrak, perusahaan mengajukan Certificate of Eligibility ke imigrasi."
+     },
+     "cek": [
+      {
+       "q": "ビザは、在留資格認定証明書{ざいりゅうしかくにんていしょうめいしょ}を大使館{たいしかん}に出{で}してもらいます。",
+       "a": true,
+       "why": "Certificate dibawa ke kedutaan untuk mengajukan visa."
+      },
+      {
+       "q": "雇用契約{こようけいやく}の前{まえ}に入国{にゅうこく}します。",
+       "a": false,
+       "why": "Urutannya kontrak kerja dulu, lalu pengajuan, visa, masuk negara."
+      },
+      {
+       "q": "給料{きゅうりょう}は銀行口座{ぎんこうこうざ}に入{はい}ります。",
+       "a": true,
+       "why": "Slide menyebut pembukaan rekening bank untuk pembayaran gaji."
+      }
+     ],
+     "ringkas": [
+      "契約{けいやく} → 認定証明書{か} → ビザ → 入国{にゅうこく}.",
+      "Periksa 健康診断{けんこうしんだん} sebelum bekerja.",
+      "Buka rekening untuk 給料{きゅうりょう}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B5",
+   "judul": "Naik ke tingkat 2",
+   "tujuan": "Kamu bisa menyebut 2 jalur menuju tingkat 2 dan syarat 3 tahun pengalaman dalam bahasa Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Naik ke tingkat 2",
+     "tujuan": "Kamu bisa menyebut 2 jalur menuju tingkat 2 dan syarat 3 tahun pengalaman dalam bahasa Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "実務経験",
+      "ビジネス・キャリア検定",
+      "技能検定",
+      "在留期間",
+      "更新",
+      "指導"
+     ],
+     "poin": [
+      "Dua jalur ke **二号{にごう}**: ujian evaluasi tingkat 2, atau sertifikasi **技能検定{ぎのうけんてい}** tingkat 1.",
+      "Dua-duanya butuh **実務経験{じつむけいけん}** minimal 3 tahun di pabrik perusahaan yang berbasis di Jepang.",
+      "Pekerja tingkat 2 bisa **指導{しどう}** rekan kerja dan memperpanjang **在留期間{ざいりゅうきかん}** tanpa batas."
+     ],
+     "situasi": {
+      "tanya": "Kamu sudah bekerja 2 tahun. Boleh mendaftar ujian tingkat 2?",
+      "jawab": "まだです、三{さん}年{ねん}の実務経験{じつむけいけん}が必要{ひつよう}です",
+      "alasan": "Syaratnya pengalaman praktis minimal 3 tahun."
+     },
+     "cek": [
+      {
+       "q": "二号{にごう}に進{すす}むには、三{さん}年{ねん}以上{あ}の実務経験{じつむけいけん}が必要{ひつよう}です。",
+       "a": true,
+       "why": "Kedua jalur butuh pengalaman 3 tahun."
+      },
+      {
+       "q": "二号{にごう}の在留期間{ざいりゅうきかん}は、更新{こうしん}できません。",
+       "a": false,
+       "why": "Bisa diperpanjang tanpa batas jumlah."
+      },
+      {
+       "q": "技能検定{ぎのうけんてい}一{いち}級{きゅう}は、二号{にごう}へ進{すす}む道{みち}の一{いち}つです。",
+       "a": true,
+       "why": "Itu jalur sertifikasi keterampilan."
+      }
+     ],
+     "ringkas": [
+      "Dua jalur ke 二号{にごう}.",
+      "Wajib 実務経験{じつむけいけん} ≥ 3 tahun.",
+      "二号{にごう}: 更新{こうしん} tanpa batas, 指導{しどう} rekan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C1",
+   "judul": "Apa itu hiyari-hatto",
+   "tujuan": "Kamu bisa menjelaskan arti ヒヤリ・ハット dan menyebut 3 bagian laporannya (状況, 原因, 対策) dalam satu kalimat Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Apa itu hiyari-hatto",
+     "tujuan": "Kamu bisa menjelaskan arti ヒヤリ・ハット dan menyebut 3 bagian laporannya (状況, 原因, 対策) dalam satu kalimat Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "ヒヤリ・ハット",
+      "事例",
+      "災害防止",
+      "状況",
+      "原因",
+      "対策"
+     ],
+     "poin": [
+      "**ヒヤリ・ハット** adalah kejadian yang hampir menyebabkan luka. Dilaporkan supaya kejadian serupa tidak terulang.",
+      "Setiap laporan punya tiga bagian: **状況{じょうきょう}** (apa yang terjadi), **原因{げんいん}** (kenapa), **対策{たいさく}** (apa yang dilakukan).",
+      "Melapor bukan menyalahkan orang. Tujuannya **災害防止{さいがいぼうし}**."
+     ],
+     "situasi": {
+      "tanya": "Kamu hampir terpeleset tapi tidak jatuh. Perlu dilaporkan?",
+      "jawab": "はい、ヒヤリ・ハットなので報告{ほうこく}します",
+      "alasan": "Kejadian nyaris celaka tetap dilaporkan untuk mencegah kecelakaan berikutnya."
+     },
+     "cek": [
+      {
+       "q": "ヒヤリ・ハットは、けがをしなかった時{とき}は報告{ほうこく}しません。",
+       "a": false,
+       "why": "Justru yang tidak menimbulkan luka tetap dilaporkan."
+      },
+      {
+       "q": "対策{たいさく}は、これからどうするかを書{か}きます。",
+       "a": true,
+       "why": "対策{たいさく} adalah langkah pencegahan."
+      },
+      {
+       "q": "原因{げんいん}は、何{なに}が起{お}きたかを書{か}く部分{ぶん}です。",
+       "a": false,
+       "why": "Yang menulis apa yang terjadi adalah 状況{じょうきょう}. 原因{げんいん} menulis sebabnya."
+      }
+     ],
+     "ringkas": [
+      "ヒヤリ・ハット = nyaris celaka.",
+      "状況{じょうきょう} · 原因{げんいん} · 対策{たいさく}.",
+      "Lapor untuk 災害防止{さいがいぼうし}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C2",
+   "judul": "Nyaris jatuh dari tempat tinggi",
+   "tujuan": "Kamu bisa menyebut 3 penyebab jatuh dari tempat tinggi dan 1 langkah pencegahan untuk tiap penyebab dengan kata Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Nyaris jatuh dari tempat tinggi",
+     "tujuan": "Kamu bisa menyebut 3 penyebab jatuh dari tempat tinggi dan 1 langkah pencegahan untuk tiap penyebab dengan kata Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "転落",
+      "脚立",
+      "踏み台",
+      "保護帽",
+      "照明",
+      "階段"
+     ],
+     "poin": [
+      "Penyebab umum **転落{てんらく}**: posisi tidak stabil di **脚立{きゃたつ}** atau **踏{ふ}み台{だい}**, tenaga terlalu besar, dan tempat gelap.",
+      "Langkah: jangan berdiri di papan atas **脚立{きゃたつ}**, pakai **保護帽{ほごぼう}** di tempat tinggi, nyalakan **照明{しょうめい}** saat gelap.",
+      "Di **階段{かいだん}** jangan memakai ponsel sambil berjalan."
+     ],
+     "situasi": {
+      "tanya": "Kamu mengencangkan baut di dekat langit-langit dari tangga lipat. Apa yang kamu cek dulu?",
+      "jawab": "脚立{きゃたつ}が安定{あんてい}しているか、確認{かくにん}します",
+      "alasan": "Posisi tidak stabil dan tenaga berlebih membuat tangga lipat goyah."
+     },
+     "cek": [
+      {
+       "q": "脚立{きゃたつ}の天板{てんばん}には立{た}たないようにします。",
+       "a": true,
+       "why": "Berdiri di papan atas berbahaya."
+      },
+      {
+       "q": "夜{よる}の作業{さぎょう}でも、慣{な}れていれば照明{しょうめい}は要{い}りません。",
+       "a": false,
+       "why": "Malam hari lampu harus menyala walaupun sudah terbiasa."
+      },
+      {
+       "q": "階段{かいだん}を歩{ある}く時{とき}は、スマートフォンを使{つか}いません。",
+       "a": true,
+       "why": "Kamu harus melihat kaki dan depan."
+      }
+     ],
+     "ringkas": [
+      "転落{てんらく}: tangga lipat, pijakan, tangga.",
+      "Tangga lipat stabil, jangan berdiri di atas.",
+      "Lampu menyala saat gelap."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C3",
+   "judul": "Nyaris terpeleset dan jatuh",
+   "tujuan": "Kamu bisa menyebut 4 tempat licin di pabrik dan 1 langkah pencegahan untuk tiap tempat dengan kata Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Nyaris terpeleset dan jatuh",
+     "tujuan": "Kamu bisa menyebut 4 tempat licin di pabrik dan 1 langkah pencegahan untuk tiap tempat dengan kata Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "転倒",
+      "滑る",
+      "濡れる",
+      "霜",
+      "台車",
+      "通路"
+     ],
+     "poin": [
+      "**転倒{てんとう}** sering terjadi di lantai **濡{ぬ}れる**, lantai freezer yang berbunga **霜{しも}**, dan **通路{つうろ}** yang penuh barang.",
+      "Langkah: lap lantai basah, pakai sepatu yang tidak **滑{すべ}る**, dan jangan menaruh barang di **通路{つうろ}**.",
+      "**台車{だいしゃ}** harus punya rem. Jangan menumpuk barang sampai menutupi pandangan."
+     ],
+     "situasi": {
+      "tanya": "Lantai freezer berbunga es. Apa yang kamu lakukan sebelum membawa barang?",
+      "jawab": "滑{すべ}りにくい靴{くつ}をはいて、ゆっくり歩{ある}きます",
+      "alasan": "Lantai berbunga es licin, jadi pakai sepatu anti licin dan berjalan tenang."
+     },
+     "cek": [
+      {
+       "q": "濡{ぬ}れた床{ゆか}は、きちんとふき取{と}ります。",
+       "a": true,
+       "why": "Lantai basah dilap."
+      },
+      {
+       "q": "台車{だいしゃ}には、ストッパーはいりません。",
+       "a": false,
+       "why": "Troli tanpa rem bisa bergerak dan membuat orang terjatuh."
+      },
+      {
+       "q": "通路{つうろ}は、作業中{さぎょうちゅう}でも物{もの}を置{お}いたままにしません。",
+       "a": true,
+       "why": "Barang di jalur jalan membuat orang tersandung."
+      }
+     ],
+     "ringkas": [
+      "転倒{てんとう}: lantai basah, 霜{しも}, jalur penuh.",
+      "Lap lantai, sepatu anti licin.",
+      "台車{だいしゃ} punya rem."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C4",
+   "judul": "Nyaris menabrak: forklift dan jalur",
+   "tujuan": "Kamu bisa menyebut 3 langkah keselamatan agar forklift tidak menabrak orang, dengan kata Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Nyaris menabrak: forklift dan jalur",
+     "tujuan": "Kamu bisa menyebut 3 langkah keselamatan agar forklift tidak menabrak orang, dengan kata Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "激突",
+      "フォークリフト",
+      "一時停止",
+      "指差呼称",
+      "安全確認",
+      "運転者"
+     ],
+     "poin": [
+      "Pintu gudang adalah titik rawan **激突{げきとつ}**: **運転者{うんてんしゃ}** harus **一時停止{いちじていし}** dulu.",
+      "Lakukan **指差呼称{しさこしょう}**: tunjuk dan sebut apa yang kamu cek, untuk **安全確認{あんぜんかくにん}**.",
+      "Jangan mengangkut barang setinggi pandangan. Bila perlu, tambah orang yang membantu mengawasi."
+     ],
+     "situasi": {
+      "tanya": "Kamu mengemudikan forklift ke pintu gudang. Apa yang dilakukan sebelum lewat?",
+      "jawab": "一時停止{いちじていし}して、指差呼称{しさこしょう}で安全確認{あんぜんかくにん}をします",
+      "alasan": "Berhenti sebentar dan cek sambil menunjuk menurunkan risiko menabrak."
+     },
+     "cek": [
+      {
+       "q": "フォークリフトは、倉庫{そうこ}の入口{いりぐち}で一時停止{いちじていし}します。",
+       "a": true,
+       "why": "Itu langkah pencegahan di contoh."
+      },
+      {
+       "q": "フォークリフトに乗{の}る時{とき}は、安全確認{あんぜんかくにん}は要{い}りません。",
+       "a": false,
+       "why": "Perlu: berhenti sebentar dan cek keselamatan sebelum lewat."
+      },
+      {
+       "q": "前{まえ}が見{み}えないほど荷物{にもつ}を積{つ}んではいけません。",
+       "a": true,
+       "why": "Pandangan terhalang menyebabkan tabrakan."
+      }
+     ],
+     "ringkas": [
+      "激突{げきとつ}: titik rawan = pintu masuk.",
+      "一時停止{いちじていし} + 指差呼称{しさこしょう}.",
+      "Pandangan jangan terhalang."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C5",
+   "judul": "Nyaris terjepit dan tergulung mesin",
+   "tujuan": "Kamu bisa menyebut 3 langkah sebelum membersihkan atau memperbaiki mesin supaya tidak terjepit, dengan kata Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Nyaris terjepit dan tergulung mesin",
+     "tujuan": "Kamu bisa menyebut 3 langkah sebelum membersihkan atau memperbaiki mesin supaya tidak terjepit, dengan kata Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "挟まれる",
+      "巻き込まれる",
+      "停止",
+      "電源",
+      "安全装置",
+      "ベルトコンベヤー"
+     ],
+     "poin": [
+      "Sebelum membersihkan, menyetel, atau mengambil benda macet: **停止{ていし}** mesin, matikan **電源{でんげん}**, lalu pastikan benar-benar berhenti.",
+      "Pasang **安全装置{あんぜんそうち}** yang mematikan mesin saat penutup dibuka.",
+      "Jangan menyeberang atau membersihkan **ベルトコンベヤー** saat berjalan. **巻{ま}き込{こ}まれる** karena kain lap atau lengan baju."
+     ],
+     "situasi": {
+      "tanya": "Mesin kemasan macet. Kamu ingin mengeluarkan produk yang tersangkut. Apa dulu?",
+      "jawab": "停止{ていし}ボタンを押{お}して、完全{かんぜん}に止{と}まったか確認{かくにん}します",
+      "alasan": "Mesin bisa tiba-tiba bergerak, jadi pastikan benar-benar berhenti dulu."
+     },
+     "cek": [
+      {
+       "q": "清掃{せいそう}の前{まえ}に、機械{きかい}を完全{かんぜん}に停止{ていし}させます。",
+       "a": true,
+       "why": "Agar tangan tidak terjepit."
+      },
+      {
+       "q": "ベルトコンベヤーは、止{と}めなくても掃除{そうじ}してよいです。",
+       "a": false,
+       "why": "Kain lap dan tangan bisa tergulung."
+      },
+      {
+       "q": "カバーを外{がい}すと止{と}まる安全装置{あんぜんそうち}は役{やく}に立{た}ちます。",
+       "a": true,
+       "why": "Itu langkah pencegahan di contoh."
+      }
+     ],
+     "ringkas": [
+      "停止{ていし} + 電源{でんげん} dulu.",
+      "安全装置{あんぜんそうち} pada penutup.",
+      "ベルトコンベヤー: jangan diseberangi."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C6",
+   "judul": "Pisau, panas, dan angkat berat",
+   "tujuan": "Kamu bisa menyebut 1 langkah pencegahan untuk luka sayat, luka bakar, dan cedera pinggang dengan kata Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Pisau, panas, dan angkat berat",
+     "tujuan": "Kamu bisa menyebut 1 langkah pencegahan untuk luka sayat, luka bakar, dan cedera pinggang dengan kata Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "刃物",
+      "包丁",
+      "保護手袋",
+      "腰",
+      "高温",
+      "熱湯"
+     ],
+     "poin": [
+      "**刃物{はもの}**: fokus saat memakai, pakai **保護手袋{ほごてぶくろ}**, dan hentikan pekerjaan dulu kalau mau menoleh atau melakukan hal lain.",
+      "**高温{こうおん}** dan **熱湯{ねっとう}**: cek suhu sebelum menyentuh, pakai sarung tangan pelindung, dan jangan menuang air ke minyak panas.",
+      "Angkat berat: dekatkan badan ke beban, tekuk lutut, dan pakai troli. Itu menjaga **腰{こし}**."
+     ],
+     "situasi": {
+      "tanya": "Kamu harus mengangkat kuali besar yang berat. Apa yang kamu lakukan?",
+      "jawab": "膝{ひざ}を曲{ま}げて、体{からだ}を近{ちか}づけて持{も}ち上{あ}げます。重{おも}ければ二人{ふたり}で運{はこ}びます",
+      "alasan": "Menekuk lutut dan mendekatkan badan melindungi pinggang. Beban berat dibawa berdua atau pakai troli."
+     },
+     "cek": [
+      {
+       "q": "高温{こうおん}の油{あぶら}の中{なか}には、水{みず}を入{はい}れてはいけません。",
+       "a": true,
+       "why": "Minyak bisa memercik ke badan."
+      },
+      {
+       "q": "鉄板{てっぱん}は、素手{て}で運{はこ}んでも大{おお}丈夫{じょうぶ}です。",
+       "a": false,
+       "why": "Pelat baru keluar oven panas. Pakai sarung tangan pelindung."
+      },
+      {
+       "q": "重{おも}い物{もの}を運{はこ}ぶ時{とき}は、台車{だいしゃ}を使{つか}います。",
+       "a": true,
+       "why": "Troli mengurangi beban ke pinggang."
+      }
+     ],
+     "ringkas": [
+      "刃物{はもの}: fokus + 保護手袋{ほごてぶくろ}.",
+      "高温{こうおん} · 熱湯{ねっとう}: cek dulu, pakai sarung tangan.",
+      "Angkat dengan lutut, jaga 腰{こし}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D1",
+   "judul": "Merapikan alat dan catatan",
+   "tujuan": "Kamu bisa menyebut 3 cara merapikan alat dan catatan pemeriksaan dengan kata Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Merapikan alat dan catatan",
+     "tujuan": "Kamu bisa menyebut 3 cara merapikan alat dan catatan pemeriksaan dengan kata Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "整理整頓",
+      "工具",
+      "部品箱",
+      "点検",
+      "点検記録用紙",
+      "保管"
+     ],
+     "poin": [
+      "**整理整頓{せいりせいとん}** membuat kamu cepat tahu bila ada alat yang hilang, misalnya dengan gambar alat di tempat penyimpanan **工具{こうぐ}**.",
+      "Periksa jumlah dan kondisi **工具{こうぐ}** tiap hari. Baut atau alat rusak yang masuk ke produk bisa memicu penarikan produk.",
+      "**点検記録用紙{てんけんきろくようし}** yang rapi membuat salah isi dan kolom kosong cepat ketahuan."
+     ],
+     "situasi": {
+      "tanya": "Satu obeng tidak ada di kotak alat saat pemeriksaan pagi. Apa yang kamu lakukan?",
+      "jawab": "すぐに探{さが}して、責任者{せきにんしゃ}に報告{ほうこく}します",
+      "alasan": "Alat yang hilang bisa masuk ke produk, jadi cari dan laporkan segera."
+     },
+     "cek": [
+      {
+       "q": "工具{こうぐ}の数{かず}を毎日{にち}確認{かくにん}します。",
+       "a": true,
+       "why": "Itu langkah mencegah benda asing masuk."
+      },
+      {
+       "q": "点検記録用紙{てんけんきろくようし}が濡{ぬ}れて破{やぶ}れても、そのままでよいです。",
+       "a": false,
+       "why": "Lembar yang basah dan sobek menyulitkan pemeriksaan. Rapikan dan simpan dengan benar."
+      },
+      {
+       "q": "工具{こうぐ}の置{お}き場所{ばしょ}にイラストを描{か}くと、足{あし}りない工具{こうぐ}がすぐ分{ぶん}かります。",
+       "a": true,
+       "why": "Gambar di tempat penyimpanan memperlihatkan alat yang hilang."
+      }
+     ],
+     "ringkas": [
+      "整理整頓{せいりせいとん} membantu cek cepat.",
+      "Cek 工具{こうぐ} tiap hari.",
+      "点検記録用紙{てんけんきろくようし} dirapikan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D2",
+   "judul": "Membersihkan lantai dan alat bersih",
+   "tujuan": "Kamu bisa menyebut 3 tempat yang sering terlupa dibersihkan dan cara membersihkannya, dengan kata Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Membersihkan lantai dan alat bersih",
+     "tujuan": "Kamu bisa menyebut 3 tempat yang sering terlupa dibersihkan dan cara membersihkannya, dengan kata Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "清掃",
+      "清掃用具",
+      "排水溝",
+      "床",
+      "微生物",
+      "乾燥"
+     ],
+     "poin": [
+      "**清掃用具{せいそうようぐ}** yang kotor atau basah menumbuhkan **微生物{びせいぶつ}** dan jamur. Gantung supaya cepat **乾燥{かんそう}**.",
+      "Cuci **床{ゆか}** setelah kerja selesai dan jangan sisakan air. Lepas penutup **排水溝{はいすいこう}** lalu cuci, termasuk bagian bawah penutup.",
+      "Tempat yang sulit dijangkau, seperti di bawah pipa, di tepi dinding, dan di atas pipa, tetap dibersihkan berkala."
+     ],
+     "situasi": {
+      "tanya": "Kamu selesai memakai sikat lantai. Disimpan bagaimana?",
+      "jawab": "乾燥{かんそう}しやすいように、つるして保管{ほかん}します",
+      "alasan": "Alat yang kering tidak menumbuhkan jamur dan mikroorganisme."
+     },
+     "cek": [
+      {
+       "q": "清掃用具{せいそうようぐ}は、濡{ぬ}れたまま置{お}いておきます。",
+       "a": false,
+       "why": "Alat basah dan kotor menumbuhkan jamur. Keringkan dulu."
+      },
+      {
+       "q": "排水溝{はいすいこう}は、フタを外{はず}して洗{あら}います。",
+       "a": true,
+       "why": "Sisa kotoran di bawah penutup bisa menimbulkan bau dan serangga."
+      },
+      {
+       "q": "清掃{せいそう}しにくい場所{ばしょ}は、しなくてもよいです。",
+       "a": false,
+       "why": "Tempat yang sulit dijangkau tetap dibersihkan berkala."
+      }
+     ],
+     "ringkas": [
+      "清掃用具{せいそうようぐ} dikeringkan.",
+      "床{ゆか} dan 排水溝{はいすいこう} dicuci setelah kerja.",
+      "Tempat tersembunyi tetap 清掃{せいそう}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D3",
+   "judul": "Mencegah benda asing dan serangga",
+   "tujuan": "Kamu bisa menyebut 4 sumber benda asing atau serangga di pabrik dan cara mencegahnya dengan kata Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Mencegah benda asing dan serangga",
+     "tujuan": "Kamu bisa menyebut 4 sumber benda asing atau serangga di pabrik dan cara mencegahnya dengan kata Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "異物混入",
+      "掲示物",
+      "天井",
+      "虫",
+      "隙間",
+      "ゴミ箱"
+     ],
+     "poin": [
+      "Sumber **異物混入{いぶつこんにゅう}**: pengumuman yang sobek, pipa dan selang di **天井{てんじょう}** yang berkarat atau mengelupas, serta sikat yang rontok.",
+      "**虫{むし}** masuk lewat **隙間{すきま}** di bawah pintu dan jendela. Tutup celah, pasang tirai udara atau pintu ganda.",
+      "**ゴミ箱{ばこ}** bertutup dan ditutup rapat, tidak diletakkan langsung di lantai, dan dibuang rutin."
+     ],
+     "situasi": {
+      "tanya": "Kamu melihat celah di bawah pintu gudang. Apa yang kamu lakukan?",
+      "jawab": "すぐに報告{ほうこく}して、隙間{すきま}を直{なお}してもらいます",
+      "alasan": "Celah menjadi jalan masuk serangga, jadi diperbaiki segera."
+     },
+     "cek": [
+      {
+       "q": "ゴミ箱{ばこ}のふたは、開{あ}けたままにします。",
+       "a": false,
+       "why": "Tutup yang terbuka mengundang burung, tikus, dan serangga."
+      },
+      {
+       "q": "掲示物{けいじぶつ}が破{やぶ}れたら、すぐに交換{こうかん}します。",
+       "a": true,
+       "why": "Sobekannya bisa jatuh ke produk."
+      },
+      {
+       "q": "隙間{すきま}は、昼{ひる}間{あいだ}に部屋{へや}を暗{くら}くすると見{み}つけやすいです。",
+       "a": true,
+       "why": "Cahaya dari celah terlihat bila ruangan gelap."
+      }
+     ],
+     "ringkas": [
+      "異物混入{いぶつこんにゅう}: pengumuman, pipa, sikat.",
+      "虫{むし} lewat 隙間{すきま}.",
+      "ゴミ箱{ばこ} bertutup."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D4",
+   "judul": "Mencuci mesin dan memilih pembersih",
+   "tujuan": "Kamu bisa menyebut 4 aturan mencuci dan membersihkan mesin, termasuk 2 peringatan memakai pemutih, dengan kata Jepang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Mencuci mesin dan memilih pembersih",
+     "tujuan": "Kamu bisa menyebut 4 aturan mencuci dan membersihkan mesin, termasuk 2 peringatan memakai pemutih, dengan kata Jepang (tuntas ≥ 80%).",
+     "istilah": [
+      "洗浄",
+      "洗剤",
+      "殺菌",
+      "分解",
+      "次亜塩素酸ナトリウム",
+      "換気"
+     ],
+     "poin": [
+      "Pilih **洗剤{せんざい}** sesuai kotoran, dan pakai konsentrasi yang tepat. Buat manual **洗浄{せんじょう}** supaya semua orang mengerjakannya sama.",
+      "Saat mencuci mesin, **分解{ぶんかい}** sebisa mungkin dan cek paking atau bagian yang rusak. Sisa makanan bisa masuk jauh ke dalam mesin.",
+      "**次亜塩素酸{じあえんそさん}ナトリウム**: jangan untuk cuci tangan, pakai sarung tangan dan **換気{かんき}**, dan jangan mencampurnya dengan pembersih asam karena menghasilkan gas berbahaya. Dipakai untuk **殺菌{さっきん}** sikat."
+     ],
+     "situasi": {
+      "tanya": "Kamu hendak memakai pemutih dan ada pembersih asam di dekatnya. Boleh dicampur?",
+      "jawab": "いいえ、危険{きけん}なガスが出{で}るので混{ま}ぜません",
+      "alasan": "Mencampur pemutih dengan pembersih asam menghasilkan gas berbahaya."
+     },
+     "cek": [
+      {
+       "q": "次亜塩素酸{じあえんそさん}ナトリウムを使{つか}う時{とき}は、十分{ぶん}に換気{かんき}します。",
+       "a": true,
+       "why": "Itu peringatan keselamatan di contoh."
+      },
+      {
+       "q": "機械{きかい}は、分解{ぶんかい}しないで外側{そとがわ}だけ洗{あら}えば十分{ぶん}です。",
+       "a": false,
+       "why": "Sisa makanan masuk ke dalam. Bongkar bila bisa."
+      },
+      {
+       "q": "洗浄{せんじょう}ブラシは、使{つか}ったあとすぐに乾燥{かんそう}させます。",
+       "a": true,
+       "why": "Sikat yang tetap basah menumbuhkan mikroorganisme."
+      }
+     ],
+     "ringkas": [
+      "洗剤{せんざい} sesuai kotoran.",
+      "Mesin di-分解{ぶんかい} lalu dicuci.",
+      "Pemutih: 換気{かんき}, jangan dicampur asam."
+     ]
+    }
+   ]
+  }
+ ]
+}

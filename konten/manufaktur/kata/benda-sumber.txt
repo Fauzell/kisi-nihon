@@ -1,0 +1,110 @@
+さぎょう|作業|pekerjaan, pengerjaan|作業
+さぎょうじょう|作業場|tempat kerja|作業場
+こうじょう|工場|pabrik|工場
+しょくひん|食品|makanan|食品
+せいひん|製品|produk|製品
+きかい|機械|mesin|機械
+こうぐ|工具|alat kerja|工具
+ぶひん|部品|komponen|部品
+てんけん|点検|pemeriksaan|点検
+きろく|記録|catatan|記録
+せいそう|清掃|pembersihan|清掃
+ゆか|床|lantai|床
+みず|水|air|水
+て|手|tangan|手
+あし|足|kaki|足
+あたま|頭|kepala|頭
+ゆび|指|jari|指
+こし|腰|pinggang|腰
+にもつ|荷物|barang bawaan|荷物
+にだい|荷台|bak muatan|荷台
+だいしゃ|台車|troli|台車
+きゃたつ|脚立|tangga lipat|脚立
+つうろ|通路|jalur jalan|通路
+そうこ|倉庫|gudang|倉庫
+かいだん|階段|tangga|階段
+しょうめい|照明|penerangan|照明
+でんげん|電源|sumber listrik|電源
+あぶら|油|minyak|油
+なべ|鍋|panci|鍋
+ほうちょう|包丁|pisau dapur|包丁
+てぶくろ|手袋|sarung tangan|手袋
+さぎょうふく|作業服|pakaian kerja|作業服
+くつ|靴|sepatu|靴
+ほごぼう|保護帽|helm pelindung|保護帽
+あんぜん|安全|keselamatan, aman|安全
+きけん|危険|bahaya|危険
+げんいん|原因|penyebab|原因
+たいさく|対策|langkah pencegahan|対策
+じょうきょう|状況|keadaan|状況
+じょうたい|状態|kondisi|状態
+ばしょ|場所|tempat|場所
+ほうほう|方法|cara|方法
+じかん|時間|waktu|時間
+まいにち|毎日|setiap hari|毎日
+いぶつ|異物|benda asing|異物
+びせいぶつ|微生物|mikroorganisme|微生物
+むし|虫|serangga|虫
+すきま|隙間|celah|隙間
+てんじょう|天井|langit-langit|天井
+かべ|壁|dinding|壁
+まど|窓|jendela|窓
+いりぐち|入口|pintu masuk|入口
+じゅうぎょういん|従業員|karyawan|従業員
+せきにんしゃ|責任者|penanggung jawab|責任者
+うんてんしゃ|運転者|pengemudi|運転者
+せんざい|洗剤|detergen|洗剤
+おんど|温度|suhu|温度
+こうおん|高温|suhu tinggi|高温
+ねっとう|熱湯|air mendidih|熱湯
+れいとうこ|冷凍庫|freezer|冷凍庫
+しも|霜|bunga es|霜
+てじゅん|手順|prosedur|手順
+しゃしん|写真|foto|写真
+かいせつ|解説|penjelasan|解説
+れい|例|contoh|例
+じこ|事故|kecelakaan|事故
+けが|怪我|luka|怪我
+いた|板|papan, pelat|板
+はこ|箱|kotak|箱
+たな|棚|rak|棚
+ふくろ|袋|kantong|袋
+でんき|電気|listrik|電気
+よごれ|汚れ|kotoran|汚れ
+くうき|空気|udara|空気
+ちから|力|tenaga|力
+ホース||selang|ホース
+クレーン||derek|クレーン
+フォークリフト||forklift|フォークリフト
+ベルトコンベヤー||ban berjalan|ベルトコンベヤー
+ブラシ||sikat|ブラシ
+ゴミ||sampah|ゴミ
+しけん|試験|ujian|ujian
+にほんご|日本語|bahasa Jepang|bahasa jepang
+ごうかく|合格|kelulusan|lulus
+もんだい|問題|soal, masalah|soal
+ぎのう|技能|keterampilan|keterampilan teknis
+きんぞく|金属|logam|logam
+ようせつ|溶接|pengelasan|pengelasan
+とそう|塗装|pengecatan|pengecatan
+ちゅうぞう|鋳造|pengecoran|pengecoran
+たんぞう|鍛造|penempaan|penempaan
+めっき||galvanisasi|galvanisasi
+けいけん|経験|pengalaman|pengalaman
+かぞく|家族|keluarga|keluarga
+ざいりゅうしかく|在留資格|status izin tinggal|izin tinggal
+ざいりゅうきかん|在留期間|masa tinggal|masa tinggal
+がいこくじん|外国人|orang asing|orang asing
+かいしゃ|会社|perusahaan|perusahaan
+きゅうりょう|給料|gaji|gaji
+けいやく|契約|kontrak|kontrak
+けんこうしんだん|健康診断|pemeriksaan kesehatan|pemeriksaan kesehatan
+うけいれきかん|受入れ機関|organisasi penerima|organisasi penerima
+ひよう|費用|biaya|biaya
+しょうめいしょ|証明書|surat keterangan|certificate
+ひょうめん|表面|permukaan|permukaan
+けんさ|検査|pemeriksaan|pemeriksaan mesin
+ほぜん|保全|pemeliharaan|pemeliharaan mesin
+はいせんばん|配線板|papan kabel|papan kabel
+ほうそう|包装|pengemasan|pengemasan
+せいけい|成形|pencetakan|pencetakan plastik

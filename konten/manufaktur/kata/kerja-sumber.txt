@@ -1,0 +1,67 @@
+運ぶ|はこぶ|1|membawa, mengangkut|運ぶ
+置く|おく|1|menaruh, meletakkan|置く
+洗う|あらう|1|mencuci|洗う
+使う|つかう|1|memakai|使う
+拭く|ふく|1|mengelap|拭
+乗る|のる|1|naik, menaiki|乗る
+落ちる|おちる|2|jatuh|落ちる
+切る|きる|1|memotong|切る
+入る|はいる|1|masuk|入る
+持つ|もつ|1|memegang, membawa|持つ
+歩く|あるく|1|berjalan|歩く
+滑る|すべる|1|tergelincir|滑
+挟む|はさむ|1|menjepit|挟
+巻き込む|まきこむ|1|menggulung masuk|巻き込
+押す|おす|1|menekan, mendorong|押す
+止める|とめる|2|menghentikan|止め
+止まる|とまる|1|berhenti|止まる
+締める|しめる|2|mengencangkan|締める
+外す|はずす|1|melepas|外す
+開ける|あける|2|membuka|開け
+閉める|しめる|2|menutup|閉め
+守る|まもる|1|menjaga, menaati|守る
+見る|みる|2|melihat|見る
+見つける|みつける|2|menemukan|見つけ
+防ぐ|ふせぐ|1|mencegah|防ぐ
+作る|つくる|1|membuat|作る
+取る|とる|1|mengambil|取る
+持ち上げる|もちあげる|2|mengangkat|持ち上げ
+曲げる|まげる|2|menekuk|曲げ
+伸ばす|のばす|1|meluruskan|伸ば
+転ぶ|ころぶ|1|terjatuh|転ぶ
+立つ|たつ|1|berdiri|立つ
+履く|はく|1|memakai (alas kaki)|履
+脱ぐ|ぬぐ|1|melepas (pakaian)|脱
+掛ける|かける|2|menggantung|掛け
+捨てる|すてる|2|membuang|捨て
+濡れる|ぬれる|2|basah|濡れ
+出す|だす|1|mengeluarkan|出す
+流す|ながす|1|mengalirkan|流す
+確認する|かくにんする|3|memeriksa, memastikan|確認
+点検する|てんけんする|3|memeriksa (rutin)|点検
+報告する|ほうこくする|3|melapor|報告
+清掃する|せいそうする|3|membersihkan|清掃
+洗浄する|せんじょうする|3|mencuci|洗浄
+交換する|こうかんする|3|mengganti|交換
+修理する|しゅうりする|3|memperbaiki|修理
+保管する|ほかんする|3|menyimpan|保管
+混入する|こんにゅうする|3|tercampur masuk|混入
+殺菌する|さっきんする|3|membunuh kuman|殺菌
+分解する|ぶんかいする|3|membongkar|分解
+固定する|こていする|3|memasang tetap, mengunci|固定
+停止する|ていしする|3|berhenti, menghentikan|停止
+使用する|しようする|3|menggunakan|使用
+着用する|ちゃくようする|3|mengenakan|着用
+注意する|ちゅういする|3|berhati-hati|注意
+設置する|せっちする|3|memasang, menempatkan|設置
+乾燥する|かんそうする|3|mengeringkan|乾燥
+運転する|うんてんする|3|mengemudi, mengoperasikan|運転
+作業する|さぎょうする|3|bekerja, mengerjakan|作業
+合格する|ごうかくする|3|lulus|合格
+受ける|うける|2|mengikuti (ujian), menerima|受け
+溶接する|ようせつする|3|mengelas|溶接
+加工する|かこうする|3|mengolah|加工
+塗装する|とそうする|3|mengecat|塗装
+組み立てる|くみたてる|2|merakit|組立て
+働く|はたらく|1|bekerja|働
+更新する|こうしんする|3|memperbarui, memperpanjang|更新

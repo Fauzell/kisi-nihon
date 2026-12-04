@@ -1,0 +1,102 @@
+# bacaan|kanji (boleh kosong)|arti  (bentuk kamus). Diambil dari slide METI manufaktur dan lampiran ujian Jepang; arti ditulis sendiri. PERLU DICEK.
+さぎょう|作業|pekerjaan, pengerjaan
+さぎょうじょう|作業場|tempat kerja
+こうじょう|工場|pabrik
+しょくひん|食品|makanan
+せいひん|製品|produk
+きかい|機械|mesin
+こうぐ|工具|alat kerja
+ぶひん|部品|komponen
+てんけん|点検|pemeriksaan
+きろく|記録|catatan
+せいそう|清掃|pembersihan
+ゆか|床|lantai
+みず|水|air
+て|手|tangan
+あし|足|kaki
+あたま|頭|kepala
+ゆび|指|jari
+こし|腰|pinggang
+にもつ|荷物|barang bawaan
+にだい|荷台|bak muatan
+だいしゃ|台車|troli
+きゃたつ|脚立|tangga lipat
+つうろ|通路|jalur jalan
+そうこ|倉庫|gudang
+かいだん|階段|tangga
+しょうめい|照明|penerangan
+でんげん|電源|sumber listrik
+あぶら|油|minyak
+なべ|鍋|panci
+ほうちょう|包丁|pisau dapur
+てぶくろ|手袋|sarung tangan
+さぎょうふく|作業服|pakaian kerja
+くつ|靴|sepatu
+ほごぼう|保護帽|helm pelindung
+あんぜん|安全|keselamatan, aman
+きけん|危険|bahaya
+げんいん|原因|penyebab
+たいさく|対策|langkah pencegahan
+じょうきょう|状況|keadaan
+じょうたい|状態|kondisi
+ばしょ|場所|tempat
+ほうほう|方法|cara
+じかん|時間|waktu
+まいにち|毎日|setiap hari
+いぶつ|異物|benda asing
+びせいぶつ|微生物|mikroorganisme
+むし|虫|serangga
+すきま|隙間|celah
+てんじょう|天井|langit-langit
+かべ|壁|dinding
+いりぐち|入口|pintu masuk
+うんてんしゃ|運転者|pengemudi
+せんざい|洗剤|detergen
+おんど|温度|suhu
+こうおん|高温|suhu tinggi
+ねっとう|熱湯|air mendidih
+れいとうこ|冷凍庫|freezer
+しも|霜|bunga es
+しゃしん|写真|foto
+かいせつ|解説|penjelasan
+れい|例|contoh
+いた|板|papan, pelat
+はこ|箱|kotak
+たな|棚|rak
+ふくろ|袋|kantong
+でんき|電気|listrik
+よごれ|汚れ|kotoran
+ちから|力|tenaga
+ホース||selang
+クレーン||derek
+フォークリフト||forklift
+ベルトコンベヤー||ban berjalan
+ブラシ||sikat
+ゴミ||sampah
+しけん|試験|ujian
+にほんご|日本語|bahasa Jepang
+ごうかく|合格|kelulusan
+もんだい|問題|soal, masalah
+ぎのう|技能|keterampilan
+きんぞく|金属|logam
+ようせつ|溶接|pengelasan
+とそう|塗装|pengecatan
+ちゅうぞう|鋳造|pengecoran
+たんぞう|鍛造|penempaan
+めっき||galvanisasi
+けいけん|経験|pengalaman
+かぞく|家族|keluarga
+ざいりゅうしかく|在留資格|status izin tinggal
+ざいりゅうきかん|在留期間|masa tinggal
+がいこくじん|外国人|orang asing
+かいしゃ|会社|perusahaan
+けいやく|契約|kontrak
+うけいれきかん|受入れ機関|organisasi penerima
+ひよう|費用|biaya
+しょうめいしょ|証明書|surat keterangan
+ひょうめん|表面|permukaan
+けんさ|検査|pemeriksaan
+ほぜん|保全|pemeliharaan
+はいせんばん|配線板|papan kabel
+ほうそう|包装|pengemasan
+せいけい|成形|pencetakan

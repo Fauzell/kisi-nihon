@@ -1,0 +1,52 @@
+# kanji|bacaan|kelompok|arti  (bentuk kamus). Diambil dari slide METI manufaktur dan lampiran ujian Jepang; arti ditulis sendiri. PERLU DICEK.
+運ぶ|はこぶ|1|membawa, mengangkut
+置く|おく|1|menaruh, meletakkan
+使う|つかう|1|memakai
+拭く|ふく|1|mengelap
+入る|はいる|1|masuk
+持つ|もつ|1|memegang, membawa
+歩く|あるく|1|berjalan
+滑る|すべる|1|tergelincir
+挟む|はさむ|1|menjepit
+巻き込む|まきこむ|1|menggulung masuk
+押す|おす|1|menekan, mendorong
+止める|とめる|2|menghentikan
+締める|しめる|2|mengencangkan
+外す|はずす|1|melepas
+開ける|あける|2|membuka
+閉める|しめる|2|menutup
+守る|まもる|1|menjaga, menaati
+見る|みる|2|melihat
+見つける|みつける|2|menemukan
+防ぐ|ふせぐ|1|mencegah
+持ち上げる|もちあげる|2|mengangkat
+曲げる|まげる|2|menekuk
+伸ばす|のばす|1|meluruskan
+立つ|たつ|1|berdiri
+履く|はく|1|memakai (alas kaki)
+脱ぐ|ぬぐ|1|melepas (pakaian)
+掛ける|かける|2|menggantung
+捨てる|すてる|2|membuang
+濡れる|ぬれる|2|basah
+出す|だす|1|mengeluarkan
+確認する|かくにんする|3|memeriksa, memastikan
+点検する|てんけんする|3|memeriksa (rutin)
+清掃する|せいそうする|3|membersihkan
+洗浄する|せんじょうする|3|mencuci
+交換する|こうかんする|3|mengganti
+修理する|しゅうりする|3|memperbaiki
+保管する|ほかんする|3|menyimpan
+混入する|こんにゅうする|3|tercampur masuk
+殺菌する|さっきんする|3|membunuh kuman
+分解する|ぶんかいする|3|membongkar
+固定する|こていする|3|memasang tetap, mengunci
+停止する|ていしする|3|berhenti, menghentikan
+使用する|しようする|3|menggunakan
+着用する|ちゃくようする|3|mengenakan
+注意する|ちゅういする|3|berhati-hati
+設置する|せっちする|3|memasang, menempatkan
+乾燥する|かんそうする|3|mengeringkan
+運転する|うんてんする|3|mengemudi, mengoperasikan
+作業する|さぎょうする|3|bekerja, mengerjakan
+加工する|かこうする|3|mengolah
+働く|はたらく|1|bekerja
