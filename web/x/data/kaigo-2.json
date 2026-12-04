@@ -490,16 +490,16 @@
 "src": "B1 no.12"
 },
 {
-"q": "Pertanyaan tertutup adalah…",
+"q": "Fisiologi tidur yang benar:",
 "o": [
-"Bisa dijawab bebas",
-"Bisa dijawab spontan",
-"Mudah dijawab dengan 'ya' atau 'tidak'",
-"Dijawab tidak langsung"
+"Tidur diatur medula oblongata",
+"Ritme sirkadian disetel ulang oleh cahaya pagi",
+"Lansia tidur lelap lebih lama",
+"Otak setengah sadar saat non-REM"
 ],
-"a": 2,
-"e": "Jawaban singkat 'ya/tidak'.",
-"src": "B4 no.18"
+"a": 1,
+"e": "Cahaya pagi menyetel jam biologis tubuh.",
+"src": "S4 no.10"
 },
 {
 "q": "Urutan dasar proses perawatan yang benar:",

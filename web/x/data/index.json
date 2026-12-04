@@ -245,5 +245,14 @@
   "bidang": "kaigo",
   "bahasa": "id",
   "menit": 43
+ },
+ {
+  "n": "Paket 4",
+  "on": 1,
+  "jumlah": 45,
+  "file": "kaigo-4.json",
+  "bidang": "kaigo",
+  "bahasa": "id",
+  "menit": 60
  }
 ]

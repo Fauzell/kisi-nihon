@@ -399,16 +399,16 @@
 "src": "B2 no.4"
 },
 {
-"q": "Penyakit yang menular lewat droplet:",
+"q": "Mengenai kebersihan kamar:",
 "o": [
-"Influenza",
-"Tuberkulosis",
-"Campak",
-"Norovirus"
+"Barang jatuh dibuang",
+"Perawat masuk tanpa izin",
+"Bersihkan hanya saat kotor",
+"Barang yang dipindahkan dikembalikan ke tempat semula"
 ],
-"a": 0,
-"e": "Influenza menular lewat percikan batuk (droplet). TBC dan campak lewat udara; norovirus lewat kontak.",
-"src": "B6 no.9"
+"a": 3,
+"e": "Pengguna hafal letak barangnya.",
+"src": "S2 no.6"
 },
 {
 "q": "Tanda hipertensi, KECUALI…",
@@ -492,16 +492,16 @@
 "src": "B4 no.1"
 },
 {
-"q": "Penyakit akibat pembuluh darah otak pecah atau tersumbat disebut…",
+"q": "Sebelum membantu mandi, pastikan…",
 "o": [
-"Kardiovaskular",
-"Serebrovaskular",
-"Pneumonia",
-"Demensia"
+"Hanya bagian kotor dibersihkan",
+"Tidak perlu mandi bila lelah",
+"Hanya pengguna sehat dibantu",
+"Pengguna sudah ke toilet"
 ],
-"a": 1,
-"e": "Itu penyakit serebrovaskular (stroke).",
-"src": "B1 no.34"
+"a": 3,
+"e": "Mandi lebih nyaman bila kandung kemih kosong.",
+"src": "S2 no.18"
 },
 {
 "q": "Komunikasi terbagi menjadi…",

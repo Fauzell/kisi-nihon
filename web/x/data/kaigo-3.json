@@ -27,16 +27,16 @@
 "src": "B2 no.13"
 },
 {
-"q": "Mana yang BUKAN penyebab penyakit kardiovaskular?",
+"q": "Saat terjadi kecelakaan, perawat harus…",
 "o": [
-"Penyempitan pembuluh darah jantung",
-"Penyumbatan pembuluh darah jantung",
-"Penurunan fungsi jantung",
-"Pecahnya pembuluh darah otak"
+"Memberi tahu senior tentang kejadian",
+"Memeriksa nomor keluarga dulu",
+"Mencatat dulu sebelum apa pun",
+"Membiarkan saja"
 ],
-"a": 3,
-"e": "Pecahnya pembuluh darah otak termasuk penyakit serebrovaskular.",
-"src": "B1 no.31"
+"a": 0,
+"e": "Kecelakaan segera dilaporkan.",
+"src": "S4 no.13"
 },
 {
 "q": "Dasar membuat catatan perawatan, KECUALI…",
@@ -137,15 +137,16 @@
 "src": "B5 no.4"
 },
 {
-"q": "Berkomunikasi dengan pengguna gangguan penglihatan, KECUALI…",
+"q": "Apa itu homeostasis?",
 "o": [
-"Menyentuh pengguna tanpa memberi tahu",
-"Memakai informasi selain penglihatan",
-"Menyapa dengan menyebut nama"
+"Menjaga keseimbangan kondisi dalam tubuh",
+"Pertumbuhan sel",
+"Pencernaan makanan",
+"Penyembuhan luka"
 ],
 "a": 0,
-"e": "Sapa dulu dengan nama, jangan menyentuh tiba-tiba.",
-"src": "B2 no.25"
+"e": "Homeostasis menjaga kondisi dalam tubuh tetap stabil.",
+"src": "S2 no.4"
 },
 {
 "q": "Ucapan dan tindakan yang melukai batin pengguna termasuk kekerasan…",

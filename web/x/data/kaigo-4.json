@@ -1,0 +1,548 @@
+{
+"n": "Paket 4",
+"bidang": "kaigo",
+"s": [
+[
+{
+"q": "Profesi yang boleh melakukan tindakan medis:",
+"o": [
+"Terapis fisik",
+"Dokter",
+"Dokter hewan",
+"Pekerja sosial"
+],
+"a": 1,
+"e": "Tindakan medis adalah wewenang dokter.",
+"src": "S3 no.10"
+},
+{
+"q": "Ibu A (73) bisa ke toilet siang hari, tetapi takut malam hari. Alat yang tepat:",
+"o": [
+"Pispot",
+"Toilet biasa",
+"Popok",
+"Toilet portabel"
+],
+"a": 3,
+"e": "Toilet portabel di dekat tempat tidur menjaga kemandirian.",
+"src": "S4 no.33"
+},
+{
+"q": "Pindah dari tempat tidur ke kursi roda yang tepat:",
+"o": [
+"Posisikan kursi roda lurus di depan tempat tidur",
+"Atur tinggi tempat tidur supaya kaki menapak lantai saat duduk",
+"Gunakan tenaga penuh mengangkat pengguna",
+"Berdirikan pengguna meski ada kelumpuhan"
+],
+"a": 1,
+"e": "Kaki yang menapak memberi tumpuan saat berpindah.",
+"src": "S4 no.35"
+},
+{
+"q": "Bantuan pekerjaan rumah tangga yang tepat:",
+"o": [
+"Perawat menentukan sendiri belanjaan",
+"Membersihkan rumah tanpa izin pengguna",
+"Mencuci mengikuti petunjuk label cucian",
+"Memasak porsi kecil menurut perawat"
+],
+"a": 2,
+"e": "Mengikuti label cucian mencegah pakaian rusak.",
+"src": "S4 no.22"
+},
+{
+"q": "Arah yang benar saat menyeka badan pengguna:",
+"o": [
+"Dari bahu ke ujung jari",
+"Dari ujung kaki ke arah paha",
+"Dari sudut mata luar ke dalam",
+"Dari punggung ke perut"
+],
+"a": 1,
+"e": "Menyeka dari ujung ke arah badan membantu aliran darah.",
+"src": "S4 no.25"
+},
+{
+"q": "Tujuan membersihkan gigi palsu:",
+"o": [
+"Mengurangi air liur",
+"Mencegah pneumonia",
+"Membersihkannya dengan air panas",
+"Membersihkannya seminggu sekali"
+],
+"a": 1,
+"e": "Kuman di gigi palsu bisa terhirup dan memicu pneumonia aspirasi.",
+"src": "S4 no.28"
+},
+{
+"q": "Pengguna tiba-tiba muntah setelah makan. Tindakan pertama perawat:",
+"o": [
+"Langsung menghubungi rumah sakit",
+"Memandikan dan mengganti baju",
+"Menanyakan keadaan, mengukur kondisi, dan melapor ke atasan",
+"Membersihkan muntahan saja"
+],
+"a": 2,
+"e": "Pastikan kondisi pengguna dulu, lalu laporkan.",
+"src": "S3 no.19"
+},
+{
+"q": "Bantuan makan untuk pengguna hemiplegia kiri yang benar:",
+"o": [
+"Membiarkan makanan menumpuk di sisi kiri mulut",
+"Menyuapi sepenuhnya",
+"Meletakkan sendok di sisi kiri",
+"Letakkan sendok atau sumpit di tempat yang terjangkau tangan kanan"
+],
+"a": 3,
+"e": "Tangan kanan sehat, jadi alat makan diletakkan di sisi itu agar pengguna makan sendiri.",
+"src": "S4 no.27"
+},
+{
+"q": "Respons perawat yang tepat saat pengguna bercerita tentang kesedihannya:",
+"o": [
+"\"Kita kembali ke kamar untuk istirahat ya\"",
+"\"Ayo jalan-jalan ke tempat lain\"",
+"\"Bapak sedang sedih ya\"",
+"\"Ayo bicara hal yang menyenangkan\""
+],
+"a": 2,
+"e": "Menyebut perasaannya menunjukkan perawat mendengar dan memahami.",
+"src": "S4 no.16"
+},
+{
+"q": "Mana pernyataan yang tepat tentang layanan perawatan lansia di Jepang?",
+"o": [
+"Lansia Alzheimer tidak boleh dirawat di fasilitas",
+"Fasilitas selalu gratis",
+"Perawatan bisa diterima di rumah maupun di fasilitas",
+"Orang yang tidak punya uang tidak dilayani"
+],
+"a": 2,
+"e": "Layanan perawatan di Jepang tersedia di rumah dan di fasilitas.",
+"src": "S4 no.6"
+},
+{
+"q": "Berkomunikasi dengan penyandang disabilitas intelektual:",
+"o": [
+"Selalu pakai bahasa isyarat",
+"Hanya pakai gambar",
+"Bicara keras",
+"Gunakan bahasa yang mudah dipahami"
+],
+"a": 3,
+"e": "Bahasa sederhana paling membantu.",
+"src": "S3 no.38"
+},
+{
+"q": "Cara yang tepat berjalan bersama pengguna dengan gangguan penglihatan:",
+"o": [
+"Perawat menarik pengguna agar cepat sampai",
+"Perawat hanya mengawasi dari jauh",
+"Perawat berjalan jauh di depan untuk menyingkirkan halangan",
+"Perawat mengikuti kecepatan pengguna"
+],
+"a": 3,
+"e": "Kecepatan jalan mengikuti pengguna supaya ia aman dan tenang.",
+"src": "S4 no.29"
+},
+{
+"q": "Saraf parasimpatik mengatur…",
+"o": [
+"Fungsi tubuh saat istirahat",
+"Respons \"lawan atau lari\"",
+"Hal yang tak berhubungan dengan pencernaan",
+"Fungsi tubuh hanya saat stres"
+],
+"a": 0,
+"e": "Parasimpatik aktif saat tenang, misalnya pencernaan.",
+"src": "S2 no.36"
+},
+{
+"q": "Posisi yang benar saat makan:",
+"o": [
+"Duduk membungkuk",
+"Duduk dengan kaki terlipat",
+"Duduk tegak dengan meja setinggi yang sesuai",
+"Berbaring"
+],
+"a": 2,
+"e": "Duduk tegak memudahkan menelan dan mengurangi risiko tersedak.",
+"src": "S2 no.27"
+},
+{
+"q": "Pernyataan yang benar saat membantu makan:",
+"o": [
+"Letakkan meja sejajar mata pengguna",
+"Masukkan makanan dengan sendok tegak lurus",
+"Pakai sendok besar agar makanan tidak jatuh",
+"Sesuaikan kecepatan suapan dengan kecepatan makan pengguna"
+],
+"a": 3,
+"e": "Terlalu cepat memicu tersedak atau salah telan (aspirasi).",
+"src": "S4 no.43"
+},
+{
+"q": "Pernyataan yang tepat tentang bantuan toilet:",
+"o": [
+"Popok koreksi untuk tirah baring",
+"Popok celana untuk yang masih bisa berjalan",
+"Diberikan pada pengguna yang masih bisa duduk",
+"Popok perekat untuk yang tidak bisa menahan BAK mendadak"
+],
+"a": 2,
+"e": "Pengguna yang masih bisa duduk diusahakan memakai toilet.",
+"src": "S4 no.14"
+},
+{
+"q": "Posisi tepat saat buang air di toilet:",
+"o": [
+"Punggung membungkuk",
+"Berbaring",
+"Tumit dinaikkan, badan sedikit condong ke depan",
+"Berdiri tegak tanpa pegangan"
+],
+"a": 2,
+"e": "Posisi condong membantu feses keluar.",
+"src": "S2 no.32"
+},
+{
+"q": "Membantu makan pengguna dengan gangguan penglihatan:",
+"o": [
+"Memberi makanan tanpa menjelaskan",
+"Mengabaikan kebutuhannya",
+"Hanya memberi makanan padat",
+"Beri petunjuk lisan tentang makanan dan letaknya"
+],
+"a": 3,
+"e": "Penjelasan lisan membantu mereka makan dengan aman.",
+"src": "S2 no.37"
+},
+{
+"q": "Saat melewati undakan atau jalan berbeda ketinggian dengan kursi roda, bagian yang dipakai adalah…",
+"o": [
+"Roda depan",
+"Sandaran",
+"Roda belakang",
+"Tuas pengungkit"
+],
+"a": 3,
+"e": "Tuas diinjak agar roda depan terangkat melewati undakan.",
+"src": "S2 no.19"
+},
+{
+"q": "Mencuci pakaian yang terkena kotoran manusia:",
+"o": [
+"Buang saja",
+"Langsung masukkan mesin cuci",
+"Bilas dan cuci seperti biasa",
+"Bilas lalu rendam dalam larutan sebelum dicuci"
+],
+"a": 3,
+"e": "Perendaman mengurangi kuman.",
+"src": "S3 no.39"
+},
+{
+"q": "Pada penyakit mana perawat tidak boleh memotong kuku pengguna sendiri?",
+"o": [
+"Diare",
+"Penyakit jantung",
+"Diabetes",
+"Penyakit ginjal"
+],
+"a": 2,
+"e": "Luka kecil pada penderita diabetes sulit sembuh dan mudah infeksi.",
+"src": "S3 no.14"
+},
+{
+"q": "Arah yang benar saat membersihkan area kewanitaan:",
+"o": [
+"Dari belakang ke depan",
+"Dari depan (uretra) ke belakang (anus)",
+"Dari bawah ke atas",
+"Dari luar ke dalam"
+],
+"a": 1,
+"e": "Arah depan ke belakang mencegah kuman dari anus masuk ke saluran kemih.",
+"src": "S3 no.36"
+},
+{
+"q": "Mengenai informasi antar perawat:",
+"o": [
+"Sampaikan informasi meski tidak ada bahaya",
+"Tidak perlu disampaikan bila tidak berbahaya",
+"Cukup langsung hubungi keluarga",
+"Waktu kejadian tidak perlu dicatat"
+],
+"a": 0,
+"e": "Informasi kecil bisa menjadi tanda awal masalah.",
+"src": "S4 no.31"
+},
+{
+"q": "Apa itu inkontinensia stres?",
+"o": [
+"Tidak bisa menahan buang air besar",
+"Urine bocor saat tidur",
+"Urine bocor saat batuk atau bersin",
+"Tidak merasakan dorongan buang air kecil"
+],
+"a": 2,
+"e": "Tekanan perut saat batuk atau bersin membuat urine keluar.",
+"src": "S2 no.14"
+},
+{
+"q": "Bantuan toilet untuk mencegah sembelit:",
+"o": [
+"Mendudukkan pengguna di toilet secara rutin",
+"Membatasi serat",
+"Membatasi cairan",
+"Memberi obat pencahar"
+],
+"a": 0,
+"e": "Kebiasaan duduk rutin membantu buang air besar teratur.",
+"src": "S4 no.30"
+},
+{
+"q": "Cara mencuci tangan yang benar:",
+"o": [
+"Bersihkan juga sela-sela jari",
+"Mencuci di wastafel tanpa air mengalir",
+"Tidak melepas cincin",
+"Mulai dari pergelangan tangan"
+],
+"a": 0,
+"e": "Sela jari sering terlewat, padahal kuman menumpuk di sana.",
+"src": "S4 no.7"
+},
+{
+"q": "Diet untuk lansia yang pergerakan ususnya melemah:",
+"o": [
+"Perbanyak garam dan gula saat rasa berkurang",
+"Dominan karbohidrat saat penyerapan terganggu",
+"Roti sebagai makanan utama untuk mengurangi air liur",
+"Makan produk susu berbakteri asam laktat"
+],
+"a": 3,
+"e": "Bakteri baik membantu pergerakan usus.",
+"src": "S3 no.26"
+},
+{
+"q": "Pernyataan yang tepat tentang bantuan berganti baju:",
+"o": [
+"Tak perlu menyesuaikan baju dengan musim",
+"Tak perlu memikirkan kenyamanan baju",
+"Meski dibantu penuh, pengguna tetap diberi kesempatan memilih bajunya",
+"Kalau hanya keluar untuk makan, cukup baju tidur"
+],
+"a": 2,
+"e": "Memilih sendiri menjaga kemandirian dan martabat pengguna.",
+"src": "S2 no.5"
+},
+{
+"q": "Penyebab luka tekan (dekubitus):",
+"o": [
+"Berbaring terlalu lama dan jarang mengubah posisi",
+"Menggaruk karena gatal",
+"Jatuh",
+"Faktor keturunan"
+],
+"a": 0,
+"e": "Tekanan lama pada satu bagian kulit membuatnya rusak.",
+"src": "S3 no.21"
+},
+{
+"q": "Apa yang digambarkan oleh ICF (International Classification of Functioning, Disability and Health)?",
+"o": [
+"Penyakit mental saja",
+"Daftar penyakit yang ada di seluruh dunia",
+"Cara pengobatan penyakit",
+"Fungsi tubuh dan disabilitas seseorang"
+],
+"a": 3,
+"e": "ICF menggambarkan fungsi dan disabilitas seseorang, bukan sekadar daftar penyakit.",
+"src": "S2 no.1"
+},
+{
+"q": "Siapa yang memutuskan perlu tidaknya resusitasi saat henti jantung di akhir hidup?",
+"o": [
+"Dokter",
+"Keluarga pengguna",
+"Pengguna sendiri",
+"Staf perawatan"
+],
+"a": 2,
+"e": "Pengguna berhak memutuskan tindakan terhadap dirinya.",
+"src": "S3 no.45"
+},
+{
+"q": "Cara merapikan ruangan pengguna yang tepat:",
+"o": [
+"Masuk kamar tanpa izin",
+"Merapikan bersama pengguna",
+"Membuang barang lama tanpa memberi tahu",
+"Merapikan barang dari rumah menurut selera perawat"
+],
+"a": 1,
+"e": "Ruangan adalah ruang pribadi pengguna, jadi ia dilibatkan.",
+"src": "S4 no.23"
+},
+{
+"q": "Peran kelenjar keringat:",
+"o": [
+"Tidak berpengaruh pada kulit",
+"Hanya mengeluarkan keringat saat olahraga",
+"Mengatur suhu tubuh",
+"Hanya ada di area tertentu"
+],
+"a": 2,
+"e": "Keringat menguap dan menurunkan suhu tubuh.",
+"src": "S2 no.24"
+},
+{
+"q": "Pengguna tidak mau mandi. Tindakan yang tepat:",
+"o": [
+"Membujuk, atau menyeka badan dan mengganti baju",
+"Mengurungnya di kamar mandi",
+"Membiarkan tanpa bersih-bersih",
+"Memaksa mandi"
+],
+"a": 0,
+"e": "Kebersihan tetap dijaga tanpa memaksa.",
+"src": "S3 no.25"
+},
+{
+"q": "Cara merawat gigi palsu:",
+"o": [
+"Tidak perlu dibersihkan sering-sering",
+"Direndam dalam larutan air dingin",
+"Hanya dibilas",
+"Dicuci air panas"
+],
+"a": 1,
+"e": "Air panas bisa merusak bentuk gigi palsu.",
+"src": "S3 no.31"
+},
+{
+"q": "Pernyataan yang benar tentang demensia:",
+"o": [
+"Demensia Lewy body ditandai gangguan bicara",
+"Alzheimer tidak bisa diperlambat dengan obat",
+"Demensia Alzheimer lebih banyak pada perempuan dan ditandai disorientasi",
+"Demensia serebrovaskular ditandai halusinasi dan gejala Parkinson"
+],
+"a": 2,
+"e": "Halusinasi dan gejala Parkinson ciri Lewy body, bukan serebrovaskular.",
+"src": "S4 no.17"
+},
+{
+"q": "Pernyataan yang tepat tentang keamanan lingkungan:",
+"o": [
+"Tangga diberi pegangan tangan",
+"Lantai basah dibiarkan",
+"Kabel tak terpakai dibiarkan terpasang",
+"Lantai basah tak perlu diberi tanda"
+],
+"a": 0,
+"e": "Pegangan dan lantai kering mencegah jatuh.",
+"src": "S2 no.8"
+},
+{
+"q": "Pak A ingin bersama keluarga agar tetap mendapat kasih sayang. Tingkat hierarki Maslow-nya:",
+"o": [
+"Penghargaan",
+"Kasih sayang",
+"Rasa aman",
+"Fisiologis"
+],
+"a": 1,
+"e": "Ingin dicintai dan dimiliki termasuk kebutuhan kasih sayang.",
+"src": "S4 no.39"
+},
+{
+"q": "Mengenai berdandan sebagai perawatan diri:",
+"o": [
+"Perawat harus berselera bagus",
+"Berdandan menimbulkan iritasi",
+"Tidak perlu jika tidak keluar rumah",
+"Berdandan meningkatkan semangat dan kondisi fisik"
+],
+"a": 3,
+"e": "Berdandan menjaga harga diri dan semangat.",
+"src": "S4 no.34"
+},
+{
+"q": "Ibu Nakamura (84) tiba-tiba mengamuk setelah makan. Tindakan perawat:",
+"o": [
+"Mengikatnya",
+"Tetap tenang dan hubungi manajer",
+"Mengurungnya di kamar",
+"Langsung memberinya obat psikiatri"
+],
+"a": 1,
+"e": "Pengikatan dan penguncian dilarang.",
+"src": "S3 no.33"
+},
+{
+"q": "Ibu Ishi (83, Alzheimer) menolak mandi karena merasa sudah mandi kemarin. Tindakan:",
+"o": [
+"Membujuk terus sampai setuju",
+"Menunjukkan bukti ia belum mandi",
+"Memaksanya masuk kamar mandi",
+"Mandi bisa ditunda ke hari berikutnya"
+],
+"a": 3,
+"e": "Jangan memaksa atau membantah pengguna demensia.",
+"src": "S3 no.40"
+},
+{
+"q": "Hal yang perlu diperhatikan saat mengganti popok:",
+"o": [
+"Membuka tirai lebar-lebar agar udara masuk",
+"Hindari membuka kulit pengguna lebih dari perlu",
+"Tidak perlu menutupi karena pengguna sudah terbiasa",
+"Melepas semua pakaian agar mudah"
+],
+"a": 1,
+"e": "Menjaga privasi dan kenyamanan: buka hanya bagian yang dibersihkan.",
+"src": "S3 no.35"
+},
+{
+"q": "Berbicara dengan pengguna demensia:",
+"o": [
+"Bicara tenang dan sederhana",
+"Mengabaikan perasaannya",
+"Bicara hanya saat ia meminta",
+"Memakai kalimat panjang dan rumit"
+],
+"a": 0,
+"e": "Kalimat sederhana lebih mudah dipahami.",
+"src": "S2 no.39"
+},
+{
+"q": "Cara menuruni jalan miring (lereng) dengan kursi roda:",
+"o": [
+"Menaikkan roda belakang",
+"Dilewati dengan roda kecil",
+"Turun perlahan dengan roda belakang",
+"Maju menghadap depan sambil turun"
+],
+"a": 2,
+"e": "Turun pelan lewat roda belakang menjaga kursi roda tetap terkendali.",
+"src": "S4 no.21"
+},
+{
+"q": "Cara mencegah pengguna hemiplegia jatuh saat berdiri dari tempat tidur:",
+"o": [
+"Perawat menopang lutut agar tidak tertekuk",
+"Membiarkan pengguna berdiri tanpa bantuan",
+"Hanya memberi aba-aba dengan suara",
+"Menyuruh pengguna berdiri sendiri"
+],
+"a": 0,
+"e": "Lutut sisi lumpuh mudah tertekuk, jadi perlu ditopang.",
+"src": "S2 no.38"
+}
+]
+]
+}
