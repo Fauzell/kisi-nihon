@@ -57,7 +57,9 @@ const fmt=s=>String(Math.max(0,s)/60|0).padStart(2,"0")+":"+String(Math.max(0,s)
 const num=h=>h.split(/(<[^>]+>)/).map((t,i)=>i%2?t:t.replace(/\d+/g,'<span class="nm">$&</span>')).join("");
 const sp=h=>h.replace(/<br><span class="qq">/g,'<span class="qq">').replace(/<br>/g,'<i class="gp"></i>').replace(/(^|<i class="gp"><\/i>)([ABC])：/g,'$1<b class="spk">$2</b>：');
 const fg=(s,z)=>num((S.f||z)?sp(s).replace(RE,m=>`<ruby>${m}<rt>${DICT[m]}</rt></ruby>`):sp(s));
-const qh=(q,z)=>q.r?num(sp(q.q).replace(/「(.+?)」/,"<u>$1</u>")):fg(q.q,z);
+const ex=v=>String(v||"").replace(/[<>&"]/g,"");
+const qg=q=>q.g?`<figure class="qf"><img src="data/img/${ex(q.g)}" alt="${ex(q.ga)}" decoding="async"><figcaption>${ex(q.gc)}</figcaption></figure>`:"";
+const qh=(q,z)=>qg(q)+(q.r?num(sp(q.q).replace(/「(.+?)」/,"<u>$1</u>")):fg(q.q,z));
 /* data lembar hasil: diisi pengguna sendiri lewat "Lengkapi lembar hasil", disimpan di perangkat ini saja (kisi-lembar) */
 const LK="kisi-lembar",ACCOUNT=Object.assign({nama:"",email:"",foto:"",negara:"",lahir:"",jk:"",lokasi:""},(()=>{try{return JSON.parse(localStorage.getItem(LK))||{}}catch(e){return{}}})());const ft=v=>String(v||"-").replace(/[<>&]/g,"");/* nanti diisi dari akun yang login */
 async function go(p){if(!p.s){try{p=await loadPack(p)}catch(e){alertLoad();return}}cur=p;rules()}
