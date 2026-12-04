@@ -39,6 +39,10 @@ const dipakai = new Set();
 for (const e of indeks) if (e.file) for (const q of JSON.parse(baca(path.join(DATA, e.file))).s.flat()) if (q && q.g) dipakai.add(q.g);
 if (fs.existsSync(path.join(DATA, 'img'))) for (const f of fs.readdirSync(path.join(DATA, 'img'))) cek(dipakai.has(f), `img/${f}: tidak dipakai soal mana pun`);
 
+/* gambar soal harus punya kredit di halaman Syarat (web/index.html, data-kredit) */
+const idx = baca('web/index.html');
+for (const g of dipakai) cek(idx.includes(`data-kredit="${g}"`), `${g}: tidak ada di daftar Gambar dan hak cipta (web/index.html, data-kredit)`);
+
 /* 2. CSP Netlify = CSP VPS */
 const csp = (t, re) => (t.match(re) || [])[1];
 const cn = csp(baca('netlify.toml'), /Content-Security-Policy\s*=\s*"([^"]+)"/);

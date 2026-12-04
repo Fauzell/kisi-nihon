@@ -713,6 +713,8 @@ details.md-pola[open]>summary{margin-bottom:var(--s-2)}
 .lg-body{display:grid;gap:var(--s-2);padding:var(--s-4)}
 .lg-body h3{margin:var(--s-3) 0 0;font:700 var(--t-md)/1.4 var(--f-head);color:var(--ink)}
 .lg-body h3:first-child{margin-top:0}
+.lg-kredit{margin:0;padding-left:var(--s-5);display:grid;gap:var(--s-2);font-size:var(--t-sm)}
+.lg-kredit a{overflow-wrap:anywhere}
 .lg-body p{margin:0;font-size:var(--t-sm);line-height:1.65;color:var(--ink)}
 .sr-form{display:grid;gap:var(--s-4);padding:var(--s-4);border-top:1px solid var(--line)}
 .sr-form[hidden]{display:none}
@@ -1372,10 +1374,11 @@ body.ovl-open{overflow:hidden}
     <section class="page-title">
       <span class="kicker">Profil</span>
       <h1>Syarat dan privasi</h1>
-      <p>Draf untuk versi uji coba. Diperbarui 24 November 2026.</p>
+      <p>Draf untuk versi uji coba. Diperbarui 4 Desember 2026.</p>
     </section>
 
     <p class="lg-note">Dokumen ini masih draf dan baru tersedia dalam bahasa Indonesia.</p>
+    <p class="lg-note" data-no-i18n lang="id">Soal bergambar: lihat <a href="#kredit">Gambar dan hak cipta</a>.</p>
 
     <section class="pf-sec" aria-labelledby="lg-s1">
       <h2 class="section-title" id="lg-s1">Syarat penggunaan</h2>
@@ -1410,6 +1413,23 @@ body.ovl-open{overflow:hidden}
         <p>Nama, email, perangkat yang sedang dipakai untuk masuk, dan kemajuan belajarmu disimpan di Supabase dengan server di Singapura. Data lembar hasil (nama sesuai paspor, kewarganegaraan, tanggal lahir, jenis kelamin, lokasi ujian) hanya tersimpan bila kamu mengisinya sendiri, dan disimpan terenkripsi. Satu akun hanya bisa dipakai di satu perangkat pada satu waktu; pindah perangkat dibatasi satu kali per 30 hari. Pengelola dapat melihat email, perangkat, akses paket, skor simulasi, dan kemajuan belajarmu lewat panel admin untuk membantu pengguna dan memantau pelanggaran; setiap tindakan admin tercatat, dan data lembar hasil yang terenkripsi tidak ditampilkan di panel admin. Pemrosesan data ini mengikuti Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.</p>
         <h3>11. Hak-mu</h3>
         <p>Kamu berhak meminta salinan, perbaikan, atau penghapusan data yang pernah kamu kirim. Hubungi Tim KISI NIHON lewat formulir Saran dan masukan di menu Profil (isi email jika ingin dibalas).</p>
+      </div>
+    </section>
+
+    <section class="pf-sec" id="kredit" aria-labelledby="lg-s3">
+      <h2 class="section-title" id="lg-s3">Gambar dan hak cipta</h2>
+      <div class="panel lg-body" data-no-i18n lang="id">
+        <h3>12. Gambar di soal</h3>
+        <p>Sebagian soal memakai gambar dari Wikimedia Commons yang berlisensi bebas (domain publik, CC0, atau CC BY). Pembuat, lisensi, dan tautan sumber tiap gambar ada di bawah gambar itu dan di daftar ini. Gambar sudah dikecilkan dan dikompres.</p>
+        <ul class="lg-kredit">
+          <li data-kredit="nogyo-10-04.webp">Soal 4, irigasi tetes: <a href="https://commons.wikimedia.org/wiki/File:Drip_irrigation.jpg" rel="noopener noreferrer" target="_blank">Drip irrigation.jpg</a>, oleh United States Department of Agriculture, lisensi Domain publik.</li>
+          <li data-kredit="nogyo-10-05.webp">Soal 5, sprinkler: <a href="https://commons.wikimedia.org/wiki/File:Sprinkler_Irrigation_head.jpg" rel="noopener noreferrer" target="_blank">Sprinkler Irrigation head.jpg</a>, oleh Craig Camp, lisensi <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener noreferrer" target="_blank">CC BY 2.0</a>.</li>
+          <li data-kredit="nogyo-10-07.webp">Soal 7, termometer maksimum-minimum: <a href="https://commons.wikimedia.org/wiki/File:Maximum-minimum_thermometer_-_DSC06539.JPG" rel="noopener noreferrer" target="_blank">Maximum-minimum thermometer - DSC06539.JPG</a>, oleh Daderot, lisensi Domain publik.</li>
+          <li data-kredit="nogyo-10-27.webp">Soal 27, benih padi bertunas: <a href="https://commons.wikimedia.org/wiki/File:Germinated_rice_for_hand_broadcasting_Cambodia_(10698056723).jpg" rel="noopener noreferrer" target="_blank">Germinated rice for hand broadcasting Cambodia (10698056723).jpg</a>, oleh Department of Foreign Affairs and Trade, lisensi <a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener noreferrer" target="_blank">CC BY 2.0</a>.</li>
+          <li data-kredit="nogyo-10-29.webp">Soal 29, menanam bibit padi: <a href="https://commons.wikimedia.org/wiki/File:Rice_transplantation.jpg" rel="noopener noreferrer" target="_blank">Rice transplantation.jpg</a>, oleh youngki son, lisensi <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener noreferrer" target="_blank">CC0</a>.</li>
+        </ul>
+        <h3>13. Keberatan atas gambar</h3>
+        <p>Kalau kamu pemilik sebuah gambar dan keberatan, hubungi Tim KISI NIHON lewat formulir Saran dan masukan di menu Profil (pilih jenis Lainnya, sebut soal dan gambarnya). Gambar itu kami tarik dari situs dalam 24 jam sejak laporan diterima, lalu kami periksa. Bagian ini masih draf dan PERLU DICEK ahli hukum.</p>
       </div>
     </section>
 
@@ -2027,8 +2047,8 @@ body.ovl-open{overflow:hidden}
     if (AU_LOCK.indexOf(h) >= 0 && !auIn()){ auGated = true; history.replaceState(null, '', '#daftar'); h = '#daftar'; }
     else if (h !== '#daftar' && h !== '#masuk') auGated = false;
     var gate = document.getElementById('au-gate'); if (gate) gate.hidden = !auGated;
-    var view = h === '#b' ? 'beranda' : h === '#l' ? 'hub' : h === '#s' ? 'latihan' : (h === '#masuk' || h === '#daftar') ? 'masuk' : h === '#u' ? 'profil' : h === '#e' ? 'ubah' : h === '#syarat' ? 'syarat' : h === '#p' ? 'paket' : h === '#m' ? 'modul' : h === '#mg' ? 'modulgh' : h === '#mb' ? 'modulbaca' : h === '#rp' ? 'riwayatbayar' : h === '#no' ? 'notifhalaman' : 'landing';
-    if (view === curView) return;
+    var view = h === '#b' ? 'beranda' : h === '#l' ? 'hub' : h === '#s' ? 'latihan' : (h === '#masuk' || h === '#daftar') ? 'masuk' : h === '#u' ? 'profil' : h === '#e' ? 'ubah' : (h === '#syarat' || h === '#kredit') ? 'syarat' : h === '#p' ? 'paket' : h === '#m' ? 'modul' : h === '#mg' ? 'modulgh' : h === '#mb' ? 'modulbaca' : h === '#rp' ? 'riwayatbayar' : h === '#no' ? 'notifhalaman' : 'landing';
+    if (view === curView){ if (h === '#kredit'){ var kr = document.getElementById('kredit'); if (kr) kr.scrollIntoView(); } return; }
     var from = curView; curView = view;
     landing.hidden = view !== 'landing'; beranda.hidden = view !== 'beranda';
     hub.hidden = view !== 'hub'; latihan.hidden = view !== 'latihan'; masuk.hidden = view !== 'masuk'; profil.hidden = view !== 'profil'; ubahprofil.hidden = view !== 'ubah'; syarat.hidden = view !== 'syarat'; paket.hidden = view !== 'paket'; riwayatbayar.hidden = view !== 'riwayatbayar'; notifhalaman.hidden = view !== 'notifhalaman';
