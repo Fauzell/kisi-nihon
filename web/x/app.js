@@ -24,10 +24,10 @@ document.addEventListener("click",e=>{const b=e.target.closest(".rv-lap-b,.rv-la
  if(b.classList.contains("rv-lap-b")){w.querySelector(".rv-lap-f").hidden=false;b.hidden=true;w.querySelector("textarea").focus();return}
  const ta=w.querySelector("textarea"),m=w.querySelector(".rv-lap-m"),t=ta.value.trim();if(!t){ta.focus();return}
  b.disabled=true;const T=x=>window.KN?KN.t(x):x;
- fetch(kisiAkun.rest+"saran",{method:"POST",headers:{"Content-Type":"application/json",apikey:kisiAkun.key,Prefer:"return=minimal"},body:JSON.stringify({jenis:"Soal atau jawaban salah",isi:("["+w.dataset.lap+"] "+t).slice(0,1000),email:null})})
-  .then(r=>{if(!r.ok)throw 0;ta.value="";w.querySelector(".rv-lap-f").hidden=true;m.classList.remove("bad");m.textContent=T("Terima kasih! Laporanmu sudah terkirim.")})
-  .catch(()=>{m.classList.add("bad");m.textContent=T("Laporan belum terkirim. Coba lagi.")})
-  .then(()=>{m.hidden=false;m.setAttribute("role","status");m.setAttribute("aria-live","polite");b.disabled=false})});
+ kisiAkun.kirimSaran("Soal atau jawaban salah",("["+w.dataset.lap+"] "+t).slice(0,1000),null)
+  .then(h=>{if(h==="ok"){ta.value="";w.querySelector(".rv-lap-f").hidden=true;m.classList.remove("bad");m.textContent=T("Terima kasih! Laporanmu sudah terkirim.")}
+   else{m.classList.add("bad");m.textContent=T(h==="terlalu_sering"?"Sudah banyak kiriman dari perangkat ini. Coba lagi nanti.":"Laporan belum terkirim. Coba lagi.")}
+   m.hidden=false;m.setAttribute("role","status");m.setAttribute("aria-live","polite");b.disabled=false})});
 const OWN=()=>window.kisiAkun&&!window.KISI_PROTOTIPE?kisiAkun.aksesLokal():[];
 /* Streak belajar (sama format dengan web/index.html, kunci localStorage kisi-streak dipakai bersama) */
 function vkHariKe(){return Math.floor((Date.now()-new Date().getTimezoneOffset()*60000)/864e5)}

@@ -288,5 +288,27 @@ window.kisiAkun = (function(){
       .then(function(c){ return c.auth.signOut(); }).catch(function(){}).then(function(){ if (aman) hapusLokal(); });
   }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, riwayatBayar: riwayatBayar, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, pesananBatal: pesananBatal, simpanStreak: simpanStreak, rest: URL + '/rest/v1/', key: KEY };
+  /* id perangkat acak (bukan data pribadi) untuk pembatas laju formulir saran dan laporan soal */
+  function idPerangkat(){
+    try {
+      var v = localStorage.getItem('kisi-perangkat');
+      if (!v || v.length < 8){
+        var b = new Uint8Array(12); crypto.getRandomValues(b);
+        v = Array.prototype.map.call(b, function(x){ return ('0' + x.toString(16)).slice(-2); }).join('');
+        localStorage.setItem('kisi-perangkat', v);
+      }
+      return v;
+    } catch(e){ return 'tanpa-penyimpanan'; }
+  }
+  /* kirim ke tabel saran; hasil: 'ok' | 'terlalu_sering' | 'galat' */
+  function kirimSaran(jenis, isi, email){
+    return fetch(URL + '/rest/v1/saran', { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: KEY, Prefer: 'return=minimal' },
+      body: JSON.stringify({ jenis: jenis, isi: isi, email: email || null, perangkat: idPerangkat() }) })
+      .then(function(r){
+        if (r.ok) return 'ok';
+        return r.json().then(function(j){ return /terlalu_sering/.test((j && j.message) || '') ? 'terlalu_sering' : 'galat'; }, function(){ return 'galat'; });
+      }).catch(function(){ return 'galat'; });
+  }
+
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, riwayatBayar: riwayatBayar, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, pesananBatal: pesananBatal, simpanStreak: simpanStreak, kirimSaran: kirimSaran, rest: URL + '/rest/v1/', key: KEY };
 })();

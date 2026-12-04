@@ -138,6 +138,7 @@ window.KN_DATA = function(tr){
     ['Laporan belum terkirim. Coba lagi.','報告を送信できませんでした。もう一度お試しください。','Report not sent. Please try again.'],
     ['Mengirim...','送信中…','Sending...'],
     ['Terima kasih! Saranmu sudah terkirim.','ありがとうございます！ご意見を送信しました。','Thank you! Your suggestion has been sent.'],
+    ['Sudah banyak kiriman dari perangkat ini. Coba lagi nanti.','この端末からの送信が多すぎます。しばらくしてからもう一度お試しください。','Too many submissions from this device. Try again later.'],
     ['Saran belum terkirim. Cek internetmu, lalu coba lagi.','送信できませんでした。通信を確認して、もう一度お試しください。','Not sent yet. Check your internet and try again.'],
     ['Jangan diisi','入力しないでください','Leave empty'],
     ['Akses unggulan','おすすめのコース','Featured access'],

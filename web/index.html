@@ -2483,10 +2483,13 @@ body.ovl-open{overflow:hidden}
       if (!isi.value.trim()){ err.hidden = false; isi.setAttribute('aria-invalid', 'true'); isi.focus(); return; }
       btn.disabled = true; btn.textContent = T('Mengirim...');
       if (f.elements['bot-field'].value){ f.reset(); show('ok', 'Terima kasih! Saranmu sudah terkirim.'); btn.disabled = false; btn.textContent = T('Kirim saran'); return; }
-      fetch(kisiAkun.rest + 'saran', { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: kisiAkun.key, Prefer: 'return=minimal' }, body: JSON.stringify({ jenis: f.elements.jenis.value, isi: isi.value.trim(), email: f.elements.email.value.trim() || null }) })
-        .then(function(r){ if (!r.ok) throw new Error(r.status); f.reset(); show('ok', 'Terima kasih! Saranmu sudah terkirim.'); })
-        .catch(function(){ show('no', 'Saran belum terkirim. Cek internetmu, lalu coba lagi.'); })
-        .then(function(){ btn.disabled = false; btn.textContent = T('Kirim saran'); });
+      kisiAkun.kirimSaran(f.elements.jenis.value, isi.value.trim(), f.elements.email.value.trim())
+        .then(function(h){
+          if (h === 'ok'){ f.reset(); show('ok', 'Terima kasih! Saranmu sudah terkirim.'); }
+          else if (h === 'terlalu_sering') show('no', 'Sudah banyak kiriman dari perangkat ini. Coba lagi nanti.');
+          else show('no', 'Saran belum terkirim. Cek internetmu, lalu coba lagi.');
+          btn.disabled = false; btn.textContent = T('Kirim saran');
+        });
     });
   })();
 
