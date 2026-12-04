@@ -41,10 +41,9 @@ let h = baca('index.html');
 for (const re of [/<!DOCTYPE html>\s*/i, /<html[^>]*>\s*/i, /<head>\s*/i, /<\/head>\s*/i, /<body[^>]*>\s*/i, /<\/body>\s*/i, /<\/html>\s*/i, /<meta charset="utf-8">\s*/i, /<meta name="viewport"[^>]*>\s*/i]) h = h.replace(re, '');
 h = h.replace(/<title>.*?<\/title>/, '<title>KISI NIHON</title>' + BENDERA);
 h = ganti(h, "var VK_FREE = 20,", "var VK_FREE = window.KISI_PENUH ? 1e9 : 20,", 'index.html');
-h = ganti(h, "    var s = 'Sisa latihan gratis hari ini: ' +", "    if (window.KISI_PENUH){ el.textContent = 'Pratinjau akses penuh: latihan tanpa batas.'; return; }\n    var s = 'Sisa latihan gratis hari ini: ' +", 'index.html');
-h = ganti(h, `'<option value="s:' + esc(s[1]) + '" disabled>'`, `'<option value="s:' + esc(s[1]) + '"' + (window.KISI_PENUH ? '' : ' disabled') + '>'`, 'index.html');
-h = ganti(h, `' (' + esc(T('Berbayar')) + ')</option>'`, `' (' + (window.KISI_PENUH ? 'akses penuh' : esc(T('Berbayar'))) + ')</option>'`, 'index.html');
-h = ganti(h, "vkHub.setPool(a, v.indexOf('s:') === 0);", "vkHub.setPool(a, v.indexOf('s:') === 0 && !window.KISI_PENUH);", 'index.html');
+h = ganti(h, "(punya ? '' : ' disabled')", "(punya || window.KISI_PENUH ? '' : ' disabled')", 'index.html');
+h = ganti(h, "(punya ? '' : ' (' + esc(T('Berbayar')) + ')')", "(punya || window.KISI_PENUH ? '' : ' (' + esc(T('Berbayar')) + ')')", 'index.html');
+h = ganti(h, "vkHub.setPool(a, v.indexOf('s:') === 0 && !milik);", "vkHub.setPool(a, v.indexOf('s:') === 0 && !milik && !window.KISI_PENUH);", 'index.html');
 h = h.replace(/(\s*)$/, '\n' + SAKELAR);
 tulis('index.html', h);
 
@@ -53,7 +52,7 @@ let x = baca('x/index.html');
 x = ganti(x, '<script src="../assets/lindung.js">', BENDERA + '<script src="../assets/lindung.js">', 'x/index.html');
 x = ganti(x, '</body>', SAKELAR + '</body>', 'x/index.html');
 tulis('x/index.html', x);
-tulis('x/app.js', ganti(baca('x/app.js'), 'paid=!p.demo,', 'paid=!p.demo&&!window.KISI_PENUH,', 'x/app.js'));
+tulis('x/app.js', ganti(baca('x/app.js'), 'paid=!p.demo&&!p.gratis&&', 'paid=!window.KISI_PENUH&&!p.demo&&!p.gratis&&', 'x/app.js'));
 
 /* 3. Modul: isi semua bab dari konten/, bab non-pilot dibuka hanya saat akses penuh (satu file per bidang, lihat MD_FILES) */
 const MODUL = [

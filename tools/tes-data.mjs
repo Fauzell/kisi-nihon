@@ -1,0 +1,57 @@
+/* KISI NIHON · tes data dan konfigurasi (Node murni, tanpa dependensi). Jalankan: npm run tes
+   Memeriksa: paket soal (indeks, jumlah, kunci jawaban, pembahasan, gambar), CSP Netlify = CSP VPS,
+   tidak ada skrip/atribut sisipan di HTML. Keluar dengan kode 1 bila ada yang salah. */
+import fs from 'node:fs';
+import path from 'node:path';
+
+const gagal = [];
+const cek = (ok, pesan) => { if (!ok) gagal.push(pesan); };
+const baca = (f) => fs.readFileSync(f, 'utf8');
+const DATA = 'web/x/data';
+
+/* 1. paket soal */
+const indeks = JSON.parse(baca(path.join(DATA, 'index.json')));
+let paket = 0, soal = 0;
+for (const e of indeks) {
+  if (!e.file) continue;
+  const f = path.join(DATA, e.file);
+  if (!fs.existsSync(f)) { cek(false, `index.json: ${e.n} menunjuk ${e.file} yang tidak ada`); continue; }
+  const p = JSON.parse(baca(f)); paket++;
+  const semua = (p.s || []).flat();
+  if (e.on) cek(semua.length === e.jumlah, `${e.file}: jumlah soal ${semua.length}, index.json menulis ${e.jumlah}`);
+  semua.forEach((q, i) => {
+    const w = `${e.file} soal ${i + 1}`;
+    if (!q) { cek(!e.on, `${w}: kosong (null) di paket aktif`); return; }
+    soal++;
+    cek(typeof q.q === 'string' && q.q.length > 0, `${w}: teks soal kosong`);
+    cek(Array.isArray(q.o) && q.o.length >= 2, `${w}: pilihan kurang dari 2`);
+    cek(Number.isInteger(q.a) && q.a >= 0 && q.a < (q.o || []).length, `${w}: kunci jawaban (a=${q.a}) di luar pilihan`);
+    cek(typeof q.e === 'string' && q.e.trim().length > 0, `${w}: pembahasan (e) kosong`);
+    if (q.g) {
+      cek(fs.existsSync(path.join(DATA, 'img', q.g)), `${w}: gambar ${q.g} tidak ada di x/data/img/`);
+      cek(q.gc && q.gc.length > 0, `${w}: gambar tanpa atribusi (gc)`);
+      cek(q.ga && q.ga.length > 0, `${w}: gambar tanpa teks alt (ga)`);
+    }
+  });
+}
+/* gambar yatim (ada berkas, tidak dipakai soal mana pun) */
+const dipakai = new Set();
+for (const e of indeks) if (e.file) for (const q of JSON.parse(baca(path.join(DATA, e.file))).s.flat()) if (q && q.g) dipakai.add(q.g);
+if (fs.existsSync(path.join(DATA, 'img'))) for (const f of fs.readdirSync(path.join(DATA, 'img'))) cek(dipakai.has(f), `img/${f}: tidak dipakai soal mana pun`);
+
+/* 2. CSP Netlify = CSP VPS */
+const csp = (t, re) => (t.match(re) || [])[1];
+const cn = csp(baca('netlify.toml'), /Content-Security-Policy\s*=\s*"([^"]+)"/);
+const cv = csp(baca('deploy/vps/kisi-headers.conf'), /Content-Security-Policy\s+"([^"]+)"/);
+cek(cn && cv && cn === cv, 'CSP di netlify.toml berbeda dari deploy/vps/kisi-headers.conf');
+
+/* 3. HTML: tanpa atribut on*= dan tanpa skrip sisipan (build juga menolak ini; di sini lebih cepat) */
+for (const f of ['web/index.html', 'web/x/index.html', 'web/404.html']) {
+  if (!fs.existsSync(f)) continue;
+  const h = baca(f);
+  cek(!/\son[a-z]+\s*=\s*["']/i.test(h.replace(/<script[\s\S]*?<\/script>/gi, '')), `${f}: ada atribut on*=`);
+}
+
+console.log(`tes-data: ${paket} paket, ${soal} soal diperiksa`);
+if (gagal.length) { console.error(`\n${gagal.length} masalah:\n- ` + gagal.join('\n- ')); process.exit(1); }
+console.log('tes-data: semua lolos');
