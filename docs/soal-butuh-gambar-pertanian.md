@@ -2,7 +2,7 @@
 
 Soal bergambar dari PDF sumber **sementara diganti soal deskriptif** di `web/x/data/nogyo-10.json` (Pertanian Bagian 10). Tiap soal pengganti punya field `gp` yang menyebut gambar yang akan dipasang nanti. Kode `B2 no.43` = PDF Bagian 2 nomor 43.
 
-Aturan gambar (keputusan pemilik): tidak boleh gambar dari internet atau dari contoh soal pihak lain; foto hanya milik sendiri atau berlisensi CC0; format WebP, lebar maks. 640 px, ≤ 40 KB, di `web/x/data/img/`. Mesin Simulasi belum punya field gambar `g` dan CSP `img-src 'self'` (tambahkan saat gambar siap).
+Status 4 Des 2026: 5 gambar terpasang (soal 4, 5, 7, 27, 29), sisanya belum ketemu gambar CC0/PD/CC BY yang pas di Commons (pencarian dibatasi laju). Aturan gambar (keputusan pemilik): tidak boleh gambar dari internet atau dari contoh soal pihak lain; foto hanya milik sendiri atau berlisensi CC0; format WebP, lebar maks. 640 px, ≤ 40 KB, di `web/x/data/img/`. Mesin Simulasi belum punya field gambar `g` dan CSP `img-src 'self'` (tambahkan saat gambar siap).
 
 ## Soal pengganti di Bagian 10
 
@@ -11,10 +11,10 @@ Aturan gambar (keputusan pemilik): tidak boleh gambar dari internet atau dari co
 | 1 | transplanter | B2 no.43 | belum ada |
 | 2 | rotary (pengolah tanah) | B2 no.39 | belum ada |
 | 3 | mulut gembor | B2 no.37, 41 | belum ada |
-| 4 | tube penyiram tetes | B2 no.37; B7 no.42 | belum ada |
-| 5 | sprinkler | B2 no.37, 41; B7 no.42 | belum ada |
+| 4 | tube penyiram tetes | B2 no.37; B7 no.42 | terpasang (lihat docs/kredit-gambar-pertanian.md) |
+| 5 | sprinkler | B2 no.37, 41; B7 no.42 | terpasang (lihat docs/kredit-gambar-pertanian.md) |
 | 6 | tensiometer | B4 no.29 | belum ada |
-| 7 | termometer maksimum-minimum | B4 no.22, 31 | belum ada |
+| 7 | termometer maksimum-minimum | B4 no.22, 31 | terpasang (lihat docs/kredit-gambar-pertanian.md) |
 | 8 | meteran pH tanah | B7 no.25 | belum ada |
 | 9 | struktur tanah remah | B2 no.38 | belum ada |
 | 10 | struktur tanah berbutir tunggal | B2 no.38; B7 no.7 | belum ada |
@@ -34,9 +34,9 @@ Aturan gambar (keputusan pemilik): tidak boleh gambar dari internet atau dari co
 | 24 | stroberi di bangku tinggi | B7 no.35 | belum ada |
 | 25 | struktur benih padi (sekam) | B3 no.23; B8 no.27 | belum ada |
 | 26 | mesin pengering biji | B3 no.22; B8 no.15-16 | belum ada |
-| 27 | benih padi bertunas baik | B3 no.21; B8 no.9 | belum ada |
+| 27 | benih padi bertunas baik | B3 no.21; B8 no.9 | terpasang (lihat docs/kredit-gambar-pertanian.md) |
 | 28 | pakaian penyemprotan pestisida | B3 no.26; B7 no.21 | belum ada |
-| 29 | cara menanam bibit yang benar | B2 no.34-35; B7 no.32 | belum ada |
+| 29 | cara menanam bibit yang benar | B2 no.34-35; B7 no.32 | terpasang (lihat docs/kredit-gambar-pertanian.md) |
 
 ## Soal bergambar PDF yang belum punya pengganti
 
