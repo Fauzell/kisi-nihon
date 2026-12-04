@@ -2077,6 +2077,8 @@ body.ovl-open{overflow:hidden}
       var jp = it.querySelector('small[lang="ja"]'), kode = it.getAttribute('href') === 'x/' ? 'jft'
         : Object.keys(AK_BIDANG).filter(function(k){ return jp && AK_BIDANG[k] === jp.textContent; })[0];
       if (!kode || own.indexOf(kode) < 0) return;
+      /* bidang yang kuisnya belum ada (mis. 航空) tetap "Segera": jangan dipindah dan jangan diberi tautan */
+      if (kode !== 'jft' && VK_SSW_SIAP.indexOf(AK_BIDANG[kode]) < 0) return;
       it.classList.remove('locked'); it.setAttribute('href', kode === 'jft' ? 'x/' : '#l'); it.setAttribute('data-ms', kode);
       /* bidang SSW di Akses kamu = latihan (bukan modul): ketuk memilih materi bidang itu di kartu Latihan kosakata */
       if (kode !== 'jft') it.setAttribute('data-vk-src', 's:' + AK_BIDANG[kode]);
