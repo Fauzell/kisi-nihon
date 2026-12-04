@@ -1,14 +1,15 @@
 /* KISI NIHON · simulasi JFT-Basic A2
    Soal tidak lagi ditulis di file ini: daftar paket ada di data/index.json,
    isi tiap paket ada di data/<nama-paket>.json. */
-const Q=new URLSearchParams(location.search),DEMO=Q.has("d")||Q.has("demo");  // x/?d = hanya paket demo (?demo = alamat lama)
+const Q=new URLSearchParams(location.search),DEMO=Q.has("d")||Q.has("demo"),BID=Q.get("b")||"";  // x/?d = hanya paket demo (?demo = alamat lama)
 const MENIT=p=>p.menit||60;
 let P=[];                 // daftar paket dari data/index.json
 const PK={};              // cache paket yang sudah dimuat
 async function loadIndex(){P=await KD.json("data/index.json",{cache:"no-cache"})}
-async function loadPack(e){if(PK[e.n])return PK[e.n];const p=await KD.json("data/"+e.file,{cache:"no-cache"});p.on=e.on;p.menit=e.menit;p.demo=e.demo;PK[e.n]=p;return p}
+async function loadPack(e){if(PK[e.n])return PK[e.n];const p=await KD.json("data/"+e.file,{cache:"no-cache"});p.on=e.on;p.menit=e.menit;p.demo=e.demo;p.bidang=e.bidang;p.gratis=e.gratis;PK[e.n]=p;return p}
 const SN=["Moji","Kaiwa","Chōkai","Dokkai"];
-const L=["Sesi 1 · 文字と語彙 / Moji to Goi","Sesi 2 · 会話と表現 / Kaiwa to Hyōgen","Sesi 3 · 聴解 / Chōkai","Sesi 4 · 読解 / Dokkai"];
+const L0=["Sesi 1 · 文字と語彙 / Moji to Goi","Sesi 2 · 会話と表現 / Kaiwa to Hyōgen","Sesi 3 · 聴解 / Chōkai","Sesi 4 · 読解 / Dokkai"];
+const SNx=()=>cur&&cur.bidang?["Bagian"]:SN,Lx=x=>cur&&cur.bidang?"Bagian "+(x+1):L0[x];
 const app=document.getElementById("app");
 const rt=document.documentElement;
 function setTheme(t){window.kisiTemaSimpan?kisiTemaSimpan(t):(rt.dataset.theme=t)}
@@ -39,13 +40,13 @@ function streakCatat(){
 }
 function home(f=""){
  clearInterval(S.tid);app.className="";
- app.innerHTML=`<div class="page-title"><span class="kicker">JFT-Basic A2 · <span lang="ja">模擬試験</span></span>${DEMO?`<h1>Demo Simulasi JFT</h1><p>Versi singkat dengan sistem yang sama: 4 sesi · 15 menit · pembahasan dan terjemahan Indonesia</p>`:`<h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p>`}</div>${(()=>{const v=loadSave(),e=v&&P.find(x=>x.n===v.p);return e&&e.demo&&DEMO?`<div class="rsm"><b>Simulasi ${v.p} belum selesai</b><small>Sesi ${v.x+1} · soal ${v.c+1}</small><div class="cb"><button class="btn" id="rs">Lanjutkan</button><button class="btn ghost" id="rd">Hapus</button></div></div>`:""})()}<h2 class="section-title">Pilih paket soal</h2><input id="s" aria-label="Cari nama paket" placeholder="Cari nama paket..." value="${f}"><div class="grid"></div>`;
+ app.innerHTML=`<div class="page-title"><span class="kicker">${BID?`SSW · <span lang="ja">農業</span>`:`JFT-Basic A2 · <span lang="ja">模擬試験</span>`}</span>${BID?`<h1>Latihan ujian SSW Pertanian</h1><p>Soal latihan orisinal · pembahasan bahasa Indonesia</p>`:DEMO?`<h1>Demo Simulasi JFT</h1><p>Versi singkat dengan sistem yang sama: 4 sesi · 15 menit · pembahasan dan terjemahan Indonesia</p>`:`<h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p>`}</div>${(()=>{const v=loadSave(),e=v&&P.find(x=>x.n===v.p);return e&&e.demo&&DEMO?`<div class="rsm"><b>Simulasi ${v.p} belum selesai</b><small>Sesi ${v.x+1} · soal ${v.c+1}</small><div class="cb"><button class="btn" id="rs">Lanjutkan</button><button class="btn ghost" id="rd">Hapus</button></div></div>`:""})()}<h2 class="section-title">Pilih paket soal</h2><input id="s" aria-label="Cari nama paket" placeholder="Cari nama paket..." value="${f}"><div class="grid"></div>`;
  const g=app.querySelector(".grid");
- P.forEach(p=>{if(!!p.demo!==DEMO||!p.n.toLowerCase().includes(f.toLowerCase()))return;
+ P.forEach(p=>{if(!!p.demo!==DEMO||(BID?p.bidang!==BID:!!p.bidang)||!p.n.toLowerCase().includes(f.toLowerCase()))return;
   /* Simulasi lengkap berbayar (seperti SSW): paket tampil terkunci tapi bisa diklik. Yang gratis hanya Demo,
      untuk pengguna yang belum membeli akses atau paket apa pun. Cek pembeli dilakukan di server (Tahap 2). */
-  const n=p.on?p.jumlah:0,paid=!p.demo&&!OWN().includes("jft"),b=document.createElement("button");b.className="pk"+(paid&&n?" locked":"");b.disabled=!n;
-  b.innerHTML=`<span class="tag">${p.demo?"DEMO":"JFT"}</span><b>${p.n}</b><small>${n?(p.demo?n+" soal · "+MENIT(p)+" menit":n+" soal · Berbayar"):"Segera hadir"}</small>`;
+  const n=p.on?p.jumlah:0,paid=!p.demo&&!p.gratis&&!OWN().includes(p.bidang?"ssw:"+p.bidang:"jft"),b=document.createElement("button");b.className="pk"+(paid&&n?" locked":"");b.disabled=!n;
+  b.innerHTML=`<span class="tag">${p.demo?"DEMO":p.bidang?"SSW":"JFT"}</span><b>${p.n}</b><small>${n?(p.demo||p.gratis?n+" soal · "+MENIT(p)+" menit"+(p.gratis?" · Uji coba":""):n+" soal · Berbayar"):"Segera hadir"}</small>`;
   b.onclick=()=>paid?locked(p):go(p);g.append(b)});
  const rs=document.getElementById("rs");if(rs){rs.onclick=resume;document.getElementById("rd").onclick=()=>{clearSave();home()}}
  const s=document.getElementById("s");s.oninput=()=>{home(s.value);document.getElementById("s").focus()}
@@ -67,11 +68,11 @@ function locked(p){
 function alertLoad(){app.insertAdjacentHTML("afterbegin",`<div class="rsm"><b>Paket soal belum bisa dimuat</b><small>Cek internetmu, lalu muat ulang.</small></div>`)}
 function rules(){
  clearInterval(S.tid);app.className="";
- app.innerHTML=`<div class="top"><button class="btn ghost" id="bk" aria-label="Kembali">←</button><h2 style="margin:0">JFT - ${cur.n}</h2></div><div class="card"><b>Aturan ujian</b><ul class="ru"><li>Tanpa ujian berbicara dan menulis.</li><li>Waktu ${MENIT(cur)} menit untuk semua sesi.</li><li>Jawaban boleh ditinjau selama masih di sesi yang sama.</li><li>Sesi yang sudah ditinggalkan tidak bisa dibuka lagi.</li><li>Di Chōkai, soal yang sudah lewat tidak bisa dibuka lagi. Audio bisa diputar 2× per soal.</li></ul><p class="sm">${cur.s.length} sesi · ${cnt(cur)} soal · ${MENIT(cur)} menit</p><button class="btn" id="go">Mulai ujian</button></div>`;
+ app.innerHTML=`<div class="top"><button class="btn ghost" id="bk" aria-label="Kembali">←</button><h2 style="margin:0">${cur.bidang?"":"JFT - "}${cur.n}</h2></div><div class="card"><b>Aturan ujian</b><ul class="ru">${cur.bidang?`<li>Waktu ${MENIT(cur)} menit.</li><li>Jawaban boleh ditinjau selama waktu masih ada.</li><li>Struktur sesi dan waktu masih sementara. Belum mengikuti aturan resmi.</li>`:`<li>Tanpa ujian berbicara dan menulis.</li><li>Waktu ${MENIT(cur)} menit untuk semua sesi.</li><li>Jawaban boleh ditinjau selama masih di sesi yang sama.</li><li>Sesi yang sudah ditinggalkan tidak bisa dibuka lagi.</li><li>Di Chōkai, soal yang sudah lewat tidak bisa dibuka lagi. Audio bisa diputar 2× per soal.</li>`}</ul><p class="sm">${cur.s.length} sesi · ${cnt(cur)} soal · ${MENIT(cur)} menit</p><button class="btn" id="go">Mulai ujian</button></div>`;
  document.getElementById("bk").onclick=()=>home();
  document.getElementById("go").onclick=begin
 }
-function begin(){S={f:0,t:0,pl:{},R:[],perm:cur.s.map(d=>d.map(q=>shuf(q.o.length))),t0:Date.now(),no:"KSN-"+new Date().getFullYear()+"-"+(10000+Math.floor(Math.random()*90000))};S.end=S.t0+MENIT(cur)*60000;S.sets=build(S.perm);openSess(0)}
+function begin(){S={f:0,t:0,pl:{},R:[],perm:cur.s.map(d=>d.map(q=>q.k?[...Array(q.o.length).keys()]:shuf(q.o.length))),t0:Date.now(),no:"KSN-"+new Date().getFullYear()+"-"+(10000+Math.floor(Math.random()*90000))};S.end=S.t0+MENIT(cur)*60000;S.sets=build(S.perm);openSess(0)}
 const KEY="kn-sim";
 const loadSave=()=>{try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({pl:S.pl,p:cur.n,perm:S.perm,x:S.x,c:S.c,a:S.a,g:S.g,R:S.R,end:S.end,t0:S.t0,no:S.no,f:S.f,t:S.t}))}catch(e){}};
@@ -114,9 +115,9 @@ function auPlay(q){const k=S.x+"_"+S.c;if((S.pl[k]||0)>=PLMAX||AU.on)return;S.pl
  else{const t0=Date.now();AU.iv=setInterval(()=>{AU.p=Math.min(100,(Date.now()-t0)/60);if(AU.p>=100)end();else auUI(q)},100)}
  auUI(q)}
 function exam(){
- const q=set[S.c],T=set.length,lst=S.x===2,last=S.c===T-1,fin=S.x===cur.s.length-1;
+ const q=set[S.c],T=set.length,lst=!cur.bidang&&S.x===2,last=S.c===T-1,fin=S.x===cur.s.length-1;
  app.className="ex";save();
- app.innerHTML=`<div class="hd"><div>Soal: ${S.c+1}/${T}<br>Sesi ${S.x+1}/${cur.s.length} · ${SN[S.x]}</div><div class="tm">Sisa waktu<b id="tm">${fmt(S.secs)}</b></div><button class="fin" id="fin">${fin?"Selesai":"Sesi ›"}</button></div><div class="tt">Tes: ${name}</div><div class="card"><div class="qb">${qh(q)}</div>${lst?`<div class="au"><button class="pb" id="pb" aria-label="Putar audio"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5v14l12-7z"/></svg></button><div class="pt"><i id="pi"></i></div><span class="pn" id="pn">0/2</span></div><small class="pm" id="pm"></small>`:""}${S.t?`<div class="trb">${q.t}</div>`:""}${lst?`<div class="trb">Sesi listening: tidak bisa kembali ke soal sebelumnya.</div>`:""}<div id="os"></div><div class="wm">© KISI NIHON${ACCOUNT.email?" · "+String(ACCOUNT.email).replace(/[<>&]/g,""):""}</div></div><div class="ft"><div class="fi"><button class="ib" id="gr" aria-label="Daftar soal" ${lst?"disabled":""}><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg></button><button class="ib" id="bf" aria-pressed="${!!S.f}" ${q.r?"disabled":""} title="Furigana">ふ</button><button class="ib" id="bt" aria-pressed="${!!S.t}" title="Terjemahan">ID</button><button class="ib" id="th" aria-label="Mode gelap atau terang" title="Gelap / terang"><svg class="th-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="th-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><span class="sp"></span><button class="ib ${S.g[S.c]?"fl":""}" id="fl" aria-label="Tandai soal" ${lst?"disabled":""}><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v18"/><path d="M5 4h13l-3 4 3 4H5"/></svg></button><button class="nb g" id="bk" aria-label="Sebelumnya" ${S.c&&!lst?"":"disabled"}><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button class="nb${last?" w":""}" id="nx" aria-label="Berikutnya">${last?(fin?"Selesai":"Sesi ›"):'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>'}</button></div></div>`;
+ app.innerHTML=`<div class="hd"><div>Soal: ${S.c+1}/${T}<br>Sesi ${S.x+1}/${cur.s.length} · ${SNx()[S.x]||SNx()[0]}</div><div class="tm">Sisa waktu<b id="tm">${fmt(S.secs)}</b></div><button class="fin" id="fin">${fin?"Selesai":"Sesi ›"}</button></div><div class="tt">Tes: ${name}</div><div class="card"><div class="qb">${qh(q)}</div>${lst?`<div class="au"><button class="pb" id="pb" aria-label="Putar audio"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5v14l12-7z"/></svg></button><div class="pt"><i id="pi"></i></div><span class="pn" id="pn">0/2</span></div><small class="pm" id="pm"></small>`:""}${S.t?`<div class="trb">${q.t}</div>`:""}${lst?`<div class="trb">Sesi listening: tidak bisa kembali ke soal sebelumnya.</div>`:""}<div id="os"></div><div class="wm">© KISI NIHON${ACCOUNT.email?" · "+String(ACCOUNT.email).replace(/[<>&]/g,""):""}</div></div><div class="ft"><div class="fi"><button class="ib" id="gr" aria-label="Daftar soal" ${lst?"disabled":""}><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg></button><button class="ib" id="bf" aria-pressed="${!!S.f}" ${q.r?"disabled":""} title="Furigana">ふ</button><button class="ib" id="bt" aria-pressed="${!!S.t}" title="Terjemahan">ID</button><button class="ib" id="th" aria-label="Mode gelap atau terang" title="Gelap / terang"><svg class="th-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="th-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><span class="sp"></span><button class="ib ${S.g[S.c]?"fl":""}" id="fl" aria-label="Tandai soal" ${lst?"disabled":""}><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v18"/><path d="M5 4h13l-3 4 3 4H5"/></svg></button><button class="nb g" id="bk" aria-label="Sebelumnya" ${S.c&&!lst?"":"disabled"}><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button class="nb${last?" w":""}" id="nx" aria-label="Berikutnya">${last?(fin?"Selesai":"Sesi ›"):'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>'}</button></div></div>`;
  const os=document.getElementById("os"),$=i=>document.getElementById(i);
  q.o.forEach((o,n)=>{const b=document.createElement("button");b.className="op"+(S.a[S.c]===n?" on":"");b.innerHTML=`<span class="ci">${"ABCD"[n]}</span><span>${fg(o)}</span>`;b.onclick=()=>{S.a[S.c]=n;if(lst){save();os.querySelectorAll(".op").forEach((e,i)=>e.classList.toggle("on",i===n))}else exam()};os.append(b)});
  if(lst){$("pb").onclick=()=>auPlay(q);auUI(q)}
@@ -132,7 +133,7 @@ function drawer(){
  const o=document.createElement("div");o.className="ov";
  const rail=S.sets.map((d,x)=>{
   const n=d.length,dn=x<S.x?(S.R[x]||[]).filter(v=>v!=null).length:x===S.x?S.a.filter(v=>v!=null).length:0,h=34;
-  return `<div class="rl lk${x===S.x?" on":""}"><span>${SN[x]}</span><i style="height:${h}px"><b style="height:${dn/n*100}%"></b></i></div>`}).join("");
+  return `<div class="rl lk${x===S.x?" on":""}"><span>${SNx()[x]||SNx()[0]}</span><i style="height:${h}px"><b style="height:${dn/n*100}%"></b></i></div>`}).join("");
  o.innerHTML=`<div class="dw"><div class="rail">${rail}</div><div class="dr">${set.map((_,x)=>`<button class="nn${S.a[x]!=null?" d":""}${x===S.c?" c":""}${S.g[x]?" f":""}" data-x="${x}">${x+1}</button>`).join("")}</div></div>`;
  o.onclick=e=>{const b=e.target.closest("[data-x]");if(b)S.c=+b.dataset.x;o.remove();if(b)exam()};
  document.body.append(o)
@@ -166,10 +167,10 @@ function res(){
     +`<dl class="rv-ans">${ans}</dl>`
     +`<section class="rv-sec"><h4>Pembahasan</h4><p>${q.e}</p></section>`
     +(q.b?`<section class="rv-sec rv-bp"><h4>Tata bahasa · <span lang="ja">文法</span></h4><p>${q.b}</p></section>`:"")
-    +`<div class="rv-lap" data-lap="${esc2(cur.n)} · ${L[x]} · no.${i+1} — ${esc2(peek.slice(0,60))}"><button type="button" class="rv-lap-b">Laporkan soal ini</button><div class="rv-lap-f" hidden><textarea maxlength="800" rows="3" aria-label="Apa yang salah?" placeholder="Apa yang salah?"></textarea><button type="button" class="btn rv-lap-k">Kirim</button></div><p class="rv-lap-m" role="status" hidden></p></div>`
+    +`<div class="rv-lap" data-lap="${esc2(cur.n)} · ${Lx(x)} · no.${i+1} — ${esc2(peek.slice(0,60))}"><button type="button" class="rv-lap-b">Laporkan soal ini</button><div class="rv-lap-f" hidden><textarea maxlength="800" rows="3" aria-label="Apa yang salah?" placeholder="Apa yang salah?"></textarea><button type="button" class="btn rv-lap-k">Kirim</button></div><p class="rv-lap-m" role="status" hidden></p></div>`
     +`</div></details>`}).join("");
   ok+=so;tot+=d.length;bars.push(Math.round(so/d.length*100));
-  kor+=`<details class="rg"><summary><span class="rg-n">${L[x]}</span><span class="rg-s">${so}/${d.length} benar</span></summary><div class="rg-list">${items}</div></details>`});
+  kor+=`<details class="rg"><summary><span class="rg-n">${Lx(x)}</span><span class="rg-s">${so}/${d.length} benar</span></summary><div class="rg-list">${items}</div></details>`});
  S.kor=kor;
  let un=0;S.sets.forEach((d,x)=>d.forEach((q,i)=>{if((S.R[x]||[])[i]==null)un++}));
  const pct=Math.round(ok/tot*100),ng=tot-ok-un,
@@ -183,12 +184,12 @@ function res(){
  const lahir=v=>v?new Date(v+"T00:00").toLocaleDateString("en-GB",{day:"2-digit",month:"long",year:"numeric"}):"-";
  const pfH=()=>`<div class="ph">${ph}</div><dl class="ci2">${[["受験番号","Registration number",S.no],["氏名","Name",ft(ACCOUNT.nama).toUpperCase()],["国籍","Nationality",ft(ACCOUNT.negara)],["生年月日","Date of birth",lahir(ACCOUNT.lahir)],["性別","Sex",{L:"Male",P:"Female"}[ACCOUNT.jk]||"-"],["受験地","Test location",ft(ACCOUNT.lokasi)],["受験日","Test date",dt],["所要時間","Time taken",tm]].map(r=>`<div><dt><b>${r[0]}</b><small>${r[1]}</small></dt><dd>${r[2]}</dd></div>`).join("")}</dl>`;
  app.innerHTML=`<article class="cert"><div class="ch"><div><b class="lg">KISI NIHON</b><small>日本語学習・試験対策</small></div><span class="bd">LEARN • PRACTICE • ACHIEVE</span></div>
- <div class="ct"><b>練習結果通知書</b><small>Practice Test Result · JFT-Basic A2</small></div>
+ <div class="ct"><b>練習結果通知書</b><small>Practice Test Result · ${cur.bidang?"SSW Agriculture":"JFT-Basic A2"}</small></div>
  <div class="pf">${pfH()}</div>
  <section class="sc"><dl class="r3"><div><dt><b>正答数:</b><small>Correct answers</small></dt><dd class="big2">${ok}<span class="of"> / ${tot}</span></dd></div><div><dt><b>正答率:</b><small>Practice score</small></dt><dd class="big2 lv">${pct}%</dd></div><div><dt><b>誤答:</b><small>Incorrect</small></dt><dd>${ng}</dd></div><div><dt><b>無回答:</b><small>Unanswered</small></dt><dd>${un}</dd></div></dl>
  <div class="pbar" role="img" aria-label="Practice score ${pct}%"><i style="width:${pct}%"></i></div>
  <b class="sh">セクション毎の正答率 · Percentage of correct answers per section</b>
- ${bars.map((v,x)=>`<div class="sb"><div class="sl"><b>${SJ[x][0]}</b><small>${SJ[x][1]}</small></div><div class="tr"><i style="width:${v}%"></i></div><span class="pc">${v}%</span></div>`).join("")}</section></article>
+ ${bars.map((v,x)=>`<div class="sb"><div class="sl"><b>${cur.bidang?"Bagian "+(x+1):SJ[x][0]}</b><small>${cur.bidang?"Section "+(x+1):SJ[x][1]}</small></div><div class="tr"><i style="width:${v}%"></i></div><span class="pc">${v}%</span></div>`).join("")}</section></article>
  <div id="lkw"></div>
  <div class="acts"><button class="btn" id="rv">Tinjau jawaban</button><button class="btn ghost" id="png">Simpan hasil</button></div>`;
  window.onresize=fitCertDebounce;fitCert();

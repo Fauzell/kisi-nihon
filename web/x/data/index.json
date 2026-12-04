@@ -126,5 +126,14 @@
   "n": "Ichigo",
   "on": 0,
   "jumlah": 0
+ },
+ {
+  "n": "Pertanian Bagian 1",
+  "on": 1,
+  "jumlah": 20,
+  "file": "nogyo-1.json",
+  "bidang": "nogyo",
+  "menit": 20,
+  "gratis": 1
  }
 ]
