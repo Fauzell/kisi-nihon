@@ -1,0 +1,224 @@
+{
+"n": "Kaigo Bagian 6 (Martabat dan etika)",
+"bidang": "kaigo",
+"s": [
+[
+{
+"q": "Mana pernyataan TIDAK benar tentang martabat dan penghormatan hak asasi manusia?",
+"o": [
+"Perawat lansia adalah tenaga profesional yang mendukung orang yang sulit beraktivitas karena usia atau disabilitas",
+"Orang yang butuh perawatan tidak perlu dihormati sebagai individu dan hak asasinya tidak perlu dilindungi",
+"Martabat manusia adalah konsep dasar pemberian dukungan",
+"Martabat manusia berarti menghormati tiap individu"
+],
+"a": 1,
+"e": "Siapa pun yang dirawat tetap wajib dihormati dan dilindungi haknya.",
+"src": "B6 no.1"
+},
+{
+"q": "Mana yang BUKAN jenis kekerasan yang dilindungi HAM?",
+"o": [
+"Kekerasan ekonomi dan penelantaran",
+"Kekerasan di media sosial",
+"Kekerasan fisik dan psikis",
+"Kekerasan seksual dan ekonomi"
+],
+"a": 1,
+"e": "Jenisnya: fisik, psikis, seksual, ekonomi, penelantaran.",
+"src": "B6 no.2"
+},
+{
+"q": "Dukungan kemandirian membantu pengguna hidup sesuai keinginannya, berdasarkan…",
+"o": [
+"Keputusan perawat",
+"Keputusan manajer perawatan",
+"Keputusan dirinya sendiri",
+"Keputusan orang lain"
+],
+"a": 2,
+"e": "Pengguna memutuskan sendiri cara hidupnya.",
+"src": "B6 no.3"
+},
+{
+"q": "Cara berpikir tentang hidup yang mencakup kekayaan batin, rasa puas, dan bahagia adalah…",
+"o": [
+"Quantity of life",
+"Quantity of living",
+"Quality of way",
+"Quality of life"
+],
+"a": 3,
+"e": "Itu quality of life (QOL).",
+"src": "B6 no.4"
+},
+{
+"q": "Cara memakai sarung tangan sekali pakai yang benar:",
+"o": [
+"Balik sisi kotor ke luar, buang, pakai untuk 2 tindakan",
+"Balik sisi kotor ke luar sebelum dibuang, buang di tempat yang ditentukan, ganti tiap tindakan",
+"Balik sisi kotor ke dalam sebelum dibuang, buang di tempat yang ditentukan, ganti tiap tindakan",
+"Balik sisi kotor ke dalam, buang di tempat yang ditentukan, pakai 2–3 kali"
+],
+"a": 2,
+"e": "Sisi kotor ke dalam supaya kotoran tidak menyebar. Satu pasang untuk satu tindakan.",
+"src": "B6 no.7"
+},
+{
+"q": "Penyakit yang menular lewat droplet:",
+"o": [
+"Influenza",
+"Tuberkulosis",
+"Campak",
+"Norovirus"
+],
+"a": 0,
+"e": "Influenza menular lewat percikan batuk (droplet). TBC dan campak lewat udara; norovirus lewat kontak.",
+"src": "B6 no.9"
+},
+{
+"q": "Pengertian patogen yang benar:",
+"o": [
+"Infeksi penyakit menular",
+"Sumber infeksi",
+"Mikroorganisme penyebab penyakit",
+"Sumber penyakit"
+],
+"a": 2,
+"e": "Patogen = mikroorganisme penyebab penyakit.",
+"src": "B6 no.10"
+},
+{
+"q": "Kegiatan yang menjaga kesehatan mental perawat:",
+"o": [
+"Berdiam di kamar seharian",
+"Olahraga sesukanya",
+"Makan minum sesuka hati tanpa memikirkan gizi",
+"Bicara dan berkonsultasi dengan senior dan rekan kerja"
+],
+"a": 3,
+"e": "Berbagi dan berkonsultasi mengurangi beban batin.",
+"src": "B6 no.11"
+},
+{
+"q": "Pernyataan benar tentang mekanika tubuh:",
+"o": [
+"Dekatkan pusat berat ke sisi yang dirawat",
+"Persempit landasan tumpu untuk merendahkan pusat berat",
+"Pakai otot yang lebih kecil",
+"Perlebar bentuk tubuh pengguna"
+],
+"a": 0,
+"e": "Dekatkan pusat berat, perlebar landasan tumpu, pakai otot besar.",
+"src": "B6 no.14"
+},
+{
+"q": "Alur dasar perawatan yang benar:",
+"o": [
+"Pelaksanaan – rencana – penilaian – evaluasi",
+"Penilaian – rencana – pelaksanaan – evaluasi",
+"Pelaksanaan – penilaian – rencana – evaluasi",
+"Penilaian – rencana – evaluasi – pelaksanaan"
+],
+"a": 1,
+"e": "Nilai, rencanakan, laksanakan, evaluasi.",
+"src": "B6 no.15"
+},
+{
+"q": "Konsultasi dengan pengguna dan koordinasi dengan keluarganya adalah tugas…",
+"o": [
+"Terapis okupasi",
+"Ahli gizi",
+"Manajer perawatan (care manager)",
+"Perawat lansia"
+],
+"a": 2,
+"e": "Care manager mengoordinasikan layanan.",
+"src": "B6 no.17"
+},
+{
+"q": "Tugas terapis fisik antara lain:",
+"o": [
+"Melatih pengguna yang sulit bicara",
+"Melatih pengguna yang sulit buang air",
+"Melatih kemampuan gerak seperti berjalan",
+"Melatih tindakan untuk aktivitas sehari-hari"
+],
+"a": 2,
+"e": "Terapis fisik melatih gerak dasar. Bicara: terapis wicara. Aktivitas harian: terapis okupasi.",
+"src": "B6 no.18"
+},
+{
+"q": "Contoh kekerasan psikis:",
+"o": [
+"Ucapan dan tindakan yang melukai batin pengguna",
+"Tindakan tidak senonoh pada pengguna",
+"Mengambil aset pengguna secara sewenang-wenang",
+"Menelantarkan orang yang butuh perawatan"
+],
+"a": 0,
+"e": "Melukai batin = kekerasan psikis.",
+"src": "B6 no.20"
+},
+{
+"q": "Menelantarkan orang yang butuh perawatan termasuk…",
+"o": [
+"Kekerasan neglect (penelantaran)",
+"Kekerasan ekonomi",
+"Kekerasan seksual",
+"Kekerasan psikis"
+],
+"a": 0,
+"e": "Itu neglect.",
+"src": "B6 no.21"
+},
+{
+"q": "Pengguna memutuskan cara hidupnya sendiri. Contoh yang benar:",
+"o": [
+"Pengguna selalu didampingi ke toilet walau bisa sendiri",
+"Pengguna memilih bajunya sendiri",
+"Perawat memilihkan baju",
+"Pengguna selalu disuapi"
+],
+"a": 1,
+"e": "Memilih baju sendiri adalah contoh keputusan pribadi.",
+"src": "B6 no.22"
+},
+{
+"q": "QOL berarti…",
+"o": [
+"Kuantitas hidup dan kualitas nyawa",
+"Kualitas hidup dan kuantitas nyawa",
+"Cara berpikir tentang hidup yang mencakup kekayaan alam",
+"Cara berpikir tentang hidup yang mencakup kekayaan batin: puas, bahagia, dan alasan hidup"
+],
+"a": 3,
+"e": "QOL: mutu hidup secara batin.",
+"src": "B6 no.23"
+},
+{
+"q": "Pernyataan benar tentang etika profesi perawat lansia:",
+"o": [
+"Boleh mengunggah informasi pengguna di media sosial",
+"Pengguna harus patuh pada perawat",
+"Perawat perlu tahu informasi pengguna agar perawatan tepat",
+"Perawat boleh membicarakan informasi pribadi pengguna tanpa izin"
+],
+"a": 2,
+"e": "Informasi dipakai untuk perawatan, tidak disebarkan.",
+"src": "B6 no.24"
+},
+{
+"q": "Mana yang BUKAN pembatasan fisik?",
+"o": [
+"Memagari tempat tidur agar pengguna tidak bisa turun",
+"Mengikat tubuh, tangan, dan kaki",
+"Memberi obat psikotropika sesuai anjuran dokter",
+"Mengunci kamar dan mengurung pengguna"
+],
+"a": 2,
+"e": "Obat sesuai anjuran dokter bukan pembatasan fisik.",
+"src": "B6 no.25"
+}
+]
+]
+}

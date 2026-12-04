@@ -218,5 +218,59 @@
   "file": "nogyo-10.json",
   "bidang": "nogyo",
   "menit": 30
+ },
+ {
+  "n": "Kaigo Bagian 1",
+  "on": 1,
+  "jumlah": 42,
+  "file": "kaigo-1.json",
+  "bidang": "kaigo",
+  "bahasa": "id",
+  "menit": 60
+ },
+ {
+  "n": "Kaigo Bagian 2",
+  "on": 1,
+  "jumlah": 26,
+  "file": "kaigo-2.json",
+  "bidang": "kaigo",
+  "bahasa": "id",
+  "menit": 40
+ },
+ {
+  "n": "Kaigo Bagian 3",
+  "on": 1,
+  "jumlah": 24,
+  "file": "kaigo-3.json",
+  "bidang": "kaigo",
+  "bahasa": "id",
+  "menit": 40
+ },
+ {
+  "n": "Kaigo Bagian 4",
+  "on": 1,
+  "jumlah": 22,
+  "file": "kaigo-4.json",
+  "bidang": "kaigo",
+  "bahasa": "id",
+  "menit": 30
+ },
+ {
+  "n": "Kaigo Bagian 5",
+  "on": 1,
+  "jumlah": 5,
+  "file": "kaigo-5.json",
+  "bidang": "kaigo",
+  "bahasa": "id",
+  "menit": 7
+ },
+ {
+  "n": "Kaigo Bagian 6",
+  "on": 1,
+  "jumlah": 18,
+  "file": "kaigo-6.json",
+  "bidang": "kaigo",
+  "bahasa": "id",
+  "menit": 34
  }
 ]

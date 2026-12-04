@@ -1,7 +1,7 @@
 /* KISI NIHON · simulasi JFT-Basic A2
    Soal tidak lagi ditulis di file ini: daftar paket ada di data/index.json,
    isi tiap paket ada di data/<nama-paket>.json. */
-const Q=new URLSearchParams(location.search),DEMO=Q.has("d")||Q.has("demo"),BID=Q.get("b")||"";  // x/?d = hanya paket demo (?demo = alamat lama)
+const Q=new URLSearchParams(location.search),DEMO=Q.has("d")||Q.has("demo"),BID=Q.get("b")||"";let BHS=(()=>{try{return localStorage.getItem("kisi-sim-bhs")==="ja"?"ja":"id"}catch(e){return"id"}})();const BN={nogyo:["Pertanian","農業","Agriculture"],kaigo:["Kaigo","介護","Nursing care"]}[Q.get("b")||""]||["","",""];  // x/?d = hanya paket demo (?demo = alamat lama)
 const MENIT=p=>p.menit||60;
 let P=[];                 // daftar paket dari data/index.json
 const PK={};              // cache paket yang sudah dimuat
@@ -40,9 +40,11 @@ function streakCatat(){
 }
 function home(f=""){
  clearInterval(S.tid);app.className="";
- app.innerHTML=`<div class="page-title"><span class="kicker">${BID?`SSW · <span lang="ja">農業</span>`:`JFT-Basic A2 · <span lang="ja">模擬試験</span>`}</span>${BID?`<h1>Latihan ujian SSW Pertanian</h1><p>Soal latihan orisinal · pembahasan bahasa Indonesia</p>`:DEMO?`<h1>Demo Simulasi JFT</h1><p>Versi singkat dengan sistem yang sama: 4 sesi · 15 menit · pembahasan dan terjemahan Indonesia</p>`:`<h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p>`}</div>${(()=>{const v=loadSave(),e=v&&P.find(x=>x.n===v.p);return e&&e.demo&&DEMO?`<div class="rsm"><b>Simulasi ${v.p} belum selesai</b><small>Sesi ${v.x+1} · soal ${v.c+1}</small><div class="cb"><button class="btn" id="rs">Lanjutkan</button><button class="btn ghost" id="rd">Hapus</button></div></div>`:""})()}<h2 class="section-title">Pilih paket soal</h2><input id="s" aria-label="Cari nama paket" placeholder="Cari nama paket..." value="${f}"><div class="grid"></div>`;
+ app.innerHTML=`<div class="page-title"><span class="kicker">${BID?`SSW · <span lang="ja">${BN[1]}</span>`:`JFT-Basic A2 · <span lang="ja">模擬試験</span>`}</span>${BID?`<h1>Latihan ujian SSW ${BN[0]}</h1><p>Soal latihan orisinal · pembahasan bahasa Indonesia</p>`:DEMO?`<h1>Demo Simulasi JFT</h1><p>Versi singkat dengan sistem yang sama: 4 sesi · 15 menit · pembahasan dan terjemahan Indonesia</p>`:`<h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p>`}</div>${(()=>{const v=loadSave(),e=v&&P.find(x=>x.n===v.p);return e&&e.demo&&DEMO?`<div class="rsm"><b>Simulasi ${v.p} belum selesai</b><small>Sesi ${v.x+1} · soal ${v.c+1}</small><div class="cb"><button class="btn" id="rs">Lanjutkan</button><button class="btn ghost" id="rd">Hapus</button></div></div>`:""})()}${BID&&P.some(p=>p.bidang===BID&&p.bahasa)?`<div class="bhs" role="group" aria-label="Bahasa soal"><button type="button" data-b="id" aria-pressed="${BHS==="id"}">Indonesia</button><button type="button" data-b="ja" aria-pressed="${BHS==="ja"}"><span lang="ja">日本語</span></button></div>`:""}<h2 class="section-title">Pilih paket soal</h2><input id="s" aria-label="Cari nama paket" placeholder="Cari nama paket..." value="${f}"><div class="grid"></div>`;
  const g=app.querySelector(".grid");
- P.forEach(p=>{if(!!p.demo!==DEMO||(BID?p.bidang!==BID:!!p.bidang)||!p.n.toLowerCase().includes(f.toLowerCase()))return;
+ app.querySelectorAll(".bhs button").forEach(x=>x.onclick=()=>{BHS=x.dataset.b;try{localStorage.setItem("kisi-sim-bhs",BHS)}catch(e){}home(f)});
+ if(BID&&BHS==="ja"&&P.some(p=>p.bidang===BID&&p.bahasa)){g.insertAdjacentHTML("beforebegin",`<div class="rsm" role="status"><b>Soal bahasa Jepang segera hadir</b><small>Sementara, pakai soal bahasa Indonesia.</small></div>`);g.remove();const si=document.getElementById("s");if(si)si.remove();return}
+ P.forEach(p=>{if(p.bahasa&&p.bahasa!==BHS)return;if(!!p.demo!==DEMO||(BID?p.bidang!==BID:!!p.bidang)||!p.n.toLowerCase().includes(f.toLowerCase()))return;
   /* Simulasi lengkap berbayar (seperti SSW): paket tampil terkunci tapi bisa diklik. Yang gratis hanya Demo,
      untuk pengguna yang belum membeli akses atau paket apa pun. Cek pembeli dilakukan di server (Tahap 2). */
   const n=p.on?p.jumlah:0,paid=!p.demo&&!p.gratis&&!OWN().includes(p.bidang?"ssw:"+p.bidang:"jft"),b=document.createElement("button");b.className="pk"+(paid&&n?" locked":"");b.disabled=!n;
@@ -65,7 +67,7 @@ const LK="kisi-lembar",ACCOUNT=Object.assign({nama:"",email:"",foto:"",negara:""
 async function go(p){if(!p.s){try{p=await loadPack(p)}catch(e){if(e&&e.message==="tidak_punya_akses"){locked(p);return}alertLoad();return}}cur=p;rules()}
 function locked(p){
  const o=document.getElementById("paid");if(o)o.remove();
- app.querySelector(".page-title").insertAdjacentHTML("afterend",`<div class="rsm" id="paid" role="status">${p.bidang?`<b>Latihan ujian ini ada di Akses Pertanian</b><small>Akses Pertanian membuka semua paket ujian, modul, dan kuis istilah kerja. Sekali bayar, akses selamanya.</small><div class="cb"><a class="btn" href="../#p">Lihat paket</a></div>`:`<b>Paket ${p.n} berbayar</b><small>Simulasi lengkap ada di Akses JFT-Basic A2: Rp35.000, sekali bayar, akses selamanya. Coba Demo gratis dulu.</small><div class="cb"><a class="btn" href="?d">Coba Demo</a><a class="btn ghost" href="../#p">Lihat paket</a></div>`}</div>`);
+ app.querySelector(".page-title").insertAdjacentHTML("afterend",`<div class="rsm" id="paid" role="status">${p.bidang?`<b>Latihan ujian ini ada di Akses ${BN[0]}</b><small>Akses ${BN[0]} membuka semua paket ujian, modul, dan kuis istilah kerja. Sekali bayar, akses selamanya.</small><div class="cb"><a class="btn" href="../#p">Lihat paket</a></div>`:`<b>Paket ${p.n} berbayar</b><small>Simulasi lengkap ada di Akses JFT-Basic A2: Rp35.000, sekali bayar, akses selamanya. Coba Demo gratis dulu.</small><div class="cb"><a class="btn" href="?d">Coba Demo</a><a class="btn ghost" href="../#p">Lihat paket</a></div>`}</div>`);
  document.getElementById("paid").scrollIntoView({behavior:"smooth",block:"center"})}
 function alertLoad(){app.insertAdjacentHTML("afterbegin",`<div class="rsm"><b>Paket soal belum bisa dimuat</b><small>Cek internetmu, lalu muat ulang.</small></div>`)}
 function rules(){
@@ -200,7 +202,7 @@ function res0(){
  const lahir=v=>v?new Date(v+"T00:00").toLocaleDateString("en-GB",{day:"2-digit",month:"long",year:"numeric"}):"-";
  const pfH=()=>`<div class="ph">${ph}</div><dl class="ci2">${[["受験番号","Registration number",S.no],["氏名","Name",ft(ACCOUNT.nama).toUpperCase()],["国籍","Nationality",ft(ACCOUNT.negara)],["生年月日","Date of birth",lahir(ACCOUNT.lahir)],["性別","Sex",{L:"Male",P:"Female"}[ACCOUNT.jk]||"-"],["受験地","Test location",ft(ACCOUNT.lokasi)],["受験日","Test date",dt],["所要時間","Time taken",tm]].map(r=>`<div><dt><b>${r[0]}</b><small>${r[1]}</small></dt><dd>${r[2]}</dd></div>`).join("")}</dl>`;
  app.innerHTML=`<article class="cert"><div class="ch"><div><b class="lg">KISI NIHON</b><small>日本語学習・試験対策</small></div><span class="bd">LEARN • PRACTICE • ACHIEVE</span></div>
- <div class="ct"><b>練習結果通知書</b><small>Practice Test Result · ${cur.bidang?"SSW Agriculture":"JFT-Basic A2"}</small></div>
+ <div class="ct"><b>練習結果通知書</b><small>Practice Test Result · ${cur.bidang?"SSW "+BN[2]:"JFT-Basic A2"}</small></div>
  <div class="pf">${pfH()}</div>
  <section class="sc"><dl class="r3"><div><dt><b>正答数:</b><small>Correct answers</small></dt><dd class="big2">${ok}<span class="of"> / ${tot}</span></dd></div><div><dt><b>正答率:</b><small>Practice score</small></dt><dd class="big2 lv">${pct}%</dd></div><div><dt><b>誤答:</b><small>Incorrect</small></dt><dd>${ng}</dd></div><div><dt><b>無回答:</b><small>Unanswered</small></dt><dd>${un}</dd></div></dl>
  <div class="pbar" role="img" aria-label="Practice score ${pct}%"><i style="width:${pct}%"></i></div>

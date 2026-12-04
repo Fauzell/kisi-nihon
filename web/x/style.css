@@ -394,3 +394,5 @@ body:has(.cert)::before{background:var(--bg)}   /* pita status bar ikut warna ha
 .qf{margin:0 0 var(--s-3)}
 .qf img{display:block;width:100%;max-width:480px;max-height:320px;object-fit:contain;height:auto;margin:0 auto;border-radius:var(--r-1);background:var(--sunken)}
 .qf figcaption{margin-top:var(--s-1);text-align:center;font:400 var(--t-xs)/1.4 var(--f-body);color:var(--muted)}
+
+.bhs{display:inline-flex;gap:0;border:1px solid var(--line);border-radius:var(--r-1);overflow:hidden;margin-bottom:var(--s-4)}.bhs button{min-height:var(--tap);padding:0 var(--s-4);background:var(--card);color:var(--ink);border:0;font:inherit;cursor:pointer}.bhs button+button{border-left:1px solid var(--line)}.bhs button[aria-pressed=true]{background:var(--red);color:#fff}

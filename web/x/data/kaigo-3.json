@@ -1,0 +1,272 @@
+{
+"n": "Kaigo Bagian 3",
+"bidang": "kaigo",
+"s": [
+[
+{
+"q": "Contoh penyakit yang menular lewat droplet:",
+"o": [
+"Tuberkulosis",
+"Influenza",
+"Campak"
+],
+"a": 1,
+"e": "Influenza menyebar lewat percikan batuk atau bersin (droplet).",
+"src": "B3 no.1"
+},
+{
+"q": "Saat memotong kuku:",
+"o": [
+"Potong saat kuku lunak setelah mandi",
+"Potong sedalam-dalamnya",
+"Beri cairan disinfektan"
+],
+"a": 0,
+"e": "Kuku lunak setelah mandi lebih mudah dan aman dipotong.",
+"src": "B3 no.2"
+},
+{
+"q": "Fungsi usus halus:",
+"o": [
+"Menyerap zat gizi makanan",
+"Menyerap karbon dioksida",
+"Menyerap pankreas"
+],
+"a": 0,
+"e": "Usus halus menyerap zat gizi.",
+"src": "B3 no.3"
+},
+{
+"q": "Yang dapat menurunkan kekebalan tubuh, KECUALI…",
+"o": [
+"Olahraga berat",
+"Kurang tidur",
+"Makan teratur"
+],
+"a": 2,
+"e": "Makan teratur menjaga kekebalan.",
+"src": "B3 no.4"
+},
+{
+"q": "Bengkak atau berat badan naik: kurangi garam dan cairan. Ini poin merawat penyakit…",
+"o": [
+"Kardiovaskular",
+"Serebrovaskular",
+"Diabetes"
+],
+"a": 0,
+"e": "Penyakit jantung menahan cairan, jadi garam dan cairan dibatasi.",
+"src": "B3 no.5"
+},
+{
+"q": "Menelantarkan orang yang butuh perawatan termasuk…",
+"o": [
+"Kekerasan fisik",
+"Kekerasan psikis",
+"Penelantaran (neglect)"
+],
+"a": 2,
+"e": "Itu penelantaran perawatan.",
+"src": "B3 no.6"
+},
+{
+"q": "Mana yang BUKAN cara komunikasi dengan pengguna gangguan pendengaran?",
+"o": [
+"Berbicara sekeras-kerasnya",
+"Tulisan",
+"Bahasa isyarat"
+],
+"a": 0,
+"e": "Berteriak tidak membantu. Pakai tulisan, isyarat, atau gerak bibir.",
+"src": "B3 no.7"
+},
+{
+"q": "Urutan dasar proses perawatan yang benar:",
+"o": [
+"Penilaian – evaluasi – rencana – pelaksanaan",
+"Evaluasi – penilaian – rencana – pelaksanaan",
+"Penilaian – rencana – pelaksanaan – evaluasi"
+],
+"a": 2,
+"e": "Nilai, rencanakan, laksanakan, evaluasi.",
+"src": "B3 no.8"
+},
+{
+"q": "Contoh alat bantu komunikasi untuk penderita afasia:",
+"o": [
+"Mengedipkan mata",
+"Memakai gambar",
+"Menepuk tangan"
+],
+"a": 1,
+"e": "Gambar dan isyarat membantu penderita afasia.",
+"src": "B3 no.10"
+},
+{
+"q": "Frekuensi buang air kecil normal pada siang hari:",
+"o": [
+"1–3 kali/hari",
+"4–6 kali/hari",
+"4–8 kali/hari"
+],
+"a": 1,
+"e": "Normalnya sekitar 4–6 kali sehari.",
+"src": "B3 no.12"
+},
+{
+"q": "Siapa yang melatih tindakan untuk aktivitas sehari-hari?",
+"o": [
+"Terapis fisik",
+"Terapis wicara",
+"Terapis okupasi"
+],
+"a": 2,
+"e": "Terapis okupasi melatih kegiatan sehari-hari.",
+"src": "B3 no.13"
+},
+{
+"q": "Kulit pengguna terlihat saat mandi dan buang air. Mengapa privasi penting?",
+"o": [
+"Agar aman",
+"Agar tidak merasa malu",
+"Agar bebas"
+],
+"a": 1,
+"e": "Menjaga privasi menghindarkan rasa malu.",
+"src": "B3 no.14"
+},
+{
+"q": "Perawat harus tahu informasi pengguna, tetapi tidak boleh menceritakannya ke orang lain. Itu prinsip…",
+"o": [
+"Larangan pembatasan fisik",
+"Menjaga kerahasiaan",
+"Menjaga keamanan"
+],
+"a": 1,
+"e": "Itu kewajiban menjaga kerahasiaan.",
+"src": "B3 no.15"
+},
+{
+"q": "O157 menular lewat…",
+"o": [
+"Infeksi droplet",
+"Infeksi udara",
+"Infeksi kontak"
+],
+"a": 2,
+"e": "O157 (E. coli) menyebar lewat kontak.",
+"src": "B3 no.16"
+},
+{
+"q": "Alat bantu rusak bisa memicu kecelakaan. Cara mencegahnya:",
+"o": [
+"Memeriksa lingkungan sekitar",
+"Mengamati kondisi pengguna",
+"Memeriksa alat bantu sebelum dipakai"
+],
+"a": 2,
+"e": "Cek alat sebelum dipakai.",
+"src": "B3 no.17"
+},
+{
+"q": "Bagian otak yang menopang hidup (detak jantung, napas, menelan):",
+"o": [
+"Batang otak",
+"Otak kecil",
+"Otak besar"
+],
+"a": 0,
+"e": "Itu fungsi batang otak.",
+"src": "B3 no.18"
+},
+{
+"q": "Gejala gangguan mental, KECUALI…",
+"o": [
+"Delusi",
+"Depresi",
+"Hipertensi"
+],
+"a": 2,
+"e": "Hipertensi adalah gangguan tekanan darah.",
+"src": "B3 no.19"
+},
+{
+"q": "Ciri orang depresi, KECUALI…",
+"o": [
+"Marah dan tertekan",
+"Murung",
+"Ceria"
+],
+"a": 2,
+"e": "Depresi ditandai murung, bukan ceria.",
+"src": "B3 no.20"
+},
+{
+"q": "Gejala osteoporosis:",
+"o": [
+"Punggung membulat, tinggi badan menyusut, nyeri pinggang",
+"Punggung membulat, tinggi badan bertambah",
+"Punggung bungkuk, sering batuk"
+],
+"a": 0,
+"e": "Tulang punggung memendek dan melengkung.",
+"src": "B3 no.21"
+},
+{
+"q": "Penyebab penyakit kardiovaskular, KECUALI…",
+"o": [
+"Hipertensi",
+"Diabetes",
+"Demam"
+],
+"a": 2,
+"e": "Demam bukan penyebab penyakit jantung.",
+"src": "B3 no.24"
+},
+{
+"q": "Fungsi lobus frontal:",
+"o": [
+"Penciuman, gerak, emosi, semangat, kemauan",
+"Penglihatan",
+"Perasa dan pemahaman"
+],
+"a": 0,
+"e": "Itu fungsi lobus frontal.",
+"src": "B3 no.26"
+},
+{
+"q": "Fungsi lobus parietal:",
+"o": [
+"Penciuman, gerak, emosi, semangat, kemauan",
+"Penglihatan",
+"Perasa dan pemahaman"
+],
+"a": 2,
+"e": "Lobus parietal mengolah rasa dan pemahaman.",
+"src": "B3 no.27"
+},
+{
+"q": "Fungsi lobus temporal:",
+"o": [
+"Perasa dan pemahaman",
+"Pendengaran, bahasa, memori",
+"Penglihatan"
+],
+"a": 1,
+"e": "Itu fungsi lobus temporal.",
+"src": "B3 no.28"
+},
+{
+"q": "Fungsi lobus oksipital:",
+"o": [
+"Penglihatan",
+"Pendengaran, bahasa, memori",
+"Perasa dan pemahaman"
+],
+"a": 0,
+"e": "Lobus oksipital mengolah penglihatan.",
+"src": "B3 no.29"
+}
+]
+]
+}

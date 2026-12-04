@@ -1,0 +1,516 @@
+{
+"n": "Kaigo Bagian 1",
+"bidang": "kaigo",
+"s": [
+[
+{
+"q": "Manakah yang BUKAN gejala inti demensia?",
+"o": [
+"Rasa cemas dan tidak sabar",
+"Disorientasi",
+"Gangguan memori",
+"Disfungsi eksekutif"
+],
+"a": 0,
+"e": "Gejala inti: gangguan memori, disorientasi, gangguan memahami dan menilai, disfungsi eksekutif. Cemas dan tidak sabar termasuk gejala perilaku dan mental.",
+"src": "B1 no.2"
+},
+{
+"q": "Lansia tiba-tiba tidak tahu cara memasak lagi. Ini gejala inti demensia berupa…",
+"o": [
+"Disorientasi",
+"Gangguan memori",
+"Gangguan memahami dan menilai",
+"Disfungsi eksekutif"
+],
+"a": 3,
+"e": "Tidak mampu menyusun langkah kerja (merencanakan dan mengurutkan) adalah disfungsi eksekutif.",
+"src": "B1 no.3"
+},
+{
+"q": "Dalam merawat lansia dengan demensia, mana yang TIDAK dianjurkan?",
+"o": [
+"Sering mengganti lingkungan kamar dan sekitarnya",
+"Menata ritme hidup dari bangun sampai tidur",
+"Bicara dengan kata-kata yang mudah dipahami",
+"Menerima ucapan dan tindakan pengguna tanpa membantah"
+],
+"a": 0,
+"e": "Lingkungan yang berubah-ubah membingungkan. Jaga lingkungan tetap sama.",
+"src": "B1 no.4"
+},
+{
+"q": "Meyakini hal yang tidak terjadi sebagai kenyataan disebut…",
+"o": [
+"Halusinasi",
+"Disorientasi",
+"Delusi",
+"Depresi"
+],
+"a": 2,
+"e": "Delusi adalah keyakinan salah yang dianggap nyata. Halusinasi adalah melihat atau mendengar sesuatu yang tidak ada.",
+"src": "B1 no.5"
+},
+{
+"q": "Rasa cemas dan bingung pada penderita demensia dapat memicu…",
+"o": [
+"Halusinasi dan delusi",
+"Depresi saja",
+"Disorientasi saja",
+"Emosi saja"
+],
+"a": 0,
+"e": "Kecemasan dan kebingungan sering memunculkan halusinasi dan delusi.",
+"src": "B1 no.6"
+},
+{
+"q": "Mana gejala disorientasi?",
+"o": [
+"Tidak bisa mengingat informasi baru",
+"Tidak bisa memahami prosedur dan tidak bisa bertindak",
+"Sulit menghitung uang",
+"Bangun tengah malam dan ingin pergi keluar"
+],
+"a": 3,
+"e": "Disorientasi: tidak tahu waktu dan tempat, jadi bisa bangun malam dan ingin bepergian.",
+"src": "B1 no.7"
+},
+{
+"q": "Mana yang termasuk gejala perilaku dan mental (BPSD) pada demensia?",
+"o": [
+"Disfungsi eksekutif",
+"Gangguan memori",
+"Gangguan memahami dan menilai",
+"Berkeliaran"
+],
+"a": 3,
+"e": "BPSD (perilaku dan mental) mencakup berkeliaran, halusinasi, delusi, depresi. Tiga lainnya gejala inti.",
+"src": "B1 no.8"
+},
+{
+"q": "Halusinasi visual, gejala mirip Parkinson, dan gangguan tidur adalah ciri demensia…",
+"o": [
+"Alzheimer",
+"Vaskular",
+"Lewy body",
+"Frontotemporal"
+],
+"a": 2,
+"e": "Demensia Lewy body khas dengan halusinasi visual dan gejala Parkinson.",
+"src": "B1 no.9"
+},
+{
+"q": "Mana yang BUKAN perbedaan lupa karena penuaan dan demensia?",
+"o": [
+"Lupa karena penuaan tidak terus memburuk",
+"Penderita demensia sulit menjalani aktivitas sehari-hari",
+"Lupa karena penuaan hanya sebagian pengalaman",
+"Penderita demensia sadar bahwa ia lupa"
+],
+"a": 3,
+"e": "Penderita demensia biasanya tidak sadar akan lupanya.",
+"src": "B1 no.11"
+},
+{
+"q": "Lobus temporal pada otak besar berfungsi untuk…",
+"o": [
+"Pengecapan, penilaian, pemahaman",
+"Penglihatan",
+"Penciuman, emosi, gerak, kemauan",
+"Pendengaran, bahasa, pengetahuan, memori"
+],
+"a": 3,
+"e": "Lobus temporal: pendengaran, pemahaman bahasa, memori.",
+"src": "B1 no.12"
+},
+{
+"q": "Bagian otak besar untuk pengendalian gerak, emosi, penciuman, semangat, dan kemauan adalah…",
+"o": [
+"Lobus parietal",
+"Lobus frontal",
+"Lobus temporal",
+"Lobus oksipital"
+],
+"a": 1,
+"e": "Itu fungsi lobus frontal.",
+"src": "B1 no.13"
+},
+{
+"q": "Penyakit ketika fungsi kognitif otak menurun hingga mengganggu hidup sehari-hari dan sosial adalah…",
+"o": [
+"Depresi",
+"Mania",
+"Delusi",
+"Demensia"
+],
+"a": 3,
+"e": "Demensia = penurunan fungsi kognitif yang menghambat aktivitas harian dan sosial.",
+"src": "B1 no.14"
+},
+{
+"q": "Suasana hati yang sangat riang dan terbuka melebihi keadaan normal disebut…",
+"o": [
+"Depresi",
+"Halusinasi",
+"Mania",
+"Delusi"
+],
+"a": 2,
+"e": "Itu keadaan manik (mania).",
+"src": "B1 no.15"
+},
+{
+"q": "Manakah gambar yang menunjukkan pandangan orang dengan penyempitan bidang pandang?",
+"o": [
+"Gambar A",
+"Gambar B",
+"Gambar C"
+],
+"a": 1,
+"e": "Penyempitan bidang pandang: bagian tepi gelap, bagian tengah masih terlihat.",
+"src": "B1 no.16",
+"g": "kaigo-1-16.webp",
+"ga": "Tiga gambar pemandangan dengan bagian gelap berbeda: A, B, C",
+"gc": "Sumber: Latihan Soal SSW Kaigo (JLPT Bookstore), ilustrasi Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang"
+},
+{
+"q": "Gambar ini menunjukkan pandangan orang dengan gangguan…",
+"o": [
+"Penyempitan bidang pandang",
+"Retinopati",
+"Hemianopia",
+"Skotoma sentral"
+],
+"a": 3,
+"e": "Bagian tengah pandangan gelap: skotoma sentral.",
+"src": "B1 no.17",
+"g": "kaigo-1-17.webp",
+"ga": "Pemandangan pantai dengan bagian tengah gelap",
+"gc": "Sumber: Latihan Soal SSW Kaigo (JLPT Bookstore), ilustrasi Kementerian Kesehatan, Tenaga Kerja, dan Kesejahteraan Jepang"
+},
+{
+"q": "Bagian tubuh yang sering patah pada lansia, KECUALI…",
+"o": [
+"Tulang punggung",
+"Tulang pengumpil",
+"Tulang lengan atas",
+"Tulang tengkorak"
+],
+"a": 3,
+"e": "Yang sering patah: tulang belakang, pergelangan, lengan atas, paha. Bukan tengkorak.",
+"src": "B1 no.18"
+},
+{
+"q": "Tulang yang rapuh karena osteoporosis lebih mudah mengalami…",
+"o": [
+"Kontraktur",
+"Fraktur",
+"Dekubitus",
+"Skabies"
+],
+"a": 1,
+"e": "Tulang rapuh mudah patah (fraktur).",
+"src": "B1 no.19"
+},
+{
+"q": "Siapa yang paling rentan osteoporosis karena turunnya hormon estrogen?",
+"o": [
+"Pria",
+"Wanita",
+"Remaja",
+"Anak-anak"
+],
+"a": 1,
+"e": "Setelah menopause estrogen turun, tulang wanita lebih mudah rapuh.",
+"src": "B1 no.20"
+},
+{
+"q": "Penyakit tulang rapuh karena massa tulang berkurang adalah…",
+"o": [
+"Diabetes",
+"Pneumonia aspirasi",
+"Osteoporosis",
+"Serebrovaskular"
+],
+"a": 2,
+"e": "Itu definisi osteoporosis.",
+"src": "B1 no.21"
+},
+{
+"q": "Poin penting merawat lansia dengan diabetes adalah…",
+"o": [
+"Menganjurkan makanan kaya kalsium",
+"Mengurangi asupan cairan saat makan",
+"Membatasi asupan kalori saat makan",
+"Membuat pengguna kurang puas dengan makanannya"
+],
+"a": 2,
+"e": "Pengendalian kalori dan gula darah adalah inti terapi makan diabetes.",
+"src": "B1 no.23"
+},
+{
+"q": "Gejala diabetes, KECUALI…",
+"o": [
+"Merasa haus",
+"Berat badan turun",
+"Punggung membulat",
+"Cepat lelah"
+],
+"a": 2,
+"e": "Punggung membulat adalah gejala osteoporosis.",
+"src": "B1 no.24"
+},
+{
+"q": "Diabetes yang paling lazim pada lansia adalah…",
+"o": [
+"Diabetes tipe 1",
+"Diabetes tipe 2",
+"Infark miokard",
+"Infark serebral"
+],
+"a": 1,
+"e": "Pada lansia umumnya diabetes tipe 2.",
+"src": "B1 no.25"
+},
+{
+"q": "Gangguan metabolisme dengan kadar gula darah tinggi disebut…",
+"o": [
+"Osteoporosis",
+"Kardiovaskular",
+"Diabetes",
+"Hipertensi"
+],
+"a": 2,
+"e": "Gula darah tinggi menetap = diabetes.",
+"src": "B1 no.26"
+},
+{
+"q": "Salah satu penyebab pneumonia aspirasi adalah…",
+"o": [
+"Makanan atau cairan masuk ke trakea, bukan esofagus",
+"Infeksi virus dan bakteri biasa",
+"Perubahan arteri koroner",
+"Kulit kering karena penuaan"
+],
+"a": 0,
+"e": "Aspirasi: makanan atau cairan salah jalan ke saluran napas.",
+"src": "B1 no.27"
+},
+{
+"q": "Gejala pneumonia yang paling umum adalah…",
+"o": [
+"Kulit gatal",
+"Batuk dan dahak",
+"Angina pektoris",
+"Bengkak seluruh tubuh"
+],
+"a": 1,
+"e": "Batuk dan dahak adalah gejala khas pneumonia.",
+"src": "B1 no.28"
+},
+{
+"q": "Pernyataan yang benar tentang pneumonia:",
+"o": [
+"Terjadi karena pembuluh darah otak tersumbat",
+"Terjadi karena kulit kering",
+"Terjadi karena menahan buang air besar",
+"Terjadi karena patogen masuk ke paru-paru"
+],
+"a": 3,
+"e": "Pneumonia = radang paru karena patogen.",
+"src": "B1 no.29"
+},
+{
+"q": "Poin penting merawat lansia dengan penyakit kardiovaskular:",
+"o": [
+"Memperhatikan postur saat makan",
+"Memberi cairan dan melunakkan makanan",
+"Bila sesak napas, istirahatkan dan atur posisi agar jantung tidak terbebani",
+"Mengamati bagian dan tingkat keparahan edema saja"
+],
+"a": 2,
+"e": "Saat sesak napas, istirahat dan posisi yang meringankan jantung adalah langkah utama.",
+"src": "B1 no.30"
+},
+{
+"q": "Mana yang BUKAN penyebab penyakit kardiovaskular?",
+"o": [
+"Penyempitan pembuluh darah jantung",
+"Penyumbatan pembuluh darah jantung",
+"Penurunan fungsi jantung",
+"Pecahnya pembuluh darah otak"
+],
+"a": 3,
+"e": "Pecahnya pembuluh darah otak termasuk penyakit serebrovaskular.",
+"src": "B1 no.31"
+},
+{
+"q": "Pernyataan yang benar tentang penyakit kardiovaskular:",
+"o": [
+"Akibat pembuluh darah otak pecah atau tersumbat",
+"Akibat perubahan pembuluh darah karena penuaan saja",
+"Akibat otot tungkai melemah",
+"Akibat pembuluh darah jantung tersumbat"
+],
+"a": 3,
+"e": "Kardiovaskular = penyakit jantung dan pembuluh darahnya.",
+"src": "B1 no.32"
+},
+{
+"q": "Penyakit karena pecahnya pembuluh darah di otak disebut…",
+"o": [
+"Perdarahan intrakranial",
+"Infark serebral",
+"Angina pektoris",
+"Infark miokard"
+],
+"a": 0,
+"e": "Pecah pembuluh darah otak = perdarahan intrakranial.",
+"src": "B1 no.33"
+},
+{
+"q": "Penyakit akibat pembuluh darah otak pecah atau tersumbat disebut…",
+"o": [
+"Kardiovaskular",
+"Serebrovaskular",
+"Pneumonia",
+"Demensia"
+],
+"a": 1,
+"e": "Itu penyakit serebrovaskular (stroke).",
+"src": "B1 no.34"
+},
+{
+"q": "Penyakit yang lazim pada lansia, KECUALI…",
+"o": [
+"Serebrovaskular",
+"Kardiovaskular",
+"Luka bakar",
+"Pneumonia"
+],
+"a": 2,
+"e": "Luka bakar bukan penyakit khas lansia.",
+"src": "B1 no.35"
+},
+{
+"q": "Perubahan pembuluh darah karena penuaan dan gaya hidup, serta penyakit jantung dan ginjal, menyebabkan…",
+"o": [
+"Edema",
+"Pruritus",
+"Hipertensi",
+"Konstipasi"
+],
+"a": 2,
+"e": "Penyebab hipertensi: penuaan, gaya hidup, penyakit jantung dan ginjal.",
+"src": "B1 no.36"
+},
+{
+"q": "Poin penting merawat lansia yang sulit tidur:",
+"o": [
+"Terapi makan, olahraga, obat",
+"Hindari tidur lama di siang hari",
+"Melembapkan kulit",
+"Mengukur suhu tubuh"
+],
+"a": 1,
+"e": "Tidur siang yang terlalu lama mengacaukan tidur malam.",
+"src": "B1 no.37"
+},
+{
+"q": "Peredaran darah memburuk dan cairan berlebih menumpuk karena fungsi organ dan otot menurun. Akibatnya…",
+"o": [
+"Pruritus",
+"Edema",
+"Demam",
+"Konstipasi"
+],
+"a": 1,
+"e": "Cairan menumpuk di jaringan = edema (bengkak).",
+"src": "B1 no.38"
+},
+{
+"q": "Rasa gatal pada kulit disebut juga…",
+"o": [
+"Konstipasi",
+"Dekubitus",
+"Pruritus",
+"Edema"
+],
+"a": 2,
+"e": "Pruritus berarti gatal.",
+"src": "B1 no.39"
+},
+{
+"q": "Membiasakan duduk di toilet setelah makan membantu mencegah…",
+"o": [
+"Edema",
+"Konstipasi",
+"Pruritus",
+"Demam"
+],
+"a": 1,
+"e": "Refleks usus aktif setelah makan, jadi kebiasaan ini mencegah sembelit.",
+"src": "B1 no.40"
+},
+{
+"q": "Makanan biasanya keluar sebagai feses dalam waktu sekitar…",
+"o": [
+"1–3 hari",
+"1 minggu",
+"23 jam",
+"20 jam"
+],
+"a": 0,
+"e": "Lama normal transit makanan: 1–3 hari.",
+"src": "B1 no.41"
+},
+{
+"q": "Mana yang BUKAN gejala demam pada lansia?",
+"o": [
+"Wajah memerah",
+"Nafsu makan hilang",
+"Sering buang air besar",
+"Suhu tubuh naik"
+],
+"a": 2,
+"e": "Sering buang air besar tidak khas demam.",
+"src": "B1 no.42"
+},
+{
+"q": "Agar kadar air tubuh lansia seimbang (cegah dehidrasi), poin pentingnya adalah…",
+"o": [
+"Memberi makanan seimbang",
+"Mengatur suhu luar ruangan",
+"Memastikan cairan sebelum dan sesudah makan",
+"Memastikan cairan sebelum dan sesudah mandi dan berolahraga"
+],
+"a": 3,
+"e": "Mandi dan olahraga menguras cairan, jadi cairan perlu dipastikan sebelum dan sesudahnya.",
+"src": "B1 no.43"
+},
+{
+"q": "Gejala yang sering ditemukan pada lansia adalah…",
+"o": [
+"Dehidrasi, sembelit, pusing",
+"Edema, insomnia, konstipasi",
+"Dekubitus, sakit perut, insomnia",
+"Pusing, insomnia, sakit perut"
+],
+"a": 1,
+"e": "Edema, susah tidur, dan sembelit termasuk gejala yang lazim pada lansia.",
+"src": "B1 no.44"
+},
+{
+"q": "Salah satu perubahan fisik akibat penuaan adalah…",
+"o": [
+"Fungsi pernapasan meningkat",
+"Kekuatan mengunyah dan menelan menurun",
+"Tekanan darah menurun"
+],
+"a": 1,
+"e": "Dengan penuaan, daya kunyah dan menelan melemah.",
+"src": "B1 no.45"
+}
+]
+]
+}

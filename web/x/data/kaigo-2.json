@@ -1,0 +1,294 @@
+{
+"n": "Kaigo Bagian 2",
+"bidang": "kaigo",
+"s": [
+[
+{
+"q": "Cara berpikir tentang hidup yang mencakup kekayaan batin, seperti rasa puas dan bahagia, disebut…",
+"o": [
+"Quality of life",
+"Quantity of life",
+"Quaranty of life"
+],
+"a": 0,
+"e": "Quality of life (QOL) menilai mutu hidup, bukan sekadar lamanya.",
+"src": "B2 no.1"
+},
+{
+"q": "Dukungan kemandirian membantu pengguna menjalani hidup sesuai pilihannya, berdasarkan…",
+"o": [
+"Keputusan orang lain",
+"Keputusan perawat",
+"Keputusan dirinya sendiri"
+],
+"a": 2,
+"e": "Pengguna memilih dan memutuskan sendiri cara hidupnya.",
+"src": "B2 no.2"
+},
+{
+"q": "Mana yang BUKAN contoh pembatasan fisik?",
+"o": [
+"Mengikat tubuh agar tidak bisa bergerak",
+"Memagari tempat tidur agar tidak bisa turun",
+"Memberi obat psikotropika sesuai dosis dokter"
+],
+"a": 2,
+"e": "Obat sesuai resep dokter bukan pembatasan fisik.",
+"src": "B2 no.4"
+},
+{
+"q": "Mana yang BUKAN jenis kekerasan yang dilindungi HAM?",
+"o": [
+"Kekerasan fisik dan psikis",
+"Kekerasan ekonomi dan penelantaran",
+"Kekerasan media sosial"
+],
+"a": 2,
+"e": "Jenis kekerasan terhadap lansia: fisik, psikis, seksual, ekonomi, penelantaran.",
+"src": "B2 no.5"
+},
+{
+"q": "Kekerasan fisik melanggar…",
+"o": [
+"Kualitas hidup",
+"Hak asasi manusia",
+"Kerahasiaan"
+],
+"a": 1,
+"e": "Kekerasan fisik melanggar hak asasi manusia.",
+"src": "B2 no.6"
+},
+{
+"q": "Ucapan dan tindakan yang melukai batin pengguna termasuk kekerasan…",
+"o": [
+"Fisik",
+"Psikis",
+"Ekonomi"
+],
+"a": 1,
+"e": "Melukai kejiwaan = kekerasan psikis.",
+"src": "B2 no.7"
+},
+{
+"q": "Mengambil keuntungan dari aset pengguna secara sewenang-wenang termasuk kekerasan…",
+"o": [
+"Psikis",
+"Fisik",
+"Ekonomi"
+],
+"a": 2,
+"e": "Itu kekerasan ekonomi.",
+"src": "B2 no.8"
+},
+{
+"q": "Urutan dasar proses perawatan yang benar:",
+"o": [
+"Penilaian – rencana – evaluasi – pelaksanaan",
+"Penilaian – evaluasi – pelaksanaan – rencana",
+"Penilaian – rencana – pelaksanaan – evaluasi"
+],
+"a": 2,
+"e": "Nilai, rencanakan, laksanakan, evaluasi.",
+"src": "B2 no.9"
+},
+{
+"q": "Penyebab penyakit, KECUALI…",
+"o": [
+"Virus",
+"Bakteri",
+"Parasut"
+],
+"a": 2,
+"e": "Parasut bukan penyebab penyakit. Yang benar: parasit.",
+"src": "B2 no.10"
+},
+{
+"q": "Pengguna demam, muntah, diare, sakit perut, ruam, dan wajah pucat. Apa yang harus dilakukan?",
+"o": [
+"Dibiarkan saja",
+"Ditangani sendiri",
+"Melapor ke tenaga medis profesional"
+],
+"a": 2,
+"e": "Gejala seperti ini dilaporkan ke tenaga medis.",
+"src": "B2 no.11"
+},
+{
+"q": "Tiga dasar pengendalian penyakit menular, KECUALI…",
+"o": [
+"Tidak membawa masuk",
+"Tidak membawa keluar",
+"Tidak menyimpan"
+],
+"a": 2,
+"e": "Tiga dasarnya: tidak membawa masuk, tidak menyebarkan, tidak membawa keluar.",
+"src": "B2 no.13"
+},
+{
+"q": "Contoh penyakit menular lewat udara:",
+"o": [
+"Influenza",
+"Tuberkulosis",
+"Norovirus"
+],
+"a": 1,
+"e": "TBC menular lewat udara (airborne).",
+"src": "B2 no.14"
+},
+{
+"q": "Penyakit menular lewat kontak dengan benda tercemar:",
+"o": [
+"Norovirus",
+"Campak",
+"Influenza"
+],
+"a": 0,
+"e": "Norovirus menyebar lewat kontak dan benda tercemar.",
+"src": "B2 no.15"
+},
+{
+"q": "TBC dan campak menular lewat…",
+"o": [
+"Udara",
+"Urine",
+"Darah"
+],
+"a": 0,
+"e": "Keduanya infeksi lewat udara.",
+"src": "B2 no.16"
+},
+{
+"q": "Tiga perlengkapan yang tidak boleh dilepas saat merawat lansia:",
+"o": [
+"Sarung tangan, topi, kacamata",
+"Sarung tangan, celemek plastik, masker",
+"Sarung tangan, topi, sepatu"
+],
+"a": 1,
+"e": "Sarung tangan, celemek plastik, dan masker menjaga dari infeksi.",
+"src": "B2 no.17"
+},
+{
+"q": "Cara mengganti sarung tangan sekali pakai, KECUALI…",
+"o": [
+"Ganti setiap tindakan",
+"Buang di tempat yang ditentukan",
+"Buang tanpa membaliknya"
+],
+"a": 2,
+"e": "Balik sisi kotor ke dalam sebelum membuang.",
+"src": "B2 no.18"
+},
+{
+"q": "Diare, muntah, dan kurang minum menyebabkan…",
+"o": [
+"Dehidrasi",
+"Demam",
+"Konstipasi"
+],
+"a": 0,
+"e": "Cairan tubuh berkurang: dehidrasi.",
+"src": "B2 no.19"
+},
+{
+"q": "Frustrasi, lelah, dan penat adalah gejala…",
+"o": [
+"Hipertensi",
+"Susah tidur",
+"Pruritus"
+],
+"a": 1,
+"e": "Gejala itu berkaitan dengan susah tidur.",
+"src": "B2 no.20"
+},
+{
+"q": "Tanda hipertensi, KECUALI…",
+"o": [
+"Emosional dan tegang",
+"Bahagia dan senang",
+"Kejang saat dehidrasi"
+],
+"a": 1,
+"e": "Senang dan bahagia bukan tanda hipertensi.",
+"src": "B2 no.21"
+},
+{
+"q": "Hipertensi, diabetes, dan perubahan arteri koroner menyebabkan penyakit…",
+"o": [
+"Kardiovaskular",
+"Pneumonia",
+"Serebrovaskular"
+],
+"a": 0,
+"e": "Faktor-faktor itu merusak pembuluh jantung.",
+"src": "B2 no.23"
+},
+{
+"q": "Berkomunikasi dengan pengguna gangguan penglihatan, KECUALI…",
+"o": [
+"Menyentuh pengguna tanpa memberi tahu",
+"Memakai informasi selain penglihatan",
+"Menyapa dengan menyebut nama"
+],
+"a": 0,
+"e": "Sapa dulu dengan nama, jangan menyentuh tiba-tiba.",
+"src": "B2 no.25"
+},
+{
+"q": "Tindakan tidak senonoh terhadap pengguna termasuk kekerasan…",
+"o": [
+"Fisik",
+"Seksual",
+"Psikis"
+],
+"a": 1,
+"e": "Itu kekerasan seksual.",
+"src": "B2 no.26"
+},
+{
+"q": "Berjalan 3 gerakan dengan tongkat bagi pengguna yang satu sisinya sakit:",
+"o": [
+"Tongkat – sisi sakit – sisi sehat",
+"Tongkat – sisi sehat – sisi sakit",
+"Sisi sehat – sisi sakit – tongkat"
+],
+"a": 0,
+"e": "Tongkat dulu, lalu kaki sisi sakit, lalu kaki sisi sehat.",
+"src": "B2 no.27"
+},
+{
+"q": "Menyisir kulit kepala berguna untuk…",
+"o": [
+"Meluruskan rambut",
+"Melancarkan aliran darah",
+"Melembapkan kulit kepala"
+],
+"a": 1,
+"e": "Menyisir merangsang peredaran darah kulit kepala.",
+"src": "B2 no.28"
+},
+{
+"q": "Bentuk tulang belakang manusia dilihat dari samping:",
+"o": [
+"X",
+"O",
+"S"
+],
+"a": 2,
+"e": "Tulang belakang melengkung seperti huruf S.",
+"src": "B2 no.29"
+},
+{
+"q": "Fungsi utama tulang:",
+"o": [
+"Menopang tubuh",
+"Mengatur suhu",
+"Mengatur gerakan"
+],
+"a": 0,
+"e": "Tulang menopang tubuh dan melindungi organ.",
+"src": "B2 no.30"
+}
+]
+]
+}

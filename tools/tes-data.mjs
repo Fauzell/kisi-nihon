@@ -35,6 +35,8 @@ for (const e of indeks) {
   });
 }
 for (const e of indeks) if (e.srv) cek(!e.demo && !e.bidang && !e.gratis, `index.json: ${e.n} bertanda srv padahal demo/gratis/bidang (hanya paket JFT berbayar yang dikirim dari server)`);
+for (const e of indeks) if (e.bahasa) cek(['id', 'ja'].includes(e.bahasa) && e.bidang, `index.json: ${e.n} punya bahasa tidak sah (id|ja, dan wajib paket bidang)`);
+for (const e of indeks) if (e.bidang === 'kaigo' && e.file) for (const [i, q] of JSON.parse(baca(path.join(DATA, e.file))).s.flat().entries()) cek(q.src, `${e.file} soal ${i + 1}: tidak ada src (asal butir sumber)`);
 /* gambar yatim (ada berkas, tidak dipakai soal mana pun) */
 const dipakai = new Set();
 for (const e of indeks) if (e.file) for (const q of JSON.parse(baca(path.join(DATA, e.file))).s.flat()) if (q && q.g) dipakai.add(q.g);

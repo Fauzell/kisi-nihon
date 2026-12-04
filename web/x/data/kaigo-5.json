@@ -1,0 +1,68 @@
+{
+"n": "Kaigo Bagian 5 (Perawatan diri)",
+"bidang": "kaigo",
+"s": [
+[
+{
+"q": "Selain menjaga kesehatan tubuh, perawatan diri bertujuan…",
+"o": [
+"Mendorong kemandirian psikologis lewat ekspresi jati diri",
+"Mempertahankan hubungan dengan staf",
+"Menghindari gangguan mental",
+"Agar lebih disukai orang"
+],
+"a": 0,
+"e": "Penampilan diri mendukung rasa jati diri dan mandiri.",
+"src": "B5 no.1"
+},
+{
+"q": "Waktu yang baik untuk memotong kuku:",
+"o": [
+"Pagi hari",
+"Siang hari",
+"Setelah makan",
+"Setelah mandi"
+],
+"a": 3,
+"e": "Kuku lunak setelah mandi.",
+"src": "B5 no.2"
+},
+{
+"q": "Salah satu manfaat menyisir rambut:",
+"o": [
+"Menghilangkan stres",
+"Melancarkan aliran darah",
+"Mencegah pruritus",
+"Membersihkan kulit kepala"
+],
+"a": 1,
+"e": "Menyisir melancarkan peredaran darah kulit kepala.",
+"src": "B5 no.3"
+},
+{
+"q": "Waktu terbaik mencuci muka untuk membersihkan kotoran dan menyegarkan kulit:",
+"o": [
+"Setelah bangun tidur",
+"Saat mandi",
+"Setelah mandi",
+"Saat akan tidur"
+],
+"a": 0,
+"e": "Setelah bangun tidur.",
+"src": "B5 no.4"
+},
+{
+"q": "Membantu berganti pakaian bagi pengguna hemiplegia:",
+"o": [
+"Pakaikan dari sisi yang sakit lebih dulu",
+"Lepas pakaian dari sisi sakit lebih dulu",
+"Pengguna mengambil pakaian sendiri",
+"Atur suhu tubuh"
+],
+"a": 0,
+"e": "Pakai sisi sakit dulu, lepas sisi sehat dulu.",
+"src": "B5 no.5"
+}
+]
+]
+}
