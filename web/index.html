@@ -2077,11 +2077,13 @@ body.ovl-open{overflow:hidden}
       var jp = it.querySelector('small[lang="ja"]'), kode = it.getAttribute('href') === 'x/' ? 'jft'
         : Object.keys(AK_BIDANG).filter(function(k){ return jp && AK_BIDANG[k] === jp.textContent; })[0];
       if (!kode || own.indexOf(kode) < 0) return;
-      /* bidang yang kuisnya belum ada (mis. 航空) tetap "Segera": jangan dipindah dan jangan diberi tautan */
-      if (kode !== 'jft' && VK_SSW_SIAP.indexOf(AK_BIDANG[kode]) < 0) return;
-      it.classList.remove('locked'); it.setAttribute('href', kode === 'jft' ? 'x/' : '#l'); it.setAttribute('data-ms', kode);
-      /* bidang SSW di Akses kamu = latihan (bukan modul): ketuk memilih materi bidang itu di kartu Latihan kosakata */
-      if (kode !== 'jft') it.setAttribute('data-vk-src', 's:' + AK_BIDANG[kode]);
+      /* bidang SSW tanpa latihan ujian = "Segera" (keputusan pemilik 4 Des 2026); hanya JFT dan paket yang ada isinya dipindah */
+      if (kode !== 'jft') {
+        it.removeAttribute('href'); it.setAttribute('data-soon', it.querySelector('b').textContent); it.setAttribute('aria-disabled', 'true');
+        var ps = it.querySelector('.pill'); if (ps) ps.textContent = 'Segera';
+        return;
+      }
+      it.classList.remove('locked'); it.setAttribute('href', 'x/'); it.setAttribute('data-ms', kode);
       it.querySelector('.vk-ico').innerHTML = ikJft;
       var pill = it.querySelector('.pill'); pill.textContent = 'Dimiliki'; pill.className = 'pill on';
       al.appendChild(it);
@@ -3169,8 +3171,7 @@ body.ovl-open{overflow:hidden}
   }
   vkSrc.addEventListener('change', function(){ vkSrcApply(this.value); });
   document.getElementById('vk-terkunci').addEventListener('click', vkSswClick);
-  document.getElementById('vk-akses-list').addEventListener('click', function(e){ if (e.target.closest('[data-vk-src]')) e.preventDefault(); vkSswClick(e); });
-  function vkSswClick(e){
+    function vkSswClick(e){
     var b = e.target.closest('[data-vk-src]'); if (!b) return;
     var v = b.getAttribute('data-vk-src');
     vkLoadData(function(){ vkSrcBuild(); vkSrcApply(v); document.getElementById('vk-card').scrollIntoView({ behavior: 'smooth', block: 'center' }); });
