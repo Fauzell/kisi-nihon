@@ -2077,8 +2077,10 @@ body.ovl-open{overflow:hidden}
       var jp = it.querySelector('small[lang="ja"]'), kode = it.getAttribute('href') === 'x/' ? 'jft'
         : Object.keys(AK_BIDANG).filter(function(k){ return jp && AK_BIDANG[k] === jp.textContent; })[0];
       if (!kode || own.indexOf(kode) < 0) return;
-      it.classList.remove('locked'); it.setAttribute('href', kode === 'jft' ? 'x/' : '#m'); it.setAttribute('data-ms', kode);
-      it.querySelector('.vk-ico').innerHTML = kode === 'jft' ? ikJft : MD_TAS;
+      it.classList.remove('locked'); it.setAttribute('href', kode === 'jft' ? 'x/' : '#l'); it.setAttribute('data-ms', kode);
+      /* bidang SSW di Akses kamu = latihan (bukan modul): ketuk memilih materi bidang itu di kartu Latihan kosakata */
+      if (kode !== 'jft') it.setAttribute('data-vk-src', 's:' + AK_BIDANG[kode]);
+      it.querySelector('.vk-ico').innerHTML = ikJft;
       var pill = it.querySelector('.pill'); pill.textContent = 'Dimiliki'; pill.className = 'pill on';
       al.appendChild(it);
     });
@@ -3165,6 +3167,7 @@ body.ovl-open{overflow:hidden}
   }
   vkSrc.addEventListener('change', function(){ vkSrcApply(this.value); });
   document.getElementById('vk-terkunci').addEventListener('click', vkSswClick);
+  document.getElementById('vk-akses-list').addEventListener('click', function(e){ if (e.target.closest('[data-vk-src]')) e.preventDefault(); vkSswClick(e); });
   function vkSswClick(e){
     var b = e.target.closest('[data-vk-src]'); if (!b) return;
     var v = b.getAttribute('data-vk-src');
