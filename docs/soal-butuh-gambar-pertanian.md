@@ -2,7 +2,7 @@
 
 Soal bergambar dari PDF sumber **sementara diganti soal deskriptif** di `web/x/data/nogyo-10.json` (Pertanian Bagian 10). Tiap soal pengganti punya field `gp` yang menyebut gambar yang akan dipasang nanti. Kode `B2 no.43` = PDF Bagian 2 nomor 43.
 
-Status 4 Des 2026: 5 gambar terpasang (soal 4, 5, 7, 27, 29), sisanya belum ketemu gambar CC0/PD/CC BY yang pas di Commons (pencarian dibatasi laju). Aturan gambar (keputusan pemilik): tidak boleh gambar dari internet atau dari contoh soal pihak lain; foto hanya milik sendiri atau berlisensi CC0; format WebP, lebar maks. 640 px, ≤ 40 KB, di `web/x/data/img/`. Mesin Simulasi belum punya field gambar `g` dan CSP `img-src 'self'` (tambahkan saat gambar siap).
+Status 8 Des 2026: 26 dari 29 soal Paket 10 kini bergambar dari PDF (izin pemilik, tanpa kredit); yang belum: no. 15, 19, 24. Status lama 4 Des 2026: 5 gambar terpasang (soal 4, 5, 7, 27, 29), sisanya belum ketemu gambar CC0/PD/CC BY yang pas di Commons (pencarian dibatasi laju). Aturan gambar (keputusan pemilik): tidak boleh gambar dari internet atau dari contoh soal pihak lain; foto hanya milik sendiri atau berlisensi CC0; format WebP, lebar maks. 640 px, ≤ 40 KB, di `web/x/data/img/`. Mesin Simulasi belum punya field gambar `g` dan CSP `img-src 'self'` (tambahkan saat gambar siap).
 
 ## Soal pengganti di Bagian 10
 

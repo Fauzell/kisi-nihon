@@ -11,3 +11,5 @@ Semua gambar dari Wikimedia Commons, diunduh 4 Des 2026, dikecilkan ke WebP leba
 | 29 | `nogyo-10-29.webp` | Rice transplantation.jpg | youngki son | CC0 | https://commons.wikimedia.org/wiki/File:Rice_transplantation.jpg | 38588 B |
 
 Gambar diubah: dikecilkan dan dikompres.
+
+**Catatan 8 Des 2026:** kelima gambar Wikimedia di atas sudah diganti gambar dari PDF pemilik (tanpa kredit publik); baris kredit di Syarat dan berkasnya dibuang. Tabel ini hanya arsip.

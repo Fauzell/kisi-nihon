@@ -16,3 +16,13 @@ Karena itu gambar `web/x/data/img/nogyo-11-*.webp`, `nogyo-12-*.webp`, `nogyo-13
 - Butir yang gambarnya tidak bisa dipakai bersih atau kuncinya meragukan juga dilewati (mis. S9 no.1, 2, 5, 8, 10, 18, 21, 26).
 
 Semua soal PERLU DICEK praktisi pertanian. Struktur dan waktu ujian SEMENTARA (1 menit per soal).
+
+## Paket 14–18 dan gambar Paket 10 (8 Des 2026)
+
+Sumber: `SOAL-GAMBAR.pdf` (40 slide, keterangan slide = kunci) dan `pdf-kosakata-pertanian.pdf` (tabel kata, tanpa foto). Gambar diekstrak asli (`pdfimages`), lebar ≤ 560 px, WebP ≤ 38 KB, tanpa kredit publik (izin pemilik). Izin pemilik tidak menutup hak pihak ketiga; bila ada keberatan, tarik gambar lewat satu commit.
+
+- Baru: Paket 14 (24 soal mesin dan alat), 15 (23 budidaya dan bahan), 16 (15 tanaman, bunga, buah, hama), 17 (30 kosakata kegiatan), 18 (30 kosakata benda). Waktu = 1 menit per soal, SEMENTARA.
+- Paket 10: 26 soal kini memakai gambar dari PDF (5 gambar Wikimedia lama diganti). Tinggal tanpa gambar: no. 15 (feromon), 19 (paperpot), 24 (stroberi bangku tinggi); tetap bertanda `gp`.
+- Kosakata dibuang karena sumber janggal: ガソリン "Pertamax", けゆう "Bensin" (seharusnya けいゆ), ケトラー, とんぼ, ぶむのみち, ごろごろ, だんぼ, たいひ/ついひ, みつば "Penggaruk". Judul "Pohon buah peluruh" di atas gambar sitrus salah; gambar pohon dirakit ulang tanpa teks.
+- PERLU DICEK praktisi pertanian: buah yang dipangkas (15-11), penjarangan bibit (15-12), ranting roda putar (15-23), pencangkokan.
+- Listening (choukai) di PDF S4 hanya lembar jawab kosong; soalnya ada di audio, jadi belum dibuat.

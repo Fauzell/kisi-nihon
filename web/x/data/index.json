@@ -140,7 +140,7 @@
   "jumlah": 0
  },
  {
-  "n": "Pertanian Bagian 1",
+  "n": "Paket 1",
   "on": 1,
   "jumlah": 20,
   "file": "nogyo-1.json",
@@ -148,7 +148,7 @@
   "menit": 20
  },
  {
-  "n": "Pertanian Bagian 2",
+  "n": "Paket 2",
   "on": 1,
   "jumlah": 25,
   "file": "nogyo-2.json",
@@ -156,7 +156,7 @@
   "menit": 25
  },
  {
-  "n": "Pertanian Bagian 3",
+  "n": "Paket 3",
   "on": 1,
   "jumlah": 30,
   "file": "nogyo-3.json",
@@ -164,7 +164,7 @@
   "menit": 30
  },
  {
-  "n": "Pertanian Bagian 4",
+  "n": "Paket 4",
   "on": 1,
   "jumlah": 24,
   "file": "nogyo-4.json",
@@ -172,7 +172,7 @@
   "menit": 25
  },
  {
-  "n": "Pertanian Bagian 5 (Kotoba)",
+  "n": "Paket 5",
   "on": 1,
   "jumlah": 24,
   "file": "nogyo-5.json",
@@ -180,7 +180,7 @@
   "menit": 15
  },
  {
-  "n": "Pertanian Bagian 6 (Kata sifat)",
+  "n": "Paket 6",
   "on": 1,
   "jumlah": 30,
   "file": "nogyo-6.json",
@@ -188,7 +188,7 @@
   "menit": 20
  },
  {
-  "n": "Pertanian Bagian 7",
+  "n": "Paket 7",
   "on": 1,
   "jumlah": 13,
   "file": "nogyo-7.json",
@@ -196,7 +196,7 @@
   "menit": 15
  },
  {
-  "n": "Pertanian Bagian 8",
+  "n": "Paket 8",
   "on": 1,
   "jumlah": 8,
   "file": "nogyo-8.json",
@@ -204,7 +204,7 @@
   "menit": 15
  },
  {
-  "n": "Pertanian Bagian 9",
+  "n": "Paket 9",
   "on": 1,
   "jumlah": 11,
   "file": "nogyo-9.json",
@@ -212,7 +212,7 @@
   "menit": 15
  },
  {
-  "n": "Pertanian Bagian 10 (Alat dan benda)",
+  "n": "Paket 10",
   "on": 1,
   "jumlah": 29,
   "file": "nogyo-10.json",
@@ -220,7 +220,7 @@
   "menit": 30
  },
  {
-  "n": "Pertanian Bagian 11 (Perawatan dan pemanenan)",
+  "n": "Paket 11",
   "on": 1,
   "jumlah": 20,
   "file": "nogyo-11.json",
@@ -228,7 +228,7 @@
   "menit": 20
  },
  {
-  "n": "Pertanian Bagian 12 (Sayuran dan tanaman)",
+  "n": "Paket 12",
   "on": 1,
   "jumlah": 29,
   "file": "nogyo-12.json",
@@ -236,10 +236,50 @@
   "menit": 29
  },
  {
-  "n": "Pertanian Bagian 13 (Bibit, hidroponik, pohon buah)",
+  "n": "Paket 13",
   "on": 1,
   "jumlah": 30,
   "file": "nogyo-13.json",
+  "bidang": "nogyo",
+  "menit": 30
+ },
+ {
+  "n": "Paket 14",
+  "on": 1,
+  "jumlah": 24,
+  "file": "nogyo-14.json",
+  "bidang": "nogyo",
+  "menit": 24
+ },
+ {
+  "n": "Paket 15",
+  "on": 1,
+  "jumlah": 23,
+  "file": "nogyo-15.json",
+  "bidang": "nogyo",
+  "menit": 23
+ },
+ {
+  "n": "Paket 16",
+  "on": 1,
+  "jumlah": 15,
+  "file": "nogyo-16.json",
+  "bidang": "nogyo",
+  "menit": 15
+ },
+ {
+  "n": "Paket 17",
+  "on": 1,
+  "jumlah": 30,
+  "file": "nogyo-17.json",
+  "bidang": "nogyo",
+  "menit": 30
+ },
+ {
+  "n": "Paket 18",
+  "on": 1,
+  "jumlah": 30,
+  "file": "nogyo-18.json",
   "bidang": "nogyo",
   "menit": 30
  },
