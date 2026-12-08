@@ -1,0 +1,458 @@
+{
+ "n": "Paket Resmi 3 (Teori + Praktik)",
+ "bidang": "koukuu",
+ "s": [
+  [
+   {
+    "q": "ボーイング777-200型機のエンジン排気危険区域（EXHAUST HAZARD AREA）は、約175ft（53.4m）に及ぶ範囲とされている。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.10 bab A4 (Figure4): zona bahaya exhaust mesin mencapai sekitar 175ft/53,4m pada pesawat ini. PERLU DICEK."
+   },
+   {
+    "q": "危険物の例として、モバイルバッテリーやスプレー缶、ホバーボードなどがルールに従わず輸送された事例がある。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.22 Reference-2: powerbank, kaleng semprot, dan hoverboard pernah diangkut melanggar aturan barang berbahaya. PERLU DICEK."
+   },
+   {
+    "q": "危険物を輸送する場合、ルールに従わないと50万円以下の罰金の対象となることがある。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.22 Reference-2: melanggar aturan angkutan barang berbahaya bisa dikenai denda hingga 500.000 yen. PERLU DICEK."
+   },
+   {
+    "q": "危険物申告書の作成や適切なラベルの貼付、所定の方法での梱包は、輸送ルールの3つのポイントに含まれる.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.22 Reference-2: tiga poin aturan angkutan adalah formulir deklarasi, label, dan pengemasan yang benar. PERLU DICEK."
+   },
+   {
+    "q": "荷送人は、危険物申告書の作成や適切なラベル貼付・梱包を行う役割を持つ。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.22 Reference-2: pengirim barang bertugas membuat deklarasi dan memasang label/kemasan yang tepat. PERLU DICEK."
+   },
+   {
+    "q": "運送事業者は、荷送人が作成した危険物申告書を一切確認せず、そのまま受け取ればよい。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.22 Reference-2: operator wajib cek nama barang, label/kemasan, dan konfirmasi ke pengirim bila ada kekurangan. PERLU DICEK."
+   },
+   {
+    "q": "高圧ガス類の例として、ガスライターやヘアスプレー、酸素ボンベなどが挙げられる。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.23 Reference-2: contoh gas bertekanan tinggi termasuk pemantik gas, hairspray, dan tabung oksigen. PERLU DICEK."
+   },
+   {
+    "q": "引火性液体とは、引火点が100℃以下の液体を指す分類である。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.23 Reference-2: cairan mudah terbakar didefinisikan titik nyala 60°C ke bawah, bukan 100°C. PERLU DICEK."
+   },
+   {
+    "q": "ガソリンを旅客機で輸送できる量は、告示の例では5リットルまでとされている。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.24 Reference-2: contoh ketentuan membatasi bensin yang diangkut pesawat penumpang maksimal 5 liter. PERLU DICEK."
+   },
+   {
+    "q": "危険物の輸送方法を示すラベルには、貨物機専用や極低温液体などの種類がある。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.24 Reference-2: label metode angkut termasuk khusus pesawat kargo dan cairan super-dingin. PERLU DICEK."
+   },
+   {
+    "q": "停止線標示は、車両が停止する場合の位置を示すものである。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.20 Reference-1: tanda garis stop menunjukkan posisi kendaraan harus berhenti. PERLU DICEK."
+   },
+   {
+    "q": "進行方向標示は、車両が通行できる方向を示すものである。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.20 Reference-1: tanda arah jalan menunjukkan arah kendaraan boleh melintas. PERLU DICEK."
+   },
+   {
+    "q": "前方優先標示は、当該通路と交差する前方に誘導路やエプロン誘導路があることを示すものである。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.20 Reference-1: tanda prioritas depan menandai ada jalur taxi/apron yang menyilang di depan. PERLU DICEK."
+   },
+   {
+    "q": "誘導路横断車両待機区域標示は、車両が誘導路を横断する場合の待機位置を示すものである。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.20 Reference-1: tanda area tunggu penyeberangan taxiway menandai posisi kendaraan menunggu sebelum menyeberang. PERLU DICEK."
+   },
+   {
+    "q": "機材制限区域（ERA）は、スポットに航空機が出入りする際にいかなる車両・機材の進入も禁止する区域である。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.21 Reference-1: ERA melarang total masuknya kendaraan/alat apa pun saat pesawat keluar-masuk spot. PERLU DICEK."
+   },
+   {
+    "q": "機材待機区域（ESA）として承認された車両であれば、スポット・インの30分より前から待機区域に入ってよい。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.21 Reference-1: kendaraan yang disetujui sebagai tempat alat boleh masuk ESA lebih awal dari batas 30 menit. PERLU DICEK."
+   },
+   {
+    "q": "エプロンの横断歩道あり標示は、前方に横断歩道があることを示すものである。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.20 Reference-1: tanda ada zebra cross menandai keberadaan penyeberangan di depan. PERLU DICEK."
+   },
+   {
+    "q": "サービスレーン標示は、誘導路（エプロン誘導路）を横断する車両通路であることを示すものである。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.20 Reference-1: tanda jalur servis menunjukkan jalur kendaraan yang menyeberangi taxiway/apron. PERLU DICEK."
+   },
+   {
+    "q": "作業員が危険物の破損や感染症対応などのイレギュラー処理を行う際も、各種規定で定められた防具は装着しなくてよい。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.13 bab A6: dalam penanganan tidak biasa (barang berbahaya rusak, kasus infeksi) alat pelindung wajib tetap dipakai sesuai aturan. PERLU DICEK."
+   },
+   {
+    "q": "熱中症を防ぐには、適度な休憩時間をとることよりも、こまめな水分補給だけで十分である。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.13 bab A6: pencegahan heat stroke butuh KOMBINASI hidrasi/garam berkala dan istirahat cukup, bukan salah satu saja. PERLU DICEK."
+   },
+   {
+    "q": "快適性とは、きれいな客室や静かな機内で気持ちよく旅行できることを指す。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.17 bab A7: kenyamanan berarti kabin bersih dan tenang agar penumpang nyaman selama perjalanan. PERLU DICEK."
+   },
+   {
+    "q": "手荷物や貨物の取り扱いを間違えると、乗客に迷惑をかけ、結果的に品質低下につながる。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.17 bab A7: kesalahan penanganan bagasi/kargo merugikan penumpang dan menurunkan kualitas layanan. PERLU DICEK."
+   },
+   {
+    "q": "乗客は搭乗待合室や機内からグランドハンドリング作業員の作業態度を見て、信頼できるか判断していることがある。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.18 bab A7: penumpang menilai kepercayaan dari sikap kerja yang terlihat dari ruang tunggu/kabin. PERLU DICEK."
+   },
+   {
+    "q": "必要のない限り、車両・機材、手荷物等の乱暴な取り扱いや悪ふざけをしてはならない。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.18 bab A7: dilarang memperlakukan kendaraan/alat/bagasi secara kasar atau bercanda berlebihan. PERLU DICEK."
+   },
+   {
+    "q": "作業の誘導・合図・連絡は、曖昧でもその場の雰囲気で伝われば問題ない。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.18 bab A7: komunikasi, isyarat, dan pemanduan kerja wajib jelas, tidak boleh ambigu. PERLU DICEK."
+   },
+   {
+    "q": "ヒヤリ・ハット・レポートは、エラー情報の報告と収集を意味する。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.19 bab A7: laporan nyaris-celaka berarti pelaporan dan pengumpulan informasi kesalahan. PERLU DICEK."
+   },
+   {
+    "q": "指差呼称は、意識を集中させるために声を出しながら行うことに意味がある。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.19 bab A7: shisa-koshou bermakna karena menyuarakan konfirmasi sambil menunjuk memusatkan perhatian. PERLU DICEK."
+   },
+   {
+    "q": "指差呼称を行う際、目で見ながら不安全状態がないか確認することも重要である。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.19 bab A7: saat shisa-koshou, memastikan dengan mata adanya kondisi tidak aman juga penting. PERLU DICEK."
+   },
+   {
+    "q": "PBB待機位置は、PBBの待機位置を示すために設定される。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.21 Reference-1: tanda posisi tunggu PBB dibuat untuk menandai titik tunggu jembatan garbarata. PERLU DICEK."
+   },
+   {
+    "q": "機材待機区域は、当該スポットでの作業が完了した場合でも、次の便まで長時間とどまってよい区域である。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.21 Reference-1: begitu pekerjaan di spot itu selesai, area ESA wajib segera dikosongkan. PERLU DICEK."
+   },
+   {
+    "q": "マーシャラーの動作・合図には、「急停止」や「オール・クリア」などの基本動作がある。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.8 bab B1 (Figure2): gerakan dasar marshaller termasuk isyarat berhenti mendadak dan all-clear. PERLU DICEK."
+   },
+   {
+    "q": "航空機の出発を事前に発見する着眼点には、衝突防止灯の点灯やエンジン始動の有無などがある。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.9 bab A3 (Figure3): tanda pesawat akan berangkat termasuk lampu anti-collision menyala dan mesin mulai hidup. PERLU DICEK."
+   },
+   {
+    "q": "フライト・ナンバーやシップ・ナンバー、発地・着地などの基本情報は、情報モニタ等で確認できる。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.8-9 bab B2: info dasar penerbangan bisa dilihat lewat monitor informasi. PERLU DICEK."
+   },
+   {
+    "q": "空港や航空会社は、アルファベット3レターまたは2レターで表される。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.9 bab B2: bandara/maskapai diwakili kode 3 atau 2 huruf. PERLU DICEK."
+   },
+   {
+    "q": "コンテナ・ドーリーには、標準タイプやLD-11コンテナ専用タイプなど複数の種類がある。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.14 bab B3: dolly kontainer punya beberapa jenis, termasuk tipe standar dan khusus LD-11. PERLU DICEK."
+   },
+   {
+    "q": "パレット・ドーリーは、最大96in×125inのパレットを運搬できる非自走式車両である。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.14 bab B3: dolly pallet mampu mengangkut pallet ukuran maksimal 96in x 125in. PERLU DICEK."
+   },
+   {
+    "q": "バルク・カートは、手荷物や貨物だけでなく、犬や猫などの生き物を運搬することもある。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.14 bab B3: bulk cart juga dipakai mengangkut hewan hidup seperti anjing/kucing, selain bagasi dan kargo. PERLU DICEK."
+   },
+   {
+    "q": "ラバトリーの清掃では、便器にトイレットペーパー以外のものを流してはならない。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.34 bab B7: saat bersih lavatory, dilarang membuang apa pun selain tisu toilet ke kloset. PERLU DICEK."
+   },
+   {
+    "q": "国際線の機内清掃作業は、国内線の飛行後作業よりも短時間で簡易的に行われるのが基本である。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.35 bab B7: pembersihan kabin internasional justru lebih banyak pekerjaan (ganti set kursi, dsb) dan butuh tim lebih besar agar tetap cepat. PERLU DICEK."
+   },
+   {
+    "q": "座席指定では、旅客の希望（窓側・通路側）や車椅子・子供連れ等の特別な要望に応じて割り当てる。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.42 bab B10: penempatan kursi mempertimbangkan preferensi penumpang dan kebutuhan khusus. PERLU DICEK."
+   },
+   {
+    "q": "危険物の最終確認では、ナイフ・ハサミ等の制限品を預け入れ荷物に入れるよう案内することがある。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.42 bab B10: barang terlarang seperti pisau/gunting diarahkan dimasukkan ke bagasi terdaftar, bukan dibawa kabin. PERLU DICEK."
+   },
+   {
+    "q": "マニフェスト照合は、紙のリストと一人ずつ消し込みを行い人数確認を実施する方法である。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.43 bab B10: pencocokan manifes dilakukan dengan mencoret daftar kertas satu per satu untuk hitung penumpang. PERLU DICEK."
+   },
+   {
+    "q": "キャビン・サービス・カーは、航空機後方ドアに装着し機内後方から清掃作業を行うための車両である。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.36 bab B8: cabin service car dipasang di pintu belakang pesawat untuk bersihkan kabin dari bagian belakang. PERLU DICEK."
+   },
+   {
+    "q": "客室用品を収納する箇所やコンテナーには、飛び出し防止用のロック装置が設置されている。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.38 bab B8: tempat penyimpanan perlengkapan kabin dilengkapi kunci pengaman agar tak lepas. PERLU DICEK."
+   },
+   {
+    "q": "給油方式には、フューエラー方式とハイドラント方式の2つが国内空港で行われている。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.40 bab B9: dua metode pengisian bahan bakar di bandara domestik adalah metode fueler dan hydrant. PERLU DICEK."
+   }
+  ]
+ ]
+}

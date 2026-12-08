@@ -1,0 +1,458 @@
+{
+ "n": "Paket Resmi 2 (Teori + Praktik)",
+ "bidang": "koukuu",
+ "s": [
+  [
+   {
+    "q": "地上走行中の航空機の前方40m以内には、マーシャラーの誘導がない限り車両や障害物があってはならない。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.7 bab A2: zona 40m di depan pesawat taxi wajib bebas kendaraan tanpa pengarahan marshaller. PERLU DICEK."
+   },
+   {
+    "q": "貨物輸送において、運送事業者は荷送人との確認を義務づけられている。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.10 bab A4: dalam angkutan kargo, operator wajib konfirmasi dengan pengirim barang. PERLU DICEK."
+   },
+   {
+    "q": "航空法施行規則により、航空機の重量と重心を正確に把握することが義務付けられている。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.11 bab A4: aturan penerbangan mewajibkan kepastian berat dan titik berat pesawat. PERLU DICEK."
+   },
+   {
+    "q": "標準IDカードは、制限区域に立ち入る際、外部から容易に見えるように表示しなければならない。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.12 bab A5: ID card standar wajib dipajang terlihat jelas saat masuk area terbatas. PERLU DICEK."
+   },
+   {
+    "q": "航空機事故が発生すると、乗客への賠償や事故現場処理などに多額の費用がかかり、経営の危機になることがある.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.6 bab A1: kecelakaan pesawat menimbulkan biaya besar (kompensasi, penanganan lokasi) yang bisa jadi krisis bisnis. PERLU DICEK."
+   },
+   {
+    "q": "航空機の損失は、スケジュール通りの運航や需要に応じた便の提供を可能にする要因であり、経営への影響は小さい。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.6 bab A1: kehilangan pesawat justru menghambat jadwal dan pasokan penerbangan, berdampak besar ke bisnis. PERLU DICEK."
+   },
+   {
+    "q": "航空機は、動きが機敏でなく視界も悪いため、優先制限区域内では常に車両より運航が優先される。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.7 bab A2: pesawat lamban dan pandangannya terbatas, sehingga diprioritaskan di atas kendaraan di area terbatas. PERLU DICEK."
+   },
+   {
+    "q": "操縦席からは、前方約15m以上離れなければ地上の障害物を確認できない。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.7 bab A2: dari kokpit, penghalang di darat hanya terlihat jika berjarak minimal 15m di depan. PERLU DICEK."
+   },
+   {
+    "q": "機長席から右側は、前方5m以上離れれば地上の障害物を確認できるとされている。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.7 bab A2: dari sisi kanan kursi kapten, jarak minimal 10m, bukan 5m. PERLU DICEK."
+   },
+   {
+    "q": "実験によると、操縦席から見た翼端と障害物の間隔（クリアランス）の目測には、約3m前後の誤差が認められた。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.7 bab A2: hasil eksperimen menunjukkan margin error sekitar 3m pada estimasi jarak ujung sayap. PERLU DICEK."
+   },
+   {
+    "q": "車両を誘導する際、誘導者の信号に運転者が従っているかなど、安全確認の項目はあらかじめ決められている。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.15 bab A6: ada daftar poin pengecekan keselamatan saat memandu kendaraan. PERLU DICEK."
+   },
+   {
+    "q": "誘導者は、車両の進路上や周囲、上下前後左右方向に障害物や作業者がいないかを確認する必要がある。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.15 bab A6: pemandu wajib memastikan tak ada penghalang/pekerja di sekitar jalur kendaraan. PERLU DICEK."
+   },
+   {
+    "q": "誘導の合図は、両手のみを使い、声を出さずに行うのが基本である。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.15 bab A6: isyarat memandu memakai kedua tangan DAN suara. PERLU DICEK."
+   },
+   {
+    "q": "危険を感じた場合、誘導者はまず運転者の判断に任せ、自分からは停止の合図を出さない。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.15 bab A6: begitu merasa bahaya, pemandu wajib langsung menghentikan kendaraan. PERLU DICEK."
+   },
+   {
+    "q": "標準ホイッスル信号で「ピッピッ」と鳴らすことは、運転手から見て左右どちらかに寄れという合図にも使われる。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.16 bab A6 (Figure6): sinyal peluit pip-pip juga dipakai untuk isyarat menepi kiri/kanan. PERLU DICEK."
+   },
+   {
+    "q": "車両・機材を航空機に装着する場合、機体の下降・上昇に注意しなくてよい。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.14 bab A6: saat memasang dan selama alat terpasang, harus selalu waspada gerak naik-turun badan pesawat. PERLU DICEK."
+   },
+   {
+    "q": "車両の荷台に作業員を乗せて運行することは、安全対策が行われていればよい場合もあると規定されている。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.14 bab A6: aturan mengizinkan pengecualian bila sudah ada langkah pengamanan yang memadai. PERLU DICEK."
+   },
+   {
+    "q": "車両の運転は慎重に実施し、常に安全に注意を払うことが定められている。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.14 bab A6: mengemudi kendaraan wajib hati-hati dan selalu waspada keselamatan. PERLU DICEK."
+   },
+   {
+    "q": "保護具（手袋・安全ベルト・ヘルメット・耳栓など）は、各規定で使用が定められているものについては必ず装着しなければならない。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.13 bab A6: alat pelindung yang diwajibkan regulasi harus selalu dipakai. PERLU DICEK."
+   },
+   {
+    "q": "「ウォッチマン」の動作や合図は、空港によって自由に決めてよく、統一基準はない。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.8 bab A2: gerakan/isyarat watchman harus mengikuti standar yang disatukan antarbandara. PERLU DICEK."
+   },
+   {
+    "q": "航空輸送における「定時性」とは、あらかじめ決めておいた時間通りに航空機を飛ばすことを指す。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.17 bab A7: ketepatan waktu berarti menerbangkan pesawat sesuai jadwal yang ditetapkan. PERLU DICEK."
+   },
+   {
+    "q": "グランドハンドリング作業は屋外や車両運転が多いため、少しの油断でも人身災害や貨物の誤送などが発生しうる。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.17 bab A7: kerja di luar ruangan dan pakai kendaraan, kelengahan kecil bisa memicu kecelakaan/salah kirim kargo. PERLU DICEK."
+   },
+   {
+    "q": "作業を迅速・確実・丁寧に行うことは、乗客に信頼される高い品質につながる。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.18 bab A7: kerja cepat, pasti, dan teliti membangun kepercayaan penumpang akan kualitas tinggi. PERLU DICEK."
+   },
+   {
+    "q": "必要な場合を除き、航空機や搭載物件、作業用機材に触れないようにすることが求められている。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.18 bab A7: kecuali perlu, dilarang menyentuh pesawat/barang muatan/alat kerja sembarangan. PERLU DICEK."
+   },
+   {
+    "q": "ランプにおいては、周囲の航空機や車両の交通に注意を払う必要は特にない。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.18 bab A7: di area ramp wajib selalu waspada lalu lintas pesawat dan kendaraan sekitar. PERLU DICEK."
+   },
+   {
+    "q": "ヒヤリ・ハットは、処罰される恐れがあると感じると報告されにくくなる傾向がある。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.19 bab A7: rasa takut dihukum membuat laporan nyaris-celaka jadi sulit disampaikan. PERLU DICEK."
+   },
+   {
+    "q": "エラー情報を共有し、十分なフィードバックを行うことは、ヒヤリ・ハットが報告されやすい環境づくりに役立つ。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.19 bab A7: berbagi info error dan feedback memadai membantu budaya lapor nyaris-celaka. PERLU DICEK."
+   },
+   {
+    "q": "機材待機区域（ESA）は、航空機のスポット・インの30分前から使用できる。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.21 Reference-1: ESA boleh dipakai mulai 30 menit sebelum pesawat masuk spot. PERLU DICEK."
+   },
+   {
+    "q": "高さ制限のある機材待機区域は、高さ25mを超える車両や機材の待機にも使用できる。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.21 Reference-1: zona itu khusus kendaraan/alat setinggi 25m KE BAWAH, bukan di atasnya. PERLU DICEK."
+   },
+   {
+    "q": "PBB稼働区域マーキングのエリアでは、車両や機材の駐車が全面的に禁止されている。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.21 Reference-1: zona tanda operasi PBB melarang total parkir kendaraan/alat. PERLU DICEK."
+   },
+   {
+    "q": "航空機が到着する前、整備士やマーシャラーなどの係員・機材は、航空機の進入の邪魔にならない安全な場所で待機している。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.7-8 bab B1: mekanik, marshaller, dan alat menunggu di tempat aman sebelum pesawat tiba. PERLU DICEK."
+   },
+   {
+    "q": "到着の責任者がすべてのエンジン停止を確認し機材装着OKのサインを出した後、機材と係員が一斉に航空機へ近づく。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.8 bab B2: setelah semua mesin dikonfirmasi berhenti dan sinyal OK diberikan, alat & petugas baru mendekat. PERLU DICEK."
+   },
+   {
+    "q": "インストラクション・シートには、搭載ポジション、ULDナンバー、個数、重量、特殊搭載物の情報などが記載されている。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.10 bab B2: instruction sheet mencatat posisi muat, nomor ULD, jumlah, berat, dan info muatan khusus. PERLU DICEK."
+   },
+   {
+    "q": "違う航空会社の航空機間で搭載物を積み替える場合、基本情報は情報モニターに表示されるため確認は不要である。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.9 bab B2: pindah muatan antar-maskapai berbeda TIDAK tampil di monitor info, wajib konfirmasi ke controller. PERLU DICEK."
+   },
+   {
+    "q": "ハイリフト・ローダーは航空機下部または上部貨物室へのULD搭降載に使われ、機材のローダー幅は60.4in、96in、125inの3種類がある。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.15 bab B3: hi-lift loader punya 3 lebar standar untuk bongkar-muat ULD ke ruang kargo atas/bawah. PERLU DICEK."
+   },
+   {
+    "q": "機側でのトーイング・トラクターの速度は、5km/h以下で走行することが定められている。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.16 bab B3: kecepatan towing tractor di sisi pesawat dibatasi maksimal 5km/jam. PERLU DICEK."
+   },
+   {
+    "q": "重量のあるパレットをドーリー上で人力移送する場合、1名で行うのが基本とされている。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.17 bab B3: pallet berat wajib dipindah manual oleh minimal 2 orang. PERLU DICEK."
+   },
+   {
+    "q": "機内清掃の飛行間作業では、各座席のベルトを各航空会社が定めた形（八の字型・一文字型など）にそろえる。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.34 bab B7: sabuk kursi dirapikan sesuai bentuk standar maskapai (silang/lurus) saat bersih antarpenerbangan. PERLU DICEK."
+   },
+   {
+    "q": "ギャレーのゴミ箱を収納した後は、ドアを確実にロックする必要はない。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.34 bab B7: setelah tong sampah galley dimasukkan, pintunya wajib dikunci rapat. PERLU DICEK."
+   },
+   {
+    "q": "預け入れ手荷物の手続きでは、外観の破損確認や危険物含有の有無を口頭確認する。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.42 bab B10: pengecekan bagasi meliputi kondisi fisik dan konfirmasi lisan ada-tidaknya barang berbahaya. PERLU DICEK."
+   },
+   {
+    "q": "規定サイズを超える手荷物には、超過料金が徴収される。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.42 bab B10: bagasi melebihi ukuran standar dikenai biaya tambahan. PERLU DICEK."
+   },
+   {
+    "q": "自動チェックイン機では、搭乗手続きのほか座席変更やマイレージ登録、タグ発行も行える。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.43 bab B10: kios check-in mandiri bisa urus boarding, ganti kursi, daftar mileage, dan cetak tag. PERLU DICEK."
+   },
+   {
+    "q": "フード・ローダ車の荷台には、荷台の中を保冷するための冷却装置が全車に備え付けられている。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.36 bab B8: semua food loader car dilengkapi pendingin di bagian muatannya. PERLU DICEK."
+   },
+   {
+    "q": "客室用品の搭載作業において、使用する機材のブレーキ・ロックなどの性能確認は不要である。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Modul hal.38 bab B8: alat yang dipakai wajib dicek dulu performa rem/lock-nya sebelum digunakan. PERLU DICEK."
+   },
+   {
+    "q": "燃料搭載作業における最大の注意点には、燃料品質の確認、安全性、そして指示された燃料オーダーを確実・迅速に搭載することが含まれる。",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Modul hal.40 bab B9: poin perhatian utama pengisian bahan bakar meliputi cek kualitas, keamanan, serta kecepatan dan ketepatan jumlah pesanan. PERLU DICEK."
+   }
+  ]
+ ]
+}
