@@ -286,5 +286,13 @@
 "file": "inshoku-6.json",
 "bidang": "inshoku",
 "menit": 40
+},
+{
+"n": "Paket 7",
+"on": 1,
+"jumlah": 40,
+"file": "inshoku-7.json",
+"bidang": "inshoku",
+"menit": 40
 }
 ]
