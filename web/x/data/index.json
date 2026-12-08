@@ -245,7 +245,8 @@
 "jumlah": 40,
 "file": "inshoku-1.json",
 "bidang": "inshoku",
-"menit": 40
+"menit": 40,
+"kat": "simulasi"
 },
 {
 "n": "Paket 2",
@@ -253,7 +254,8 @@
 "jumlah": 40,
 "file": "inshoku-2.json",
 "bidang": "inshoku",
-"menit": 40
+"menit": 40,
+"kat": "simulasi"
 },
 {
 "n": "Paket 3",
@@ -261,7 +263,8 @@
 "jumlah": 40,
 "file": "inshoku-3.json",
 "bidang": "inshoku",
-"menit": 40
+"menit": 40,
+"kat": "simulasi"
 },
 {
 "n": "Paket 4",
@@ -269,7 +272,8 @@
 "jumlah": 40,
 "file": "inshoku-4.json",
 "bidang": "inshoku",
-"menit": 40
+"menit": 40,
+"kat": "simulasi"
 },
 {
 "n": "Paket 5",
@@ -277,7 +281,8 @@
 "jumlah": 39,
 "file": "inshoku-5.json",
 "bidang": "inshoku",
-"menit": 39
+"menit": 39,
+"kat": "simulasi"
 },
 {
 "n": "Paket 6",
@@ -285,7 +290,8 @@
 "jumlah": 40,
 "file": "inshoku-6.json",
 "bidang": "inshoku",
-"menit": 40
+"menit": 40,
+"kat": "simulasi"
 },
 {
 "n": "Paket 7",
@@ -293,7 +299,8 @@
 "jumlah": 40,
 "file": "inshoku-7.json",
 "bidang": "inshoku",
-"menit": 40
+"menit": 40,
+"kat": "simulasi"
 },
 {
 "n": "Paket 8",
@@ -301,6 +308,70 @@
 "jumlah": 41,
 "file": "inshoku-8.json",
 "bidang": "inshoku",
-"menit": 41
+"menit": 41,
+"kat": "simulasi"
+},
+{
+"n": "Paket 1",
+"on": 1,
+"jumlah": 45,
+"file": "inshoku-teori-1.json",
+"bidang": "inshoku",
+"kat": "teori",
+"menit": 45
+},
+{
+"n": "Paket 2",
+"on": 1,
+"jumlah": 45,
+"file": "inshoku-teori-2.json",
+"bidang": "inshoku",
+"kat": "teori",
+"menit": 45
+},
+{
+"n": "Paket 3",
+"on": 1,
+"jumlah": 45,
+"file": "inshoku-teori-3.json",
+"bidang": "inshoku",
+"kat": "teori",
+"menit": 45
+},
+{
+"n": "Paket 4",
+"on": 1,
+"jumlah": 45,
+"file": "inshoku-teori-4.json",
+"bidang": "inshoku",
+"kat": "teori",
+"menit": 45
+},
+{
+"n": "Paket 5",
+"on": 1,
+"jumlah": 45,
+"file": "inshoku-teori-5.json",
+"bidang": "inshoku",
+"kat": "teori",
+"menit": 45
+},
+{
+"n": "Paket 6",
+"on": 1,
+"jumlah": 23,
+"file": "inshoku-teori-6.json",
+"bidang": "inshoku",
+"kat": "teori",
+"menit": 23
+},
+{
+"n": "Paket 1",
+"on": 1,
+"jumlah": 24,
+"file": "inshoku-praktik-1.json",
+"bidang": "inshoku",
+"kat": "praktik",
+"menit": 24
 }
 ]
