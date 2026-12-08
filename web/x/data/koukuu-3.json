@@ -1,1 +1,593 @@
-{"n": "Paket 3", "bidang": "koukuu", "s": [[{"q": "マーシャラーは機長に対し、スポットの機体停止位置まで誘導する役割を持つ。", "o": ["Benar", "Salah"], "a": 0, "k": 1, "e": "Benar. Modul hal.8 bab B2: marshaller memandu kapten pesawat hingga posisi berhenti di spot. PERLU DICEK."}, {"q": "航空機が地上走行中、前方40メートル以内はマーシャラーの誘導がなくても車両が自由に進入してよい。", "o": ["Benar", "Salah"], "a": 1, "k": 1, "e": "Salah. Modul hal.7 bab A2: dalam radius 40m di depan pesawat yang berjalan, TIDAK boleh ada kendaraan/halangan tanpa pandu marshaller. PERLU DICEK."}, {"q": "ボーイング777-200型機の操縦席からは、右翼端・左翼端を確認できる。", "o": ["Benar", "Salah"], "a": 1, "k": 1, "e": "Salah. Modul hal.7-8 bab A2 (Figure 1): dalam posisi mengemudikan, ujung sayap kanan dan kiri TIDAK terlihat dari kokpit. PERLU DICEK."}, {"q": "操縦席から前方は約15メートル以上離れないと地上の障害物は確認できない。", "o": ["Benar", "Salah"], "a": 0, "k": 1, "e": "Benar. Modul hal.7 bab A2: halangan di darat di depan hanya terlihat dari jarak ≥15m dari kokpit. PERLU DICEK."}, {"q": "トーイング・トラクターでドーリーを牽引中、カーブを曲がるとき遠心力でドーリーが接近することがあるため注意が必要。", "o": ["Benar", "Salah"], "a": 0, "k": 1, "e": "Benar. Modul hal.13 bab B3: saat menikung, gaya sentrifugal bisa membuat dolly yang ditarik mendekat tak terduga. PERLU DICEK."}, {"q": "ドーリーやカートを切り離して作業する場合、ブレーキはかけなくてもよい。", "o": ["Benar", "Salah"], "a": 1, "k": 1, "e": "Salah. Modul hal.13 bab B3: rem dolly/cart wajib dikunci penuh saat dilepas dari traktor untuk cegah bahaya. PERLU DICEK."}, {"q": "翼下を通過走行する際は、指差呼称で確認しながら非常にゆっくり走行する。", "o": ["Benar", "Salah"], "a": 0, "k": 1, "e": "Benar. Modul hal.17 bab B3: lintasan di bawah sayap wajib dikonfirmasi dengan shisa koshou (tunjuk+sebut) dan laju sangat pelan. PERLU DICEK."}, {"q": "ベルト・コンベヤーが動いているときはベルトの上に乗ってもよい。", "o": ["Benar", "Salah"], "a": 1, "k": 1, "e": "Salah. Modul hal.4 bab B1 (dan hal.32 bab B6): dilarang naik ke atas belt conveyor yang sedang bergerak. PERLU DICEK."}, {"q": "フォークが動いている1.5メートル以内には近づいてはならない。", "o": ["Benar", "Salah"], "a": 0, "k": 1, "e": "Benar. Modul hal.32 bab B6: zona bahaya di sekitar garpu forklift yang bergerak adalah radius 1,5m. PERLU DICEK."}, {"q": "フォークリフトの荷役作業は後進(バック)が基本なので、後方には近づいてはならない。", "o": ["Benar", "Salah"], "a": 0, "k": 1, "e": "Benar. Modul hal.32 bab B6: operasi forklift umumnya mundur, area belakangnya berbahaya untuk didekati. PERLU DICEK."}, {"q": "航空機のエンジンが地上で作動している間、排気(ブラスト)と吸気(インテーク)による危険区域がある。", "o": ["Benar", "Salah"], "a": 0, "k": 1, "e": "Benar. Modul hal.9 bab A3: mesin pesawat yang hidup punya zona bahaya hisap (intake) dan semburan (blast/exhaust). PERLU DICEK."}, {"q": "衝突防止灯(アンチコリジョン・ライト)が点灯していることは、航空機エンジンが停止したサインである。", "o": ["Benar", "Salah"], "a": 1, "k": 1, "e": "Salah. Modul hal.9 bab A3: lampu anti-collision menyala justru jadi tanda pesawat BERSIAP/akan berangkat (engine masih aktif), bukan tanda mesin berhenti. PERLU DICEK."}, {"q": "車輪止め(チョーク)が外されていることは、航空機出発の兆候の一つである。", "o": ["Benar", "Salah"], "a": 0, "k": 1, "e": "Benar. Modul hal.9 bab A3 (Figure 3): roda penahan (chock) yang dilepas adalah salah satu tanda pesawat akan berangkat. PERLU DICEK."}, {"q": "国際航空運送協会はIATAと略される。", "o": ["Benar", "Salah"], "a": 0, "k": 1, "e": "Benar. Modul hal.7 bab B1: IATA = International Air Transportation Association. PERLU DICEK."}, {"q": "ULDナンバーや搭載ポジションはインストラクション・シートで確認する。", "o": ["Benar", "Salah"], "a": 0, "k": 1, "e": "Benar. Modul hal.10 bab B2 (Figure 2): nomor ULD dan posisi muat dicocokkan lewat instruction sheet. PERLU DICEK."}, {"q": "搭載計画情報はコントローラーからインストラクション・シートとして指示される。", "o": ["Benar", "Salah"], "a": 0, "k": 1, "e": "Benar. Modul hal.10 bab B2: rencana muat diberikan controller lewat instruction sheet ke petugas. PERLU DICEK."}, {"q": "ハンディターミナル(HHT)はバーコードを読み取るだけで、画面表示の確認は不要である。", "o": ["Benar", "Salah"], "a": 1, "k": 1, "e": "Salah. Modul hal.11 bab B2: petugas wajib mengecek tampilan layar HHT secara visual untuk cegah salah muat, bukan cuma scan barcode. PERLU DICEK."}, {"q": "異なる航空会社間での機移し搭載物は、情報モニターに表示されるため確認不要。", "o": ["Benar", "Salah"], "a": 1, "k": 1, "e": "Salah. Modul hal.10 bab B2: muatan pindah pesawat antar maskapai berbeda TIDAK tampil di monitor info, wajib dikonfirmasi ke controller. PERLU DICEK."}, {"q": "空港や航空会社はアルファベット3レターまたは2レターで表される。", "o": ["Benar", "Salah"], "a": 0, "k": 1, "e": "Benar. Modul hal.10 bab B2: bandara pakai kode 3-huruf, maskapai pakai kode 2-huruf. PERLU DICEK."}, {"q": "貨物の仕分け作業では、取扱いに注意が必要な貨物を特殊貨物タグやケアマークで識別する。", "o": ["Benar", "Salah"], "a": 0, "k": 1, "e": "Benar. Modul hal.30 bab B6: kargo yang perlu perhatian khusus diberi tag khusus atau care mark. PERLU DICEK."}]]}
+{
+ "n": "Paket soal 3",
+ "bidang": "koukuu",
+ "s": [
+  [
+   {
+    "q": "Manakah pernyataan yang BENAR tentang penyortiran kargo dan forklift (modul hal.31 bab B6)?",
+    "o": [
+     "Modul hal.31 bab B6 dan hal.28 bab B5: hewan kecil/peliharaan disimpan di tempat sejuk berangin.",
+     "Mobil penyedia air minum (water service car) mengisi tangki air minum pesawat, sementara mobil lavatory service menyedot air limbah",
+     "ULD (Unit Load Device) adalah kontainer atau pallet yang bentuknya sudah distandardisasi untuk dipasang ke badan pesawat",
+     "Pengecekan muatan khusus/barang berbahaya WAJIB sebelum kerja."
+    ],
+    "a": 0,
+    "e": "Benar. Modul hal.31 bab B6 dan hal.28 bab B5: hewan kecil/peliharaan disimpan di tempat sejuk berangin. PERLU DICEK.",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang barang berbahaya dan berat pesawat (modul hal.6 bab A4)?",
+    "o": [
+     "Modul hal.6 bab A4/A6: musim panas Jepang lembab-panas, risiko heat stroke tinggi.",
+     "Modul hal.16 bab A6 (Figure6): isyarat peluit untuk jalan lurus adalah bunyi 'pip-pip'.",
+     "Kendaraan atau alat di ESA bisa mulai digunakan 30 menit sebelum pesawat spot-in, dan harus segera pergi begitu pekerjaan di spot itu selesai",
+     "Dari kursi kapten, rintangan di tanah tidak bisa dipastikan terlihat kalau jaraknya kurang dari sekitar 15m ke depan"
+    ],
+    "a": 0,
+    "e": "Benar. Modul hal.6 bab A4/A6: musim panas Jepang lembab-panas, risiko heat stroke tinggi. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang layanan penumpang (ground staff) (modul hal.43 bab B10)?",
+    "o": [
+     "Pesawat tidak diisi bahan bakar penuh tangki seperti mobil karena semakin berat bahan bakar yang dibawa, semakin banyak pula bahan bakar yang terbakar untuk membawanya",
+     "Petugas catering perlu koordinasi dengan cabin attendant yang bisa sedang menyiapkan penerbangan berikutnya.",
+     "Pallet berat wajib dipindah manual oleh minimal 2 orang.",
+     "Pencocokan manifes dilakukan dengan mencoret daftar kertas satu per satu untuk hitung penumpang."
+    ],
+    "a": 3,
+    "e": "Benar. Modul hal.43 bab B10: pencocokan manifes dilakukan dengan mencoret daftar kertas satu per satu untuk hitung penumpang. PERLU DICEK.",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang layanan penumpang (ground staff) (modul hal.42 bab B10)?",
+    "o": [
+     "Pengecekan bagasi meliputi kondisi fisik dan konfirmasi lisan ada-tidaknya barang berbahaya.",
+     "Container dolly adalah troli pengangkut bagasi/kargo ke dekat pesawat.",
+     "Saat memasang dolly di penerbangan tiba, dipertimbangkan urutan masuk kontainer, lokasi, dan urutan pasang GSE.",
+     "Saat menikung, gaya sentrifugal bisa membuat dolly yang ditarik mendekat tak terduga."
+    ],
+    "a": 0,
+    "e": "Benar. Modul hal.42 bab B10: pengecekan bagasi meliputi kondisi fisik dan konfirmasi lisan ada-tidaknya barang berbahaya. PERLU DICEK.",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang layanan penumpang (ground staff) (modul hal.42 bab B10)?",
+    "o": [
+     "Saat bagasi dititipkan, petugas memeriksa kerusakan luar dan menanyakan secara lisan ada atau tidaknya barang berbahaya",
+     "Pertanyaan soal barang berbahaya hanya ditanyakan ke kargo, bukan bagasi",
+     "Bagasi hanya ditimbang tanpa diperiksa kondisinya",
+     "Pemeriksaan bagasi tidak pernah menyertakan pertanyaan soal barang berbahaya"
+    ],
+    "a": 0,
+    "e": "hal.42 bab B10: saat bagasi dititipkan, cek kerusakan luar + tanya lisan soal barang berbahaya. PERLU DICEK.",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang pengisian bahan bakar pesawat (modul hal.40 bab B9)?",
+    "o": [
+     "MCT (Minimum Connecting Time) adalah waktu minimal yang dibutuhkan penumpang/bagasi untuk pindah pesawat saat transit",
+     "IATA = International Air Transportation Association.",
+     "Dua metode pengisian bahan bakar di bandara domestik adalah metode fueler dan hydrant.",
+     "Dolly kontainer punya beberapa jenis, termasuk tipe standar dan khusus LD-11."
+    ],
+    "a": 2,
+    "e": "Benar. Modul hal.40 bab B9: dua metode pengisian bahan bakar di bandara domestik adalah metode fueler dan hydrant. PERLU DICEK.",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.14 bab A6)?",
+    "o": [
+     "Pengisian surat deklarasi barang berbahaya adalah tugas pengirim (荷送人).",
+     "Wajib memahami buku pedoman khusus, lulus pelatihan dan tes航空局, serta ID card bertanda izin mengemudi.",
+     "Kalau sedang bekerja dan topi terbang ke dekat mesin, dilarang keras mengambilnya sendiri karena bisa tersedot ke mesin",
+     "Hal paling penting bagi keselamatan penerbangan adalah mencegah kecelakaan pesawat sampai terjadi"
+    ],
+    "a": 1,
+    "e": "Salah. Modul hal.14 bab A6: wajib memahami buku pedoman khusus, lulus pelatihan dan tes航空局, serta ID card bertanda izin mengemudi. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang kualitas transportasi udara dan pencegahan kecelakaan (modul hal.19 bab A7)?",
+    "o": [
+     "Modul hal.11 bab A4 (Figure5): berat total pesawat terdiri dari berat kosong plus muatan (perlengkapan, awak, bahan bakar, air, muatan berbayar).",
+     "Berbagi info error dan feedback memadai membantu budaya lapor nyaris-celaka.",
+     "Watchman memberi sinyal dan gerakan standar supaya pesawat bisa dipandu dengan aman ke posisi tujuan",
+     "Salah satu tanda pesawat akan berangkat adalah watchman memberi sinyal all clear"
+    ],
+    "a": 1,
+    "e": "Benar. Modul hal.19 bab A7: berbagi info error dan feedback memadai membantu budaya lapor nyaris-celaka. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang keterbatasan pandangan dan prioritas pesawat di area terbatas (modul hal.7 bab A2)?",
+    "o": [
+     "Modul hal.11 bab A4 (Figure5): berat total pesawat terdiri dari berat kosong plus muatan (perlengkapan, awak, bahan bakar, air, muatan berbayar).",
+     "Shisa-koshou efektif karena memusatkan perhatian lewat ucapan sambil menunjuk.",
+     "Hasil eksperimen menunjukkan margin error sekitar 3m pada estimasi jarak ujung sayap.",
+     "Salah satu tanda pesawat akan segera berangkat adalah lampu anti-collision (anti-collision light) pesawat menyala"
+    ],
+    "a": 2,
+    "e": "Benar. Modul hal.7 bab A2: hasil eksperimen menunjukkan margin error sekitar 3m pada estimasi jarak ujung sayap. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang barang berbahaya dan berat pesawat (modul hal.11 bab A4)?",
+    "o": [
+     "Walau tidak sampai fatal, kecelakaan bisa meninggalkan trauma fisik dan psikologis dalam.",
+     "Marka garis berhenti menunjukkan titik kendaraan harus berhenti.",
+     "Berat berlebih memengaruhi performa di semua fase terbang, termasuk konsumsi bahan bakar.",
+     "Modul hal.9 bab A3 (Figure3): tanda pesawat akan berangkat termasuk lampu anti-collision menyala dan mesin mulai hidup."
+    ],
+    "a": 2,
+    "e": "Benar. Modul hal.11 bab A4: berat berlebih memengaruhi performa di semua fase terbang, termasuk konsumsi bahan bakar. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.16 bab A6)?",
+    "o": [
+     "Kode isyarat peluit untuk berhenti adalah suara panjang, sedangkan untuk berhenti darurat adalah dua suara pendek berulang",
+     "Isyarat berhenti memakai dua suara pendek, berhenti darurat memakai satu suara panjang",
+     "Isyarat berhenti dan berhenti darurat memakai kode yang sama persis",
+     "Tidak ada kode isyarat peluit khusus untuk berhenti darurat"
+    ],
+    "a": 0,
+    "e": "hal.16 bab A6: kode peluit berhenti vs berhenti darurat berbeda (lihat Figure 6). PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang keterbatasan pandangan dan prioritas pesawat di area terbatas (modul hal.7 bab A2)?",
+    "o": [
+     "Ada 3 poin penting aturan pengangkutan barang berbahaya: pembuatan surat pernyataan barang berbahaya, penempelan label, dan pengemasan sesuai aturan",
+     "Membawa pekerja di atas fork/pallet forklift atau cart dilarang total.",
+     "Dari kursi kapten, penghalang darat hanya terlihat setelah jarak minimal tertentu (10m), bukan dari sembarang jarak.",
+     "Untuk bensin (gasoline), bentuk kemasan yang diatur adalah jerry can berbahan baja dengan tutup atas yang tetap (fixed-top)"
+    ],
+    "a": 2,
+    "e": "Salah. Modul hal.7 bab A2: dari kursi kapten, penghalang darat hanya terlihat setelah jarak minimal tertentu (10m), bukan dari sembarang jarak. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang pemuatan ULD dan barang bulk (modul hal.18 bab B3)?",
+    "o": [
+     "Cuaca hujan wajib ada perlindungan anti-air untuk kargo.",
+     "Penumpang berkebutuhan khusus seperti pengguna kursi roda diprioritaskan naik ke pesawat lebih dulu",
+     "Saat memasang kendaraan katering, ketinggian lantai bak diposisikan lebih rendah dari lantai kabin pesawat untuk mencegah kerusakan pintu akibat badan pesawat yang turun saat dimuat",
+     "Setelah kontainer kedatangan dibongkar, kontainer berisi muatan keberangkatan baru dimuat ke pesawat"
+    ],
+    "a": 0,
+    "e": "Benar. Modul hal.18 bab B3: cuaca hujan wajib ada perlindungan anti-air untuk kargo. PERLU DICEK.",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang keamanan bandara dan kartu ID (modul hal.12 bab A5)?",
+    "o": [
+     "Pencegahan heat stroke musim panas butuh hidrasi, garam, dan istirahat berkala.",
+     "ID card standar dilarang dipinjamkan atau dialihkan ke siapa pun.",
+     "Kesalahan kerja pada akhirnya menurunkan kualitas layanan secara keseluruhan.",
+     "Pengecekan akhir dianggap sebagai akumulasi dari seluruh pekerjaan yang sudah dilakukan."
+    ],
+    "a": 1,
+    "e": "Salah. Modul hal.12 bab A5: ID card standar dilarang dipinjamkan atau dialihkan ke siapa pun. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang layanan penumpang (ground staff) (modul hal.42 bab B10)?",
+    "o": [
+     "Penempatan kursi mempertimbangkan preferensi penumpang dan kebutuhan khusus.",
+     "Tag bagasi berat mengingatkan jangan paksa angkat demi cegah cedera pinggang.",
+     "Care mark ‘水濡れ厳禁’ (dilarang keras basah) berarti barang itu harus dilindungi dari air",
+     "Rem dolly/cart wajib dikunci penuh saat dilepas dari traktor untuk cegah bahaya."
+    ],
+    "a": 0,
+    "e": "Benar. Modul hal.42 bab B10: penempatan kursi mempertimbangkan preferensi penumpang dan kebutuhan khusus. PERLU DICEK.",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang kualitas transportasi udara dan pencegahan kecelakaan (modul hal.17 bab A7)?",
+    "o": [
+     "Kelalaian kecil dalam ground handling tidak pernah berdampak apa pun",
+     "Kesalahan kirim bagasi tidak berkaitan dengan kelalaian kerja",
+     "Sedikit saja kelalaian saat ground handling bisa menyebabkan cedera pekerja, kerusakan pesawat, atau kesalahan kirim bagasi/kargo",
+     "Hanya kerusakan pesawat yang bisa terjadi akibat kelalaian, bukan hal lain"
+    ],
+    "a": 2,
+    "e": "hal.17 bab A7: kelalaian kecil ground handling bisa sebabkan cedera, rusak pesawat, salah kirim bagasi/kargo. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang barang berbahaya dan berat pesawat (modul hal.24 bab A4)?",
+    "o": [
+     "Pengecekan akhir dianggap sebagai akumulasi dari seluruh pekerjaan yang sudah dilakukan.",
+     "Dilarang memperlakukan kendaraan/alat/bagasi secara kasar atau bercanda berlebihan.",
+     "Bahan peledak bisa dibawa dalam bentuk komponen/bahan kimia terpisah, bukan hanya barang jadi.",
+     "Label barang berbahaya terbagi label bahaya dan label cara angkut."
+    ],
+    "a": 3,
+    "e": "Benar. Modul hal.24 bab A4: label barang berbahaya terbagi label bahaya dan label cara angkut. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang keamanan bandara dan kartu ID (modul hal.12 bab A5)?",
+    "o": [
+     "Bahan bakar penerbangan terbagi dua jenis besar: bensin (gasoline) dan bahan bakar jet",
+     "Dilarang memperlakukan kendaraan/alat/bagasi secara kasar atau bercanda berlebihan.",
+     "Selisih jumlah penumpang check-in dan yang naik wajib ditangani sesuai prosedur keamanan, bukan diabaikan.",
+     "Saat mundur, pemandu tidak boleh berada tepat di belakang; posisinya harus aman dan terlihat pengemudi."
+    ],
+    "a": 2,
+    "e": "Salah. Modul hal.12 bab A5: selisih jumlah penumpang check-in dan yang naik wajib ditangani sesuai prosedur keamanan, bukan diabaikan. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.14 bab A6)?",
+    "o": [
+     "Melintas di bawah badan pesawat bebas dilakukan kapan saja",
+     "Aturan itu hanya berlaku untuk pesawat besar, pesawat kecil bebas",
+     "Parkir di bawah badan pesawat justru dianjurkan untuk menghemat tempat",
+     "Saat berkendara di area ramp, kendaraan dan alat sebisa mungkin tidak boleh melintas atau diparkir di bawah badan pesawat"
+    ],
+    "a": 3,
+    "e": "hal.14 bab A6: kendaraan/alat pada dasarnya tidak boleh melintas/diparkir di bawah badan pesawat. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.14 bab A6)?",
+    "o": [
+     "Earplug/earmuff dipakai mencegah gangguan pendengaran akibat bising.",
+     "Ketepatan waktu berarti menerbangkan pesawat sesuai jadwal yang ditetapkan.",
+     "Barang berbahaya menurut aturan penerbangan terbagi 9 kategori, termasuk bahan peledak, gas bertekanan tinggi, dan cairan mudah terbakar",
+     "Zat korosif dalam kategori barang berbahaya adalah zat yang bisa merusak kulit (nekrosis) atau mengkorosi logam, contohnya asam sulfat dan aki timbal"
+    ],
+    "a": 0,
+    "e": "Benar. Modul hal.14 bab A6: earplug/earmuff dipakai mencegah gangguan pendengaran akibat bising. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang barang berbahaya dan berat pesawat (modul hal.10 bab A4)?",
+    "o": [
+     "Tidak ada denda sama sekali, hanya peringatan",
+     "Mengangkut barang berbahaya tanpa mengikuti aturan bisa dikenai denda sampai 500.000 yen",
+     "Dendanya sampai 5 juta yen",
+     "Dendanya sampai 50.000 yen"
+    ],
+    "a": 1,
+    "e": "hal.10 bab A4: melanggar aturan angkutan barang berbahaya kena denda hingga 500.000 yen. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang pemuatan ULD dan barang bulk (modul hal.18 bab B3)?",
+    "o": [
+     "Tag 'namamono' untuk makanan segar/bunga, perlu waspada rembesan air.",
+     "Label identitas kargo/tag bagasi wajib dicek termasuk tujuannya.",
+     "Pekerja dilarang mendekat ke bagian belakang forklift yang sedang bekerja, karena forklift pada dasarnya bergerak mundur saat bongkar muat",
+     "Posisi muat kontainer ditentukan petugas weight & balance."
+    ],
+    "a": 1,
+    "e": "Salah. Modul hal.18 bab B3: label identitas kargo/tag bagasi wajib dicek termasuk tujuannya. PERLU DICEK.",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang pemuatan ULD dan barang bulk (modul hal.14 bab B3)?",
+    "o": [
+     "Pesawat TIDAK diisi penuh setiap kali, karena kecuali penerbangan sangat jauh, berat bahan bakar berlebih menambah konsumsi bahan bakar mesin.",
+     "Petugas dan alat penurun kontainer dari ruang kargo sudah siap di spot sebelum pesawat tiba.",
+     "Saat bagasi dititipkan, petugas memeriksa kerusakan luar dan menanyakan secara lisan ada atau tidaknya barang berbahaya",
+     "Bulk cart juga dipakai mengangkut hewan hidup seperti anjing/kucing, selain bagasi dan kargo."
+    ],
+    "a": 3,
+    "e": "Benar. Modul hal.14 bab B3: bulk cart juga dipakai mengangkut hewan hidup seperti anjing/kucing, selain bagasi dan kargo. PERLU DICEK.",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang barang berbahaya dan berat pesawat (modul hal.11 bab A4)?",
+    "o": [
+     "Berat berlebih hanya memperpendek waktu terbang",
+     "Berat berlebih justru menghemat bahan bakar",
+     "Berat pesawat yang berlebih (overweight) berdampak buruk ke jarak lepas landas-mendarat, jarak jelajah, dan konsumsi bahan bakar",
+     "Berat berlebih tidak berpengaruh ke performa penerbangan sama sekali"
+    ],
+    "a": 2,
+    "e": "hal.11 bab A4: kelebihan berat berdampak buruk ke jarak lepas landas/mendarat, jarak jelajah, konsumsi BBM. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang kualitas transportasi udara dan pencegahan kecelakaan (modul hal.19 bab A7)?",
+    "o": [
+     "Budaya kerja terbuka tanpa takut disalahkan membuat laporan hiyari-hatto lebih mudah disampaikan.",
+     "Helm wajib dipakai saat kerja muat/bongkar.",
+     "Mengoperasikan naik-turun platform kerja saat kendaraan berjalan dilarang.",
+     "Salah satu tanda pesawat akan berangkat adalah watchman memberi sinyal all clear"
+    ],
+    "a": 0,
+    "e": "Benar. Modul hal.19 bab A7: budaya kerja terbuka tanpa takut disalahkan membuat laporan hiyari-hatto lebih mudah disampaikan. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang kualitas transportasi udara dan pencegahan kecelakaan (modul hal.17 bab A7)?",
+    "o": [
+     "Modul hal.16 bab A6 (Figure6): sinyal peluit pip-pip juga dipakai untuk isyarat menepi kiri/kanan.",
+     "Keselamatan adalah indikator paling penting dalam industri penerbangan.",
+     "Bahan bakar penerbangan terbagi dua jenis besar: bensin (gasoline) dan bahan bakar jet",
+     "Resleting/kancing seragam harus rapat cegah tersangkut conveyor."
+    ],
+    "a": 1,
+    "e": "Benar. Modul hal.17 bab A7: keselamatan adalah indikator paling penting dalam industri penerbangan. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.14 bab A6)?",
+    "o": [
+     "Bak muatan kendaraan boleh dipakai bebas untuk duduk pekerja",
+     "Dilarang mengangkut pekerja di atas garpu forklift, pallet, atau bak muatan kendaraan tanpa pengaman khusus",
+     "Aturan ini hanya berlaku untuk kendaraan besar, bukan forklift",
+     "Mengangkut pekerja di atas garpu forklift diperbolehkan asal pelan"
+    ],
+    "a": 1,
+    "e": "hal.14 bab A6: dilarang mengangkut pekerja di atas garpu forklift/pallet/bak muatan tanpa pengaman. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang tanda keberangkatan dan bahaya blast mesin (modul hal.9 bab A3)?",
+    "o": [
+     "Roda pesawat sengaja dikunci lebih erat",
+     "Salah satu tanda pesawat akan berangkat adalah roda penghambat (wheel chock) sudah dilepas",
+     "Ban pesawat diganti baru",
+     "Roda penghambat justru baru dipasang saat itu"
+    ],
+    "a": 1,
+    "e": "hal.9 bab A3: tanda keberangkatan termasuk wheel chock (chock) sudah dilepas. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.21 bab A6)?",
+    "o": [
+     "Sikap dan perilaku kerja wajib disiplin mengikuti aturan dan sopan santun.",
+     "Salah satu alasan laporan nyaris celaka sulit dilaporkan adalah pekerja merasa malu atau takut dihukum",
+     "ERA adalah zona terlarang mutlak saat pesawat masuk/keluar spot.",
+     "Berbicara keras/bercanda berlebihan di depan penumpang atau tamu luar harus dihindari."
+    ],
+    "a": 2,
+    "e": "Benar. Modul hal.21 bab A6: ERA adalah zona terlarang mutlak saat pesawat masuk/keluar spot. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang alur kerja kedatangan pesawat (modul hal.9 bab B2)?",
+    "o": [
+     "Barang terlarang seperti pisau/gunting diarahkan dimasukkan ke bagasi terdaftar, bukan dibawa kabin.",
+     "Dolly dan cart yang ditarik traktor bisa mendekat tak terduga saat berbelok karena gaya sentrifugal, jadi pekerja harus ekstra waspada",
+     "Modul hal.8 bab B1 (Figure2): gerakan dasar marshaller termasuk isyarat berhenti mendadak dan all-clear.",
+     "Bandara/maskapai diwakili kode 3 atau 2 huruf."
+    ],
+    "a": 3,
+    "e": "Benar. Modul hal.9 bab B2: bandara/maskapai diwakili kode 3 atau 2 huruf. PERLU DICEK.",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang keterbatasan pandangan dan prioritas pesawat di area terbatas (modul hal.7 bab A2)?",
+    "o": [
+     "Dari kursi kapten, rintangan di tanah tidak bisa dipastikan terlihat kalau jaraknya kurang dari sekitar 15m ke depan",
+     "Jarak minimal yang dibutuhkan adalah 3m",
+     "Jarak minimal yang dibutuhkan adalah 40m",
+     "Jarak minimal yang dibutuhkan adalah 10m"
+    ],
+    "a": 0,
+    "e": "hal.7 bab A2: dari kursi kapten, rintangan tanah hanya bisa dipastikan terlihat pada jarak ≥15m ke depan. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang pemuatan ULD dan barang bulk (modul hal.15 bab B3)?",
+    "o": [
+     "Belt loader adalah kendaraan untuk mengisi bahan bakar pesawat",
+     "Belt loader memakai tenaga manusia, bukan hidrolik",
+     "Belt loader hanya dipakai di dalam gudang, tidak di sisi pesawat",
+     "Belt loader adalah kendaraan dengan sabuk conveyor bertenaga pompa hidrolik untuk memuat/menurunkan barang ke ruang bulk pesawat"
+    ],
+    "a": 3,
+    "e": "hal.15 bab B3: belt loader = kendaraan sabuk conveyor bertenaga hidrolik untuk muat/bongkar ruang bulk. PERLU DICEK.",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang penyortiran bagasi (modul hal.27 bab B5)?",
+    "o": [
+     "HHT (Handheld Terminal) adalah alat pemindai genggam yang menghubungkan data bagasi/kontainer secara real-time ke sistem BRS milik maskapai",
+     "HHT adalah alat untuk mengisi bahan bakar secara manual",
+     "HHT dipakai untuk memandu pesawat ke posisi parkir",
+     "HHT hanya mencatat data secara manual tanpa koneksi sistem apa pun"
+    ],
+    "a": 0,
+    "e": "hal.27 bab B5: HHT = pemindai genggam yang hubungkan data bagasi/kontainer real-time ke sistem BRS. PERLU DICEK.",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang kualitas transportasi udara dan pencegahan kecelakaan (modul hal.17 bab A7)?",
+    "o": [
+     "Produk kosmetik seperti lotion, sunscreen, dan kutek termasuk contoh barang yang diangkut melanggar aturan barang berbahaya",
+     "Tiga tolok ukur kualitas transportasi udara adalah keselamatan, ketepatan waktu, dan kenyamanan.",
+     "Alat pelindung yang diwajibkan regulasi harus selalu dipakai.",
+     "Marka arah menunjukkan jalur yang boleh dilalui kendaraan."
+    ],
+    "a": 1,
+    "e": "Benar. Modul hal.17 bab A7: tiga tolok ukur kualitas transportasi udara adalah keselamatan, ketepatan waktu, dan kenyamanan. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.13 bab A6)?",
+    "o": [
+     "Laporan nyaris-celaka berarti pelaporan dan pengumpulan informasi kesalahan.",
+     "Barang berbahaya menurut aturan penerbangan terbagi 9 kategori, termasuk bahan peledak, gas bertekanan tinggi, dan cairan mudah terbakar",
+     "Pihak pengirim (荷送人) bertugas menentukan apakah barang itu berbahaya, membuat surat pernyataan, dan memasang label/kemasan yang sesuai",
+     "Helm wajib dipakai dengan tali dagu terkait benar."
+    ],
+    "a": 3,
+    "e": "Benar. Modul hal.13 bab A6: helm wajib dipakai dengan tali dagu terkait benar. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang keamanan bandara dan kartu ID (modul hal.12 bab A5)?",
+    "o": [
+     "Bahan peledak tidak mungkin dibawa dalam bentuk komponen",
+     "Bahan peledak kadang dibawa masuk dalam bentuk komponen atau bahan kimia terpisah, bukan dalam bentuk barang jadi",
+     "Bahan peledak selalu dibawa dalam bentuk jadi yang mudah dikenali",
+     "Semua bahan kimia otomatis aman untuk dibawa"
+    ],
+    "a": 1,
+    "e": "hal.12 bab A5: bahan peledak bisa dibawa dalam bentuk komponen/bahan kimia terpisah, bukan jadi. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang kualitas transportasi udara dan pencegahan kecelakaan (modul hal.18 bab A7)?",
+    "o": [
+     "Dilarang memperlakukan kendaraan/alat/bagasi secara kasar atau bercanda berlebihan.",
+     "Saat mundur, pemandu tidak boleh berada tepat di belakang; posisinya harus aman dan terlihat pengemudi.",
+     "Isyarat memandu memakai kedua tangan DAN suara.",
+     "Salah satu alasan pesawat diutamakan di area terbatas adalah pesawat membawa banyak bahan mudah terbakar seperti bahan bakar"
+    ],
+    "a": 0,
+    "e": "Benar. Modul hal.18 bab A7: dilarang memperlakukan kendaraan/alat/bagasi secara kasar atau bercanda berlebihan. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang pemuatan ULD dan barang bulk (modul hal.12 bab B3)?",
+    "o": [
+     "Pemuatan/bongkar ULD di ruang kontainer memakai kendaraan khusus bernama high-lift loader",
+     "Pemuatan ULD memakai traktor penarik biasa",
+     "Pemuatan ULD di ruang kontainer memakai belt loader",
+     "ULD di ruang kontainer dimuat manual dengan tangan"
+    ],
+    "a": 0,
+    "e": "hal.12 bab B3: pemuatan/bongkar ULD di ruang kontainer memakai high-lift loader. PERLU DICEK.",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang pentingnya keselamatan penerbangan (modul hal.6 bab A1)?",
+    "o": [
+     "Kerusakan pesawat atau cedera pekerja saat ground handling bisa membuat keberangkatan pesawat tertunda",
+     "Kecelakaan pesawat menimbulkan biaya besar (kompensasi, penanganan lokasi) yang bisa jadi krisis bisnis.",
+     "Modul hal.6 bab A4/A6: musim panas Jepang lembab-panas, risiko heat stroke tinggi.",
+     "Berbicara keras/bercanda berlebihan di depan penumpang atau tamu luar harus dihindari."
+    ],
+    "a": 1,
+    "e": "Benar. Modul hal.6 bab A1: kecelakaan pesawat menimbulkan biaya besar (kompensasi, penanganan lokasi) yang bisa jadi krisis bisnis. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang keterbatasan pandangan dan prioritas pesawat di area terbatas (modul hal.7 bab A2)?",
+    "o": [
+     "Dalam radius 40m di depan pesawat yang berjalan, TIDAK boleh ada kendaraan/halangan tanpa pandu marshaller.",
+     "APD dipakai mencegah kecelakaan kerja di ground handling.",
+     "Pengirim DAN perusahaan angkutan sama-sama wajib paham aturan barang berbahaya.",
+     "Marka ini menandai ada zebra cross/penyeberangan di depan."
+    ],
+    "a": 0,
+    "e": "Salah. Modul hal.7 bab A2: dalam radius 40m di depan pesawat yang berjalan, TIDAK boleh ada kendaraan/halangan tanpa pandu marshaller. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang keterbatasan pandangan dan prioritas pesawat di area terbatas (modul hal.8 bab A2)?",
+    "o": [
+     "Gerakan/isyarat watchman harus mengikuti standar yang disatukan antarbandara.",
+     "Ketepatan waktu berarti menerbangkan pesawat sesuai jadwal yang ditetapkan.",
+     "Label barang berbahaya terbagi label bahaya dan label cara angkut.",
+     "Setelah pekerjaan selesai, pekerja wajib memeriksa ulang sendiri secara objektif hasil pekerjaannya"
+    ],
+    "a": 0,
+    "e": "Salah. Modul hal.8 bab A2: gerakan/isyarat watchman harus mengikuti standar yang disatukan antarbandara. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang penyortiran kargo dan forklift (modul hal.32 bab B6)?",
+    "o": [
+     "Jarak aman dari garpu forklift yang sedang bergerak minimal 1,5m",
+     "Tidak ada jarak aman khusus terkait garpu forklift",
+     "Jarak aman dari garpu forklift yang bergerak minimal 5m",
+     "Jarak aman dari garpu forklift yang bergerak minimal 40cm"
+    ],
+    "a": 0,
+    "e": "hal.32 bab B6: jarak aman minimal 1,5m dari garpu forklift yang bergerak. PERLU DICEK.",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.6 bab A6)?",
+    "o": [
+     "Pihak pengirim (荷送人) bertugas menentukan apakah barang itu berbahaya, membuat surat pernyataan, dan memasang label/kemasan yang sesuai",
+     "Kecelakaan pesawat menimbulkan biaya besar (kompensasi, penanganan lokasi) yang bisa jadi krisis bisnis.",
+     "Resleting/kancing seragam harus rapat cegah tersangkut conveyor.",
+     "Setelah pekerjaan selesai, pekerja wajib memeriksa ulang sendiri secara objektif hasil pekerjaannya"
+    ],
+    "a": 2,
+    "e": "Benar. Modul hal.6 bab A6: resleting/kancing seragam harus rapat cegah tersangkut conveyor. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang penyortiran kargo dan forklift (modul hal.30 bab B6)?",
+    "o": [
+     "Earphone/headphone pesawat yang sudah dipakai penumpang wajib diganti dengan yang baru setelah penerbangan selesai",
+     "Modul hal.7-8 bab B1: mekanik, marshaller, dan alat menunggu di tempat aman sebelum pesawat tiba.",
+     "Syarat angkutan kargo dipublikasikan maskapai sebagai aturan kontrak.",
+     "Petugas dan alat penurun kontainer dari ruang kargo sudah siap di spot sebelum pesawat tiba."
+    ],
+    "a": 2,
+    "e": "Benar. Modul hal.30 bab B6: syarat angkutan kargo dipublikasikan maskapai sebagai aturan kontrak. PERLU DICEK.",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Manakah pernyataan yang BENAR tentang kualitas transportasi udara dan pencegahan kecelakaan (modul hal.19 bab A7)?",
+    "o": [
+     "Salah satu alasan laporan nyaris celaka sulit dilaporkan adalah pekerja merasa malu atau takut dihukum",
+     "Laporan nyaris celaka tidak pernah dihubungkan dengan rasa takut dihukum",
+     "Pekerja justru selalu bersemangat melaporkan kesalahan kecil",
+     "Semua perusahaan sudah otomatis bebas dari masalah ini"
+    ],
+    "a": 0,
+    "e": "hal.19 bab A7: laporan nyaris celaka sering tidak dilaporkan karena rasa malu/takut dihukum. PERLU DICEK.",
+    "k": 1,
+    "kat": "teori"
+   }
+  ]
+ ]
+}
