@@ -1,7 +1,7 @@
 /* KISI NIHON · simulasi JFT-Basic A2
    Soal tidak lagi ditulis di file ini: daftar paket ada di data/index.json,
    isi tiap paket ada di data/<nama-paket>.json. */
-const Q=new URLSearchParams(location.search),DEMO=Q.has("d")||Q.has("demo"),BID=Q.get("b")||"";let BHS=(()=>{try{return localStorage.getItem("kisi-sim-bhs")==="ja"?"ja":"id"}catch(e){return"id"}})();const SEG={nogyo:[["teori","Teori"],["listening","Listening"],["simulasi","Simulasi"]],inshoku:[["teori","Teori"],["praktik","Praktik"],["simulasi","Simulasi"]]};
+const Q=new URLSearchParams(location.search),DEMO=Q.has("d")||Q.has("demo"),BID=Q.get("b")||"";let BHS=(()=>{try{return localStorage.getItem("kisi-sim-bhs")==="ja"?"ja":"id"}catch(e){return"id"}})();const SEG={};
 let BG=(()=>{try{const v=localStorage.getItem("kisi-sim-bagian");return(SEG[BID]||[]).some(x=>x[0]===v)?v:"teori"}catch(e){return"teori"}})();const BN={nogyo:["Pertanian","農業","Agriculture"],kaigo:["Kaigo","介護","Nursing care"],inshoku:["Pengolahan Makanan","飲食料品製造業","Food Manufacturing"]}[Q.get("b")||""]||["","",""];  // x/?d = hanya paket demo (?demo = alamat lama)
 const MENIT=p=>p.menit||60;
 let P=[];                 // daftar paket dari data/index.json
@@ -172,9 +172,10 @@ async function resKunci(){
 }
 function res0(){
  clearInterval(S.tid);clearSave();app.className="";document.querySelectorAll(".ov").forEach(e=>e.remove());
- let ok=0,tot=0,kor="";const bars=[];
+ let ok=0,tot=0,kor="";const bars=[];let wTot=0,wGot=0,wOk=true;
  S.sets.forEach((d,x)=>{
   const A=S.R[x]||[];let so=0;
+  d.forEach((q,i)=>{if(typeof q.w!=="number"){wOk=false;return}wTot+=q.w;if(A[i]===q.a)wGot+=q.w});
   const items=d.map((q,i)=>{const v=A[i],s=v==null?2:v===q.a?1:0;if(s==1)so++;
    const st=s==1?["ok","✓","Benar"]:s==0?["bad","✗","Salah"]:["none","–","Tidak dijawab"];
    const raw=q.q.includes('<span class="qq">')?q.q.split('<span class="qq">')[1]:q.q;
@@ -210,6 +211,7 @@ function res0(){
  <div class="pf">${pfH()}</div>
  <section class="sc"><dl class="r3"><div><dt><b>正答数:</b><small>Correct answers</small></dt><dd class="big2">${ok}<span class="of"> / ${tot}</span></dd></div><div><dt><b>正答率:</b><small>Practice score</small></dt><dd class="big2 lv">${pct}%</dd></div><div><dt><b>誤答:</b><small>Incorrect</small></dt><dd>${ng}</dd></div><div><dt><b>無回答:</b><small>Unanswered</small></dt><dd>${un}</dd></div></dl>
  <div class="pbar" role="img" aria-label="Practice score ${pct}%"><i style="width:${pct}%"></i></div>
+ ${wOk&&wTot>0?`<p class="wscore"><b>${Math.round(wGot*10)/10} / ${Math.round(wTot)} poin</b> <small>— bukan skor resmi</small></p>`:""}
  <b class="sh">セクション毎の正答率 · Percentage of correct answers per section</b>
  ${bars.map((v,x)=>`<div class="sb"><div class="sl"><b>${cur.bidang?"Bagian "+(x+1):SJ[x][0]}</b><small>${cur.bidang?"Section "+(x+1):SJ[x][1]}</small></div><div class="tr"><i style="width:${v}%"></i></div><span class="pc">${v}%</span></div>`).join("")}</section></article>
  <div id="lkw"></div>

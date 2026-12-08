@@ -373,6 +373,8 @@ body:has(.cert)::before{background:var(--bg)}   /* pita status bar ikut warna ha
 /* Skor latihan: persentase saja (spesifikasi: jangan meniru konversi skor resmi 10-250 / A1-A2) */
 .r3 dd .of{font-size:.55em;color:var(--muted);font-weight:600}
 .pbar{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin:var(--s-5) 0 var(--s-6)}
+.wscore{margin:calc(var(--s-6) * -1) 0 var(--s-6);font-size:var(--t-sm)}
+.wscore b{font-size:var(--t-lg)}
 .pbar i{display:block;height:100%;background:var(--red)}
 
 
