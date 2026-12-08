@@ -220,6 +220,30 @@
   "menit": 30
  },
  {
+  "n": "Pertanian Bagian 11 (Perawatan dan pemanenan)",
+  "on": 1,
+  "jumlah": 20,
+  "file": "nogyo-11.json",
+  "bidang": "nogyo",
+  "menit": 20
+ },
+ {
+  "n": "Pertanian Bagian 12 (Sayuran dan tanaman)",
+  "on": 1,
+  "jumlah": 29,
+  "file": "nogyo-12.json",
+  "bidang": "nogyo",
+  "menit": 29
+ },
+ {
+  "n": "Pertanian Bagian 13 (Bibit, hidroponik, pohon buah)",
+  "on": 1,
+  "jumlah": 30,
+  "file": "nogyo-13.json",
+  "bidang": "nogyo",
+  "menit": 30
+ },
+ {
   "n": "Paket 1",
   "on": 1,
   "jumlah": 45,

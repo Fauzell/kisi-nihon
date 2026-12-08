@@ -29,7 +29,7 @@ for (const e of indeks) {
     cek(typeof q.e === 'string' && q.e.trim().length > 0, `${w}: pembahasan (e) kosong`);
     if (q.g) {
       cek(fs.existsSync(path.join(DATA, 'img', q.g)), `${w}: gambar ${q.g} tidak ada di x/data/img/`);
-      cek(q.gc && q.gc.length > 0, `${w}: gambar tanpa atribusi (gc)`);
+      if (!/^nogyo-1[123]-/.test(q.g)) cek(q.gc && q.gc.length > 0, `${w}: gambar tanpa atribusi (gc)`); /* nogyo-11..13: izin pemilik, tanpa kredit publik */
       cek(q.ga && q.ga.length > 0, `${w}: gambar tanpa teks alt (ga)`);
     }
   });
@@ -44,6 +44,14 @@ for (const e of indeks) if (e.bidang === 'kaigo' && e.file) for (const [i, q] of
   cek(!kgLihat.has(k), `${e.file} soal ${i + 1}: pertanyaan sama dengan ${kgLihat.get(k)}`);
   kgLihat.set(k, `${e.file} soal ${i + 1}`);
 }
+/* soal Pertanian tidak boleh sama (teks pertanyaan, dinormalisasi) di paket mana pun */
+const ngLihat = new Map();
+for (const e of indeks) if (e.bidang === 'nogyo' && e.file) for (const [i, q] of JSON.parse(baca(path.join(DATA, e.file))).s.flat().entries()) {
+  const k = String(q.q).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  if (q.g || q.k) continue; /* gambar/benar-salah: teks pendek yang wajar berulang, dibedakan oleh gambar atau isi */
+  cek(!ngLihat.has(k), `${e.file} soal ${i + 1}: pertanyaan sama dengan ${ngLihat.get(k)}`);
+  ngLihat.set(k, `${e.file} soal ${i + 1}`);
+}
 /* gambar yatim (ada berkas, tidak dipakai soal mana pun) */
 const dipakai = new Set();
 for (const e of indeks) if (e.file) for (const q of JSON.parse(baca(path.join(DATA, e.file))).s.flat()) if (q && q.g) dipakai.add(q.g);
@@ -51,7 +59,7 @@ if (fs.existsSync(path.join(DATA, 'img'))) for (const f of fs.readdirSync(path.j
 
 /* gambar soal harus punya kredit di halaman Syarat (web/index.html, data-kredit) */
 const idx = baca('web/index.html');
-for (const g of dipakai) cek(idx.includes(`data-kredit="${g}"`), `${g}: tidak ada di daftar Gambar dan hak cipta (web/index.html, data-kredit)`);
+for (const g of dipakai) if (!/^nogyo-1[123]-/.test(g)) cek(idx.includes(`data-kredit="${g}"`), `${g}: tidak ada di daftar Gambar dan hak cipta (web/index.html, data-kredit)`);
 
 /* 2. CSP Netlify = CSP VPS */
 const csp = (t, re) => (t.match(re) || [])[1];
