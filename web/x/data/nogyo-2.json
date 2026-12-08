@@ -4,269 +4,15 @@
  "s": [
   [
    {
-    "q": "Kata Jepang untuk “lumpur” adalah…",
+    "q": "Kata Jepang untuk “sawah” adalah…",
     "o": [
-     "どろ",
-     "おんしつ",
-     "じゃがいも",
-     "なえ"
-    ],
-    "a": 0,
-    "e": "lumpur = どろ（泥）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Kata Jepang untuk “memakai (sepatu)” adalah…",
-    "o": [
-     "かける",
-     "はく",
-     "ぬぐ",
-     "はずす"
-    ],
-    "a": 1,
-    "e": "memakai (sepatu) = はく."
-   },
-   {
-    "q": "Alat nomor 1 pada gambar adalah…",
-    "o": [
-     "Penyemprot pestisida otomatis",
-     "Lampu anti serangga",
-     "Sprinkler"
-    ],
-    "a": 0,
-    "e": "Nomor 1 menyemprotkan pestisida sendiri lewat selang di langit-langit rumah kaca.",
-    "src": "GAMBAR hlm.28",
-    "g": "nogyo-14-22.webp",
-    "ga": "Dua foto rumah kaca bernomor 1 dan 2"
-   },
-   {
-    "q": "Saat memakai pestisida, patuhi standar pemakaian yang tertulis di label kemasan.",
-    "o": [
-     "Benar",
-     "Salah"
-    ],
-    "a": 0,
-    "k": 1,
-    "e": "Benar. Dosis, waktu, dan jumlah semprotan yang boleh ada di label."
-   },
-   {
-    "q": "Ada 4 kantong pupuk, masing-masing 25 kg, dengan rasio NPK 11-6-8. Berapa kg nitrogen dalam keempat kantong itu?",
-    "o": [
-     "11 kg",
-     "21 kg",
-     "38 kg"
-    ],
-    "a": 0,
-    "e": "Total 4 × 25 = 100 kg. Nitrogen 11% dari 100 kg = 11 kg."
-   },
-   {
-    "q": "Alat penyiraman pada gambar, yang meneteskan air di pangkal tanaman, disebut…",
-    "o": [
-     "Sprinkler",
-     "Tube penyiram air tetes",
-     "Mulut gembor"
-    ],
-    "a": 1,
-    "e": "Irigasi tetes hemat air karena hanya membasahi pangkal tanaman.",
-    "g": "nogyo-10-04.webp",
-    "ga": "Selang tetes di pangkal tanaman"
-   },
-   {
-    "q": "Metode penyiraman pada gambar adalah…",
-    "o": [
-     "Penyiraman alur",
-     "Penyiraman atas",
-     "Penyiraman pangkal"
-    ],
-    "a": 0,
-    "e": "Air dialirkan di parit antar bedengan.",
-    "src": "GAMBAR hlm.27",
-    "g": "nogyo-15-14.webp",
-    "ga": "Air mengalir di antara bedengan"
-   },
-   {
-    "q": "Kata Jepang untuk “menanam bibit” adalah…",
-    "o": [
-     "なえをうえる",
-     "マルチはぎ",
-     "いしをひろう",
-     "しゅうかくする"
-    ],
-    "a": 0,
-    "e": "menanam bibit = なえをうえる（苗を植える）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Fotosintesis membutuhkan cahaya, oksigen, dan air.",
-    "o": [
-     "Benar",
-     "Salah"
-    ],
-    "a": 1,
-    "k": 1,
-    "e": "Salah. Bahan fotosintesis adalah cahaya, karbon dioksida, dan air. Oksigen justru dihasilkan."
-   },
-   {
-    "q": "Dengan rumah kaca, tanaman yang tumbuh baik di suhu rendah pun bisa dibudidayakan di daerah dingin.",
-    "o": [
-     "Benar",
-     "Salah"
-    ],
-    "a": 0,
-    "k": 1,
-    "e": "Benar. Rumah kaca menjaga suhu dalam tetap hangat."
-   },
-   {
-    "q": "Pada letus, diferensiasi pucuk bunga terjadi dalam suhu tinggi.",
-    "o": [
-     "Benar",
-     "Salah"
-    ],
-    "a": 0,
-    "e": "Letus cenderung berbunga (bolting) saat suhu tinggi. Karena itu letus ditanam di musim yang sejuk.",
-    "src": "S7 no.4",
-    "k": 1
-   },
-   {
-    "q": "Pupuk yang diberikan sekitar 15–25 hari sebelum malai keluar untuk mendorong pembentukan bulir disebut…",
-    "o": [
-     "Pupuk susulan (pupuk malai)",
-     "Pupuk dasar",
-     "Pupuk akhir"
-    ],
-    "a": 0,
-    "e": "Pupuk malai (穂肥) adalah pupuk susulan menjelang malai keluar. PERLU DICEK."
-   },
-   {
-    "q": "Agar benih bertunas, benih membutuhkan air, suhu yang sesuai, dan karbon dioksida.",
-    "o": [
-     "Benar",
-     "Salah"
-    ],
-    "a": 1,
-    "k": 1,
-    "e": "Salah. Benih bertunas membutuhkan air, suhu yang sesuai, dan oksigen (untuk bernapas)."
-   },
-   {
-    "q": "Kata Jepang untuk “mengeluarkan” adalah…",
-    "o": [
-     "しめる",
-     "いれる",
-     "だす",
-     "のせる"
-    ],
-    "a": 2,
-    "e": "mengeluarkan = だす."
-   },
-   {
-    "q": "Sumber listrik 200 V dipakai untuk mesin pengering dan alat pemanas.",
-    "o": [
-     "Benar",
-     "Salah"
-    ],
-    "a": 0,
-    "k": 1,
-    "e": "Benar. Mesin berdaya besar memakai listrik 200 V."
-   },
-   {
-    "q": "Organ vegetatif tanaman adalah daun, batang, dan bunga.",
-    "o": [
-     "Benar",
-     "Salah"
-    ],
-    "a": 1,
-    "k": 1,
-    "e": "Salah. Organ vegetatif adalah akar, batang, dan daun. Bunga termasuk organ generatif."
-   },
-   {
-    "q": "Satu kantong pupuk berisi 20 kg dengan tulisan “10-8-8”. Berapa kg fosfor di dalamnya?",
-    "o": [
-     "1,4 kg",
-     "1,6 kg",
-     "2 kg",
-     "1,8 kg"
-    ],
-    "a": 1,
-    "e": "Angka kedua = fosfor 8%. 20 kg × 8% = 1,6 kg."
-   },
-   {
-    "q": "Manakah yang termasuk organ generatif tanaman?",
-    "o": [
-     "Daun",
-     "Batang",
-     "Bunga",
-     "Akar"
-    ],
-    "a": 2,
-    "e": "Organ generatif berkaitan dengan perkembangbiakan: bunga, buah, dan biji. Daun, batang, dan akar adalah organ vegetatif."
-   },
-   {
-    "q": "Rangka lengkung di belakang kursi traktor berfungsi sebagai…",
-    "o": [
-     "Kerangka keamanan saat traktor terguling",
-     "Tempat menggantung alat",
-     "Penahan hujan"
-    ],
-    "a": 0,
-    "e": "Rangka ini melindungi pengemudi bila traktor terbalik. Pakai juga sabuk pengaman.",
-    "src": "GAMBAR hlm.15",
-    "g": "nogyo-14-12.webp",
-    "ga": "Rangka lengkung di belakang kursi traktor"
-   },
-   {
-    "q": "Budidaya terowongan adalah metode menutup bedengan dengan bahan penutup berbentuk terowongan.",
-    "o": [
-     "Benar",
-     "Salah"
-    ],
-    "a": 0,
-    "k": 1,
-    "e": "Benar. Terowongan menjaga suhu dan melindungi tanaman."
-   },
-   {
-    "q": "Cara tanam nomor 3 pada gambar adalah…",
-    "o": [
-     "Benih disebar",
-     "Benih ditanam sesuai jalur",
-     "Benih ditanam dalam satu titik"
-    ],
-    "a": 0,
-    "e": "Benih disebar merata di permukaan bedengan.",
-    "src": "GAMBAR hlm.13",
-    "g": "nogyo-15-09.webp",
-    "ga": "Tiga cara menanam benih di bedengan bernomor 1 sampai 3"
-   },
-   {
-    "q": "Tangki pijakan disinfeksi berisi 14 liter. Berapa mililiter disinfektan untuk pengenceran 1000 kali?",
-    "o": [
-     "1,4 mL",
-     "14 mL",
-     "140 mL"
-    ],
-    "a": 1,
-    "e": "14 liter = 14.000 mL. Dibagi 1000 = 14 mL."
-   },
-   {
-    "q": "Pohon buah adalah pohon yang dibudidayakan untuk dipanen buahnya.",
-    "o": [
-     "Benar",
-     "Salah"
-    ],
-    "a": 0,
-    "e": "Pohon buah ditanam untuk menghasilkan buah.",
-    "src": "S9 no.34",
-    "k": 1
-   },
-   {
-    "q": "Kata Jepang untuk “gundukan (bedengan)” adalah…",
-    "o": [
-     "うね",
-     "たね",
+     "たんぼ",
      "くさ",
-     "くわ"
+     "ほうれんそう",
+     "おんしつ"
     ],
     "a": 0,
-    "e": "gundukan (bedengan) = うね（畝）.",
+    "e": "sawah = たんぼ（田んぼ）.",
     "src": "Kosakata pertanian"
    },
    {
@@ -282,16 +28,116 @@
     "src": "Kosakata pertanian"
    },
    {
-    "q": "Kata Jepang untuk “sabit” adalah…",
+    "q": "Kata Jepang untuk “bayam” adalah…",
     "o": [
-     "かま",
-     "カッパ",
      "ほうれんそう",
+     "つち",
+     "ぞうきん",
+     "はたけ"
+    ],
+    "a": 0,
+    "e": "bayam = ほうれんそう（ほうれん草）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “kubis” adalah…",
+    "o": [
+     "キャベツ",
+     "わら",
+     "ぞうきん",
      "うね"
     ],
     "a": 0,
-    "e": "sabit = かま（鎌）.",
+    "e": "kubis = キャベツ.",
     "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “lobak” adalah…",
+    "o": [
+     "だいこん",
+     "わら",
+     "なす",
+     "たんぼ"
+    ],
+    "a": 0,
+    "e": "lobak = だいこん（大根）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “wortel” adalah…",
+    "o": [
+     "にんじん",
+     "じゃぐち",
+     "なえ",
+     "おんしつ"
+    ],
+    "a": 0,
+    "e": "wortel = にんじん（人参）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “terong” adalah…",
+    "o": [
+     "なす",
+     "なえ",
+     "てぶくろ",
+     "いちりんしゃ"
+    ],
+    "a": 0,
+    "e": "terong = なす（茄子）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “kentang” adalah…",
+    "o": [
+     "じゃがいも",
+     "ほうれんそう",
+     "なえ",
+     "かま"
+    ],
+    "a": 0,
+    "e": "kentang = じゃがいも.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Alat yang dipakai untuk menanam benih adalah…",
+    "o": [
+     "Rotary",
+     "Transplanter",
+     "Seeder"
+    ],
+    "a": 2,
+    "e": "Seeder menanam benih. Transplanter menanam bibit. Rotary mengolah tanah."
+   },
+   {
+    "q": "Traktor adalah mesin serbaguna yang bisa dipakai untuk membajak, mengendalikan hama, dan memanen.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Dengan peralatan tambahan, traktor dipakai untuk berbagai pekerjaan di lahan."
+   },
+   {
+    "q": "Hal yang perlu diperhatikan saat mengoperasikan mesin pertanian adalah…",
+    "o": [
+     "Matikan mesin saat melepas tutup mesin",
+     "Tidak perlu SIM saat melaju di jalan umum",
+     "Naik dan turun dari sisi kanan"
+    ],
+    "a": 0,
+    "e": "Matikan mesin sebelum melepas tutup atau membersihkan bagian mesin agar tidak terjadi kecelakaan. Mengemudi di jalan umum tetap butuh SIM yang sesuai. PERLU DICEK."
+   },
+   {
+    "q": "Penyemprotan pestisida sebaiknya dilakukan saat angin kencang.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Angin kencang membawa pestisida ke orang atau lahan lain. Semprot saat angin tenang, biasanya pagi atau sore."
    },
    {
     "q": "Saat traktor melaju di jalan, pedal rem kiri dan kanan disambungkan.",
@@ -304,128 +150,34 @@
     "e": "Benar. Rem kiri dan kanan disambung agar kedua roda mengerem bersamaan di jalan. PERLU DICEK."
    },
    {
-    "q": "Menanam benih di tempat lain selain lahan untuk menumbuhkan bibit disebut…",
+    "q": "Hal yang perlu diperhatikan saat mengisi bahan bakar adalah…",
     "o": [
-     "Pembibitan",
-     "Penanaman langsung",
-     "Pemanenan"
+     "Isi dengan hati-hati agar tidak meluber dari tangki",
+     "Pakai bahan bakar apa saja walau tidak cocok dengan mesin",
+     "Isi saat mesin masih hidup"
     ],
     "a": 0,
-    "e": "Pembibitan lalu bibit dipindah ke lahan."
+    "e": "Bahan bakar yang meluber berbahaya. Pakai bahan bakar yang sesuai dan matikan mesin saat mengisi."
    },
    {
-    "q": "Dahulu lobak pada umumnya dipanen dari musim gugur sampai musim dingin.",
+    "q": "Tangki pijakan disinfeksi berisi 25 liter. Berapa mililiter disinfektan untuk pengenceran 1000 kali?",
+    "o": [
+     "2,5 mL",
+     "25 mL",
+     "250 mL"
+    ],
+    "a": 1,
+    "e": "25 liter = 25.000 mL. Dibagi 1000 = 25 mL."
+   },
+   {
+    "q": "Mesin diperiksa sebelum, selama, dan sesudah dioperasikan.",
     "o": [
      "Benar",
      "Salah"
     ],
     "a": 0,
-    "e": "Lobak cocok tumbuh di cuaca sejuk, jadi panen utamanya di akhir tahun.",
-    "src": "S7 no.16",
-    "k": 1
-   },
-   {
-    "q": "Menanam dengan larutan nutrisi tanpa tanah disebut…",
-    "o": [
-     "Tanam pindah",
-     "Tanam langsung",
-     "Hidroponik"
-    ],
-    "a": 2,
-    "e": "Hidroponik (水耕栽培) menumbuhkan tanaman di air berisi nutrisi."
-   },
-   {
-    "q": "Kata Jepang untuk “menjatuhkan” adalah…",
-    "o": [
-     "おとす",
-     "いしをひろう",
-     "おす",
-     "かたづける"
-    ],
-    "a": 0,
-    "e": "menjatuhkan = おとす（落とす）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Mulsa yang paling besar efeknya menaikkan suhu tanah adalah mulsa…",
-    "o": [
-     "Putih",
-     "Hitam",
-     "Bening"
-    ],
-    "a": 2,
-    "e": "Mulsa bening meneruskan cahaya, jadi tanah paling hangat. Hitam dan putih lebih banyak menahan cahaya dan juga menekan gulma. PERLU DICEK."
-   },
-   {
-    "q": "Daun nomor 3 pada gambar berasal dari…",
-    "o": [
-     "Anggur",
-     "Kesemek",
-     "Jenis sitrus"
-    ],
-    "a": 0,
-    "e": "Daun anggur bergerigi dan berlekuk. Pohonnya menggugurkan daun.",
-    "src": "GAMBAR hlm.7",
-    "g": "nogyo-16-07.webp",
-    "ga": "Tiga daun pohon buah bernomor 1 sampai 3"
-   },
-   {
-    "q": "Kata Jepang untuk “lembur” adalah…",
-    "o": [
-     "ざんぎょう",
-     "みずをまく",
-     "くさをぬく",
-     "あなをあける"
-    ],
-    "a": 0,
-    "e": "lembur = ざんぎょう（残業）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Budidaya konnyaku dilakukan di mana?",
-    "o": [
-     "Di daratan dengan pembuangan air bagus atau di lereng",
-     "Di daratan yang kering",
-     "Di atas gunung"
-    ],
-    "a": 0,
-    "e": "Konnyaku tidak tahan tergenang, jadi lahannya harus mudah membuang air.",
-    "src": "S7 no.37"
-   },
-   {
-    "q": "Gambar ini adalah…",
-    "o": [
-     "Letus",
-     "Sawi putih",
-     "Kol"
-    ],
-    "a": 1,
-    "e": "Sawi putih berdaun panjang, ketat, dan bagian tengahnya berwarna putih.",
-    "src": "S7 no.2",
-    "g": "nogyo-12-02.webp",
-    "ga": "Sawi putih"
-   },
-   {
-    "q": "Kata Jepang untuk “menghancurkan” adalah…",
-    "o": [
-     "つぶす",
-     "うねをつくる",
-     "きゅうけいする",
-     "マルチシートをかぶせる"
-    ],
-    "a": 0,
-    "e": "menghancurkan = つぶす（潰す）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Minyak campuran bensin dan oli dipakai sebagai bahan bakar mesin…",
-    "o": [
-     "Pengering biji-bijian",
-     "Pemotong rumput",
-     "Traktor dan combine"
-    ],
-    "a": 1,
-    "e": "Mesin pemotong rumput dua langkah memakai campuran bensin dan oli. PERLU DICEK."
+    "k": 1,
+    "e": "Benar. Pemeriksaan di tiga waktu itu mencegah kerusakan dan kecelakaan."
    },
    {
     "q": "Mesin yang dipakai untuk memanen padi adalah…",
@@ -438,46 +190,104 @@
     "e": "Combine (kombinasi mesin pemanen dan perontok) memanen padi. Speed sprayer menyemprot. Rotary mengolah tanah."
    },
    {
-    "q": "Sayuran manakah yang membutuhkan cahaya kuat untuk fotosintesis?",
+    "q": "Sawah dibajak dengan traktor, diratakan, diberi air, lalu tanahnya diaduk sampai lembut. Proses ini disebut…",
     "o": [
-     "Mitsuba",
-     "Myoga",
-     "Melon"
+     "Pembajakan",
+     "Pelumpuran",
+     "Pembersihan"
     ],
-    "a": 2,
-    "e": "Melon menyukai cahaya kuat. Mitsuba dan myoga tahan tempat teduh."
+    "a": 1,
+    "e": "Pelumpuran (代かき) mengaduk tanah berair sebelum tanam padi."
    },
    {
-    "q": "Kata Jepang untuk “melepas (masker)” adalah…",
+    "q": "Sumber listrik 200 V dipakai untuk mesin pengering dan alat pemanas.",
     "o": [
-     "かける",
-     "はく",
-     "ぬぐ",
-     "はずす"
+     "Benar",
+     "Salah"
     ],
-    "a": 3,
-    "e": "melepas (masker) = はずす."
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Mesin berdaya besar memakai listrik 200 V."
    },
    {
-    "q": "Stroberi adalah sayuran dari suku terong-terongan.",
+    "q": "Menutup tuas cuk adalah salah satu langkah mematikan mesin pemotong rumput.",
     "o": [
      "Benar",
      "Salah"
     ],
     "a": 1,
     "k": 1,
-    "e": "Salah. Stroberi termasuk suku mawar (Rosaceae)."
+    "e": "Salah. Cuk ditutup untuk menghidupkan mesin dingin, bukan mematikannya. Mesin dimatikan dengan tombol atau saklar stop."
    },
    {
-    "q": "Pada umumnya bayam ditanam dengan cara…",
+    "q": "Setelah panen, sawah dibajak dengan traktor untuk menimbun merang, jerami, dan gulma.",
     "o": [
-     "Tanam pindah",
-     "Tanam benih langsung",
-     "Budidaya terowongan"
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Pembajakan setelah panen membenamkan sisa tanaman ke dalam tanah."
+   },
+   {
+    "q": "Tangki pijakan disinfeksi berisi 14 liter. Berapa mililiter disinfektan untuk pengenceran 1000 kali?",
+    "o": [
+     "1,4 mL",
+     "14 mL",
+     "140 mL"
     ],
     "a": 1,
-    "e": "Bayam ditabur langsung di lahan tanpa dipindah.",
-    "src": "S7 no.6"
+    "e": "14 liter = 14.000 mL. Dibagi 1000 = 14 mL."
+   },
+   {
+    "q": "Tujuan prapendinginan adalah…",
+    "o": [
+     "Menjaga kesegaran sayur dan buah",
+     "Menaikkan suhu",
+     "Membekukan sayuran"
+    ],
+    "a": 0,
+    "e": "Prapendinginan mendinginkan hasil panen segera agar tetap segar."
+   },
+   {
+    "q": "Rumah kaca tanpa pemanas adalah metode yang memakai alat pemanas.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Rumah kaca tanpa pemanas tidak memakai alat pemanas; suhu hanya dari matahari."
+   },
+   {
+    "q": "Alat untuk mengukur kadar air (kekuatan hisap air) di dalam tanah adalah…",
+    "o": [
+     "Mansionmeter",
+     "Tensiometer",
+     "Densionmeter"
+    ],
+    "a": 1,
+    "e": "Tensiometer (テンシオメーター) mengukur tekanan air tanah."
+   },
+   {
+    "q": "Tangki disinfeksi pijakan berisi 40 liter. Berapa mililiter disinfektan untuk pengenceran 1000 kali?",
+    "o": [
+     "40 mL",
+     "20 mL",
+     "45 mL"
+    ],
+    "a": 0,
+    "e": "40 liter = 40.000 mL. Dibagi 1000 = 40 mL."
+   },
+   {
+    "q": "Minyak campuran bensin dan oli dipakai sebagai bahan bakar mesin…",
+    "o": [
+     "Pengering biji-bijian",
+     "Pemotong rumput",
+     "Traktor dan combine"
+    ],
+    "a": 1,
+    "e": "Mesin pemotong rumput dua langkah memakai campuran bensin dan oli. PERLU DICEK."
    },
    {
     "q": "Anda memakai 0,5 mL pestisida dengan pengenceran 1000 kali. Berapa mL air yang dicampurkan?",
@@ -490,14 +300,200 @@
     "e": "Pengenceran 1000 kali: 0,5 mL × 1000 = 500 mL larutan. PERLU DICEK cara hitung air tambahan."
    },
    {
-    "q": "Teh yang sudah ditanam tidak dapat dipanen berulang selama bertahun-tahun.",
+    "q": "Mesin pengering, penggerak, dan alat pemanas pertanian memakai listrik…",
+    "o": [
+     "100 V",
+     "200 V",
+     "220 V"
+    ],
+    "a": 1,
+    "e": "Mesin berdaya besar di pertanian memakai listrik 200 V."
+   },
+   {
+    "q": "Bahan bakar yang dipakai mesin pengering biji-bijian adalah…",
+    "o": [
+     "Bensin",
+     "Minyak ringan (minyak tanah)",
+     "Minyak berat"
+    ],
+    "a": 1,
+    "e": "Mesin pengering biasanya memakai minyak ringan. PERLU DICEK."
+   },
+   {
+    "q": "Manakah yang TIDAK boleh dilakukan saat menangani bahan bakar?",
+    "o": [
+     "Memakai bahan bakar yang sesuai dengan mesin",
+     "Mematikan mesin dan mengisi tanpa meluber",
+     "Menyalakan api di dekat tempat pengisian"
+    ],
+    "a": 2,
+    "e": "Api dekat bahan bakar bisa menyulut kebakaran."
+   },
+   {
+    "q": "Menurut tujuannya, bahan penutup bisa dipilih dari vinil klorida, polietilena pertanian, kain nonwoven, kain saringan, dan lain-lain.",
     "o": [
      "Benar",
      "Salah"
     ],
-    "a": 1,
+    "a": 0,
     "k": 1,
-    "e": "Salah. Teh adalah tanaman tahunan. Satu kebun dipanen pucuknya berulang selama bertahun-tahun."
+    "e": "Benar. Bahan penutup dipilih sesuai kebutuhan: menahan panas, meneduhkan, atau memberi ventilasi."
+   },
+   {
+    "q": "Mesin pada gambar yang menanam bibit padi di sawah adalah…",
+    "o": [
+     "Seeder",
+     "Transplanter",
+     "Combine"
+    ],
+    "a": 1,
+    "e": "Transplanter menanam bibit. Seeder menaburkan benih. Combine memanen padi.",
+    "g": "nogyo-10-01.webp",
+    "ga": "Dua mesin penanam bibit padi di sawah"
+   },
+   {
+    "q": "Mesin pada gambar, dengan pisau berputar di belakang traktor, adalah…",
+    "o": [
+     "Rotary",
+     "Combine",
+     "Speed sprayer"
+    ],
+    "a": 0,
+    "e": "Rotary (rotavator) menggemburkan tanah. Sering dipakai juga untuk pelumpuran.",
+    "g": "nogyo-10-02.webp",
+    "ga": "Mesin berpisau putar di belakang traktor"
+   },
+   {
+    "q": "Alat pada gambar, yang dipasang di ujung selang atau gembor, disebut…",
+    "o": [
+     "Mulut gembor",
+     "Sprinkler",
+     "Tube penyiram tetes"
+    ],
+    "a": 0,
+    "e": "Mulut gembor (rose) membuat air jatuh halus seperti hujan, cocok untuk bibit.",
+    "g": "nogyo-10-03.webp",
+    "ga": "Pipa dengan kepala penyiram berlubang"
+   },
+   {
+    "q": "Alat penyiraman pada gambar, yang meneteskan air di pangkal tanaman, disebut…",
+    "o": [
+     "Sprinkler",
+     "Tube penyiram air tetes",
+     "Mulut gembor"
+    ],
+    "a": 1,
+    "e": "Irigasi tetes hemat air karena hanya membasahi pangkal tanaman.",
+    "g": "nogyo-10-04.webp",
+    "ga": "Selang tetes di pangkal tanaman"
+   },
+   {
+    "q": "Alat pada gambar, yang menyemprotkan air berputar seperti hujan, disebut…",
+    "o": [
+     "Sprinkler",
+     "Tube penyiram tetes",
+     "Nozel penyemprot hama"
+    ],
+    "a": 0,
+    "e": "Sprinkler menyiram area luas dari atas.",
+    "g": "nogyo-10-05.webp",
+    "ga": "Kepala sprinkler di kebun jeruk"
+   },
+   {
+    "q": "Alat pada gambar, untuk mengukur tekanan air di dalam tanah, adalah…",
+    "o": [
+     "Tensiometer",
+     "Termometer maksimum-minimum",
+     "Meteran pH"
+    ],
+    "a": 0,
+    "e": "Tensiometer menunjukkan seberapa kuat tanah menahan air.",
+    "g": "nogyo-10-06.webp",
+    "ga": "Tensiometer ditanam di tanah"
+   },
+   {
+    "q": "Alat pada gambar, yang menunjukkan tingkat keasaman tanah, adalah…",
+    "o": [
+     "Meteran pH",
+     "Tensiometer",
+     "Termometer"
+    ],
+    "a": 0,
+    "e": "Meteran pH tanah mengukur asam atau alkali. pH 7 = netral.",
+    "g": "nogyo-10-08.webp",
+    "ga": "Alat ukur tanah dengan jarum penunjuk"
+   },
+   {
+    "q": "Mesin pada gambar, untuk membuat bedengan, disebut…",
+    "o": [
+     "Pembuat bedengan",
+     "Pengering biji",
+     "Penabur pupuk cair"
+    ],
+    "a": 0,
+    "e": "Pembuat bedengan (うね立て機) membentuk guludan tanah dengan cepat.",
+    "g": "nogyo-10-11.webp",
+    "ga": "Traktor dengan mesin pembuat bedengan"
+   },
+   {
+    "q": "Mesin pada gambar, yang mengangkat kentang dari tanah saat panen, adalah…",
+    "o": [
+     "Mesin pencangkul kentang (potato digger)",
+     "Combine padi",
+     "Mesin pemotong rumput"
+    ],
+    "a": 0,
+    "e": "Potato digger menggali dan mengangkat umbi.",
+    "g": "nogyo-10-12.webp",
+    "ga": "Mesin merah pengangkat umbi"
+   },
+   {
+    "q": "Mesin pada gambar, untuk memotong gulma di kebun, disebut…",
+    "o": [
+     "Pemotong rumput (mower)",
+     "Seeder",
+     "Tensiometer"
+    ],
+    "a": 0,
+    "e": "Pemotong rumput mengendalikan gulma tanpa herbisida.",
+    "g": "nogyo-10-13.webp",
+    "ga": "Mesin pemotong rumput yang dikendarai"
+   },
+   {
+    "q": "Mesin pada gambar, yang mengubah larutan pestisida menjadi kabut halus, adalah…",
+    "o": [
+     "Speed sprayer",
+     "Seeder",
+     "Combine"
+    ],
+    "a": 0,
+    "e": "Speed sprayer menyemprot dengan hembusan udara kuat.",
+    "g": "nogyo-10-14.webp",
+    "ga": "Mesin merah penyemprot kabut halus"
+   },
+   {
+    "q": "Alat pada gambar, yang menghasilkan gas karbon dioksida di rumah kaca, disebut…",
+    "o": [
+     "Generator karbon dioksida",
+     "Pemanas ruangan",
+     "Penghasil oksigen"
+    ],
+    "a": 0,
+    "e": "CO₂ adalah bahan fotosintesis. Menambahnya di rumah kaca meningkatkan hasil.",
+    "g": "nogyo-10-16.webp",
+    "ga": "Mesin penghasil gas di dalam rumah kaca"
+   },
+   {
+    "q": "Mesin pada gambar dipakai untuk…",
+    "o": [
+     "Mengeringkan gabah setelah panen",
+     "Memanen padi",
+     "Menanam bibit"
+    ],
+    "a": 0,
+    "e": "Gabah dikeringkan sampai kadar air sekitar 14–15%.",
+    "g": "nogyo-10-26.webp",
+    "ga": "Mesin pengering biji-bijian"
    }
   ]
  ]

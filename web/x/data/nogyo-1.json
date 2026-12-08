@@ -4,156 +4,16 @@
  "s": [
   [
    {
-    "q": "Buah mana yang harus dipangkas?",
+    "q": "Kata Jepang untuk “memasang mulsa” adalah…",
     "o": [
-     "Nomor 2, 3, dan 4",
-     "Nomor 1 saja",
-     "Semua nomor"
+     "マルチシートをかぶせる",
+     "なげる",
+     "てつだう",
+     "つぶす"
     ],
     "a": 0,
-    "e": "Buah bentuk normal (nomor 1) dipertahankan. Buah cacat dipangkas supaya hara tidak terbuang. PERLU DICEK praktisi.",
-    "src": "GAMBAR hlm.23",
-    "g": "nogyo-15-11.webp",
-    "ga": "Empat buah bernomor 1 sampai 4 dengan bentuk berbeda"
-   },
-   {
-    "q": "Bila pupuk terlalu banyak, daun dan batang membesar tetapi bagian akar tidak membesar.",
-    "o": [
-     "Benar",
-     "Salah"
-    ],
-    "a": 0,
-    "e": "Pupuk (terutama nitrogen) yang berlebihan membuat tanaman memperbanyak daun, sementara umbi dan akar tidak ikut tumbuh.",
-    "src": "S7 no.20",
-    "k": 1
-   },
-   {
-    "q": "Bunga pada gambar adalah…",
-    "o": [
-     "Anyelir",
-     "Lili",
-     "Krisan"
-    ],
-    "a": 0,
-    "e": "Anyelir berkelopak berombak dan berwarna merah muda.",
-    "src": "GAMBAR hlm.8",
-    "g": "nogyo-16-09.webp",
-    "ga": "Bunga anyelir merah muda di rumah kaca"
-   },
-   {
-    "q": "Mesin pada gambar adalah…",
-    "o": [
-     "Mesin pembuat bedengan tinggi",
-     "Mesin pembuat bedengan kecil"
-    ],
-    "a": 0,
-    "e": "Mesin ini meninggikan tanah menjadi bedengan lebar dan tinggi.",
-    "src": "S4 no.6",
-    "g": "nogyo-11-06.webp",
-    "ga": "Traktor dengan alat pembuat bedengan tinggi"
-   },
-   {
-    "q": "Kata Jepang untuk “selesai bekerja” adalah…",
-    "o": [
-     "しごとがおわり",
-     "ふむ",
-     "おさえる",
-     "みずをまく"
-    ],
-    "a": 0,
-    "e": "selesai bekerja = しごとがおわり（仕事が終わり）.",
+    "e": "memasang mulsa = マルチシートをかぶせる. Maruchi = mulsa.",
     "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Dua jenis pohon buah menurut daunnya adalah…",
-    "o": [
-     "Hijau abadi dan peluruh daun",
-     "Hijau muda dan kuning",
-     "Hijau daun dan kuning daun"
-    ],
-    "a": 0,
-    "e": "Pohon buah hijau abadi dan pohon buah peluruh daun."
-   },
-   {
-    "q": "Bentuk pupuk pada gambar adalah…",
-    "o": [
-     "Tablet",
-     "Bubuk",
-     "Pelet"
-    ],
-    "a": 0,
-    "e": "Pupuk tablet menyebar pelan dan tidak mudah terbawa angin.",
-    "src": "GAMBAR hlm.31",
-    "g": "nogyo-15-17.webp",
-    "ga": "Pupuk berupa gumpalan putih"
-   },
-   {
-    "q": "Berapa lama dan pada suhu berapa benih padi direndam agar menyerap cukup air?",
-    "o": [
-     "5–7 hari pada 7–10 °C",
-     "7–10 hari pada 10–15 °C",
-     "10–14 hari pada 10–15 °C"
-    ],
-    "a": 1,
-    "e": "Perendaman benih padi sekitar 7–10 hari pada 10–15 °C. PERLU DICEK."
-   },
-   {
-    "q": "Alat yang dipakai untuk menanam benih adalah…",
-    "o": [
-     "Rotary",
-     "Transplanter",
-     "Seeder"
-    ],
-    "a": 2,
-    "e": "Seeder menanam benih. Transplanter menanam bibit. Rotary mengolah tanah."
-   },
-   {
-    "q": "Menumbuhkan bibit untuk ditanam dengan transplanter disebut…",
-    "o": [
-     "Penyemaian langsung",
-     "Pembibitan",
-     "Pemanenan"
-    ],
-    "a": 1,
-    "e": "Bibit ditumbuhkan dulu (pembibitan), lalu dipindah ke sawah dengan transplanter."
-   },
-   {
-    "q": "Kata Jepang untuk “menyiram” adalah…",
-    "o": [
-     "みずをまく",
-     "おす",
-     "ほる",
-     "おとす"
-    ],
-    "a": 0,
-    "e": "menyiram = みずをまく（水を撒く）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Buah nomor 6 pada gambar adalah…",
-    "o": [
-     "Jeruk yuzu",
-     "Jeruk unshiu",
-     "Loquat"
-    ],
-    "a": 0,
-    "e": "Yuzu berkulit kuning kasar dan beraroma kuat.",
-    "src": "GAMBAR hlm.20",
-    "g": "nogyo-16-03.webp",
-    "ga": "Tujuh buah bernomor 1 sampai 7"
-   },
-   {
-    "q": "Gambar ini adalah…",
-    "o": [
-     "Ubi jalar",
-     "Kacang tanah",
-     "Konnyaku"
-    ],
-    "a": 1,
-    "e": "Kacang tanah berpolong beralur dan tumbuh di dalam tanah.",
-    "src": "S7 no.40",
-    "g": "nogyo-12-40.webp",
-    "ga": "Kacang tanah"
    },
    {
     "q": "Kata Jepang untuk “mencabut mulsa” adalah…",
@@ -168,40 +28,136 @@
     "src": "Kosakata pertanian"
    },
    {
-    "q": "Daun nomor 2 pada gambar berasal dari…",
+    "q": "Kata Jepang untuk “mencabut rumput” adalah…",
     "o": [
-     "Kesemek",
-     "Jenis sitrus",
-     "Anggur"
+     "くさをぬく",
+     "いしをひろう",
+     "おとす",
+     "あなをあける"
     ],
     "a": 0,
-    "e": "Kesemek berdaun lebar dan licin. Daunnya gugur saat musim dingin.",
-    "src": "GAMBAR hlm.7",
-    "g": "nogyo-16-07.webp",
-    "ga": "Tiga daun pohon buah bernomor 1 sampai 3"
-   },
-   {
-    "q": "Kata Jepang untuk “sekop” adalah…",
-    "o": [
-     "スコップ",
-     "ほうれんそう",
-     "バケツ",
-     "カッパ"
-    ],
-    "a": 0,
-    "e": "sekop = スコップ.",
+    "e": "mencabut rumput = くさをぬく（草を抜く）.",
     "src": "Kosakata pertanian"
    },
    {
-    "q": "Kata Jepang untuk “menggunakan” adalah…",
+    "q": "Kata Jepang untuk “memungut batu” adalah…",
     "o": [
-     "さわる",
-     "つくる",
-     "つかう",
-     "あらう"
+     "いしをひろう",
+     "しごとをはじめる",
+     "しごとがおわり",
+     "あなをあける"
     ],
-    "a": 2,
-    "e": "menggunakan = つかう."
+    "a": 0,
+    "e": "memungut batu = いしをひろう（石を拾う）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “membuat gundukan (bedengan)” adalah…",
+    "o": [
+     "うねをつくる",
+     "けがする",
+     "ひろげる",
+     "すべる"
+    ],
+    "a": 0,
+    "e": "membuat gundukan (bedengan) = うねをつくる（畝を作る）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “menanam bibit” adalah…",
+    "o": [
+     "なえをうえる",
+     "マルチはぎ",
+     "いしをひろう",
+     "しゅうかくする"
+    ],
+    "a": 0,
+    "e": "menanam bibit = なえをうえる（苗を植える）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “melubangi” adalah…",
+    "o": [
+     "あなをあける",
+     "かたづける",
+     "ざんぎょう",
+     "おさえる"
+    ],
+    "a": 0,
+    "e": "melubangi = あなをあける（穴を開ける）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “menyiram” adalah…",
+    "o": [
+     "みずをまく",
+     "おす",
+     "ほる",
+     "おとす"
+    ],
+    "a": 0,
+    "e": "menyiram = みずをまく（水を撒く）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “memulai pekerjaan” adalah…",
+    "o": [
+     "しごとをはじめる",
+     "きゅうけいする",
+     "うねをつくる",
+     "おとす"
+    ],
+    "a": 0,
+    "e": "memulai pekerjaan = しごとをはじめる（仕事を始める）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “selesai bekerja” adalah…",
+    "o": [
+     "しごとがおわり",
+     "ふむ",
+     "おさえる",
+     "みずをまく"
+    ],
+    "a": 0,
+    "e": "selesai bekerja = しごとがおわり（仕事が終わり）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “beristirahat” adalah…",
+    "o": [
+     "きゅうけいする",
+     "しごとをはじめる",
+     "いしをひろう",
+     "たがやす"
+    ],
+    "a": 0,
+    "e": "beristirahat = きゅうけいする（休憩する）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “menarik” adalah…",
+    "o": [
+     "ひっぱる",
+     "おさえる",
+     "なえをうえる",
+     "やすむ"
+    ],
+    "a": 0,
+    "e": "menarik = ひっぱる（引っ張る）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “mendorong” adalah…",
+    "o": [
+     "おす",
+     "つぶす",
+     "しごとがおわり",
+     "もちあげる"
+    ],
+    "a": 0,
+    "e": "mendorong = おす（押す）.",
+    "src": "Kosakata pertanian"
    },
    {
     "q": "Kata Jepang untuk “memanen” adalah…",
@@ -216,231 +172,220 @@
     "src": "Kosakata pertanian"
    },
    {
-    "q": "Apa yang terjadi jika tanaman kekurangan air?",
+    "q": "Kata Jepang untuk “menggali” adalah…",
     "o": [
-     "Ujung batang menurun dan daunnya layu",
-     "Daun bagian bawah menguning dan daun baru menguning",
-     "Batang kecil, ruas panjang, daun tipis dan besar"
+     "ほる",
+     "マルチシートをかぶせる",
+     "おとす",
+     "ふむ"
     ],
     "a": 0,
-    "e": "Kurang air membuat sel kehilangan tekanan, jadi ujung batang terkulai dan daun layu.",
-    "src": "S9 no.13"
-   },
-   {
-    "q": "Media hidroponik nomor 2 pada gambar adalah…",
-    "o": [
-     "Kerikil",
-     "Rockwool",
-     "Gambut"
-    ],
-    "a": 0,
-    "e": "Kerikil dipakai sebagai media tanam yang bisa dipakai ulang.",
-    "src": "GAMBAR hlm.17",
-    "g": "nogyo-15-19.webp",
-    "ga": "Dua media hidroponik bernomor 1 dan 2"
-   },
-   {
-    "q": "Padi yang paling banyak ditanam di dunia adalah padi…",
-    "o": [
-     "Asia",
-     "Afrika",
-     "India",
-     "Eropa"
-    ],
-    "a": 0,
-    "e": "Padi Asia (Oryza sativa) adalah padi yang paling banyak ditanam."
-   },
-   {
-    "q": "Wortel kaya akan…",
-    "o": [
-     "Karotena",
-     "Protein",
-     "Karbohidrat"
-    ],
-    "a": 0,
-    "e": "Karotena adalah pigmen oranye yang menjadi vitamin A di tubuh.",
-    "src": "S7 no.22"
-   },
-   {
-    "q": "Rumah kaca nomor 4 pada gambar bertipe…",
-    "o": [
-     "Three quarter",
-     "Atap bulat",
-     "Atap kedua sisi"
-    ],
-    "a": 0,
-    "e": "Salah satu sisi atap lebih panjang, bentuknya seperti tiga perempat.",
-    "src": "GAMBAR hlm.38",
-    "g": "nogyo-15-20.webp",
-    "ga": "Tujuh tipe rumah kaca bernomor 1 sampai 7"
-   },
-   {
-    "q": "Pakaian yang benar saat menyemprot pestisida adalah…",
-    "o": [
-     "Topi, baju lengan pendek, sarung tangan kain",
-     "Sarung tangan karet, kacamata pelindung, baju lengan pendek",
-     "Topi, kacamata pelindung, sarung tangan karet"
-    ],
-    "a": 2,
-    "e": "Lindungi kepala, mata, dan tangan: topi, kacamata, sarung tangan karet (kain menyerap cairan). Baju lengan panjang lebih aman. PERLU DICEK."
-   },
-   {
-    "q": "Kata Jepang untuk “kubis” adalah…",
-    "o": [
-     "キャベツ",
-     "わら",
-     "ぞうきん",
-     "うね"
-    ],
-    "a": 0,
-    "e": "kubis = キャベツ.",
+    "e": "menggali = ほる（掘る）.",
     "src": "Kosakata pertanian"
    },
    {
-    "q": "Mesin pada gambar adalah…",
+    "q": "Kata Jepang untuk “membajak” adalah…",
     "o": [
-     "Broadcaster (penebar pupuk)",
-     "Penyemprot hama",
-     "Pemanen padi"
+     "たがやす",
+     "しごとをはじめる",
+     "いしをひろう",
+     "きゅうけいする"
     ],
     "a": 0,
-    "e": "Broadcaster menebar pupuk butiran dari corong ke seluruh lahan.",
-    "src": "GAMBAR hlm.8",
-    "g": "nogyo-14-08.webp",
-    "ga": "Mangkuk besar penebar pupuk"
-   },
-   {
-    "q": "Gambar ini adalah…",
-    "o": [
-     "Kentang",
-     "Bawang bombai",
-     "Ubi jalar"
-    ],
-    "a": 2,
-    "e": "Ubi jalar berumbi memanjang dengan kulit merah keunguan.",
-    "src": "S7 no.18",
-    "g": "nogyo-12-18.webp",
-    "ga": "Ubi jalar"
-   },
-   {
-    "q": "Kata Jepang untuk “keran air” adalah…",
-    "o": [
-     "じゃぐち",
-     "スコップ",
-     "あみ",
-     "ながぐつ"
-    ],
-    "a": 0,
-    "e": "keran air = じゃぐち（蛇口）.",
+    "e": "membajak = たがやす（耕す）.",
     "src": "Kosakata pertanian"
    },
    {
-    "q": "Kata Jepang untuk “enak” adalah…",
+    "q": "Kata Jepang untuk “merapikan” adalah…",
     "o": [
-     "きれいな",
-     "むずかしい",
-     "やさしい",
-     "おいしい"
-    ],
-    "a": 3,
-    "e": "enak = おいしい."
-   },
-   {
-    "q": "Apa yang dimaksud bibit okulasi?",
-    "o": [
-     "Bibit dari batang bawah yang disambung dengan batang atas",
-     "Bibit dari sambungan batang kanan dan batang kiri",
-     "Bibit dari sambungan batang depan dan batang belakang"
+     "かたづける",
+     "あなをあける",
+     "なげる",
+     "くさをぬく"
     ],
     "a": 0,
-    "e": "Okulasi menyambung batang bawah (akar kuat) dengan batang atas (varietas yang diinginkan).",
-    "src": "S9 no.30"
+    "e": "merapikan = かたづける（片付ける）.",
+    "src": "Kosakata pertanian"
    },
    {
-    "q": "Kain pada gambar, yang menahan panas tapi tetap tembus udara dan air, disebut…",
+    "q": "Kata Jepang untuk “membersihkan” adalah…",
     "o": [
-     "Kain nonwoven",
-     "Beton",
-     "Kaca"
+     "そうじする",
+     "つぶす",
+     "ひろげる",
+     "すべる"
     ],
     "a": 0,
-    "e": "Kain nonwoven (不織布) dipakai sebagai penutup langsung atau tirai penahan panas.",
-    "g": "nogyo-10-17.webp",
-    "ga": "Kain tipis menutup langit-langit rumah kaca"
+    "e": "membersihkan = そうじする（掃除する）.",
+    "src": "Kosakata pertanian"
    },
    {
-    "q": "Lembar putih di bawah pohon nomor 3 dipakai sebagai…",
+    "q": "Kata Jepang untuk “mengangkat naik” adalah…",
     "o": [
-     "Lembar reflektif (memantulkan cahaya ke buah)",
-     "Mulsa jerami",
-     "Jaring serangga"
+     "もちあげる",
+     "きゅうけいする",
+     "いしをひろう",
+     "てつだう"
     ],
     "a": 0,
-    "e": "Lembar putih memantulkan cahaya ke bawah pohon sehingga buah lebih rata matang dan manis.",
-    "src": "GAMBAR hlm.12",
-    "g": "nogyo-15-05.webp",
-    "ga": "Tiga kebun buah bernomor 1 sampai 3"
+    "e": "mengangkat naik = もちあげる（持ち上げる）.",
+    "src": "Kosakata pertanian"
    },
    {
-    "q": "Beras berbutir panjang dan ramping pada gambar adalah beras…",
+    "q": "Kata Jepang untuk “menjatuhkan” adalah…",
     "o": [
-     "India (indica)",
-     "Japonica",
-     "Ketan"
+     "おとす",
+     "いしをひろう",
+     "おす",
+     "かたづける"
     ],
     "a": 0,
-    "e": "Beras indica berbutir panjang dan ramping. Japonica berbutir pendek dan bulat.",
-    "src": "GAMBAR hlm.6",
-    "g": "nogyo-16-01.webp",
-    "ga": "Beras berbutir panjang dalam wadah"
+    "e": "menjatuhkan = おとす（落とす）.",
+    "src": "Kosakata pertanian"
    },
    {
-    "q": "Kata Jepang untuk “membuat” adalah…",
+    "q": "Kata Jepang untuk “menahan” adalah…",
     "o": [
-     "さわる",
-     "つくる",
-     "つかう",
-     "あらう"
-    ],
-    "a": 1,
-    "e": "membuat = つくる."
-   },
-   {
-    "q": "Alat pada gambar adalah…",
-    "o": [
-     "Alat penyebar benih dorong",
-     "Pemotong rumput",
-     "Pencangkul kentang"
+     "おさえる",
+     "いしをひろう",
+     "つぶす",
+     "あなをあける"
     ],
     "a": 0,
-    "e": "Alat ini didorong dengan tangan. Benih jatuh teratur sepanjang bedengan.",
-    "src": "GAMBAR hlm.1",
-    "g": "nogyo-14-01.webp",
-    "ga": "Alat penyebar benih yang didorong di atas bedengan"
+    "e": "menahan = おさえる（押さえる）.",
+    "src": "Kosakata pertanian"
    },
    {
-    "q": "Kata Jepang untuk “memuat (ke atas)” adalah…",
+    "q": "Kata Jepang untuk “membentangkan” adalah…",
     "o": [
-     "しめる",
-     "いれる",
-     "だす",
-     "のせる"
-    ],
-    "a": 3,
-    "e": "memuat (ke atas) = のせる."
-   },
-   {
-    "q": "Buah nomor 3 pada gambar adalah…",
-    "o": [
-     "Kiwi",
-     "Kastanye",
-     "Blueberry"
+     "ひろげる",
+     "ふむ",
+     "ひっぱる",
+     "おさえる"
     ],
     "a": 0,
-    "e": "Kiwi berkulit cokelat berbulu halus.",
-    "src": "GAMBAR hlm.20",
-    "g": "nogyo-16-03.webp",
-    "ga": "Tujuh buah bernomor 1 sampai 7"
+    "e": "membentangkan = ひろげる（広げる）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “menghancurkan” adalah…",
+    "o": [
+     "つぶす",
+     "うねをつくる",
+     "きゅうけいする",
+     "マルチシートをかぶせる"
+    ],
+    "a": 0,
+    "e": "menghancurkan = つぶす（潰す）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “tergelincir” adalah…",
+    "o": [
+     "すべる",
+     "たがやす",
+     "きゅうけいする",
+     "なえをうえる"
+    ],
+    "a": 0,
+    "e": "tergelincir = すべる（滑る）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “terluka” adalah…",
+    "o": [
+     "けがする",
+     "たがやす",
+     "ふむ",
+     "おさえる"
+    ],
+    "a": 0,
+    "e": "terluka = けがする（怪我する）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “menginjak” adalah…",
+    "o": [
+     "ふむ",
+     "くさをぬく",
+     "そうじする",
+     "ひろげる"
+    ],
+    "a": 0,
+    "e": "menginjak = ふむ（踏む）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “ladang” adalah…",
+    "o": [
+     "はたけ",
+     "じゃがいも",
+     "のうか",
+     "ほうれんそう"
+    ],
+    "a": 0,
+    "e": "ladang = はたけ（畑）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “biji” adalah…",
+    "o": [
+     "たね",
+     "にんじん",
+     "くわ",
+     "かま"
+    ],
+    "a": 0,
+    "e": "biji = たね（種）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “benih/bibit” adalah…",
+    "o": [
+     "なえ",
+     "くさ",
+     "ながぐつ",
+     "おんしつ"
+    ],
+    "a": 0,
+    "e": "benih/bibit = なえ（苗）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “rumput” adalah…",
+    "o": [
+     "くさ",
+     "そうこ",
+     "バケツ",
+     "おんしつ"
+    ],
+    "a": 0,
+    "e": "rumput = くさ（草）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “tanah” adalah…",
+    "o": [
+     "つち",
+     "だいこん",
+     "いちりんしゃ",
+     "キャベツ"
+    ],
+    "a": 0,
+    "e": "tanah = つち（土）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “gundukan (bedengan)” adalah…",
+    "o": [
+     "うね",
+     "たね",
+     "くさ",
+     "くわ"
+    ],
+    "a": 0,
+    "e": "gundukan (bedengan) = うね（畝）.",
+    "src": "Kosakata pertanian"
    },
    {
     "q": "Kata Jepang untuk “petani” adalah…",
@@ -455,88 +400,148 @@
     "src": "Kosakata pertanian"
    },
    {
-    "q": "Tanah yang tersebar di dataran tinggi dan berasal dari abu gunung berapi adalah…",
+    "q": "Kata Jepang untuk “rumah kaca” adalah…",
     "o": [
-     "Tanah glei",
-     "Tanah andosol",
-     "Tanah lahan rendah abu-abu"
-    ],
-    "a": 1,
-    "e": "Tanah andosol (黒ボク土) terbentuk dari abu vulkanik."
-   },
-   {
-    "q": "Rumah kaca nomor 3 pada gambar bertipe…",
-    "o": [
-     "Atap bulat",
-     "Atap kedua sisi",
-     "Three quarter"
+     "おんしつ",
+     "どろ",
+     "にんじん",
+     "たんぼ"
     ],
     "a": 0,
-    "e": "Atapnya melengkung bulat.",
-    "src": "GAMBAR hlm.38",
-    "g": "nogyo-15-20.webp",
-    "ga": "Tujuh tipe rumah kaca bernomor 1 sampai 7"
+    "e": "rumah kaca = おんしつ（温室）.",
+    "src": "Kosakata pertanian"
    },
    {
-    "q": "Kesuburan tanah berarti produktivitas tanah secara menyeluruh.",
+    "q": "Kata Jepang untuk “keran air” adalah…",
     "o": [
-     "Benar",
-     "Salah"
+     "じゃぐち",
+     "スコップ",
+     "あみ",
+     "ながぐつ"
     ],
     "a": 0,
-    "k": 1,
-    "e": "Benar. Kesuburan tanah mencakup sifat fisik, kimia, dan biologi tanah."
+    "e": "keran air = じゃぐち（蛇口）.",
+    "src": "Kosakata pertanian"
    },
    {
-    "q": "Alat pada gambar adalah…",
+    "q": "Kata Jepang untuk “gudang” adalah…",
     "o": [
-     "Gunting rumput",
-     "Gunting untuk panen",
-     "Gunting besi"
-    ],
-    "a": 1,
-    "e": "Gunting panen kecil dan tajam untuk memotong tangkai buah atau sayuran.",
-    "src": "S4 no.23",
-    "g": "nogyo-11-23.webp",
-    "ga": "Gunting panen berwarna merah"
-   },
-   {
-    "q": "Cara tanam nomor 1 pada gambar adalah…",
-    "o": [
-     "Benih ditanam dalam satu titik",
-     "Benih ditanam sesuai jalur",
-     "Benih disebar"
+     "そうこ",
+     "ぞうきん",
+     "つち",
+     "ながぐつ"
     ],
     "a": 0,
-    "e": "Beberapa benih diletakkan dalam satu titik, jarak antar titik tetap.",
-    "src": "GAMBAR hlm.13",
-    "g": "nogyo-15-09.webp",
-    "ga": "Tiga cara menanam benih di bedengan bernomor 1 sampai 3"
+    "e": "gudang = そうこ（倉庫）.",
+    "src": "Kosakata pertanian"
    },
    {
-    "q": "Berikut cara mengetahui kondisi pertumbuhan tanaman, KECUALI…",
+    "q": "Kata Jepang untuk “sabit” adalah…",
     "o": [
-     "Memeriksa jumlah daun",
-     "Mengukur jarak antar ruas",
-     "Melihat tinggi tanaman dan warna daun",
-     "Memotong daun yang sudah mati"
-    ],
-    "a": 3,
-    "e": "Memotong daun mati adalah perawatan, bukan cara menilai pertumbuhan.",
-    "src": "S9 no.11"
-   },
-   {
-    "q": "Hama pada gambar adalah…",
-    "o": [
-     "Kepik sorgum (sorghum plant bug)",
-     "Wereng cokelat",
-     "Ulat grayak"
+     "かま",
+     "カッパ",
+     "ほうれんそう",
+     "うね"
     ],
     "a": 0,
-    "e": "Kepik sorgum mengisap bulir padi sehingga beras menjadi bercak.",
-    "src": "GAMBAR hlm.33",
-    "g": "nogyo-16-12.webp",
-    "ga": "Serangga lonjong pada daun"
+    "e": "sabit = かま（鎌）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “sekop” adalah…",
+    "o": [
+     "スコップ",
+     "ほうれんそう",
+     "バケツ",
+     "カッパ"
+    ],
+    "a": 0,
+    "e": "sekop = スコップ.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “cangkul” adalah…",
+    "o": [
+     "くわ",
+     "そうこ",
+     "てぶくろ",
+     "わら"
+    ],
+    "a": 0,
+    "e": "cangkul = くわ（鍬）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “jaring” adalah…",
+    "o": [
+     "あみ",
+     "はたけ",
+     "ながぐつ",
+     "なす"
+    ],
+    "a": 0,
+    "e": "jaring = あみ（網）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “jerami” adalah…",
+    "o": [
+     "わら",
+     "そうこ",
+     "くさ",
+     "ぞうきん"
+    ],
+    "a": 0,
+    "e": "jerami = わら（藁）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “lumpur” adalah…",
+    "o": [
+     "どろ",
+     "おんしつ",
+     "じゃがいも",
+     "なえ"
+    ],
+    "a": 0,
+    "e": "lumpur = どろ（泥）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “sarung tangan” adalah…",
+    "o": [
+     "てぶくろ",
+     "ほうれんそう",
+     "いちりんしゃ",
+     "キャベツ"
+    ],
+    "a": 0,
+    "e": "sarung tangan = てぶくろ（手袋）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “jas hujan” adalah…",
+    "o": [
+     "カッパ",
+     "ぞうきん",
+     "くさ",
+     "のうか"
+    ],
+    "a": 0,
+    "e": "jas hujan = カッパ.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “sepatu bot” adalah…",
+    "o": [
+     "ながぐつ",
+     "くさ",
+     "スコップ",
+     "どろ"
+    ],
+    "a": 0,
+    "e": "sepatu bot = ながぐつ（長靴）.",
+    "src": "Kosakata pertanian"
    }
   ]
  ]

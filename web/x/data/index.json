@@ -198,26 +198,10 @@
  {
   "n": "Paket 8",
   "on": 1,
-  "jumlah": 45,
+  "jumlah": 39,
   "file": "nogyo-8.json",
   "bidang": "nogyo",
-  "menit": 45
- },
- {
-  "n": "Paket 9",
-  "on": 1,
-  "jumlah": 45,
-  "file": "nogyo-9.json",
-  "bidang": "nogyo",
-  "menit": 45
- },
- {
-  "n": "Paket 10",
-  "on": 1,
-  "jumlah": 10,
-  "file": "nogyo-10.json",
-  "bidang": "nogyo",
-  "menit": 10
+  "menit": 39
  },
  {
   "n": "Paket 1",

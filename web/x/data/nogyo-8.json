@@ -4,102 +4,17 @@
  "s": [
   [
    {
-    "q": "Penyambungan nomor 2 pada gambar, yang menyisipkan batang atas ke celah batang bawah, disebut penyambungan…",
+    "q": "Gambar ini adalah…",
     "o": [
-     "Pada celah",
-     "Pada samping",
-     "Potong"
+     "Termometer maksimum dan minimum",
+     "Termometer batang",
+     "Termometer digital"
     ],
-    "a": 0,
-    "e": "Penyambungan celah (割り接ぎ): batang bawah dibelah, batang atas disisipkan. PERLU DICEK.",
-    "g": "nogyo-10-21.webp",
-    "ga": "Tiga metode penyambungan bernomor 1 sampai 3"
-   },
-   {
-    "q": "Tanah dengan kandungan tanah liat 25,0–37,5% termasuk jenis…",
-    "o": [
-     "Pasir",
-     "Geluh (壌土)",
-     "Liat"
-    ],
-    "a": 1,
-    "e": "Menurut klasifikasi tekstur Jepang, kandungan liat 25,0–37,5% adalah geluh (壌土). PERLU DICEK istilah Indonesianya."
-   },
-   {
-    "q": "Kata Jepang untuk “merah” adalah…",
-    "o": [
-     "あかい",
-     "あおい",
-     "しろい",
-     "くらい"
-    ],
-    "a": 0,
-    "e": "merah = あかい."
-   },
-   {
-    "q": "Kata Jepang untuk “sarung tangan” adalah…",
-    "o": [
-     "てぶくろ",
-     "ほうれんそう",
-     "いちりんしゃ",
-     "キャベツ"
-    ],
-    "a": 0,
-    "e": "sarung tangan = てぶくろ（手袋）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Alat untuk mengukur kadar air (kekuatan hisap air) di dalam tanah adalah…",
-    "o": [
-     "Mansionmeter",
-     "Tensiometer",
-     "Densionmeter"
-    ],
-    "a": 1,
-    "e": "Tensiometer (テンシオメーター) mengukur tekanan air tanah."
-   },
-   {
-    "q": "Manakah yang BUKAN cara pembibitan yang benar?",
-    "o": [
-     "Pembibitan di pot",
-     "Pembibitan di tanah tandus",
-     "Pembibitan di paperpot"
-    ],
-    "a": 1,
-    "e": "Bibit butuh media subur dan bersih. Tanah tandus tidak cocok."
-   },
-   {
-    "q": "Tulisan “10-8-8” pada pupuk buatan berarti…",
-    "o": [
-     "Nitrogen 10%, fosfor 8%, kalium 8%",
-     "Fosfor 10%, nitrogen 8%, kalium 8%",
-     "Kalium 10%, nitrogen 8%, fosfor 8%"
-    ],
-    "a": 0,
-    "e": "Urutannya selalu nitrogen (N), fosfor (P), kalium (K)."
-   },
-   {
-    "q": "Kata Jepang untuk “menarik” adalah…",
-    "o": [
-     "ひっぱる",
-     "おさえる",
-     "なえをうえる",
-     "やすむ"
-    ],
-    "a": 0,
-    "e": "menarik = ひっぱる（引っ張る）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Kata Jepang untuk “sedikit” adalah…",
-    "o": [
-     "ひまな",
-     "おおい",
-     "かんたんな",
-     "すくない"
-    ],
-    "a": 3,
-    "e": "sedikit = すくない."
+    "a": 2,
+    "e": "Termometer digital menampilkan suhu berupa angka di layar.",
+    "src": "S9 no.6",
+    "g": "nogyo-13-06.webp",
+    "ga": "Termometer digital"
    },
    {
     "q": "Kontrol lingkungan majemuk mengatur beberapa faktor lingkungan. Mana yang BUKAN termasuk?",
@@ -113,17 +28,127 @@
     "src": "S9 no.9"
    },
    {
-    "q": "Cara memperbanyak tanaman nomor 1 pada gambar adalah…",
+    "q": "Berikut cara mengetahui kondisi pertumbuhan tanaman, KECUALI…",
     "o": [
-     "Stek",
-     "Pencangkokan",
-     "Penyambungan"
+     "Memeriksa jumlah daun",
+     "Mengukur jarak antar ruas",
+     "Melihat tinggi tanaman dan warna daun",
+     "Memotong daun yang sudah mati"
+    ],
+    "a": 3,
+    "e": "Memotong daun mati adalah perawatan, bukan cara menilai pertumbuhan.",
+    "src": "S9 no.11"
+   },
+   {
+    "q": "Apa yang terjadi jika tanaman kekurangan air?",
+    "o": [
+     "Ujung batang menurun dan daunnya layu",
+     "Daun bagian bawah menguning dan daun baru menguning",
+     "Batang kecil, ruas panjang, daun tipis dan besar"
     ],
     "a": 0,
-    "e": "Stek menanam potongan batang yang diberi tunas sampai berakar.",
-    "src": "GAMBAR hlm.10",
-    "g": "nogyo-15-06.webp",
-    "ga": "Dua cara perbanyakan tanaman bernomor 1 dan 2"
+    "e": "Kurang air membuat sel kehilangan tekanan, jadi ujung batang terkulai dan daun layu.",
+    "src": "S9 no.13"
+   },
+   {
+    "q": "Apa yang terjadi jika tanaman kekurangan sinar matahari?",
+    "o": [
+     "Ujung batang menurun dan daunnya layu",
+     "Daun bagian bawah menguning dan daun baru menguning",
+     "Batang kecil, ruas panjang, daun tipis dan besar"
+    ],
+    "a": 2,
+    "e": "Kurang cahaya membuat tanaman memanjang mencari cahaya. Batangnya lemah dan daunnya tipis.",
+    "src": "S9 no.15"
+   },
+   {
+    "q": "Hidroponik yang tidak memakai media padat adalah aeroponik dan hiponika.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "e": "Pada aeroponik akar disemprot kabut nutrisi, pada hiponika akar terendam larutan.",
+    "src": "S9 no.16",
+    "k": 1
+   },
+   {
+    "q": "Berikut karakteristik hidroponik, KECUALI…",
+    "o": [
+     "Penyakit yang menular dari tanah sering terjadi",
+     "Tidak ada gagal tanam akibat penanaman berulang dan tidak ada pupuk yang terbuang",
+     "Pengolahan tanah, penyiraman, dan pencabutan rumput bisa ditiadakan",
+     "Mudah diotomatisasi, tetapi butuh biaya membangun fasilitas"
+    ],
+    "a": 0,
+    "e": "Hidroponik tidak memakai tanah, jadi penyakit tular tanah jarang terjadi.",
+    "src": "S9 no.20"
+   },
+   {
+    "q": "Media kultur pada tanaman hidroponik di gambar ditunjukkan nomor…",
+    "o": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "a": 3,
+    "e": "Nomor 4 adalah media tempat akar tanaman tumbuh.",
+    "src": "S9 no.22",
+    "g": "nogyo-13-22.webp",
+    "ga": "Skema hidroponik dengan nomor 1 sampai 4"
+   },
+   {
+    "q": "Gambar ini adalah cara pembibitan…",
+    "o": [
+     "Pembibitan di kotak",
+     "Pembibitan pembentukan sel",
+     "Pembibitan di tanah persemaian"
+    ],
+    "a": 1,
+    "e": "Tiap bibit tumbuh di satu sel pada wadah bersekat.",
+    "src": "S9 no.23",
+    "g": "nogyo-13-23.webp",
+    "ga": "Bibit pada wadah bersel"
+   },
+   {
+    "q": "Gambar ini adalah cara pembibitan…",
+    "o": [
+     "Pembibitan di kotak",
+     "Pembibitan pembentukan sel",
+     "Pembibitan di tanah persemaian"
+    ],
+    "a": 0,
+    "e": "Benih ditabur berjajar di satu kotak dangkal.",
+    "src": "S9 no.24",
+    "g": "nogyo-13-24.webp",
+    "ga": "Bibit di dalam kotak pembibitan"
+   },
+   {
+    "q": "Gambar ini adalah cara pembibitan…",
+    "o": [
+     "Pembibitan di kotak",
+     "Pembibitan pembentukan sel",
+     "Pembibitan di tanah persemaian"
+    ],
+    "a": 2,
+    "e": "Benih ditabur di bedengan persemaian yang ditutup jaring.",
+    "src": "S9 no.25",
+    "g": "nogyo-13-25.webp",
+    "ga": "Persemaian di tanah dengan penutup jaring"
+   },
+   {
+    "q": "Gambar ini adalah…",
+    "o": [
+     "Wadah sel",
+     "Kotak pembibitan",
+     "Paperpot (pot kertas)"
+    ],
+    "a": 0,
+    "e": "Wadah sel punya banyak lubang kecil untuk tiap bibit.",
+    "src": "S9 no.27",
+    "g": "nogyo-13-27.webp",
+    "ga": "Wadah sel berwarna hitam"
    },
    {
     "q": "Gambar ini adalah…",
@@ -139,259 +164,128 @@
     "ga": "Kotak pembibitan"
    },
    {
-    "q": "Buah nomor 7 pada gambar adalah…",
-    "o": [
-     "Loquat (biwa)",
-     "Jeruk unshiu",
-     "Persik"
-    ],
-    "a": 0,
-    "e": "Loquat berwarna oranye kekuningan, bentuknya agak lonjong.",
-    "src": "GAMBAR hlm.20",
-    "g": "nogyo-16-03.webp",
-    "ga": "Tujuh buah bernomor 1 sampai 7"
-   },
-   {
-    "q": "Apa yang dimaksud diferensiasi pucuk bunga?",
-    "o": [
-     "Setelah pertumbuhan vegetatif mencapai tahap tertentu, tanaman mulai tahap generatif dan pucuk bunganya terbentuk",
-     "Benih yang bertunas mengeluarkan daun pertamanya",
-     "Bunga yang sudah mekar berubah menjadi buah"
-    ],
-    "a": 0,
-    "e": "Diferensiasi pucuk bunga (花芽分化) adalah saat titik tumbuh berubah menjadi calon bunga, setelah pertumbuhan vegetatif cukup."
-   },
-   {
-    "q": "Kata Jepang untuk “ladang” adalah…",
-    "o": [
-     "はたけ",
-     "じゃがいも",
-     "のうか",
-     "ほうれんそう"
-    ],
-    "a": 0,
-    "e": "ladang = はたけ（畑）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Alat pada gambar adalah…",
-    "o": [
-     "Lampu sorot",
-     "Penerangan anti serangga",
-     "Penyemprot otomatis"
-    ],
-    "a": 1,
-    "e": "Lampu kuning ini dipasang di rumah kaca untuk menekan serangga hama yang aktif di malam hari.",
-    "src": "S9 no.3",
-    "g": "nogyo-13-03.webp",
-    "ga": "Lampu kuning di rumah kaca"
-   },
-   {
-    "q": "Tanah dengan pH 6,6–7,0 cocok untuk tanaman…",
-    "o": [
-     "Terong",
-     "Bayam",
-     "Ubi jalar"
-    ],
-    "a": 1,
-    "e": "Bayam menyukai tanah mendekati netral. Ubi jalar tahan tanah lebih asam. PERLU DICEK."
-   },
-   {
-    "q": "Mesin pada gambar, yang mengangkat kentang dari tanah saat panen, adalah…",
-    "o": [
-     "Mesin pencangkul kentang (potato digger)",
-     "Combine padi",
-     "Mesin pemotong rumput"
-    ],
-    "a": 0,
-    "e": "Potato digger menggali dan mengangkat umbi.",
-    "g": "nogyo-10-12.webp",
-    "ga": "Mesin merah pengangkat umbi"
-   },
-   {
-    "q": "Kapan daun pohon buah peluruh gugur?",
-    "o": [
-     "Pada musim dingin",
-     "Pada musim semi",
-     "Pada musim panas"
-    ],
-    "a": 0,
-    "e": "Pohon peluruh menggugurkan daun saat musim dingin lalu bertunas lagi di musim semi.",
-    "src": "S9 no.36"
-   },
-   {
-    "q": "Traktor adalah mesin serbaguna yang bisa dipakai untuk membajak, mengendalikan hama, dan memanen.",
-    "o": [
-     "Benar",
-     "Salah"
-    ],
-    "a": 0,
-    "k": 1,
-    "e": "Benar. Dengan peralatan tambahan, traktor dipakai untuk berbagai pekerjaan di lahan."
-   },
-   {
-    "q": "Jika kekurangan pupuk nitrogen, hal berikut terjadi, KECUALI…",
-    "o": [
-     "Daun bagian bawah menguning",
-     "Kecepatan pertumbuhan menurun",
-     "Semua daun menguning"
-    ],
-    "a": 2,
-    "e": "Kekurangan nitrogen biasanya mulai dari daun tua di bagian bawah, bukan semua daun sekaligus.",
-    "src": "S9 no.33"
-   },
-   {
-    "q": "Apa keuntungan memakai membran mulsa yang terurai oleh mikroba?",
-    "o": [
-     "Menghemat tenaga untuk membuangnya",
-     "Memantulkan sinar matahari",
-     "Mencegah suhu tanah naik"
-    ],
-    "a": 0,
-    "e": "Membran biodegradasi terurai sendiri di tanah, jadi tidak perlu dibuang atau dikumpulkan.",
-    "src": "S4 no.45"
-   },
-   {
-    "q": "Alat pada gambar adalah…",
-    "o": [
-     "Power sprayer",
-     "Alat semprot gendong manual",
-     "Seeder"
-    ],
-    "a": 0,
-    "e": "Power sprayer punya mesin kecil yang memompa cairan pestisida lewat selang.",
-    "src": "GAMBAR hlm.30",
-    "g": "nogyo-14-07.webp",
-    "ga": "Power sprayer bermesin"
-   },
-   {
-    "q": "Kata Jepang untuk “menginjak” adalah…",
-    "o": [
-     "ふむ",
-     "くさをぬく",
-     "そうじする",
-     "ひろげる"
-    ],
-    "a": 0,
-    "e": "menginjak = ふむ（踏む）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Struktur tanah nomor 1 pada gambar, yang butirnya terpisah satu per satu, disebut berstruktur…",
-    "o": [
-     "Remah",
-     "Berbutir tunggal",
-     "Glei"
-    ],
-    "a": 1,
-    "e": "Struktur berbutir tunggal tidak menahan air dan nutrisi dengan baik.",
-    "g": "nogyo-10-10.webp",
-    "ga": "Dua struktur tanah bernomor 1 dan 2"
-   },
-   {
-    "q": "Mesin pada gambar, untuk memotong gulma di kebun, disebut…",
-    "o": [
-     "Pemotong rumput (mower)",
-     "Seeder",
-     "Tensiometer"
-    ],
-    "a": 0,
-    "e": "Pemotong rumput mengendalikan gulma tanpa herbisida.",
-    "g": "nogyo-10-13.webp",
-    "ga": "Mesin pemotong rumput yang dikendarai"
-   },
-   {
-    "q": "Pakaian pelindung pada gambar dipakai saat menyemprot pestisida. Yang benar mencakup…",
-    "o": [
-     "Topi, kacamata pelindung, masker, sarung tangan karet, baju lengan panjang",
-     "Kaos pendek dan celana pendek",
-     "Hanya topi"
-    ],
-    "a": 0,
-    "e": "Tutupi seluruh tubuh dan lindungi mata, hidung, dan tangan dari pestisida.",
-    "g": "nogyo-10-28.webp",
-    "ga": "Pekerja berpakaian pelindung lengkap"
-   },
-   {
-    "q": "Bagian nomor 1 pada gambar adalah…",
-    "o": [
-     "Kambium",
-     "Floem",
-     "Xilem"
-    ],
-    "a": 0,
-    "e": "Kambium adalah lapisan sel pembelah di antara floem dan xilem.",
-    "src": "GAMBAR hlm.4",
-    "g": "nogyo-16-13.webp",
-    "ga": "Penampang batang bernomor 1 sampai 4"
-   },
-   {
-    "q": "Kata Jepang untuk “berbahaya” adalah…",
-    "o": [
-     "いい／よい",
-     "いそがしい",
-     "あぶない",
-     "やすい"
-    ],
-    "a": 2,
-    "e": "berbahaya = あぶない."
-   },
-   {
-    "q": "Serangga apa yang dimanfaatkan untuk penyerbukan di dalam rumah kaca?",
-    "o": [
-     "Semut",
-     "Tawon kumbang",
-     "Kecoa"
-    ],
-    "a": 1,
-    "e": "Tawon kumbang (bumblebee) dipakai untuk menyerbuki tomat di rumah kaca.",
-    "src": "S4 no.11"
-   },
-   {
-    "q": "Kata Jepang untuk “kain lap” adalah…",
-    "o": [
-     "ぞうきん",
-     "そうこ",
-     "くさ",
-     "わら"
-    ],
-    "a": 0,
-    "e": "kain lap = ぞうきん（雑巾）.",
-    "src": "Kosakata pertanian"
-   },
-   {
     "q": "Gambar ini adalah…",
     "o": [
-     "Ubi jalar",
-     "Terong",
-     "Labu"
-    ],
-    "a": 1,
-    "e": "Terong berbuah ungu tua mengilap.",
-    "src": "S7 no.28",
-    "g": "nogyo-12-28.webp",
-    "ga": "Terong"
-   },
-   {
-    "q": "Kata Jepang untuk “panjang” adalah…",
-    "o": [
-     "ながい",
-     "みじかい",
-     "たかい",
-     "ひくい"
+     "Polypot",
+     "Ember",
+     "Tempat sampah"
     ],
     "a": 0,
-    "e": "panjang = ながい."
+    "e": "Polypot adalah pot plastik hitam untuk menumbuhkan bibit.",
+    "src": "S9 no.29",
+    "g": "nogyo-13-29.webp",
+    "ga": "Pot plastik hitam"
    },
    {
-    "q": "Pertumbuhan vegetatif adalah pertumbuhan untuk menghasilkan buah dan biji.",
+    "q": "Apa yang dimaksud bibit okulasi?",
     "o": [
-     "Benar",
-     "Salah"
+     "Bibit dari batang bawah yang disambung dengan batang atas",
+     "Bibit dari sambungan batang kanan dan batang kiri",
+     "Bibit dari sambungan batang depan dan batang belakang"
     ],
-    "a": 1,
-    "k": 1,
-    "e": "Salah. Pertumbuhan vegetatif membesarkan akar, batang, dan daun. Buah dan biji dihasilkan oleh pertumbuhan generatif."
+    "a": 0,
+    "e": "Okulasi menyambung batang bawah (akar kuat) dengan batang atas (varietas yang diinginkan).",
+    "src": "S9 no.30"
+   },
+   {
+    "q": "Manfaat okulasi adalah…",
+    "o": [
+     "Bibit kuat terhadap penyakit dan hama, dan hasil panen meningkat",
+     "Tanaman kuat terhadap angin",
+     "Bibit mudah terkena hama dan berbuah sedikit"
+    ],
+    "a": 0,
+    "e": "Batang bawah tahan penyakit membuat tanaman sehat dan hasilnya lebih banyak.",
+    "src": "S9 no.31"
+   },
+   {
+    "q": "Bibit yang sehat memiliki…",
+    "o": [
+     "Buah yang banyak",
+     "Ruas panjang dan daun banyak",
+     "Ruas pendek, batang tebal, dan akar kuat"
+    ],
+    "a": 2,
+    "e": "Bibit sehat bertubuh kompak. Ruasnya pendek dan batangnya tebal.",
+    "src": "S9 no.32"
+   },
+   {
+    "q": "Kapas pom-pom pada gambar dipakai untuk…",
+    "o": [
+     "Penyerbukan buatan pada bunga",
+     "Mengusir serangga",
+     "Mengukur kelembapan"
+    ],
+    "a": 0,
+    "e": "Kapas lembut menempelkan serbuk sari ke kepala putik bunga, misalnya bunga apel.",
+    "src": "GAMBAR hlm.15",
+    "g": "nogyo-14-05.webp",
+    "ga": "Kapas pom-pom di depan bunga apel"
+   },
+   {
+    "q": "Pakaian pada gambar dipakai oleh…",
+    "o": [
+     "Operator mesin",
+     "Penyemprot pestisida",
+     "Pemetik buah"
+    ],
+    "a": 0,
+    "e": "Helm, sarung tangan, pakaian terusan, dan sepatu pengaman melindungi operator mesin.",
+    "src": "GAMBAR hlm.21",
+    "g": "nogyo-14-20.webp",
+    "ga": "Pekerja berhelm, sarung tangan, pakaian terusan, sepatu pengaman"
+   },
+   {
+    "q": "Gulungan pada gambar adalah…",
+    "o": [
+     "Tube penyiram air (selang pipih)",
+     "Tube penyiram air tetes",
+     "Mulut gembor"
+    ],
+    "a": 0,
+    "e": "Selang pipih dibentangkan di lahan lalu dialiri air.",
+    "src": "GAMBAR hlm.40",
+    "g": "nogyo-14-24.webp",
+    "ga": "Selang pipih hitam yang digulung"
+   },
+   {
+    "q": "Bahan penutup nomor 1 pada gambar adalah…",
+    "o": [
+     "Vinil klorida",
+     "Membran polietilena",
+     "Kain saringan"
+    ],
+    "a": 0,
+    "e": "Vinil klorida adalah film bening yang dijual berupa gulungan.",
+    "src": "GAMBAR hlm.5",
+    "g": "nogyo-15-01.webp",
+    "ga": "Lima bahan penutup bernomor 1 sampai 5"
+   },
+   {
+    "q": "Bahan penutup nomor 2 pada gambar adalah…",
+    "o": [
+     "Membran polietilena",
+     "Vinil klorida",
+     "Jaring anti serangga"
+    ],
+    "a": 0,
+    "e": "Membran polietilena berwarna hitam keabuan dan sering dipakai untuk mulsa.",
+    "src": "GAMBAR hlm.5",
+    "g": "nogyo-15-01.webp",
+    "ga": "Lima bahan penutup bernomor 1 sampai 5"
+   },
+   {
+    "q": "Bahan penutup nomor 4 pada gambar adalah…",
+    "o": [
+     "Kain saringan (kanreisha)",
+     "Jaring anti serangga",
+     "Vinil klorida"
+    ],
+    "a": 0,
+    "e": "Kain saringan berpori dan menahan sebagian cahaya serta panas.",
+    "src": "GAMBAR hlm.5",
+    "g": "nogyo-15-01.webp",
+    "ga": "Lima bahan penutup bernomor 1 sampai 5"
    },
    {
     "q": "Bahan penutup nomor 5 pada gambar adalah…",
@@ -407,68 +301,147 @@
     "ga": "Lima bahan penutup bernomor 1 sampai 5"
    },
    {
-    "q": "Manakah ciri hidroponik?",
+    "q": "Cara memperbanyak tanaman nomor 1 pada gambar adalah…",
     "o": [
-     "Penyakit dari tanah sering menular",
-     "Banyak pupuk terbuang",
-     "Perlu biaya untuk membangun fasilitas"
-    ],
-    "a": 2,
-    "e": "Hidroponik tanpa tanah, jadi penyakit tanah berkurang dan pupuk lebih hemat, tetapi fasilitasnya mahal."
-   },
-   {
-    "q": "Bagaimana sayuran bisa dihasilkan sepanjang tahun?",
-    "o": [
-     "Memakai fasilitas budidaya dan bahan penutup",
-     "Menanam setiap musim hujan",
-     "Menanam tanpa berhenti"
+     "Stek",
+     "Pencangkokan",
+     "Penyambungan"
     ],
     "a": 0,
-    "e": "Fasilitas dan bahan penutup mengatur suhu sehingga panen tidak bergantung musim."
+    "e": "Stek menanam potongan batang yang diberi tunas sampai berakar.",
+    "src": "GAMBAR hlm.10",
+    "g": "nogyo-15-06.webp",
+    "ga": "Dua cara perbanyakan tanaman bernomor 1 dan 2"
    },
    {
-    "q": "Kata Jepang untuk “mengangkut” adalah…",
+    "q": "Cara tanam nomor 1 pada gambar adalah…",
     "o": [
-     "はこぶ",
-     "けす",
-     "あける",
-     "つける"
+     "Benih ditanam dalam satu titik",
+     "Benih ditanam sesuai jalur",
+     "Benih disebar"
     ],
     "a": 0,
-    "e": "mengangkut = はこぶ."
+    "e": "Beberapa benih diletakkan dalam satu titik, jarak antar titik tetap.",
+    "src": "GAMBAR hlm.13",
+    "g": "nogyo-15-09.webp",
+    "ga": "Tiga cara menanam benih di bedengan bernomor 1 sampai 3"
    },
    {
-    "q": "Termometer nomor 2 pada gambar bisa menunjukkan…",
+    "q": "Cara tanam nomor 3 pada gambar adalah…",
     "o": [
-     "Hanya suhu saat ini",
-     "Suhu tertinggi dan terendah dalam periode tertentu",
-     "Kadar air tanah"
-    ],
-    "a": 1,
-    "e": "Alat ini mencatat suhu tertinggi dan terendah, jadi bisa dilihat suhu ekstrem satu hari.",
-    "g": "nogyo-10-07.webp",
-    "ga": "Tiga termometer bernomor 1 sampai 3"
-   },
-   {
-    "q": "Benih wortel sulit bertunas bila tanahnya kering.",
-    "o": [
-     "Benar",
-     "Salah"
+     "Benih disebar",
+     "Benih ditanam sesuai jalur",
+     "Benih ditanam dalam satu titik"
     ],
     "a": 0,
-    "e": "Benih wortel butuh tanah lembap untuk bertunas. Penyiraman menjaga kelembapan itu.",
-    "src": "S7 no.25",
-    "k": 1
+    "e": "Benih disebar merata di permukaan bedengan.",
+    "src": "GAMBAR hlm.13",
+    "g": "nogyo-15-09.webp",
+    "ga": "Tiga cara menanam benih di bedengan bernomor 1 sampai 3"
    },
    {
-    "q": "Tanah yang pH-nya di bawah 7 disebut tanah…",
+    "q": "Bibit mana yang dicabut saat penjarangan (dihitung dari kiri)?",
     "o": [
-     "Asam",
-     "Alkali",
-     "Glei"
+     "Nomor 2, 3, dan 4",
+     "Nomor 1 saja",
+     "Nomor 1 dan 3"
     ],
     "a": 0,
-    "e": "pH di bawah 7 berarti asam, di atas 7 berarti alkali."
+    "e": "Bibit sehat dan seragam (nomor 1) dipertahankan. Bibit kecil, memanjang lemah, atau rusak dicabut.",
+    "src": "GAMBAR hlm.36",
+    "g": "nogyo-15-12.webp",
+    "ga": "Empat bibit dengan ukuran dan kondisi berbeda"
+   },
+   {
+    "q": "Metode penyiraman pada gambar adalah…",
+    "o": [
+     "Penyiraman atas",
+     "Penyiraman alur",
+     "Penyiraman pangkal"
+    ],
+    "a": 0,
+    "e": "Air disemprotkan dari atas seperti hujan.",
+    "src": "GAMBAR hlm.27",
+    "g": "nogyo-15-13.webp",
+    "ga": "Penyiraman dari atas tanaman"
+   },
+   {
+    "q": "Metode penyiraman pada gambar adalah…",
+    "o": [
+     "Penyiraman alur",
+     "Penyiraman atas",
+     "Penyiraman pangkal"
+    ],
+    "a": 0,
+    "e": "Air dialirkan di parit antar bedengan.",
+    "src": "GAMBAR hlm.27",
+    "g": "nogyo-15-14.webp",
+    "ga": "Air mengalir di antara bedengan"
+   },
+   {
+    "q": "Metode penyiraman pada gambar adalah…",
+    "o": [
+     "Penyiraman pangkal",
+     "Penyiraman atas",
+     "Penyiraman alur"
+    ],
+    "a": 0,
+    "e": "Air keluar di pangkal tanaman lewat selang berlubang.",
+    "src": "GAMBAR hlm.27",
+    "g": "nogyo-15-15.webp",
+    "ga": "Selang berlubang di pangkal tanaman"
+   },
+   {
+    "q": "Media hidroponik nomor 2 pada gambar adalah…",
+    "o": [
+     "Kerikil",
+     "Rockwool",
+     "Gambut"
+    ],
+    "a": 0,
+    "e": "Kerikil dipakai sebagai media tanam yang bisa dipakai ulang.",
+    "src": "GAMBAR hlm.17",
+    "g": "nogyo-15-19.webp",
+    "ga": "Dua media hidroponik bernomor 1 dan 2"
+   },
+   {
+    "q": "Rumah kaca nomor 3 pada gambar bertipe…",
+    "o": [
+     "Atap bulat",
+     "Atap kedua sisi",
+     "Three quarter"
+    ],
+    "a": 0,
+    "e": "Atapnya melengkung bulat.",
+    "src": "GAMBAR hlm.38",
+    "g": "nogyo-15-20.webp",
+    "ga": "Tujuh tipe rumah kaca bernomor 1 sampai 7"
+   },
+   {
+    "q": "Rumah kaca nomor 4 pada gambar bertipe…",
+    "o": [
+     "Three quarter",
+     "Atap bulat",
+     "Atap kedua sisi"
+    ],
+    "a": 0,
+    "e": "Salah satu sisi atap lebih panjang, bentuknya seperti tiga perempat.",
+    "src": "GAMBAR hlm.38",
+    "g": "nogyo-15-20.webp",
+    "ga": "Tujuh tipe rumah kaca bernomor 1 sampai 7"
+   },
+   {
+    "q": "Rumah kaca nomor 6 pada gambar bertipe…",
+    "o": [
+     "Deretan atap bulat",
+     "Deretan atap kedua sisi",
+     "Venlo"
+    ],
+    "a": 0,
+    "e": "Dua atap bulat atau lebih dihubungkan berjajar.",
+    "src": "GAMBAR hlm.38",
+    "g": "nogyo-15-20.webp",
+    "ga": "Tujuh tipe rumah kaca bernomor 1 sampai 7"
    },
    {
     "q": "Susunan ranting pada gambar disebut…",
@@ -484,41 +457,43 @@
     "ga": "Beberapa ranting keluar dari satu titik batang"
    },
    {
-    "q": "Mesin pada gambar adalah…",
+    "q": "Bagian nomor 1 pada gambar adalah…",
     "o": [
-     "Kanriki (pengolah tanah kecil)",
-     "Mesin pengering biji",
-     "Alat semprot gendong"
+     "Kambium",
+     "Floem",
+     "Xilem"
     ],
     "a": 0,
-    "e": "Kanriki dipegang dan diarahkan dengan tangan. Cocok untuk ladang kecil.",
-    "src": "GAMBAR hlm.15",
-    "g": "nogyo-14-11.webp",
-    "ga": "Mesin pengolah tanah kecil yang dikendalikan tangan"
+    "e": "Kambium adalah lapisan sel pembelah di antara floem dan xilem.",
+    "src": "GAMBAR hlm.4",
+    "g": "nogyo-16-13.webp",
+    "ga": "Penampang batang bernomor 1 sampai 4"
    },
    {
-    "q": "Kata Jepang untuk “dingin (udara)” adalah…",
+    "q": "Bagian nomor 2 pada gambar adalah…",
     "o": [
-     "つめたい",
-     "さむい",
-     "あつい",
-     "ふるい"
-    ],
-    "a": 1,
-    "e": "dingin (udara) = さむい."
-   },
-   {
-    "q": "Metode penyiraman pada gambar adalah…",
-    "o": [
-     "Penyiraman atas",
-     "Penyiraman alur",
-     "Penyiraman pangkal"
+     "Floem",
+     "Kambium",
+     "Parenkima xilem"
     ],
     "a": 0,
-    "e": "Air disemprotkan dari atas seperti hujan.",
-    "src": "GAMBAR hlm.27",
-    "g": "nogyo-15-13.webp",
-    "ga": "Penyiraman dari atas tanaman"
+    "e": "Floem mengangkut hasil fotosintesis ke seluruh tanaman.",
+    "src": "GAMBAR hlm.4",
+    "g": "nogyo-16-13.webp",
+    "ga": "Penampang batang bernomor 1 sampai 4"
+   },
+   {
+    "q": "Bagian nomor 4 pada gambar adalah…",
+    "o": [
+     "Xilem (pembuluh kayu)",
+     "Floem",
+     "Kambium"
+    ],
+    "a": 0,
+    "e": "Xilem mengangkut air dan mineral dari akar ke daun.",
+    "src": "GAMBAR hlm.4",
+    "g": "nogyo-16-13.webp",
+    "ga": "Penampang batang bernomor 1 sampai 4"
    }
   ]
  ]

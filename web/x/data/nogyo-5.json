@@ -4,399 +4,176 @@
  "s": [
   [
    {
-    "q": "Kata Jepang untuk “cangkul” adalah…",
+    "q": "Metode budidaya terowongan berfungsi sebagai…",
     "o": [
-     "くわ",
-     "そうこ",
-     "てぶくろ",
-     "わら"
-    ],
-    "a": 0,
-    "e": "cangkul = くわ（鍬）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Pemangkasan ranting bertujuan agar…",
-    "o": [
-     "Hasil panen bertambah",
-     "Daun menjadi banyak",
-     "Tanaman terlihat indah"
-    ],
-    "a": 0,
-    "e": "Ranting yang terlalu padat dipangkas supaya nutrisi dan cahaya terbagi baik dan hasil panen naik.",
-    "src": "S4 no.13"
-   },
-   {
-    "q": "Bibit yang sehat memiliki…",
-    "o": [
-     "Buah yang banyak",
-     "Ruas panjang dan daun banyak",
-     "Ruas pendek, batang tebal, dan akar kuat"
+     "Menstabilkan pertunasan dan memperbaiki pertumbuhan awal",
+     "Menghalangi cahaya",
+     "Menjaga suhu udara, mencegah angin, hujan, dan hama"
     ],
     "a": 2,
-    "e": "Bibit sehat bertubuh kompak. Ruasnya pendek dan batangnya tebal.",
-    "src": "S9 no.32"
+    "e": "Terowongan menjaga suhu dan melindungi tanaman dari angin, hujan, serta hama."
    },
    {
-    "q": "Kata Jepang untuk “benih/bibit” adalah…",
+    "q": "Struktur tanah nomor 2 pada gambar, yang butirnya menggumpal membentuk agregat gembur, disebut…",
     "o": [
-     "なえ",
-     "くさ",
-     "ながぐつ",
-     "おんしつ"
-    ],
-    "a": 0,
-    "e": "benih/bibit = なえ（苗）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Bagian nomor 3 pada gambar, yang melindungi beras pecah kulit dan dibuang saat penggilingan awal, disebut…",
-    "o": [
-     "Sekam (kulit padi)",
-     "Embrio",
-     "Endosperma"
-    ],
-    "a": 0,
-    "e": "Sekam dilepas dari gabah sehingga menjadi beras pecah kulit.",
-    "g": "nogyo-10-25.webp",
-    "ga": "Biji padi dengan tiga bagian bernomor 1 sampai 3"
-   },
-   {
-    "q": "Berikut karakteristik hidroponik, KECUALI…",
-    "o": [
-     "Penyakit yang menular dari tanah sering terjadi",
-     "Tidak ada gagal tanam akibat penanaman berulang dan tidak ada pupuk yang terbuang",
-     "Pengolahan tanah, penyiraman, dan pencabutan rumput bisa ditiadakan",
-     "Mudah diotomatisasi, tetapi butuh biaya membangun fasilitas"
-    ],
-    "a": 0,
-    "e": "Hidroponik tidak memakai tanah, jadi penyakit tular tanah jarang terjadi.",
-    "src": "S9 no.20"
-   },
-   {
-    "q": "Tujuan prapendinginan adalah…",
-    "o": [
-     "Menjaga kesegaran sayur dan buah",
-     "Menaikkan suhu",
-     "Membekukan sayuran"
-    ],
-    "a": 0,
-    "e": "Prapendinginan mendinginkan hasil panen segera agar tetap segar."
-   },
-   {
-    "q": "Penyakit pada daun padi di gambar adalah…",
-    "o": [
-     "Blas",
-     "Hawar daun bakteri",
-     "Karat daun"
-    ],
-    "a": 0,
-    "e": "Penyakit blas menimbulkan bercak berbentuk belah ketupat dengan tepi cokelat.",
-    "src": "GAMBAR hlm.26",
-    "g": "nogyo-16-11.webp",
-    "ga": "Bercak cokelat pada daun padi"
-   },
-   {
-    "q": "Gambar ini adalah…",
-    "o": [
-     "Mangga",
-     "Tomat",
-     "Stroberi"
+     "Berbutir tunggal",
+     "Remah",
+     "Glei"
     ],
     "a": 1,
-    "e": "Tomat berbuah bulat merah dan tumbuh bergerombol di satu tandan.",
-    "src": "S7 no.26",
-    "g": "nogyo-12-26.webp",
-    "ga": "Tomat"
+    "e": "Struktur remah baik untuk tanaman karena menahan air dan nutrisi sekaligus memberi udara.",
+    "g": "nogyo-10-09.webp",
+    "ga": "Dua struktur tanah bernomor 1 dan 2"
    },
    {
-    "q": "Pohon buah peluruh mengalami diferensiasi pucuk bunga pada…",
+    "q": "Struktur tanah nomor 1 pada gambar, yang butirnya terpisah satu per satu, disebut berstruktur…",
     "o": [
-     "Bulan Juni hingga Agustus",
-     "Akhir bulan Mei",
-     "Bulan Oktober hingga Desember"
-    ],
-    "a": 0,
-    "e": "Pada banyak pohon peluruh, kuncup bunga terbentuk di musim panas, jauh sebelum berbunga.",
-    "src": "S9 no.41"
-   },
-   {
-    "q": "Tanda tomat siap dipanen dilihat dari…",
-    "o": [
-     "Warna buah",
-     "Tinggi tanaman",
-     "Panjang buah"
-    ],
-    "a": 0,
-    "e": "Tomat dipanen saat warna buah sudah merah sesuai tingkat kematangan yang diinginkan.",
-    "src": "S4 no.15"
-   },
-   {
-    "q": "Nozel pada gambar dipakai untuk…",
-    "o": [
-     "Insektisida (pembasmi serangga)",
-     "Herbisida",
-     "Penyiraman benih"
-    ],
-    "a": 0,
-    "e": "Nozel bercabang menyebarkan kabut insektisida ke daun dan batang.",
-    "src": "GAMBAR hlm.21",
-    "g": "nogyo-14-19.webp",
-    "ga": "Nozel bercabang tiga untuk insektisida"
-   },
-   {
-    "q": "Tindakan pada gambar disebut…",
-    "o": [
-     "Perapian ranting",
-     "Pengikatan"
+     "Remah",
+     "Berbutir tunggal",
+     "Glei"
     ],
     "a": 1,
-    "e": "Batang diikat pada tiang dengan tali. Itu pengikatan.",
-    "src": "S4 no.22",
-    "g": "nogyo-11-22.webp",
-    "ga": "Batang tanaman diikat pada tiang"
+    "e": "Struktur berbutir tunggal tidak menahan air dan nutrisi dengan baik.",
+    "g": "nogyo-10-10.webp",
+    "ga": "Dua struktur tanah bernomor 1 dan 2"
    },
    {
-    "q": "Gambar ini menunjukkan…",
+    "q": "Apa tujuan utama membuat bedengan?",
     "o": [
-     "Budidaya terowongan",
-     "Budidaya penutupan langsung"
+     "Memperbaiki pembuangan air dan sirkulasi udara",
+     "Membuat tanah lebih tinggi supaya rapi",
+     "Membuat tanah otomatis menjadi subur"
     ],
     "a": 0,
-    "e": "Bahan penutup melengkung di atas rangka. Itu budidaya terowongan.",
-    "src": "S4 no.38",
-    "g": "nogyo-11-38.webp",
-    "ga": "Bedengan ditutup terowongan berbentuk lengkung"
+    "e": "Bedengan yang ditinggikan membuat air mudah mengalir dan udara masuk ke tanah, jadi akar sehat.",
+    "src": "S4 no.1"
    },
    {
-    "q": "Alat pada gambar, yang menunjukkan tingkat keasaman tanah, adalah…",
+    "q": "Efek memakai membran mulsa hijau adalah…",
     "o": [
-     "Meteran pH",
-     "Tensiometer",
-     "Termometer"
-    ],
-    "a": 0,
-    "e": "Meteran pH tanah mengukur asam atau alkali. pH 7 = netral.",
-    "g": "nogyo-10-08.webp",
-    "ga": "Alat ukur tanah dengan jarum penunjuk"
-   },
-   {
-    "q": "Mulsa hitam terutama berfungsi untuk…",
-    "o": [
-     "Menaikkan suhu tanah paling tinggi",
-     "Mencegah gulma",
-     "Menambah cahaya ke tanah"
+     "Mencegah suhu tanah naik",
+     "Menaikkan suhu tanah dan mencegah gulma",
+     "Memantulkan sinar matahari"
     ],
     "a": 1,
-    "e": "Mulsa hitam menghalangi cahaya sehingga gulma sulit tumbuh."
+    "e": "Membran hijau menghangatkan tanah dan menekan gulma karena cahaya yang masuk sedikit.",
+    "src": "S4 no.43"
    },
    {
-    "q": "Kata Jepang untuk “membajak” adalah…",
+    "q": "Apa keuntungan memakai membran mulsa yang terurai oleh mikroba?",
     "o": [
-     "たがやす",
-     "しごとをはじめる",
-     "いしをひろう",
-     "きゅうけいする"
+     "Menghemat tenaga untuk membuangnya",
+     "Memantulkan sinar matahari",
+     "Mencegah suhu tanah naik"
     ],
     "a": 0,
-    "e": "membajak = たがやす（耕す）.",
-    "src": "Kosakata pertanian"
+    "e": "Membran biodegradasi terurai sendiri di tanah, jadi tidak perlu dibuang atau dikumpulkan.",
+    "src": "S4 no.45"
    },
    {
-    "q": "Manakah yang TIDAK boleh dilakukan saat menangani bahan bakar?",
-    "o": [
-     "Memakai bahan bakar yang sesuai dengan mesin",
-     "Mematikan mesin dan mengisi tanpa meluber",
-     "Menyalakan api di dekat tempat pengisian"
-    ],
-    "a": 2,
-    "e": "Api dekat bahan bakar bisa menyulut kebakaran."
-   },
-   {
-    "q": "Kata Jepang untuk “baru” adalah…",
-    "o": [
-     "おおきい",
-     "ふるい",
-     "かんたんな",
-     "あたらしい"
-    ],
-    "a": 3,
-    "e": "baru = あたらしい."
-   },
-   {
-    "q": "Pada umumnya sawi putih ditanam dengan cara…",
-    "o": [
-     "Tanam pindah",
-     "Tanam benih langsung",
-     "Budidaya terowongan"
-    ],
-    "a": 0,
-    "e": "Sawi putih disemai dulu, lalu bibitnya dipindahkan ke lahan.",
-    "src": "S7 no.5"
-   },
-   {
-    "q": "Gambar ini adalah…",
-    "o": [
-     "Perkebunan kopi",
-     "Perkebunan teh",
-     "Perkebunan bunga"
-    ],
-    "a": 1,
-    "e": "Tanaman teh ditanam berjajar rapi dan daunnya dipetik.",
-    "src": "S7 no.34",
-    "g": "nogyo-12-34.webp",
-    "ga": "Pemetikan di perkebunan teh"
-   },
-   {
-    "q": "Kata Jepang untuk “sakit, nyeri” adalah…",
-    "o": [
-     "きれいな",
-     "むずかしい",
-     "やさしい",
-     "いたい"
-    ],
-    "a": 3,
-    "e": "sakit, nyeri = いたい."
-   },
-   {
-    "q": "Kata Jepang untuk “bayam” adalah…",
-    "o": [
-     "ほうれんそう",
-     "つち",
-     "ぞうきん",
-     "はたけ"
-    ],
-    "a": 0,
-    "e": "bayam = ほうれんそう（ほうれん草）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Dalam bahasa Jepang, buah juga disebut “kajitsu” atau “mi”.",
+    "q": "Ubi jalar bisa tumbuh baik meski tanahnya sedikit mengandung pupuk.",
     "o": [
      "Benar",
      "Salah"
     ],
     "a": 0,
-    "e": "Buah disebut 果実 (kajitsu) atau 実 (mi).",
-    "src": "S9 no.35",
+    "e": "Ubi jalar tahan tanah kurang subur. Pupuk terlalu banyak malah membuat daun lebat tetapi umbi kecil.",
+    "src": "S7 no.12",
     "k": 1
    },
    {
-    "q": "Kata Jepang untuk “beristirahat” adalah…",
-    "o": [
-     "きゅうけいする",
-     "しごとをはじめる",
-     "いしをひろう",
-     "たがやす"
-    ],
-    "a": 0,
-    "e": "beristirahat = きゅうけいする（休憩する）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Kata Jepang untuk “rumput” adalah…",
-    "o": [
-     "くさ",
-     "そうこ",
-     "バケツ",
-     "おんしつ"
-    ],
-    "a": 0,
-    "e": "rumput = くさ（草）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Apa kekurangan rumah kaca tipe Venlo?",
-    "o": [
-     "Cahaya matahari berkurang di bagian sambungan atap",
-     "Ventilasi udara buruk",
-     "Tidak bisa dipakai untuk sayuran"
-    ],
-    "a": 0,
-    "e": "Banyak rangka atap yang tersambung membuat bayangan di bagian sambungan. PERLU DICEK."
-   },
-   {
-    "q": "Gambar ini adalah…",
-    "o": [
-     "Kentang",
-     "Bawang bombai",
-     "Ubi"
-    ],
-    "a": 1,
-    "e": "Bawang bombai berumbi bulat dengan kulit cokelat kekuningan.",
-    "src": "S7 no.14",
-    "g": "nogyo-12-14.webp",
-    "ga": "Bawang bombai"
-   },
-   {
-    "q": "Gambar ini adalah…",
-    "o": [
-     "Termometer maksimum dan minimum",
-     "Termometer batang",
-     "Termometer digital"
-    ],
-    "a": 1,
-    "e": "Termometer batang berbentuk batang kaca panjang berisi cairan.",
-    "src": "S9 no.4",
-    "g": "nogyo-13-04.webp",
-    "ga": "Termometer batang"
-   },
-   {
-    "q": "Silase seluruh tanaman padi disebut…",
-    "o": [
-     "SWC",
-     "CWS",
-     "WCS"
-    ],
-    "a": 2,
-    "e": "WCS (whole crop silage) = silase seluruh tanaman padi."
-   },
-   {
-    "q": "Kata Jepang untuk “ember” adalah…",
-    "o": [
-     "バケツ",
-     "なす",
-     "たんぼ",
-     "じゃぐち"
-    ],
-    "a": 0,
-    "e": "ember = バケツ.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Gambar ini adalah…",
-    "o": [
-     "Letus",
-     "Sawi putih",
-     "Kol"
-    ],
-    "a": 0,
-    "e": "Letus berdaun tipis, renyah, dan tepinya bergelombang.",
-    "src": "S7 no.3",
-    "g": "nogyo-12-03.webp",
-    "ga": "Letus"
-   },
-   {
-    "q": "Penyerbukan adalah menempelnya serbuk sari pada kepala putik.",
+    "q": "Bila pupuk terlalu banyak, daun dan batang membesar tetapi bagian akar tidak membesar.",
     "o": [
      "Benar",
      "Salah"
     ],
     "a": 0,
-    "e": "Serbuk sari dari benang sari jatuh atau dibawa serangga ke kepala putik. Itulah penyerbukan.",
-    "src": "S4 no.10",
+    "e": "Pupuk (terutama nitrogen) yang berlebihan membuat tanaman memperbanyak daun, sementara umbi dan akar tidak ikut tumbuh.",
+    "src": "S7 no.20",
     "k": 1
    },
    {
-    "q": "Kata Jepang untuk “mengambil” adalah…",
+    "q": "Benih wortel sulit bertunas bila tanahnya kering.",
     "o": [
-     "おく",
-     "きる",
-     "とる",
-     "きをつける"
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "e": "Benih wortel butuh tanah lembap untuk bertunas. Penyiraman menjaga kelembapan itu.",
+    "src": "S7 no.25",
+    "k": 1
+   },
+   {
+    "q": "Bagaimana cara memanen kacang tanah?",
+    "o": [
+     "Memotong pohonnya",
+     "Menarik pohonnya",
+     "Menggali polongnya"
     ],
     "a": 2,
-    "e": "mengambil = とる."
+    "e": "Polong kacang tanah berada di dalam tanah, jadi harus digali.",
+    "src": "S7 no.39"
+   },
+   {
+    "q": "Apa yang terjadi jika tanaman kekurangan pupuk?",
+    "o": [
+     "Ujung batang menurun dan daunnya layu",
+     "Daun bagian bawah menguning dan daun baru menguning",
+     "Batang kecil, ruas panjang, daun tipis dan besar"
+    ],
+    "a": 1,
+    "e": "Kurang pupuk membuat daun menguning dan pertumbuhan terhambat.",
+    "src": "S9 no.14"
+   },
+   {
+    "q": "Jika kekurangan pupuk nitrogen, hal berikut terjadi, KECUALI…",
+    "o": [
+     "Daun bagian bawah menguning",
+     "Kecepatan pertumbuhan menurun",
+     "Semua daun menguning"
+    ],
+    "a": 2,
+    "e": "Kekurangan nitrogen biasanya mulai dari daun tua di bagian bawah, bukan semua daun sekaligus.",
+    "src": "S9 no.33"
+   },
+   {
+    "q": "Bentuk pupuk pada gambar adalah…",
+    "o": [
+     "Bubuk",
+     "Tablet",
+     "Pelet"
+    ],
+    "a": 0,
+    "e": "Pupuk bubuk halus mudah tersebar tapi bisa tertiup angin.",
+    "src": "GAMBAR hlm.31",
+    "g": "nogyo-15-16.webp",
+    "ga": "Pupuk berupa serbuk putih"
+   },
+   {
+    "q": "Bentuk pupuk pada gambar adalah…",
+    "o": [
+     "Tablet",
+     "Bubuk",
+     "Pelet"
+    ],
+    "a": 0,
+    "e": "Pupuk tablet menyebar pelan dan tidak mudah terbawa angin.",
+    "src": "GAMBAR hlm.31",
+    "g": "nogyo-15-17.webp",
+    "ga": "Pupuk berupa gumpalan putih"
+   },
+   {
+    "q": "Bentuk pupuk pada gambar adalah…",
+    "o": [
+     "Pelet",
+     "Bubuk",
+     "Tablet"
+    ],
+    "a": 0,
+    "e": "Pupuk pelet berbentuk silinder kecil dan mudah ditebar mesin.",
+    "src": "GAMBAR hlm.31",
+    "g": "nogyo-15-18.webp",
+    "ga": "Pupuk berupa butiran silinder gelap"
    },
    {
     "q": "Sayuran ditanam di luar ruangan, tetapi sering juga ditanam di fasilitas seperti rumah kaca.",
@@ -409,74 +186,106 @@
     "e": "Benar. Budidaya sayuran ada yang di lahan terbuka dan ada yang memakai fasilitas seperti rumah kaca atau terowongan."
    },
    {
-    "q": "Bagian benih padi yang menjadi daun dan akar setelah berkecambah adalah…",
+    "q": "Menurut bagian yang dimakan, sayuran dibagi menjadi sayuran akar, sayuran daun, dan sayuran buah.",
     "o": [
-     "Kulit padi",
-     "Endosperma",
-     "Embrio"
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Contoh: lobak (akar), sawi (daun), tomat (buah)."
+   },
+   {
+    "q": "Dengan fasilitas budidaya dan bahan penutup, satu jenis sayuran bisa dipanen hampir sepanjang tahun. Cara ini disebut…",
+    "o": [
+     "Budidaya sayuran per periode",
+     "Budidaya sayuran sepanjang tahun",
+     "Budidaya sayuran semusim"
+    ],
+    "a": 1,
+    "e": "Budidaya sepanjang tahun (周年栽培, shuunen saibai) memakai fasilitas dan bahan penutup supaya panen tidak bergantung pada musim."
+   },
+   {
+    "q": "Manakah yang termasuk pohon buah hijau abadi?",
+    "o": [
+     "Apel",
+     "Anggur",
+     "Jeruk unshiu",
+     "Pisang"
     ],
     "a": 2,
-    "e": "Embrio berkembang menjadi daun dan akar. Endosperma adalah cadangan makanan."
+    "e": "Jeruk unshiu (citrus) tetap berdaun sepanjang tahun. Apel dan anggur meluruhkan daun. Pisang bukan pohon berkayu."
    },
    {
-    "q": "Gambar ini adalah…",
+    "q": "Organ vegetatif tanaman adalah daun, batang, dan bunga.",
     "o": [
-     "Polypot",
-     "Ember",
-     "Tempat sampah"
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Organ vegetatif adalah akar, batang, dan daun. Bunga termasuk organ generatif."
+   },
+   {
+    "q": "Pertumbuhan vegetatif adalah pertumbuhan untuk menghasilkan buah dan biji.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Pertumbuhan vegetatif membesarkan akar, batang, dan daun. Buah dan biji dihasilkan oleh pertumbuhan generatif."
+   },
+   {
+    "q": "Tanaman melepaskan uap air dari stoma di daun. Proses ini disebut transpirasi.",
+    "o": [
+     "Benar",
+     "Salah"
     ],
     "a": 0,
-    "e": "Polypot adalah pot plastik hitam untuk menumbuhkan bibit.",
-    "src": "S9 no.29",
-    "g": "nogyo-13-29.webp",
-    "ga": "Pot plastik hitam"
+    "k": 1,
+    "e": "Benar. Stoma adalah pori kecil di daun tempat uap air keluar dan gas masuk."
    },
    {
-    "q": "Kata Jepang untuk “menyentuh” adalah…",
+    "q": "Apa yang dimaksud diferensiasi pucuk bunga?",
     "o": [
-     "さわる",
-     "つくる",
-     "つかう",
-     "あらう"
+     "Setelah pertumbuhan vegetatif mencapai tahap tertentu, tanaman mulai tahap generatif dan pucuk bunganya terbentuk",
+     "Benih yang bertunas mengeluarkan daun pertamanya",
+     "Bunga yang sudah mekar berubah menjadi buah"
     ],
     "a": 0,
-    "e": "menyentuh = さわる."
+    "e": "Diferensiasi pucuk bunga (花芽分化) adalah saat titik tumbuh berubah menjadi calon bunga, setelah pertumbuhan vegetatif cukup."
    },
    {
-    "q": "Kata Jepang untuk “sepatu bot” adalah…",
+    "q": "Tomat termasuk tanaman yang diferensiasi pucuk bunganya terjadi secara teratur, hampir tidak bergantung pada lingkungan.",
     "o": [
-     "ながぐつ",
-     "くさ",
-     "スコップ",
-     "どろ"
+     "Benar",
+     "Salah"
     ],
     "a": 0,
-    "e": "sepatu bot = ながぐつ（長靴）.",
-    "src": "Kosakata pertanian"
+    "k": 1,
+    "e": "Benar. Pucuk bunga tomat terbentuk setelah jumlah daun tertentu. PERLU DICEK."
    },
    {
-    "q": "Kata Jepang untuk “hitam” adalah…",
+    "q": "Manakah yang diferensiasi pucuk bunganya dipengaruhi perubahan lingkungan (suhu dan panjang hari)?",
     "o": [
-     "しろい",
-     "くらい",
-     "あおい",
-     "くろい"
+     "Tomat",
+     "Lobak",
+     "Jeruk unshiu",
+     "Anggur"
     ],
-    "a": 3,
-    "e": "hitam = くろい."
+    "a": 1,
+    "e": "Lobak berbunga karena pengaruh suhu rendah dan hari panjang. Tomat membentuk bunga secara teratur. PERLU DICEK."
    },
    {
-    "q": "Alat pada gambar dipakai untuk…",
+    "q": "Tomat dan timun bisa dibudidayakan dengan percepatan (panen lebih awal) atau perlambatan (panen lebih lambat) dibanding budidaya biasa di luar ruangan.",
     "o": [
-     "Penyerbukan buatan",
-     "Penyemprotan pestisida",
-     "Mengukur suhu tanah"
+     "Benar",
+     "Salah"
     ],
     "a": 0,
-    "e": "Alat ini meniupkan serbuk sari ke bunga supaya putik terserbuki tanpa bantuan serangga.",
-    "src": "GAMBAR hlm.2",
-    "g": "nogyo-14-04.webp",
-    "ga": "Alat penyerbukan buatan berbentuk pistol dengan tabung serbuk sari"
+    "k": 1,
+    "e": "Benar. Percepatan dan perlambatan biasanya memakai rumah kaca atau penutup untuk mengatur suhu."
    },
    {
     "q": "Apel, anggur, dan pir termasuk pohon buah hijau abadi.",
@@ -489,14 +298,105 @@
     "e": "Salah. Apel, anggur, dan pir meluruhkan daun (pohon buah gugur daun). Contoh hijau abadi: jeruk unshiu."
    },
    {
-    "q": "Penanganan membran dan mulsa bekas yang benar adalah…",
+    "q": "Pemangkasan buah memusatkan nutrisi dan air ke buah yang dibiarkan, sehingga buah lebih berkualitas.",
     "o": [
-     "Dibakar",
-     "Dibuang ke sungai",
-     "Diserahkan kepada pihak yang berwenang mengolah"
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Buah berlebih dibuang supaya buah yang tersisa membesar baik."
+   },
+   {
+    "q": "Prapendinginan adalah proses memanaskan buah dan sayur setelah dipanen.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Prapendinginan mendinginkan hasil panen dengan cepat supaya tetap segar."
+   },
+   {
+    "q": "Sayuran dari suku kenikir-kenikiran (Asteraceae) adalah…",
+    "o": [
+     "Gobo (burdock)",
+     "Bayam",
+     "Ubi jalar"
+    ],
+    "a": 0,
+    "e": "Gobo termasuk Asteraceae. Bayam masuk suku bayam (Amaranthaceae), ubi jalar suku Convolvulaceae."
+   },
+   {
+    "q": "Stroberi adalah sayuran dari suku terong-terongan.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Stroberi termasuk suku mawar (Rosaceae)."
+   },
+   {
+    "q": "Manakah yang termasuk suku terong-terongan (Solanaceae)?",
+    "o": [
+     "Selada",
+     "Wortel",
+     "Kentang"
     ],
     "a": 2,
-    "e": "Plastik bekas tidak boleh dibakar atau dibuang sembarangan. Serahkan ke tempat pengolahan limbah yang berwenang. PERLU DICEK."
+    "e": "Kentang, tomat, terong, dan cabai satu suku Solanaceae."
+   },
+   {
+    "q": "Lobak termasuk sayuran suku…",
+    "o": [
+     "Labu-labuan",
+     "Terong-terongan",
+     "Kubis-kubisan"
+    ],
+    "a": 2,
+    "e": "Lobak (daikon) termasuk Brassicaceae, sama dengan kubis dan sawi."
+   },
+   {
+    "q": "Manakah tanaman suku polong-polongan?",
+    "o": [
+     "Konnyaku",
+     "Ubi jalar",
+     "Kacang tanah"
+    ],
+    "a": 2,
+    "e": "Kacang tanah adalah polong-polongan (Fabaceae)."
+   },
+   {
+    "q": "Sayuran manakah yang membutuhkan cahaya kuat untuk fotosintesis?",
+    "o": [
+     "Mitsuba",
+     "Myoga",
+     "Melon"
+    ],
+    "a": 2,
+    "e": "Melon menyukai cahaya kuat. Mitsuba dan myoga tahan tempat teduh."
+   },
+   {
+    "q": "Agar nutrisi menyebar sampai daun dan buah, serta budidaya dan panen lebih mudah dikelola, dilakukan pemangkasan…",
+    "o": [
+     "Tunas samping",
+     "Daun",
+     "Tunas ujung"
+    ],
+    "a": 2,
+    "e": "Pemangkasan tunas ujung (摘心) menghentikan pertumbuhan ke atas. PERLU DICEK."
+   },
+   {
+    "q": "Apa dua cara budidaya sayuran?",
+    "o": [
+     "Di dalam dan di luar ruangan",
+     "Di luar ruangan dan di fasilitas seperti rumah kaca",
+     "Di sawah dan di kebun",
+     "Di ladang dan di sawah"
+    ],
+    "a": 1,
+    "e": "Sayuran ditanam di luar ruangan atau di fasilitas seperti rumah kaca."
    },
    {
     "q": "Tiga jenis sayuran menurut bagian yang dimakan adalah…",
@@ -510,14 +410,80 @@
     "e": "Sayuran akar, sayuran daun, dan sayuran buah."
    },
    {
-    "q": "Manakah tanaman suku polong-polongan?",
+    "q": "Bagaimana sayuran bisa dihasilkan sepanjang tahun?",
     "o": [
-     "Konnyaku",
-     "Ubi jalar",
-     "Kacang tanah"
+     "Memakai fasilitas budidaya dan bahan penutup",
+     "Menanam setiap musim hujan",
+     "Menanam tanpa berhenti"
+    ],
+    "a": 0,
+    "e": "Fasilitas dan bahan penutup mengatur suhu sehingga panen tidak bergantung musim."
+   },
+   {
+    "q": "Dua jenis pohon buah menurut daunnya adalah…",
+    "o": [
+     "Hijau abadi dan peluruh daun",
+     "Hijau muda dan kuning",
+     "Hijau daun dan kuning daun"
+    ],
+    "a": 0,
+    "e": "Pohon buah hijau abadi dan pohon buah peluruh daun."
+   },
+   {
+    "q": "Manakah contoh pohon buah hijau abadi?",
+    "o": [
+     "Stroberi, markisa, mangga",
+     "Apel, anggur, pir",
+     "Sitrus, jeruk unshiu, loquat",
+     "Nanas, semangka, melon"
     ],
     "a": 2,
-    "e": "Kacang tanah adalah polong-polongan (Fabaceae)."
+    "e": "Sitrus, jeruk unshiu, dan loquat berdaun sepanjang tahun."
+   },
+   {
+    "q": "Manakah contoh pohon buah peluruh daun?",
+    "o": [
+     "Apel, anggur, pir",
+     "Jeruk unshiu, loquat, mangga",
+     "Anggur, melon, semangka"
+    ],
+    "a": 0,
+    "e": "Apel, anggur, dan pir meluruhkan daun saat musim dingin."
+   },
+   {
+    "q": "Penyambungan nomor 2 pada gambar, yang menyisipkan batang atas ke celah batang bawah, disebut penyambungan…",
+    "o": [
+     "Pada celah",
+     "Pada samping",
+     "Potong"
+    ],
+    "a": 0,
+    "e": "Penyambungan celah (割り接ぎ): batang bawah dibelah, batang atas disisipkan. PERLU DICEK.",
+    "g": "nogyo-10-21.webp",
+    "ga": "Tiga metode penyambungan bernomor 1 sampai 3"
+   },
+   {
+    "q": "Tindakan nomor 5 pada gambar, yang menghilangkan buah muda berlebih, disebut pemangkasan…",
+    "o": [
+     "Buah",
+     "Daun",
+     "Tunas ujung"
+    ],
+    "a": 0,
+    "e": "Penjarangan buah memusatkan nutrisi pada buah yang dipertahankan.",
+    "g": "nogyo-10-23.webp",
+    "ga": "Tanaman dengan lima tindakan perawatan bernomor 1 sampai 5"
+   },
+   {
+    "q": "Stroberi bisa ditanam di bangku tinggi supaya pekerja bisa merawat sambil…",
+    "o": [
+     "Berdiri",
+     "Duduk di lantai",
+     "Berbaring"
+    ],
+    "a": 0,
+    "e": "Bangku tinggi mengurangi membungkuk dan meringankan kerja. PERLU DICEK.",
+    "gp": "stroberi di bangku tinggi (B7 no.35)"
    }
   ]
  ]

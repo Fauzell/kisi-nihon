@@ -4,249 +4,94 @@
  "s": [
   [
    {
-    "q": "Kata Jepang untuk “sibuk” adalah…",
+    "q": "Padi Asia terdiri atas dua kelompok utama, yaitu…",
     "o": [
-     "あたらしい",
-     "べんりな",
-     "ひまな",
-     "いそがしい"
-    ],
-    "a": 3,
-    "e": "sibuk = いそがしい."
-   },
-   {
-    "q": "Hal yang perlu diperhatikan saat mengisi bahan bakar adalah…",
-    "o": [
-     "Isi dengan hati-hati agar tidak meluber dari tangki",
-     "Pakai bahan bakar apa saja walau tidak cocok dengan mesin",
-     "Isi saat mesin masih hidup"
+     "Indica dan Japonica",
+     "Japonica dan Glaberrima",
+     "Indica dan Glaberrima"
     ],
     "a": 0,
-    "e": "Bahan bakar yang meluber berbahaya. Pakai bahan bakar yang sesuai dan matikan mesin saat mengisi."
+    "e": "Padi Asia (Oryza sativa) dibagi menjadi Indica dan Japonica. Glaberrima adalah padi Afrika."
    },
    {
-    "q": "Pakaian pada gambar dipakai oleh…",
-    "o": [
-     "Operator mesin",
-     "Penyemprot pestisida",
-     "Pemetik buah"
-    ],
-    "a": 0,
-    "e": "Helm, sarung tangan, pakaian terusan, dan sepatu pengaman melindungi operator mesin.",
-    "src": "GAMBAR hlm.21",
-    "g": "nogyo-14-20.webp",
-    "ga": "Pekerja berhelm, sarung tangan, pakaian terusan, sepatu pengaman"
-   },
-   {
-    "q": "Buah nomor 2 pada gambar adalah…",
-    "o": [
-     "Kastanye",
-     "Persik",
-     "Kiwi"
-    ],
-    "a": 0,
-    "e": "Kastanye berkulit cokelat mengilap.",
-    "src": "GAMBAR hlm.20",
-    "g": "nogyo-16-03.webp",
-    "ga": "Tujuh buah bernomor 1 sampai 7"
-   },
-   {
-    "q": "Kata Jepang untuk “panas (cuaca)” adalah…",
-    "o": [
-     "あつい",
-     "さむい",
-     "おいしい",
-     "ちいさい"
-    ],
-    "a": 0,
-    "e": "panas (cuaca) = あつい."
-   },
-   {
-    "q": "Tanda timun siap dipanen dilihat dari…",
-    "o": [
-     "Warna buah",
-     "Tinggi tanaman",
-     "Panjang buah"
-    ],
-    "a": 2,
-    "e": "Timun dipanen ketika panjang buahnya sudah mencapai ukuran standar.",
-    "src": "S4 no.17"
-   },
-   {
-    "q": "Manakah ciri tanah berstruktur remah yang benar?",
-    "o": [
-     "Tidak ada sela-sela di dalam tanah",
-     "Mampu menahan nutrisi dan air serta ada sela udara",
-     "Tanaman sulit tumbuh karena airnya cepat habis"
-    ],
-    "a": 1,
-    "e": "Struktur remah punya sela udara dan mampu menahan air dan nutrisi, jadi baik untuk tanaman."
-   },
-   {
-    "q": "Bagaimana cara memanen kacang tanah?",
-    "o": [
-     "Memotong pohonnya",
-     "Menarik pohonnya",
-     "Menggali polongnya"
-    ],
-    "a": 2,
-    "e": "Polong kacang tanah berada di dalam tanah, jadi harus digali.",
-    "src": "S7 no.39"
-   },
-   {
-    "q": "Kata Jepang untuk “buruk” adalah…",
-    "o": [
-     "いい／よい",
-     "いそがしい",
-     "わるい",
-     "やすい"
-    ],
-    "a": 2,
-    "e": "buruk = わるい."
-   },
-   {
-    "q": "Kata Jepang untuk “memakai (baju)” adalah…",
-    "o": [
-     "おろす",
-     "きる",
-     "かぶる",
-     "すてる"
-    ],
-    "a": 1,
-    "e": "memakai (baju) = きる."
-   },
-   {
-    "q": "Timun dipanen ketika panjang buahnya sekitar…",
-    "o": [
-     "10 cm",
-     "20 cm",
-     "30 cm"
-    ],
-    "a": 1,
-    "e": "Timun jenis Jepang biasanya dipanen pada panjang sekitar 20 cm.",
-    "src": "S7 no.31"
-   },
-   {
-    "q": "Bahan bakar yang dipakai mesin pengering biji-bijian adalah…",
-    "o": [
-     "Bensin",
-     "Minyak ringan (minyak tanah)",
-     "Minyak berat"
-    ],
-    "a": 1,
-    "e": "Mesin pengering biasanya memakai minyak ringan. PERLU DICEK."
-   },
-   {
-    "q": "Kata Jepang untuk “jaring” adalah…",
-    "o": [
-     "あみ",
-     "はたけ",
-     "ながぐつ",
-     "なす"
-    ],
-    "a": 0,
-    "e": "jaring = あみ（網）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Alat pada gambar adalah…",
-    "o": [
-     "Plough (bajak)",
-     "Rotary",
-     "Transplanter"
-    ],
-    "a": 0,
-    "e": "Plough membalik tanah. Rotary mengaduknya dengan pisau berputar.",
-    "src": "GAMBAR hlm.30",
-    "g": "nogyo-14-09.webp",
-    "ga": "Mata bajak di belakang traktor"
-   },
-   {
-    "q": "Kata Jepang untuk “sulit” adalah…",
-    "o": [
-     "きれいな",
-     "むずかしい",
-     "やさしい",
-     "いたい"
-    ],
-    "a": 1,
-    "e": "sulit = むずかしい."
-   },
-   {
-    "q": "Kata Jepang untuk “biru” adalah…",
-    "o": [
-     "あおい",
-     "みどり",
-     "きいろい",
-     "むらさき"
-    ],
-    "a": 0,
-    "e": "biru = あおい."
-   },
-   {
-    "q": "Gibberellin dipakai untuk membuat buah bervarietas berbiji menjadi tanpa biji atau mendorong pembesaran buah tanpa biji.",
+    "q": "Gabah yang kulit sekamnya sudah dibuang disebut nasi.",
     "o": [
      "Benar",
      "Salah"
     ],
-    "a": 0,
-    "e": "Gibberellin adalah zat tumbuh. Perlakuan ini dipakai, misalnya, pada anggur tanpa biji.",
-    "src": "S9 no.45",
-    "k": 1
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Gabah tanpa kulit sekam disebut beras (genmai, beras pecah kulit). Nasi adalah beras yang sudah dimasak."
    },
    {
-    "q": "Apa yang terjadi jika tanaman kekurangan sinar matahari?",
-    "o": [
-     "Ujung batang menurun dan daunnya layu",
-     "Daun bagian bawah menguning dan daun baru menguning",
-     "Batang kecil, ruas panjang, daun tipis dan besar"
-    ],
-    "a": 2,
-    "e": "Kurang cahaya membuat tanaman memanjang mencari cahaya. Batangnya lemah dan daunnya tipis.",
-    "src": "S9 no.15"
-   },
-   {
-    "q": "Kata Jepang untuk “meletakkan” adalah…",
-    "o": [
-     "おく",
-     "きる",
-     "とる",
-     "きをつける"
-    ],
-    "a": 0,
-    "e": "meletakkan = おく."
-   },
-   {
-    "q": "Menurut bagian yang dimakan, sayuran dibagi menjadi sayuran akar, sayuran daun, dan sayuran buah.",
+    "q": "Benih padi direndam sekitar 7–10 hari dalam air bersuhu 10–15 °C.",
     "o": [
      "Benar",
      "Salah"
     ],
     "a": 0,
     "k": 1,
-    "e": "Benar. Contoh: lobak (akar), sawi (daun), tomat (buah)."
+    "e": "Benar. Perendaman benih (浸種) memberi air pada benih sebelum disemai. PERLU DICEK suhu dan lamanya."
    },
    {
-    "q": "Satu kantong pupuk berisi 20 kg bertulisan “10-8-8”. Berapa kg nitrogen di dalamnya?",
+    "q": "Bagian benih padi yang menjadi daun dan akar setelah berkecambah adalah…",
     "o": [
-     "1 kg",
-     "2 kg",
-     "8 kg"
+     "Kulit padi",
+     "Endosperma",
+     "Embrio"
     ],
-    "a": 1,
-    "e": "Angka pertama = nitrogen 10%. 20 kg × 10% = 2 kg."
+    "a": 2,
+    "e": "Embrio berkembang menjadi daun dan akar. Endosperma adalah cadangan makanan."
    },
    {
-    "q": "Kata Jepang untuk “gudang” adalah…",
+    "q": "Padi saat dipanen berkadar air 20–27% dan dikeringkan sampai sekitar 14–15%.",
     "o": [
-     "そうこ",
-     "ぞうきん",
-     "つち",
-     "ながぐつ"
+     "Benar",
+     "Salah"
     ],
     "a": 0,
-    "e": "gudang = そうこ（倉庫）.",
-    "src": "Kosakata pertanian"
+    "k": 1,
+    "e": "Benar. Pengeringan menurunkan kadar air supaya gabah awet disimpan. PERLU DICEK."
+   },
+   {
+    "q": "Benih padi terdiri atas beras pecah kulit (embrio dan endosperma) dan sekam yang melindunginya.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Gabah = beras pecah kulit + sekam."
+   },
+   {
+    "q": "Berapa lama dan pada suhu berapa benih padi direndam agar menyerap cukup air?",
+    "o": [
+     "5–7 hari pada 7–10 °C",
+     "7–10 hari pada 10–15 °C",
+     "10–14 hari pada 10–15 °C"
+    ],
+    "a": 1,
+    "e": "Perendaman benih padi sekitar 7–10 hari pada 10–15 °C. PERLU DICEK."
+   },
+   {
+    "q": "Yang termasuk keluarga gandum-ganduman adalah…",
+    "o": [
+     "Barli, gandum hitam, oat",
+     "Gandum hitam, kedelai, oat"
+    ],
+    "a": 0,
+    "e": "Kedelai termasuk kacang-kacangan, bukan gandum-ganduman."
+   },
+   {
+    "q": "Padi yang paling banyak ditanam di dunia adalah padi…",
+    "o": [
+     "Asia",
+     "Afrika",
+     "India",
+     "Eropa"
+    ],
+    "a": 0,
+    "e": "Padi Asia (Oryza sativa) adalah padi yang paling banyak ditanam."
    },
    {
     "q": "Dua kelompok utama padi Asia adalah…",
@@ -260,253 +105,376 @@
     "e": "Padi Asia terdiri atas Indica dan Japonica."
    },
    {
-    "q": "Kata Jepang untuk “rumah kaca” adalah…",
+    "q": "Beras (genmai) adalah…",
     "o": [
-     "おんしつ",
-     "どろ",
-     "にんじん",
-     "たんぼ"
-    ],
-    "a": 0,
-    "e": "rumah kaca = おんしつ（温室）.",
-    "src": "Kosakata pertanian"
-   },
-   {
-    "q": "Kata Jepang untuk “memasukkan” adalah…",
-    "o": [
-     "しめる",
-     "いれる",
-     "だす",
-     "のせる"
-    ],
-    "a": 1,
-    "e": "memasukkan = いれる."
-   },
-   {
-    "q": "Dengan bahan penutup yang sama, makin banyak lapisannya, efek menahan panasnya makin rendah.",
-    "o": [
-     "Benar",
-     "Salah"
-    ],
-    "a": 1,
-    "k": 1,
-    "e": "Salah. Makin banyak lapisan, makin tinggi efek menahan panas."
-   },
-   {
-    "q": "Bunga pada gambar adalah…",
-    "o": [
-     "Lili",
-     "Anyelir",
-     "Mawar"
-    ],
-    "a": 0,
-    "e": "Bunga lili berkelopak lebar yang melengkung ke belakang.",
-    "src": "GAMBAR hlm.8",
-    "g": "nogyo-16-10.webp",
-    "ga": "Bunga lili merah muda di kebun"
-   },
-   {
-    "q": "Ubi jalar bisa tumbuh baik meski tanahnya sedikit mengandung pupuk.",
-    "o": [
-     "Benar",
-     "Salah"
-    ],
-    "a": 0,
-    "e": "Ubi jalar tahan tanah kurang subur. Pupuk terlalu banyak malah membuat daun lebat tetapi umbi kecil.",
-    "src": "S7 no.12",
-    "k": 1
-   },
-   {
-    "q": "Kata Jepang untuk “memotong” adalah…",
-    "o": [
-     "おく",
-     "きる",
-     "とる",
-     "きをつける"
-    ],
-    "a": 1,
-    "e": "memotong = きる."
-   },
-   {
-    "q": "Tindakan nomor 2 pada gambar, yang menghilangkan tunas di ketiak daun, disebut pemangkasan…",
-    "o": [
-     "Tunas samping",
-     "Buah",
-     "Akar"
-    ],
-    "a": 0,
-    "e": "Pemangkasan tunas samping (わき芽かき) menghemat nutrisi untuk batang utama.",
-    "g": "nogyo-10-22.webp",
-    "ga": "Tanaman dengan lima tindakan perawatan bernomor 1 sampai 5"
-   },
-   {
-    "q": "Tanaman melepaskan uap air dari stoma di daun. Proses ini disebut transpirasi.",
-    "o": [
-     "Benar",
-     "Salah"
-    ],
-    "a": 0,
-    "k": 1,
-    "e": "Benar. Stoma adalah pori kecil di daun tempat uap air keluar dan gas masuk."
-   },
-   {
-    "q": "Kata Jepang untuk “kuning” adalah…",
-    "o": [
-     "あおい",
-     "みどり",
-     "きいろい",
-     "むらさき"
+     "Padi yang dimasak",
+     "Padi yang digiling halus",
+     "Padi yang kulit sekamnya dibuang",
+     "Padi yang baru dipanen"
     ],
     "a": 2,
-    "e": "kuning = きいろい."
+    "e": "Gabah yang sekamnya dibuang disebut beras pecah kulit."
    },
    {
-    "q": "Gambar ini menunjukkan…",
+    "q": "Bagian nomor 3 pada gambar, yang melindungi beras pecah kulit dan dibuang saat penggilingan awal, disebut…",
     "o": [
-     "Mulsa jerami padi",
-     "Mulsa plastik"
-    ],
-    "a": 1,
-    "e": "Permukaan tanah ditutup lembaran plastik yang berkilau.",
-    "src": "S4 no.41",
-    "g": "nogyo-11-41.webp",
-    "ga": "Bedengan ditutup plastik mulsa"
-   },
-   {
-    "q": "Kata Jepang untuk “jas hujan” adalah…",
-    "o": [
-     "カッパ",
-     "ぞうきん",
-     "くさ",
-     "のうか"
+     "Sekam (kulit padi)",
+     "Embrio",
+     "Endosperma"
     ],
     "a": 0,
-    "e": "jas hujan = カッパ.",
-    "src": "Kosakata pertanian"
+    "e": "Sekam dilepas dari gabah sehingga menjadi beras pecah kulit.",
+    "g": "nogyo-10-25.webp",
+    "ga": "Biji padi dengan tiga bagian bernomor 1 sampai 3"
    },
    {
-    "q": "Manakah keunggulan pembibitan?",
+    "q": "Benih padi yang sudah direndam dan siap tanam adalah nomor…",
     "o": [
-     "Di lahan sempit bibit bisa dibuat secara efisien",
-     "Bibit tidak bisa dilindungi dari penyakit dan hama",
-     "Bibit yang tidak sehat tetap tumbuh sama baik"
+     "Nomor 2 (tunas pendek)",
+     "Nomor 1 (belum bertunas)",
+     "Nomor 3 (tunas panjang)"
     ],
     "a": 0,
-    "e": "Bibit dirawat di satu tempat kecil, jadi lahan sempit terpakai efisien dan bibit mudah dilindungi dari penyakit dan hama."
+    "e": "Benih siap tanam baru bertunas pendek (sekitar 1 mm). Belum bertunas berarti belum siap, tunas panjang mudah patah.",
+    "g": "nogyo-10-27.webp",
+    "ga": "Tiga benih padi bernomor 1 sampai 3"
    },
    {
-    "q": "Mengapa tinggi pohon teh dibuat sekitar tinggi pinggang?",
+    "q": "Beras berbutir panjang dan ramping pada gambar adalah beras…",
     "o": [
-     "Untuk memudahkan perawatan",
-     "Untuk memudahkan pemanenan",
-     "Untuk memudahkan penyiraman"
+     "India (indica)",
+     "Japonica",
+     "Ketan"
     ],
-    "a": 1,
-    "e": "Pada tinggi pinggang, pucuk teh mudah dijangkau dan dipetik.",
-    "src": "S7 no.35"
+    "a": 0,
+    "e": "Beras indica berbutir panjang dan ramping. Japonica berbutir pendek dan bulat.",
+    "src": "GAMBAR hlm.6",
+    "g": "nogyo-16-01.webp",
+    "ga": "Beras berbutir panjang dalam wadah"
    },
    {
-    "q": "Benih padi direndam sekitar 7–10 hari dalam air bersuhu 10–15 °C.",
+    "q": "Beras berbutir pendek dan bulat pada gambar adalah beras…",
+    "o": [
+     "Japonica",
+     "India (indica)",
+     "Ketan hitam"
+    ],
+    "a": 0,
+    "e": "Japonica berbutir pendek, bulat, dan pulen. Ini beras umum di Jepang.",
+    "src": "GAMBAR hlm.6",
+    "g": "nogyo-16-02.webp",
+    "ga": "Beras berbutir pendek bulat"
+   },
+   {
+    "q": "Daun nomor 2 pada gambar berasal dari…",
+    "o": [
+     "Kesemek",
+     "Jenis sitrus",
+     "Anggur"
+    ],
+    "a": 0,
+    "e": "Kesemek berdaun lebar dan licin. Daunnya gugur saat musim dingin.",
+    "src": "GAMBAR hlm.7",
+    "g": "nogyo-16-07.webp",
+    "ga": "Tiga daun pohon buah bernomor 1 sampai 3"
+   },
+   {
+    "q": "Daun nomor 3 pada gambar berasal dari…",
+    "o": [
+     "Anggur",
+     "Kesemek",
+     "Jenis sitrus"
+    ],
+    "a": 0,
+    "e": "Daun anggur bergerigi dan berlekuk. Pohonnya menggugurkan daun.",
+    "src": "GAMBAR hlm.7",
+    "g": "nogyo-16-07.webp",
+    "ga": "Tiga daun pohon buah bernomor 1 sampai 3"
+   },
+   {
+    "q": "Penyakit pada daun padi di gambar adalah…",
+    "o": [
+     "Blas",
+     "Hawar daun bakteri",
+     "Karat daun"
+    ],
+    "a": 0,
+    "e": "Penyakit blas menimbulkan bercak berbentuk belah ketupat dengan tepi cokelat.",
+    "src": "GAMBAR hlm.26",
+    "g": "nogyo-16-11.webp",
+    "ga": "Bercak cokelat pada daun padi"
+   },
+   {
+    "q": "Akar tanaman menyerap air dan unsur hara dari dalam tanah.",
     "o": [
      "Benar",
      "Salah"
     ],
     "a": 0,
     "k": 1,
-    "e": "Benar. Perendaman benih (浸種) memberi air pada benih sebelum disemai. PERLU DICEK suhu dan lamanya."
+    "e": "Benar. Akar menyerap air dan unsur hara yang terlarut di tanah."
    },
    {
-    "q": "Dengan fasilitas budidaya dan bahan penutup, satu jenis sayuran bisa dipanen hampir sepanjang tahun. Cara ini disebut…",
+    "q": "Tanah dengan kandungan tanah liat 25,0–37,5% termasuk jenis…",
     "o": [
-     "Budidaya sayuran per periode",
-     "Budidaya sayuran sepanjang tahun",
-     "Budidaya sayuran semusim"
+     "Pasir",
+     "Geluh (壌土)",
+     "Liat"
     ],
     "a": 1,
-    "e": "Budidaya sepanjang tahun (周年栽培, shuunen saibai) memakai fasilitas dan bahan penutup supaya panen tidak bergantung pada musim."
+    "e": "Menurut klasifikasi tekstur Jepang, kandungan liat 25,0–37,5% adalah geluh (壌土). PERLU DICEK istilah Indonesianya."
    },
    {
-    "q": "Sehari sebelum penyemaian, benih dihangatkan pada suhu 30–32 °C untuk mendorong pertunasan.",
+    "q": "Tanah yang tersebar di dataran tinggi dan berasal dari abu gunung berapi adalah…",
+    "o": [
+     "Tanah glei",
+     "Tanah andosol",
+     "Tanah lahan rendah abu-abu"
+    ],
+    "a": 1,
+    "e": "Tanah andosol (黒ボク土) terbentuk dari abu vulkanik."
+   },
+   {
+    "q": "Manakah ciri tanah berstruktur remah yang benar?",
+    "o": [
+     "Tidak ada sela-sela di dalam tanah",
+     "Mampu menahan nutrisi dan air serta ada sela udara",
+     "Tanaman sulit tumbuh karena airnya cepat habis"
+    ],
+    "a": 1,
+    "e": "Struktur remah punya sela udara dan mampu menahan air dan nutrisi, jadi baik untuk tanaman."
+   },
+   {
+    "q": "Kesuburan tanah berarti produktivitas tanah secara menyeluruh.",
     "o": [
      "Benar",
      "Salah"
     ],
     "a": 0,
     "k": 1,
-    "e": "Benar. Penghangatan (催芽) membuat benih bertunas serempak. PERLU DICEK."
+    "e": "Benar. Kesuburan tanah mencakup sifat fisik, kimia, dan biologi tanah."
    },
    {
-    "q": "Mesin pada gambar adalah…",
+    "q": "Pembajakan tanah adalah cara untuk memperbaiki sifat kimia tanah.",
     "o": [
-     "Pemanen dan perontok padi",
-     "Pemanen sayuran",
-     "Pengering padi"
-    ],
-    "a": 0,
-    "e": "Combine memanen dan merontokkan padi sekaligus.",
-    "src": "S4 no.26",
-    "g": "nogyo-11-26.webp",
-    "ga": "Mesin pemanen padi di sawah"
-   },
-   {
-    "q": "Berikut faktor yang membantu diferensiasi pucuk bunga, KECUALI…",
-    "o": [
-     "Mengurangi efek pupuk nitrogen",
-     "Memangkas banyak ranting",
-     "Menghindari buah yang berlebihan",
-     "Sedikit mengurangi kadar air tanah"
+     "Benar",
+     "Salah"
     ],
     "a": 1,
-    "e": "Pemangkasan ranting berat memicu pertumbuhan daun baru dan justru menghambat pembentukan kuncup bunga.",
-    "src": "S9 no.40"
+    "k": 1,
+    "e": "Salah. Pembajakan memperbaiki sifat fisik tanah (gembur, ada sela udara). Sifat kimia diperbaiki dengan kapur atau pupuk."
    },
    {
-    "q": "Kata Jepang untuk “melubangi” adalah…",
+    "q": "Tanah yang pH-nya di bawah 7 disebut tanah…",
     "o": [
-     "あなをあける",
-     "かたづける",
-     "ざんぎょう",
-     "おさえる"
+     "Asam",
+     "Alkali",
+     "Glei"
     ],
     "a": 0,
-    "e": "melubangi = あなをあける（穴を開ける）.",
-    "src": "Kosakata pertanian"
+    "e": "pH di bawah 7 berarti asam, di atas 7 berarti alkali."
    },
    {
-    "q": "Mesin pada gambar adalah…",
+    "q": "Tanah dengan pH 6,6–7,0 cocok untuk tanaman…",
     "o": [
-     "Manure spreader (penebar pupuk kandang)",
-     "Lime sower",
-     "Combine"
+     "Terong",
+     "Bayam",
+     "Ubi jalar"
+    ],
+    "a": 1,
+    "e": "Bayam menyukai tanah mendekati netral. Ubi jalar tahan tanah lebih asam. PERLU DICEK."
+   },
+   {
+    "q": "Mulsa yang paling besar efeknya menaikkan suhu tanah adalah mulsa…",
+    "o": [
+     "Putih",
+     "Hitam",
+     "Bening"
+    ],
+    "a": 2,
+    "e": "Mulsa bening meneruskan cahaya, jadi tanah paling hangat. Hitam dan putih lebih banyak menahan cahaya dan juga menekan gulma. PERLU DICEK."
+   },
+   {
+    "q": "Tiga unsur utama dalam pupuk adalah…",
+    "o": [
+     "Natrium, kalium, fosfor",
+     "Nitrogen, kalsium, fosfor",
+     "Nitrogen, fosfor, kalium"
+    ],
+    "a": 2,
+    "e": "Tiga unsur utama pupuk (NPK): nitrogen (N), fosfor (P), dan kalium (K)."
+   },
+   {
+    "q": "Efeknya muncul langsung setelah pemupukan dan bertahan sekitar 30 hari. Ini ciri pupuk…",
+    "o": [
+     "Bekerja cepat",
+     "Bekerja lambat",
+     "Lepas lambat"
     ],
     "a": 0,
-    "e": "Manure spreader menebar pupuk kandang atau kompos dalam jumlah banyak.",
-    "src": "GAMBAR hlm.16",
-    "g": "nogyo-14-15.webp",
-    "ga": "Mesin hijau penebar pupuk kandang"
+    "e": "Pupuk bekerja cepat langsung diserap tanaman tetapi cepat habis. PERLU DICEK lamanya."
    },
    {
-    "q": "Silase adalah pakan yang dibuat dari rumput, padi, atau jagung yang difermentasi dalam keadaan tertutup tanpa oksigen.",
+    "q": "Pupuk dasar adalah pupuk yang diberikan setelah penanaman.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Pupuk dasar (元肥) diberikan sebelum atau saat tanam. Pupuk yang diberikan setelah tanam disebut pupuk susulan."
+   },
+   {
+    "q": "Ada 4 kantong pupuk, masing-masing 25 kg, dengan rasio NPK 11-6-8. Berapa kg nitrogen dalam keempat kantong itu?",
+    "o": [
+     "11 kg",
+     "21 kg",
+     "38 kg"
+    ],
+    "a": 0,
+    "e": "Total 4 × 25 = 100 kg. Nitrogen 11% dari 100 kg = 11 kg."
+   },
+   {
+    "q": "Di lahan dengan air tanah yang tinggi, bedengan dibuat rendah.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Air tanah tinggi membuat bedengan dibuat tinggi supaya akar tidak terendam."
+   },
+   {
+    "q": "Bensin boleh disimpan di tangki polietilen yang dibuat untuk minyak tanah.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Bensin mudah terbakar dan harus disimpan di wadah khusus bahan bakar bensin yang memenuhi aturan."
+   },
+   {
+    "q": "Pupuk yang diberikan sekitar 15–25 hari sebelum malai keluar untuk mendorong pembentukan bulir disebut…",
+    "o": [
+     "Pupuk susulan (pupuk malai)",
+     "Pupuk dasar",
+     "Pupuk akhir"
+    ],
+    "a": 0,
+    "e": "Pupuk malai (穂肥) adalah pupuk susulan menjelang malai keluar. PERLU DICEK."
+   },
+   {
+    "q": "Penanganan membran dan mulsa bekas yang benar adalah…",
+    "o": [
+     "Dibakar",
+     "Dibuang ke sungai",
+     "Diserahkan kepada pihak yang berwenang mengolah"
+    ],
+    "a": 2,
+    "e": "Plastik bekas tidak boleh dibakar atau dibuang sembarangan. Serahkan ke tempat pengolahan limbah yang berwenang. PERLU DICEK."
+   },
+   {
+    "q": "Mengatur suhu tanah dan memperbaiki lingkungan tumbuh adalah fungsi…",
+    "o": [
+     "Mulsa",
+     "Rumah kaca",
+     "Seeder"
+    ],
+    "a": 0,
+    "e": "Mulsa menutupi tanah sehingga suhu, kelembapan, dan gulma terkendali."
+   },
+   {
+    "q": "Budidaya terowongan adalah metode menutup bedengan dengan bahan penutup berbentuk terowongan.",
     "o": [
      "Benar",
      "Salah"
     ],
     "a": 0,
     "k": 1,
-    "e": "Benar. Fermentasi tanpa oksigen mengawetkan pakan ternak."
+    "e": "Benar. Terowongan menjaga suhu dan melindungi tanaman."
    },
    {
-    "q": "Alat angkut pada gambar adalah…",
+    "q": "Menanam dengan larutan nutrisi tanpa tanah disebut…",
     "o": [
-     "Monorel",
-     "Kereta pengangkut",
-     "Traktor"
+     "Tanam pindah",
+     "Tanam langsung",
+     "Hidroponik"
+    ],
+    "a": 2,
+    "e": "Hidroponik (水耕栽培) menumbuhkan tanaman di air berisi nutrisi."
+   },
+   {
+    "q": "Jika kadar air tanah berlebihan, tanaman melayu dan kekurangan nutrisi.",
+    "o": [
+     "Benar",
+     "Salah"
     ],
     "a": 0,
-    "e": "Monorel berjalan di satu rel sehingga aman dan mudah dipakai di kebun buah miring.",
-    "src": "GAMBAR hlm.19",
-    "g": "nogyo-14-17.webp",
-    "ga": "Pekerja di atas rel tunggal di kebun buah"
+    "k": 1,
+    "e": "Benar. Akar kekurangan oksigen sehingga sulit menyerap air dan nutrisi. PERLU DICEK."
+   },
+   {
+    "q": "Satu kantong pupuk berisi 20 kg dengan tulisan “10-8-8”. Berapa kg fosfor di dalamnya?",
+    "o": [
+     "1,4 kg",
+     "1,6 kg",
+     "2 kg",
+     "1,8 kg"
+    ],
+    "a": 1,
+    "e": "Angka kedua = fosfor 8%. 20 kg × 8% = 1,6 kg."
+   },
+   {
+    "q": "Tulisan “10-8-8” pada pupuk buatan berarti…",
+    "o": [
+     "Nitrogen 10%, fosfor 8%, kalium 8%",
+     "Fosfor 10%, nitrogen 8%, kalium 8%",
+     "Kalium 10%, nitrogen 8%, fosfor 8%"
+    ],
+    "a": 0,
+    "e": "Urutannya selalu nitrogen (N), fosfor (P), kalium (K)."
+   },
+   {
+    "q": "Satu kantong pupuk berisi 50 kg bertulisan “10-8-8”. Berapa kg kalium di dalamnya?",
+    "o": [
+     "5 kg",
+     "4 kg",
+     "4,8 kg"
+    ],
+    "a": 1,
+    "e": "Angka ketiga = kalium 8%. 50 kg × 8% = 4 kg."
+   },
+   {
+    "q": "Satu kantong pupuk berisi 20 kg bertulisan “10-8-8”. Berapa kg nitrogen di dalamnya?",
+    "o": [
+     "1 kg",
+     "2 kg",
+     "8 kg"
+    ],
+    "a": 1,
+    "e": "Angka pertama = nitrogen 10%. 20 kg × 10% = 2 kg."
+   },
+   {
+    "q": "Mulsa hitam terutama berfungsi untuk…",
+    "o": [
+     "Menaikkan suhu tanah paling tinggi",
+     "Mencegah gulma",
+     "Menambah cahaya ke tanah"
+    ],
+    "a": 1,
+    "e": "Mulsa hitam menghalangi cahaya sehingga gulma sulit tumbuh."
+   },
+   {
+    "q": "Manakah yang BUKAN manfaat pemulsaan?",
+    "o": [
+     "Mengatur suhu tanah",
+     "Mencegah gulma tumbuh",
+     "Mencegah penyakit dan hama",
+     "Mencegah tanaman membusuk"
+    ],
+    "a": 3,
+    "e": "Mulsa tidak mencegah tanaman membusuk. Mulsa mengatur suhu dan kelembapan tanah serta menekan gulma. PERLU DICEK."
    }
   ]
  ]
