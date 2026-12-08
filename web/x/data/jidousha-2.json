@@ -1,0 +1,510 @@
+{
+ "n": "Paket 2",
+ "bidang": "jidousha",
+ "s": [
+  [
+   {
+    "q": "Gejala yang BUKAN disebabkan oleh masalah kopling manual adalah:",
+    "o": [
+     "Perpindahan gigi transmisi tidak lancar",
+     "Setir (steering wheel) bergetar",
+     "Mobil melompat kasar saat pedal kopling dilepas"
+    ],
+    "a": 1,
+    "e": "Setir bergetar bukan gejala khas masalah kopling, melainkan masalah lain (mis. ban/suspensi). PERLU DICEK.",
+    "src": "PDF3/PDF6 no.16",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Tentang alat pemanas awal (preheating) mesin diesel, pernyataan yang benar adalah:",
+    "o": [
+     "Air heater untuk mobil kecil, glow plug untuk mobil besar",
+     "Intake air heater menghangatkan udara masuk sesuai suhu udara saat start",
+     "Glow plug hanya ada satu jenis standar saja"
+    ],
+    "a": 1,
+    "e": "Intake air heater menghangatkan udara yang masuk sesuai suhu udara isap saat mesin distart. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.14",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Tentang cara kerja thermostat, pernyataan yang benar adalah:",
+    "o": [
+     "Tekanan di dalam radiator mengatur jumlah air pendingin yang mengalir",
+     "Thermostat mengatur jumlah air ke radiator agar air pendingin tetap pada suhu yang tepat",
+     "Saat suhu air pendingin rendah, saluran ke radiator dibuka"
+    ],
+    "a": 1,
+    "e": "Thermostat mengatur aliran air ke radiator supaya suhu air pendingin tetap pada suhu kerja yang tepat. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.9",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Nama bagian A pada gambar suspensi depan adalah:",
+    "o": [
+     "Strut bar",
+     "Shock absorber",
+     "Stabilizer"
+    ],
+    "a": 1,
+    "e": "Bagian A pada gambar adalah shock absorber (peredam kejut). PERLU DICEK.",
+    "src": "PDF3/PDF6 no.17",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Pola tapak ban tipe rib yang benar sesuai gambar adalah:",
+    "o": [
+     "Pola 1",
+     "Pola 2",
+     "Pola 3"
+    ],
+    "a": 0,
+    "e": "Pola tapak tipe rib sesuai gambar adalah pola 1 (alur lurus memanjang). PERLU DICEK.",
+    "src": "PDF3/PDF6 no.22",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Komponen yang BUKAN suku cadang yang diganti berkala (bukan berdasar jadwal tetap, melainkan kondisi pakai) adalah:",
+    "o": [
+     "Oli mesin",
+     "Brake pad",
+     "Timing belt"
+    ],
+    "a": 1,
+    "e": "Brake pad diganti berdasarkan tingkat keausan, bukan jadwal waktu tetap seperti oli mesin dan timing belt. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.30",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Penyebab starter motor tidak berputar yang benar adalah:",
+    "o": [
+     "Air cleaner tersumbat",
+     "Ring piston aus",
+     "Relay starter rusak"
+    ],
+    "a": 2,
+    "e": "Relay starter yang rusak membuat arus tidak sampai ke starter motor sehingga tidak berputar. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.13",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Tugas 3 (ukur diameter luar valve stem pakai micrometer) — titik yang tepat untuk mengukur diameter valve stem adalah…",
+    "o": [
+     "Di bagian ujung batang, dekat kepala katup.",
+     "Di bagian tengah batang, dekat area dudukan seal/keeper."
+    ],
+    "a": 1,
+    "e": "Benar menurut contoh sumber: titik ukur yang ditandai berada di bagian tengah batang katup, dekat area dudukan seal/keeper, bukan di ujung dekat kepala katup. PERLU DICEK. (Soal praktik dipakai ulang dari Paket 1 karena sumber praktik hanya PDF5, 9 soal total.)",
+    "src": "PDF5 soal 3-2",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Pernyataan yang benar tentang minyak rem adalah:",
+    "o": [
+     "Minyak rem mengalami penurunan kualitas (degradasi) seiring waktu",
+     "Kekurangan minyak rem boleh ditambal dengan oli gigi",
+     "Minyak rem diisi lebih banyak dari takaran standar"
+    ],
+    "a": 0,
+    "e": "Minyak rem terdegradasi seiring waktu pemakaian sehingga harus diganti berkala. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.26",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Sifat yang WAJIB dimiliki minyak rem adalah:",
+    "o": [
+     "Mudah vapor lock",
+     "Tidak membuat logam berkarat/korosi",
+     "Daya serap air (higroskopis) tinggi"
+    ],
+    "a": 1,
+    "e": "Minyak rem harus tidak menyebabkan korosi pada komponen logam sistem rem. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.25",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Hal yang BENAR tentang pemasangan/pelepasan starter motor adalah:",
+    "o": [
+     "Kerja dilakukan dengan terminal baterai masih terhubung",
+     "Pemasangan yang tidak pas ke mesin bisa merusak housing starter",
+     "Terminal boleh diolesi grease atau anti karat"
+    ],
+    "a": 1,
+    "e": "Pemasangan starter yang tidak pas ke mesin bisa menyebabkan housing starter pecah/rusak. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.12",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Tugas 1 (bongkar-pasang cylinder head) — saat melepas cylinder head bolt, hal yang perlu diperhatikan adalah…",
+    "o": [
+     "Baut cylinder head ada yang berbeda panjang/diameternya, jadi posisinya harus dicatat/diperhatikan agar tidak tertukar saat dipasang kembali.",
+     "Gasket cylinder head tidak akan diganti lagi, jadi tidak perlu diperhatikan saat melepasnya."
+    ],
+    "a": 0,
+    "e": "Benar: baut cylinder head sering berbeda panjang/diameter antar posisi, jadi posisinya wajib dicatat. PERLU DICEK. (Soal praktik dipakai ulang dari Paket 1 karena sumber praktik hanya PDF5, 9 soal total.)",
+    "src": "PDF5 soal 1-1",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Tentang plunger pada pompa injeksi tipe baris (inline), pernyataan yang benar adalah:",
+    "o": [
+     "Membuat semprotan bahan bakar lebih tajam",
+     "Mengatur naik turunnya jumlah bahan bakar",
+     "Mengukur dan menekan bahan bakar bertekanan tinggi"
+    ],
+    "a": 2,
+    "e": "Plunger mengukur jumlah bahan bakar lalu menekannya bertekanan tinggi ke injektor. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.10",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Hal yang benar tentang perakitan wheel cylinder adalah:",
+    "o": [
+     "Piston cup dan boots tidak perlu diganti bila tidak rusak",
+     "Posisi depan-belakang atau kiri-kanan tidak boleh tertukar",
+     "Grease tidak perlu diberikan sama sekali"
+    ],
+    "a": 1,
+    "e": "Posisi pemasangan piston cup/boots wheel cylinder (depan-belakang, kiri-kanan) tidak boleh tertukar. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.27",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Nama bagian A pada gambar leaf spring adalah:",
+    "o": [
+     "Spring pin",
+     "Bump stopper",
+     "Shackle"
+    ],
+    "a": 2,
+    "e": "Bagian A pada gambar adalah shackle, penghubung ujung per daun ke rangka. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.18",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Tugas 3 (ukur diameter luar valve stem pakai micrometer) — alat yang tepat untuk mengukur diameter luar valve stem adalah…",
+    "o": [
+     "Jangka sorong (vernier caliper).",
+     "Mikrometer (micrometer)."
+    ],
+    "a": 1,
+    "e": "Benar: untuk ketelitian tinggi pada diameter kecil seperti valve stem, dipakai mikrometer, bukan jangka sorong. PERLU DICEK. (Soal praktik dipakai ulang dari Paket 1 karena sumber praktik hanya PDF5, 9 soal total.)",
+    "src": "PDF5 soal 3-1",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Penyebab suara aneh dari mesin yang benar adalah:",
+    "o": [
+     "Sensor suhu air rusak",
+     "Sensor posisi pedal gas rusak",
+     "Celah katup (valve clearance) tidak tepat"
+    ],
+    "a": 2,
+    "e": "Celah katup yang tidak tepat menimbulkan suara berisik dari mesin. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.7",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Hal yang benar tentang perawatan brake drum adalah:",
+    "o": [
+     "Goresan di dalam drum sekecil apa pun tidak perlu diperbaiki/diganti",
+     "Diameter dalam drum yang melebihi batas boleh dipakai terus asal mulus",
+     "Saat permukaan drum dibubut/diganti, sepatu rem dan lining juga diganti"
+    ],
+    "a": 2,
+    "e": "Saat permukaan brake drum dibubut atau diganti, sepatu rem dan lining-nya juga wajib ikut diganti. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.28",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Pada mekanisme steering linkage, simbol yang menunjukkan tie-rod end adalah:",
+    "o": [
+     "A",
+     "B",
+     "C"
+    ],
+    "a": 0,
+    "e": "Pada gambar, tie-rod end ditunjukkan oleh simbol A. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.21",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Warna gas buang mesin dalam kondisi baik adalah:",
+    "o": [
+     "Putih",
+     "Hitam",
+     "Tidak berwarna (bening)"
+    ],
+    "a": 2,
+    "e": "Gas buang mesin yang sehat tidak berwarna/bening. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.8",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Tugas 2 (ukur tegangan terminal baterai 12V pakai circuit tester) — posisi function switch yang tepat untuk mengukur tegangan terminal baterai adalah…",
+    "o": [
+     "DCV (pengukuran tegangan arus searah).",
+     "DCmA (pengukuran arus searah dalam miliampere)."
+    ],
+    "a": 0,
+    "e": "Benar: mengukur tegangan baterai memakai posisi DCV, bukan DCmA (posisi arus). PERLU DICEK. (Soal praktik dipakai ulang dari Paket 1 karena sumber praktik hanya PDF5, 9 soal total.)",
+    "src": "PDF5 soal 2-2",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Tugas 1 (bongkar-pasang cylinder head) — saat memasang kembali cylinder head bolt, hal yang perlu diperhatikan adalah…",
+    "o": [
+     "Ulir (bagian berulir) cylinder head bolt diolesi sedikit oli sebelum dipasang.",
+     "Lubang baut di cylinder block yang masih ada genangan air pendingin/oli boleh langsung dipasangi baut tanpa dibersihkan."
+    ],
+    "a": 0,
+    "e": "Benar: ulir baut cylinder head diolesi tipis oli sebelum dipasang, dan lubang baut harus dibersihkan dulu dari genangan cairan. PERLU DICEK. (Soal praktik dipakai ulang dari Paket 1 karena sumber praktik hanya PDF5, 9 soal total.)",
+    "src": "PDF5 soal 1-2",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Bila lampu peringatan berbentuk kaleng oli (seperti gambar) menyala di dasbor, kemungkinan ada kelainan pada:",
+    "o": [
+     "Sistem pengisian (charging)",
+     "Tekanan oli",
+     "Sistem kontrol elektronik mesin"
+    ],
+    "a": 1,
+    "e": "Lampu peringatan bergambar kaleng oli menandakan kelainan pada tekanan oli mesin. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.29",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Tentang cara kerja power cylinder pada power steering, pernyataan yang benar adalah:",
+    "o": [
+     "Bagian yang menghasilkan tenaga dorong",
+     "Bagian yang membuka-tutup aliran oli ke bagian kerja",
+     "Bagian yang menghasilkan tekanan oli"
+    ],
+    "a": 0,
+    "e": "Power cylinder adalah bagian yang menghasilkan tenaga dorong untuk membantu kemudi. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.19",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Tentang ring piston, pernyataan yang benar adalah:",
+    "o": [
+     "Oil ring mengikis oli berlebih sambil menjaga kerapatan ruang bakar",
+     "Keausan compression ring menyebabkan kompresi dan pembakaran jadi tidak rapat",
+     "Oil ring yang aus menyebabkan oli turun ke ruang bakar saat langkah isap"
+    ],
+    "a": 1,
+    "e": "Compression ring yang aus membuat ruang bakar tidak rapat saat kompresi dan pembakaran. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.3",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Tugas 2 (ukur tegangan terminal baterai 12V pakai circuit tester) — persiapan pengukuran yang benar adalah…",
+    "o": [
+     "Probe (kabel pengukur) warna merah dipasang di terminal pengukuran berlabel \"+\".",
+     "Probe (kabel pengukur) warna merah dipasang di terminal pengukuran berlabel \"-\"."
+    ],
+    "a": 0,
+    "e": "Benar: probe merah selalu dipasang ke terminal \"+\" (positif) alat ukur. PERLU DICEK. (Soal praktik dipakai ulang dari Paket 1 karena sumber praktik hanya PDF5, 9 soal total.)",
+    "src": "PDF5 soal 2-1",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Tentang elemen air cleaner, pernyataan yang benar adalah:",
+    "o": [
+     "Dilepas, lalu kotoran/sumbatan diperiksa secara visual",
+     "Cukup dibersihkan saja, tidak perlu diganti",
+     "Dicuci dengan air"
+    ],
+    "a": 0,
+    "e": "Elemen air cleaner dilepas lalu diperiksa visual untuk kotoran/sumbatan, bukan dicuci air. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.11",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Pemeriksaan gerak bebas (play) setir yang benar dilakukan saat:",
+    "o": [
+     "Roda depan posisi lurus ke depan",
+     "Roda depan menghadap kanan",
+     "Roda depan menghadap kiri"
+    ],
+    "a": 0,
+    "e": "Gerak bebas setir diperiksa saat roda depan dalam posisi lurus ke depan. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.20",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Dari hasil ukur keolengan camshaft pakai dial gauge di atas V-block, nilai bengkok sebenarnya adalah:",
+    "o": [
+     "1/2 dari bacaan keolengan",
+     "2 kali bacaan keolengan",
+     "Sama dengan bacaan keolengan"
+    ],
+    "a": 0,
+    "e": "Saat poros ditumpu di kedua ujung (V-block), bacaan dial gauge adalah dua kali nilai bengkok sebenarnya, jadi bengkok sebenarnya = 1/2 bacaan. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.5",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Pengelompokan motor bensin menurut cara penyalaan, yang benar adalah:",
+    "o": [
+     "Pengapian busi (spark ignition)",
+     "Penyalaan tekanan (compression ignition)",
+     "Penyalaan sendiri (self ignition)"
+    ],
+    "a": 0,
+    "e": "Motor bensin digolongkan sebagai mesin pengapian busi (spark ignition). PERLU DICEK.",
+    "src": "PDF3/PDF6 no.1",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Penyebab keausan di bagian tengah tapak ban adalah:",
+    "o": [
+     "Tekanan angin kurang",
+     "Tekanan angin berlebih",
+     "Toe-in berlebih"
+    ],
+    "a": 1,
+    "e": "Tekanan angin ban yang berlebihan membuat bagian tengah tapak lebih cepat aus. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.23",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Pemeriksaan flywheel dengan dial gauge seperti pada gambar adalah pemeriksaan:",
+    "o": [
+     "Keolengan (runout)",
+     "Keausan (wear)",
+     "Keretakan (crack)"
+    ],
+    "a": 0,
+    "e": "Dial gauge pada flywheel dipakai untuk memeriksa keolengan (runout). PERLU DICEK.",
+    "src": "PDF3/PDF6 no.4",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Cara mengencangkan mur roda yang benar adalah:",
+    "o": [
+     "Terakhir dikencangkan dengan torque wrench sesuai torsi yang ditentukan",
+     "Dikencangkan lebih kuat dari nilai standar agar tidak kendur",
+     "Tidak perlu dikencangkan ulang setelah pemasangan"
+    ],
+    "a": 0,
+    "e": "Pengencangan akhir mur roda wajib dengan torque wrench sesuai torsi yang ditentukan. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.24",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Tugas 3 (ukur diameter luar valve stem pakai micrometer) — hasil baca mikrometer pada contoh gambar yang benar adalah…",
+    "o": [
+     "5,85 mm",
+     "5,35 mm"
+    ],
+    "a": 0,
+    "e": "Benar menurut contoh sumber: 5,85 mm. Catatan sumber: nilai ini cuma contoh format bacaan skala, bukan ukuran valve stem yang sebenarnya. PERLU DICEK. (Soal praktik dipakai ulang dari Paket 1 karena sumber praktik hanya PDF5, 9 soal total.)",
+    "src": "PDF5 soal 3-3",
+    "k": 1,
+    "kat": "praktik",
+    "g": "jidousha-micrometer.webp",
+    "ga": "Foto close-up skala mikrometer; angka contoh, bukan ukuran valve stem sebenarnya"
+   },
+   {
+    "q": "Tugas 1 (bongkar-pasang cylinder head) — urutan mengencangkan baut cylinder head yang benar mengikuti prinsip…",
+    "o": [
+     "Dikencangkan bertahap dari baut yang paling dekat ke tengah (pusat) menuju keluar secara menyilang, bukan asal urut nomor baut.",
+     "Dikencangkan langsung penuh satu per satu mengikuti urutan nomor baut dari 1 sampai selesai, baut mana pun yang pertama ditemukan."
+    ],
+    "a": 0,
+    "e": "Benar secara prinsip umum perakitan mesin: baut cylinder head dikencangkan bertahap dari tengah menyilang ke luar supaya tekanan merata pada gasket, bukan asal urut nomor. Sumber menunjukkan 2 pola penomoran berbeda tanpa kunci jawaban tercetak jelas — PERLU DICEK WAJIB urutan angka pastinya ke praktisi mekanik. (Soal praktik dipakai ulang dari Paket 1 karena sumber praktik hanya PDF5, 9 soal total.)",
+    "src": "PDF5 soal 1-3",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Tentang cara kerja kopling manual, pernyataan yang benar adalah:",
+    "o": [
+     "Meneruskan tenaga mesin ke transmisi",
+     "Memperlambat atau menghentikan mobil",
+     "Mengurangi getaran dan kejutan dari jalan"
+    ],
+    "a": 0,
+    "e": "Kopling manual meneruskan (dan memutus) tenaga mesin ke transmisi. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.15",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Tugas 2 (ukur tegangan terminal baterai 12V pakai circuit tester) — nilai pengukuran tegangan terminal baterai yang benar adalah…",
+    "o": [
+     "12 V",
+     "10 V"
+    ],
+    "a": 0,
+    "e": "Benar: baterai 12V dalam kondisi normal menunjukkan tegangan sekitar 12V. Catatan sumber: pada contoh gambar, jarum sengaja digambar menunjuk 0V karena ini cuma ilustrasi format soal, bukan hasil ukur sungguhan. PERLU DICEK. (Soal praktik dipakai ulang dari Paket 1 karena sumber praktik hanya PDF5, 9 soal total.)",
+    "src": "PDF5 soal 2-3",
+    "k": 1,
+    "kat": "praktik",
+    "g": "jidousha-multimeter.webp",
+    "ga": "Foto multimeter analog (penguji sirkuit); jarum pada contoh ini sengaja menunjuk 0V karena hanya ilustrasi format soal"
+   },
+   {
+    "q": "Bagian A pada gambar katup adalah:",
+    "o": [
+     "Kepala katup (valve head)",
+     "Permukaan katup (valve face)",
+     "Batang katup (valve stem)"
+    ],
+    "a": 2,
+    "e": "Panah pada gambar menunjuk batang panjang katup, yaitu valve stem. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.2",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Penyebab mesin tidak bisa start yang benar adalah:",
+    "o": [
+     "Fuel filter tersumbat",
+     "Sensor O2 rusak",
+     "Sensor knock rusak"
+    ],
+    "a": 0,
+    "e": "Fuel filter tersumbat menghambat aliran bahan bakar sehingga mesin tidak bisa start. PERLU DICEK.",
+    "src": "PDF3/PDF6 no.6",
+    "k": 1,
+    "kat": "teori"
+   }
+  ]
+ ]
+}
