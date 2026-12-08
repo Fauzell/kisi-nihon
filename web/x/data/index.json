@@ -334,5 +334,13 @@
   "on": 1,
   "menit": 20,
   "jumlah": 20
+ },
+ {
+  "n": "Paket Resmi (Teori + Praktik)",
+  "file": "koukuu-resmi-1.json",
+  "bidang": "koukuu",
+  "on": 1,
+  "menit": 75,
+  "jumlah": 45
  }
 ]
