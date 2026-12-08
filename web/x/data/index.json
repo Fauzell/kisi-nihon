@@ -373,5 +373,23 @@
 "bidang": "inshoku",
 "kat": "praktik",
 "menit": 24
+},
+{
+"n": "Paket 7",
+"on": 1,
+"jumlah": 6,
+"file": "inshoku-teori-7.json",
+"bidang": "inshoku",
+"kat": "teori",
+"menit": 6
+},
+{
+"n": "Paket 2",
+"on": 1,
+"jumlah": 9,
+"file": "inshoku-praktik-2.json",
+"bidang": "inshoku",
+"kat": "praktik",
+"menit": 9
 }
 ]
