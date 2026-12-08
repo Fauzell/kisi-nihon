@@ -2080,7 +2080,7 @@ body.ovl-open{overflow:hidden}
   var AK_BIDANG = { 'jft': 'JFT', 'ssw:koukuu': '航空', 'ssw:jidousha': '自動車整備', 'ssw:chikusan': '畜産', 'ssw:shukuhaku': '宿泊', 'ssw:nogyo': '農業', 'ssw:inshoku': '飲食料品製造業', 'ssw:truk': '自動車運送業', 'ssw:kaigo': '介護', 'ssw:manufaktur': '工業製品製造業' };
   var AK_NAMA = { 'jft': 'JFT-Basic A2', 'ssw:koukuu': 'Penerbangan', 'ssw:jidousha': 'Perawatan Mobil', 'ssw:chikusan': 'Peternakan', 'ssw:shukuhaku': 'Akomodasi', 'ssw:nogyo': 'Pertanian', 'ssw:inshoku': 'Pengolahan Makanan', 'ssw:truk': 'Angkutan Truk', 'ssw:kaigo': 'Perawatan Lansia', 'ssw:manufaktur': 'Manufaktur' };
   /* bidang SSW yang sudah punya paket latihan ujian di Simulasi (x/data/index.json "bidang"): baris bidangnya di Akses kamu membuka paket itu bagi pemilik akses */
-  var VK_SSW_UJIAN = { '農業': 'x/?b=nogyo', '介護': 'x/?b=kaigo', '飲食料品製造業': 'x/?b=inshoku' };
+  var VK_SSW_UJIAN = { '農業': 'x/?b=nogyo', '介護': 'x/?b=kaigo', '飲食料品製造業': 'x/?b=inshoku', '航空': 'x/?b=koukuu' };
   function akList(){ return window.KISI_PROTOTIPE || !window.kisiAkun ? [] : kisiAkun.aksesLokal(); }
   function akPaint(){
     var own = akList(), tk = document.getElementById('vk-terkunci'), al = document.getElementById('vk-akses-list');

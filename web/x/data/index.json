@@ -294,5 +294,13 @@
   "bidang": "nogyo",
   "menit": 25,
   "locked": 1
+ },
+ {
+  "n": "Paket 1",
+  "file": "koukuu-1.json",
+  "bidang": "koukuu",
+  "on": 1,
+  "menit": 20,
+  "jumlah": 20
  }
 ]
