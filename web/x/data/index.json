@@ -334,5 +334,37 @@
   "on": 1,
   "menit": 20,
   "jumlah": 20
+ },
+ {
+  "n": "Paket Resmi 1 (Teori + Praktik)",
+  "file": "koukuu-resmi-1.json",
+  "bidang": "koukuu",
+  "on": 1,
+  "menit": 75,
+  "jumlah": 45
+ },
+ {
+  "n": "Paket Resmi 2 (Teori + Praktik)",
+  "file": "koukuu-resmi-2.json",
+  "bidang": "koukuu",
+  "on": 1,
+  "menit": 75,
+  "jumlah": 45
+ },
+ {
+  "n": "Paket Resmi 3 (Teori + Praktik)",
+  "file": "koukuu-resmi-3.json",
+  "bidang": "koukuu",
+  "on": 1,
+  "menit": 75,
+  "jumlah": 45
+ },
+ {
+  "n": "Paket Resmi 4 (Teori + Praktik)",
+  "file": "koukuu-resmi-4.json",
+  "bidang": "koukuu",
+  "on": 1,
+  "menit": 75,
+  "jumlah": 45
  }
 ]
