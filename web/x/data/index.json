@@ -254,5 +254,53 @@
 "file": "inshoku-2.json",
 "bidang": "inshoku",
 "menit": 40
+},
+{
+"n": "Paket 3",
+"on": 1,
+"jumlah": 40,
+"file": "inshoku-3.json",
+"bidang": "inshoku",
+"menit": 40
+},
+{
+"n": "Paket 4",
+"on": 1,
+"jumlah": 40,
+"file": "inshoku-4.json",
+"bidang": "inshoku",
+"menit": 40
+},
+{
+"n": "Paket 5",
+"on": 1,
+"jumlah": 39,
+"file": "inshoku-5.json",
+"bidang": "inshoku",
+"menit": 39
+},
+{
+"n": "Paket 6",
+"on": 1,
+"jumlah": 40,
+"file": "inshoku-6.json",
+"bidang": "inshoku",
+"menit": 40
+},
+{
+"n": "Paket 7",
+"on": 1,
+"jumlah": 40,
+"file": "inshoku-7.json",
+"bidang": "inshoku",
+"menit": 40
+},
+{
+"n": "Paket 8",
+"on": 1,
+"jumlah": 41,
+"file": "inshoku-8.json",
+"bidang": "inshoku",
+"menit": 41
 }
 ]
