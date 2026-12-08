@@ -294,5 +294,45 @@
   "bidang": "nogyo",
   "menit": 25,
   "locked": 1
+ },
+ {
+  "n": "Paket 1",
+  "file": "koukuu-1.json",
+  "bidang": "koukuu",
+  "on": 1,
+  "menit": 20,
+  "jumlah": 20
+ },
+ {
+  "n": "Paket 2",
+  "file": "koukuu-2.json",
+  "bidang": "koukuu",
+  "on": 1,
+  "menit": 20,
+  "jumlah": 20
+ },
+ {
+  "n": "Paket 3",
+  "file": "koukuu-3.json",
+  "bidang": "koukuu",
+  "on": 1,
+  "menit": 20,
+  "jumlah": 20
+ },
+ {
+  "n": "Paket 4",
+  "file": "koukuu-4.json",
+  "bidang": "koukuu",
+  "on": 1,
+  "menit": 20,
+  "jumlah": 20
+ },
+ {
+  "n": "Paket 5",
+  "file": "koukuu-5.json",
+  "bidang": "koukuu",
+  "on": 1,
+  "menit": 20,
+  "jumlah": 20
  }
 ]
