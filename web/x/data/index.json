@@ -254,5 +254,29 @@
 "file": "inshoku-2.json",
 "bidang": "inshoku",
 "menit": 40
+},
+{
+"n": "Paket 3",
+"on": 1,
+"jumlah": 40,
+"file": "inshoku-3.json",
+"bidang": "inshoku",
+"menit": 40
+},
+{
+"n": "Paket 4",
+"on": 1,
+"jumlah": 40,
+"file": "inshoku-4.json",
+"bidang": "inshoku",
+"menit": 40
+},
+{
+"n": "Paket 5",
+"on": 1,
+"jumlah": 39,
+"file": "inshoku-5.json",
+"bidang": "inshoku",
+"menit": 39
 }
 ]
