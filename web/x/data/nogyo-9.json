@@ -1,1 +1,509 @@
-{"n":"Paket 9","bidang":"nogyo","s":[[{"q":"Padi yang paling banyak ditanam di dunia adalah padi…","o":["Asia","Afrika","India","Eropa"],"a":0,"e":"Padi Asia (Oryza sativa) adalah padi yang paling banyak ditanam."},{"q":"Dua kelompok utama padi Asia adalah…","o":["India dan Japan","Indica dan Japonica","Indica dan Japan","India dan Japonica"],"a":1,"e":"Padi Asia terdiri atas Indica dan Japonica."},{"q":"Beras (genmai) adalah…","o":["Padi yang dimasak","Padi yang digiling halus","Padi yang kulit sekamnya dibuang","Padi yang baru dipanen"],"a":2,"e":"Gabah yang sekamnya dibuang disebut beras pecah kulit."},{"q":"Apa dua cara budidaya sayuran?","o":["Di dalam dan di luar ruangan","Di luar ruangan dan di fasilitas seperti rumah kaca","Di sawah dan di kebun","Di ladang dan di sawah"],"a":1,"e":"Sayuran ditanam di luar ruangan atau di fasilitas seperti rumah kaca."},{"q":"Tiga jenis sayuran menurut bagian yang dimakan adalah…","o":["Akar, batang, daun","Biji, buah, batang","Daun, kulit, biji","Akar, daun, buah"],"a":3,"e":"Sayuran akar, sayuran daun, dan sayuran buah."},{"q":"Bagaimana sayuran bisa dihasilkan sepanjang tahun?","o":["Memakai fasilitas budidaya dan bahan penutup","Menanam setiap musim hujan","Menanam tanpa berhenti"],"a":0,"e":"Fasilitas dan bahan penutup mengatur suhu sehingga panen tidak bergantung musim."},{"q":"Dua jenis pohon buah menurut daunnya adalah…","o":["Hijau abadi dan peluruh daun","Hijau muda dan kuning","Hijau daun dan kuning daun"],"a":0,"e":"Pohon buah hijau abadi dan pohon buah peluruh daun."},{"q":"Manakah contoh pohon buah hijau abadi?","o":["Stroberi, markisa, mangga","Apel, anggur, pir","Sitrus, jeruk unshiu, loquat","Nanas, semangka, melon"],"a":2,"e":"Sitrus, jeruk unshiu, dan loquat berdaun sepanjang tahun."},{"q":"Manakah contoh pohon buah peluruh daun?","o":["Apel, anggur, pir","Jeruk unshiu, loquat, mangga","Anggur, melon, semangka"],"a":0,"e":"Apel, anggur, dan pir meluruhkan daun saat musim dingin."},{"q":"Jeruk unshiu cocok dibudidayakan di daerah dengan iklim…","o":["Hangat","Sangat dingin","Kering dan berangin"],"a":0,"e":"Jeruk unshiu menyukai iklim hangat. PERLU DICEK."},{"q":"Menanam benih di tempat lain selain lahan untuk menumbuhkan bibit disebut…","o":["Pembibitan","Penanaman langsung","Pemanenan"],"a":0,"e":"Pembibitan lalu bibit dipindah ke lahan."}]]}
+{
+ "n": "Paket 9",
+ "bidang": "nogyo",
+ "s": [
+  [
+   {
+    "q": "Kata Jepang untuk “membuat gundukan (bedengan)” adalah…",
+    "o": [
+     "うねをつくる",
+     "けがする",
+     "ひろげる",
+     "すべる"
+    ],
+    "a": 0,
+    "e": "membuat gundukan (bedengan) = うねをつくる（畝を作る）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Bahan penutup nomor 1 pada gambar adalah…",
+    "o": [
+     "Vinil klorida",
+     "Membran polietilena",
+     "Kain saringan"
+    ],
+    "a": 0,
+    "e": "Vinil klorida adalah film bening yang dijual berupa gulungan.",
+    "src": "GAMBAR hlm.5",
+    "g": "nogyo-15-01.webp",
+    "ga": "Lima bahan penutup bernomor 1 sampai 5"
+   },
+   {
+    "q": "Penyambungan nomor 1 pada gambar adalah penyambungan…",
+    "o": [
+     "Potong",
+     "Pada celah",
+     "Pada samping"
+    ],
+    "a": 0,
+    "e": "Batang atas diletakkan di bidang potong batang bawah.",
+    "src": "GAMBAR hlm.25",
+    "g": "nogyo-15-07.webp",
+    "ga": "Tiga metode penyambungan bernomor 1 sampai 3"
+   },
+   {
+    "q": "Gambar ini adalah cara pembibitan…",
+    "o": [
+     "Pembibitan di kotak",
+     "Pembibitan pembentukan sel",
+     "Pembibitan di tanah persemaian"
+    ],
+    "a": 1,
+    "e": "Tiap bibit tumbuh di satu sel pada wadah bersekat.",
+    "src": "S9 no.23",
+    "g": "nogyo-13-23.webp",
+    "ga": "Bibit pada wadah bersel"
+   },
+   {
+    "q": "Rumah kaca nomor 6 pada gambar bertipe…",
+    "o": [
+     "Deretan atap bulat",
+     "Deretan atap kedua sisi",
+     "Venlo"
+    ],
+    "a": 0,
+    "e": "Dua atap bulat atau lebih dihubungkan berjajar.",
+    "src": "GAMBAR hlm.38",
+    "g": "nogyo-15-20.webp",
+    "ga": "Tujuh tipe rumah kaca bernomor 1 sampai 7"
+   },
+   {
+    "q": "Hidroponik yang tidak memakai media padat adalah aeroponik dan hiponika.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "e": "Pada aeroponik akar disemprot kabut nutrisi, pada hiponika akar terendam larutan.",
+    "src": "S9 no.16",
+    "k": 1
+   },
+   {
+    "q": "Kata Jepang untuk “mencabut rumput” adalah…",
+    "o": [
+     "くさをぬく",
+     "いしをひろう",
+     "おとす",
+     "あなをあける"
+    ],
+    "a": 0,
+    "e": "mencabut rumput = くさをぬく（草を抜く）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Mesin pada gambar, yang mengubah larutan pestisida menjadi kabut halus, adalah…",
+    "o": [
+     "Speed sprayer",
+     "Seeder",
+     "Combine"
+    ],
+    "a": 0,
+    "e": "Speed sprayer menyemprot dengan hembusan udara kuat.",
+    "g": "nogyo-10-14.webp",
+    "ga": "Mesin merah penyemprot kabut halus"
+   },
+   {
+    "q": "Cara menyemprot pestisida yang benar adalah…",
+    "o": [
+     "Menyemprot berhadapan dengan arah datangnya angin",
+     "Menyemprot dengan angin dari belakang punggung",
+     "Menyemprot saat angin kencang"
+    ],
+    "a": 1,
+    "e": "Angin dari belakang membawa semprotan menjauh dari tubuh. PERLU DICEK."
+   },
+   {
+    "q": "Mesin pengering, penggerak, dan alat pemanas pertanian memakai listrik…",
+    "o": [
+     "100 V",
+     "200 V",
+     "220 V"
+    ],
+    "a": 1,
+    "e": "Mesin berdaya besar di pertanian memakai listrik 200 V."
+   },
+   {
+    "q": "Tanaman bernapas lebih banyak ketika tumbuh pesat atau ketika suhu udara tinggi.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Pernapasan meningkat saat pertumbuhan aktif dan suhu naik."
+   },
+   {
+    "q": "Hal yang perlu diperhatikan saat mengoperasikan mesin pertanian adalah…",
+    "o": [
+     "Matikan mesin saat melepas tutup mesin",
+     "Tidak perlu SIM saat melaju di jalan umum",
+     "Naik dan turun dari sisi kanan"
+    ],
+    "a": 0,
+    "e": "Matikan mesin sebelum melepas tutup atau membersihkan bagian mesin agar tidak terjadi kecelakaan. Mengemudi di jalan umum tetap butuh SIM yang sesuai. PERLU DICEK."
+   },
+   {
+    "q": "Mesin pada gambar dipakai untuk…",
+    "o": [
+     "Mengeringkan gabah setelah panen",
+     "Memanen padi",
+     "Menanam bibit"
+    ],
+    "a": 0,
+    "e": "Gabah dikeringkan sampai kadar air sekitar 14–15%.",
+    "g": "nogyo-10-26.webp",
+    "ga": "Mesin pengering biji-bijian"
+   },
+   {
+    "q": "Bensin boleh disimpan di tangki polietilen yang dibuat untuk minyak tanah.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Bensin mudah terbakar dan harus disimpan di wadah khusus bahan bakar bensin yang memenuhi aturan."
+   },
+   {
+    "q": "Tangki disinfeksi pijakan berisi 40 liter. Berapa mililiter disinfektan untuk pengenceran 1000 kali?",
+    "o": [
+     "40 mL",
+     "20 mL",
+     "45 mL"
+    ],
+    "a": 0,
+    "e": "40 liter = 40.000 mL. Dibagi 1000 = 40 mL."
+   },
+   {
+    "q": "Kata Jepang untuk “menggali” adalah…",
+    "o": [
+     "ほる",
+     "マルチシートをかぶせる",
+     "おとす",
+     "ふむ"
+    ],
+    "a": 0,
+    "e": "menggali = ほる（掘る）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Manakah contoh pohon buah peluruh daun?",
+    "o": [
+     "Apel, anggur, pir",
+     "Jeruk unshiu, loquat, mangga",
+     "Anggur, melon, semangka"
+    ],
+    "a": 0,
+    "e": "Apel, anggur, dan pir meluruhkan daun saat musim dingin."
+   },
+   {
+    "q": "Kata Jepang untuk “bagus, bersih, indah” adalah…",
+    "o": [
+     "きれいな",
+     "ハンサムな",
+     "げんきな",
+     "しずかな"
+    ],
+    "a": 0,
+    "e": "bagus, bersih, indah = きれいな."
+   },
+   {
+    "q": "Metode budidaya terowongan berfungsi sebagai…",
+    "o": [
+     "Menstabilkan pertunasan dan memperbaiki pertumbuhan awal",
+     "Menghalangi cahaya",
+     "Menjaga suhu udara, mencegah angin, hujan, dan hama"
+    ],
+    "a": 2,
+    "e": "Terowongan menjaga suhu dan melindungi tanaman dari angin, hujan, serta hama."
+   },
+   {
+    "q": "Tanaman industri adalah tanaman yang perlu diolah lewat proses yang canggih.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Contoh: teh dan tebu, yang diolah sebelum dikonsumsi. PERLU DICEK."
+   },
+   {
+    "q": "Manakah yang diferensiasi pucuk bunganya dipengaruhi perubahan lingkungan (suhu dan panjang hari)?",
+    "o": [
+     "Tomat",
+     "Lobak",
+     "Jeruk unshiu",
+     "Anggur"
+    ],
+    "a": 1,
+    "e": "Lobak berbunga karena pengaruh suhu rendah dan hari panjang. Tomat membentuk bunga secara teratur. PERLU DICEK."
+   },
+   {
+    "q": "Pembajakan tanah adalah cara untuk memperbaiki sifat kimia tanah.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Pembajakan memperbaiki sifat fisik tanah (gembur, ada sela udara). Sifat kimia diperbaiki dengan kapur atau pupuk."
+   },
+   {
+    "q": "Kata Jepang untuk “memungut batu” adalah…",
+    "o": [
+     "いしをひろう",
+     "しごとをはじめる",
+     "しごとがおわり",
+     "あなをあける"
+    ],
+    "a": 0,
+    "e": "memungut batu = いしをひろう（石を拾う）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Sayuran dari suku kenikir-kenikiran (Asteraceae) adalah…",
+    "o": [
+     "Gobo (burdock)",
+     "Bayam",
+     "Ubi jalar"
+    ],
+    "a": 0,
+    "e": "Gobo termasuk Asteraceae. Bayam masuk suku bayam (Amaranthaceae), ubi jalar suku Convolvulaceae."
+   },
+   {
+    "q": "Stroberi bisa ditanam di bangku tinggi supaya pekerja bisa merawat sambil…",
+    "o": [
+     "Berdiri",
+     "Duduk di lantai",
+     "Berbaring"
+    ],
+    "a": 0,
+    "e": "Bangku tinggi mengurangi membungkuk dan meringankan kerja. PERLU DICEK.",
+    "gp": "stroberi di bangku tinggi (B7 no.35)"
+   },
+   {
+    "q": "Alat pada gambar adalah…",
+    "o": [
+     "Alat pemanas rumah kaca",
+     "Generator karbon dioksida",
+     "Mesin pengering biji"
+    ],
+    "a": 0,
+    "e": "Pemanas menjaga suhu rumah kaca tetap hangat di musim dingin.",
+    "src": "GAMBAR hlm.23",
+    "g": "nogyo-14-21.webp",
+    "ga": "Mesin pemanas di dalam rumah kaca"
+   },
+   {
+    "q": "Efeknya muncul langsung setelah pemupukan dan bertahan sekitar 30 hari. Ini ciri pupuk…",
+    "o": [
+     "Bekerja cepat",
+     "Bekerja lambat",
+     "Lepas lambat"
+    ],
+    "a": 0,
+    "e": "Pupuk bekerja cepat langsung diserap tanaman tetapi cepat habis. PERLU DICEK lamanya."
+   },
+   {
+    "q": "Apa fungsi pengikatan ranting?",
+    "o": [
+     "Supaya tanaman kuat",
+     "Supaya tanaman tidak roboh dan ranting tidak berdesakan",
+     "Supaya tidak terkena angin"
+    ],
+    "a": 1,
+    "e": "Ranting diikat ke tiang atau tali supaya tanaman berdiri tegak dan ranting tidak saling menumpuk.",
+    "src": "S4 no.14"
+   },
+   {
+    "q": "Kata Jepang untuk “libur” adalah…",
+    "o": [
+     "やすむ",
+     "もちあげる",
+     "つぶす",
+     "なえをうえる"
+    ],
+    "a": 0,
+    "e": "libur = やすむ（休む）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “tanah” adalah…",
+    "o": [
+     "つち",
+     "だいこん",
+     "いちりんしゃ",
+     "キャベツ"
+    ],
+    "a": 0,
+    "e": "tanah = つち（土）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “mematikan (lampu)” adalah…",
+    "o": [
+     "はこぶ",
+     "けす",
+     "あける",
+     "つける"
+    ],
+    "a": 1,
+    "e": "mematikan (lampu) = けす."
+   },
+   {
+    "q": "Manakah contoh tanaman fotoblastik positif (benihnya butuh cahaya untuk berkecambah)?",
+    "o": [
+     "Lobak",
+     "Tomat",
+     "Wortel"
+    ],
+    "a": 2,
+    "e": "Benih wortel berkecambah dengan cahaya. Lobak dan tomat berkecambah lebih baik di tempat gelap. PERLU DICEK."
+   },
+   {
+    "q": "Kata Jepang untuk “menahan” adalah…",
+    "o": [
+     "おさえる",
+     "いしをひろう",
+     "つぶす",
+     "あなをあける"
+    ],
+    "a": 0,
+    "e": "menahan = おさえる（押さえる）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “kentang” adalah…",
+    "o": [
+     "じゃがいも",
+     "ほうれんそう",
+     "なえ",
+     "かま"
+    ],
+    "a": 0,
+    "e": "kentang = じゃがいも.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Mengatur suhu tanah dan memperbaiki lingkungan tumbuh adalah fungsi…",
+    "o": [
+     "Mulsa",
+     "Rumah kaca",
+     "Seeder"
+    ],
+    "a": 0,
+    "e": "Mulsa menutupi tanah sehingga suhu, kelembapan, dan gulma terkendali."
+   },
+   {
+    "q": "Pestisida kimia yang dipakai untuk mengendalikan hama adalah herbisida.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Herbisida mengendalikan gulma. Hama dikendalikan dengan insektisida."
+   },
+   {
+    "q": "Bahan penutup nomor 4 pada gambar adalah…",
+    "o": [
+     "Kain saringan (kanreisha)",
+     "Jaring anti serangga",
+     "Vinil klorida"
+    ],
+    "a": 0,
+    "e": "Kain saringan berpori dan menahan sebagian cahaya serta panas.",
+    "src": "GAMBAR hlm.5",
+    "g": "nogyo-15-01.webp",
+    "ga": "Lima bahan penutup bernomor 1 sampai 5"
+   },
+   {
+    "q": "Tomat dan timun bisa dibudidayakan dengan percepatan (panen lebih awal) atau perlambatan (panen lebih lambat) dibanding budidaya biasa di luar ruangan.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Percepatan dan perlambatan biasanya memakai rumah kaca atau penutup untuk mengatur suhu."
+   },
+   {
+    "q": "Bentuk pupuk pada gambar adalah…",
+    "o": [
+     "Bubuk",
+     "Tablet",
+     "Pelet"
+    ],
+    "a": 0,
+    "e": "Pupuk bubuk halus mudah tersebar tapi bisa tertiup angin.",
+    "src": "GAMBAR hlm.31",
+    "g": "nogyo-15-16.webp",
+    "ga": "Pupuk berupa serbuk putih"
+   },
+   {
+    "q": "Kata Jepang untuk “tergelincir” adalah…",
+    "o": [
+     "すべる",
+     "たがやす",
+     "きゅうけいする",
+     "なえをうえる"
+    ],
+    "a": 0,
+    "e": "tergelincir = すべる（滑る）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Agar nutrisi menyebar sampai daun dan buah, serta budidaya dan panen lebih mudah dikelola, dilakukan pemangkasan…",
+    "o": [
+     "Tunas samping",
+     "Daun",
+     "Tunas ujung"
+    ],
+    "a": 2,
+    "e": "Pemangkasan tunas ujung (摘心) menghentikan pertumbuhan ke atas. PERLU DICEK."
+   },
+   {
+    "q": "Padi saat dipanen berkadar air 20–27% dan dikeringkan sampai sekitar 14–15%.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Pengeringan menurunkan kadar air supaya gabah awet disimpan. PERLU DICEK."
+   },
+   {
+    "q": "Kata Jepang untuk “murah” adalah…",
+    "o": [
+     "ひくい",
+     "たかい",
+     "あぶない",
+     "やすい"
+    ],
+    "a": 3,
+    "e": "murah = やすい."
+   },
+   {
+    "q": "Sawah dibajak dengan traktor, diratakan, diberi air, lalu tanahnya diaduk sampai lembut. Proses ini disebut…",
+    "o": [
+     "Pembajakan",
+     "Pelumpuran",
+     "Pembersihan"
+    ],
+    "a": 1,
+    "e": "Pelumpuran (代かき) mengaduk tanah berair sebelum tanam padi."
+   },
+   {
+    "q": "Manakah yang termasuk pohon buah hijau abadi?",
+    "o": [
+     "Apel",
+     "Anggur",
+     "Jeruk unshiu",
+     "Pisang"
+    ],
+    "a": 2,
+    "e": "Jeruk unshiu (citrus) tetap berdaun sepanjang tahun. Apel dan anggur meluruhkan daun. Pisang bukan pohon berkayu."
+   }
+  ]
+ ]
+}

@@ -142,146 +142,82 @@
  {
   "n": "Paket 1",
   "on": 1,
-  "jumlah": 20,
+  "jumlah": 45,
   "file": "nogyo-1.json",
   "bidang": "nogyo",
-  "menit": 20
+  "menit": 45
  },
  {
   "n": "Paket 2",
   "on": 1,
-  "jumlah": 25,
+  "jumlah": 45,
   "file": "nogyo-2.json",
   "bidang": "nogyo",
-  "menit": 25
+  "menit": 45
  },
  {
   "n": "Paket 3",
   "on": 1,
-  "jumlah": 30,
+  "jumlah": 45,
   "file": "nogyo-3.json",
   "bidang": "nogyo",
-  "menit": 30
+  "menit": 45
  },
  {
   "n": "Paket 4",
   "on": 1,
-  "jumlah": 24,
+  "jumlah": 45,
   "file": "nogyo-4.json",
   "bidang": "nogyo",
-  "menit": 25
+  "menit": 45
  },
  {
   "n": "Paket 5",
   "on": 1,
-  "jumlah": 24,
+  "jumlah": 45,
   "file": "nogyo-5.json",
   "bidang": "nogyo",
-  "menit": 15
+  "menit": 45
  },
  {
   "n": "Paket 6",
   "on": 1,
-  "jumlah": 30,
+  "jumlah": 45,
   "file": "nogyo-6.json",
   "bidang": "nogyo",
-  "menit": 20
+  "menit": 45
  },
  {
   "n": "Paket 7",
   "on": 1,
-  "jumlah": 13,
+  "jumlah": 45,
   "file": "nogyo-7.json",
   "bidang": "nogyo",
-  "menit": 15
+  "menit": 45
  },
  {
   "n": "Paket 8",
   "on": 1,
-  "jumlah": 8,
+  "jumlah": 45,
   "file": "nogyo-8.json",
   "bidang": "nogyo",
-  "menit": 15
+  "menit": 45
  },
  {
   "n": "Paket 9",
   "on": 1,
-  "jumlah": 11,
+  "jumlah": 45,
   "file": "nogyo-9.json",
   "bidang": "nogyo",
-  "menit": 15
+  "menit": 45
  },
  {
   "n": "Paket 10",
   "on": 1,
-  "jumlah": 29,
+  "jumlah": 10,
   "file": "nogyo-10.json",
   "bidang": "nogyo",
-  "menit": 30
- },
- {
-  "n": "Paket 11",
-  "on": 1,
-  "jumlah": 20,
-  "file": "nogyo-11.json",
-  "bidang": "nogyo",
-  "menit": 20
- },
- {
-  "n": "Paket 12",
-  "on": 1,
-  "jumlah": 29,
-  "file": "nogyo-12.json",
-  "bidang": "nogyo",
-  "menit": 29
- },
- {
-  "n": "Paket 13",
-  "on": 1,
-  "jumlah": 30,
-  "file": "nogyo-13.json",
-  "bidang": "nogyo",
-  "menit": 30
- },
- {
-  "n": "Paket 14",
-  "on": 1,
-  "jumlah": 24,
-  "file": "nogyo-14.json",
-  "bidang": "nogyo",
-  "menit": 24
- },
- {
-  "n": "Paket 15",
-  "on": 1,
-  "jumlah": 23,
-  "file": "nogyo-15.json",
-  "bidang": "nogyo",
-  "menit": 23
- },
- {
-  "n": "Paket 16",
-  "on": 1,
-  "jumlah": 15,
-  "file": "nogyo-16.json",
-  "bidang": "nogyo",
-  "menit": 15
- },
- {
-  "n": "Paket 17",
-  "on": 1,
-  "jumlah": 30,
-  "file": "nogyo-17.json",
-  "bidang": "nogyo",
-  "menit": 30
- },
- {
-  "n": "Paket 18",
-  "on": 1,
-  "jumlah": 30,
-  "file": "nogyo-18.json",
-  "bidang": "nogyo",
-  "menit": 30
+  "menit": 10
  },
  {
   "n": "Paket 1",

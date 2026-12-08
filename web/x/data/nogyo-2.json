@@ -1,1 +1,504 @@
-{"n":"Paket 2","bidang":"nogyo","s":[[{"q":"Apel, anggur, dan pir termasuk pohon buah hijau abadi.","o":["Benar","Salah"],"a":1,"k":1,"e":"Salah. Apel, anggur, dan pir meluruhkan daun (pohon buah gugur daun). Contoh hijau abadi: jeruk unshiu."},{"q":"Manakah yang termasuk pertumbuhan vegetatif?","o":["Pembentukan buah dan benih","Pertumbuhan daun, batang, dan akar","Pembentukan bunga"],"a":1,"e":"Pertumbuhan vegetatif membesarkan akar, batang, dan daun. Bunga, buah, dan benih berasal dari pertumbuhan generatif."},{"q":"Penanaman benih langsung berarti memindahkan bibit dari tempat pembibitan ke lahan.","o":["Benar","Salah"],"a":1,"k":1,"e":"Salah. Penanaman benih langsung (直まき) menaburkan benih langsung di lahan tanpa pembibitan. Memindahkan bibit disebut transplantasi."},{"q":"Alat yang dipakai untuk menanam benih adalah…","o":["Rotary","Transplanter","Seeder"],"a":2,"e":"Seeder menanam benih. Transplanter menanam bibit. Rotary mengolah tanah."},{"q":"Manakah keunggulan pembibitan?","o":["Di lahan sempit bibit bisa dibuat secara efisien","Bibit tidak bisa dilindungi dari penyakit dan hama","Bibit yang tidak sehat tetap tumbuh sama baik"],"a":0,"e":"Bibit dirawat di satu tempat kecil, jadi lahan sempit terpakai efisien dan bibit mudah dilindungi dari penyakit dan hama."},{"q":"Tanah dengan kandungan tanah liat 25,0–37,5% termasuk jenis…","o":["Pasir","Geluh (壌土)","Liat"],"a":1,"e":"Menurut klasifikasi tekstur Jepang, kandungan liat 25,0–37,5% adalah geluh (壌土). PERLU DICEK istilah Indonesianya."},{"q":"Tanah yang tersebar di dataran tinggi dan berasal dari abu gunung berapi adalah…","o":["Tanah glei","Tanah andosol","Tanah lahan rendah abu-abu"],"a":1,"e":"Tanah andosol (黒ボク土) terbentuk dari abu vulkanik."},{"q":"Manakah ciri tanah berstruktur remah yang benar?","o":["Tidak ada sela-sela di dalam tanah","Mampu menahan nutrisi dan air serta ada sela udara","Tanaman sulit tumbuh karena airnya cepat habis"],"a":1,"e":"Struktur remah punya sela udara dan mampu menahan air dan nutrisi, jadi baik untuk tanaman."},{"q":"Kesuburan tanah berarti produktivitas tanah secara menyeluruh.","o":["Benar","Salah"],"a":0,"k":1,"e":"Benar. Kesuburan tanah mencakup sifat fisik, kimia, dan biologi tanah."},{"q":"Pembajakan tanah adalah cara untuk memperbaiki sifat kimia tanah.","o":["Benar","Salah"],"a":1,"k":1,"e":"Salah. Pembajakan memperbaiki sifat fisik tanah (gembur, ada sela udara). Sifat kimia diperbaiki dengan kapur atau pupuk."},{"q":"Tanah yang pH-nya di bawah 7 disebut tanah…","o":["Asam","Alkali","Glei"],"a":0,"e":"pH di bawah 7 berarti asam, di atas 7 berarti alkali."},{"q":"Tanah dengan pH 6,6–7,0 cocok untuk tanaman…","o":["Terong","Bayam","Ubi jalar"],"a":1,"e":"Bayam menyukai tanah mendekati netral. Ubi jalar tahan tanah lebih asam. PERLU DICEK."},{"q":"Apa dampak negatif menanam jenis tanaman yang sama terus-menerus di lahan yang sama?","o":["Patogen tanah berkurang","Patogen dan zat penghambat tumbuh bertambah","Semua nutrisi bertambah"],"a":1,"e":"Tanam terus-menerus (連作) membuat patogen tanah dan zat penghambat menumpuk, dan nutrisi tertentu berkurang."},{"q":"Penanaman bergilir adalah menanam jenis tanaman berbeda secara bergantian dan berkala.","o":["Benar","Salah"],"a":0,"k":1,"e":"Benar. Pergiliran tanaman (輪作) membantu menekan penyakit tanah."},{"q":"Pestisida kimia yang dipakai untuk mengendalikan hama adalah herbisida.","o":["Benar","Salah"],"a":1,"k":1,"e":"Salah. Herbisida mengendalikan gulma. Hama dikendalikan dengan insektisida."},{"q":"Mulsa yang paling besar efeknya menaikkan suhu tanah adalah mulsa…","o":["Putih","Hitam","Bening"],"a":2,"e":"Mulsa bening meneruskan cahaya, jadi tanah paling hangat. Hitam dan putih lebih banyak menahan cahaya dan juga menekan gulma. PERLU DICEK."},{"q":"Pemangkasan buah memusatkan nutrisi dan air ke buah yang dibiarkan, sehingga buah lebih berkualitas.","o":["Benar","Salah"],"a":0,"k":1,"e":"Benar. Buah berlebih dibuang supaya buah yang tersisa membesar baik."},{"q":"Tiga unsur utama dalam pupuk adalah…","o":["Natrium, kalium, fosfor","Nitrogen, kalsium, fosfor","Nitrogen, fosfor, kalium"],"a":2,"e":"Tiga unsur utama pupuk (NPK): nitrogen (N), fosfor (P), dan kalium (K)."},{"q":"Efeknya muncul langsung setelah pemupukan dan bertahan sekitar 30 hari. Ini ciri pupuk…","o":["Bekerja cepat","Bekerja lambat","Lepas lambat"],"a":0,"e":"Pupuk bekerja cepat langsung diserap tanaman tetapi cepat habis. PERLU DICEK lamanya."},{"q":"Pupuk dasar adalah pupuk yang diberikan setelah penanaman.","o":["Benar","Salah"],"a":1,"k":1,"e":"Salah. Pupuk dasar (元肥) diberikan sebelum atau saat tanam. Pupuk yang diberikan setelah tanam disebut pupuk susulan."},{"q":"Ada 4 kantong pupuk, masing-masing 25 kg, dengan rasio NPK 11-6-8. Berapa kg nitrogen dalam keempat kantong itu?","o":["11 kg","21 kg","38 kg"],"a":0,"e":"Total 4 × 25 = 100 kg. Nitrogen 11% dari 100 kg = 11 kg."},{"q":"Tanaman A butuh fosfor (P) 15 kg per 10 are. Superfosfat mengandung P 30%. Berapa kg superfosfat yang diberikan?","o":["30 kg","50 kg","100 kg"],"a":1,"e":"15 kg ÷ 0,30 = 50 kg superfosfat."},{"q":"Prapendinginan adalah proses memanaskan buah dan sayur setelah dipanen.","o":["Benar","Salah"],"a":1,"k":1,"e":"Salah. Prapendinginan mendinginkan hasil panen dengan cepat supaya tetap segar."},{"q":"Di lahan dengan air tanah yang tinggi, bedengan dibuat rendah.","o":["Benar","Salah"],"a":1,"k":1,"e":"Salah. Air tanah tinggi membuat bedengan dibuat tinggi supaya akar tidak terendam."},{"q":"Traktor adalah mesin serbaguna yang bisa dipakai untuk membajak, mengendalikan hama, dan memanen.","o":["Benar","Salah"],"a":0,"k":1,"e":"Benar. Dengan peralatan tambahan, traktor dipakai untuk berbagai pekerjaan di lahan."}]]}
+{
+ "n": "Paket 2",
+ "bidang": "nogyo",
+ "s": [
+  [
+   {
+    "q": "Kata Jepang untuk “lumpur” adalah…",
+    "o": [
+     "どろ",
+     "おんしつ",
+     "じゃがいも",
+     "なえ"
+    ],
+    "a": 0,
+    "e": "lumpur = どろ（泥）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “memakai (sepatu)” adalah…",
+    "o": [
+     "かける",
+     "はく",
+     "ぬぐ",
+     "はずす"
+    ],
+    "a": 1,
+    "e": "memakai (sepatu) = はく."
+   },
+   {
+    "q": "Alat nomor 1 pada gambar adalah…",
+    "o": [
+     "Penyemprot pestisida otomatis",
+     "Lampu anti serangga",
+     "Sprinkler"
+    ],
+    "a": 0,
+    "e": "Nomor 1 menyemprotkan pestisida sendiri lewat selang di langit-langit rumah kaca.",
+    "src": "GAMBAR hlm.28",
+    "g": "nogyo-14-22.webp",
+    "ga": "Dua foto rumah kaca bernomor 1 dan 2"
+   },
+   {
+    "q": "Saat memakai pestisida, patuhi standar pemakaian yang tertulis di label kemasan.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Dosis, waktu, dan jumlah semprotan yang boleh ada di label."
+   },
+   {
+    "q": "Ada 4 kantong pupuk, masing-masing 25 kg, dengan rasio NPK 11-6-8. Berapa kg nitrogen dalam keempat kantong itu?",
+    "o": [
+     "11 kg",
+     "21 kg",
+     "38 kg"
+    ],
+    "a": 0,
+    "e": "Total 4 × 25 = 100 kg. Nitrogen 11% dari 100 kg = 11 kg."
+   },
+   {
+    "q": "Alat penyiraman pada gambar, yang meneteskan air di pangkal tanaman, disebut…",
+    "o": [
+     "Sprinkler",
+     "Tube penyiram air tetes",
+     "Mulut gembor"
+    ],
+    "a": 1,
+    "e": "Irigasi tetes hemat air karena hanya membasahi pangkal tanaman.",
+    "g": "nogyo-10-04.webp",
+    "ga": "Selang tetes di pangkal tanaman"
+   },
+   {
+    "q": "Metode penyiraman pada gambar adalah…",
+    "o": [
+     "Penyiraman alur",
+     "Penyiraman atas",
+     "Penyiraman pangkal"
+    ],
+    "a": 0,
+    "e": "Air dialirkan di parit antar bedengan.",
+    "src": "GAMBAR hlm.27",
+    "g": "nogyo-15-14.webp",
+    "ga": "Air mengalir di antara bedengan"
+   },
+   {
+    "q": "Kata Jepang untuk “menanam bibit” adalah…",
+    "o": [
+     "なえをうえる",
+     "マルチはぎ",
+     "いしをひろう",
+     "しゅうかくする"
+    ],
+    "a": 0,
+    "e": "menanam bibit = なえをうえる（苗を植える）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Fotosintesis membutuhkan cahaya, oksigen, dan air.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Bahan fotosintesis adalah cahaya, karbon dioksida, dan air. Oksigen justru dihasilkan."
+   },
+   {
+    "q": "Dengan rumah kaca, tanaman yang tumbuh baik di suhu rendah pun bisa dibudidayakan di daerah dingin.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Rumah kaca menjaga suhu dalam tetap hangat."
+   },
+   {
+    "q": "Pada letus, diferensiasi pucuk bunga terjadi dalam suhu tinggi.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "e": "Letus cenderung berbunga (bolting) saat suhu tinggi. Karena itu letus ditanam di musim yang sejuk.",
+    "src": "S7 no.4",
+    "k": 1
+   },
+   {
+    "q": "Pupuk yang diberikan sekitar 15–25 hari sebelum malai keluar untuk mendorong pembentukan bulir disebut…",
+    "o": [
+     "Pupuk susulan (pupuk malai)",
+     "Pupuk dasar",
+     "Pupuk akhir"
+    ],
+    "a": 0,
+    "e": "Pupuk malai (穂肥) adalah pupuk susulan menjelang malai keluar. PERLU DICEK."
+   },
+   {
+    "q": "Agar benih bertunas, benih membutuhkan air, suhu yang sesuai, dan karbon dioksida.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Benih bertunas membutuhkan air, suhu yang sesuai, dan oksigen (untuk bernapas)."
+   },
+   {
+    "q": "Kata Jepang untuk “mengeluarkan” adalah…",
+    "o": [
+     "しめる",
+     "いれる",
+     "だす",
+     "のせる"
+    ],
+    "a": 2,
+    "e": "mengeluarkan = だす."
+   },
+   {
+    "q": "Sumber listrik 200 V dipakai untuk mesin pengering dan alat pemanas.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Mesin berdaya besar memakai listrik 200 V."
+   },
+   {
+    "q": "Organ vegetatif tanaman adalah daun, batang, dan bunga.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Organ vegetatif adalah akar, batang, dan daun. Bunga termasuk organ generatif."
+   },
+   {
+    "q": "Satu kantong pupuk berisi 20 kg dengan tulisan “10-8-8”. Berapa kg fosfor di dalamnya?",
+    "o": [
+     "1,4 kg",
+     "1,6 kg",
+     "2 kg",
+     "1,8 kg"
+    ],
+    "a": 1,
+    "e": "Angka kedua = fosfor 8%. 20 kg × 8% = 1,6 kg."
+   },
+   {
+    "q": "Manakah yang termasuk organ generatif tanaman?",
+    "o": [
+     "Daun",
+     "Batang",
+     "Bunga",
+     "Akar"
+    ],
+    "a": 2,
+    "e": "Organ generatif berkaitan dengan perkembangbiakan: bunga, buah, dan biji. Daun, batang, dan akar adalah organ vegetatif."
+   },
+   {
+    "q": "Rangka lengkung di belakang kursi traktor berfungsi sebagai…",
+    "o": [
+     "Kerangka keamanan saat traktor terguling",
+     "Tempat menggantung alat",
+     "Penahan hujan"
+    ],
+    "a": 0,
+    "e": "Rangka ini melindungi pengemudi bila traktor terbalik. Pakai juga sabuk pengaman.",
+    "src": "GAMBAR hlm.15",
+    "g": "nogyo-14-12.webp",
+    "ga": "Rangka lengkung di belakang kursi traktor"
+   },
+   {
+    "q": "Budidaya terowongan adalah metode menutup bedengan dengan bahan penutup berbentuk terowongan.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Terowongan menjaga suhu dan melindungi tanaman."
+   },
+   {
+    "q": "Cara tanam nomor 3 pada gambar adalah…",
+    "o": [
+     "Benih disebar",
+     "Benih ditanam sesuai jalur",
+     "Benih ditanam dalam satu titik"
+    ],
+    "a": 0,
+    "e": "Benih disebar merata di permukaan bedengan.",
+    "src": "GAMBAR hlm.13",
+    "g": "nogyo-15-09.webp",
+    "ga": "Tiga cara menanam benih di bedengan bernomor 1 sampai 3"
+   },
+   {
+    "q": "Tangki pijakan disinfeksi berisi 14 liter. Berapa mililiter disinfektan untuk pengenceran 1000 kali?",
+    "o": [
+     "1,4 mL",
+     "14 mL",
+     "140 mL"
+    ],
+    "a": 1,
+    "e": "14 liter = 14.000 mL. Dibagi 1000 = 14 mL."
+   },
+   {
+    "q": "Pohon buah adalah pohon yang dibudidayakan untuk dipanen buahnya.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "e": "Pohon buah ditanam untuk menghasilkan buah.",
+    "src": "S9 no.34",
+    "k": 1
+   },
+   {
+    "q": "Kata Jepang untuk “gundukan (bedengan)” adalah…",
+    "o": [
+     "うね",
+     "たね",
+     "くさ",
+     "くわ"
+    ],
+    "a": 0,
+    "e": "gundukan (bedengan) = うね（畝）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “gerobak dorong” adalah…",
+    "o": [
+     "いちりんしゃ",
+     "なす",
+     "ほうき",
+     "たんぼ"
+    ],
+    "a": 0,
+    "e": "gerobak dorong = いちりんしゃ（一輪車）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “sabit” adalah…",
+    "o": [
+     "かま",
+     "カッパ",
+     "ほうれんそう",
+     "うね"
+    ],
+    "a": 0,
+    "e": "sabit = かま（鎌）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Saat traktor melaju di jalan, pedal rem kiri dan kanan disambungkan.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Rem kiri dan kanan disambung agar kedua roda mengerem bersamaan di jalan. PERLU DICEK."
+   },
+   {
+    "q": "Menanam benih di tempat lain selain lahan untuk menumbuhkan bibit disebut…",
+    "o": [
+     "Pembibitan",
+     "Penanaman langsung",
+     "Pemanenan"
+    ],
+    "a": 0,
+    "e": "Pembibitan lalu bibit dipindah ke lahan."
+   },
+   {
+    "q": "Dahulu lobak pada umumnya dipanen dari musim gugur sampai musim dingin.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "e": "Lobak cocok tumbuh di cuaca sejuk, jadi panen utamanya di akhir tahun.",
+    "src": "S7 no.16",
+    "k": 1
+   },
+   {
+    "q": "Menanam dengan larutan nutrisi tanpa tanah disebut…",
+    "o": [
+     "Tanam pindah",
+     "Tanam langsung",
+     "Hidroponik"
+    ],
+    "a": 2,
+    "e": "Hidroponik (水耕栽培) menumbuhkan tanaman di air berisi nutrisi."
+   },
+   {
+    "q": "Kata Jepang untuk “menjatuhkan” adalah…",
+    "o": [
+     "おとす",
+     "いしをひろう",
+     "おす",
+     "かたづける"
+    ],
+    "a": 0,
+    "e": "menjatuhkan = おとす（落とす）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Mulsa yang paling besar efeknya menaikkan suhu tanah adalah mulsa…",
+    "o": [
+     "Putih",
+     "Hitam",
+     "Bening"
+    ],
+    "a": 2,
+    "e": "Mulsa bening meneruskan cahaya, jadi tanah paling hangat. Hitam dan putih lebih banyak menahan cahaya dan juga menekan gulma. PERLU DICEK."
+   },
+   {
+    "q": "Daun nomor 3 pada gambar berasal dari…",
+    "o": [
+     "Anggur",
+     "Kesemek",
+     "Jenis sitrus"
+    ],
+    "a": 0,
+    "e": "Daun anggur bergerigi dan berlekuk. Pohonnya menggugurkan daun.",
+    "src": "GAMBAR hlm.7",
+    "g": "nogyo-16-07.webp",
+    "ga": "Tiga daun pohon buah bernomor 1 sampai 3"
+   },
+   {
+    "q": "Kata Jepang untuk “lembur” adalah…",
+    "o": [
+     "ざんぎょう",
+     "みずをまく",
+     "くさをぬく",
+     "あなをあける"
+    ],
+    "a": 0,
+    "e": "lembur = ざんぎょう（残業）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Budidaya konnyaku dilakukan di mana?",
+    "o": [
+     "Di daratan dengan pembuangan air bagus atau di lereng",
+     "Di daratan yang kering",
+     "Di atas gunung"
+    ],
+    "a": 0,
+    "e": "Konnyaku tidak tahan tergenang, jadi lahannya harus mudah membuang air.",
+    "src": "S7 no.37"
+   },
+   {
+    "q": "Gambar ini adalah…",
+    "o": [
+     "Letus",
+     "Sawi putih",
+     "Kol"
+    ],
+    "a": 1,
+    "e": "Sawi putih berdaun panjang, ketat, dan bagian tengahnya berwarna putih.",
+    "src": "S7 no.2",
+    "g": "nogyo-12-02.webp",
+    "ga": "Sawi putih"
+   },
+   {
+    "q": "Kata Jepang untuk “menghancurkan” adalah…",
+    "o": [
+     "つぶす",
+     "うねをつくる",
+     "きゅうけいする",
+     "マルチシートをかぶせる"
+    ],
+    "a": 0,
+    "e": "menghancurkan = つぶす（潰す）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Minyak campuran bensin dan oli dipakai sebagai bahan bakar mesin…",
+    "o": [
+     "Pengering biji-bijian",
+     "Pemotong rumput",
+     "Traktor dan combine"
+    ],
+    "a": 1,
+    "e": "Mesin pemotong rumput dua langkah memakai campuran bensin dan oli. PERLU DICEK."
+   },
+   {
+    "q": "Mesin yang dipakai untuk memanen padi adalah…",
+    "o": [
+     "Rotary",
+     "Speed sprayer",
+     "Combine"
+    ],
+    "a": 2,
+    "e": "Combine (kombinasi mesin pemanen dan perontok) memanen padi. Speed sprayer menyemprot. Rotary mengolah tanah."
+   },
+   {
+    "q": "Sayuran manakah yang membutuhkan cahaya kuat untuk fotosintesis?",
+    "o": [
+     "Mitsuba",
+     "Myoga",
+     "Melon"
+    ],
+    "a": 2,
+    "e": "Melon menyukai cahaya kuat. Mitsuba dan myoga tahan tempat teduh."
+   },
+   {
+    "q": "Kata Jepang untuk “melepas (masker)” adalah…",
+    "o": [
+     "かける",
+     "はく",
+     "ぬぐ",
+     "はずす"
+    ],
+    "a": 3,
+    "e": "melepas (masker) = はずす."
+   },
+   {
+    "q": "Stroberi adalah sayuran dari suku terong-terongan.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Stroberi termasuk suku mawar (Rosaceae)."
+   },
+   {
+    "q": "Pada umumnya bayam ditanam dengan cara…",
+    "o": [
+     "Tanam pindah",
+     "Tanam benih langsung",
+     "Budidaya terowongan"
+    ],
+    "a": 1,
+    "e": "Bayam ditabur langsung di lahan tanpa dipindah.",
+    "src": "S7 no.6"
+   },
+   {
+    "q": "Anda memakai 0,5 mL pestisida dengan pengenceran 1000 kali. Berapa mL air yang dicampurkan?",
+    "o": [
+     "50 mL",
+     "500 mL",
+     "5000 mL"
+    ],
+    "a": 1,
+    "e": "Pengenceran 1000 kali: 0,5 mL × 1000 = 500 mL larutan. PERLU DICEK cara hitung air tambahan."
+   },
+   {
+    "q": "Teh yang sudah ditanam tidak dapat dipanen berulang selama bertahun-tahun.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Teh adalah tanaman tahunan. Satu kebun dipanen pucuknya berulang selama bertahun-tahun."
+   }
+  ]
+ ]
+}

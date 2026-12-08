@@ -1,1 +1,522 @@
-{"n":"Paket 7","bidang":"nogyo","s":[[{"q":"Satu kantong pupuk berisi 20 kg dengan tulisan “10-8-8”. Berapa kg fosfor di dalamnya?","o":["1,4 kg","1,6 kg","2 kg","1,8 kg"],"a":1,"e":"Angka kedua = fosfor 8%. 20 kg × 8% = 1,6 kg."},{"q":"Tulisan “10-8-8” pada pupuk buatan berarti…","o":["Nitrogen 10%, fosfor 8%, kalium 8%","Fosfor 10%, nitrogen 8%, kalium 8%","Kalium 10%, nitrogen 8%, fosfor 8%"],"a":0,"e":"Urutannya selalu nitrogen (N), fosfor (P), kalium (K)."},{"q":"Satu kantong pupuk berisi 50 kg bertulisan “10-8-8”. Berapa kg kalium di dalamnya?","o":["5 kg","4 kg","4,8 kg"],"a":1,"e":"Angka ketiga = kalium 8%. 50 kg × 8% = 4 kg."},{"q":"Satu kantong pupuk berisi 20 kg bertulisan “10-8-8”. Berapa kg nitrogen di dalamnya?","o":["1 kg","2 kg","8 kg"],"a":1,"e":"Angka pertama = nitrogen 10%. 20 kg × 10% = 2 kg."},{"q":"Apa kekurangan rumah kaca tipe Venlo?","o":["Cahaya matahari berkurang di bagian sambungan atap","Ventilasi udara buruk","Tidak bisa dipakai untuk sayuran"],"a":0,"e":"Banyak rangka atap yang tersambung membuat bayangan di bagian sambungan. PERLU DICEK."},{"q":"Berapa lama dan pada suhu berapa benih padi direndam agar menyerap cukup air?","o":["5–7 hari pada 7–10 °C","7–10 hari pada 10–15 °C","10–14 hari pada 10–15 °C"],"a":1,"e":"Perendaman benih padi sekitar 7–10 hari pada 10–15 °C. PERLU DICEK."},{"q":"Agar nutrisi menyebar sampai daun dan buah, serta budidaya dan panen lebih mudah dikelola, dilakukan pemangkasan…","o":["Tunas samping","Daun","Tunas ujung"],"a":2,"e":"Pemangkasan tunas ujung (摘心) menghentikan pertumbuhan ke atas. PERLU DICEK."},{"q":"Mulsa hitam terutama berfungsi untuk…","o":["Menaikkan suhu tanah paling tinggi","Mencegah gulma","Menambah cahaya ke tanah"],"a":1,"e":"Mulsa hitam menghalangi cahaya sehingga gulma sulit tumbuh."},{"q":"Manakah yang BUKAN manfaat pemulsaan?","o":["Mengatur suhu tanah","Mencegah gulma tumbuh","Mencegah penyakit dan hama","Mencegah tanaman membusuk"],"a":3,"e":"Mulsa tidak mencegah tanaman membusuk. Mulsa mengatur suhu dan kelembapan tanah serta menekan gulma. PERLU DICEK."},{"q":"Cara menyemprot pestisida yang benar adalah…","o":["Menyemprot berhadapan dengan arah datangnya angin","Menyemprot dengan angin dari belakang punggung","Menyemprot saat angin kencang"],"a":1,"e":"Angin dari belakang membawa semprotan menjauh dari tubuh. PERLU DICEK."},{"q":"Tangki disinfeksi pijakan berisi 40 liter. Berapa mililiter disinfektan untuk pengenceran 1000 kali?","o":["40 mL","20 mL","45 mL"],"a":0,"e":"40 liter = 40.000 mL. Dibagi 1000 = 40 mL."},{"q":"Metode budidaya terowongan berfungsi sebagai…","o":["Menstabilkan pertunasan dan memperbaiki pertumbuhan awal","Menghalangi cahaya","Menjaga suhu udara, mencegah angin, hujan, dan hama"],"a":2,"e":"Terowongan menjaga suhu dan melindungi tanaman dari angin, hujan, serta hama."},{"q":"Minyak campuran bensin dan oli dipakai sebagai bahan bakar mesin…","o":["Pengering biji-bijian","Pemotong rumput","Traktor dan combine"],"a":1,"e":"Mesin pemotong rumput dua langkah memakai campuran bensin dan oli. PERLU DICEK."}]]}
+{
+ "n": "Paket 7",
+ "bidang": "nogyo",
+ "s": [
+  [
+   {
+    "q": "Mesin pada gambar adalah…",
+    "o": [
+     "Mesin panen daun bawang",
+     "Combine padi",
+     "Mesin pencangkul kentang"
+    ],
+    "a": 0,
+    "e": "Mesin ini memanen daun bawang. Combine memanen padi.",
+    "src": "GAMBAR hlm.18",
+    "g": "nogyo-14-16.webp",
+    "ga": "Mesin panen berjalan rantai beratap"
+   },
+   {
+    "q": "Mesin pada gambar, dengan pisau berputar di belakang traktor, adalah…",
+    "o": [
+     "Rotary",
+     "Combine",
+     "Speed sprayer"
+    ],
+    "a": 0,
+    "e": "Rotary (rotavator) menggemburkan tanah. Sering dipakai juga untuk pelumpuran.",
+    "g": "nogyo-10-02.webp",
+    "ga": "Mesin berpisau putar di belakang traktor"
+   },
+   {
+    "q": "Gambar ini adalah cara pembibitan…",
+    "o": [
+     "Pembibitan di kotak",
+     "Pembibitan pembentukan sel",
+     "Pembibitan di tanah persemaian"
+    ],
+    "a": 0,
+    "e": "Benih ditabur berjajar di satu kotak dangkal.",
+    "src": "S9 no.24",
+    "g": "nogyo-13-24.webp",
+    "ga": "Bibit di dalam kotak pembibitan"
+   },
+   {
+    "q": "Kata Jepang untuk “memakai (kacamata)” adalah…",
+    "o": [
+     "かける",
+     "はく",
+     "ぬぐ",
+     "はずす"
+    ],
+    "a": 0,
+    "e": "memakai (kacamata) = かける."
+   },
+   {
+    "q": "Beras berbutir pendek dan bulat pada gambar adalah beras…",
+    "o": [
+     "Japonica",
+     "India (indica)",
+     "Ketan hitam"
+    ],
+    "a": 0,
+    "e": "Japonica berbutir pendek, bulat, dan pulen. Ini beras umum di Jepang.",
+    "src": "GAMBAR hlm.6",
+    "g": "nogyo-16-02.webp",
+    "ga": "Beras berbutir pendek bulat"
+   },
+   {
+    "q": "Kata Jepang untuk “membentangkan” adalah…",
+    "o": [
+     "ひろげる",
+     "ふむ",
+     "ひっぱる",
+     "おさえる"
+    ],
+    "a": 0,
+    "e": "membentangkan = ひろげる（広げる）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Pemangkasan buah memusatkan nutrisi dan air ke buah yang dibiarkan, sehingga buah lebih berkualitas.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Buah berlebih dibuang supaya buah yang tersisa membesar baik."
+   },
+   {
+    "q": "Tomat termasuk tanaman yang diferensiasi pucuk bunganya terjadi secara teratur, hampir tidak bergantung pada lingkungan.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Pucuk bunga tomat terbentuk setelah jumlah daun tertentu. PERLU DICEK."
+   },
+   {
+    "q": "Apa yang terjadi jika tanaman kekurangan pupuk?",
+    "o": [
+     "Ujung batang menurun dan daunnya layu",
+     "Daun bagian bawah menguning dan daun baru menguning",
+     "Batang kecil, ruas panjang, daun tipis dan besar"
+    ],
+    "a": 1,
+    "e": "Kurang pupuk membuat daun menguning dan pertumbuhan terhambat.",
+    "src": "S9 no.14"
+   },
+   {
+    "q": "Alasan membudidayakan pohon buah berikut ini SALAH, yaitu…",
+    "o": [
+     "Buah yang manis dan harum membuat pola makan lebih beragam",
+     "Buah berkualitas bisa dijual dengan harga tinggi",
+     "Pohon buah mudah ditanam di mana saja"
+    ],
+    "a": 2,
+    "e": "Pohon buah butuh iklim dan tanah yang sesuai. Tidak bisa ditanam di sembarang tempat.",
+    "src": "S9 no.38"
+   },
+   {
+    "q": "Struktur tanah nomor 2 pada gambar, yang butirnya menggumpal membentuk agregat gembur, disebut…",
+    "o": [
+     "Berbutir tunggal",
+     "Remah",
+     "Glei"
+    ],
+    "a": 1,
+    "e": "Struktur remah baik untuk tanaman karena menahan air dan nutrisi sekaligus memberi udara.",
+    "g": "nogyo-10-09.webp",
+    "ga": "Dua struktur tanah bernomor 1 dan 2"
+   },
+   {
+    "q": "Kendaraan pada gambar adalah…",
+    "o": [
+     "Traktor",
+     "Kanriki",
+     "Combine"
+    ],
+    "a": 0,
+    "e": "Traktor menarik atau menggerakkan alat seperti bajak, rotary, dan penebar pupuk.",
+    "src": "GAMBAR hlm.39",
+    "g": "nogyo-14-23.webp",
+    "ga": "Traktor oranye di lahan"
+   },
+   {
+    "q": "Mesin pada gambar, untuk membuat bedengan, disebut…",
+    "o": [
+     "Pembuat bedengan",
+     "Pengering biji",
+     "Penabur pupuk cair"
+    ],
+    "a": 0,
+    "e": "Pembuat bedengan (うね立て機) membentuk guludan tanah dengan cepat.",
+    "g": "nogyo-10-11.webp",
+    "ga": "Traktor dengan mesin pembuat bedengan"
+   },
+   {
+    "q": "Nozel pada gambar dipakai untuk…",
+    "o": [
+     "Herbisida (pembasmi gulma)",
+     "Insektisida",
+     "Pupuk cair"
+    ],
+    "a": 0,
+    "e": "Nozel herbisida berbentuk corong lebar supaya semprotan tidak mengenai tanaman.",
+    "src": "GAMBAR hlm.21",
+    "g": "nogyo-14-18.webp",
+    "ga": "Nozel putih dengan tutup untuk herbisida"
+   },
+   {
+    "q": "Perangkap yang melepaskan aroma pikat serangga betina untuk menangkap jantan adalah perangkap…",
+    "o": [
+     "Feromon",
+     "Cahaya",
+     "Air"
+    ],
+    "a": 0,
+    "e": "Perangkap feromon mengendalikan hama tanpa pestisida kimia.",
+    "gp": "perangkap feromon / alat pengendali hama (B7 no.50)"
+   },
+   {
+    "q": "Gambar ini menunjukkan…",
+    "o": [
+     "Budidaya terowongan",
+     "Budidaya penutupan langsung"
+    ],
+    "a": 1,
+    "e": "Bahan penutup langsung menempel di atas tanaman tanpa rangka.",
+    "src": "S4 no.37",
+    "g": "nogyo-11-37.webp",
+    "ga": "Bedengan ditutup langsung dengan bahan penutup"
+   },
+   {
+    "q": "Prapendinginan adalah proses memanaskan buah dan sayur setelah dipanen.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Prapendinginan mendinginkan hasil panen dengan cepat supaya tetap segar."
+   },
+   {
+    "q": "Ventilasi yang memasukkan udara luar dengan membuka jendela atau sebagian bahan penutup disebut…",
+    "o": [
+     "Ventilasi paksa",
+     "Ventilasi alami",
+     "Ventilasi buatan"
+    ],
+    "a": 1,
+    "e": "Ventilasi alami memakai bukaan jendela atau penutup. Ventilasi paksa memakai kipas."
+   },
+   {
+    "q": "Alat pada gambar, yang menghasilkan gas karbon dioksida di rumah kaca, disebut…",
+    "o": [
+     "Generator karbon dioksida",
+     "Pemanas ruangan",
+     "Penghasil oksigen"
+    ],
+    "a": 0,
+    "e": "CO₂ adalah bahan fotosintesis. Menambahnya di rumah kaca meningkatkan hasil.",
+    "g": "nogyo-10-16.webp",
+    "ga": "Mesin penghasil gas di dalam rumah kaca"
+   },
+   {
+    "q": "Cara mengendalikan hama tanpa pestisida kimia adalah…",
+    "o": [
+     "Memakai speed sprayer",
+     "Memakai feromon seks",
+     "Memakai hammer knife mower"
+    ],
+    "a": 1,
+    "e": "Feromon seks mengacaukan hama jantan mencari betina, sehingga populasi turun."
+   },
+   {
+    "q": "Penanaman bergilir adalah menanam jenis tanaman berbeda secara bergantian dan berkala.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Pergiliran tanaman (輪作) membantu menekan penyakit tanah."
+   },
+   {
+    "q": "Penyemprotan pestisida sebaiknya dilakukan saat angin kencang.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Angin kencang membawa pestisida ke orang atau lahan lain. Semprot saat angin tenang, biasanya pagi atau sore."
+   },
+   {
+    "q": "Apa dampak negatif menanam jenis tanaman yang sama terus-menerus di lahan yang sama?",
+    "o": [
+     "Patogen tanah berkurang",
+     "Patogen dan zat penghambat tumbuh bertambah",
+     "Semua nutrisi bertambah"
+    ],
+    "a": 1,
+    "e": "Tanam terus-menerus (連作) membuat patogen tanah dan zat penghambat menumpuk, dan nutrisi tertentu berkurang."
+   },
+   {
+    "q": "Kata Jepang untuk “menyalakan (lampu)” adalah…",
+    "o": [
+     "はこぶ",
+     "けす",
+     "あける",
+     "つける"
+    ],
+    "a": 3,
+    "e": "menyalakan (lampu) = つける."
+   },
+   {
+    "q": "Lobak termasuk sayuran suku…",
+    "o": [
+     "Labu-labuan",
+     "Terong-terongan",
+     "Kubis-kubisan"
+    ],
+    "a": 2,
+    "e": "Lobak (daikon) termasuk Brassicaceae, sama dengan kubis dan sawi."
+   },
+   {
+    "q": "Kata Jepang untuk “merapikan” adalah…",
+    "o": [
+     "かたづける",
+     "あなをあける",
+     "なげる",
+     "くさをぬく"
+    ],
+    "a": 0,
+    "e": "merapikan = かたづける（片付ける）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Gambar ini adalah…",
+    "o": [
+     "Kentang",
+     "Bawang bombai",
+     "Ubi"
+    ],
+    "a": 0,
+    "e": "Kentang berumbi bulat lonjong berkulit cokelat muda.",
+    "src": "S7 no.17",
+    "g": "nogyo-12-17.webp",
+    "ga": "Kentang"
+   },
+   {
+    "q": "Kata Jepang untuk “baik” adalah…",
+    "o": [
+     "いい／よい",
+     "いそがしい",
+     "わるい",
+     "やすい"
+    ],
+    "a": 0,
+    "e": "baik = いい／よい."
+   },
+   {
+    "q": "Kata Jepang untuk “sawah” adalah…",
+    "o": [
+     "たんぼ",
+     "くさ",
+     "ほうれんそう",
+     "おんしつ"
+    ],
+    "a": 0,
+    "e": "sawah = たんぼ（田んぼ）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Bayam dapat dipanen setelah tinggi daunnya sekitar 25 cm.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Bayam dipanen saat tinggi sekitar 25 cm. PERLU DICEK."
+   },
+   {
+    "q": "Bibit mana yang dicabut saat penjarangan (dihitung dari kiri)?",
+    "o": [
+     "Nomor 2, 3, dan 4",
+     "Nomor 1 saja",
+     "Nomor 1 dan 3"
+    ],
+    "a": 0,
+    "e": "Bibit sehat dan seragam (nomor 1) dipertahankan. Bibit kecil, memanjang lemah, atau rusak dicabut.",
+    "src": "GAMBAR hlm.36",
+    "g": "nogyo-15-12.webp",
+    "ga": "Empat bibit dengan ukuran dan kondisi berbeda"
+   },
+   {
+    "q": "Bagian nomor 4 pada gambar adalah…",
+    "o": [
+     "Xilem (pembuluh kayu)",
+     "Floem",
+     "Kambium"
+    ],
+    "a": 0,
+    "e": "Xilem mengangkut air dan mineral dari akar ke daun.",
+    "src": "GAMBAR hlm.4",
+    "g": "nogyo-16-13.webp",
+    "ga": "Penampang batang bernomor 1 sampai 4"
+   },
+   {
+    "q": "Kata Jepang untuk “menurunkan” adalah…",
+    "o": [
+     "おろす",
+     "きる",
+     "かぶる",
+     "すてる"
+    ],
+    "a": 0,
+    "e": "menurunkan = おろす."
+   },
+   {
+    "q": "Gambar ini adalah…",
+    "o": [
+     "Termometer maksimum dan minimum",
+     "Termometer batang",
+     "Termometer digital"
+    ],
+    "a": 2,
+    "e": "Termometer digital menampilkan suhu berupa angka di layar.",
+    "src": "S9 no.6",
+    "g": "nogyo-13-06.webp",
+    "ga": "Termometer digital"
+   },
+   {
+    "q": "Kata Jepang untuk “hijau” adalah…",
+    "o": [
+     "あおい",
+     "みどり",
+     "きいろい",
+     "むらさき"
+    ],
+    "a": 1,
+    "e": "hijau = みどり."
+   },
+   {
+    "q": "Kata Jepang untuk “lama (barang)” adalah…",
+    "o": [
+     "おおきい",
+     "ふるい",
+     "かんたんな",
+     "あたらしい"
+    ],
+    "a": 1,
+    "e": "lama (barang) = ふるい."
+   },
+   {
+    "q": "Kata Jepang untuk “mendorong” adalah…",
+    "o": [
+     "おす",
+     "つぶす",
+     "しごとがおわり",
+     "もちあげる"
+    ],
+    "a": 0,
+    "e": "mendorong = おす（押す）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Kata Jepang untuk “mencuci” adalah…",
+    "o": [
+     "さわる",
+     "つくる",
+     "つかう",
+     "あらう"
+    ],
+    "a": 3,
+    "e": "mencuci = あらう."
+   },
+   {
+    "q": "Cara menata tanaman pada gambar disebut…",
+    "o": [
+     "Perapian ranting",
+     "Pengikatan"
+    ],
+    "a": 0,
+    "e": "Ranting diarahkan dan ditata pada penyangga silang supaya tersusun rapi.",
+    "src": "S4 no.21",
+    "g": "nogyo-11-21.webp",
+    "ga": "Tanaman dengan ranting ditata pada penyangga silang"
+   },
+   {
+    "q": "Efek memakai membran mulsa hijau adalah…",
+    "o": [
+     "Mencegah suhu tanah naik",
+     "Menaikkan suhu tanah dan mencegah gulma",
+     "Memantulkan sinar matahari"
+    ],
+    "a": 1,
+    "e": "Membran hijau menghangatkan tanah dan menekan gulma karena cahaya yang masuk sedikit.",
+    "src": "S4 no.43"
+   },
+   {
+    "q": "Kata Jepang untuk “putih” adalah…",
+    "o": [
+     "しろい",
+     "あかい",
+     "ふるい",
+     "くろい"
+    ],
+    "a": 0,
+    "e": "putih = しろい."
+   },
+   {
+    "q": "Mesin pada gambar yang menanam bibit padi di sawah adalah…",
+    "o": [
+     "Seeder",
+     "Transplanter",
+     "Combine"
+    ],
+    "a": 1,
+    "e": "Transplanter menanam bibit. Seeder menaburkan benih. Combine memanen padi.",
+    "g": "nogyo-10-01.webp",
+    "ga": "Dua mesin penanam bibit padi di sawah"
+   },
+   {
+    "q": "Mesin pada gambar adalah…",
+    "o": [
+     "Seeder (mesin tanam benih)",
+     "Combine",
+     "Penebar pupuk"
+    ],
+    "a": 0,
+    "e": "Seeder dipasang di traktor dan menanam benih berbaris dengan jarak teratur.",
+    "src": "GAMBAR hlm.1",
+    "g": "nogyo-14-02.webp",
+    "ga": "Mesin tanam benih yang ditarik traktor"
+   },
+   {
+    "q": "Gabah yang kulit sekamnya sudah dibuang disebut nasi.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Gabah tanpa kulit sekam disebut beras (genmai, beras pecah kulit). Nasi adalah beras yang sudah dimasak."
+   },
+   {
+    "q": "Mesin diperiksa sebelum, selama, dan sesudah dioperasikan.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Pemeriksaan di tiga waktu itu mencegah kerusakan dan kecelakaan."
+   }
+  ]
+ ]
+}

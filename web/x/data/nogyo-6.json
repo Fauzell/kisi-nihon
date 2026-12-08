@@ -1,1 +1,527 @@
-{"n":"Paket 6","bidang":"nogyo","s":[[{"q":"Kata Jepang untuk “biru” adalah…","o":["あおい","みどり","きいろい","むらさき"],"a":0,"e":"biru = あおい."},{"q":"Kata Jepang untuk “hijau” adalah…","o":["あおい","みどり","きいろい","むらさき"],"a":1,"e":"hijau = みどり."},{"q":"Kata Jepang untuk “kuning” adalah…","o":["あおい","みどり","きいろい","むらさき"],"a":2,"e":"kuning = きいろい."},{"q":"Kata Jepang untuk “pendek (benda)” adalah…","o":["みじかい","ながい","ひくい","たかい"],"a":0,"e":"pendek (benda) = みじかい."},{"q":"Kata Jepang untuk “panjang” adalah…","o":["ながい","みじかい","たかい","ひくい"],"a":0,"e":"panjang = ながい."},{"q":"Kata Jepang untuk “bagus, bersih, indah” adalah…","o":["きれいな","ハンサムな","げんきな","しずかな"],"a":0,"e":"bagus, bersih, indah = きれいな."},{"q":"Kata Jepang untuk “panas (cuaca)” adalah…","o":["あつい","さむい","おいしい","ちいさい"],"a":0,"e":"panas (cuaca) = あつい."},{"q":"Kata Jepang untuk “dingin (udara)” adalah…","o":["つめたい","さむい","あつい","ふるい"],"a":1,"e":"dingin (udara) = さむい."},{"q":"Kata Jepang untuk “berat” adalah…","o":["さむい","たのしい","おもい","たかい"],"a":2,"e":"berat = おもい."},{"q":"Kata Jepang untuk “ringan” adalah…","o":["かるい","おもい","さむい","たかい"],"a":0,"e":"ringan = かるい."},{"q":"Kata Jepang untuk “sibuk” adalah…","o":["あたらしい","べんりな","ひまな","いそがしい"],"a":3,"e":"sibuk = いそがしい."},{"q":"Kata Jepang untuk “baik” adalah…","o":["いい／よい","いそがしい","わるい","やすい"],"a":0,"e":"baik = いい／よい."},{"q":"Kata Jepang untuk “buruk” adalah…","o":["いい／よい","いそがしい","わるい","やすい"],"a":2,"e":"buruk = わるい."},{"q":"Kata Jepang untuk “sulit” adalah…","o":["きれいな","むずかしい","やさしい","いたい"],"a":1,"e":"sulit = むずかしい."},{"q":"Kata Jepang untuk “baru” adalah…","o":["おおきい","ふるい","かんたんな","あたらしい"],"a":3,"e":"baru = あたらしい."},{"q":"Kata Jepang untuk “lama (barang)” adalah…","o":["おおきい","ふるい","かんたんな","あたらしい"],"a":1,"e":"lama (barang) = ふるい."},{"q":"Kata Jepang untuk “besar” adalah…","o":["おおきい","たかい","むずかしい","にぎやかな"],"a":0,"e":"besar = おおきい."},{"q":"Kata Jepang untuk “kecil” adalah…","o":["かんたんな","ちいさい","ひくい","いい"],"a":1,"e":"kecil = ちいさい."},{"q":"Kata Jepang untuk “hitam” adalah…","o":["しろい","くらい","あおい","くろい"],"a":3,"e":"hitam = くろい."},{"q":"Kata Jepang untuk “putih” adalah…","o":["しろい","あかい","ふるい","くろい"],"a":0,"e":"putih = しろい."},{"q":"Kata Jepang untuk “merah” adalah…","o":["あかい","あおい","しろい","くらい"],"a":0,"e":"merah = あかい."},{"q":"Kata Jepang untuk “mahal” adalah…","o":["ひくい","たかい","いそがしい","おおきい"],"a":1,"e":"mahal = たかい."},{"q":"Kata Jepang untuk “murah” adalah…","o":["ひくい","たかい","あぶない","やすい"],"a":3,"e":"murah = やすい."},{"q":"Kata Jepang untuk “banyak” adalah…","o":["ひまな","おおい","かんたんな","すくない"],"a":1,"e":"banyak = おおい."},{"q":"Kata Jepang untuk “sedikit” adalah…","o":["ひまな","おおい","かんたんな","すくない"],"a":3,"e":"sedikit = すくない."},{"q":"Kata Jepang untuk “sakit, nyeri” adalah…","o":["きれいな","むずかしい","やさしい","いたい"],"a":3,"e":"sakit, nyeri = いたい."},{"q":"Kata Jepang untuk “enak” adalah…","o":["きれいな","むずかしい","やさしい","おいしい"],"a":3,"e":"enak = おいしい."},{"q":"Kata Jepang untuk “berbahaya” adalah…","o":["いい／よい","いそがしい","あぶない","やすい"],"a":2,"e":"berbahaya = あぶない."},{"q":"Kata Jepang untuk “suka” adalah…","o":["きれいな","むずかしい","やさしい","すきな"],"a":3,"e":"suka = すきな."},{"q":"Kata Jepang untuk “sehat” adalah…","o":["きれいな","むずかしい","げんきな","すきな"],"a":2,"e":"sehat = げんきな."}]]}
+{
+ "n": "Paket 6",
+ "bidang": "nogyo",
+ "s": [
+  [
+   {
+    "q": "Manakah yang termasuk pertumbuhan vegetatif?",
+    "o": [
+     "Pembentukan buah dan benih",
+     "Pertumbuhan daun, batang, dan akar",
+     "Pembentukan bunga"
+    ],
+    "a": 1,
+    "e": "Pertumbuhan vegetatif membesarkan akar, batang, dan daun. Bunga, buah, dan benih berasal dari pertumbuhan generatif."
+   },
+   {
+    "q": "Gambar ini adalah…",
+    "o": [
+     "Wadah sel",
+     "Kotak pembibitan",
+     "Paperpot (pot kertas)"
+    ],
+    "a": 0,
+    "e": "Wadah sel punya banyak lubang kecil untuk tiap bibit.",
+    "src": "S9 no.27",
+    "g": "nogyo-13-27.webp",
+    "ga": "Wadah sel berwarna hitam"
+   },
+   {
+    "q": "Gambar ini adalah…",
+    "o": [
+     "Wortel",
+     "Daun bawang",
+     "Lobak"
+    ],
+    "a": 2,
+    "e": "Lobak berakar putih panjang dengan daun hijau.",
+    "src": "S7 no.15",
+    "g": "nogyo-12-15.webp",
+    "ga": "Lobak"
+   },
+   {
+    "q": "Kata Jepang untuk “terong” adalah…",
+    "o": [
+     "なす",
+     "なえ",
+     "てぶくろ",
+     "いちりんしゃ"
+    ],
+    "a": 0,
+    "e": "terong = なす（茄子）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Menutup tuas cuk adalah salah satu langkah mematikan mesin pemotong rumput.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Cuk ditutup untuk menghidupkan mesin dingin, bukan mematikannya. Mesin dimatikan dengan tombol atau saklar stop."
+   },
+   {
+    "q": "Jika kadar air tanah berlebihan, tanaman melayu dan kekurangan nutrisi.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Akar kekurangan oksigen sehingga sulit menyerap air dan nutrisi. PERLU DICEK."
+   },
+   {
+    "q": "Alat pada gambar adalah…",
+    "o": [
+     "Alat semprot gendong (knapsack sprayer)",
+     "Power sprayer",
+     "Speed sprayer"
+    ],
+    "a": 0,
+    "e": "Knapsack sprayer dipikul di punggung dan dipompa dengan tangan.",
+    "src": "GAMBAR hlm.6",
+    "g": "nogyo-14-06.webp",
+    "ga": "Alat semprot gendong untuk hama"
+   },
+   {
+    "q": "Kata Jepang untuk “mahal” adalah…",
+    "o": [
+     "ひくい",
+     "たかい",
+     "いそがしい",
+     "おおきい"
+    ],
+    "a": 1,
+    "e": "mahal = たかい."
+   },
+   {
+    "q": "Fasilitas yang mencegah penyakit, hama, dan pecahnya buah karena tanaman tidak terkena hujan langsung adalah…",
+    "o": [
+     "Rumah kaca kaca",
+     "Rumah pelindung hujan",
+     "Rumah kaca plastik"
+    ],
+    "a": 1,
+    "e": "Rumah pelindung hujan (雨よけハウス) hanya melindungi dari hujan."
+   },
+   {
+    "q": "Gambar ini menunjukkan…",
+    "o": [
+     "Mulsa jerami padi",
+     "Mulsa plastik"
+    ],
+    "a": 0,
+    "e": "Tanah di sekitar tanaman ditutupi jerami.",
+    "src": "S4 no.40",
+    "g": "nogyo-11-40.webp",
+    "ga": "Bedengan ditutup jerami"
+   },
+   {
+    "q": "Alat pada gambar, untuk mengukur tekanan air di dalam tanah, adalah…",
+    "o": [
+     "Tensiometer",
+     "Termometer maksimum-minimum",
+     "Meteran pH"
+    ],
+    "a": 0,
+    "e": "Tensiometer menunjukkan seberapa kuat tanah menahan air.",
+    "g": "nogyo-10-06.webp",
+    "ga": "Tensiometer ditanam di tanah"
+   },
+   {
+    "q": "Kata Jepang untuk “membuang” adalah…",
+    "o": [
+     "おろす",
+     "きる",
+     "かぶる",
+     "すてる"
+    ],
+    "a": 3,
+    "e": "membuang = すてる."
+   },
+   {
+    "q": "Mesin pada gambar adalah…",
+    "o": [
+     "Lime sower (penebar kapur)",
+     "Manure spreader",
+     "Penyemprot hama"
+    ],
+    "a": 0,
+    "e": "Lime sower menebar kapur untuk memperbaiki keasaman tanah.",
+    "src": "GAMBAR hlm.16",
+    "g": "nogyo-14-14.webp",
+    "ga": "Mesin penebar serbuk putih di belakang traktor"
+   },
+   {
+    "q": "Kata Jepang untuk “berhati-hati” adalah…",
+    "o": [
+     "おく",
+     "きる",
+     "とる",
+     "きをつける"
+    ],
+    "a": 3,
+    "e": "berhati-hati = きをつける."
+   },
+   {
+    "q": "Kata Jepang untuk “sapu” adalah…",
+    "o": [
+     "ほうき",
+     "たんぼ",
+     "うね",
+     "かま"
+    ],
+    "a": 0,
+    "e": "sapu = ほうき（箒）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Jeruk unshiu cocok dibudidayakan di daerah dengan iklim…",
+    "o": [
+     "Hangat",
+     "Sangat dingin",
+     "Kering dan berangin"
+    ],
+    "a": 0,
+    "e": "Jeruk unshiu menyukai iklim hangat. PERLU DICEK."
+   },
+   {
+    "q": "Akar tanaman menyerap air dan unsur hara dari dalam tanah.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Akar menyerap air dan unsur hara yang terlarut di tanah."
+   },
+   {
+    "q": "Kata Jepang untuk “suka” adalah…",
+    "o": [
+     "きれいな",
+     "むずかしい",
+     "やさしい",
+     "すきな"
+    ],
+    "a": 3,
+    "e": "suka = すきな."
+   },
+   {
+    "q": "Efek menahan panas tidak ditentukan oleh jumlah lapisan dan jenis bahan penutup.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Efek menahan panas dipengaruhi jumlah lapisan dan jenis bahan penutup."
+   },
+   {
+    "q": "Apa dua cara budidaya sayuran?",
+    "o": [
+     "Di dalam dan di luar ruangan",
+     "Di luar ruangan dan di fasilitas seperti rumah kaca",
+     "Di sawah dan di kebun",
+     "Di ladang dan di sawah"
+    ],
+    "a": 1,
+    "e": "Sayuran ditanam di luar ruangan atau di fasilitas seperti rumah kaca."
+   },
+   {
+    "q": "Apa tujuan utama membuat bedengan?",
+    "o": [
+     "Memperbaiki pembuangan air dan sirkulasi udara",
+     "Membuat tanah lebih tinggi supaya rapi",
+     "Membuat tanah otomatis menjadi subur"
+    ],
+    "a": 0,
+    "e": "Bedengan yang ditinggikan membuat air mudah mengalir dan udara masuk ke tanah, jadi akar sehat.",
+    "src": "S4 no.1"
+   },
+   {
+    "q": "Kapas pom-pom pada gambar dipakai untuk…",
+    "o": [
+     "Penyerbukan buatan pada bunga",
+     "Mengusir serangga",
+     "Mengukur kelembapan"
+    ],
+    "a": 0,
+    "e": "Kapas lembut menempelkan serbuk sari ke kepala putik bunga, misalnya bunga apel.",
+    "src": "GAMBAR hlm.15",
+    "g": "nogyo-14-05.webp",
+    "ga": "Kapas pom-pom di depan bunga apel"
+   },
+   {
+    "q": "Manfaat okulasi adalah…",
+    "o": [
+     "Bibit kuat terhadap penyakit dan hama, dan hasil panen meningkat",
+     "Tanaman kuat terhadap angin",
+     "Bibit mudah terkena hama dan berbuah sedikit"
+    ],
+    "a": 0,
+    "e": "Batang bawah tahan penyakit membuat tanaman sehat dan hasilnya lebih banyak.",
+    "src": "S9 no.31"
+   },
+   {
+    "q": "Gambar ini adalah…",
+    "o": [
+     "Ubi jalar",
+     "Kacang tanah",
+     "Konnyaku"
+    ],
+    "a": 2,
+    "e": "Konnyaku tumbuh dari umbi dan batangnya muncul dari tengah akar.",
+    "src": "S7 no.36",
+    "g": "nogyo-12-36.webp",
+    "ga": "Tanaman konnyaku"
+   },
+   {
+    "q": "Gambar ini adalah…",
+    "o": [
+     "Sawi",
+     "Daun bawang",
+     "Bayam"
+    ],
+    "a": 2,
+    "e": "Bayam berdaun hijau tua dan lebar.",
+    "src": "S7 no.13",
+    "g": "nogyo-12-13.webp",
+    "ga": "Bayam"
+   },
+   {
+    "q": "Rumah kaca tanpa pemanas adalah metode yang memakai alat pemanas.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Rumah kaca tanpa pemanas tidak memakai alat pemanas; suhu hanya dari matahari."
+   },
+   {
+    "q": "Kata Jepang untuk “melempar” adalah…",
+    "o": [
+     "なげる",
+     "つぶす",
+     "くさをぬく",
+     "やすむ"
+    ],
+    "a": 0,
+    "e": "melempar = なげる（投げる）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Ventilasi rumah kaca ada dua jenis, yaitu…",
+    "o": [
+     "Ventilasi buatan dan paksa",
+     "Ventilasi alami dan paksa",
+     "Ventilasi alami dan alam"
+    ],
+    "a": 1,
+    "e": "Ventilasi alami memakai jendela atap atau samping. Ventilasi paksa memakai kipas."
+   },
+   {
+    "q": "Urutan membereskan setelah menyemprot pestisida yang benar adalah…",
+    "o": [
+     "Cuci tangan, cuci peralatan, berkumur",
+     "Cuci peralatan, cuci tangan, berkumur",
+     "Berkumur, cuci tangan, cuci peralatan"
+    ],
+    "a": 1,
+    "e": "Bersihkan peralatan dulu, lalu cuci tangan dan berkumur. PERLU DICEK urutan resminya."
+   },
+   {
+    "q": "Kata Jepang untuk “jerami” adalah…",
+    "o": [
+     "わら",
+     "そうこ",
+     "くさ",
+     "ぞうきん"
+    ],
+    "a": 0,
+    "e": "jerami = わら（藁）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Alat pada gambar, yang menyemprotkan air berputar seperti hujan, disebut…",
+    "o": [
+     "Sprinkler",
+     "Tube penyiram tetes",
+     "Nozel penyemprot hama"
+    ],
+    "a": 0,
+    "e": "Sprinkler menyiram area luas dari atas.",
+    "g": "nogyo-10-05.webp",
+    "ga": "Kepala sprinkler di kebun jeruk"
+   },
+   {
+    "q": "Di lahan dengan air tanah yang tinggi, bedengan dibuat rendah.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 1,
+    "k": 1,
+    "e": "Salah. Air tanah tinggi membuat bedengan dibuat tinggi supaya akar tidak terendam."
+   },
+   {
+    "q": "Gulungan pada gambar adalah…",
+    "o": [
+     "Tube penyiram air (selang pipih)",
+     "Tube penyiram air tetes",
+     "Mulut gembor"
+    ],
+    "a": 0,
+    "e": "Selang pipih dibentangkan di lahan lalu dialiri air.",
+    "src": "GAMBAR hlm.40",
+    "g": "nogyo-14-24.webp",
+    "ga": "Selang pipih hitam yang digulung"
+   },
+   {
+    "q": "Metode penyiraman pada gambar adalah…",
+    "o": [
+     "Penyiraman pangkal",
+     "Penyiraman atas",
+     "Penyiraman alur"
+    ],
+    "a": 0,
+    "e": "Air keluar di pangkal tanaman lewat selang berlubang.",
+    "src": "GAMBAR hlm.27",
+    "g": "nogyo-15-15.webp",
+    "ga": "Selang berlubang di pangkal tanaman"
+   },
+   {
+    "q": "Mesin pada gambar adalah…",
+    "o": [
+     "Rotery marcher (membuat bidang datar untuk mulsa)",
+     "Mesin bedengan tinggi",
+     "Pemanen daun bawang"
+    ],
+    "a": 0,
+    "e": "Rotery marcher meratakan bedengan sekaligus memasang mulsa.",
+    "src": "GAMBAR hlm.32",
+    "g": "nogyo-14-10.webp",
+    "ga": "Mesin merah beroda dengan penggilas di belakang"
+   },
+   {
+    "q": "Kata Jepang untuk “memakai (topi)” adalah…",
+    "o": [
+     "おろす",
+     "きる",
+     "かぶる",
+     "すてる"
+    ],
+    "a": 2,
+    "e": "memakai (topi) = かぶる."
+   },
+   {
+    "q": "Media kultur pada tanaman hidroponik di gambar ditunjukkan nomor…",
+    "o": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "a": 3,
+    "e": "Nomor 4 adalah media tempat akar tanaman tumbuh.",
+    "src": "S9 no.22",
+    "g": "nogyo-13-22.webp",
+    "ga": "Skema hidroponik dengan nomor 1 sampai 4"
+   },
+   {
+    "q": "Kata Jepang untuk “terluka” adalah…",
+    "o": [
+     "けがする",
+     "たがやす",
+     "ふむ",
+     "おさえる"
+    ],
+    "a": 0,
+    "e": "terluka = けがする（怪我する）.",
+    "src": "Kosakata pertanian"
+   },
+   {
+    "q": "Selain dimakan sebagai kentang segar, kentang juga dipakai sebagai…",
+    "o": [
+     "Pakan ternak",
+     "Bahan baku gandum",
+     "Bahan baku pati dan makanan olahan"
+    ],
+    "a": 2,
+    "e": "Kentang diolah menjadi pati, keripik, dan makanan olahan lain.",
+    "src": "S7 no.11"
+   },
+   {
+    "q": "Untuk satu jenis tanaman, waktu budidaya dan caranya bisa berbeda-beda.",
+    "o": [
+     "Benar",
+     "Salah"
+    ],
+    "a": 0,
+    "k": 1,
+    "e": "Benar. Contoh: tomat bisa ditanam di lahan terbuka, rumah kaca, atau dengan percepatan dan perlambatan panen."
+   },
+   {
+    "q": "Benih padi yang sudah direndam dan siap tanam adalah nomor…",
+    "o": [
+     "Nomor 2 (tunas pendek)",
+     "Nomor 1 (belum bertunas)",
+     "Nomor 3 (tunas panjang)"
+    ],
+    "a": 0,
+    "e": "Benih siap tanam baru bertunas pendek (sekitar 1 mm). Belum bertunas berarti belum siap, tunas panjang mudah patah.",
+    "g": "nogyo-10-27.webp",
+    "ga": "Tiga benih padi bernomor 1 sampai 3"
+   },
+   {
+    "q": "Padi Asia terdiri atas dua kelompok utama, yaitu…",
+    "o": [
+     "Indica dan Japonica",
+     "Japonica dan Glaberrima",
+     "Indica dan Glaberrima"
+    ],
+    "a": 0,
+    "e": "Padi Asia (Oryza sativa) dibagi menjadi Indica dan Japonica. Glaberrima adalah padi Afrika."
+   },
+   {
+    "q": "Penyambungan nomor 3 pada gambar adalah penyambungan…",
+    "o": [
+     "Pada samping",
+     "Pada celah",
+     "Potong"
+    ],
+    "a": 0,
+    "e": "Batang atas dipasang ke sisi batang bawah yang diiris.",
+    "src": "GAMBAR hlm.25",
+    "g": "nogyo-15-07.webp",
+    "ga": "Tiga metode penyambungan bernomor 1 sampai 3"
+   },
+   {
+    "q": "Pohon dewasa ditunjukkan pada nomor…",
+    "o": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "a": 2,
+    "e": "Pohon dewasa tajuknya paling besar dan lebar.",
+    "src": "S9 no.39",
+    "g": "nogyo-13-39.webp",
+    "ga": "Empat pohon dengan tahap pertumbuhan berbeda"
+   },
+   {
+    "q": "Kata Jepang untuk “membuka” adalah…",
+    "o": [
+     "はこぶ",
+     "けす",
+     "あける",
+     "つける"
+    ],
+    "a": 2,
+    "e": "membuka = あける."
+   }
+  ]
+ ]
+}
