@@ -382,7 +382,7 @@ window.KN_DATA = function(tr){
     ['Sesi listening: tidak bisa kembali ke soal sebelumnya.','聴解セクション：前の問題には戻れません。','Listening section: you cannot go back to earlier questions.'],
     ['Sedang memutar…','再生中…','Playing…'], ['Kesempatan putar habis','再生回数の上限に達しました','No plays left'],
     ['Selesaikan ujian?','試験を終了しますか？','Finish the exam?'], ['Jawaban tidak bisa diubah lagi.','解答は変更できなくなります。','Answers can no longer be changed.'],
-    ['Tinjau lagi','見直す','Review again'], ['Selesaikan','終了する','Finish'], ['Pindah','進む','Move on'],
+    ['Tinjau lagi','見直す','Review again'], ['Selesaikan','終了する','Finish'], ['Kalkulator','電卓','Calculator'], ['Pindah','進む','Move on'],
 
     // --- simulasi JFT: hasil & tinjau ---
     ['Tinjau jawaban','解答を見直す','Review answers'], ['Simpan hasil','結果を保存','Save result'], ['Menyimpan…','保存中…','Saving…'],
