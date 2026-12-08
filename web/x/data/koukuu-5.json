@@ -1,5 +1,5 @@
 {
- "n": "Paket 5",
+ "n": "Paket soal 5",
  "bidang": "koukuu",
  "s": [
   [
@@ -13,7 +13,8 @@
     ],
     "a": 0,
     "e": "Benar. Modul hal.4 bab B1: beberapa belt loader punya atap pelindung (canopy) saat hujan. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "praktik"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang pemuatan ULD dan barang bulk (modul hal.13 bab B3)?",
@@ -25,7 +26,8 @@
     ],
     "a": 1,
     "e": "Salah. Modul hal.13 bab B3: rem dolly/cart wajib dikunci penuh saat dilepas dari traktor untuk cegah bahaya. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "praktik"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang keamanan bandara dan kartu ID (modul hal.12 bab A5)?",
@@ -37,7 +39,8 @@
     ],
     "a": 1,
     "e": "Benar. Modul hal.12 bab A5: ID card standar wajib dipajang terlihat jelas saat masuk area terbatas. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.15 bab A6)?",
@@ -49,7 +52,8 @@
     ],
     "a": 2,
     "e": "hal.15 bab A6: menuju pintu kargo depan bawah pesawat narrow-body, jaga jarak minimal 1m dari mesin/propeler. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.21 bab A6)?",
@@ -61,7 +65,8 @@
     ],
     "a": 1,
     "e": "Benar. Modul hal.21 bab A6: marka ini menandai ada taxiway pesawat yang lebih diprioritaskan di depan. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang kualitas transportasi udara dan pencegahan kecelakaan (modul hal.18 bab A7)?",
@@ -73,7 +78,8 @@
     ],
     "a": 3,
     "e": "Salah. Modul hal.18 bab A7: penumpang tetap menilai kepercayaan dari sikap kerja yang terlihat dari ruang tunggu/kabin, jadi sikap kerja tetap penting. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang tanda keberangkatan dan bahaya blast mesin (modul hal.9 bab A3)?",
@@ -85,7 +91,8 @@
     ],
     "a": 3,
     "e": "hal.9 bab A3: tanda keberangkatan termasuk watchman memberi sinyal all clear. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.15 bab A6)?",
@@ -97,7 +104,8 @@
     ],
     "a": 1,
     "e": "Salah. Modul hal.15 bab A6: saat kendaraan mundur, pemandu tidak boleh berada tepat di belakangnya. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang alur kerja kedatangan pesawat (modul hal.10 bab B2)?",
@@ -109,7 +117,8 @@
     ],
     "a": 3,
     "e": "Benar. Modul hal.10 bab B2 (Figure 2): nomor ULD dan posisi muat dicocokkan lewat instruction sheet. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "praktik"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang penyortiran kargo dan forklift (modul hal.31 bab B6)?",
@@ -121,7 +130,8 @@
     ],
     "a": 2,
     "e": "Benar. Modul hal.31 bab B6: tanda batas tumpuk menunjukkan maksimal jumlah susunan ke atas. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "praktik"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang kualitas transportasi udara dan pencegahan kecelakaan (modul hal.18 bab A7)?",
@@ -133,7 +143,8 @@
     ],
     "a": 2,
     "e": "Salah. Modul hal.18 bab A7: setiap petugas wajib mengecek ulang hasil kerjanya sendiri, karena semua pekerjaan adalah akumulasi pengecekan. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang penyortiran bagasi (modul hal.27 bab B5)?",
@@ -145,7 +156,8 @@
     ],
     "a": 3,
     "e": "hal.27 bab B5: claim tag di bagasi dipakai untuk memilah bagasi per maskapai/tujuan lewat belt. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "praktik"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang keamanan bandara dan kartu ID (modul hal.12 bab A5)?",
@@ -157,7 +169,8 @@
     ],
     "a": 1,
     "e": "hal.12 bab A5: pemeriksaan keamanan untuk penumpang/bagasi untuk cegah pembajakan dan bom pesawat. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang pemuatan ULD dan barang bulk (modul hal.13 bab B3)?",
@@ -169,7 +182,8 @@
     ],
     "a": 2,
     "e": "hal.13 bab B3: saat traktor berbelok, dolly/cart bisa mendekat tak terduga akibat gaya sentrifugal, perlu waspada. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "praktik"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang barang berbahaya dan berat pesawat (modul hal.11 bab A4)?",
@@ -181,7 +195,8 @@
     ],
     "a": 2,
     "e": "Benar. Modul hal.11 bab A4 (Figure5): berat total pesawat terdiri dari berat kosong plus muatan (perlengkapan, awak, bahan bakar, air, muatan berbayar). PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang tanda keberangkatan dan bahaya blast mesin (modul hal.9 bab A3)?",
@@ -193,7 +208,8 @@
     ],
     "a": 0,
     "e": "Benar. Modul hal.9 bab A3 (Figure3): tanda pesawat akan berangkat termasuk lampu anti-collision menyala dan mesin mulai hidup. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang pemuatan ULD dan barang bulk (modul hal.12 bab B3)?",
@@ -205,7 +221,8 @@
     ],
     "a": 2,
     "e": "Benar. Modul hal.12 bab B3: ruang kargo bulk dimuat pakai belt loader dan prosesnya manual, bukan ULD yang langsung dimasukkan utuh. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "praktik"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang layanan penumpang (ground staff) (modul hal.44 bab B10)?",
@@ -217,7 +234,8 @@
     ],
     "a": 2,
     "e": "Benar. Modul hal.44 bab B10: demi keselamatan, penumpang yang mabuk berat atau mencurigakan bisa ditolak naik pesawat. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "praktik"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang keterbatasan pandangan dan prioritas pesawat di area terbatas (modul hal.7 bab A2)?",
@@ -229,7 +247,8 @@
     ],
     "a": 3,
     "e": "hal.7 bab A2: zona 40m di depan pesawat yang taxi wajib bebas kendaraan/rintangan tanpa pengarahan marshaller. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang pemuatan ULD dan barang bulk (modul hal.13 bab B3)?",
@@ -241,7 +260,8 @@
     ],
     "a": 0,
     "e": "Benar. Modul hal.13 bab B3: muatan curah (bulk) diangkut truk biasa atau bulk cart. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "praktik"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang pengertian ground handling (modul hal.7 bab B1)?",
@@ -253,7 +273,8 @@
     ],
     "a": 3,
     "e": "Benar. Modul hal.7-8 bab B1: mekanik, marshaller, dan alat menunggu di tempat aman sebelum pesawat tiba. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "praktik"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang barang berbahaya dan berat pesawat (modul hal.23 bab A4)?",
@@ -265,7 +286,8 @@
     ],
     "a": 2,
     "e": "hal.23 bab A4: cairan mudah terbakar = titik nyala ≤60°C. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.14 bab A6)?",
@@ -277,7 +299,8 @@
     ],
     "a": 0,
     "e": "Salah. Modul hal.14 bab A6: membawa pekerja di atas fork/pallet forklift atau cart dilarang total. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang alur kerja kedatangan pesawat (modul hal.9 bab B2)?",
@@ -289,7 +312,8 @@
     ],
     "a": 2,
     "e": "Salah. Modul hal.9 bab B2: pindah muatan antar-maskapai berbeda TIDAK tampil di monitor info, wajib konfirmasi ke controller. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "praktik"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang kualitas transportasi udara dan pencegahan kecelakaan (modul hal.19 bab A7)?",
@@ -301,7 +325,8 @@
     ],
     "a": 0,
     "e": "Benar. Modul hal.19 bab A7: saat shisa-koshou, memastikan dengan mata adanya kondisi tidak aman juga penting. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang barang berbahaya dan berat pesawat (modul hal.10 bab A4)?",
@@ -313,7 +338,8 @@
     ],
     "a": 2,
     "e": "hal.10 bab A4: barang berbahaya (bahan peledak, senjata tajam dll.) dilarang hukum kecuali kasus khusus. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang keterbatasan pandangan dan prioritas pesawat di area terbatas (modul hal.7 bab A2)?",
@@ -325,7 +351,8 @@
     ],
     "a": 2,
     "e": "hal.7 bab A2: dari posisi terbang normal, pilot tidak bisa melihat ujung sayap kanan maupun kiri. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang keterbatasan pandangan dan prioritas pesawat di area terbatas (modul hal.7 bab A2)?",
@@ -337,7 +364,8 @@
     ],
     "a": 2,
     "e": "Benar. Modul hal.7 bab A2: dari kokpit, penghalang di darat hanya terlihat jika berjarak minimal 15m di depan. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang pemuatan ULD dan barang bulk (modul hal.18 bab B3)?",
@@ -349,7 +377,8 @@
     ],
     "a": 3,
     "e": "hal.18 bab B3: barang berat wajib diberi sinyal ke pekerja penerima sebelum dimuat lewat belt. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "praktik"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang keamanan bandara dan kartu ID (modul hal.12 bab A5)?",
@@ -361,7 +390,8 @@
     ],
     "a": 2,
     "e": "Benar. Modul hal.12 bab A5: pemeriksaan keamanan bertujuan mencegah pembajakan/pengeboman pesawat. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang pengertian ground handling (modul hal.7 bab B1)?",
@@ -373,7 +403,8 @@
     ],
     "a": 1,
     "e": "hal.7 bab B1: IATA membuat Airport Handling Manual sebagai standar kontrak ground handling antar maskapai. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "praktik"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang tanda keberangkatan dan bahaya blast mesin (modul hal.9 bab A3)?",
@@ -385,7 +416,8 @@
     ],
     "a": 0,
     "e": "hal.9 bab A3: tanda keberangkatan di antaranya lampu anti-collision menyala. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang pentingnya keselamatan penerbangan (modul hal.6 bab A1)?",
@@ -397,7 +429,8 @@
     ],
     "a": 1,
     "e": "Benar. Modul hal.6 bab A1: walau tidak sampai fatal, kecelakaan bisa meninggalkan trauma fisik dan psikologis dalam. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang kualitas transportasi udara dan pencegahan kecelakaan (modul hal.18 bab A7)?",
@@ -409,7 +442,8 @@
     ],
     "a": 0,
     "e": "hal.18 bab A7: pekerjaan harus cepat, pasti, dan teliti agar kualitas layanan tinggi. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.15 bab A6)?",
@@ -421,7 +455,8 @@
     ],
     "a": 1,
     "e": "Benar. Modul hal.15 bab A6: pemandu wajib memastikan tak ada penghalang/pekerja di sekitar jalur kendaraan. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang kualitas transportasi udara dan pencegahan kecelakaan (modul hal.17 bab A7)?",
@@ -433,7 +468,8 @@
     ],
     "a": 2,
     "e": "hal.17 bab A7: 3 ukuran kualitas transportasi udara: keselamatan, ketepatan waktu, kenyamanan. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang pentingnya keselamatan penerbangan (modul hal.6 bab A1)?",
@@ -445,7 +481,8 @@
     ],
     "a": 0,
     "e": "Benar. Modul hal.6 bab A1: maskapai memegang tanggung jawab besar atas nyawa penumpang, jadi keselamatan harus selalu diutamakan. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.21 bab A6)?",
@@ -457,7 +494,8 @@
     ],
     "a": 0,
     "e": "Salah. Modul hal.21 bab A6: ESA (area tunggu alat) ditetapkan di LUAR ERA, bukan di dalamnya. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.21 bab A6)?",
@@ -469,7 +507,8 @@
     ],
     "a": 0,
     "e": "hal.21 Reference-1: ESA bisa dipakai 30 menit sebelum spot-in, lalu wajib segera pergi setelah pekerjaan selesai. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang pengertian ground handling (modul hal.7 bab B1)?",
@@ -481,7 +520,8 @@
     ],
     "a": 2,
     "e": "Benar. Modul hal.7 bab B1: petugas dan alat penurun kontainer dari ruang kargo sudah siap di spot sebelum pesawat tiba. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "praktik"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang pemuatan ULD dan barang bulk (modul hal.13 bab B3)?",
@@ -493,7 +533,8 @@
     ],
     "a": 1,
     "e": "Benar. Modul hal.13 bab B3: saat menikung, gaya sentrifugal bisa membuat dolly/cart mendekat tanpa diduga. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "praktik"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang barang berbahaya dan berat pesawat (modul hal.10 bab A4)?",
@@ -505,7 +546,8 @@
     ],
     "a": 0,
     "e": "hal.10 bab A4: contoh barang berbahaya termasuk kalengan semprot (hairspray, anti nyamuk dll). PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.13 bab A6)?",
@@ -517,7 +559,8 @@
     ],
     "a": 2,
     "e": "Salah. Modul hal.13 bab A6: pencegahan heat stroke butuh KOMBINASI hidrasi/garam berkala dan istirahat cukup, bukan salah satu saja. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang barang berbahaya dan berat pesawat (modul hal.10 bab A4)?",
@@ -529,7 +572,8 @@
     ],
     "a": 3,
     "e": "Benar. Modul hal.10 bab A4: sisi hisap mesin jet sama bahayanya dengan sisi buang, ada zona yang wajib dihindari total. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    },
    {
     "q": "Manakah pernyataan yang BENAR tentang keselamatan kerja dan berkendara di ramp (modul hal.13 bab A6)?",
@@ -541,7 +585,8 @@
     ],
     "a": 1,
     "e": "hal.13 bab A6: pekerja bongkar muat wajib pakai helm pengaman dengan tali dagu terpasang benar. PERLU DICEK.",
-    "k": 1
+    "k": 1,
+    "kat": "teori"
    }
   ]
  ]

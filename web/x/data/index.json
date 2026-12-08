@@ -296,7 +296,7 @@
   "locked": 1
  },
  {
-  "n": "Paket 1",
+  "n": "Paket soal 1",
   "file": "koukuu-1.json",
   "bidang": "koukuu",
   "on": 1,
@@ -304,7 +304,7 @@
   "jumlah": 45
  },
  {
-  "n": "Paket 2",
+  "n": "Paket soal 2",
   "file": "koukuu-2.json",
   "bidang": "koukuu",
   "on": 1,
@@ -312,7 +312,7 @@
   "jumlah": 45
  },
  {
-  "n": "Paket 3",
+  "n": "Paket soal 3",
   "file": "koukuu-3.json",
   "bidang": "koukuu",
   "on": 1,
@@ -320,7 +320,7 @@
   "jumlah": 45
  },
  {
-  "n": "Paket 4",
+  "n": "Paket soal 4",
   "file": "koukuu-4.json",
   "bidang": "koukuu",
   "on": 1,
@@ -328,7 +328,7 @@
   "jumlah": 45
  },
  {
-  "n": "Paket 5",
+  "n": "Paket soal 5",
   "file": "koukuu-5.json",
   "bidang": "koukuu",
   "on": 1,
@@ -336,7 +336,7 @@
   "jumlah": 45
  },
  {
-  "n": "Paket 6",
+  "n": "Paket soal 6",
   "file": "koukuu-6.json",
   "bidang": "koukuu",
   "on": 1,

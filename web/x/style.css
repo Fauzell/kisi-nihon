@@ -375,6 +375,8 @@ body:has(.cert)::before{background:var(--bg)}   /* pita status bar ikut warna ha
 .pbar{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin:var(--s-5) 0 var(--s-6)}
 .wscore{margin:calc(var(--s-6) * -1) 0 var(--s-6);font-size:var(--t-sm)}
 .wscore b{font-size:var(--t-lg)}
+.wscore.pass b{color:var(--good)}
+.wscore.fail b{color:var(--bad)}
 .pbar i{display:block;height:100%;background:var(--red)}
 
 

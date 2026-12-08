@@ -173,9 +173,11 @@ async function resKunci(){
 function res0(){
  clearInterval(S.tid);clearSave();app.className="";document.querySelectorAll(".ov").forEach(e=>e.remove());
  let ok=0,tot=0,kor="";const bars=[];let wTot=0,wGot=0,wOk=true;
+ let katOk=true,tOk=0,tTot=0,pOk=0,pTot=0;
  S.sets.forEach((d,x)=>{
   const A=S.R[x]||[];let so=0;
   d.forEach((q,i)=>{if(typeof q.w!=="number"){wOk=false;return}wTot+=q.w;if(A[i]===q.a)wGot+=q.w});
+  d.forEach((q,i)=>{if(q.kat!=="teori"&&q.kat!=="praktik"){katOk=false;return}const benar=A[i]===q.a;if(q.kat==="teori"){tTot++;if(benar)tOk++}else{pTot++;if(benar)pOk++}});
   const items=d.map((q,i)=>{const v=A[i],s=v==null?2:v===q.a?1:0;if(s==1)so++;
    const st=s==1?["ok","✓","Benar"]:s==0?["bad","✗","Salah"]:["none","–","Tidak dijawab"];
    const raw=q.q.includes('<span class="qq">')?q.q.split('<span class="qq">')[1]:q.q;
@@ -212,6 +214,7 @@ function res0(){
  <section class="sc"><dl class="r3"><div><dt><b>正答数:</b><small>Correct answers</small></dt><dd class="big2">${ok}<span class="of"> / ${tot}</span></dd></div><div><dt><b>正答率:</b><small>Practice score</small></dt><dd class="big2 lv">${pct}%</dd></div><div><dt><b>誤答:</b><small>Incorrect</small></dt><dd>${ng}</dd></div><div><dt><b>無回答:</b><small>Unanswered</small></dt><dd>${un}</dd></div></dl>
  <div class="pbar" role="img" aria-label="Practice score ${pct}%"><i style="width:${pct}%"></i></div>
  ${wOk&&wTot>0?`<p class="wscore"><b>${Math.round(wGot*10)/10} / ${Math.round(wTot)} poin</b> <small>— bukan skor resmi</small></p>`:""}
+ ${katOk&&tTot>0&&pTot>0?(()=>{const tp=Math.round(tOk/tTot*100),pp=Math.round(pOk/pTot*100),lulus=tp>=65&&pp>=65;return`<p class="wscore ${lulus?"pass":"fail"}"><b>Teori ${tp}% · Praktik ${pp}% · ${lulus?"LULUS":"TIDAK LULUS"}</b> <small>(syarat 65%/65%) — bukan kelulusan resmi SSW</small></p>`})():""}
  <b class="sh">セクション毎の正答率 · Percentage of correct answers per section</b>
  ${bars.map((v,x)=>`<div class="sb"><div class="sl"><b>${cur.bidang?"Bagian "+(x+1):SJ[x][0]}</b><small>${cur.bidang?"Section "+(x+1):SJ[x][1]}</small></div><div class="tr"><i style="width:${v}%"></i></div><span class="pc">${v}%</span></div>`).join("")}</section></article>
  <div id="lkw"></div>
