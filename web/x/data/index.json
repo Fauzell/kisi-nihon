@@ -176,116 +176,116 @@
   "menit": 60
  },
  {
-  "n": "Paket Ujian Resmi",
-  "on": 1,
-  "jumlah": 45,
-  "file": "nogyo-resmi-1.json",
-  "bidang": "nogyo",
-  "menit": 60
- },
- {
   "n": "Paket 1",
+  "file": "inshoku-1.json",
+  "bidang": "inshoku",
   "on": 1,
-  "jumlah": 25,
-  "file": "nogyo-1.json",
-  "bidang": "nogyo",
-  "menit": 25
+  "menit": 70,
+  "jumlah": 40
  },
  {
   "n": "Paket 2",
+  "file": "inshoku-2.json",
+  "bidang": "inshoku",
   "on": 1,
-  "jumlah": 25,
-  "file": "nogyo-2.json",
-  "bidang": "nogyo",
-  "menit": 25
+  "menit": 70,
+  "jumlah": 40
  },
  {
   "n": "Paket 3",
+  "file": "inshoku-3.json",
+  "bidang": "inshoku",
   "on": 1,
-  "jumlah": 25,
-  "file": "nogyo-3.json",
-  "bidang": "nogyo",
-  "menit": 25
+  "menit": 70,
+  "jumlah": 40
  },
  {
   "n": "Paket 4",
+  "file": "inshoku-4.json",
+  "bidang": "inshoku",
   "on": 1,
-  "jumlah": 25,
-  "file": "nogyo-4.json",
-  "bidang": "nogyo",
-  "menit": 25
+  "menit": 70,
+  "jumlah": 40
  },
  {
   "n": "Paket 5",
+  "file": "inshoku-5.json",
+  "bidang": "inshoku",
   "on": 1,
-  "jumlah": 25,
-  "file": "nogyo-5.json",
-  "bidang": "nogyo",
-  "menit": 25
+  "menit": 70,
+  "jumlah": 40
  },
  {
   "n": "Paket 6",
+  "file": "inshoku-6.json",
+  "bidang": "inshoku",
   "on": 1,
-  "jumlah": 25,
-  "file": "nogyo-6.json",
-  "bidang": "nogyo",
-  "menit": 25
+  "menit": 70,
+  "jumlah": 40
  },
  {
   "n": "Paket 7",
+  "file": "inshoku-7.json",
+  "bidang": "inshoku",
   "on": 1,
-  "jumlah": 25,
+  "menit": 70,
+  "jumlah": 40
+ },
+ {
+  "n": "Paket 1",
+  "file": "nogyo-1.json",
+  "bidang": "nogyo",
+  "on": 1,
+  "menit": 60,
+  "jumlah": 45
+ },
+ {
+  "n": "Paket 2",
+  "file": "nogyo-2.json",
+  "bidang": "nogyo",
+  "on": 1,
+  "menit": 60,
+  "jumlah": 45
+ },
+ {
+  "n": "Paket 3",
+  "file": "nogyo-3.json",
+  "bidang": "nogyo",
+  "on": 1,
+  "menit": 60,
+  "jumlah": 45
+ },
+ {
+  "n": "Paket 4",
+  "file": "nogyo-4.json",
+  "bidang": "nogyo",
+  "on": 1,
+  "menit": 60,
+  "jumlah": 45
+ },
+ {
+  "n": "Paket 5",
+  "file": "nogyo-5.json",
+  "bidang": "nogyo",
+  "on": 1,
+  "menit": 60,
+  "jumlah": 45
+ },
+ {
+  "n": "Paket 6",
+  "file": "nogyo-6.json",
+  "bidang": "nogyo",
+  "on": 1,
+  "menit": 60,
+  "jumlah": 45
+ },
+ {
+  "n": "Paket 7",
   "file": "nogyo-7.json",
   "bidang": "nogyo",
-  "menit": 25
- },
- {
-  "n": "Paket 8",
   "on": 1,
-  "jumlah": 25,
-  "file": "nogyo-8.json",
-  "bidang": "nogyo",
-  "menit": 25
- },
- {
-  "n": "Paket 9",
-  "on": 1,
-  "jumlah": 25,
-  "file": "nogyo-9.json",
-  "bidang": "nogyo",
-  "menit": 25
- },
- {
-  "n": "Paket 10",
-  "on": 1,
-  "jumlah": 25,
-  "file": "nogyo-10.json",
-  "bidang": "nogyo",
-  "menit": 25
- },
- {
-  "n": "Paket 11",
-  "on": 1,
-  "jumlah": 25,
-  "file": "nogyo-11.json",
-  "bidang": "nogyo",
-  "menit": 25
- },
- {
-  "n": "Paket 12",
-  "on": 1,
-  "jumlah": 25,
-  "file": "nogyo-12.json",
-  "bidang": "nogyo",
-  "menit": 25
- },
- {
-  "n": "Paket 13",
-  "on": 1,
-  "jumlah": 9,
-  "file": "nogyo-13.json",
-  "bidang": "nogyo",
-  "menit": 9
+  "menit": 60,
+  "jumlah": 45
  },
  {
   "n": "Paket Listening (segera hadir)",
@@ -294,109 +294,5 @@
   "bidang": "nogyo",
   "menit": 25,
   "locked": 1
- },
- {
-  "n": "Paket Ujian Resmi",
-  "on": 1,
-  "jumlah": 40,
-  "file": "inshoku-resmi-1.json",
-  "bidang": "inshoku",
-  "menit": 70
- },
- {
-  "n": "Paket 1",
-  "on": 1,
-  "jumlah": 25,
-  "file": "inshoku-1.json",
-  "bidang": "inshoku",
-  "menit": 25
- },
- {
-  "n": "Paket 2",
-  "on": 1,
-  "jumlah": 25,
-  "file": "inshoku-2.json",
-  "bidang": "inshoku",
-  "menit": 25
- },
- {
-  "n": "Paket 3",
-  "on": 1,
-  "jumlah": 25,
-  "file": "inshoku-3.json",
-  "bidang": "inshoku",
-  "menit": 25
- },
- {
-  "n": "Paket 4",
-  "on": 1,
-  "jumlah": 25,
-  "file": "inshoku-4.json",
-  "bidang": "inshoku",
-  "menit": 25
- },
- {
-  "n": "Paket 5",
-  "on": 1,
-  "jumlah": 25,
-  "file": "inshoku-5.json",
-  "bidang": "inshoku",
-  "menit": 25
- },
- {
-  "n": "Paket 6",
-  "on": 1,
-  "jumlah": 25,
-  "file": "inshoku-6.json",
-  "bidang": "inshoku",
-  "menit": 25
- },
- {
-  "n": "Paket 7",
-  "on": 1,
-  "jumlah": 25,
-  "file": "inshoku-7.json",
-  "bidang": "inshoku",
-  "menit": 25
- },
- {
-  "n": "Paket 8",
-  "on": 1,
-  "jumlah": 25,
-  "file": "inshoku-8.json",
-  "bidang": "inshoku",
-  "menit": 25
- },
- {
-  "n": "Paket 9",
-  "on": 1,
-  "jumlah": 25,
-  "file": "inshoku-9.json",
-  "bidang": "inshoku",
-  "menit": 25
- },
- {
-  "n": "Paket 10",
-  "on": 1,
-  "jumlah": 25,
-  "file": "inshoku-10.json",
-  "bidang": "inshoku",
-  "menit": 25
- },
- {
-  "n": "Paket 11",
-  "on": 1,
-  "jumlah": 25,
-  "file": "inshoku-11.json",
-  "bidang": "inshoku",
-  "menit": 25
- },
- {
-  "n": "Paket 12",
-  "on": 1,
-  "jumlah": 21,
-  "file": "inshoku-12.json",
-  "bidang": "inshoku",
-  "menit": 21
  }
 ]
