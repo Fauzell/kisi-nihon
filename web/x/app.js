@@ -1,7 +1,7 @@
 /* KISI NIHON · simulasi JFT-Basic A2
    Soal tidak lagi ditulis di file ini: daftar paket ada di data/index.json,
    isi tiap paket ada di data/<nama-paket>.json. */
-const Q=new URLSearchParams(location.search),DEMO=Q.has("d")||Q.has("demo"),BID=Q.get("b")||"";let BHS=(()=>{try{return localStorage.getItem("kisi-sim-bhs")==="ja"?"ja":"id"}catch(e){return"id"}})();let BG=(()=>{try{const v=localStorage.getItem("kisi-sim-bagian");return["teori","listening","simulasi"].includes(v)?v:"teori"}catch(e){return"teori"}})();const BN={nogyo:["Pertanian","農業","Agriculture"],kaigo:["Kaigo","介護","Nursing care"]}[Q.get("b")||""]||["","",""];  // x/?d = hanya paket demo (?demo = alamat lama)
+const Q=new URLSearchParams(location.search),DEMO=Q.has("d")||Q.has("demo"),BID=Q.get("b")||"";let BHS=(()=>{try{return localStorage.getItem("kisi-sim-bhs")==="ja"?"ja":"id"}catch(e){return"id"}})();let BG=(()=>{try{const v=localStorage.getItem("kisi-sim-bagian");return["teori","listening","simulasi"].includes(v)?v:"teori"}catch(e){return"teori"}})();const BN={nogyo:["Pertanian","農業","Agriculture"],kaigo:["Kaigo","介護","Nursing care"],inshoku:["Pengolahan Makanan","飲食料品製造業","Food Manufacturing"]}[Q.get("b")||""]||["","",""];  // x/?d = hanya paket demo (?demo = alamat lama)
 const MENIT=p=>p.menit||60;
 let P=[];                 // daftar paket dari data/index.json
 const PK={};              // cache paket yang sudah dimuat

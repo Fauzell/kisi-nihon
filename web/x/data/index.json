@@ -238,5 +238,13 @@
   "bidang": "kaigo",
   "bahasa": "id",
   "menit": 60
+ },
+ {
+  "n": "Paket 1",
+  "on": 1,
+  "jumlah": 42,
+  "file": "inshoku-1.json",
+  "bidang": "inshoku",
+  "menit": 42
  }
 ]
