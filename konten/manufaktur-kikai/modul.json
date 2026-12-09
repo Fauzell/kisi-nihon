@@ -1,0 +1,926 @@
+{
+ "_catatan": "Modul 工業製品製造業, Buku A 機械金属加工 (Buku B/C menyusul), dibuat 9 Des 2026 dengan skill EBLA. Acuan topik: 製造分野特定技能1号評価試験 学習用参考テキスト（機械金属加工区分）2026年7月 第二版, AOTS/JAIM (一般財団法人海外産業人材育成協会 / 一般社団法人工業製品製造技能人材機構). Kalimat dan soal ditulis sendiri, bukan disalin. Furigana: 漢字{かな}. PERLU DICEK (fakta, angka, bahasa Jepang) oleh praktisi permesinan logam dan penutur Jepang.",
+ "bidang": "工業製品製造業",
+ "nama": "Manufaktur",
+ "buku": {
+  "A": [
+   "機械金属加工",
+   "Mesin dan logam"
+  ]
+ },
+ "pilot": [
+  "A1"
+ ],
+ "bab": [
+  {
+   "kode": "A1",
+   "judul": "Format ujian dan cara belajar",
+   "tujuan": "Kamu bisa menyebut 2 bagian ujian SSW 機械金属加工 beserta nilai lulusnya, dan 1 alasan kenapa menyontek saat ujian dilarang keras (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Format ujian dan cara belajar",
+     "tujuan": "Kamu bisa menyebut 2 bagian ujian SSW 機械金属加工 beserta nilai lulusnya, dan 1 alasan kenapa menyontek saat ujian dilarang keras (tuntas ≥ 80%).",
+     "istilah": [
+      "学科試験",
+      "実技試験",
+      "技能検定3級",
+      "不正行為",
+      "合格基準"
+     ],
+     "poin": [
+      "Ujian SSW 機械{きかい}金属{きんぞく}加工{かこう} terdiri dari **学科試験{がっかしけん}** (30 soal benar/salah, 40 menit) dan **実技試験{じつぎしけん}** (10 soal penilaian gambar/perencanaan kerja, 40 menit), setara **技能検定{ぎのうけんてい}3級{きゅう}** dalam tingkat kesulitan.",
+      "**合格基準{ごうかくきじゅん}** untuk lulus: skor teori minimal 65% DAN skor praktik minimal 60%; keduanya harus tercapai, bukan rata-rata gabungan.",
+      "**不正行為{ふせいこうい}** (menyontek, membawa HP, membantu peserta lain) membuat peserta digugurkan langsung dan bisa dilarang ikut ujian lagi; umur minimal 17 tahun, WNI 18 tahun ke atas."
+     ],
+     "situasi": {
+      "tanya": "Temanmu bertanya kenapa harus lulus 2 bagian terpisah, bukan nilai rata-rata saja. Apa jawabanmu?",
+      "jawab": "Karena syarat lulus memang ditentukan per bagian: teori minimal 65% dan praktik minimal 60%, keduanya wajib tercapai sendiri-sendiri.",
+      "alasan": "Kalau dirata-rata, pekerja bisa lulus walau sama sekali tidak paham praktik atau teori, padahal keduanya penting untuk keselamatan kerja di pabrik."
+     },
+     "cek": [
+      {
+       "q": "学科試験{がっかしけん}は30問{もん}で、制限時間{せいげんじかん}は40分{ぷん}である。",
+       "a": true,
+       "why": "学科試験{がっかしけん} = 30 soal, 40 menit."
+      },
+      {
+       "q": "実技試験{じつぎしけん}に合格{ごうかく}するには、65%以上{いじょう}の正解{せいかい}が必要{ひつよう}である。",
+       "a": false,
+       "why": "実技試験{じつぎしけん} (praktik) ambangnya 60%, bukan 65% (65% itu untuk 学科試験{がっかしけん}/teori)."
+      },
+      {
+       "q": "試験中{しけんちゅう}にスマートフォンを使{つか}うことは不正行為{ふせいこうい}にあたる。",
+       "a": true,
+       "why": "Membawa/memakai alat komunikasi saat ujian termasuk kecurangan."
+      }
+     ],
+     "ringkas": [
+      "学科試験{がっかしけん}: 30 soal benar/salah, 40 menit; 実技試験{じつぎしけん}: 10 soal, 40 menit.",
+      "合格基準{ごうかくきじゅん}: teori ≥65% DAN praktik ≥60%, dua-duanya wajib.",
+      "不正行為{ふせいこうい} saat ujian membuat peserta digugurkan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A2",
+   "judul": "Dasar keselamatan kerja dan komunikasi tim",
+   "tujuan": "Kamu bisa menyebut tujuan 労働安全衛生法 dan 3 kata dalam ほうれんそう beserta gunanya di tempat kerja (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Dasar keselamatan kerja dan komunikasi tim",
+     "tujuan": "Kamu bisa menyebut tujuan 労働安全衛生法 dan 3 kata dalam ほうれんそう beserta gunanya di tempat kerja (tuntas ≥ 80%).",
+     "istilah": [
+      "労働災害",
+      "労働安全衛生法",
+      "報告",
+      "連絡",
+      "相談"
+     ],
+     "poin": [
+      "**労働安全衛生法{ろうどうあんぜんえいせいほう}** adalah dasar hukum keselamatan dan kesehatan kerja di Jepang; tujuannya mencegah **労働災害{ろうどうさいがい}** dan menjaga kesehatan pekerja di pabrik, termasuk di bidang 機械{きかい}金属{きんぞく}加工{かこう}.",
+      "**ほうれんそう** adalah singkatan 3 kebiasaan komunikasi wajib di tempat kerja Jepang: **報告{ほうこく}** (lapor hasil ke atasan), **連絡{れんらく}** (info perubahan ke rekan), **相談{そうだん}** (konsultasi sebelum memutuskan sendiri).",
+      "Selain ほうれんそう, あいさつ (salam) yang baik ke rekan kerja juga bagian penting budaya kerja aman: komunikasi lancar mengurangi kesalahpahaman yang bisa berujung kecelakaan."
+     ],
+     "situasi": {
+      "tanya": "Kamu ragu apakah mesin boleh dijalankan karena ada suara aneh, tapi target produksi sedang dikejar. Apa yang kamu lakukan?",
+      "jawab": "相談{そうだん} ke atasan atau senior dulu, bukan memaksa menjalankan mesin sendiri.",
+      "alasan": "Suara aneh bisa jadi tanda kerusakan; konsultasi dulu mencegah kecelakaan kerja yang lebih besar daripada keterlambatan produksi."
+     },
+     "cek": [
+      {
+       "q": "労働安全衛生法{ろうどうあんぜんえいせいほう}は、労働災害{ろうどうさいがい}を防{ふせ}ぐための法律{ほうりつ}である。",
+       "a": true,
+       "why": "Itu tujuan utama UU keselamatan dan kesehatan kerja."
+      },
+      {
+       "q": "ほうれんそうの「そう」は、掃除{そうじ}を意味{いみ}する。",
+       "a": false,
+       "why": "\"そう\" dalam ほうれんそう berarti 相談{そうだん} (konsultasi), bukan 掃除{そうじ} (bersih-bersih)."
+      },
+      {
+       "q": "作業{さぎょう}の予定{よてい}が変{か}わったときは、同僚{どうりょう}に連絡{れんらく}するべきである。",
+       "a": true,
+       "why": "連絡{れんらく} memang untuk menyampaikan perubahan ke rekan kerja."
+      }
+     ],
+     "ringkas": [
+      "労働安全衛生法{ろうどうあんぜんえいせいほう} = dasar hukum keselamatan dan kesehatan kerja, mencegah 労働災害{ろうどうさいがい}.",
+      "ほうれんそう: 報告{ほうこく} (lapor), 連絡{れんらく} (info), 相談{そうだん} (konsultasi).",
+      "Komunikasi lancar (termasuk あいさつ) mengurangi risiko kecelakaan kerja."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A3",
+   "judul": "5S dan pendidikan keselamatan",
+   "tujuan": "Kamu bisa menyebut 5 unsur 5S dan perbedaan 雇入教育, 特別教育, OJT (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "5S dan pendidikan keselamatan",
+     "tujuan": "Kamu bisa menyebut 5 unsur 5S dan perbedaan 雇入教育, 特別教育, OJT (tuntas ≥ 80%).",
+     "istilah": [
+      "整理",
+      "整頓",
+      "雇入教育",
+      "特別教育",
+      "OJT"
+     ],
+     "poin": [
+      "**5S** terdiri dari 整理{せいり} (memilah: buang yang tidak perlu), **整頓{せいとん}** (menata: tempat tetap, mudah diambil), 清掃{せいそう} (membersihkan), 清潔{せいけつ} (menjaga bersih), 躾{しつけ} (disiplin menjalankan kebiasaan ini). Pabrik rapi dan bersih mengurangi kecelakaan.",
+      "Aturan **三定{さんてい}** (tiga tetap) membantu 整頓{せいとん}: barang punya tempat tetap, jumlah tetap, dan nama/label tetap, supaya langsung terlihat kalau ada yang hilang atau salah tempat.",
+      "Tiga jenis pendidikan keselamatan: **雇入教育{やといいれきょういく}** (wajib untuk semua karyawan baru saat masuk kerja), **特別教育{とくべつきょういく}** (wajib sebelum mengoperasikan mesin berbahaya tertentu seperti crane atau forklift), dan **OJT** (belajar sambil bekerja langsung didampingi senior di lapangan)."
+     ],
+     "situasi": {
+      "tanya": "Kamu baru dipindah tugas untuk mengoperasikan crane kecil di pabrik, padahal belum pernah memakainya. Apa yang harus terjadi dulu?",
+      "jawab": "Kamu harus menerima 特別教育{とくべつきょういく} (pendidikan khusus) untuk crane dulu, bukan langsung mengoperasikannya.",
+      "alasan": "Mesin berbahaya seperti crane butuh pendidikan khusus wajib sebelum dioperasikan, demi keselamatan diri sendiri dan rekan kerja."
+     },
+     "cek": [
+      {
+       "q": "5Sの「整頓{せいとん}」とは、不要{ふよう}な物{もの}を捨{す}てることである。",
+       "a": false,
+       "why": "Membuang barang tidak perlu adalah 整理{せいり}, bukan 整頓{せいとん} (整頓{せいとん} = menata barang di tempat tetap)."
+      },
+      {
+       "q": "特別教育{とくべつきょういく}は、危険{きけん}な機械{きかい}を操作{そうさ}する前{まえ}に必要{ひつよう}である。",
+       "a": true,
+       "why": "Pendidikan khusus wajib sebelum mengoperasikan mesin berbahaya."
+      },
+      {
+       "q": "OJTとは、先輩{せんぱい}の指導{しどう}を受{う}けながら現場{げんば}で学{まな}ぶことである。",
+       "a": true,
+       "why": "Itu definisi OJT (On the Job Training)."
+      }
+     ],
+     "ringkas": [
+      "5S: 整理{せいり}・整頓{せいとん}・清掃{せいそう}・清潔{せいけつ}・躾{しつけ}; 三定{さんてい} membantu 整頓{せいとん} jadi konsisten.",
+      "雇入教育{やといいれきょういく} wajib untuk semua karyawan baru.",
+      "特別教育{とくべつきょういく} wajib sebelum mengoperasikan mesin berbahaya; OJT belajar langsung di lapangan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A4",
+   "judul": "Alat pelindung diri dan penilaian risiko",
+   "tujuan": "Kamu bisa menyebut 3 alat pelindung diri umum di pabrik dan langkah dasar リスクアセスメント (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Alat pelindung diri dan penilaian risiko",
+     "tujuan": "Kamu bisa menyebut 3 alat pelindung diri umum di pabrik dan langkah dasar リスクアセスメント (tuntas ≥ 80%).",
+     "istilah": [
+      "保護具",
+      "リスクアセスメント",
+      "ハインリッヒの法則",
+      "安全表示",
+      "絶対安全"
+     ],
+     "poin": [
+      "**保護具{ほごぐ}** (helm, kacamata pelindung, sarung tangan, masker, sepatu keselamatan) dipilih sesuai jenis bahaya pekerjaan dan wajib dipakai dengan benar, bukan sekadar dibawa.",
+      "**リスクアセスメント** adalah langkah sistematis: kenali bahaya di tempat kerja, nilai seberapa besar risikonya, lalu tentukan cara mengurangi atau menghilangkannya sebelum pekerjaan dimulai.",
+      "**ハインリッヒの法則{ほうそく}** mengingatkan bahwa 1 kecelakaan berat selalu didahului banyak kejadian ringan dan nyaris celaka; karena itu laporan kejadian kecil penting, dan ingat **絶対安全{ぜったいあんぜん}** tidak pernah benar-benar ada, jadi kewaspadaan harus terus-menerus."
+     ],
+     "situasi": {
+      "tanya": "Kamu melihat rekan kerja melepas kacamata pelindung saat menggerinda karena merasa \"sudah hati-hati dan tidak pernah kena masalah\". Apa pendapatmu?",
+      "jawab": "Tetap berbahaya; 絶対安全{ぜったいあんぜん} tidak pernah ada, dan 保護具{ほごぐ} wajib dipakai terus selama pekerjaan berisiko berlangsung, bukan tergantung perasaan aman.",
+      "alasan": "Rasa \"sudah terbiasa aman\" justru sering mendahului kecelakaan berat menurut ハインリッヒの法則{ほうそく}."
+     },
+     "cek": [
+      {
+       "q": "保護具{ほごぐ}は、作業{さぎょう}の種類{しゅるい}に関係{かんけい}なく同{おな}じものを使{つか}えばよい。",
+       "a": false,
+       "why": "APD dipilih sesuai jenis bahaya pekerjaan masing-masing, bukan selalu sama."
+      },
+      {
+       "q": "ハインリッヒの法則{ほうそく}は、1件{けん}の重大{じゅうだい}な事故{じこ}の背後{はいご}に多{おお}くの軽微{けいび}な事例{じれい}があることを示{しめ}す。",
+       "a": true,
+       "why": "Itu inti rasio 1:29:300 dalam hukum Heinrich."
+      },
+      {
+       "q": "絶対安全{ぜったいあんぜん}という状態{じょうたい}は、現場{げんば}で常{つね}に実現{じつげん}できる。",
+       "a": false,
+       "why": "絶対安全{ぜったいあんぜん} (risiko nol mutlak) dianggap tidak pernah benar-benar tercapai; kewaspadaan harus terus dijaga."
+      }
+     ],
+     "ringkas": [
+      "保護具{ほごぐ} dipilih sesuai bahaya pekerjaan dan wajib dipakai benar.",
+      "リスクアセスメント: kenali bahaya → nilai risiko → kurangi/hilangkan.",
+      "ハインリッヒの法則{ほうそく} (1:29:300): 絶対安全{ぜったいあんぜん} tidak pernah ada, kewaspadaan harus terus-menerus."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A5",
+   "judul": "Dasar manajemen kualitas (QCD dan 4M)",
+   "tujuan": "Kamu bisa menjelaskan 3 unsur QCD dan 4 unsur 4M dalam proses produksi (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Dasar manajemen kualitas (QCD dan 4M)",
+     "tujuan": "Kamu bisa menjelaskan 3 unsur QCD dan 4 unsur 4M dalam proses produksi (tuntas ≥ 80%).",
+     "istilah": [
+      "品質",
+      "納期",
+      "三現主義",
+      "PDCAサイクル",
+      "作業標準"
+     ],
+     "poin": [
+      "**QCD** adalah 3 unsur utama manajemen produksi: **品質{ひんしつ}** (Quality, mutu produk), コスト (Cost, biaya produksi), dan **納期{のうき}** (Delivery, ketepatan jadwal pengiriman); ketiganya harus seimbang, tidak boleh mengorbankan satu demi yang lain.",
+      "**4M** adalah 4 unsur penyebab masalah produksi: 人{ひと} (Man, manusia/pekerja), 機械{きかい} (Machine, mesin), 材料{ざいりょう} (Material, bahan), 方法{ほうほう} (Method, metode kerja). Saat ada masalah kualitas, periksa keempat unsur ini satu per satu.",
+      "**三現主義{さんげんしゅぎ}** (lihat langsung 現場{げんば}/tempat, 現物{げんぶつ}/benda, 現実{げんじつ}/kondisi nyata) dipakai saat menyelidiki masalah, dan **PDCAサイクル** (Plan-Do-Check-Act) dijalankan terus-menerus bersama **作業標準{さぎょうひょうじゅん}** untuk menjaga dan meningkatkan kualitas secara berkelanjutan."
+     ],
+     "situasi": {
+      "tanya": "Ada produk cacat ditemukan di akhir jalur produksi. Apa langkah pertama yang sesuai 三現主義{さんげんしゅぎ}, bukan langsung menebak penyebabnya dari meja kantor?",
+      "jawab": "Pergi langsung ke 現場{げんば} (tempat produksi), melihat 現物{げんぶつ} (produk cacatnya), dan memeriksa 現実{げんじつ} (kondisi sebenarnya saat itu).",
+      "alasan": "Menebak dari jauh tanpa melihat kondisi nyata sering salah menduga penyebab, sehingga perbaikan tidak tepat sasaran."
+     },
+     "cek": [
+      {
+       "q": "QCDの「D」は、Delivery（納期{のうき}）を意味{いみ}する。",
+       "a": true,
+       "why": "D dalam QCD = Delivery/納期{のうき}."
+      },
+      {
+       "q": "4Mの中{なか}に「お金{かね}（Money）」は含{ふく}まれる。",
+       "a": false,
+       "why": "4M = 人{ひと}・機械{きかい}・材料{ざいりょう}・方法{ほうほう} (Man, Machine, Material, Method), bukan Money."
+      },
+      {
+       "q": "PDCAサイクルは、一度{いちど}実行{じっこう}すれば終{お}わりである。",
+       "a": false,
+       "why": "PDCA diulang terus-menerus (Plan→Do→Check→Act→kembali ke Plan) untuk peningkatan berkelanjutan."
+      }
+     ],
+     "ringkas": [
+      "QCD: 品質{ひんしつ} (Quality), コスト (Cost), 納期{のうき} (Delivery) harus seimbang.",
+      "4M: 人{ひと}・機械{きかい}・材料{ざいりょう}・方法{ほうほう} diperiksa saat ada masalah kualitas.",
+      "三現主義{さんげんしゅぎ} (現場{げんば}・現物{げんぶつ}・現実{げんじつ}) + PDCAサイクル + 作業標準{さぎょうひょうじゅん} menjaga kualitas berkelanjutan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A6",
+   "judul": "QC tujuh alat dan standar internasional",
+   "tujuan": "Kamu bisa menyebut 3 dari 7 alat QC dan beda fungsi JIS dengan ISO (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "QC tujuh alat dan standar internasional",
+     "tujuan": "Kamu bisa menyebut 3 dari 7 alat QC dan beda fungsi JIS dengan ISO (tuntas ≥ 80%).",
+     "istilah": [
+      "チェックシート",
+      "パレート図",
+      "特性要因図",
+      "ヒストグラム",
+      "JIS"
+     ],
+     "poin": [
+      "**QC七{なな}つ道具{どうぐ}** adalah 7 alat sederhana analisis kualitas: **チェックシート**, **パレート図{ず}**, **特性要因図{とくせいよういんず}**, **ヒストグラム**, グラフ, 管理図{かんりず}, 散布図{さんぷず}. Semuanya membantu menemukan dan memahami masalah kualitas dari data, bukan dari tebakan.",
+      "**パレート図{ず}** menunjukkan penyebab mana yang paling sering terjadi (biasanya sedikit penyebab menyumbang sebagian besar masalah), sementara **特性要因図{とくせいよういんず}** mengelompokkan kemungkinan penyebab menurut kategori seperti 4M (manusia, mesin, bahan, metode).",
+      "**JIS** (Standar Industri Jepang) dan **ISO** (standar internasional) sama-sama menjaga kualitas dan keselamatan produk; JIS berlaku nasional di Jepang, ISO berlaku lintas negara agar produk bisa diterima di pasar dunia."
+     ],
+     "situasi": {
+      "tanya": "Ada 5 jenis cacat produk ditemukan bulan ini. Kamu ingin tahu jenis cacat mana yang paling sering terjadi supaya perbaikan difokuskan ke situ. Alat QC apa yang paling cocok?",
+      "jawab": "パレート図{ず} (diagram Pareto), karena menunjukkan urutan penyebab dari yang paling sering ke paling jarang secara visual.",
+      "alasan": "Dengan パレート図{ず} bisa langsung terlihat penyebab terbesar tanpa menebak, sehingga perbaikan difokuskan ke masalah yang paling berdampak."
+     },
+     "cek": [
+      {
+       "q": "パレート図{ず}は、不良{ふりょう}の原因{げんいん}を頻度{ひんど}順{じゅん}に示{しめ}す図{ず}である。",
+       "a": true,
+       "why": "Itu fungsi diagram Pareto."
+      },
+      {
+       "q": "特性要因図{とくせいよういんず}は、別名{べつめい}ヒストグラムとも呼{よ}ばれる。",
+       "a": false,
+       "why": "特性要因図{とくせいよういんず} juga disebut diagram Ishikawa/fishbone, bukan ヒストグラム (yang beda fungsi: distribusi data)."
+      },
+      {
+       "q": "JISは日本{にほん}の国内{こくない}標準{ひょうじゅん}であり、ISOは国際{こくさい}標準{ひょうじゅん}である。",
+       "a": true,
+       "why": "Itu beda cakupan JIS (nasional) dan ISO (internasional)."
+      }
+     ],
+     "ringkas": [
+      "QC七{なな}つ道具{どうぐ}: チェックシート, パレート図{ず}, 特性要因図{とくせいよういんず}, ヒストグラム, グラフ, 管理図{かんりず}, 散布図{さんぷず}.",
+      "パレート図{ず} cari penyebab terbesar; 特性要因図{とくせいよういんず} kelompokkan penyebab menurut 4M.",
+      "JIS = standar nasional Jepang; ISO = standar internasional."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A7",
+   "judul": "Dasar kimia, sumber daya, dan listrik",
+   "tujuan": "Kamu bisa menjelaskan pH dan 3R, serta beda arus searah dan bolak-balik (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Dasar kimia, sumber daya, dan listrik",
+     "tujuan": "Kamu bisa menjelaskan pH dan 3R, serta beda arus searah dan bolak-balik (tuntas ≥ 80%).",
+     "istilah": [
+      "pH",
+      "酸化還元",
+      "3R",
+      "直流",
+      "交流"
+     ],
+     "poin": [
+      "**pH** mengukur tingkat asam-basa suatu cairan (0-14, netral di 7); penting untuk memilih cairan pembersih logam yang aman dan tidak merusak material. **酸化還元{さんかかんげん}** menjelaskan reaksi kimia dasar seperti karat (oksidasi) pada logam.",
+      "**3R** (Reduce, Reuse, Recycle) adalah prinsip mengurangi limbah produksi: kurangi pemakaian bahan sejak awal, pakai ulang yang masih bisa dipakai, dan daur ulang sisa produksi; termasuk bagian dari konsep サーキュラーエコノミー (ekonomi sirkular).",
+      "**直流{ちょくりゅう}** (DC, arah arus tetap seperti dari baterai) dan **交流{こうりゅう}** (AC, arah arus bolak-balik seperti jaringan listrik pabrik) adalah dua jenis dasar arus listrik yang perlu dipahami sebelum bekerja dengan mesin dan peralatan listrik di pabrik."
+     ],
+     "situasi": {
+      "tanya": "Pabrik ingin mengurangi limbah logam sisa potongan sebelum dibuang. Prinsip apa yang cocok diterapkan, dan contoh tindakannya?",
+      "jawab": "3R; contohnya mengumpulkan sisa potongan logam untuk didaur ulang (Recycle) daripada langsung dibuang.",
+      "alasan": "3R mengurangi dampak lingkungan dan biaya pembuangan limbah pabrik."
+     },
+     "cek": [
+      {
+       "q": "pHが7のとき、その液体{えきたい}は中性{ちゅうせい}である。",
+       "a": true,
+       "why": "pH 7 = netral."
+      },
+      {
+       "q": "3Rとは、Reduce、Reuse、Repairのことである。",
+       "a": false,
+       "why": "3R yang benar adalah Reduce, Reuse, Recycle (bukan Repair)."
+      },
+      {
+       "q": "直流{ちょくりゅう}は、電流{でんりゅう}の向{む}きが周期的{しゅうきてき}に変{か}わる電流{でんりゅう}である。",
+       "a": false,
+       "why": "Itu definisi 交流{こうりゅう} (AC); 直流{ちょくりゅう} (DC) arahnya tetap."
+      }
+     ],
+     "ringkas": [
+      "pH mengukur asam-basa (0-14); 酸化還元{さんかかんげん} mendasari reaksi seperti karat.",
+      "3R: Reduce, Reuse, Recycle, bagian dari ekonomi sirkular.",
+      "直流{ちょくりゅう} (DC) arah tetap; 交流{こうりゅう} (AC) arah bolak-balik."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A8",
+   "judul": "Dasar pemeriksaan dan jenis inspeksi",
+   "tujuan": "Kamu bisa menyebut 3 titik pemeriksaan proses produksi dan beda 全数検査/抜取検査 (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Dasar pemeriksaan dan jenis inspeksi",
+     "tujuan": "Kamu bisa menyebut 3 titik pemeriksaan proses produksi dan beda 全数検査/抜取検査 (tuntas ≥ 80%).",
+     "istilah": [
+      "受入検査",
+      "工程検査",
+      "出荷検査",
+      "全数検査",
+      "抜取検査"
+     ],
+     "poin": [
+      "Inspeksi dilakukan di 3 titik proses produksi: **受入検査{うけいれけんさ}** (saat bahan baku datang), **工程検査{こうていけんさ}** (di tengah setiap tahapan produksi, supaya cacat ketahuan lebih awal dan tidak diteruskan ke proses berikutnya), dan **出荷検査{しゅっかけんさ}** (pemeriksaan akhir sebelum dikirim ke pelanggan).",
+      "**全数検査{ぜんすうけんさ}** memeriksa 100% produk satu per satu (akurat tapi makan waktu dan biaya, cocok untuk komponen kritis/keselamatan), sedangkan **抜取検査{ぬきとりけんさ}** memeriksa sebagian sampel yang mewakili keseluruhan (lebih efisien untuk produksi massal, tapi berisiko melewatkan cacat tersembunyi).",
+      "Semakin awal cacat ditemukan dalam proses produksi, semakin kecil biaya perbaikannya; karena itu **工程検査{こうていけんさ}** di setiap tahapan sangat penting, bukan hanya mengandalkan pemeriksaan akhir."
+     ],
+     "situasi": {
+      "tanya": "Pabrik memproduksi 10.000 baut kecil setiap hari untuk dijual umum (bukan komponen pesawat/medis). Jenis inspeksi apa yang lebih masuk akal, 全数検査{ぜんすうけんさ} atau 抜取検査{ぬきとりけんさ}?",
+      "jawab": "抜取検査{ぬきとりけんさ}, karena jumlah produksi sangat besar dan risikonya bukan untuk keselamatan kritis, jadi inspeksi sampel lebih efisien dari segi waktu dan biaya.",
+      "alasan": "全数検査{ぜんすうけんさ} untuk produksi sebesar itu akan memakan waktu dan biaya sangat besar, padahal tingkat risiko produk tidak setinggi komponen kritis."
+     },
+     "cek": [
+      {
+       "q": "受入検査{うけいれけんさ}は、製品{せいひん}を出荷{しゅっか}する前{まえ}に行{おこな}う検査{けんさ}である。",
+       "a": false,
+       "why": "受入検査{うけいれけんさ} dilakukan saat bahan baku MASUK pabrik, bukan sebelum produk dikirim (itu 出荷検査{しゅっかけんさ})."
+      },
+      {
+       "q": "全数検査{ぜんすうけんさ}は、すべての製品{せいひん}を1つずつ検査{けんさ}する方法{ほうほう}である。",
+       "a": true,
+       "why": "Itu definisi inspeksi 100%."
+      },
+      {
+       "q": "工程検査{こうていけんさ}は、不良品{ふりょうひん}を早期{そうき}に発見{はっけん}するために重要{じゅうよう}である。",
+       "a": true,
+       "why": "Deteksi dini lewat inspeksi proses mengurangi biaya perbaikan."
+      }
+     ],
+     "ringkas": [
+      "3 titik inspeksi: 受入検査{うけいれけんさ} (bahan masuk), 工程検査{こうていけんさ} (selama proses), 出荷検査{しゅっかけんさ} (sebelum kirim).",
+      "全数検査{ぜんすうけんさ} = periksa semua (akurat, mahal); 抜取検査{ぬきとりけんさ} = periksa sampel (efisien, berisiko lewat).",
+      "Deteksi cacat lebih awal (工程検査{こうていけんさ}) menghemat biaya perbaikan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A9",
+   "judul": "Uji merusak dan tanpa merusak",
+   "tujuan": "Kamu bisa menyebut 2 jenis uji merusak dan 2 metode uji tanpa merusak beserta kegunaannya (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Uji merusak dan tanpa merusak",
+     "tujuan": "Kamu bisa menyebut 2 jenis uji merusak dan 2 metode uji tanpa merusak beserta kegunaannya (tuntas ≥ 80%).",
+     "istilah": [
+      "硬さ試験",
+      "衝撃試験",
+      "超音波探傷試験",
+      "液体浸透探傷試験",
+      "官能検査"
+     ],
+     "poin": [
+      "**破壊検査{はかいけんさ}** (uji merusak, produk jadi tidak bisa dipakai lagi setelah diuji) termasuk **硬{かた}さ試験{しけん}** dan **衝撃試験{しょうげきしけん}**; dipakai saat informasi yang dibutuhkan hanya bisa didapat dengan cara ini, biasanya dari sampel saja, bukan semua produk.",
+      "**非破壊検査{ひはかいけんさ}** (uji tanpa merusak, produk tetap utuh setelah diuji) termasuk **超音波探傷試験{ちょうおんぱたんしょうしけん}** (mendeteksi cacat di DALAM material pakai gelombang suara), **液体浸透探傷試験{えきたいしんとうたんしょうしけん}** (mendeteksi retak di PERMUKAAN material pakai cairan penetran), 放射線透過検査{ほうしゃせんとうかけんさ} (sinar X/gamma), dan 磁粉探傷検査{じふんたんしょうけんさ} (medan magnet bocor).",
+      "**官能検査{かんのうけんさ}** memakai 5 indra manusia (視覚{しかく} penglihatan, 聴覚{ちょうかく} pendengaran, 嗅覚{きゅうかく} penciuman, 触覚{しょっかく} perabaan, 味覚{みかく} pengecapan) untuk menilai kualitas yang sulit diukur mesin, mis. warna produk, bau aneh, atau suara mesin tidak normal."
+     ],
+     "situasi": {
+      "tanya": "Kamu perlu memeriksa apakah ada retak halus DI DALAM sebuah poros logam tanpa merusak poros itu. Metode apa yang paling cocok?",
+      "jawab": "超音波探傷試験{ちょうおんぱたんしょうしけん} (uji ultrasonik), karena bisa mendeteksi cacat di dalam material tanpa merusaknya.",
+      "alasan": "液体浸透探傷試験{えきたいしんとうたんしょうしけん} hanya mendeteksi cacat di permukaan, bukan di dalam material; 硬{かた}さ試験{しけん}/衝撃試験{しょうげきしけん} justru merusak produk."
+     },
+     "cek": [
+      {
+       "q": "硬{かた}さ試験{しけん}は、非破壊{ひはかい}検査{けんさ}の一種{いっしゅ}である。",
+       "a": false,
+       "why": "硬{かた}さ試験{しけん} termasuk 破壊検査{はかいけんさ} (uji merusak), bukan 非破壊検査{ひはかいけんさ}."
+      },
+      {
+       "q": "超音波探傷試験{ちょうおんぱたんしょうしけん}は、材料{ざいりょう}の内部{ないぶ}のキズを検出{けんしゅつ}できる。",
+       "a": true,
+       "why": "Itu fungsi uji ultrasonik."
+      },
+      {
+       "q": "官能検査{かんのうけんさ}は、人間{にんげん}の五感{ごかん}を使{つか}って品質{ひんしつ}を評価{ひょうか}する方法{ほうほう}である。",
+       "a": true,
+       "why": "Itu definisi inspeksi sensorik."
+      }
+     ],
+     "ringkas": [
+      "破壊検査{はかいけんさ} (produk rusak setelah uji): 硬{かた}さ試験{しけん}, 衝撃試験{しょうげきしけん}.",
+      "非破壊検査{ひはかいけんさ} (produk tetap utuh): 超音波探傷試験{ちょうおんぱたんしょうしけん} (dalam), 液体浸透探傷試験{えきたいしんとうたんしょうしけん} (permukaan), dll.",
+      "官能検査{かんのうけんさ} memakai 5 indra manusia untuk kualitas yang sulit diukur mesin."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A10",
+   "judul": "Dasar pengukuran, ノギス, dan マイクロメータ",
+   "tujuan": "Kamu bisa menjelaskan pentingnya ゼロ点 dan cara dasar memakai ノギス serta マイクロメータ (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Dasar pengukuran, ノギス, dan マイクロメータ",
+     "tujuan": "Kamu bisa menjelaskan pentingnya ゼロ点 dan cara dasar memakai ノギス serta マイクロメータ (tuntas ≥ 80%).",
+     "istilah": [
+      "校正",
+      "誤差",
+      "ノギス",
+      "マイクロメータ",
+      "ゼロ点"
+     ],
+     "poin": [
+      "**校正{こうせい}** memastikan alat ukur sesuai standar acuan; tanpa kalibrasi rutin, hasil ukur bisa menyimpang (muncul **誤差{ごさ}**) tanpa disadari, padahal keputusan kualitas bergantung pada angka itu.",
+      "**ノギス** (jangka sorong) mengukur dimensi luar, dalam, dan kedalaman dengan ketelitian 0,05mm/0,02mm; **マイクロメータ** (mikrometer) lebih presisi (0,01mm) memakai mekanisme sekrup, cocok untuk ukuran kecil yang butuh akurasi tinggi seperti ketebalan pelat tipis.",
+      "Sebelum mengukur dengan kedua alat ini, **ゼロ点{てん}** (titik nol) wajib dicek dan disesuaikan dulu, dan permukaan ukur (terutama mikrometer: anvil dan spindle) wajib dibersihkan dari kotoran atau minyak yang menempel, karena keduanya jadi sumber kesalahan ukur."
+     ],
+     "situasi": {
+      "tanya": "Kamu akan mengukur ketebalan pelat logam tipis dengan mikrometer, tapi langsung memakainya tanpa mengecek titik nol atau membersihkan permukaan ukur. Apa risikonya?",
+      "jawab": "Hasil ukur bisa salah (誤差{ごさ} besar) karena kotoran di permukaan atau titik nol yang bergeser, padahal keputusan apakah produk sesuai standar bergantung pada angka itu.",
+      "alasan": "ゼロ点{てん} dan kebersihan permukaan ukur adalah syarat dasar sebelum pengukuran presisi dipercaya hasilnya."
+     },
+     "cek": [
+      {
+       "q": "校正{こうせい}とは、測定器{そくていき}を標準{ひょうじゅん}の値{あたい}に合{あ}わせる作業{さぎょう}である。",
+       "a": true,
+       "why": "Itu definisi kalibrasi."
+      },
+      {
+       "q": "マイクロメータは、ノギスより測定{そくてい}の精度{せいど}が低{ひく}い。",
+       "a": false,
+       "why": "マイクロメータ (0,01mm) lebih presisi daripada ノギス (0,05mm/0,02mm), bukan lebih rendah."
+      },
+      {
+       "q": "測定{そくてい}の前{まえ}には、ゼロ点{てん}を確認{かくにん}する必要{ひつよう}はない。",
+       "a": false,
+       "why": "ゼロ点{てん} wajib dicek sebelum mengukur supaya hasil akurat."
+      }
+     ],
+     "ringkas": [
+      "校正{こうせい} menyesuaikan alat ukur ke standar; tanpa itu muncul 誤差{ごさ} tersembunyi.",
+      "ノギス (0,05/0,02mm) untuk dimensi luar/dalam/kedalaman; マイクロメータ (0,01mm) untuk presisi tinggi.",
+      "ゼロ点{てん} dan kebersihan permukaan ukur wajib dicek sebelum mengukur."
+     ],
+     "gambar": {
+      "file": "manufaktur-kikai-a10-nogisu.webp",
+      "alt": "Jangka sorong (ノギス) dengan skala utama dan skala vernier",
+      "kredit": "出典：製造分野特定技能1号評価試験 学習用参考テキスト（機械金属加工区分）AOTS/JAIM, 図6-1"
+     }
+    }
+   ]
+  },
+  {
+   "kode": "A11",
+   "judul": "Alat ukur pembanding dan gauge batas",
+   "tujuan": "Kamu bisa menjelaskan fungsi ダイヤルゲージ dan cara kerja 限界ゲージ menentukan produk sesuai/tidak (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Alat ukur pembanding dan gauge batas",
+     "tujuan": "Kamu bisa menjelaskan fungsi ダイヤルゲージ dan cara kerja 限界ゲージ menentukan produk sesuai/tidak (tuntas ≥ 80%).",
+     "istilah": [
+      "ダイヤルゲージ",
+      "シリンダゲージ",
+      "ブロックゲージ",
+      "限界ゲージ",
+      "ねじゲージ"
+     ],
+     "poin": [
+      "**ダイヤルゲージ** mendeteksi perbedaan kecil (bukan ukuran mutlak) seperti keolengan poros atau kerataan permukaan, dengan jarum penunjuk yang bergerak sesuai sentuhan sensor.",
+      "**ブロックゲージ** adalah balok logam presisi tinggi berukuran pasti, dipakai sebagai acuan standar untuk kalibrasi alat ukur lain; **シリンダゲージ** dan **ねじゲージ** adalah alat ukur khusus untuk diameter dalam silinder dan bentuk ulir.",
+      "**限界{げんかい}ゲージ** bekerja dengan dua sisi: **通{とお}り側{がわ}** (sisi masuk, harus bisa melewati produk kalau ukurannya sesuai) dan **止{と}まり側{がわ}** (sisi berhenti, harus TIDAK bisa melewati produk kalau sesuai); kalau 通{とお}り側{がわ} masuk dan 止{と}まり側{がわ} berhenti, produk dianggap sesuai rentang toleransi (tanpa perlu membaca angka pasti, cepat untuk pengecekan massal)."
+     ],
+     "situasi": {
+      "tanya": "Kamu mengecek lubang pada 200 komponen dengan 限界{げんかい}ゲージ. Pada satu komponen, baik sisi 通{とお}り側{がわ} maupun 止{と}まり側{がわ} bisa masuk semua. Apa artinya?",
+      "jawab": "Lubangnya terlalu besar (melebihi batas atas toleransi); seharusnya 止{と}まり側{がわ} tidak bisa masuk kalau ukurannya sesuai.",
+      "alasan": "限界{げんかい}ゲージ dirancang supaya 止{と}まり側{がわ} berhenti pada produk yang sesuai; kalau ikut masuk, berarti ukuran produk di luar batas toleransi yang diizinkan."
+     },
+     "cek": [
+      {
+       "q": "ダイヤルゲージは、部品{ぶひん}の絶対{ぜったい}的{てき}な寸法{すんぽう}を数値{すうち}で読{よ}み取{と}るための測定器{そくていき}である。",
+       "a": false,
+       "why": "ダイヤルゲージ mendeteksi PERBEDAAN kecil (relatif), bukan membaca ukuran mutlak langsung."
+      },
+      {
+       "q": "ブロックゲージは、他{ほか}の測定器{そくていき}を校正{こうせい}するための標準{ひょうじゅん}として使{つか}われる。",
+       "a": true,
+       "why": "Itu fungsi utama gauge blok."
+      },
+      {
+       "q": "限界{げんかい}ゲージの止{と}まり側{がわ}は、合格{ごうかく}する製品{せいひん}にも必{かなら}ず通{とお}過{か}する。",
+       "a": false,
+       "why": "止{と}まり側{がわ} justru harus BERHENTI (tidak lolos) pada produk yang sesuai standar; kalau lolos berarti produk di luar toleransi."
+      }
+     ],
+     "ringkas": [
+      "ダイヤルゲージ deteksi perbedaan kecil (keolengan/kerataan), bukan ukuran mutlak.",
+      "ブロックゲージ = standar acuan kalibrasi; シリンダゲージ dan ねじゲージ untuk diameter dalam dan ulir.",
+      "限界{げんかい}ゲージ: 通{とお}り側{がわ} harus masuk, 止{と}まり側{がわ} harus berhenti, untuk tentukan sesuai/tidak toleransi."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A12",
+   "judul": "Dasar gambar teknik dan proyeksi sudut ketiga",
+   "tujuan": "Kamu bisa menjelaskan fungsi 尺度 pada gambar dan prinsip dasar 第三角法 (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Dasar gambar teknik dan proyeksi sudut ketiga",
+     "tujuan": "Kamu bisa menjelaskan fungsi 尺度 pada gambar dan prinsip dasar 第三角法 (tuntas ≥ 80%).",
+     "istilah": [
+      "尺度",
+      "第三角法",
+      "正面図",
+      "断面図",
+      "寸法線"
+     ],
+     "poin": [
+      "**尺度{しゃくど}** menunjukkan perbandingan ukuran gambar dengan benda sebenarnya (mis. 1:2 berarti gambar separuh ukuran asli); tanpa memahami skala, ukuran di gambar bisa salah dibaca.",
+      "**第三角法{だいさんかくほう}** adalah standar menggambar pandangan benda dari berbagai sisi (depan, atas, samping) yang dipakai di Jepang; **正面図{しょうめんず}** (pandangan depan) jadi acuan utama, pandangan lain disusun berdasarkan posisinya.",
+      "**断面図{だんめんず}** dipakai menunjukkan struktur bagian DALAM benda yang tidak terlihat dari gambar pandangan biasa (mis. lubang tersembunyi), sedangkan **寸法線{すんぽうせん}** (garis dimensi, dengan tanda panah di ujungnya) menunjukkan ukuran pasti suatu bagian benda di gambar."
+     ],
+     "situasi": {
+      "tanya": "Kamu melihat gambar teknik komponen dengan lubang di tengahnya yang tidak terlihat jelas bentuknya dari pandangan depan biasa. Jenis gambar apa yang membantu melihat bentuk lubang itu?",
+      "jawab": "断面図{だんめんず} (pandangan potongan), karena menunjukkan struktur bagian dalam benda yang tersembunyi dari pandangan luar biasa.",
+      "alasan": "正面図{しょうめんず} hanya menunjukkan bentuk luar; untuk melihat detail lubang atau struktur dalam, gambar harus \"dipotong\" secara ilustrasi lewat 断面図{だんめんず}."
+     },
+     "cek": [
+      {
+       "q": "尺度{しゃくど}1:2{いちたいに}の図面{ずめん}は、実物{じつぶつ}と同{おな}じ大{おお}きさで描{えが}かれている。",
+       "a": false,
+       "why": "尺度{しゃくど} 1:2 berarti gambar digambar SETENGAH ukuran asli, bukan sama besar."
+      },
+      {
+       "q": "日本{にほん}の図面{ずめん}は、一般{いっぱん}的{てき}に第三角法{だいさんかくほう}で描{えが}かれる。",
+       "a": true,
+       "why": "第三角法{だいさんかくほう} adalah standar umum gambar teknik di Jepang."
+      },
+      {
+       "q": "断面図{だんめんず}は、物体{ぶったい}の外側{そとがわ}の形{かたち}だけを表{あらわ}す図{ず}である。",
+       "a": false,
+       "why": "断面図{だんめんず} justru menunjukkan struktur BAGIAN DALAM benda, bukan hanya bentuk luar."
+      }
+     ],
+     "ringkas": [
+      "尺度{しゃくど} = perbandingan ukuran gambar vs benda asli (mis. 1:2).",
+      "第三角法{だいさんかくほう} = standar proyeksi gambar teknik Jepang; 正面図{しょうめんず} jadi acuan utama.",
+      "断面図{だんめんず} tunjukkan struktur dalam benda; 寸法線{すんぽうせん} (dengan tanda panah) tunjukkan ukuran pasti."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A13",
+   "judul": "Toleransi geometri dan simbol pengelasan",
+   "tujuan": "Kamu bisa menjelaskan fungsi データム pada 幾何公差 dan membaca dasar 溶接記号 (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Toleransi geometri dan simbol pengelasan",
+     "tujuan": "Kamu bisa menjelaskan fungsi データム pada 幾何公差 dan membaca dasar 溶接記号 (tuntas ≥ 80%).",
+     "istilah": [
+      "幾何公差",
+      "データム",
+      "表面性状",
+      "溶接記号",
+      "開先"
+     ],
+     "poin": [
+      "**幾何公差{きかこうさ}** mengatur batas penyimpangan BENTUK, POSISI, dan ORIENTASI suatu bagian komponen (bukan sekadar ukuran panjang/lebar); dipakai saat kelurusan, kerataan, atau posisi relatif suatu bagian sangat penting untuk fungsi produk.",
+      "**データム** adalah bidang/garis/titik acuan yang jadi referensi pengukuran toleransi geometri; tanpa データム yang jelas, toleransi geometri tidak bisa diukur dan dibandingkan secara konsisten.",
+      "**溶接記号{ようせつきごう}** adalah simbol standar di gambar teknik yang menunjukkan jenis dan posisi sambungan las yang diminta; sebelum mengelas pelat tebal, biasanya dibuat **開先{かいさき}** (alur/celah) dulu di tepi material supaya logam las bisa masuk dan menyatu kuat ke seluruh ketebalan sambungan."
+     ],
+     "situasi": {
+      "tanya": "Gambar teknik menunjukkan simbol toleransi kerataan pada sebuah bidang komponen, dengan tanda huruf acuan di sampingnya yang menunjuk ke bidang lain. Apa fungsi tanda huruf acuan itu?",
+      "jawab": "Itu adalah データム (bidang acuan); toleransi kerataan bidang tersebut diukur relatif terhadap bidang acuan yang ditunjuk, bukan diukur sembarangan.",
+      "alasan": "幾何公差{きかこうさ} selalu butuh データム yang jelas supaya pengukuran bisa dilakukan dan dibandingkan secara konsisten oleh siapa pun yang memeriksa."
+     },
+     "cek": [
+      {
+       "q": "幾何公差{きかこうさ}は、部品{ぶひん}の長{なが}さや幅{はば}の数値{すうち}だけを規定{きてい}するものである。",
+       "a": false,
+       "why": "幾何公差{きかこうさ} mengatur bentuk, posisi, dan orientasi, bukan hanya ukuran panjang/lebar."
+      },
+      {
+       "q": "データムとは、幾何公差{きかこうさ}を測定{そくてい}する際{さい}の基準{きじゅん}となる点{てん}・線{せん}・面{めん}のことである。",
+       "a": true,
+       "why": "Itu definisi データム."
+      },
+      {
+       "q": "厚{あつ}い鋼板{こうはん}を溶接{ようせつ}するとき、開先{かいさき}加工{かこう}は不要{ふよう}である。",
+       "a": false,
+       "why": "Pelat tebal umumnya perlu 開先{かいさき} (alur) dulu supaya logam las bisa menyatu kuat ke seluruh ketebalan sambungan."
+      }
+     ],
+     "ringkas": [
+      "幾何公差{きかこうさ} atur bentuk/posisi/orientasi komponen, bukan cuma ukuran.",
+      "データム = bidang/garis/titik acuan pengukuran toleransi geometri.",
+      "溶接記号{ようせつきごう} tunjukkan jenis sambungan las; 開先{かいさき} (alur) dibuat dulu untuk pelat tebal."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A14",
+   "judul": "Keselamatan operasi mesin dan 5S di lapangan",
+   "tujuan": "Kamu bisa menyebut 2 risiko operasi mesin bor/gerinda dan isi dasar 作業手順書 (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Keselamatan operasi mesin dan 5S di lapangan",
+     "tujuan": "Kamu bisa menyebut 2 risiko operasi mesin bor/gerinda dan isi dasar 作業手順書 (tuntas ≥ 80%).",
+     "istilah": [
+      "ボール盤",
+      "グラインダー",
+      "旋盤",
+      "5S活動",
+      "作業手順書"
+     ],
+     "poin": [
+      "Mengoperasikan **ボール盤{ばん}** (mesin bor) dan **グラインダー** (gerinda) berisiko tinggi: material yang tidak dikunci kuat bisa terlempar saat dibor, dan pecahan batu gerinda atau percikan logam panas bisa melukai mata/kulit jika kacamata dan pelindung tidak dipakai.",
+      "Saat mengoperasikan **旋盤{せんばん}** (mesin bubut) yang berputar, sarung tangan justru TIDAK dipakai karena berisiko tersangkut dan tertarik masuk ke mesin berputar, berbeda dari pekerjaan lain yang justru mewajibkan sarung tangan.",
+      "**5S活動{かつどう}** rutin (bukan cuma sekali) menjaga area mesin tetap rapi dan bebas bahaya tersembunyi, dan **作業手順書{さぎょうてじゅんしょ}** memberi panduan langkah kerja yang benar dan aman untuk tiap jenis pekerjaan, supaya semua pekerja mengikuti cara yang sama dan terbukti aman."
+     ],
+     "situasi": {
+      "tanya": "Rekan kerja memakai sarung tangan tebal saat mengoperasikan mesin bubut (旋盤{せんばん}) karena khawatir tangannya lecet kena serpihan logam. Apa risikonya?",
+      "jawab": "Sarung tangan justru berbahaya di mesin bubut yang berputar, karena bisa tersangkut bagian berputar dan menarik tangan masuk ke mesin.",
+      "alasan": "Aturan keselamatan mesin berputar seperti 旋盤{せんばん} umumnya justru melarang sarung tangan, berbeda dari pekerjaan lain yang mewajibkannya."
+     },
+     "cek": [
+      {
+       "q": "ボール盤{ばん}で穴{あな}を開{あ}ける前{まえ}には、材料{ざいりょう}をしっかり固定{こてい}する必要{ひつよう}がある。",
+       "a": true,
+       "why": "Material yang tidak dikunci bisa terlempar saat dibor."
+      },
+      {
+       "q": "旋盤{せんばん}を操作{そうさ}するときは、安全{あんぜん}のため必{かなら}ず手袋{てぶくろ}を着用{ちゃくよう}する。",
+       "a": false,
+       "why": "Pada mesin berputar seperti 旋盤{せんばん}, sarung tangan justru umumnya tidak dipakai karena risiko tersangkut."
+      },
+      {
+       "q": "5S活動{かつどう}は、一度{いちど}だけ実施{じっし}すればそれで十分{じゅうぶん}である。",
+       "a": false,
+       "why": "5S harus dilakukan rutin terus-menerus, bukan satu kali saja."
+      }
+     ],
+     "ringkas": [
+      "ボール盤{ばん} dan グラインダー berisiko: material tak terkunci/pelindung tak dipakai bisa melukai.",
+      "旋盤{せんばん} (mesin berputar) justru TIDAK pakai sarung tangan, risiko tersangkut.",
+      "5S活動{かつどう} harus rutin; 作業手順書{さぎょうてじゅんしょ} jadi panduan langkah kerja aman yang sama untuk semua."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A15",
+   "judul": "Sifat logam dan perlakuan panas",
+   "tujuan": "Kamu bisa membedakan 弾性 dan 塑性, serta menyebut tujuan 焼入れ・焼戻し・焼なまし (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Sifat logam dan perlakuan panas",
+     "tujuan": "Kamu bisa membedakan 弾性 dan 塑性, serta menyebut tujuan 焼入れ・焼戻し・焼なまし (tuntas ≥ 80%).",
+     "istilah": [
+      "弾性",
+      "塑性",
+      "焼入れ",
+      "焼戻し",
+      "焼なまし"
+     ],
+     "poin": [
+      "**弾性{だんせい}** adalah sifat material kembali ke bentuk semula setelah gaya dihilangkan (seperti pegas), sedangkan **塑性{そせい}** adalah sifat material berubah bentuk PERMANEN (tidak kembali) kalau gaya melebihi batas tertentu; proses pembentukan logam seperti press memanfaatkan sifat plastisitas ini.",
+      "Tiga perlakuan panas dasar logam: **焼入{やきい}れ** (quenching: panaskan lalu dinginkan CEPAT untuk mengeraskan, tapi material jadi getas), **焼戻{やきもど}し** (tempering: panaskan ulang suhu LEBIH RENDAH setelah quenching untuk mengurangi kegetasan dan menambah keuletan), **焼{やき}なまし** (annealing: panaskan lalu dinginkan PERLAHAN untuk melunakkan material yang mengeras akibat proses sebelumnya).",
+      "Urutan umum perlakuan panas untuk mendapat logam keras tapi tetap ulet: **焼入{やきい}れ** dulu (mengeraskan) baru diikuti **焼戻{やきもど}し** (mengurangi kegetasan); kalau material malah perlu dilunakkan total (misalnya sebelum dibentuk ulang), dipakai **焼{やき}なまし**."
+     ],
+     "situasi": {
+      "tanya": "Sebuah komponen baja hasil 焼入{やきい}れ (quenching) terasa sangat keras tapi mudah retak saat dipakai. Perlakuan panas apa yang biasanya dilakukan setelah quenching untuk mengurangi masalah ini?",
+      "jawab": "焼戻{やきもど}し (tempering); dilakukan setelah quenching untuk mengurangi kegetasan dan menambah keuletan material tanpa menghilangkan kekerasannya sepenuhnya.",
+      "alasan": "Quenching sendirian membuat material keras tapi getas (mudah retak); tempering menyeimbangkan kekerasan dengan keuletan."
+     },
+     "cek": [
+      {
+       "q": "弾性{だんせい}とは、力{ちから}を加{くわ}えると形{かたち}が変{か}わったまま戻{もど}らない性質{せいしつ}である。",
+       "a": false,
+       "why": "Itu definisi 塑性{そせい} (plastisitas), bukan 弾性{だんせい} (elastisitas, yang justru KEMBALI ke bentuk semula)."
+      },
+      {
+       "q": "焼入{やきい}れは、材料{ざいりょう}を加熱{かねつ}した後{あと}急激{きゅうげき}に冷却{れいきゃく}して硬{かた}くする処理{しょり}である。",
+       "a": true,
+       "why": "Itu definisi quenching."
+      },
+      {
+       "q": "焼{やき}なましは、材料{ざいりょう}を柔{やわ}らかくするために行{おこな}う熱処理{ねつしょり}である。",
+       "a": true,
+       "why": "Itu tujuan annealing."
+      }
+     ],
+     "ringkas": [
+      "弾性{だんせい} = kembali ke bentuk semula; 塑性{そせい} = berubah bentuk permanen (dipakai di press).",
+      "焼入{やきい}れ = keraskan (panas+dingin cepat); 焼戻{やきもど}し = kurangi getas (panas ulang suhu rendah).",
+      "焼{やき}なまし = lunakkan total (panas+dingin perlahan)."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A16",
+   "judul": "Permesinan potong dan proses pengasahan",
+   "tujuan": "Kamu bisa menyebut gerakan dasar 旋盤 dan フライス盤, serta beda 研削加工 dengan 研磨加工 (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Permesinan potong dan proses pengasahan",
+     "tujuan": "Kamu bisa menyebut gerakan dasar 旋盤 dan フライス盤, serta beda 研削加工 dengan 研磨加工 (tuntas ≥ 80%).",
+     "istilah": [
+      "フライス盤",
+      "マシニングセンタ",
+      "研削加工",
+      "研磨加工",
+      "切削加工"
+     ],
+     "poin": [
+      "**切削加工{せっさくかこう}** adalah istilah umum proses membentuk logam dengan membuang sebagian material pakai pisau/mata potong; **旋盤{せんばん}** memutar BENDA KERJA sambil dipotong pisau diam (cocok untuk bentuk silinder), sedangkan **フライス盤{ばん}** memutar PISAU (cutter) yang memotong benda kerja yang diam/bergerak (cocok untuk alur dan bidang datar).",
+      "**マシニングセンタ** adalah mesin CNC serbaguna yang bisa mengganti alat potong sendiri secara otomatis, sehingga satu mesin bisa melakukan beberapa jenis proses (bor, frais, dll.) berurutan tanpa memindahkan benda kerja ke mesin lain.",
+      "**研削加工{けんさくかこう}** (grinding, pakai batu gerinda berputar) menghaluskan dan membentuk permukaan dengan presisi tinggi, biasanya setelah proses 切削加工{せっさくかこう} kasar; **研磨加工{けんまかこう}** (polishing) adalah tahap lebih lanjut untuk hasil akhir yang sangat halus dan mengkilap, lebih halus dari hasil grinding biasa."
+     ],
+     "situasi": {
+      "tanya": "Kamu perlu membuat poros silinder presisi dari batang baja. Mesin permesinan dasar mana yang paling cocok sebagai pilihan utama, 旋盤{せんばん} atau フライス盤{ばん}?",
+      "jawab": "旋盤{せんばん} (mesin bubut), karena mesin ini memutar benda kerja dan cocok untuk membentuk benda berbentuk silinder/poros.",
+      "alasan": "フライス盤{ばん} lebih cocok untuk alur dan bidang datar karena yang berputar adalah pisaunya, bukan benda kerjanya."
+     },
+     "cek": [
+      {
+       "q": "旋盤{せんばん}は、工作物{こうさくぶつ}を回転{かいてん}させて切削{せっさく}する工作機械{こうさくきかい}である。",
+       "a": true,
+       "why": "Itu prinsip dasar mesin bubut."
+      },
+      {
+       "q": "マシニングセンタは、1つの加工{かこう}しかできない専用{せんよう}機{き}である。",
+       "a": false,
+       "why": "マシニングセンタ justru serbaguna, bisa ganti alat sendiri untuk beberapa jenis proses."
+      },
+      {
+       "q": "研磨加工{けんまかこう}は、研削加工{けんさくかこう}よりもさらに滑{なめ}らかな仕上{しあ}がりを目指{めざ}す加工{かこう}である。",
+       "a": true,
+       "why": "Polishing adalah tahap lanjutan untuk hasil lebih halus dari grinding."
+      }
+     ],
+     "ringkas": [
+      "旋盤{せんばん}: benda kerja berputar, dipotong pisau diam (cocok silinder).",
+      "フライス盤{ばん}: pisau berputar memotong benda diam/bergerak; マシニングセンタ serbaguna otomatis.",
+      "研削加工{けんさくかこう} (gerinda) haluskan presisi; 研磨加工{けんまかこう} (poles) hasil lebih halus lagi."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A17",
+   "judul": "Las, cor, tempa, dan inspeksi produk logam",
+   "tujuan": "Kamu bisa menyebut perbedaan 鋳造 dan 鍛造, serta cara dasar membaca hasil 表面粗さ測定 (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Las, cor, tempa, dan inspeksi produk logam",
+     "tujuan": "Kamu bisa menyebut perbedaan 鋳造 dan 鍛造, serta cara dasar membaca hasil 表面粗さ測定 (tuntas ≥ 80%).",
+     "istilah": [
+      "アーク溶接",
+      "鋳造",
+      "鍛造",
+      "表面粗さ",
+      "Ra"
+     ],
+     "poin": [
+      "**鋳造{ちゅうぞう}** menuang logam CAIR ke cetakan untuk membentuk benda rumit sekaligus (mis. blok mesin), sedangkan **鍛造{たんぞう}** membentuk logam PADAT dengan pukulan/tekanan kuat berulang, menghasilkan struktur logam yang lebih kuat dan ulet (cocok untuk komponen yang menahan beban besar seperti poros engkol).",
+      "**アーク溶接{ようせつ}** menyambung logam dengan panas dari busur listrik yang sangat terang; karena cahayanya bisa merusak mata dan kulit, pekerja wajib memakai pelindung wajah/mata khusus las, bukan kacamata biasa.",
+      "**表面粗{ひょうめんあら}さ** diukur dengan alat sentuh presisi, hasilnya dinyatakan dengan parameter seperti **Ra** (kekasaran rata-rata); nilai ini dibandingkan dengan standar yang ditentukan di gambar teknik untuk menentukan apakah permukaan produk cukup halus sesuai kebutuhan fungsinya (mis. bagian yang bergesekan butuh Ra lebih kecil/halus)."
+     ],
+     "situasi": {
+      "tanya": "Kamu perlu membuat poros engkol (crankshaft) yang harus sangat kuat menahan beban berulang. Proses pembentukan apa yang lebih cocok, 鋳造{ちゅうぞう} atau 鍛造{たんぞう}?",
+      "jawab": "鍛造{たんぞう} (penempaan), karena menghasilkan struktur logam yang lebih kuat dan ulet dibanding 鋳造{ちゅうぞう}, cocok untuk komponen yang menahan beban besar berulang.",
+      "alasan": "鋳造{ちゅうぞう} lebih cocok untuk bentuk rumit sekali cetak tapi strukturnya relatif kurang sekuat hasil tempa untuk beban berulang tinggi."
+     },
+     "cek": [
+      {
+       "q": "鋳造{ちゅうぞう}は、液体{えきたい}状{じょう}の金属{きんぞく}を型{かた}に流{なが}し込{こ}んで固{かた}める加工{かこう}法{ほう}である。",
+       "a": true,
+       "why": "Itu definisi pengecoran."
+      },
+      {
+       "q": "鍛造{たんぞう}でつくられた部品{ぶひん}は、一般{いっぱん}的{てき}に鋳造{ちゅうぞう}品{ひん}より強度{きょうど}が低{ひく}い。",
+       "a": false,
+       "why": "Hasil tempa umumnya LEBIH kuat dan ulet daripada hasil cor untuk menahan beban berulang."
+      },
+      {
+       "q": "表面粗{ひょうめんあら}さの値{あたい}（Ra）が小{ちい}さいほど、表面{ひょうめん}は滑{なめ}らかである。",
+       "a": true,
+       "why": "Nilai Ra kecil = permukaan lebih halus."
+      }
+     ],
+     "ringkas": [
+      "鋳造{ちゅうぞう} = logam cair dituang ke cetakan; 鍛造{たんぞう} = logam padat ditempa, hasil lebih kuat/ulet.",
+      "アーク溶接{ようせつ} cahayanya kuat, wajib pelindung wajah/mata khusus las.",
+      "表面粗{ひょうめんあら}さ (parameter Ra) dibandingkan dengan standar gambar untuk tentukan kehalusan cukup."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A18",
+   "judul": "Dasar listrik dan proses pembentukan tambahan",
+   "tujuan": "Kamu bisa menyebut rumus オームの法則 dan 2 metode 成形 untuk membentuk plastik atau logam (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Dasar listrik dan proses pembentukan tambahan",
+     "tujuan": "Kamu bisa menyebut rumus オームの法則 dan 2 metode 成形 untuk membentuk plastik atau logam (tuntas ≥ 80%).",
+     "istilah": [
+      "オームの法則",
+      "半導体",
+      "射出成形",
+      "静電塗装",
+      "押出成形"
+     ],
+     "poin": [
+      "**オームの法則{ほうそく}** (V=I×R: Tegangan = Arus × Hambatan) adalah dasar memahami rangkaian listrik di pabrik; **半導体{はんどうたい}** (material di antara penghantar dan isolator) jadi dasar komponen elektronik modern seperti dioda dan transistor.",
+      "**射出成形{しゃしゅつせいけい}** menyuntikkan plastik cair ke cetakan logam untuk membuat produk berongga/kompleks secara massal dan efisien (mis. komponen plastik smartphone), sementara **押出成形{おしだしせいけい}** mendorong material panas melalui cetakan berlubang (ダイス) untuk membuat produk PANJANG dengan penampang tetap seperti rangka jendela aluminium atau pipa.",
+      "**静電塗装{せいでんとそう}** memberi muatan listrik pada partikel cat supaya tertarik merata ke seluruh permukaan produk yang ditanahkan, mengurangi pemborosan cat dibanding penyemprotan biasa; metode pembentukan dan pengecatan dipilih sesuai bentuk dan jumlah produk yang dibutuhkan."
+     ],
+     "situasi": {
+      "tanya": "Pabrik perlu membuat rangka jendela aluminium yang sangat panjang dengan bentuk penampang yang sama dari ujung ke ujung. Proses pembentukan apa yang paling cocok?",
+      "jawab": "押出成形{おしだしせいけい} (ekstrusi), karena cocok untuk membuat produk panjang dengan penampang tetap seperti rangka jendela.",
+      "alasan": "射出成形{しゃしゅつせいけい} lebih cocok untuk produk plastik kompleks bervolume (bukan bentuk panjang berpenampang tetap dari logam seperti aluminium)."
+     },
+     "cek": [
+      {
+       "q": "オームの法則{ほうそく}は、V=I×Rという式{しき}で表{あらわ}される。",
+       "a": true,
+       "why": "Itu rumus hukum Ohm."
+      },
+      {
+       "q": "射出成形{しゃしゅつせいけい}は、主{おも}に金属{きんぞく}の棒材{ぼうざい}を押{お}し出{だ}して長{なが}い製品{せいひん}をつくる加工{かこう}法{ほう}である。",
+       "a": false,
+       "why": "Itu definisi 押出成形{おしだしせいけい} (ekstrusi); 射出成形{しゃしゅつせいけい} menyuntikkan plastik cair ke cetakan, bukan mendorong logam batang."
+      },
+      {
+       "q": "静電塗装{せいでんとそう}は、塗料{とりょう}の粒子{りゅうし}を帯電{たいでん}させて製品{せいひん}に引{ひ}きつける方法{ほうほう}である。",
+       "a": true,
+       "why": "Itu prinsip dasar pengecatan elektrostatik."
+      }
+     ],
+     "ringkas": [
+      "オームの法則{ほうそく}: V=I×R; 半導体{はんどうたい} dasar komponen elektronik modern.",
+      "射出成形{しゃしゅつせいけい} (suntik plastik ke cetakan) vs 押出成形{おしだしせいけい} (dorong lewat cetakan berlubang, hasil panjang).",
+      "静電塗装{せいでんとそう} memberi muatan pada cat supaya menempel merata, mengurangi pemborosan."
+     ],
+     "gambar": {
+      "file": "manufaktur-kikai-a18-ohm.webp",
+      "alt": "Rangkaian sederhana dengan amperemeter (A) terhubung seri dan voltmeter (V) terhubung paralel",
+      "kredit": "出典：製造分野特定技能1号評価試験 学習用参考テキスト（機械金属加工区分）AOTS/JAIM, 図10-1"
+     }
+    }
+   ]
+  }
+ ]
+}
