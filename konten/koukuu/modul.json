@@ -62,7 +62,12 @@
       "安全運航{あんぜんうんこう} = hal paling penting di maskapai.",
       "航空機事故{こうくうきじこ} merenggut nyawa, melukai penumpang, menimbulkan biaya besar.",
       "Kecelakaan juga mengganggu 経営{けいえい} perusahaan (jadwal dan layanan)."
-     ]
+     ],
+     "gambar": {
+      "file": "koukuu-a1-kabin.webp",
+      "alt": "Tiga penumpang duduk tenang di kursi pesawat",
+      "kredit": "出典：公益社団法人日本航空技術協会「特定技能評価試験テキスト 安全・品質」"
+     }
     }
    ]
   },
@@ -112,7 +117,12 @@
       "航空機優先{こうくうきゆうせん}: pesawat selalu didahulukan di area terbatas.",
       "ブラスト (belakang mesin) dan インテーク (depan mesin) adalah dua 危険区域{きけんくいき}.",
       "Jangan mendekati atau mengejar benda ke arah zona bahaya mesin."
-     ]
+     ],
+     "gambar": {
+      "file": "koukuu-a2-chakugantensu.webp",
+      "alt": "Diagram pesawat dengan lampu anti-collision, lampu ujung sayap, dan kendaraan penarik",
+      "kredit": "出典：公益社団法人日本航空技術協会「特定技能評価試験テキスト 安全・品質」Figure 3"
+     }
     }
    ]
   },
@@ -412,7 +422,12 @@
       "情報{じょうほう}モニタ menampilkan nomor penerbangan, jadwal, dan スポット番号{ばんごう}.",
       "ULD = kontainer/palet standar yang pas dengan badan pesawat.",
       "インストラクション・シート dari コントローラ dicocokkan sebelum memuat."
-     ]
+     ],
+     "gambar": {
+      "file": "koukuu-b2-monitor.webp",
+      "alt": "Contoh tampilan monitor informasi penerbangan dengan kolom FLT, FRM, STATUS, dan SPOT",
+      "kredit": "出典：公益社団法人日本航空技術協会「特定技能評価試験テキスト グランドハンドリング」Figure 1"
+     }
     }
    ]
   },
@@ -512,7 +527,12 @@
       "ハイリフト・ローダ memuat ULD; ベルト・ローダ memuat barang bulk.",
       "Kendaraan di dekat pesawat wajib melaju 低速{ていそく} (di bawah 5 km/jam).",
       "Sebelum memuat, ULD diputar sesuai bentuk ruang kargo, lalu ドーリ・ストッパ dibuka."
-     ]
+     ],
+     "gambar": {
+      "file": "koukuu-b5-uld.webp",
+      "alt": "Foto kontainer ULD jenis AKE di atas troli",
+      "kredit": "出典：公益社団法人日本航空技術協会「特定技能評価試験テキスト グランドハンドリング」Figure 3"
+     }
     }
    ]
   },
@@ -562,7 +582,12 @@
       "Barang dimuat ke バルク貨物室{かもつしつ} sesuai urutan jenis dan tujuan bongkar.",
       "タグ tujuan dicek supaya tidak 誤搭載{ごとうさい}; tag 取扱注意{とりあつかいちゅうい} ditangani lebih hati-hati.",
       "重量物{じゅうりょうぶつ} diangkat dengan aba-aba suara ke rekan di sekitar."
-     ]
+     ],
+     "gambar": {
+      "file": "koukuu-b6-baruku.webp",
+      "alt": "Petugas memuat bagasi di atas belt loader",
+      "kredit": "出典：公益社団法人日本航空技術協会「特定技能評価試験テキスト グランドハンドリング」"
+     }
     }
    ]
   },
@@ -612,7 +637,12 @@
       "ウォータ・サービス mengisi air minum; 給水量{きゅうすいりょう} berubah menurut tujuan dan jenis pesawat.",
       "Setelah mengisi air, 給水口{きゅうすいこう} wajib dicek tidak ada 水漏{みずも}れ.",
       "ラバトリー・サービス mengeluarkan dan membersihkan tangki toilet."
-     ]
+     ],
+     "gambar": {
+      "file": "koukuu-b7-raba.webp",
+      "alt": "Kendaraan lavatory car (ラバトリー・カー) terparkir di dekat pesawat",
+      "kredit": "出典：公益社団法人日本航空技術協会「特定技能評価試験テキスト グランドハンドリング」"
+     }
     }
    ]
   },

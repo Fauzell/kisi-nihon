@@ -45,11 +45,10 @@ if (gagal.size) console.log('Furigana belum ada untuk:', [...gagal].join(' '));
 const seen = new Map();
 const bab = les.map((l) => {
   for (const x of l.kata) if (!seen.has(x[0])) seen.set(x[0], [...x, l.k]);
-  return {
-    kode: l.k, judul: l.j, tujuan: l.t,
-    pelajaran: [{ judul: l.j, tujuan: l.t, istilah: l.kata.map((x) => x[0]), poin: l.poin, situasi: l.sit,
-      cek: l.cek.map(([q, a, why]) => ({ q, a, why })), ringkas: l.ringkas }],
-  };
+  const p = { judul: l.j, tujuan: l.t, istilah: l.kata.map((x) => x[0]), poin: l.poin, situasi: l.sit,
+    cek: l.cek.map(([q, a, why]) => ({ q, a, why })), ringkas: l.ringkas };
+  if (l.gambar) p.gambar = l.gambar;
+  return { kode: l.k, judul: l.j, tujuan: l.t, pelajaran: [p] };
 });
 const M = { _catatan: 'Modul 航空 · Ground Handling, 2 buku, dibuat 9 Des 2026 dengan skill EBLA. Acuan topik: 特定技能評価試験テキスト 安全・品質 dan グランドハンドリング (公益社団法人日本航空技術協会, 1st Revision, dipakai dengan izin sumber: boleh disalin/diedit/diterjemahkan bebas asal dicantumkan sumber); kalimat dan soal ditulis sendiri. Furigana: 漢字{かな}. PERLU DICEK (fakta, angka, bahasa Jepang) oleh praktisi ground handling.', bidang: '航空', nama: 'Ground Handling', buku: BUKU, pilot: ['A1'], bab };
 fs.writeFileSync(`${dir}/modul.json`, JSON.stringify(M, null, 1) + '\n');

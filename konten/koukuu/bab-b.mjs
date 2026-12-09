@@ -24,7 +24,8 @@ export default [
   poin:['Informasi dasar penerbangan dibaca di **情報モニタ**: nomor penerbangan (FLT), asal/tujuan (FRM/TO), jadwal (STA/STD), dan **スポット番号** tempat pesawat berhenti.','**ULD** adalah kontainer atau palet berbentuk standar agar pas dipasang di badan pesawat; jenisnya berbeda-beda sesuai ukuran dan pesawat yang bisa memuatnya.','Rencana muatan dari **コントローラ** diberikan ke petugas sebagai **インストラクション・シート**, berisi posisi muat, nomor ULD, jumlah barang, dan berat yang harus dicocokkan sebelum dimuat.'],
   sit:{tanya:'Sebelum memuat ULD ke pesawat, apa yang harus kamu cocokkan dulu dengan lembar instruksi?',jawab:'Nomor ULD dan posisi muatnya di dalam pesawat.',alasan:'Mencocokkan nomor dan posisi mencegah kesalahan muat yang bisa mengganggu keseimbangan pesawat.'},
   cek:[['情報{じょうほう}モニタでは、航空機{こうくうき}の発着{はっちゃく}時刻{じこく}を確認{かくにん}できます。',true,'Monitor informasi menampilkan jadwal datang dan berangkat.'],['ULDは、航空機{こうくうき}ごとに決{き}まった形{かたち}をしています。',true,'ULD distandarkan agar pas dengan badan pesawat.'],['インストラクション・シートは、コントローラが現場{げんば}の判断{はんだん}だけで自由{じゆう}に変更{へんこう}できます。',false,'Perubahan rencana muat harus mengikuti aturan, bukan sembarangan.']],
-  ringkas:['情報モニタ menampilkan nomor penerbangan, jadwal, dan スポット番号.','ULD = kontainer/palet standar yang pas dengan badan pesawat.','インストラクション・シート dari コントローラ dicocokkan sebelum memuat.'] },
+  ringkas:['情報モニタ menampilkan nomor penerbangan, jadwal, dan スポット番号.','ULD = kontainer/palet standar yang pas dengan badan pesawat.','インストラクション・シート dari コントローラ dicocokkan sebelum memuat.'],
+  gambar:{file:'koukuu-b2-monitor.webp',alt:'Contoh tampilan monitor informasi penerbangan dengan kolom FLT, FRM, STATUS, dan SPOT',kredit:'出典：公益社団法人日本航空技術協会「特定技能評価試験テキスト グランドハンドリング」Figure 1'} },
 
 { k:'B3', j:'Kendaraan pengangkut (towing tractor dan cart)', t:'Kamu bisa menyebut fungsi 3 jenis kendaraan pengangkut dan 1 aturan keselamatan towing tractor (tuntas ≥ 80%).',
   kata:[
@@ -50,7 +51,8 @@ export default [
   poin:['**ハイリフト・ローダ** menaik-turunkan **ULD** ke ruang kontainer pesawat; **ベルト・ローダ** memakai konveyor untuk memuat barang bulk (lepas) ke ruang bagasi.','Di dekat pesawat (機側), semua kendaraan wajib melaju **低速** (di bawah 5 km/jam) demi keselamatan.','Sebelum memuat, nomor ULD dan posisi muat dicocokkan dengan lembar instruksi; ULD diputar (**回転**) sesuai bentuk ruang kargo, lalu **ドーリ・ストッパ** di arah maju dibuka agar ULD bisa digeser masuk.'],
   sit:{tanya:'Sebelum ULD digeser masuk ke ruang kargo pesawat, apa yang harus dibuka lebih dulu di troli?',jawab:'ドーリ・ストッパ (pengunci troli) di arah maju.',alasan:'Pengunci yang masih terpasang akan menghalangi ULD bergerak masuk dengan benar.'},
   cek:[['機側{きそく}でのトーイング・トラクタの速度{そくど}は、5km/h以下{いか}で走行{そうこう}します。',true,'Kecepatan rendah wajib di dekat pesawat.'],['ベルト・ローダは、ULD単位{たんい}の貨物{かもつ}を搭載{とうさい}する時{とき}に使{つか}います。',false,'Belt loader untuk muatan bulk (lepas), bukan ULD; ULD memakai ハイリフト・ローダ.'],['ULDを搭載{とうさい}する前{まえ}に、ドーリ・ストッパを外{はず}します。',true,'Pengunci troli dibuka sebelum ULD digeser masuk.']],
-  ringkas:['ハイリフト・ローダ memuat ULD; ベルト・ローダ memuat barang bulk.','Kendaraan di dekat pesawat wajib melaju 低速 (di bawah 5 km/jam).','Sebelum memuat, ULD diputar sesuai bentuk ruang kargo, lalu ドーリ・ストッパ dibuka.'] },
+  ringkas:['ハイリフト・ローダ memuat ULD; ベルト・ローダ memuat barang bulk.','Kendaraan di dekat pesawat wajib melaju 低速 (di bawah 5 km/jam).','Sebelum memuat, ULD diputar sesuai bentuk ruang kargo, lalu ドーリ・ストッパ dibuka.'],
+  gambar:{file:'koukuu-b5-uld.webp',alt:'Foto kontainer ULD jenis AKE di atas troli',kredit:'出典：公益社団法人日本航空技術協会「特定技能評価試験テキスト グランドハンドリング」Figure 3'} },
 
 { k:'B5', j:'Muat bulk dan penanganan muatan', t:'Kamu bisa menyebut cara memuat barang bulk dengan aman dan 2 aturan dasar penanganan muatan (tuntas ≥ 80%).',
   kata:[
@@ -63,7 +65,8 @@ export default [
   poin:['Saat memuat barang ke **バルク貨物室** lewat belt loader, letakkan barang dengan jarak secukupnya agar mudah ditumpuk petugas penerima, sesuai urutan jenis dan tujuan bongkar.','Setiap barang ditangani sesuai **タグ** -nya: tag tujuan dicek supaya tidak **誤搭載**, tag **取扱注意** (mis. barang pecah belah) ditangani lebih hati-hati.','**重量物** diangkat dengan memberi tahu rekan kerja terlebih dulu (aba-aba suara) supaya tidak ada yang cedera; barang ringan saat angin kencang dipegang erat agar tidak terbang.'],
   sit:{tanya:'Kamu akan mengangkat koper yang sangat berat ke atas belt loader. Apa yang kamu lakukan sebelum mengangkatnya?',jawab:'Memberi tahu rekan di sekitar bahwa barang itu berat (memberi aba-aba suara).',alasan:'Pemberitahuan ini membuat rekan siap membantu atau berhati-hati, mencegah cedera.'},
   cek:[['手荷物{てにもつ}の誤搭載{ごとうさい}は、少{すこ}しなら許{ゆる}されます。',false,'Salah muat sama sekali tidak boleh terjadi.'],['取扱注意{とりあつかいちゅうい}のタグがある荷物{にもつ}は、ほかの荷物{にもつ}と同{おな}じように扱{あつか}います。',false,'Barang bertag perlu hati-hati ditangani lebih berhati-hati.'],['重量物{じゅうりょうぶつ}を載{の}せる時{とき}は、周{まわ}りに声{こえ}をかけて合図{あいず}をします。',true,'Memberi tahu rekan sebelum mengangkat barang berat.']],
-  ringkas:['Barang dimuat ke バルク貨物室 sesuai urutan jenis dan tujuan bongkar.','タグ tujuan dicek supaya tidak 誤搭載; tag 取扱注意 ditangani lebih hati-hati.','重量物 diangkat dengan aba-aba suara ke rekan di sekitar.'] },
+  ringkas:['Barang dimuat ke バルク貨物室 sesuai urutan jenis dan tujuan bongkar.','タグ tujuan dicek supaya tidak 誤搭載; tag 取扱注意 ditangani lebih hati-hati.','重量物 diangkat dengan aba-aba suara ke rekan di sekitar.'],
+  gambar:{file:'koukuu-b6-baruku.webp',alt:'Petugas memuat bagasi di atas belt loader',kredit:'出典：公益社団法人日本航空技術協会「特定技能評価試験テキスト グランドハンドリング」'} },
 
 { k:'B6', j:'Layanan air dan toilet pesawat', t:'Kamu bisa menjelaskan fungsi water service dan lavatory service serta 1 hal penting saat mengisi air (tuntas ≥ 80%).',
   kata:[
@@ -76,7 +79,8 @@ export default [
   poin:['**ウォータ・サービス** mengisi air minum dan air cuci tangan ke tangki pesawat sebelum terbang; **給水量** harus dicek lebih dulu karena berubah menurut tujuan, jenis pesawat, dan hari keberangkatan.','Setelah selesai mengisi air, katup dan selang ditutup rapat, lalu **給水口** dicek: kalau ada **水漏れ**, air bisa membeku di udara tinggi dan merusak komponen atau jatuh ke tanah. Ini pemeriksaan penting.','**ラバトリー・サービス** mengeluarkan air kotor dan kotoran dari tangki toilet pesawat, membilas tangki dengan air bersih, lalu mengisi ulang air dan cairan pembersih bau sesuai takaran.'],
   sit:{tanya:'Setelah selesai mengisi air ke pesawat, apa yang wajib kamu periksa sebelum menutup panel akses?',jawab:'Memastikan tidak ada kebocoran air di 給水口.',alasan:'Air yang bocor bisa membeku di ketinggian dan membahayakan komponen pesawat atau orang di darat.'},
   cek:[['給水量{きゅうすいりょう}は、行{い}き先{さき}や機種{きしゅ}が変{か}わっても常{つね}に同{おな}じです。',false,'Jumlah air berubah menurut tujuan, jenis pesawat, dan hari keberangkatan.'],['給水{きゅうすい}後{ご}、給水口{きゅうすいこう}からの水漏{みずも}れがないか確認{かくにん}します。',true,'Pengecekan kebocoran adalah langkah wajib setelah mengisi air.'],['ラバトリー・サービスは、航空機{こうくうき}に飲料水{いんりょうすい}を補給{ほきゅう}する作業{さぎょう}です。',false,'Itu tugas ウォータ・サービス; ラバトリー・サービス mengurus toilet.']],
-  ringkas:['ウォータ・サービス mengisi air minum; 給水量 berubah menurut tujuan dan jenis pesawat.','Setelah mengisi air, 給水口 wajib dicek tidak ada 水漏れ.','ラバトリー・サービス mengeluarkan dan membersihkan tangki toilet.'] },
+  ringkas:['ウォータ・サービス mengisi air minum; 給水量 berubah menurut tujuan dan jenis pesawat.','Setelah mengisi air, 給水口 wajib dicek tidak ada 水漏れ.','ラバトリー・サービス mengeluarkan dan membersihkan tangki toilet.'],
+  gambar:{file:'koukuu-b7-raba.webp',alt:'Kendaraan lavatory car (ラバトリー・カー) terparkir di dekat pesawat',kredit:'出典：公益社団法人日本航空技術協会「特定技能評価試験テキスト グランドハンドリング」'} },
 
 { k:'B7', j:'Sortir bagasi keberangkatan dan kedatangan', t:'Kamu bisa membaca informasi tag bagasi dan menjelaskan alur sortir bagasi berangkat dan datang (tuntas ≥ 80%).',
   kata:[

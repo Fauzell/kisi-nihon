@@ -575,6 +575,9 @@ details.md-pola>summary::after{content:"";position:absolute;right:var(--s-1);top
 details.md-pola[open]>summary::after{transform:rotate(-135deg)}
 details.md-pola[open]>summary{margin-bottom:var(--s-2)}
 .md-pola-r,.md-jp{word-break:keep-all;overflow-wrap:anywhere}
+.md-foto{margin:0 0 var(--s-4);border:1px solid var(--line);border-radius:var(--r-2);overflow:hidden;background:var(--bg)}
+.md-foto img{display:block;width:100%;height:auto}
+.md-foto figcaption{padding:var(--s-2) var(--s-3);font-size:var(--t-xs);color:var(--muted)}
 .md-maksud{margin:0;font-size:var(--t-sm);color:var(--muted)}
 .md-maksud span:first-child{font-weight:600;color:var(--ink)}
 .md-fb b,.md-fb span{display:block}
@@ -3676,6 +3679,7 @@ body.ovl-open{overflow:hidden}
           + '<ul>' + o.c.map(function(x){ return '<li><span lang="ja">' + vkFuri(x[0]) + '</span><small>' + esc(x[1]) + '</small></li>'; }).join('') + '</ul>'
           + (o.w ? '<p class="md-pola-w"><b>Awas:</b> ' + mdBold(o.w) + '</p>' : '') + (lipat ? '</details>' : '</section>');
       }).join('') : '<ul data-no-i18n>' + p.poin.map(function(t){ return '<li>' + mdBold(t) + '</li>'; }).join('') + '</ul>';
+      if (p.gambar) h = '<figure class="md-foto"><img src="assets/img/' + p.gambar.file + '" alt="' + esc(p.gambar.alt) + '" loading="lazy"><figcaption>' + esc(p.gambar.kredit) + '</figcaption></figure>' + h;
     } else if (md.step === 3){
       var su = p.situasi;
       h = (su.kalimat
