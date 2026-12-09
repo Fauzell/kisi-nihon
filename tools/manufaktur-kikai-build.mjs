@@ -49,12 +49,13 @@ const bab = les.map((l) => {
   if (l.gambar) p.gambar = l.gambar;
   return { kode: l.k, judul: l.j, tujuan: l.t, pelajaran: [p] };
 });
-const M = { _catatan: 'Modul 工業製品製造業 · Buku A 機械金属加工, dibuat 9 Des 2026 dengan skill EBLA. Acuan topik: 製造分野特定技能1号評価試験 学習用参考テキスト（機械金属加工区分）2026年7月 第二版, AOTS/JAIM (一般財団法人海外産業人材育成協会 / 一般社団法人工業製品製造技能人材機構). Kalimat dan soal ditulis sendiri, bukan disalin. Furigana: 漢字{かな}. PERLU DICEK (fakta, angka, bahasa Jepang) oleh praktisi permesinan logam dan penutur Jepang.', bidang: '工業製品製造業', nama: 'Manufaktur', buku: 'A', bukuNama: '機械金属加工', pilot: ['A1'], bab };
+const BUKU = { A: ['機械金属加工', 'Mesin dan logam'] };
+const M = { _catatan: 'Modul 工業製品製造業, Buku A 機械金属加工 (Buku B/C menyusul), dibuat 9 Des 2026 dengan skill EBLA. Acuan topik: 製造分野特定技能1号評価試験 学習用参考テキスト（機械金属加工区分）2026年7月 第二版, AOTS/JAIM (一般財団法人海外産業人材育成協会 / 一般社団法人工業製品製造技能人材機構). Kalimat dan soal ditulis sendiri, bukan disalin. Furigana: 漢字{かな}. PERLU DICEK (fakta, angka, bahasa Jepang) oleh praktisi permesinan logam dan penutur Jepang.', bidang: '工業製品製造業', nama: 'Manufaktur', buku: BUKU, pilot: ['A1'], bab };
 fs.writeFileSync(`${dir}/modul.json`, JSON.stringify(M, null, 1) + '\n');
-const head = `/* KISI NIHON · istilah Buku A (機械金属加工) modul 工業製品製造業. Dibuat oleh tools/manufaktur-kikai-build.mjs dari konten/manufaktur-kikai/bab-*.mjs; jangan edit manual.
+const head = `/* KISI NIHON · istilah kerja 工業製品製造業 (Buku A 機械金属加工; Buku B/C menyusul). Dibuat oleh tools/manufaktur-kikai-build.mjs dari konten/manufaktur-kikai/bab-*.mjs; jangan edit manual.
    Format: [tulisan, bacaan, arti, asal kata, contoh|terjemahan, kode bab]. Semua kalimat ditulis sendiri. PERLU DICEK. */
 var VK_SSWDATA = window.VK_SSWDATA || {};
-VK_SSWDATA["工業製品製造業-A"] = [
+VK_SSWDATA["工業製品製造業"] = [
 `;
 fs.writeFileSync(`${dir}/istilah.js`, head + [...seen.values()].map((r) => JSON.stringify(r)).join(',\n') + '\n];\n');
 console.log(`${bab.length} bab, ${seen.size} istilah`);

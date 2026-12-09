@@ -1,9 +1,13 @@
 {
- "_catatan": "Modul 工業製品製造業 · Buku A 機械金属加工, dibuat 9 Des 2026 dengan skill EBLA. Acuan topik: 製造分野特定技能1号評価試験 学習用参考テキスト（機械金属加工区分）2026年7月 第二版, AOTS/JAIM (一般財団法人海外産業人材育成協会 / 一般社団法人工業製品製造技能人材機構). Kalimat dan soal ditulis sendiri, bukan disalin. Furigana: 漢字{かな}. PERLU DICEK (fakta, angka, bahasa Jepang) oleh praktisi permesinan logam dan penutur Jepang.",
+ "_catatan": "Modul 工業製品製造業, Buku A 機械金属加工 (Buku B/C menyusul), dibuat 9 Des 2026 dengan skill EBLA. Acuan topik: 製造分野特定技能1号評価試験 学習用参考テキスト（機械金属加工区分）2026年7月 第二版, AOTS/JAIM (一般財団法人海外産業人材育成協会 / 一般社団法人工業製品製造技能人材機構). Kalimat dan soal ditulis sendiri, bukan disalin. Furigana: 漢字{かな}. PERLU DICEK (fakta, angka, bahasa Jepang) oleh praktisi permesinan logam dan penutur Jepang.",
  "bidang": "工業製品製造業",
  "nama": "Manufaktur",
- "buku": "A",
- "bukuNama": "機械金属加工",
+ "buku": {
+  "A": [
+   "機械金属加工",
+   "Mesin dan logam"
+  ]
+ },
  "pilot": [
   "A1"
  ],

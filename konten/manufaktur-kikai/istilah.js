@@ -1,7 +1,7 @@
-/* KISI NIHON · istilah Buku A (機械金属加工) modul 工業製品製造業. Dibuat oleh tools/manufaktur-kikai-build.mjs dari konten/manufaktur-kikai/bab-*.mjs; jangan edit manual.
+/* KISI NIHON · istilah kerja 工業製品製造業 (Buku A 機械金属加工; Buku B/C menyusul). Dibuat oleh tools/manufaktur-kikai-build.mjs dari konten/manufaktur-kikai/bab-*.mjs; jangan edit manual.
    Format: [tulisan, bacaan, arti, asal kata, contoh|terjemahan, kode bab]. Semua kalimat ditulis sendiri. PERLU DICEK. */
 var VK_SSWDATA = window.VK_SSWDATA || {};
-VK_SSWDATA["工業製品製造業-A"] = [
+VK_SSWDATA["工業製品製造業"] = [
 ["学科試験","がっかしけん","ujian teori","学科 (mata pelajaran) + 試験 (ujian); 30 soal benar/salah, 40 menit.","学科試験{がっかしけん}は30問{もん}で40分{ぷん}です。|Ujian teori terdiri dari 30 soal, waktu 40 menit.","A1"],
 ["実技試験","じつぎしけん","ujian praktik","実技 (keterampilan nyata) + 試験 (ujian); 10 soal penilaian dan perencanaan kerja, 40 menit.","実技試験{じつぎしけん}では作業{さぎょう}の計画{けいかく}を問{と}われます。|Ujian praktik menanyakan perencanaan pekerjaan.","A1"],
 ["技能検定3級","ぎのうけんてい3きゅう","setara sertifikasi keterampilan level 3","技能検定 (sertifikasi keterampilan nasional Jepang) + 3級 (tingkat 3); acuan tingkat kesulitan ujian ini.","このテストは技能検定{ぎのうけんてい}3級{きゅう}相当{そうとう}です。|Ujian ini setara technical skill test level 3.","A1"],
