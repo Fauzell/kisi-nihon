@@ -3,56 +3,309 @@
  "s": [
   [
    {
-    "q": "「財布」の読み方は？",
-    "o": [
-     "さいふ",
-     "ざいふ",
-     "たからぬの",
-     "さいぬの"
-    ],
-    "a": 0,
-    "e": "財布 = さいふ (dompet)",
-    "r": 1,
-    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+    "q": "「さいふ」の漢字は？",
+    "o": ["財符", "才布", "財符", "財布"],
+    "a": 3,
+    "gp": "gambar dompet",
+    "e": "さいふ = 財布 (dompet)"
+   },
+   {
+    "q": "「汚れる」の読み方は？",
+    "o": ["けがれる", "こわれる", "みだれる", "よごれる"],
+    "a": 3,
+    "gp": "gambar orang makan dan bajunya terkena makanan",
+    "e": "汚れる = よごれる (menjadi kotor)",
+    "r": 1
+   },
+   {
+    "q": "ご飯を食べる時に使う道具は何ですか。",
+    "o": ["はし", "フォーク", "ナイフ", "スプーン"],
+    "a": 3,
+    "gp": "gambar sendok",
+    "e": "スプーン = sendok."
+   },
+   {
+    "q": "「怖い」の読み方は？",
+    "o": ["つらい", "くらい", "かたい", "こわい"],
+    "a": 3,
+    "gp": "gambar orang yang terlihat takut",
+    "e": "怖い = こわい (takut, menyeramkan)",
+    "r": 1
+   },
+   {
+    "q": "きのう買った服は（　）でした。",
+    "o": ["たかい", "きれい", "ながい", "やすい"],
+    "a": 3,
+    "e": "安い = やすい (murah). (PERLU DICEK, kalimat direkonstruksi dari catatan.)"
+   },
+   {
+    "q": "私のまちへ（　）にきてください。",
+    "o": ["あそぶ", "あそんで", "あそび", "あそばない"],
+    "a": 2,
+    "e": "動詞ます形（あそび）＋にきてください = datang untuk melakukan sesuatu. (PERLU DICEK, kalimat direkonstruksi dari catatan.)",
+    "b": "動詞ます形 + にきてください = ajakan datang untuk melakukan sesuatu."
+   },
+   {
+    "q": "あそこは（　）ですから、はいらないでください。",
+    "o": ["あんぜん", "べんり", "しずか", "あぶない"],
+    "a": 3,
+    "e": "危ない = あぶない (berbahaya). (PERLU DICEK, kalimat direkonstruksi dari catatan.)"
    },
    {
     "q": "「時計」の読み方は？",
-    "o": [
-     "じけい",
-     "とけい",
-     "ときけい",
-     "とけ"
-    ],
-    "a": 1,
-    "e": "時計 = とけい (jam / arloji)",
-    "r": 1,
-    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+    "o": ["じけい", "とっけい", "とき", "とけい"],
+    "a": 3,
+    "e": "時計 = とけい (jam)",
+    "r": 1
+   },
+   {
+    "q": "「引いて」の読み方は？",
+    "o": ["ひいて", "はいて", "ひきて", "ひんて"],
+    "a": 0,
+    "e": "引いて = ひいて (menarik)",
+    "r": 1
+   },
+   {
+    "q": "「聞きました」の読み方は？",
+    "o": ["きえました", "きかました", "きけました", "ききました"],
+    "a": 3,
+    "e": "聞きました = ききました (mendengar, bentuk lampau)",
+    "r": 1
+   },
+   {
+    "q": "ここで（　）を吸わないでください。",
+    "o": ["くすり", "おちゃ", "ガム", "たばこ"],
+    "a": 3,
+    "e": "たばこを吸わないでください = tolong jangan merokok di sini. (PERLU DICEK, kalimat direkonstruksi dari catatan.)"
    },
    {
     "q": "「去年」の読み方は？",
-    "o": [
-     "さくねん",
-     "さるとし",
-     "きょねん",
-     "きょうねん"
-    ],
-    "a": 2,
+    "o": ["さくねん", "きょうねん", "さるとし", "きょねん"],
+    "a": 3,
     "e": "去年 = きょねん (tahun lalu)",
-    "r": 1,
-    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+    "r": 1
+   }
+  ],
+  [
+   {
+    "q": "「天気」の読み方は？",
+    "o": ["でんき", "てんさ", "てんきん", "てんき"],
+    "a": 3,
+    "e": "天気 = てんき (cuaca). (PERLU DICEK, kalimat direkonstruksi dari catatan.)",
+    "r": 1
    },
    {
-    "q": "「親切」の読み方は？",
-    "o": [
-     "しんぜつ",
-     "おやせつ",
-     "しんきり",
-     "しんせつ"
-    ],
+    "q": "A：空港からはどう行けばいいですか。<br>B：（　）。",
+    "o": ["タクシーしかありません", "歩いて行けます", "電車はありません", "空港からはバスが出ています"],
     "a": 3,
-    "e": "親切 = しんせつ (baik hati)",
-    "r": 1,
-    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+    "e": "(PERLU DICEK WAJIB, konteks dialog kurang jelas dari catatan.) バスが出ています = ada bus yang berangkat."
+   },
+   {
+    "q": "A：手伝いましょうか。<br>B：いいえ、（　）。",
+    "o": ["すみません", "どうも", "おねがいします", "だいじょうぶです"],
+    "a": 3,
+    "e": "大丈夫です = tidak apa-apa, tidak perlu. (PERLU DICEK, dialog direkonstruksi dari catatan.)"
+   },
+   {
+    "q": "A：初めて来たんですが…。<br>B：（　）。",
+    "o": ["受付に行きません", "受付はありません", "受付までいきました", "受付までお越しください"],
+    "a": 3,
+    "e": "受付までお越しください = silakan datang ke meja resepsionis. (PERLU DICEK, dialog direkonstruksi dari catatan.)"
+   },
+   {
+    "q": "A：今日は遅れてすみません。どうしたんですか。<br>B：（　）。",
+    "o": ["今朝は早く起きました", "今朝は忙しかったです", "今朝は寝ませんでした", "今朝は起きられなかったんです"],
+    "a": 3,
+    "e": "起きられなかった = tidak bisa bangun (potensial bentuk lampau negatif). (PERLU DICEK, dialog direkonstruksi dari catatan.)",
+    "b": "動詞可能形のない形 + んです = alasan."
+   },
+   {
+    "q": "A：もう漢字を300も覚えたんですか。<br>B：（　）。",
+    "o": ["つまらないと思います", "だめだと思います", "かんたんだと思います", "すごいと思います"],
+    "a": 3,
+    "e": "すごいと思います = saya pikir hebat. (PERLU DICEK, dialog direkonstruksi dari catatan.)"
+   },
+   {
+    "q": "A：これ、賞味期限が切れていますよ。<br>B：じゃ、（　）。",
+    "o": ["食べたほうがいいよ", "食べてもいいよ", "食べましょう", "食べないほうがいいよ"],
+    "a": 3,
+    "e": "食べないほうがいいよ = sebaiknya tidak dimakan. (PERLU DICEK, dialog direkonstruksi dari catatan.)"
+   },
+   {
+    "q": "A：山に登るんですが、何がいりますか。<br>B：（　）。",
+    "o": ["何も持ってこなくていいよ", "何でも食べていいよ", "何もしなくていいよ", "何か持ってきたほうがいいよ"],
+    "a": 3,
+    "e": "何か持ってきたほうがいいよ = sebaiknya bawa sesuatu. (PERLU DICEK, dialog direkonstruksi dari catatan.)"
+   },
+   {
+    "q": "A：このレポート、今すぐ出さなくてもいいですか。<br>B：（　）。",
+    "o": ["今すぐ出してください", "出さなくていいです", "明日までに出してください", "後で出してください"],
+    "a": 3,
+    "e": "(PERLU DICEK WAJIB, kalimat sumber tidak jelas, direkonstruksi.) 後で出してください = tolong serahkan nanti."
+   },
+   {
+    "q": "いつ日本に戻りますか。",
+    "o": ["今年は戻りません", "再来月戻ります", "来年戻ります", "来月また来ます"],
+    "a": 3,
+    "e": "来月また来ます = bulan depan datang lagi. (PERLU DICEK, kalimat direkonstruksi dari catatan.)"
+   }
+  ],
+  [
+   {
+    "q": "お兄さんの仕事は何ですか。",
+    "o": ["医者", "会社員", "学生", "先生"],
+    "a": 3,
+    "gp": "gambar guru",
+    "e": "(Dari catatan Anda, audio menyusul.) お兄さんは先生(guru)です。",
+    "k": 1
+   },
+   {
+    "q": "韓国語の勉強はどうやってしていますか。",
+    "o": ["本を読んで", "先生に習って", "友だちと話して", "韓国のドラマを見て"],
+    "a": 3,
+    "gp": "gambar orang menonton TV",
+    "e": "(Dari catatan Anda, audio menyusul.) 韓国のドラマを見て勉強しています。",
+    "k": 1
+   },
+   {
+    "q": "日曜日はいつなら予約できますか。",
+    "o": ["午後", "夜", "いつでも", "午前中"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul.) 日曜日の夜はもう予約でいっぱいです。",
+    "k": 1
+   },
+   {
+    "q": "女の人は何を持ってきてほしいと言っていますか。",
+    "o": ["椅子を三つ", "机を六つ", "椅子を四つ", "椅子を六つ"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul. PERLU DICEK, jumlah tidak pasti di catatan sumber.)",
+    "k": 1
+   },
+   {
+    "q": "台所で何をしてほしいと頼まれましたか。",
+    "o": ["野菜を洗ってください", "野菜を切らないでください", "肉を切ってください", "野菜を切ってください"],
+    "a": 3,
+    "gp": "gambar orang memotong sayur",
+    "e": "(Dari catatan Anda, audio menyusul.)",
+    "k": 1
+   },
+   {
+    "q": "東京タワーへ行くのに一番便利な乗り物はどれですか。",
+    "o": ["バス", "タクシー", "自転車", "地下鉄"],
+    "a": 3,
+    "gp": "gambar kereta bawah tanah berwarna gelap",
+    "e": "(Dari catatan Anda, audio menyusul.) 地下鉄 = kereta bawah tanah.",
+    "k": 1
+   },
+   {
+    "q": "このお店はクリスマスに何を売っていますか。それは何階にありますか。",
+    "o": ["ズボン・3階", "くつ・2階", "かばん・5階", "上着・4階"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul. PERLU DICEK.) 上着 = jaket/mantel.",
+    "k": 1
+   },
+   {
+    "q": "注文した品物はいつ届けてほしいと言っていますか。",
+    "o": ["金曜日", "日曜日", "月曜日", "土曜日"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul.)",
+    "k": 1
+   },
+   {
+    "q": "中国と日本の花瓶を合わせて、全部でいくつありますか。",
+    "o": ["14", "17", "15", "16"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul. PERLU DICEK WAJIB, angka tidak pasti di catatan sumber.)",
+    "k": 1
+   },
+   {
+    "q": "その花瓶は何に使われていますか。",
+    "o": ["お茶を入れるため", "料理を盛るため", "水を飲むため", "花を生けるため"],
+    "a": 3,
+    "gp": "gambar vas bunga, juga dipakai untuk tempat sake dan hiasan kamar",
+    "e": "(Dari catatan Anda, audio menyusul.)",
+    "k": 1
+   },
+   {
+    "q": "このお店は何を売っていて、何時まで開いていますか。",
+    "o": ["シャツを売っていて、8時まで", "コートを売っていて、6時まで", "くつを売っていて、7時半まで", "コートを売っていて、7時半まで"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul.)",
+    "k": 1
+   },
+   {
+    "q": "どうやって支払いますか。",
+    "o": ["現金で", "クレジットカードで", "銀行振込で", "ポイントカードで"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul.)",
+    "k": 1
+   }
+  ],
+  [
+   {
+    "q": "肉が入っているメニューはどれですか。",
+    "o": ["鶏肉のメニュー", "魚のメニュー", "豚肉のメニュー", "牛肉のメニュー"],
+    "a": 3,
+    "gp": "gambar menu dengan kanji 牛 (sapi)",
+    "e": "(Dari catatan Anda, gambar menyusul.) 牛肉 = daging sapi."
+   },
+   {
+    "q": "このお店では何がサービスでもらえますか。",
+    "o": ["デザート", "おしぼり", "お菓子", "飲み物"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul.)"
+   },
+   {
+    "q": "時刻表を見てください。待っている電車は何番ですか。",
+    "o": ["5番", "6番", "8番", "7番"],
+    "a": 3,
+    "gp": "tabel jadwal kereta",
+    "e": "(Dari catatan Anda, gambar menyusul. PERLU DICEK WAJIB, nomor tidak pasti di catatan sumber.)"
+   },
+   {
+    "q": "「乗り換える」の読み方は？",
+    "o": ["のりかえ", "のってかえる", "のりがえる", "のりかえる"],
+    "a": 3,
+    "e": "乗り換える = のりかえる (pindah kendaraan, transit)",
+    "r": 1
+   },
+   {
+    "q": "このお知らせについて、正しいのはどれですか。",
+    "o": ["子どもだけ参加できます", "申し込みが必要です", "参加できません", "誰でも踊りに参加できます"],
+    "a": 3,
+    "e": "(PERLU DICEK, isi pengumuman direkonstruksi dari catatan.)"
+   },
+   {
+    "q": "病気にならない（　）、よく寝てください。",
+    "o": ["ために", "のに", "ので", "ように"],
+    "a": 3,
+    "e": "動詞ない形＋ように = supaya tidak ~. (PERLU DICEK, kalimat direkonstruksi dari catatan.)",
+    "b": "動詞ない形 + ように = supaya tidak ~."
+   },
+   {
+    "q": "女の人は家で何をしていますか。",
+    "o": ["テレビを見ています", "料理をしています", "寝ています", "本を読んでいます"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul.)"
+   },
+   {
+    "q": "会議はいつに変わりましたか。",
+    "o": ["20日から21日に", "22日から23日に", "21日から20日に", "21日から22日に"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul.)"
+   },
+   {
+    "q": "会議はどこでありますか。",
+    "o": ["事務所", "食堂", "受付", "会議室"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul.) 会議室 = ruang rapat."
+   },
+   {
+    "q": "カレンダーを見てください。お店が休みの日はいつですか。（赤いところ）",
+    "o": ["月曜日", "火曜日", "水曜日", "日曜日"],
+    "a": 3,
+    "gp": "gambar tabel kalender dengan blok merah",
+    "e": "(Dari catatan Anda, gambar menyusul. PERLU DICEK WAJIB, tidak pasti dari catatan sumber.)"
    }
   ]
  ]
