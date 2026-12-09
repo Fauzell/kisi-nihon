@@ -1,0 +1,310 @@
+{
+ "n": "Paket 6",
+ "bidang": "jidousha",
+ "s": [
+  [
+   {
+    "q": "Blow-by gas (gas yang bocor ke bak mesin) adalah gas bahan bakar yang menguap dari tangki bahan bakar dan dilepas ke udara.",
+    "o": ["Benar", "Salah"],
+    "a": 1,
+    "e": "Salah. Blow-by gas adalah campuran gas yang bocor dari ruang bakar ke bak mesin (crankcase) melewati celah ring piston saat kompresi/pembakaran, BUKAN uap bahan bakar dari tangki (itu disebut evaporative emission/gas penguapan bahan bakar, hal berbeda). PERLU DICEK.",
+    "src": "32(3ガ) no.1",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Coil pengapian (ignition coil): inti besi membungkus kumparan primer dan sekunder, keduanya ditempatkan dalam satu rumah (case).",
+    "o": ["Benar", "Salah"],
+    "a": 0,
+    "e": "Benar, itulah konstruksi dasar ignition coil konvensional. PERLU DICEK.",
+    "src": "32(3ガ) no.5",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Elemen pembersih udara (air cleaner) yang kotor dan tersumbat membuat udara yang terhisap berkurang, dan ini bisa menyebabkan gas buang berbahaya meningkat.",
+    "o": ["Benar", "Salah"],
+    "a": 0,
+    "e": "Benar: elemen tersumbat mengurangi udara masuk, membuat campuran jadi terlalu kaya bahan bakar sehingga gas buang berbahaya naik. PERLU DICEK.",
+    "src": "32(3ガ) no.8",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Peredam suara (muffler/knalpot) pada sistem pembuangan meredam suara dengan cara menyerap gelombang suara memakai bahan peredam (material penyerap).",
+    "o": ["Benar", "Salah"],
+    "a": 0,
+    "e": "Benar, itulah salah satu cara kerja muffler yang tepat (bukan dengan memperbesar tekanan gas buang atau pendinginan). PERLU DICEK.",
+    "src": "32(3ガ) no.12",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Busi dengan karakteristik panas mudah melepas panas (hot type/tipe panas): kaki isolator (碍子脚部)-nya lebih PANJANG dibanding tipe standar.",
+    "o": ["Benar", "Salah"],
+    "a": 1,
+    "e": "Salah. Busi hot type justru punya kaki isolator yang lebih PANJANG untuk MENAHAN panas (sulit melepas panas), sehingga tetap panas di putaran rendah; busi yang kaki isolatornya lebih panjang dari standar disebut hot type, bukan tipe yang mudah melepas panas (itu justru cold type dengan kaki isolator pendek). PERLU DICEK (nuansa definisi hot/cold type perlu dicek ulang ke praktisi).",
+    "src": "32(3ガ) no.13",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Logam non-ferrous (非鉄金属) di mobil: perunggu (青銅) adalah paduan tembaga dengan timah, tahan aus, dan cocok dengan oli pelumas.",
+    "o": ["Benar", "Salah"],
+    "a": 0,
+    "e": "Benar, itulah sifat khas perunggu (bronze) yang dipakai untuk bushing/bantalan. PERLU DICEK.",
+    "src": "32(3ガ) no.25",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Pahat/tatah (たがね) dipakai untuk memotong dan membobok (chip/cut) material logam.",
+    "o": ["Benar", "Salah"],
+    "a": 0,
+    "e": "Benar, itulah fungsi tatah/pahat tangan di bengkel. PERLU DICEK.",
+    "src": "32(3ガ) no.26",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Satuan tekanan (pressure) yang tepat adalah Pa (Pascal).",
+    "o": ["Benar", "Salah"],
+    "a": 0,
+    "e": "Benar: J (Joule) satuan energi, W (Watt) satuan daya, N (Newton) satuan gaya; Pa (Pascal) satuan tekanan. PERLU DICEK.",
+    "src": "33(3ジ) no.22",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "V-ribbed belt (sabuk berusuk-V) dibanding V-belt biasa: tegangannya lebih MUDAH turun (lebih cepat kendur).",
+    "o": ["Benar", "Salah"],
+    "a": 1,
+    "e": "Salah. V-ribbed belt justru lebih TAHAN terhadap penurunan tegangan (lebih stabil) dibanding V-belt biasa karena penampangnya tipis, lentur, dan efisiensi transfer dayanya tinggi. PERLU DICEK.",
+    "src": "33(3ジ) no.24",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Pemeriksaan dan perawatan mesin: lendutan sabuk penggerak alat bantu (alternator dkk.) yang LEBIH KECIL dari nilai standar bisa merusak bearing alternator dan komponen sejenis.",
+    "o": ["Benar", "Salah"],
+    "a": 0,
+    "e": "Benar: sabuk yang terlalu kencang (lendutan kurang dari standar) memberi beban berlebih ke bearing alternator dan bisa merusaknya. PERLU DICEK.",
+    "src": "33(3ジ) no.25",
+    "k": 1,
+    "kat": "teori"
+   },
+   {
+    "q": "Pada gambar katup (valve), bagian yang disebut valve face (permukaan sadel katup, yang menempel ke dudukan katup) ditunjukkan oleh huruf…",
+    "o": ["A", "B", "C", "D"],
+    "a": 1,
+    "e": "Jawaban: B (bagian miring di bawah kepala katup yang menyentuh dudukan/seat). PERLU DICEK.",
+    "src": "32(3ガ) no.7",
+    "k": 1,
+    "kat": "teori",
+    "g": "jidousha-valve-face.webp",
+    "ga": "Diagram katup (valve): kepala, batang, dan ujung katup ditandai huruf A, B, C, D"
+   },
+   {
+    "q": "Pada gambar busi (spark plug), elektroda tengah (center electrode) ditunjukkan oleh huruf…",
+    "o": ["A", "B", "C", "D"],
+    "a": 2,
+    "e": "Jawaban: C (elektroda tengah di ujung bawah busi, tempat percikan api meloncat ke elektroda massa D). PERLU DICEK.",
+    "src": "32(3ガ) no.14",
+    "k": 1,
+    "kat": "teori",
+    "g": "jidousha-sparkplug-electrode.webp",
+    "ga": "Diagram busi (spark plug) dengan bagian A, B, C, D ditandai"
+   },
+   {
+    "q": "Pada rangkaian listrik (gambar): resistor R dipasang seri dengan gabungan paralel 3Ω dan 6Ω, baterai 12V, arus terukur 2A. Nilai R yang tepat adalah…",
+    "o": ["2Ω", "4Ω", "6Ω", "12Ω"],
+    "a": 1,
+    "e": "Jawaban: 4Ω. Gabungan paralel 3Ω//6Ω = 2Ω. Total hambatan = tegangan/arus = 12V/2A = 6Ω. Jadi R = 6Ω − 2Ω = 4Ω. PERLU DICEK.",
+    "src": "32(3ガ) no.24",
+    "k": 1,
+    "kat": "teori",
+    "g": "jidousha-resistor-circuit.webp",
+    "ga": "Diagram rangkaian: resistor R seri dengan 3Ω dan 6Ω paralel, baterai 12V dan amperemeter"
+   },
+   {
+    "q": "Pada gambar struktur conrod (connecting rod), bagian yang disebut conrod bearing (metal/bantalan big end) ditunjukkan oleh huruf…",
+    "o": ["A", "B", "C", "D"],
+    "a": 2,
+    "e": "Jawaban: C (bantalan setengah lingkaran di big end conrod, dekat journal crankshaft). PERLU DICEK.",
+    "src": "33(3ジ) no.6",
+    "k": 1,
+    "kat": "teori",
+    "g": "jidousha-conrod.webp",
+    "ga": "Diagram struktur conrod (connecting rod) dengan bagian A, B, C, D ditandai"
+   },
+   {
+    "q": "Pada gambar pompa oli tipe roda gigi (gear-type oil pump): pernyataan yang TEPAT adalah…",
+    "o": [
+     "B bekerja ketika saringan oli (oil strainer) tersumbat.",
+     "D adalah drive gear, membuat driven gear berputar SEARAH dengan drive gear.",
+     "Celah samping (side clearance) antara D + driven gear dengan C TIDAK memengaruhi performa pompa.",
+     "Celah ujung gigi (tooth tip clearance) antara D + driven gear dengan A diperiksa memakai thickness gauge (feeler gauge)."
+    ],
+    "a": 3,
+    "e": "Jawaban: celah ujung gigi antara gigi dan rumah pompa (A) diperiksa dengan thickness gauge/feeler gauge — itu cara pemeriksaan yang benar. PERLU DICEK.",
+    "src": "33(3ジ) no.10",
+    "k": 1,
+    "kat": "teori",
+    "g": "jidousha-gear-oilpump.webp",
+    "ga": "Diagram pompa oli tipe roda gigi (gear-type oil pump) dengan bagian A, B, C, D ditandai, oil strainer di bawah"
+   },
+   {
+    "q": "Pada gambar thermostat tipe wax-pellet, bagian yang disebut spindle (batang penggerak katup) ditunjukkan oleh huruf…",
+    "o": ["A", "B", "C", "D"],
+    "a": 0,
+    "e": "Jawaban: A (batang yang didorong keluar saat wax memuai karena panas, membuka katup thermostat). PERLU DICEK.",
+    "src": "33(3ジ) no.11",
+    "k": 1,
+    "kat": "teori",
+    "g": "jidousha-thermostat-spindle.webp",
+    "ga": "Diagram thermostat tipe wax-pellet dengan bagian A, B, C, D ditandai"
+   },
+   {
+    "q": "Pada gambar sistem injeksi bahan bakar tekanan tinggi tipe common rail, pernyataan yang TEPAT adalah…",
+    "o": [
+     "A menyimpan bahan bakar yang sudah bertekanan tinggi (common rail/accumulator).",
+     "B membersihkan kotoran yang terkandung dalam bahan bakar.",
+     "C menyemprotkan bahan bakar berdasarkan sinyal ECU.",
+     "D membuat bahan bakar bertekanan tinggi dan mengatur jumlah bahan bakar."
+    ],
+    "a": 0,
+    "e": "Jawaban: A adalah common rail yang menyimpan/menampung bahan bakar bertekanan tinggi sebelum disalurkan ke tiap injector. PERLU DICEK.",
+    "src": "33(3ジ) no.15",
+    "k": 1,
+    "kat": "teori",
+    "g": "jidousha-commonrail.webp",
+    "ga": "Diagram sistem common rail: fuel tank, pompa, common rail (A), dan injector (D) ditandai"
+   },
+   {
+    "q": "Pada gambar rangkaian paralel (resistor 1Ω, 2Ω, 3Ω, 4Ω dipasang paralel, baterai 24V), nilai arus yang terbaca amperemeter A adalah…",
+    "o": ["2,4 A", "9,6 A", "12 A", "50 A"],
+    "a": 3,
+    "e": "Jawaban: 50A. Arus tiap cabang = 24V/1Ω=24A, 24V/2Ω=12A, 24V/3Ω=8A, 24V/4Ω=6A; total = 24+12+8+6 = 50A. PERLU DICEK.",
+    "src": "33(3ジ) no.23",
+    "k": 1,
+    "kat": "teori",
+    "g": "jidousha-parallel-circuit.webp",
+    "ga": "Diagram rangkaian paralel 4 resistor (1Ω, 2Ω, 3Ω, 4Ω) dengan baterai 24V dan amperemeter"
+   }
+  ],
+  [
+   {
+    "q": "Tugas 2 (ukur tegangan terminal baterai 12V pakai circuit tester) — posisi function switch yang tepat untuk mengukur tegangan terminal baterai adalah…",
+    "o": [
+     "DCV (pengukuran tegangan arus searah).",
+     "DCmA (pengukuran arus searah dalam miliampere)."
+    ],
+    "a": 0,
+    "e": "Benar: mengukur tegangan baterai memakai posisi DCV, bukan DCmA (posisi arus). PERLU DICEK.",
+    "src": "PDF5 soal 2-2",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Tugas 1 (bongkar-pasang cylinder head) — saat melepas cylinder head bolt, hal yang perlu diperhatikan adalah…",
+    "o": [
+     "Baut cylinder head ada yang berbeda panjang/diameternya, jadi posisinya harus dicatat/diperhatikan agar tidak tertukar saat dipasang kembali.",
+     "Gasket cylinder head tidak akan diganti lagi, jadi tidak perlu diperhatikan saat melepasnya."
+    ],
+    "a": 0,
+    "e": "Benar: baut cylinder head sering berbeda panjang/diameter antar posisi, jadi posisinya wajib dicatat. PERLU DICEK.",
+    "src": "PDF5 soal 1-1",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Tugas 1 (bongkar-pasang cylinder head) — urutan mengencangkan baut cylinder head yang benar mengikuti prinsip…",
+    "o": [
+     "Dikencangkan bertahap dari baut yang paling dekat ke tengah (pusat) menuju keluar secara menyilang, bukan asal urut nomor baut.",
+     "Dikencangkan langsung penuh satu per satu mengikuti urutan nomor baut dari 1 sampai selesai, baut mana pun yang pertama ditemukan."
+    ],
+    "a": 0,
+    "e": "Benar secara prinsip umum perakitan mesin: baut cylinder head dikencangkan bertahap dari tengah menyilang ke luar supaya tekanan merata pada gasket, bukan asal urut nomor. Sumber menunjukkan 2 pola penomoran berbeda tanpa kunci jawaban tercetak jelas — PERLU DICEK WAJIB urutan angka pastinya ke praktisi mekanik.",
+    "src": "PDF5 soal 1-3",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Tugas 3 (ukur diameter luar valve stem pakai micrometer) — hasil baca mikrometer pada contoh gambar yang benar adalah…",
+    "o": [
+     "5,85 mm",
+     "5,35 mm"
+    ],
+    "a": 0,
+    "e": "Benar menurut contoh sumber: 5,85 mm. Catatan sumber: nilai ini cuma contoh format bacaan skala, bukan ukuran valve stem yang sebenarnya. PERLU DICEK.",
+    "src": "PDF5 soal 3-3",
+    "k": 1,
+    "kat": "praktik",
+    "g": "jidousha-micrometer.webp",
+    "ga": "Foto close-up skala mikrometer; angka contoh, bukan ukuran valve stem sebenarnya"
+   },
+   {
+    "q": "Tugas 3 (ukur diameter luar valve stem pakai micrometer) — titik yang tepat untuk mengukur diameter valve stem adalah…",
+    "o": [
+     "Di bagian ujung batang, dekat kepala katup.",
+     "Di bagian tengah batang, dekat area dudukan seal/keeper."
+    ],
+    "a": 1,
+    "e": "Benar menurut contoh sumber: titik ukur yang ditandai berada di bagian tengah batang katup, dekat area dudukan seal/keeper, bukan di ujung dekat kepala katup. PERLU DICEK.",
+    "src": "PDF5 soal 3-2",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Tugas 1 (bongkar-pasang cylinder head) — saat memasang kembali cylinder head bolt, hal yang perlu diperhatikan adalah…",
+    "o": [
+     "Ulir (bagian berulir) cylinder head bolt diolesi sedikit oli sebelum dipasang.",
+     "Lubang baut di cylinder block yang masih ada genangan air pendingin/oli boleh langsung dipasangi baut tanpa dibersihkan."
+    ],
+    "a": 0,
+    "e": "Benar: ulir baut cylinder head diolesi tipis oli sebelum dipasang, dan lubang baut harus dibersihkan dulu dari genangan cairan. PERLU DICEK.",
+    "src": "PDF5 soal 1-2",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Tugas 3 (ukur diameter luar valve stem pakai micrometer) — alat yang tepat untuk mengukur diameter luar valve stem adalah…",
+    "o": [
+     "Jangka sorong (vernier caliper).",
+     "Mikrometer (micrometer)."
+    ],
+    "a": 1,
+    "e": "Benar: untuk ketelitian tinggi pada diameter kecil seperti valve stem, dipakai mikrometer, bukan jangka sorong. PERLU DICEK.",
+    "src": "PDF5 soal 3-1",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Tugas 2 (ukur tegangan terminal baterai 12V pakai circuit tester) — persiapan pengukuran yang benar adalah…",
+    "o": [
+     "Probe (kabel pengukur) warna merah dipasang di terminal pengukuran berlabel \"+\".",
+     "Probe (kabel pengukur) warna merah dipasang di terminal pengukuran berlabel \"-\"."
+    ],
+    "a": 0,
+    "e": "Benar: probe merah selalu dipasang ke terminal \"+\" (positif) alat ukur. PERLU DICEK.",
+    "src": "PDF5 soal 2-1",
+    "k": 1,
+    "kat": "praktik"
+   },
+   {
+    "q": "Tugas 2 (ukur tegangan terminal baterai 12V pakai circuit tester) — nilai pengukuran tegangan terminal baterai yang benar adalah…",
+    "o": [
+     "12 V",
+     "10 V"
+    ],
+    "a": 0,
+    "e": "Benar: baterai 12V dalam kondisi normal menunjukkan tegangan sekitar 12V. Catatan sumber: pada contoh gambar, jarum sengaja digambar menunjuk 0V karena ini cuma ilustrasi format soal, bukan hasil ukur sungguhan. PERLU DICEK.",
+    "src": "PDF5 soal 2-3",
+    "k": 1,
+    "kat": "praktik",
+    "g": "jidousha-multimeter.webp",
+    "ga": "Foto multimeter analog (penguji sirkuit); jarum pada contoh ini sengaja menunjuk 0V karena hanya ilustrasi format soal"
+   }
+  ]
+ ]
+}
