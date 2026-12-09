@@ -575,6 +575,9 @@ details.md-pola>summary::after{content:"";position:absolute;right:var(--s-1);top
 details.md-pola[open]>summary::after{transform:rotate(-135deg)}
 details.md-pola[open]>summary{margin-bottom:var(--s-2)}
 .md-pola-r,.md-jp{word-break:keep-all;overflow-wrap:anywhere}
+.md-foto{margin:0 0 var(--s-4);border:1px solid var(--line);border-radius:var(--r-2);overflow:hidden;background:var(--bg)}
+.md-foto img{display:block;width:100%;height:auto}
+.md-foto figcaption{padding:var(--s-2) var(--s-3);font-size:var(--t-xs);color:var(--muted)}
 .md-maksud{margin:0;font-size:var(--t-sm);color:var(--muted)}
 .md-maksud span:first-child{font-weight:600;color:var(--ink)}
 .md-fb b,.md-fb span{display:block}
@@ -2916,7 +2919,7 @@ body.ovl-open{overflow:hidden}
   ];
   /* 畜産 = jalur peternakan dari bidang 農業: punya modul dan istilah sendiri, tapi bukan satu dari 15 bidang resmi di VK_SSW */
   var VK_SSW_EXTRA = [['Peternakan', '畜産']];
-  var VK_SSW_SIAP = ['介護', '宿泊', '畜産', '農業', '飲食料品製造業', '自動車運送業', '自動車整備', '工業製品製造業'];   /* bidang yang istilah kerjanya sudah ada di assets/kosakata-ssw.js */
+  var VK_SSW_SIAP = ['介護', '宿泊', '畜産', '農業', '飲食料品製造業', '自動車運送業', '自動車整備', '工業製品製造業', '航空'];   /* bidang yang istilah kerjanya sudah ada di assets/kosakata-ssw.js */
   /* urutan bidang di "Akses terkunci": dari yang paling banyak dibeli. Sebelum ada data penjualan (Tahap 2)
      dipakai urutan VK_SSW. Isi dengan nama Jepang bidang, mis. ['介護', 'ビルクリーニング', ...]. */
   var VK_SSW_LARIS = [];
@@ -2955,10 +2958,10 @@ body.ovl-open{overflow:hidden}
      ditambah satu contoh kalimat. Data (±60 KB setelah dikompres) baru dimuat saat kartu pertama kali dijawab.
      Data di assets/kosakata-asal.js dan assets/kosakata-contoh.js (PERLU DICEK). Kata seru tanpa penjelasan. */
   /* Modul per bidang: [file data, nama variabel global] (tools/modul-pilot.mjs) dan judul halaman [Indonesia, sub]. */
-  var MD_FILES = { 'JFT': ['assets/kosakata-modul-jft.js', 'VK_MODUL_JFT'], '宿泊': ['assets/kosakata-modul-hotel.js', 'VK_MODUL_HOTEL'], '畜産': ['assets/kosakata-modul-chikusan.js', 'VK_MODUL_CHIKUSAN'], '農業': ['assets/kosakata-modul-nogyo.js', 'VK_MODUL_NOGYO'], '飲食料品製造業': ['assets/kosakata-modul-inshoku.js', 'VK_MODUL_INSHOKU'], '自動車運送業': ['assets/kosakata-modul-truk.js', 'VK_MODUL_TRUK'], '自動車整備': ['assets/kosakata-modul-jidousha.js', 'VK_MODUL_JIDOUSHA'], '介護': ['assets/kosakata-modul-kaigo.js', 'VK_MODUL_KAIGO'], '工業製品製造業': ['assets/kosakata-modul-manufaktur.js', 'VK_MODUL_MANUFAKTUR'] };
+  var MD_FILES = { 'JFT': ['assets/kosakata-modul-jft.js', 'VK_MODUL_JFT'], '宿泊': ['assets/kosakata-modul-hotel.js', 'VK_MODUL_HOTEL'], '畜産': ['assets/kosakata-modul-chikusan.js', 'VK_MODUL_CHIKUSAN'], '農業': ['assets/kosakata-modul-nogyo.js', 'VK_MODUL_NOGYO'], '飲食料品製造業': ['assets/kosakata-modul-inshoku.js', 'VK_MODUL_INSHOKU'], '自動車運送業': ['assets/kosakata-modul-truk.js', 'VK_MODUL_TRUK'], '自動車整備': ['assets/kosakata-modul-jidousha.js', 'VK_MODUL_JIDOUSHA'], '介護': ['assets/kosakata-modul-kaigo.js', 'VK_MODUL_KAIGO'], '工業製品製造業': ['assets/kosakata-modul-manufaktur.js', 'VK_MODUL_MANUFAKTUR'], '航空': ['assets/kosakata-modul-koukuu.js', 'VK_MODUL_KOUKUU'] };
   /* jumlah bab tiap modul (dipakai Profil untuk persen); build gagal bila tidak sama dengan data */
-  var MD_JUMLAH = { 'JFT': 26, '宿泊': 27, '畜産': 27, '農業': 25, '飲食料品製造業': 24, '自動車運送業': 31, '自動車整備': 31, '介護': 26, '工業製品製造業': 20 };
-  var MD_JUDUL = { 'JFT': ['JFT-Basic A2', 'Bahasa Jepang'], '宿泊': ['Akomodasi', 'Perhotelan'], '畜産': ['Peternakan', 'Ternak dan lebah'], '農業': ['Pertanian', 'Ladang dan sayur'], '飲食料品製造業': ['Pengolahan Makanan', 'Sanitasi, HACCP, keselamatan'], '自動車運送業': ['Angkutan Truk', 'Berkendara aman dan muatan'], '自動車整備': ['Perawatan Mobil', 'Bagian mobil, alat, kata kerja'], '介護': ['Perawatan Lansia', 'Tubuh, makan, mandi, kerja'], '工業製品製造業': ['Manufaktur', 'Pekerjaan, ujian, keselamatan'] };
+  var MD_JUMLAH = { 'JFT': 26, '宿泊': 27, '畜産': 27, '農業': 25, '飲食料品製造業': 24, '自動車運送業': 31, '自動車整備': 31, '介護': 26, '工業製品製造業': 20, '航空': 14 };
+  var MD_JUDUL = { 'JFT': ['JFT-Basic A2', 'Bahasa Jepang'], '宿泊': ['Akomodasi', 'Perhotelan'], '畜産': ['Peternakan', 'Ternak dan lebah'], '農業': ['Pertanian', 'Ladang dan sayur'], '飲食料品製造業': ['Pengolahan Makanan', 'Sanitasi, HACCP, keselamatan'], '自動車運送業': ['Angkutan Truk', 'Berkendara aman dan muatan'], '自動車整備': ['Perawatan Mobil', 'Bagian mobil, alat, kata kerja'], '介護': ['Perawatan Lansia', 'Tubuh, makan, mandi, kerja'], '工業製品製造業': ['Manufaktur', 'Pekerjaan, ujian, keselamatan'], '航空': ['Ground Handling', 'Keselamatan dan operasi darat'] };
   function mdData1(k){ return MD_FILES[k] ? window[MD_FILES[k][1]] : null; }
   var vkDataState = 0, vkDataWait = [];
   function vkLoadData(cb){
@@ -3676,6 +3679,7 @@ body.ovl-open{overflow:hidden}
           + '<ul>' + o.c.map(function(x){ return '<li><span lang="ja">' + vkFuri(x[0]) + '</span><small>' + esc(x[1]) + '</small></li>'; }).join('') + '</ul>'
           + (o.w ? '<p class="md-pola-w"><b>Awas:</b> ' + mdBold(o.w) + '</p>' : '') + (lipat ? '</details>' : '</section>');
       }).join('') : '<ul data-no-i18n>' + p.poin.map(function(t){ return '<li>' + mdBold(t) + '</li>'; }).join('') + '</ul>';
+      if (p.gambar) h = '<figure class="md-foto"><img src="assets/img/' + p.gambar.file + '" alt="' + esc(p.gambar.alt) + '" loading="lazy"><figcaption>' + esc(p.gambar.kredit) + '</figcaption></figure>' + h;
     } else if (md.step === 3){
       var su = p.situasi;
       h = (su.kalimat

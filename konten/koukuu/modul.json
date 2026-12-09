@@ -1,0 +1,750 @@
+{
+ "_catatan": "Modul 航空 · Ground Handling, 2 buku, dibuat 9 Des 2026 dengan skill EBLA. Acuan topik: 特定技能評価試験テキスト 安全・品質 dan グランドハンドリング (公益社団法人日本航空技術協会, 1st Revision, dipakai dengan izin sumber: boleh disalin/diedit/diterjemahkan bebas asal dicantumkan sumber); kalimat dan soal ditulis sendiri. Furigana: 漢字{かな}. PERLU DICEK (fakta, angka, bahasa Jepang) oleh praktisi ground handling.",
+ "bidang": "航空",
+ "nama": "Ground Handling",
+ "buku": {
+  "A": [
+   "安全・品質",
+   "Keselamatan dan kualitas kerja"
+  ],
+  "B": [
+   "グランドハンドリング",
+   "Operasi ground handling"
+  ]
+ },
+ "pilot": [
+  "A1"
+ ],
+ "bab": [
+  {
+   "kode": "A1",
+   "judul": "Keselamatan maskapai dan akibat kecelakaan",
+   "tujuan": "Kamu bisa menyebut alasan keselamatan jadi hal terpenting di maskapai dan 4 akibat kecelakaan pesawat (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Keselamatan maskapai dan akibat kecelakaan",
+     "tujuan": "Kamu bisa menyebut alasan keselamatan jadi hal terpenting di maskapai dan 4 akibat kecelakaan pesawat (tuntas ≥ 80%).",
+     "istilah": [
+      "安全運航",
+      "航空機事故",
+      "責任",
+      "補償",
+      "経営"
+     ],
+     "poin": [
+      "Maskapai bertugas mengantar penumpang dan barang sampai tujuan tanpa kecelakaan. Itulah inti **安全運航{あんぜんうんこう}**: keselamatan adalah hal paling penting dalam pekerjaan ini.",
+      "**航空機事故{こうくうきじこ}** bisa merenggut nyawa, melukai tubuh dan perasaan penumpang, menimbulkan biaya **補償{ほしょう}** yang besar, dan mengganggu **経営{けいえい}** perusahaan (jadwal penerbangan kacau, layanan terganggu).",
+      "Semua orang yang bekerja di bidang penerbangan wajib selalu memikirkan keselamatan dan nyawa penumpang dalam setiap tugasnya."
+     ],
+     "situasi": {
+      "tanya": "Kamu melihat rekan kerja terburu-buru melewati prosedur keselamatan karena pesawat hampir terlambat. Apa yang seharusnya kamu ingatkan?",
+      "jawab": "Keselamatan tetap nomor satu, walau pesawat terlambat; jangan melewati prosedur demi mengejar waktu.",
+      "alasan": "Kecelakaan pesawat akibatnya jauh lebih besar daripada keterlambatan sedikit waktu."
+     },
+     "cek": [
+      {
+       "q": "航空{こうくう}会社{がいしゃ}にとって一番{いちばん}大切{たいせつ}なのは、時間{じかん}通{どお}りの運航{うんこう}です。",
+       "a": false,
+       "why": "Yang paling penting adalah keselamatan (安全運航{あんぜんうんこう}), bukan ketepatan waktu saja."
+      },
+      {
+       "q": "航空機事故{こうくうきじこ}が起{お}こると、会社{かいしゃ}の経営{けいえい}にも影響{えいきょう}します。",
+       "a": true,
+       "why": "Biaya ganti rugi dan gangguan jadwal memengaruhi manajemen perusahaan."
+      },
+      {
+       "q": "航空{こうくう}に関係{かんけい}する仕事{しごと}をする人{ひと}は、安全{あんぜん}を常{つね}に考{かんが}える必要{ひつよう}があります。",
+       "a": true,
+       "why": "Setiap pekerja penerbangan wajib selalu memikirkan keselamatan."
+      }
+     ],
+     "ringkas": [
+      "安全運航{あんぜんうんこう} = hal paling penting di maskapai.",
+      "航空機事故{こうくうきじこ} merenggut nyawa, melukai penumpang, menimbulkan biaya besar.",
+      "Kecelakaan juga mengganggu 経営{けいえい} perusahaan (jadwal dan layanan)."
+     ],
+     "gambar": {
+      "file": "koukuu-a1-kabin.webp",
+      "alt": "Tiga penumpang duduk tenang di kursi pesawat",
+      "kredit": "出典：公益社団法人日本航空技術協会「特定技能評価試験テキスト 安全・品質」"
+     }
+    }
+   ]
+  },
+  {
+   "kode": "A2",
+   "judul": "Prioritas pesawat dan zona bahaya mesin",
+   "tujuan": "Kamu bisa menjelaskan kenapa pesawat selalu diutamakan di area terbatas dan menyebut 2 zona bahaya di sekitar mesin yang sedang menyala (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Prioritas pesawat dan zona bahaya mesin",
+     "tujuan": "Kamu bisa menjelaskan kenapa pesawat selalu diutamakan di area terbatas dan menyebut 2 zona bahaya di sekitar mesin yang sedang menyala (tuntas ≥ 80%).",
+     "istilah": [
+      "航空機優先",
+      "死角",
+      "ブラスト",
+      "インテーク",
+      "危険区域"
+     ],
+     "poin": [
+      "Di area terbatas bandara, **航空機優先{こうくうきゆうせん}**: pesawat selalu didahulukan karena gerakannya tidak lincah, pandangan pilot terbatas (**死角{しかく}** besar), membawa bahan bakar, dan mahal.",
+      "Saat mesin pesawat hidup, ada dua zona bahaya: **ブラスト** (sisi belakang, hembusan panas bisa menerbangkan orang) dan **インテーク** (sisi depan, bisa menghisap benda dan orang masuk).",
+      "Jangan pernah mendekati zona bahaya mesin yang masih menyala, dan jangan mengejar topi atau benda yang terbang ke arah mesin."
+     ],
+     "situasi": {
+      "tanya": "Topimu terbang ke arah depan mesin pesawat yang masih menyala. Apa yang kamu lakukan?",
+      "jawab": "Tidak mengejarnya; biarkan topi itu dan menjauh dari zona bahaya インテーク.",
+      "alasan": "Mengejar benda ke arah インテーク sangat berbahaya karena bisa ikut terhisap ke mesin."
+     },
+     "cek": [
+      {
+       "q": "制限区域内{せいげんくいきない}では、どんな車両{しゃりょう}よりも航空機{こうくうき}が優先{ゆうせん}されます。",
+       "a": true,
+       "why": "航空機優先{こうくうきゆうせん} adalah aturan dasar area terbatas."
+      },
+      {
+       "q": "ブラストは目{め}に見{み}えるので、簡単{かんたん}によけられます。",
+       "a": false,
+       "why": "Blast tidak terlihat mata, karena itu berbahaya."
+      },
+      {
+       "q": "帽子{ぼうし}がインテークの方{ほう}へ飛{と}ばされたら、すぐ取{と}りに行{い}きます。",
+       "a": false,
+       "why": "Jangan dikejar; sangat berbahaya karena bisa ikut terhisap mesin."
+      }
+     ],
+     "ringkas": [
+      "航空機優先{こうくうきゆうせん}: pesawat selalu didahulukan di area terbatas.",
+      "ブラスト (belakang mesin) dan インテーク (depan mesin) adalah dua 危険区域{きけんくいき}.",
+      "Jangan mendekati atau mengejar benda ke arah zona bahaya mesin."
+     ],
+     "gambar": {
+      "file": "koukuu-a2-chakugantensu.webp",
+      "alt": "Diagram pesawat dengan lampu anti-collision, lampu ujung sayap, dan kendaraan penarik",
+      "kredit": "出典：公益社団法人日本航空技術協会「特定技能評価試験テキスト 安全・品質」Figure 3"
+     }
+    }
+   ]
+  },
+  {
+   "kode": "A3",
+   "judul": "Barang berbahaya dan keamanan penerbangan",
+   "tujuan": "Kamu bisa menyebut alasan barang berbahaya dilarang diangkut sembarangan dan 2 hal yang wajib dilaporkan demi keamanan penerbangan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Barang berbahaya dan keamanan penerbangan",
+     "tujuan": "Kamu bisa menyebut alasan barang berbahaya dilarang diangkut sembarangan dan 2 hal yang wajib dilaporkan demi keamanan penerbangan (tuntas ≥ 80%).",
+     "istilah": [
+      "危険物",
+      "保安検査",
+      "標準IDカード",
+      "不審者",
+      "貸与"
+     ],
+     "poin": [
+      "**危険物{きけんぶつ}** (bahan peledak, senjata tajam, dll.) dilarang diangkut pesawat kecuali kasus khusus, karena bisa meledakkan atau merusak badan pesawat. Barang penumpang menjalani **保安検査{ほあんけんさ}**.",
+      "**標準{ひょうじゅん}IDカード** dikelola ketat: tidak boleh dipakai di luar area yang diizinkan, tidak boleh dipinjamkan atau dialihkan ke orang lain, dan wajib dipakai terlihat jelas di area terbatas.",
+      "Kalau menemukan **不審者{ふしんしゃ}** di sekitar pesawat, atau menemukan alat kerja/benda mencurigakan tertinggal di kabin saat bersih-bersih, segera laporkan ke penanggung jawab."
+     ],
+     "situasi": {
+      "tanya": "Saat membersihkan kabin, kamu menemukan alat perkakas yang tertinggal tanpa pemilik jelas. Apa yang kamu lakukan?",
+      "jawab": "Segera melaporkannya ke penanggung jawab, bukan menyimpannya atau membiarkannya.",
+      "alasan": "Benda asing di kabin bisa berbahaya; pelaporan cepat menjaga keamanan penerbangan."
+     },
+     "cek": [
+      {
+       "q": "危険物{きけんぶつ}は、どんな場合{ばあい}でも航空機{こうくうき}に搭載{とうさい}できません。",
+       "a": false,
+       "why": "Ada pengecualian khusus menurut aturan, tapi pada umumnya dilarang keras."
+      },
+      {
+       "q": "標準{ひょうじゅん}IDカードは、他人{たにん}に貸{か}してもかまいません。",
+       "a": false,
+       "why": "Meminjamkan kartu ID ke orang lain dilarang."
+      },
+      {
+       "q": "機内{きない}で不審{ふしん}な工具{こうぐ}を見{み}つけたら、すぐ責任者{せきにんしゃ}に報告{ほうこく}します。",
+       "a": true,
+       "why": "Pelaporan segera adalah prosedur yang benar."
+      }
+     ],
+     "ringkas": [
+      "危険物{きけんぶつ} dilarang diangkut sembarangan; bagasi penumpang menjalani 保安検査{ほあんけんさ}.",
+      "標準{ひょうじゅん}IDカード tidak boleh dipakai di luar izin atau dipinjamkan.",
+      "不審者{ふしんしゃ} atau benda mencurigakan di kabin wajib segera dilaporkan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A4",
+   "judul": "Berat pesawat dan laporan kerusakan",
+   "tujuan": "Kamu bisa menyebut 4 komponen berat pesawat dan 2 hal yang wajib dilaporkan ke kapten pesawat (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Berat pesawat dan laporan kerusakan",
+     "tujuan": "Kamu bisa menyebut 4 komponen berat pesawat dan 2 hal yang wajib dilaporkan ke kapten pesawat (tuntas ≥ 80%).",
+     "istilah": [
+      "重量",
+      "重心位置",
+      "機長",
+      "損傷",
+      "整備士"
+     ],
+     "poin": [
+      "Berat pesawat terdiri dari berat kosong, muatan bergerak (perlengkapan, penumpang, bahan bakar, air), dan **重量{じゅうりょう}** barang berbayar (penumpang, bagasi, kargo). Semuanya harus dipahami tepat karena ada batas aman regulasi.",
+      "**重心位置{じゅうしんいち}** memengaruhi keseimbangan pesawat saat terbang, jadi informasinya dikonfirmasi dan disampaikan ke **機長{きちょう}** dengan benar sebelum penerbangan.",
+      "Demi keselamatan, pekerja wajib melaporkan dengan tepat: info **重量{じゅうりょう}** dan **重心位置{じゅうしんいち}** ke kapten, serta **損傷{そんしょう}** atau goresan yang ditemukan di badan pesawat ke **整備士{せいびし}**."
+     ],
+     "situasi": {
+      "tanya": "Saat bekerja di sekitar pesawat, kamu melihat goresan di badan pesawat yang sebelumnya tidak ada. Apa yang kamu lakukan?",
+      "jawab": "Segera melaporkan temuan itu ke 整備士{せいびし} (mekanik), bukan mengabaikannya.",
+      "alasan": "Kerusakan badan pesawat bisa memengaruhi keselamatan penerbangan kalau tidak dicek."
+     },
+     "cek": [
+      {
+       "q": "航空機{こうくうき}の重量{じゅうりょう}は、規定値{きていち}を超{こ}えても問題{もんだい}ありません。",
+       "a": false,
+       "why": "Berat tidak boleh melebihi nilai yang ditentukan regulasi."
+      },
+      {
+       "q": "重心位置{じゅうしんいち}の情報{じょうほう}は機長{きちょう}に正確{せいかく}に伝{つた}えます。",
+       "a": true,
+       "why": "Info keseimbangan pesawat wajib disampaikan tepat ke kapten."
+      },
+      {
+       "q": "機体{きたい}に損傷{そんしょう}を見{み}つけたら、自分{じぶん}で直{なお}します。",
+       "a": false,
+       "why": "Laporkan ke 整備士{せいびし} (mekanik), bukan memperbaiki sendiri."
+      }
+     ],
+     "ringkas": [
+      "重量{じゅうりょう} pesawat harus dipahami tepat dan tidak melebihi batas regulasi.",
+      "重心位置{じゅうしんいち} memengaruhi keseimbangan; infonya disampaikan ke 機長{きちょう}.",
+      "損傷{そんしょう} badan pesawat segera dilaporkan ke 整備士{せいびし}."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A5",
+   "judul": "Aturan cuaca, seragam, dan kendaraan di apron",
+   "tujuan": "Kamu bisa menyebut aturan saat cuaca buruk, 2 perlengkapan wajib pekerja, dan aba-aba dasar pemandu kendaraan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Aturan cuaca, seragam, dan kendaraan di apron",
+     "tujuan": "Kamu bisa menyebut aturan saat cuaca buruk, 2 perlengkapan wajib pekerja, dan aba-aba dasar pemandu kendaraan (tuntas ≥ 80%).",
+     "istilah": [
+      "悪天候",
+      "保護帽",
+      "誘導者",
+      "オールクリア",
+      "急停止"
+     ],
+     "poin": [
+      "Saat **悪天候{あくてんこう}** (angin kencang, petir, topan, salju lebat), pekerjaan bisa dihentikan sementara demi keselamatan; pekerja pindah ke tempat aman sesuai instruksi.",
+      "Pekerja memuat/menurunkan barang wajib memakai **保護帽{ほごぼう}** dengan tali dagu terpasang benar, serta perlengkapan pelindung lain sesuai aturan (sarung tangan, sabuk pengaman, dll).",
+      "Saat mengemudi di apron, ikuti aba-aba **誘導者{ゆうどうしゃ}**: **オールクリア** berarti aman melaju lurus, **急停止{きゅうていし}** berarti berhenti sekarang juga. Setiap pengemudi wajib tahu arti tiap aba-aba."
+     ],
+     "situasi": {
+      "tanya": "Kamu mengemudikan kendaraan di apron dan pemandu memberi aba-aba kedua tangan menyilang berulang di depan dada. Apa artinya dan apa yang kamu lakukan?",
+      "jawab": "急停止{きゅうていし} (berhenti mendadak); segera menghentikan kendaraan.",
+      "alasan": "Aba-aba itu menandakan bahaya langsung, harus direspons segera."
+     },
+     "cek": [
+      {
+       "q": "悪天候{あくてんこう}でも、予定{よてい}通{どお}り作業{さぎょう}を続{つづ}けなければなりません。",
+       "a": false,
+       "why": "Pekerjaan bisa dihentikan sementara demi keselamatan saat cuaca buruk."
+      },
+      {
+       "q": "保護帽{ほごぼう}のあご紐{ひも}は、正{ただ}しく締{し}める必要{ひつよう}があります。",
+       "a": true,
+       "why": "Tali dagu helm wajib dipasang benar."
+      },
+      {
+       "q": "誘導者{ゆうどうしゃ}が急停止{きゅうていし}の合図{あいず}をしたら、すぐ車両{しゃりょう}を止{と}めます。",
+       "a": true,
+       "why": "急停止{きゅうていし} berarti harus segera berhenti."
+      }
+     ],
+     "ringkas": [
+      "悪天候{あくてんこう} bisa menghentikan pekerjaan sementara demi keselamatan.",
+      "保護帽{ほごぼう} dan perlengkapan pelindung wajib dipakai benar saat bekerja.",
+      "Ikuti aba-aba 誘導者{ゆうどうしゃ}: オールクリア (aman) dan 急停止{きゅうていし} (berhenti sekarang)."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "A6",
+   "judul": "Kualitas kerja dan pencegahan kecelakaan",
+   "tujuan": "Kamu bisa menyebut 3 ukuran kualitas transportasi udara dan 2 cara mencegah kecelakaan sejak dini (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kualitas kerja dan pencegahan kecelakaan",
+     "tujuan": "Kamu bisa menyebut 3 ukuran kualitas transportasi udara dan 2 cara mencegah kecelakaan sejak dini (tuntas ≥ 80%).",
+     "istilah": [
+      "品質",
+      "定時性",
+      "快適性",
+      "ヒヤリ・ハット",
+      "指差呼称"
+     ],
+     "poin": [
+      "Kualitas transportasi udara diukur dari tiga hal: **安全性{あんぜんせい}** (keselamatan, paling utama), **定時性{ていじせい}** (pekerjaan selesai tepat waktu sesuai jadwal), dan **快適性{かいてきせい}** (kabin bersih dan nyaman bagi penumpang).",
+      "Pekerjaan yang ceroboh bisa menyebabkan cedera, kerusakan pesawat/kendaraan, kesalahan muatan, yang semuanya menurunkan kualitas. Kualitas tinggi = pekerjaan dilakukan tepat, pesawat/kendaraan tidak rusak, pekerja sehat.",
+      "**ヒヤリ・ハット** (laporan nyaris celaka) membantu mencegah kecelakaan sungguhan sebelum terjadi. **指差呼称{しさこしょう}**: menunjuk sambil menyebut dengan suara keras membantu fokus memeriksa keadaan tidak aman sebelum bertindak."
+     ],
+     "situasi": {
+      "tanya": "Kamu hampir terjatuh karena lantai licin, tapi tidak sampai cedera. Apa yang sebaiknya kamu lakukan?",
+      "jawab": "Melaporkannya sebagai ヒヤリ・ハット, bukan membiarkannya karena merasa tidak ada yang terjadi.",
+      "alasan": "Laporan kejadian nyaris celaka membantu mencegah kecelakaan sungguhan di kemudian hari."
+     },
+     "cek": [
+      {
+       "q": "航空{こうくう}輸送{ゆそう}の品質{ひんしつ}で一番{いちばん}大切{たいせつ}なのは、快適性{かいてきせい}です。",
+       "a": false,
+       "why": "安全性{あんぜんせい} (keselamatan) adalah yang paling utama."
+      },
+      {
+       "q": "ヒヤリ・ハットは、恥{は}ずかしいことなので報告{ほうこく}しなくてもいいです。",
+       "a": false,
+       "why": "Laporan nyaris celaka penting untuk mencegah kecelakaan sungguhan."
+      },
+      {
+       "q": "指差呼称{しさこしょう}は、確認{かくにん}すべき箇所{かしょ}に指{ゆび}を差{さ}し声{こえ}を出{だ}して行{おこな}います。",
+       "a": true,
+       "why": "Itu cara melakukan tunjuk dan sebut yang benar."
+      }
+     ],
+     "ringkas": [
+      "Kualitas transportasi udara: 安全性{あんぜんせい} (utama), 定時性{ていじせい}, 快適性{かいてきせい}.",
+      "Pekerjaan ceroboh menurunkan kualitas dan bisa menimbulkan kerugian.",
+      "ヒヤリ・ハット dan 指差呼称{しさこしょう} mencegah kecelakaan sejak dini."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B1",
+   "judul": "Apa itu ground handling",
+   "tujuan": "Kamu bisa menjelaskan definisi ground handling dan menyebut 3 contoh persiapan sebelum pesawat berangkat (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Apa itu ground handling",
+     "tujuan": "Kamu bisa menjelaskan definisi ground handling dan menyebut 3 contoh persiapan sebelum pesawat berangkat (tuntas ≥ 80%).",
+     "istilah": [
+      "グランドハンドリング",
+      "スポット",
+      "工程管理",
+      "マーシャラー",
+      "GSE"
+     ],
+     "poin": [
+      "**グランドハンドリング** adalah semua pekerjaan di darat (di spot atau ramp) untuk mempersiapkan pesawat terbang: memuat bahan bakar dan barang, membersihkan kabin, menurunkan penumpang dan barang dengan aman dan tepat waktu.",
+      "Sebelum pesawat tiba, **GSE** (kendaraan dan alat bantu) serta petugas sudah menunggu di tempat aman, tidak menghalangi masuknya pesawat ke **スポット**.",
+      "**マーシャラー** memandu kapten sampai posisi berhenti yang tepat; setelah semua mesin berhenti dan sinyal aman diberikan, petugas dan GSE baru mendekat ke pesawat."
+     ],
+     "situasi": {
+      "tanya": "Pesawat belum tiba, tapi kendaraan GSE sudah disiapkan. Di mana posisi kendaraan itu harus menunggu?",
+      "jawab": "Di tempat yang aman dan tidak menghalangi masuknya pesawat ke スポット.",
+      "alasan": "GSE yang menghalangi jalur masuk pesawat bisa membahayakan keselamatan."
+     },
+     "cek": [
+      {
+       "q": "グランドハンドリングとは、機内{きない}でのサービスだけを指{さ}します。",
+       "a": false,
+       "why": "Ground handling mencakup semua pekerjaan darat, bukan hanya di dalam kabin."
+      },
+      {
+       "q": "マーシャラーは、機長{きちょう}に停止{ていし}位置{いち}まで誘導{ゆうどう}をします。",
+       "a": true,
+       "why": "Itu tugas marshaller."
+      },
+      {
+       "q": "GSEは航空機{こうくうき}の進入{しんにゅう}を妨{さまた}げない場所{ばしょ}で待機{たいき}します。",
+       "a": true,
+       "why": "GSE menunggu di tempat yang tidak menghalangi pesawat."
+      }
+     ],
+     "ringkas": [
+      "グランドハンドリング = semua pekerjaan darat persiapan penerbangan.",
+      "GSE dan petugas menunggu aman sebelum pesawat tiba di スポット.",
+      "マーシャラー memandu pesawat sampai berhenti dengan tepat."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B2",
+   "judul": "Informasi penerbangan dan ULD",
+   "tujuan": "Kamu bisa membaca 4 kolom dasar info penerbangan dan menjelaskan apa itu ULD (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Informasi penerbangan dan ULD",
+     "tujuan": "Kamu bisa membaca 4 kolom dasar info penerbangan dan menjelaskan apa itu ULD (tuntas ≥ 80%).",
+     "istilah": [
+      "情報モニタ",
+      "スポット番号",
+      "ULD",
+      "インストラクション・シート",
+      "コントローラ"
+     ],
+     "poin": [
+      "Informasi dasar penerbangan dibaca di **情報{じょうほう}モニタ**: nomor penerbangan (FLT), asal/tujuan (FRM/TO), jadwal (STA/STD), dan **スポット番号{ばんごう}** tempat pesawat berhenti.",
+      "**ULD** adalah kontainer atau palet berbentuk standar agar pas dipasang di badan pesawat; jenisnya berbeda-beda sesuai ukuran dan pesawat yang bisa memuatnya.",
+      "Rencana muatan dari **コントローラ** diberikan ke petugas sebagai **インストラクション・シート**, berisi posisi muat, nomor ULD, jumlah barang, dan berat yang harus dicocokkan sebelum dimuat."
+     ],
+     "situasi": {
+      "tanya": "Sebelum memuat ULD ke pesawat, apa yang harus kamu cocokkan dulu dengan lembar instruksi?",
+      "jawab": "Nomor ULD dan posisi muatnya di dalam pesawat.",
+      "alasan": "Mencocokkan nomor dan posisi mencegah kesalahan muat yang bisa mengganggu keseimbangan pesawat."
+     },
+     "cek": [
+      {
+       "q": "情報{じょうほう}モニタでは、航空機{こうくうき}の発着{はっちゃく}時刻{じこく}を確認{かくにん}できます。",
+       "a": true,
+       "why": "Monitor informasi menampilkan jadwal datang dan berangkat."
+      },
+      {
+       "q": "ULDは、航空機{こうくうき}ごとに決{き}まった形{かたち}をしています。",
+       "a": true,
+       "why": "ULD distandarkan agar pas dengan badan pesawat."
+      },
+      {
+       "q": "インストラクション・シートは、コントローラが現場{げんば}の判断{はんだん}だけで自由{じゆう}に変更{へんこう}できます。",
+       "a": false,
+       "why": "Perubahan rencana muat harus mengikuti aturan, bukan sembarangan."
+      }
+     ],
+     "ringkas": [
+      "情報{じょうほう}モニタ menampilkan nomor penerbangan, jadwal, dan スポット番号{ばんごう}.",
+      "ULD = kontainer/palet standar yang pas dengan badan pesawat.",
+      "インストラクション・シート dari コントローラ dicocokkan sebelum memuat."
+     ],
+     "gambar": {
+      "file": "koukuu-b2-monitor.webp",
+      "alt": "Contoh tampilan monitor informasi penerbangan dengan kolom FLT, FRM, STATUS, dan SPOT",
+      "kredit": "出典：公益社団法人日本航空技術協会「特定技能評価試験テキスト グランドハンドリング」Figure 1"
+     }
+    }
+   ]
+  },
+  {
+   "kode": "B3",
+   "judul": "Kendaraan pengangkut (towing tractor dan cart)",
+   "tujuan": "Kamu bisa menyebut fungsi 3 jenis kendaraan pengangkut dan 1 aturan keselamatan towing tractor (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Kendaraan pengangkut (towing tractor dan cart)",
+     "tujuan": "Kamu bisa menyebut fungsi 3 jenis kendaraan pengangkut dan 1 aturan keselamatan towing tractor (tuntas ≥ 80%).",
+     "istilah": [
+      "トーイング・トラクタ",
+      "牽引",
+      "コンテナ・ドーリ",
+      "バルク・カート",
+      "遠心力"
+     ],
+     "poin": [
+      "**トーイング・トラクタ** menarik (**牽引{けんいん}**) kendaraan non-mesin seperti **コンテナ・ドーリ** (pembawa ULD) dan **バルク・カート** (pembawa bagasi/kargo lepas).",
+      "Saat trotoar berbelok, **遠心力{えんしんりょく}** membuat troli yang ditarik bisa mendekat ke arah tak terduga, jadi petugas wajib waspada terhadap gerak troli di tikungan.",
+      "Saat troli dilepas dari traktor untuk dikerjakan sendiri, rem troli harus dikunci penuh demi mencegah troli bergerak dan melukai petugas."
+     ],
+     "situasi": {
+      "tanya": "Kamu melepas troli dari towing tractor untuk bekerja di dekatnya. Apa yang wajib kamu lakukan dulu?",
+      "jawab": "Mengunci penuh rem troli.",
+      "alasan": "Troli yang remnya belum dikunci bisa bergerak sendiri dan membahayakan petugas di sekitarnya."
+     },
+     "cek": [
+      {
+       "q": "トーイング・トラクタは、コンテナ・ドーリやバルク・カートを牽引{けんいん}します。",
+       "a": true,
+       "why": "Itu fungsi dasar towing tractor."
+      },
+      {
+       "q": "カーブを曲{ま}がる時{とき}は、遠心力{えんしんりょく}を気{き}にしなくても大丈夫{だいじょうぶ}です。",
+       "a": false,
+       "why": "Gaya sentrifugal bisa membuat troli mendekat tak terduga; tetap harus waspada."
+      },
+      {
+       "q": "カートを切{き}り離{はな}して作業{さぎょう}する時{とき}は、ブレーキを完全{かんぜん}に施{ほどこ}します。",
+       "a": true,
+       "why": "Rem troli wajib dikunci penuh."
+      }
+     ],
+     "ringkas": [
+      "トーイング・トラクタ menarik コンテナ・ドーリ dan バルク・カート.",
+      "遠心力{えんしんりょく} di tikungan membuat troli bisa mendekat tak terduga.",
+      "Troli yang dilepas sendiri wajib direm penuh."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B4",
+   "judul": "Loader dan pemuatan ULD",
+   "tujuan": "Kamu bisa menyebut fungsi hi-lift loader dan belt loader serta 2 hal yang dicek sebelum memuat ULD (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Loader dan pemuatan ULD",
+     "tujuan": "Kamu bisa menyebut fungsi hi-lift loader dan belt loader serta 2 hal yang dicek sebelum memuat ULD (tuntas ≥ 80%).",
+     "istilah": [
+      "ハイリフト・ローダ",
+      "ベルト・ローダ",
+      "回転",
+      "ドーリ・ストッパ",
+      "低速"
+     ],
+     "poin": [
+      "**ハイリフト・ローダ** menaik-turunkan **ULD** ke ruang kontainer pesawat; **ベルト・ローダ** memakai konveyor untuk memuat barang bulk (lepas) ke ruang bagasi.",
+      "Di dekat pesawat (機側{きそく}), semua kendaraan wajib melaju **低速{ていそく}** (di bawah 5 km/jam) demi keselamatan.",
+      "Sebelum memuat, nomor ULD dan posisi muat dicocokkan dengan lembar instruksi; ULD diputar (**回転{かいてん}**) sesuai bentuk ruang kargo, lalu **ドーリ・ストッパ** di arah maju dibuka agar ULD bisa digeser masuk."
+     ],
+     "situasi": {
+      "tanya": "Sebelum ULD digeser masuk ke ruang kargo pesawat, apa yang harus dibuka lebih dulu di troli?",
+      "jawab": "ドーリ・ストッパ (pengunci troli) di arah maju.",
+      "alasan": "Pengunci yang masih terpasang akan menghalangi ULD bergerak masuk dengan benar."
+     },
+     "cek": [
+      {
+       "q": "機側{きそく}でのトーイング・トラクタの速度{そくど}は、5km/h以下{いか}で走行{そうこう}します。",
+       "a": true,
+       "why": "Kecepatan rendah wajib di dekat pesawat."
+      },
+      {
+       "q": "ベルト・ローダは、ULD単位{たんい}の貨物{かもつ}を搭載{とうさい}する時{とき}に使{つか}います。",
+       "a": false,
+       "why": "Belt loader untuk muatan bulk (lepas), bukan ULD; ULD memakai ハイリフト・ローダ."
+      },
+      {
+       "q": "ULDを搭載{とうさい}する前{まえ}に、ドーリ・ストッパを外{はず}します。",
+       "a": true,
+       "why": "Pengunci troli dibuka sebelum ULD digeser masuk."
+      }
+     ],
+     "ringkas": [
+      "ハイリフト・ローダ memuat ULD; ベルト・ローダ memuat barang bulk.",
+      "Kendaraan di dekat pesawat wajib melaju 低速{ていそく} (di bawah 5 km/jam).",
+      "Sebelum memuat, ULD diputar sesuai bentuk ruang kargo, lalu ドーリ・ストッパ dibuka."
+     ],
+     "gambar": {
+      "file": "koukuu-b5-uld.webp",
+      "alt": "Foto kontainer ULD jenis AKE di atas troli",
+      "kredit": "出典：公益社団法人日本航空技術協会「特定技能評価試験テキスト グランドハンドリング」Figure 3"
+     }
+    }
+   ]
+  },
+  {
+   "kode": "B5",
+   "judul": "Muat bulk dan penanganan muatan",
+   "tujuan": "Kamu bisa menyebut cara memuat barang bulk dengan aman dan 2 aturan dasar penanganan muatan (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Muat bulk dan penanganan muatan",
+     "tujuan": "Kamu bisa menyebut cara memuat barang bulk dengan aman dan 2 aturan dasar penanganan muatan (tuntas ≥ 80%).",
+     "istilah": [
+      "バルク貨物室",
+      "誤搭載",
+      "タグ",
+      "取扱注意",
+      "重量物"
+     ],
+     "poin": [
+      "Saat memuat barang ke **バルク貨物室{かもつしつ}** lewat belt loader, letakkan barang dengan jarak secukupnya agar mudah ditumpuk petugas penerima, sesuai urutan jenis dan tujuan bongkar.",
+      "Setiap barang ditangani sesuai **タグ** -nya: tag tujuan dicek supaya tidak **誤搭載{ごとうさい}**, tag **取扱注意{とりあつかいちゅうい}** (mis. barang pecah belah) ditangani lebih hati-hati.",
+      "**重量物{じゅうりょうぶつ}** diangkat dengan memberi tahu rekan kerja terlebih dulu (aba-aba suara) supaya tidak ada yang cedera; barang ringan saat angin kencang dipegang erat agar tidak terbang."
+     ],
+     "situasi": {
+      "tanya": "Kamu akan mengangkat koper yang sangat berat ke atas belt loader. Apa yang kamu lakukan sebelum mengangkatnya?",
+      "jawab": "Memberi tahu rekan di sekitar bahwa barang itu berat (memberi aba-aba suara).",
+      "alasan": "Pemberitahuan ini membuat rekan siap membantu atau berhati-hati, mencegah cedera."
+     },
+     "cek": [
+      {
+       "q": "手荷物{てにもつ}の誤搭載{ごとうさい}は、少{すこ}しなら許{ゆる}されます。",
+       "a": false,
+       "why": "Salah muat sama sekali tidak boleh terjadi."
+      },
+      {
+       "q": "取扱注意{とりあつかいちゅうい}のタグがある荷物{にもつ}は、ほかの荷物{にもつ}と同{おな}じように扱{あつか}います。",
+       "a": false,
+       "why": "Barang bertag perlu hati-hati ditangani lebih berhati-hati."
+      },
+      {
+       "q": "重量物{じゅうりょうぶつ}を載{の}せる時{とき}は、周{まわ}りに声{こえ}をかけて合図{あいず}をします。",
+       "a": true,
+       "why": "Memberi tahu rekan sebelum mengangkat barang berat."
+      }
+     ],
+     "ringkas": [
+      "Barang dimuat ke バルク貨物室{かもつしつ} sesuai urutan jenis dan tujuan bongkar.",
+      "タグ tujuan dicek supaya tidak 誤搭載{ごとうさい}; tag 取扱注意{とりあつかいちゅうい} ditangani lebih hati-hati.",
+      "重量物{じゅうりょうぶつ} diangkat dengan aba-aba suara ke rekan di sekitar."
+     ],
+     "gambar": {
+      "file": "koukuu-b6-baruku.webp",
+      "alt": "Petugas memuat bagasi di atas belt loader",
+      "kredit": "出典：公益社団法人日本航空技術協会「特定技能評価試験テキスト グランドハンドリング」"
+     }
+    }
+   ]
+  },
+  {
+   "kode": "B6",
+   "judul": "Layanan air dan toilet pesawat",
+   "tujuan": "Kamu bisa menjelaskan fungsi water service dan lavatory service serta 1 hal penting saat mengisi air (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Layanan air dan toilet pesawat",
+     "tujuan": "Kamu bisa menjelaskan fungsi water service dan lavatory service serta 1 hal penting saat mengisi air (tuntas ≥ 80%).",
+     "istilah": [
+      "ウォータ・サービス",
+      "ラバトリー・サービス",
+      "給水口",
+      "水漏れ",
+      "給水量"
+     ],
+     "poin": [
+      "**ウォータ・サービス** mengisi air minum dan air cuci tangan ke tangki pesawat sebelum terbang; **給水量{きゅうすいりょう}** harus dicek lebih dulu karena berubah menurut tujuan, jenis pesawat, dan hari keberangkatan.",
+      "Setelah selesai mengisi air, katup dan selang ditutup rapat, lalu **給水口{きゅうすいこう}** dicek: kalau ada **水漏{みずも}れ**, air bisa membeku di udara tinggi dan merusak komponen atau jatuh ke tanah. Ini pemeriksaan penting.",
+      "**ラバトリー・サービス** mengeluarkan air kotor dan kotoran dari tangki toilet pesawat, membilas tangki dengan air bersih, lalu mengisi ulang air dan cairan pembersih bau sesuai takaran."
+     ],
+     "situasi": {
+      "tanya": "Setelah selesai mengisi air ke pesawat, apa yang wajib kamu periksa sebelum menutup panel akses?",
+      "jawab": "Memastikan tidak ada kebocoran air di 給水口{きゅうすいこう}.",
+      "alasan": "Air yang bocor bisa membeku di ketinggian dan membahayakan komponen pesawat atau orang di darat."
+     },
+     "cek": [
+      {
+       "q": "給水量{きゅうすいりょう}は、行{い}き先{さき}や機種{きしゅ}が変{か}わっても常{つね}に同{おな}じです。",
+       "a": false,
+       "why": "Jumlah air berubah menurut tujuan, jenis pesawat, dan hari keberangkatan."
+      },
+      {
+       "q": "給水{きゅうすい}後{ご}、給水口{きゅうすいこう}からの水漏{みずも}れがないか確認{かくにん}します。",
+       "a": true,
+       "why": "Pengecekan kebocoran adalah langkah wajib setelah mengisi air."
+      },
+      {
+       "q": "ラバトリー・サービスは、航空機{こうくうき}に飲料水{いんりょうすい}を補給{ほきゅう}する作業{さぎょう}です。",
+       "a": false,
+       "why": "Itu tugas ウォータ・サービス; ラバトリー・サービス mengurus toilet."
+      }
+     ],
+     "ringkas": [
+      "ウォータ・サービス mengisi air minum; 給水量{きゅうすいりょう} berubah menurut tujuan dan jenis pesawat.",
+      "Setelah mengisi air, 給水口{きゅうすいこう} wajib dicek tidak ada 水漏{みずも}れ.",
+      "ラバトリー・サービス mengeluarkan dan membersihkan tangki toilet."
+     ],
+     "gambar": {
+      "file": "koukuu-b7-raba.webp",
+      "alt": "Kendaraan lavatory car (ラバトリー・カー) terparkir di dekat pesawat",
+      "kredit": "出典：公益社団法人日本航空技術協会「特定技能評価試験テキスト グランドハンドリング」"
+     }
+    }
+   ]
+  },
+  {
+   "kode": "B7",
+   "judul": "Sortir bagasi keberangkatan dan kedatangan",
+   "tujuan": "Kamu bisa membaca informasi tag bagasi dan menjelaskan alur sortir bagasi berangkat dan datang (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Sortir bagasi keberangkatan dan kedatangan",
+     "tujuan": "Kamu bisa membaca informasi tag bagasi dan menjelaskan alur sortir bagasi berangkat dan datang (tuntas ≥ 80%).",
+     "istilah": [
+      "クレーム・タグ",
+      "仕分け場",
+      "特殊手荷物タグ",
+      "優先順位",
+      "引き渡し"
+     ],
+     "poin": [
+      "Saat check-in, **クレーム・タグ** dipasang di bagasi berisi tujuan dan nomor penerbangan; bagasi disortir ke **仕分{しわ}け場{ば}** sesuai maskapai dan tujuannya lewat ban berjalan.",
+      "**特殊手荷物{とくしゅてにもつ}タグ** (mis. FRAGILE, LIVE ANIMALS, HEAVY) menunjukkan perlakuan khusus; petugas yang melihatnya wajib menyesuaikan cara mengangkat dan menyusun bagasi itu.",
+      "Saat kedatangan, bagasi diturunkan dari ULD dengan memperhatikan **優先順位{ゆうせんじゅんい}** (mis. bagasi kelas atas lebih dulu) dan tag khusus, lalu dipindahkan ke ban berjalan kedatangan untuk **引{ひ}き渡{わた}し** ke penumpang."
+     ],
+     "situasi": {
+      "tanya": "Kamu melihat koper dengan tag bertuliskan HEAVY saat sortir keberangkatan. Apa yang kamu lakukan berbeda dari bagasi biasa?",
+      "jawab": "Menanganinya lebih hati-hati, misalnya memberi tahu rekan sebelum mengangkat karena beratnya.",
+      "alasan": "Tag khusus menandakan barang itu butuh perlakuan berbeda demi keselamatan kerja."
+     },
+     "cek": [
+      {
+       "q": "クレーム・タグには、目的地{もくてきち}とフライト・ナンバが記載{きさい}されています。",
+       "a": true,
+       "why": "Itu isi standar claim tag."
+      },
+      {
+       "q": "特殊{とくしゅ}手荷物{てにもつ}タグが付{つ}いた荷物{にもつ}は、普通{ふつう}の荷物{にもつ}と同{おな}じように扱{あつか}います。",
+       "a": false,
+       "why": "Tag khusus menandakan perlu perlakuan berbeda."
+      },
+      {
+       "q": "到着{とうちゃく}作業{さぎょう}では、優先順位{ゆうせんじゅんい}を考{かんが}えながら手荷物{てにもつ}を下{お}ろします。",
+       "a": true,
+       "why": "Urutan prioritas diperhatikan saat menurunkan bagasi."
+      }
+     ],
+     "ringkas": [
+      "クレーム・タグ berisi tujuan dan nomor penerbangan, dipasang saat check-in.",
+      "特殊手荷物{とくしゅてにもつ}タグ menandakan bagasi perlu perlakuan khusus.",
+      "Kedatangan: bagasi diturunkan sesuai 優先順位{ゆうせんじゅんい} lalu diserahkan ke penumpang."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "B8",
+   "judul": "Sortir kargo dan kebersihan kabin",
+   "tujuan": "Kamu bisa menjelaskan alur sortir kargo lewat forklift dan menyebut 2 area yang dibersihkan dalam pembersihan kabin (tuntas ≥ 80%).",
+   "pelajaran": [
+    {
+     "judul": "Sortir kargo dan kebersihan kabin",
+     "tujuan": "Kamu bisa menjelaskan alur sortir kargo lewat forklift dan menyebut 2 area yang dibersihkan dalam pembersihan kabin (tuntas ≥ 80%).",
+     "istilah": [
+      "行先タグ",
+      "フォークリフト",
+      "通関",
+      "飛行間作業",
+      "客室乗務員"
+     ],
+     "poin": [
+      "Kargo diberi **行先{いきさき}タグ** lalu disortir dan dipindahkan ke pemuatan dengan **フォークリフト**; kargo internasional butuh prosedur **通関{つうかん}** sebelum bisa diterbangkan.",
+      "**飛行間作業{ひこうかんさぎょう}** adalah pembersihan kabin dalam waktu singkat antara kedatangan dan keberangkatan berikutnya: kursi, kantong kursi, karpet, dan toilet dibersihkan serta diperiksa dari sampah atau barang tertinggal.",
+      "Setelah pembersihan selesai, perlengkapan kabin (headset, selimut) disusun kembali di tiap kursi, dan penanganan terakhir diserahkan lewat **客室乗務員{きゃくしつじょうむいん}** sebelum penumpang naik."
+     ],
+     "situasi": {
+      "tanya": "Saat membersihkan kabin, kamu menemukan dompet tertinggal di kantong kursi. Apa yang kamu lakukan?",
+      "jawab": "Segera melaporkan temuan itu ke penanggung jawab lewat jalur pelaporan yang sudah ditentukan.",
+      "alasan": "Barang berharga tertinggal wajib segera dilaporkan, bukan disimpan sendiri."
+     },
+     "cek": [
+      {
+       "q": "国際線{こくさいせん}の貨物{かもつ}は、通関{つうかん}の手続{てつづ}きなしで搭載{とうさい}できます。",
+       "a": false,
+       "why": "Kargo internasional wajib melalui prosedur bea cukai."
+      },
+      {
+       "q": "飛行間{ひこうかん}作業{さぎょう}は、限{かぎ}られた時間内{じかんない}に行{おこな}う清掃{せいそう}です。",
+       "a": true,
+       "why": "Itu definisi pembersihan antar-penerbangan."
+      },
+      {
+       "q": "座席{ざせき}ポケットで貴重品{きちょうひん}を見{み}つけたら、自分{じぶん}のかばんにしまいます。",
+       "a": false,
+       "why": "Barang berharga tertinggal wajib dilaporkan, bukan disimpan sendiri."
+      }
+     ],
+     "ringkas": [
+      "行先{いきさき}タグ kargo dicek, lalu diangkut フォークリフト; internasional perlu 通関{つうかん}.",
+      "飛行間作業{ひこうかんさぎょう} membersihkan kabin dalam waktu terbatas.",
+      "Barang tertinggal dilaporkan; perlengkapan kabin disusun lewat 客室乗務員{きゃくしつじょうむいん}."
+     ]
+    }
+   ]
+  }
+ ]
+}

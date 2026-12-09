@@ -65,6 +65,7 @@ const MODUL = [
   ['konten/jidousha/modul.json', 'konten/jidousha/istilah.js', 'assets/kosakata-modul-jidousha.js', 'VK_MODUL_JIDOUSHA'],
   ['konten/kaigo/modul.json', 'konten/kaigo/istilah.js', 'assets/kosakata-modul-kaigo.js', 'VK_MODUL_KAIGO'],
   ['konten/manufaktur/modul.json', 'konten/manufaktur/istilah.js', 'assets/kosakata-modul-manufaktur.js', 'VK_MODUL_MANUFAKTUR'],
+  ['konten/koukuu/modul.json', 'konten/koukuu/istilah.js', 'assets/kosakata-modul-koukuu.js', 'VK_MODUL_KOUKUU'],
 ];
 for (const [mf, isf, out, nama] of MODUL) {
   const M = JSON.parse(fs.readFileSync(mf, 'utf8'));
