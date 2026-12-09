@@ -1,77 +1,44 @@
-{
- "n": "Okimasu",
- "s": [
-  [
-   {
-    "q": "「新しい」の読み方は？",
-    "o": [
-     "あたらい",
-     "あたらしい",
-     "しんしい",
-     "にしい"
-    ],
-    "a": 1,
-    "e": "新しい = あたらしい (baru)",
-    "r": 1,
-    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
-   },
-   {
-    "q": "「注意」の読み方は？",
-    "o": [
-     "ちゅうじ",
-     "ちゅい",
-     "ちゅうい",
-     "じゅうい"
-    ],
-    "a": 2,
-    "e": "注意 = ちゅうい (hati-hati)",
-    "r": 1,
-    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
-   }
-  ],
-  [
-   {
-    "q": "A：ここはあさくさです。B：わー（　）町ですね。",
-    "o": [
-     "にぎやかで",
-     "にぎやか",
-     "にぎやかの",
-     "にぎやかな"
-    ],
-    "a": 3,
-    "e": "にぎやか (ramai) kata sifat-na: sebelum kata benda tambah な. “Wah, kotanya ramai.”",
-    "i": 3,
-    "t": "A: Ini Asakusa. B: Wah, kotanya (…) ya.",
-    "b": "Kata sifat-na + な + kata benda. にぎやか → にぎやかな町."
-   },
-   {
-    "q": "これは日本へ行く前に、父が買って（　）。",
-    "o": [
-     "くれました",
-     "あげました",
-     "もらいました",
-     "いただきました"
-    ],
-    "a": 0,
-    "e": "くれる = (orang lain) memberi kepada saya. “Ini dibelikan ayah sebelum saya ke Jepang.”",
-    "i": 4,
-    "t": "Ini, ayah (…) belikan sebelum saya pergi ke Jepang.",
-    "b": "AがBに V-てくれる = A melakukan ~ untuk saya. あげる: saya ke orang lain. もらう: saya menerima."
-   },
-   {
-    "q": "A：今日の試験はどうでしたか？B：よく（　）、ぜんぜんだめでした。",
-    "o": [
-     "勉強したから",
-     "勉強したのに",
-     "勉強したら",
-     "勉強したり"
-    ],
-    "a": 1,
-    "e": "〜のに = padahal. “Padahal sudah belajar, hasilnya buruk.”",
-    "i": 5,
-    "t": "A: Bagaimana ujian hari ini? B: (…) hasilnya sama sekali tidak bagus.",
-    "b": "〜のに = padahal / meskipun (hasil berlawanan dengan harapan)."
-   }
-  ]
- ]
-}
+{"n":"Okimasu","s":[[
+{"q":"あさ、ベッドから　＿＿＿＿。","o":["おきます","ねます","すわります","あるきます"],"a":0,"e":"おきます＝bangun. Lawan: ねます＝tidur."},
+{"q":"よる、へやが　＿＿＿＿です。でんきを　つけて　ください。","o":["かるい","くらい","あかるい","せまい"],"a":1,"e":"くらい＝gelap. (PERLU DICEK, gambar jalan malam di sumber tidak diekstrak—dijadikan soal teks.)","gp":"gambar jalan malam gelap dengan lampu jauh"},
+{"q":"にほんの　＿＿＿＿に　りょこうしました。うみに　かこまれて　います。","o":["しま","いけ","かわ","やま"],"a":0,"e":"しま＝pulau. (PERLU DICEK, gambar pulau di sumber tidak diekstrak—dijadikan soal teks.)","gp":"gambar pulau terlihat dari atas, dikelilingi laut"},
+{"q":"やすみなので　へやの　＿＿＿＿を　しました。","o":["そうじ","せんたく","スポーツ","りょうり"],"a":0,"e":"そうじ＝bersih-bersih."},
+{"q":"はるに　なった　ので、はなが　＿＿＿＿。","o":["さきます","すきます","むきます","おきます"],"a":0,"e":"さきます＝mekar."},
+{"q":"ジュースを　のみたいんです。＿＿＿＿が　かわいたから。","o":["くび","のど","ゆび","あたま"],"a":1,"e":"のど＝tenggorokan. のどが かわく＝haus."},
+{"q":"あたらしい　くつを　かいたいです。「あたらしい」の　ただしい　よみかたは？","o":["あたらしい","あらたしい","しんしい","あたたしい"],"a":0,"e":"新しい＝あたらしい＝baru."},
+{"q":"＿＿＿＿ことばを　おぼえます。","o":["たいへんな","ひつような","たいせつな","べんりな"],"a":2,"e":"たいせつな＝penting. 大切な＝たいせつな."},
+{"q":"ロビーの　コーヒーが　むりょうに　なります。「むりょう」の　いみは？","o":["ゆうりょう","むりょう（gratis）","こうりょう","じゆう"],"a":1,"e":"無料＝むりょう＝gratis."},
+{"q":"ここに　なまえを　かいて　ください。「かいて」の　じしょけいは？","o":["かきます","かく","かいります","かけます"],"a":1,"e":"書く＝かく＝menulis. 書いて＝bentuk te."},
+{"q":"つくえの　うえに　＿＿＿＿ものを　おかないで　ください。","o":["おもい","とおい","つよい","ひろい"],"a":0,"e":"おもい＝berat."},
+{"q":"マスクを　して、かぜを　ひかない　ように　＿＿＿＿して　ください。","o":["ちゅうもん","ちゅうい","しつもん","あんしん"],"a":1,"e":"注意＝ちゅうい＝hati-hati."}
+],[
+{"q":"A：…ペンは　どこに　＿＿＿＿か。B：はこの　なかです。","o":["あります","ありますか","あらますか","あるですか"],"a":0,"e":"Sumber menandai \"あらますか\" sebagai jawaban—kemungkinan salah ketik di catatan asli. (PERLU DICEK WAJIB, ditulis ulang jadi bentuk baku あります supaya tidak mengajarkan kesalahan tata bahasa.)"},
+{"q":"A：ここは　あさくさです。B：わー、＿＿＿＿まちですね。","o":["にぎやかな","にぎやかで","にぎやか","にぎやかに"],"a":2,"e":"Sebelum ですね pakai bentuk na-keiyoushi polos: にぎやか。"},
+{"q":"かたが　いたい　ときは、かたを　＿＿＿＿いいです。","o":["まわってから","まわすと","まわるから","まわれば"],"a":1,"e":"～と いい＝pola saran, kalau diputar enak rasanya."},
+{"q":"A：ふじさんの　えは　きれいですね。B：そうですね。わたしは　とくに　ふじさんの　え　＿＿＿＿。","o":["すばらしいそうです","すばらしいと　おもいます","すばらしく　なります","すばらしい　らしいです"],"a":1,"e":"～と おもいます＝menurut saya."},
+{"q":"きのうの　しあいに　かちました。しゃちょうさんに　＿＿＿＿。","o":["ほめられる","ほめられた","ほめました","ほめさせた"],"a":2,"e":"Konteks lampau aktif tanpa penekanan pasif: ほめました＝memuji."},
+{"q":"A：タイごを　＿＿＿＿ひとは　さがして　いるんですが、おしえて　いただけませんか。B：タイごですね。さがして　みます。","o":["はなして","はなせる","はなす","はなした"],"a":1,"e":"話せる＝bisa bicara."},
+{"q":"A：すみません、ちょっと　てつだって　もらえませんか。B：＿＿＿＿。","o":["ええ、どうぞ","ええ、ありがとう","ええ、いいですよ","ええ、おねがいします"],"a":2,"e":"Menyetujui permintaan: ええ、いいですよ。"},
+{"q":"A：おべんとう　かって、あたたかく　して ますか。B：いいえ、＿＿＿＿。","o":["だめです","ちょっと","けっこうです","いけません"],"a":2,"e":"けっこうです＝menolak sopan, tidak perlu."},
+{"q":"A：その　カメラは　いいですね。B：ありがとうございます。A：どこで　かったんですか。B：これは　にほんへ　いく　まえに、ちちが　かって　＿＿＿＿。","o":["あげました","くれました","もらいました","やりました"],"a":1,"e":"くれました＝diberi (ayah memberi saya)."},
+{"q":"A：きょうの　しけんは　どうでしたか。B：よく　＿＿＿＿ぜんぜん　だめでした。C：そうですか。","o":["べんきょうしたのに","べんきょうしたから","べんきょうしたら","べんきょうすると"],"a":0,"e":"～のに＝sudah belajar tapi (hasil sebaliknya)."},
+{"q":"A：あした　なんじに　しますか。B：7じは　どうですか。A：ちょっと　はやいです。8じでも　いいですか。B：＿＿＿＿。","o":["よかったです","じゃあ、また　あした","いいですよ","そうしましょう"],"a":1,"e":"Menutup percakapan sambil setuju: じゃあ、また あした。"},
+{"q":"A：やまださんの　つまは　どんな　ひとですか。B：そうですね。とても　しんせつな　ひとです。「しんせつな」の　まえの　せつぞく、「きれい」は？","o":["きれいな","きれくて","きれいで","きれいだ"],"a":2,"e":"keiyoudoushi + te-kei sebelum keiyoudoushi lain: きれいで。"}
+],[
+{"q":"（しつもん）○○さんの　しゅみは　なんですか。","o":["おんがくを　きくことです","りょうりを　することです","ほんを　よむことです","うんどうを　することです"],"a":0,"e":"(Dari catatan Anda, audio menyusul.) おんがくを きくことです。","k":1},
+{"q":"もっとも　さむい　つきは　なんがつですか。","o":["12月","10月","2月","1月"],"a":2,"e":"(Dari catatan Anda, audio menyusul.) こたえは 2月。","k":1},
+{"q":"たんじょうびに　おくる　プレゼント、ともだちと　そうだんした　あと、なにに　きめましたか。","o":["アルバム","りょうりの　どうぐ","ワイン（白ワイン）","はな"],"a":2,"e":"(Dari catatan Anda, audio menyusul.) どうぐは あとで あまり つかわれない、アルバムも でた けど、さいごは ワイン（白ワイン＝anggur putih）に きまった。","k":1},
+{"q":"みせの　おきゃくさんに　ビタミンの　おおきい　びんの　ねだんを　きかれました。いくらですか。","o":["1000円","1500円","2000円","1200円"],"a":1,"e":"(Dari catatan Anda, audio menyusul.) こたえは 1500円。","k":1},
+{"q":"かいたい　ジャケットは　どれですか。","o":["くろ・Mサイズ","しろ・Sサイズ","くろ・Sサイズ","しろ・Mサイズ"],"a":2,"e":"(Dari catatan Anda, audio menyusul.) くろの Sサイズ。(PERLU DICEK, soal bergambar pilihan di sumber ditulis ulang jadi teks.)","k":1,"gp":"gambar 3 pilihan jaket: hitam M, putih S, hitam S"},
+{"q":"バスに　のります。しゅっぱつは　どの　ひですか。","o":["どようび","にちようび","げつようび","きんようび"],"a":0,"e":"(Dari catatan Anda, audio menyusul.) どようび。(PERLU DICEK, sumber hanya menulis \"gambar siang hari\" sebagai petunjuk.)","k":1,"gp":"gambar jadwal bus siang hari"},
+{"q":"にほんごの　クラスは　なんじに　あつまりますか。","o":["09:50","11:00","09:00","10:00"],"a":0,"e":"(Dari catatan Anda, audio menyusul.) 09:50。","k":1},
+{"q":"クラスは　なんがいで　おこなわれますか。","o":["1かい","2かい","3かい","4かい"],"a":1,"e":"(Dari catatan Anda, audio menyusul.) 二回＝2かい。","k":1},
+{"q":"ごみを　どこに　すてますか。また、かつどうは　なんじまでですか。","o":["こうえんの　いりぐち・10じ","えきまえ・9じ","こうえんの　いりぐち・11じ","たいいくかんまえ・10じ"],"a":0,"e":"(Dari catatan Anda, audio menyusul.) 公園入口、10時まで。","k":1}
+],[
+{"q":"メモ：いしゃと　かんじゃ（おとこのひと）が　しんさつして　いる　えです。<br><span class=\"qq\">ごご、なにを　しますか。</span>","o":["やました さんが しんさつを します","かんじゃが くすりを かいに いきます","かんじゃが にゅういんします","いしゃが きゅうきゅうしゃを よびます"],"a":0,"e":"(Dari catatan Anda, gambar dokter dan pasien laki-laki sedang berobat; pekerjaan dilakukan oleh やました さん.)","k":1,"gp":"gambar dokter memeriksa pasien laki-laki"},
+{"q":"メモ：へやの　せつめいです。たたみの　へやが　あります。<br><span class=\"qq\">クラスが　おわったら、なにを　しますか。</span>","o":["べんとうを　つくるように　なります","そうじを　します","ひるねを　します","かいものに　いきます"],"a":0,"e":"(Dari catatan Anda) 正しい説明：たたみの へやが ある こと。クラスの あと べんとうを 作るように なります。"},
+{"q":"メモ：たなかさんから　ホアさんへの　メッセージ。「こんばんは、…にほんごの　かいわクラス。ともだちが　こうえんで　さくらを　みて いる。いっしょに いきたいけど、ホアさんの　あいて いる じかんを おしえて ほしい」。<br><span class=\"qq\">たなかさんは　ホアさんに　なにを　れんらく　しますか。</span>","o":["ひまな　日","すきな　はな","いきたい　ばしょ","でんわばんごう"],"a":0,"e":"(Dari catatan Anda, ada gambar 5 orang 3 laki-laki 2 perempuan duduk melingkari meja putih untuk pertemuan selanjutnya.)","gp":"gambar 5 orang (3 cowo 2 cewe) duduk melingkari meja putih"},
+{"q":"メモ：でんしゃが　おくれて　います。「おくれて」は　どの　けいようし・どうしの　テーけいですか。<br><span class=\"qq\">なぜ　おくれましたか。</span>","o":["あめが　ふりましたから","ゆきが　ふりましたから","かぜが　つよかったから","じこが　ありましたから"],"a":1,"e":"おくれる の て形＝おくれて。りゆうは ゆきが ふった こと。"},
+{"q":"メモ：りょこうの　プランです。<br><span class=\"qq\">なにが　えらべますか、また　なにが　できますか。</span>","o":["ホテルを　えらべます／もみじが　みえる　やまを　のぼれます","ひこうきを　えらべます／おんせんに　はいれます","バスを　えらべます／かいものが　できます","しょくじを　えらべます／おどりが　みられます"],"a":0,"e":"(Dari catatan Anda) ホテルを えらべます。もみじが みえる やまを のぼる ことが できます。"},
+{"q":"メモ：りょうきんひょう。おとな1800円、だいがくせい1500円、しょうがっこう100円、こども500円（3さいいじょう）。<br><span class=\"qq\">おとなの　りょうきんは　いくらですか。また、いちばん　やすいのは　なんようびですか。</span>","o":["1800円・1日","1500円・1日","1800円・2日","1500円・2日"],"a":0,"e":"おとな1800円。いちばん やすいのは 1日（PERLU DICEK, sumber menulis \"1日\" tanpa konteks mingguan jelas）。"}
+]]}
