@@ -3,56 +3,301 @@
  "s": [
   [
    {
-    "q": "「果物」の読み方は？",
-    "o": [
-     "くだもの",
-     "かもの",
-     "くだもつ",
-     "はたもの"
-    ],
-    "a": 0,
-    "e": "果物 = くだもの (buah-buahan)",
+    "q": "「くだもの」の漢字は？",
+    "o": ["果樹", "菓物", "果物", "加物"],
+    "a": 2,
+    "e": "くだもの = 果物 (buah-buahan)",
+    "t": "Pilih penulisan kanji yang benar untuk kata bergaris bawah. Arti: buah-buahan."
+   },
+   {
+    "q": "「押します」の読み方は？",
+    "o": ["おとします", "おこします", "おします", "おはします"],
+    "a": 2,
+    "e": "押します = おします (menekan)",
     "r": 1,
-    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+    "t": "Pilih cara baca yang benar untuk kata bergaris bawah. Arti: menekan."
+   },
+   {
+    "q": "「事故」の読み方は？",
+    "o": ["じご", "じっこ", "しこ", "じこ"],
+    "a": 3,
+    "e": "事故 = じこ (kecelakaan)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kata bergaris bawah. Arti: kecelakaan."
    },
    {
     "q": "「今週」の読み方は？",
-    "o": [
-     "こんしゅ",
-     "こんしゅう",
-     "いましゅう",
-     "きんしゅう"
-    ],
-    "a": 1,
+    "o": ["こんしゅう", "こんしゅ", "きんしゅう", "こんじゅう"],
+    "a": 0,
     "e": "今週 = こんしゅう (minggu ini)",
     "r": 1,
-    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+    "t": "Pilih cara baca yang benar untuk kata bergaris bawah. Arti: minggu ini."
    },
    {
     "q": "「送ります」の読み方は？",
-    "o": [
-     "おこります",
-     "とどけます",
-     "おくります",
-     "そうります"
-    ],
-    "a": 2,
+    "o": ["おこります", "おくります", "おさまります", "おさります"],
+    "a": 1,
     "e": "送ります = おくります (mengirim)",
     "r": 1,
-    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+    "t": "Pilih cara baca yang benar untuk kata bergaris bawah. Arti: mengirim."
+   },
+   {
+    "q": "私の家はコンビニに（　）、便利です。",
+    "o": ["ちかいで", "ちかくに", "ちかかって", "ちかくて"],
+    "a": 3,
+    "e": "近い → 近くて（い形容詞のて形）。(PERLU DICEK, kalimat direkonstruksi dari catatan.)",
+    "b": "い形容詞（いを取って）＋くて = menghubungkan dua sifat atau alasan.",
+    "t": "Rumah saya dekat dengan konbini, jadi praktis."
+   },
+   {
+    "q": "友だちを旅行に（　）。",
+    "o": ["いきます", "いきました", "いきたいです", "いきませんか"],
+    "a": 3,
+    "e": "～ませんか = ajakan sopan. (PERLU DICEK, kalimat direkonstruksi dari catatan.)",
+    "t": "Mengajak teman pergi liburan: tidak mau pergi?"
+   },
+   {
+    "q": "新しい服が（　）です。",
+    "o": ["ほしいだ", "ほしかった", "ほしく", "ほしい"],
+    "a": 3,
+    "e": "～が欲しいです = ingin ~.",
+    "t": "Saya ingin baju baru."
    },
    {
     "q": "「働きます」の読み方は？",
-    "o": [
-     "はたきます",
-     "うごきます",
-     "どうきます",
-     "はたらきます"
-    ],
+    "o": ["はだらきます", "はたらぎます", "はたろきます", "はたらきます"],
     "a": 3,
     "e": "働きます = はたらきます (bekerja)",
     "r": 1,
-    "t": "Pilih cara baca yang benar untuk kanji bergaris bawah."
+    "t": "Pilih cara baca yang benar untuk kata bergaris bawah. Arti: bekerja."
+   },
+   {
+    "q": "「ピアノを弾きます」の「弾く」の読み方は？",
+    "o": ["はじく", "だんく", "ひける", "ひく"],
+    "a": 3,
+    "e": "弾く = ひく (memainkan, memetik alat musik)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kata bergaris bawah. Arti: memainkan (piano)."
+   },
+   {
+    "q": "誕生日のプレゼントは何がいいか聞かれて、「本が好きだ（　）」と答えました。",
+    "o": ["とおもいました", "とおもう", "とおもって", "とおもいます"],
+    "a": 3,
+    "e": "普通形＋と思います = menyampaikan pendapat sendiri. (PERLU DICEK, kalimat direkonstruksi dari catatan.)",
+    "b": "普通形 + と思います = saya pikir ~.",
+    "t": "Ditanya hadiah ulang tahun apa yang bagus, dia menjawab: saya pikir dia suka buku."
+   },
+   {
+    "q": "このケーキはおいし（　）です。",
+    "o": ["そうだ", "らしい", "みたい", "そう"],
+    "a": 3,
+    "e": "い形容詞（いを取って）＋そうです = terlihat ~ (様態). (PERLU DICEK, kalimat direkonstruksi dari catatan.)",
+    "b": "い形容詞（いを取って）＋そうです = kelihatannya/terlihat ~.",
+    "t": "Kue ini terlihat enak."
+   }
+  ],
+  [
+   {
+    "q": "A：歯が痛いんです。<br>B：日本に来てから歯医者に行ったことがないので、よく（　）。",
+    "o": ["わかりません", "わかっています", "わからないです", "わかるかもしれません"],
+    "a": 3,
+    "e": "～かもしれません = mungkin ~. (PERLU DICEK, dialog direkonstruksi dari catatan.)",
+    "t": "A: Gigi saya sakit. B: Karena belum pernah ke dokter gigi sejak di Jepang, mungkin saya kurang paham."
+   },
+   {
+    "q": "時計の絵を見てください。今何時ですか。",
+    "o": ["9時半です", "7時です", "9時15分です", "9時です"],
+    "a": 3,
+    "gp": "gambar jam analog menunjukkan pukul 9 tepat",
+    "e": "9時です = jam 9."
+   },
+   {
+    "q": "はじめまして、（名前）です。（　）。",
+    "o": ["どういたしまして", "おかげさまで", "すみません", "どうぞよろしく"],
+    "a": 3,
+    "e": "どうぞよろしく = salam kenal, mohon bantuannya.",
+    "t": "Setelah memperkenalkan nama, ucapan apa yang diucapkan?"
+   },
+   {
+    "q": "店員：3,800円になります。<br>客：すみません、（　）お願いします。",
+    "o": ["もう少し", "もういいです", "もうすぐ", "もう一度"],
+    "a": 3,
+    "e": "もう一度 = sekali lagi (minta diulang). (PERLU DICEK, dialog direkonstruksi dari catatan.)",
+    "t": "Pelayan: Jadi 3.800 yen. Pembeli: Maaf, tolong diulangi sekali lagi."
+   },
+   {
+    "q": "新しい自転車は軽くて、とても（　）です。",
+    "o": ["のりにくい", "のりました", "のります", "のりやすい"],
+    "a": 3,
+    "e": "乗りやすい = mudah dikendarai (karena ringan). (PERLU DICEK, kalimat direkonstruksi dari catatan.)",
+    "b": "動詞ます形（ますを取って）＋やすい = mudah untuk ~.",
+    "t": "Sepeda baru ringan dan sangat mudah dikendarai."
+   },
+   {
+    "q": "「分かる」の読み方は？",
+    "o": ["わける", "わかう", "わがる", "わかる"],
+    "a": 3,
+    "e": "分かる = わかる (mengerti)",
+    "r": 1,
+    "t": "Pilih cara baca yang benar untuk kata bergaris bawah. Arti: mengerti."
+   },
+   {
+    "q": "A：これ、お土産です。どうぞ。<br>B：ありがとうございます。（　）。<br>A：どうぞどうぞ。",
+    "o": ["いいですよ", "いいですね", "いいんです", "いいんですか"],
+    "a": 3,
+    "e": "いいんですか = benarkah boleh? (konfirmasi sebelum menerima). (PERLU DICEK, dialog direkonstruksi dari catatan.)",
+    "t": "A: Ini oleh-oleh, silakan. B: Terima kasih, boleh ya? A: Silakan, silakan."
+   },
+   {
+    "q": "日本に来てから、両親と毎週（　）。",
+    "o": ["電話をします", "電話でします", "電話はします", "電話ができます"],
+    "a": 3,
+    "e": "電話ができます = bisa menelepon. (PERLU DICEK, kalimat direkonstruksi dari catatan.)",
+    "t": "Sejak di Jepang, setiap minggu bisa menelepon orang tua."
+   },
+   {
+    "q": "レストランへ行く前に、（　）をしたほうがいいです。",
+    "o": ["予定", "用事", "約束", "予約"],
+    "a": 3,
+    "e": "予約 = reservasi.",
+    "t": "Sebelum pergi ke restoran, sebaiknya reservasi dulu."
+   },
+   {
+    "q": "A：日本語が上手ですね。<br>B：（　）。まだまだです。",
+    "o": ["そうですね", "ありがとう", "そうですか", "そんなことない"],
+    "a": 3,
+    "e": "そんなことない = tidak juga, ah tidak (merendah). (PERLU DICEK, dialog direkonstruksi dari catatan.)",
+    "t": "A: Bahasa Jepangmu bagus ya. B: Tidak juga, masih jauh."
+   }
+  ],
+  [
+   {
+    "q": "（放送を聞いて）次に何が起こると言っていますか。",
+    "o": ["電車が来ます", "電車が出ます", "電車が動きます", "電車が止まります"],
+    "a": 3,
+    "gp": "gambar kereta dengan tanda silang",
+    "e": "(Dari catatan Anda, audio menyusul.) 電車が止まります = kereta akan berhenti.",
+    "k": 1
+   },
+   {
+    "q": "荷物はいつ届きますか。一番早い時間はいつですか。",
+    "o": ["10時から12時", "14時から16時", "16時から18時", "12時から14時"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul.) Jam tercepat yang tersedia 12:00–14:00, karena siang hari sibuk.",
+    "k": 1
+   },
+   {
+    "q": "部屋に持って入ってもいいものはどれですか。",
+    "o": ["お茶を一つ", "お菓子を三つ", "水を三つ", "お茶を三つ"],
+    "a": 3,
+    "gp": "gambar teh berwarna hijau",
+    "e": "(Dari catatan Anda, audio menyusul.) Boleh membawa teh sebanyak 3 buah.",
+    "k": 1
+   },
+   {
+    "q": "日曜日どこへ行きたいと言っていますか。",
+    "o": ["水族館", "公園", "美術館", "動物園"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul.) 動物園 = kebun binatang.",
+    "k": 1
+   },
+   {
+    "q": "女の人はどんな掃除機を買いますか。",
+    "o": ["白くて15,000円の掃除機", "黒くて12,000円の掃除機", "白くて18,000円の掃除機", "黒くて15,000円の掃除機"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul.)",
+    "k": 1
+   },
+   {
+    "q": "休みを取るとき、どうすればいいですか。",
+    "o": ["机の上に置いて、15日までに出す", "窓口に出して、13日までに出す", "机の上に置いて、20日までに出す", "机の上に置いて、13日までに出す"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul.)",
+    "k": 1
+   },
+   {
+    "q": "お昼の後、何時にどこに集まりますか。",
+    "o": ["1時に会議室", "12時50分に事務所", "1時半に会議室", "12時50分に会議室"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul.) 会議室 = ruang rapat.",
+    "k": 1
+   },
+   {
+    "q": "トイレは何階にありますか。",
+    "o": ["2階と3階", "1階と4階", "3階と5階", "2階と4階"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul.)",
+    "k": 1
+   },
+   {
+    "q": "男の人は昼ご飯に何を食べますか。",
+    "o": ["うどん", "ラーメン", "すし", "そば"],
+    "a": 3,
+    "e": "(Dari catatan Anda, audio menyusul.)",
+    "k": 1
+   },
+   {
+    "q": "洗濯をしている人は、休みの日はいつもどうしていますか。",
+    "o": ["ずっと出かけます", "ときどき出かけます", "毎日仕事します", "ずっと家にいます"],
+    "a": 3,
+    "gp": "gambar orang menjemur pakaian",
+    "e": "(Dari catatan Anda, audio menyusul.) 洗濯 = mencuci/menjemur pakaian; ずっと = terus-menerus.",
+    "k": 1
+   }
+  ],
+  [
+   {
+    "q": "メール：「来週、引っ越しをしますので、今はとても忙しいです。」<br><span class=\"qq\">友だちは今どうしていそがしいですか。</span>",
+    "o": ["旅行の準備をしているから", "仕事で出張するから", "テストの勉強をしているから", "引っ越しの準備をしているから"],
+    "a": 3,
+    "gp": "gambar orang mengangkut kotak",
+    "e": "(PERLU DICEK, isi email direkonstruksi dari catatan.) 忙しい理由 = 引っ越しの準備。"
+   },
+   {
+    "q": "スケジュール表を見てください。コンサートは何時からですか。",
+    "o": ["20時", "19時", "22時", "21時"],
+    "a": 3,
+    "gp": "tabel jadwal acara dengan kolom コンサート",
+    "e": "(Dari catatan Anda, gambar menyusul.)"
+   },
+   {
+    "q": "テレビ番組表を見てください。料理のニュースはどのチャンネルでやっていますか。",
+    "o": ["ひかりテレビ", "にじテレビ", "あさひテレビ", "さくらテレビ"],
+    "a": 3,
+    "gp": "tabel acara televisi",
+    "e": "(Dari catatan Anda, gambar menyusul.)"
+   },
+   {
+    "q": "お知らせ：「水が茶色になったら、どうすればいいですか。」",
+    "o": ["すぐ止めます", "お湯にします", "管理人に電話します", "5分間、水を出しておきます"],
+    "a": 3,
+    "e": "(PERLU DICEK, isi pengumuman direkonstruksi dari catatan.)"
+   },
+   {
+    "q": "パンフレットを見てください。金曜日のメニューは何ですか。",
+    "o": ["すしセット", "そばセット", "うどんセット", "天ぷらセット"],
+    "a": 3,
+    "gp": "gambar pamflet menu restoran",
+    "e": "(Dari catatan Anda, gambar menyusul.)"
+   },
+   {
+    "q": "このホテルを選んだ理由は何ですか。",
+    "o": ["朝ご飯がおいしいから", "駅から近いから", "部屋が広いから", "夕方の景色がきれいだから"],
+    "a": 3,
+    "e": "(PERLU DICEK, isi percakapan direkonstruksi dari catatan.)"
+   },
+   {
+    "q": "このホテルのよくないところは何ですか。",
+    "o": ["部屋が狭いこと", "温泉がないこと", "駅から遠いこと", "食堂の近くでうるさいこと"],
+    "a": 3,
+    "e": "(PERLU DICEK, isi percakapan direkonstruksi dari catatan.)"
+   },
+   {
+    "q": "パンフレットを見てください。正しいのはどれですか。",
+    "o": ["かばんは一色だけです", "送料は無料です", "今は売り切れです", "いろいろな色のかばんがあります"],
+    "a": 3,
+    "gp": "gambar pamflet koper dengan tanda diskon 1000円 di kanan atas",
+    "e": "(Dari catatan Anda, gambar menyusul.)"
    }
   ]
  ]
