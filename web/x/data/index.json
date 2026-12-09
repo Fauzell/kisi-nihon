@@ -374,5 +374,13 @@
   "on": 1,
   "menit": 80,
   "jumlah": 39
+ },
+ {
+  "n": "Paket 5",
+  "file": "jidousha-5.json",
+  "bidang": "jidousha",
+  "on": 1,
+  "menit": 80,
+  "jumlah": 39
  }
 ]
