@@ -29,7 +29,7 @@ for (const e of indeks) {
     cek(typeof q.e === 'string' && q.e.trim().length > 0, `${w}: pembahasan (e) kosong`);
     if (q.g) {
       cek(fs.existsSync(path.join(DATA, 'img', q.g)), `${w}: gambar ${q.g} tidak ada di x/data/img/`);
-      if (!/^nogyo-\d+-/.test(q.g) && !/^jidousha-/.test(q.g) && !/^inshoku-hiyari-/.test(q.g) && !/^inshoku-5s-/.test(q.g)) cek(q.gc && q.gc.length > 0, `${w}: gambar tanpa atribusi (gc)`); /* Pertanian, 自動車整備 & Pengolahan Makanan (hiyari-hatto): izin pemilik, tanpa kredit publik */
+      if (!/^nogyo-\d+-/.test(q.g) && !/^jidousha-/.test(q.g) && !/^inshoku-hiyari-/.test(q.g) && !/^inshoku-5s-/.test(q.g) && !/^(soba|shatsu|jimushitsu|kawaii)-/.test(q.g)) cek(q.gc && q.gc.length > 0, `${w}: gambar tanpa atribusi (gc)`); /* Pertanian, 自動車整備, Pengolahan Makanan (hiyari-hatto) & catatan ujian JFT (soba/shatsu/jimushitsu/kawaii): izin pemilik, tanpa kredit publik */
       cek(q.ga && q.ga.length > 0, `${w}: gambar tanpa teks alt (ga)`);
     }
   });
@@ -59,7 +59,7 @@ if (fs.existsSync(path.join(DATA, 'img'))) for (const f of fs.readdirSync(path.j
 
 /* gambar soal harus punya kredit di halaman Syarat (web/index.html, data-kredit) */
 const idx = baca('web/index.html');
-for (const g of dipakai) if (!/^nogyo-\d+-/.test(g) && !/^jidousha-/.test(g) && !/^inshoku-hiyari-/.test(g) && !/^inshoku-5s-/.test(g)) cek(idx.includes(`data-kredit="${g}"`), `${g}: tidak ada di daftar Gambar dan hak cipta (web/index.html, data-kredit)`);
+for (const g of dipakai) if (!/^nogyo-\d+-/.test(g) && !/^jidousha-/.test(g) && !/^inshoku-hiyari-/.test(g) && !/^inshoku-5s-/.test(g) && !/^(soba|shatsu|jimushitsu|kawaii)-/.test(g)) cek(idx.includes(`data-kredit="${g}"`), `${g}: tidak ada di daftar Gambar dan hak cipta (web/index.html, data-kredit)`);
 
 /* 2. CSP Netlify = CSP VPS */
 const csp = (t, re) => (t.match(re) || [])[1];
