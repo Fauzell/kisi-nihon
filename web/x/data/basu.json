@@ -1,5 +1,5 @@
 {"n":"Basu","s":[[
-{"q":"どうろを　はしる　おおきな　のりものです。これは　なんですか。","o":["でんしゃ","タクシー","バス","じてんしゃ"],"a":2,"e":"バス＝bus. (PERLU DICEK, gambar bus tidak diekstrak.)","gp":"gambar bus"},
+{"q":"どうろを　はしる　おおきな　のりものです。これは　なんですか。","o":["でんしゃ","タクシー","バス","じてんしゃ"],"a":2,"e":"バス＝bus.","g":"basu-bus.webp","ga":"Bus kota berwarna merah","gc":"Metrobus bus YN58 BNA.jpg, Matt Davis, CC BY 2.0, Wikimedia Commons"},
 {"q":"せんせいが　がくせいを　＿＿＿＿います。","o":["ほめて","しかって","たすけて","おしえて"],"a":1,"e":"しかる＝memarahi. (PERLU DICEK, gambar orang dimarahi tidak diekstrak.)","gp":"gambar guru memarahi murid"},
 {"q":"ひとが　おおぜい　いて、たのしい　まちです。どんな　まちですか。","o":["しずかな","にぎやかな","さびしい","くらい"],"a":1,"e":"にぎやかな＝ramai. (PERLU DICEK, gambar keramaian tidak diekstrak.)","gp":"gambar jalanan ramai banyak orang"},
 {"q":"てんきよほうで　つよい　かぜと　あめの　＿＿＿＿が　くると　いって　います。","o":["じしん","たいふう","つなみ","ゆき"],"a":1,"e":"台風＝たいふう＝topan."},
