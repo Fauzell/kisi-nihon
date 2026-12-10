@@ -112,13 +112,23 @@ function finishSess(){
  S.R[S.x]=S.a.slice();
  if(S.x<cur.s.length-1)openSess(S.x+1);else res()
 }
-const PLMAX=2;let AU={on:0,iv:null,a:null,p:0};
-const auStop=()=>{clearInterval(AU.iv);if(AU.a){try{AU.a.pause()}catch(e){}}AU={on:0,iv:null,a:null,p:0}};
-function auUI(q){const g=i=>document.getElementById(i);if(!g("pb"))return;const u=S.pl[S.x+"_"+S.c]||0,on=AU.on;
- g("pn").textContent=u+"/"+PLMAX;g("pb").disabled=!!on||u>=PLMAX;g("pi").style.width=(on?AU.p:0)+"%";g("pb").classList.toggle("pl",!!on);
- g("pm").textContent=on?"Sedang memutar…":u>=PLMAX?"Kesempatan putar habis":"Tekan ▶ (maks. "+PLMAX+"× per soal)"+(q.au?"":" · audio contoh, rekaman menyusul")}
-function auPlay(q){const k=S.x+"_"+S.c;if((S.pl[k]||0)>=PLMAX||AU.on)return;S.pl[k]=(S.pl[k]||0)+1;save();
- const end=()=>{auStop();auUI(q)};AU.on=1;AU.p=0;
+const PLMAX=2;let AU={on:0,ps:0,iv:null,a:null,p:0};
+const auStop=()=>{clearInterval(AU.iv);if(AU.a){try{AU.a.pause()}catch(e){}}AU={on:0,ps:0,iv:null,a:null,p:0}};
+const PLAY_SVG='<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5v14l12-7z"/></svg>';
+const PAUSE_SVG='<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>';
+function auUI(q){const g=i=>document.getElementById(i);if(!g("pb"))return;const u=S.pl[S.x+"_"+S.c]||0,on=AU.on,ps=AU.ps;
+ g("pn").textContent=u+"/"+PLMAX;g("pb").disabled=!on&&!ps&&u>=PLMAX;g("pi").style.width=(on||ps?AU.p:0)+"%";g("pb").classList.toggle("pl",!!on);
+ g("pb").innerHTML=on?PAUSE_SVG:PLAY_SVG;g("pb").setAttribute("aria-label",on?"Jeda audio":"Putar audio");
+ g("pm").textContent=on?"Sedang memutar…":ps?"Dijeda":u>=PLMAX?"Kesempatan putar habis":"Tekan ▶ (maks. "+PLMAX+"× per soal)"+(q.au?"":" · audio contoh, rekaman menyusul")}
+function auToggle(q){
+ if(AU.on){clearInterval(AU.iv);if(AU.a){try{AU.a.pause()}catch(e){}}AU.on=0;AU.ps=1;auUI(q);return}
+ const end=()=>{auStop();auUI(q)};
+ if(AU.ps){AU.on=1;AU.ps=0;
+  if(AU.a)AU.a.play().catch(end);
+  else{const t0=Date.now()-AU.p*60;AU.iv=setInterval(()=>{AU.p=Math.min(100,(Date.now()-t0)/60);if(AU.p>=100)end();else auUI(q)},100)}
+  auUI(q);return}
+ const k=S.x+"_"+S.c;if((S.pl[k]||0)>=PLMAX)return;S.pl[k]=(S.pl[k]||0)+1;save();
+ AU.on=1;AU.ps=0;AU.p=0;
  if(q.au){const a=new Audio(q.au);AU.a=a;a.ontimeupdate=()=>{if(a.duration){AU.p=a.currentTime/a.duration*100;auUI(q)}};a.onended=end;a.onerror=end;a.play().catch(end)}
  else{const t0=Date.now();AU.iv=setInterval(()=>{AU.p=Math.min(100,(Date.now()-t0)/60);if(AU.p>=100)end();else auUI(q)},100)}
  auUI(q)}
@@ -128,7 +138,7 @@ function exam(){
  app.innerHTML=`<div class="hd"><div>Soal: ${S.c+1}/${T}<br>Sesi ${S.x+1}/${cur.s.length} · ${SNx()[S.x]||SNx()[0]}</div><div class="tm">Sisa waktu<b id="tm">${fmt(S.secs)}</b></div><div class="hdr"><button type="button" class="kc" id="kcb" aria-label="Kalkulator" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg></button><button class="fin" id="fin">${fin?"Selesai":"Sesi ›"}</button></div></div><div class="tt">Tes: ${name}</div><div class="card"><div class="qb">${qh(q)}</div>${lst?`<div class="au"><button class="pb" id="pb" aria-label="Putar audio"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5v14l12-7z"/></svg></button><div class="pt"><i id="pi"></i></div><span class="pn" id="pn">0/2</span></div><small class="pm" id="pm"></small>`:""}${S.t?`<div class="trb">${q.t}</div>`:""}${lst?`<div class="trb">Sesi listening: tidak bisa kembali ke soal sebelumnya.</div>`:""}<div id="os"></div><div class="wm">© KISI NIHON${ACCOUNT.email?" · "+String(ACCOUNT.email).replace(/[<>&]/g,""):""}</div></div><div class="ft"><div class="fi"><button class="ib" id="gr" aria-label="Daftar soal" ${lst?"disabled":""}><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg></button><button class="ib" id="bf" aria-pressed="${!!S.f}" ${q.r?"disabled":""} title="Furigana">ふ</button><button class="ib" id="bt" aria-pressed="${!!S.t}" title="Terjemahan">ID</button><button class="ib" id="th" aria-label="Mode gelap atau terang" title="Gelap / terang"><svg class="th-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="th-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><span class="sp"></span><button class="ib ${S.g[S.c]?"fl":""}" id="fl" aria-label="Tandai soal" ${lst?"disabled":""}><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v18"/><path d="M5 4h13l-3 4 3 4H5"/></svg></button><button class="nb g" id="bk" aria-label="Sebelumnya" ${S.c&&!lst?"":"disabled"}><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button class="nb${last?" w":""}" id="nx" aria-label="Berikutnya">${last?(fin?"Selesai":"Sesi ›"):'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>'}</button></div></div>`;
  const os=document.getElementById("os"),$=i=>document.getElementById(i);
  q.o.forEach((o,n)=>{const b=document.createElement("button");b.className="op"+(S.a[S.c]===n?" on":"");b.innerHTML=`<span class="ci">${"ABCD"[n]}</span><span>${fg(o)}</span>`;b.onclick=()=>{S.a[S.c]=n;if(lst){save();os.querySelectorAll(".op").forEach((e,i)=>e.classList.toggle("on",i===n))}else exam()};os.append(b)});
- if(lst){$("pb").onclick=()=>auPlay(q);auUI(q)}
+ if(lst){$("pb").onclick=()=>auToggle(q);auUI(q)}
  $("fin").onclick=confirmSess;$("gr").onclick=drawer;
  $("bf").onclick=()=>{S.f=!S.f;exam()};$("bt").onclick=()=>{S.t=!S.t;exam()};
  $("th").onclick=flipTheme;
