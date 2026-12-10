@@ -1,5 +1,5 @@
 {"n":"Sora","s":[[
-{"q":"あおい　ひろい　ところです。これは　なんですか。","o":["うみ","そら","やま","かわ"],"a":1,"e":"そら＝langit. (PERLU DICEK, gambar langit tidak diekstrak.)","gp":"gambar langit"},
+{"q":"あおい　ひろい　ところです。これは　なんですか。","o":["うみ","そら","やま","かわ"],"a":1,"e":"そら＝langit.","g":"sora-sky.webp","ga":"Langit biru berawan","gc":"Blue sky with white clouds over Egyptian landscape 2026.jpg, Serfezi, CC BY 4.0, Wikimedia Commons (dipotong)"},
 {"q":"くるまの　タイヤの　かたちです。どんな　かたちですか。","o":["しかくい","まるい","ながい","ひらたい"],"a":1,"e":"まるい＝bulat. (PERLU DICEK, gambar ban mobil tidak diekstrak.)","gp":"gambar ban mobil (bulat)"},
 {"q":"ひとが　おゆに　はいって　います。ここは　どこですか。","o":["プール","おんせん","うみ","シャワー"],"a":1,"e":"おんせん＝pemandian air panas. (PERLU DICEK, gambar orang berendam tidak diekstrak.)","gp":"gambar orang berendam di onsen"},
 {"q":"あさ、げんきに　おきた　ひとです。どんな　じょうたいですか。","o":["びょうき","けんこう","つかれ","ねむい"],"a":1,"e":"けんこう＝sehat. (PERLU DICEK, gambar orang bangun dengan ceria tidak diekstrak.)","gp":"gambar orang bangun tidur dengan ceria"},

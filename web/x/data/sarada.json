@@ -1,7 +1,7 @@
 {"n":"Sarada","s":[[
 {"q":"れすとらんの　りょうりの　しゃしんです。これは　なんですか。","o":["トイレ","サラタ","サラダ","スープ"],"a":2,"e":"サラダ＝salad. (PERLU DICEK, gambar piring salad di sumber tidak diekstrak.)","gp":"gambar sepiring salad"},
 {"q":"おんなの　ひとが　れいぞうこを　＿＿＿＿います。","o":["あけて","しめて","おどって","あらって"],"a":0,"e":"あける＝membuka. (PERLU DICEK, gambar wanita membuka kulkas tidak diekstrak.)","gp":"gambar wanita membuka pintu kulkas"},
-{"q":"めを　まもる　どうぐです。これは　なんですか。","o":["めかね","めがね","ほんだな","とけい"],"a":1,"e":"めがね＝kacamata. (PERLU DICEK, gambar kacamata tidak diekstrak.)","gp":"gambar sepasang kacamata"},
+{"q":"めを　まもる　どうぐです。これは　なんですか。","o":["めかね","めがね","ほんだな","とけい"],"a":1,"e":"めがね＝kacamata.","g":"sarada-glasses.webp","ga":"Sepasang kacamata bergagang logam","gc":"Spectacles (AM 1965.78.603-7).jpg, Auckland Museum, CC BY 4.0, Wikimedia Commons"},
 {"q":"さかなやかいが　＿＿＿＿、おいしいですね。","o":["うつくしくて","しんせんで","まずくて","からくて"],"a":1,"e":"しんせんで＝segar (te-kei)."},
 {"q":"A：どうぞ。B：ああ、＿＿＿＿。","o":["すみません","ありがとう","だいじょうぶ","いいですよ"],"a":0,"e":"すみません dipakai saat menerima bantuan dari orang (dibantu duduk/angkat barang). (PERLU DICEK, gambar dua orang membantu lansia duduk tidak diekstrak.)","gp":"gambar orang membantu lansia duduk di bangku"},
 {"q":"A：きのう　コピーきの　スイッチは　はいった　まま。B：きのうは　わすれて　しまいました。A：つぎは　＿＿＿＿きって　くださいね。","o":["ぜひ","さっき","かならず","もうすぐ"],"a":2,"e":"かならず＝pasti/jangan lupa."},
