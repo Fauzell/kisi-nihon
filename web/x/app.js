@@ -64,7 +64,7 @@ const sp=h=>h.replace(/<br><span class="qq">/g,'<span class="qq">').replace(/<br
 const BR=/([一-鿿々]+)\{([^{}]+)\}/g;
 const fg=(s,z)=>{s=sp(s);if(!(S.f||z))return num(s.replace(BR,"$1"));return num(s.includes("{")?s.replace(BR,(m,k,r)=>`<ruby>${k}<rt>${r}</rt></ruby>`):s.replace(RE,m=>`<ruby>${m}<rt>${DICT[m]}</rt></ruby>`))};
 const ex=v=>String(v||"").replace(/[<>&"]/g,"");
-const qg=q=>q.g?`<figure class="qf"><img src="data/img/${ex(q.g)}" alt="${ex(q.ga)}" decoding="async">${q.gc?`<figcaption>${ex(q.gc)}</figcaption>`:""}</figure>`:"";
+const qg=q=>(q.g?`<figure class="qf"><img src="data/img/${ex(q.g)}" alt="${ex(q.ga)}" decoding="async">${q.gc?`<figcaption>${ex(q.gc)}</figcaption>`:""}</figure>`:"")+(q.audio?`<audio class="qau" controls preload="none" src="data/audio/${ex(q.audio)}"></audio>`:"");
 const qh=(q,z)=>qg(q)+(q.r?num(sp(q.q).replace(/「(.+?)」/,"<u>$1</u>")):fg(q.q,z));
 /* data lembar hasil: diisi pengguna sendiri lewat "Lengkapi lembar hasil", disimpan di perangkat ini saja (kisi-lembar) */
 const LK="kisi-lembar",ACCOUNT=Object.assign({nama:"",email:"",foto:"",negara:"",lahir:"",jk:"",lokasi:""},(()=>{try{return JSON.parse(localStorage.getItem(LK))||{}}catch(e){return{}}})());const ft=v=>String(v||"-").replace(/[<>&]/g,"");/* nanti diisi dari akun yang login */
