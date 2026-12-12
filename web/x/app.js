@@ -223,13 +223,25 @@ function res0(){
  const ph=ACCOUNT.foto?`<img src="${String(ACCOUNT.foto).replace(/"/g,"")}" alt="Profile photo">`:`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-label="Profile photo"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>`;
  const lahir=v=>v?new Date(v+"T00:00").toLocaleDateString("en-GB",{day:"2-digit",month:"long",year:"numeric"}):"-";
  const pfH=()=>`<div class="ph">${ph}</div><dl class="ci2">${[["受験番号","Registration number",S.no],["氏名","Name",ft(ACCOUNT.nama).toUpperCase()],["国籍","Nationality",ft(ACCOUNT.negara)],["生年月日","Date of birth",lahir(ACCOUNT.lahir)],["性別","Sex",{L:"Male",P:"Female"}[ACCOUNT.jk]||"-"],["受験地","Test location",ft(ACCOUNT.lokasi)],["受験日","Test date",dt],["所要時間","Time taken",tm]].map(r=>`<div><dt><b>${r[0]}</b><small>${r[1]}</small></dt><dd>${r[2]}</dd></div>`).join("")}</dl>`;
+ /* Kelulusan (dipakai baris LULUS dan stempel 合格; 12 Des 2026, permintaan pemilik). Ambang dari sumber resmi:
+    koukuu/jidousha: teori dan praktik masing-masing (ambang pemilik, lihat CLAUDE.md);
+    kaigo 60% total (MHLW, 介護技能評価試験); inshoku 65% total 学科+実技 (MAFF/OTAFF);
+    JFT 200/250 = 80% (Japan Foundation; skor resmi berskala, di sini didekati dengan persen benar).
+    nogyo: ambang ditetapkan 全国農業会議所 dan tidak diumumkan, jadi tanpa stempel. */
+ const PISAH={koukuu:[65,65],jidousha:[65,60]},TOTAL=cur.bidang?({kaigo:60,inshoku:65})[cur.bidang]:80,
+  totPct=(wOk&&wTot>0?wGot/wTot:ok/tot)*100;   /* tanpa pembulatan: 64,6% tidak lulus */
+ const lls=katOk&&tTot>0&&pTot>0?(()=>{const tp=Math.round(tOk/tTot*100),pp=Math.round(pOk/pTot*100),ps=PISAH[BID];
+  if(ps)return{tp,pp,syarat:`${ps[0]}%/${ps[1]}%`,lulus:tp>=ps[0]&&pp>=ps[1]};
+  if(TOTAL)return{tp,pp,syarat:`total ${TOTAL}%`,lulus:totPct>=TOTAL};
+  return{tp,pp,syarat:"65%/65%",lulus:tp>=65&&pp>=65}})():null;
+ const lulus=lls?lls.lulus:!!TOTAL&&totPct>=TOTAL;
  app.innerHTML=`<article class="cert"><div class="ch"><div><b class="lg">KISI NIHON</b><small>日本語学習・試験対策</small></div><span class="bd">LEARN • PRACTICE • ACHIEVE</span></div>
- <div class="ct"><b>練習結果通知書</b><small>Practice Test Result · ${cur.bidang?"SSW "+BN[2]:"JFT-Basic A2"}</small></div>
+ <div class="ct">${lulus?`<div class="hk-res" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><filter id="hk-ink-r" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="3.2"/></filter></defs><g filter="url(#hk-ink-r)"><rect x="9" y="9" width="102" height="102" rx="14" fill="none" stroke="currentColor" stroke-width="6"/><rect x="19" y="19" width="82" height="82" rx="7" fill="none" stroke="currentColor" stroke-width="2"/><text x="60" y="56" text-anchor="middle" font-size="35" font-weight="800">合</text><text x="60" y="93" text-anchor="middle" font-size="35" font-weight="800">格</text></g></svg></div>`:""}<b>練習結果通知書</b><small>Practice Test Result · ${cur.bidang?"SSW "+BN[2]:"JFT-Basic A2"}</small></div>
  <div class="pf">${pfH()}</div>
  <section class="sc"><dl class="r3"><div><dt><b>正答数:</b><small>Correct answers</small></dt><dd class="big2">${ok}<span class="of"> / ${tot}</span></dd></div><div><dt><b>正答率:</b><small>Practice score</small></dt><dd class="big2 lv">${pct}%</dd></div><div><dt><b>誤答:</b><small>Incorrect</small></dt><dd>${ng}</dd></div><div><dt><b>無回答:</b><small>Unanswered</small></dt><dd>${un}</dd></div></dl>
  <div class="pbar" role="img" aria-label="Practice score ${pct}%"><i style="width:${pct}%"></i></div>
  ${wOk&&wTot>0?`<p class="wscore"><b>${Math.round(wGot*10)/10} / ${Math.round(wTot)} poin</b> <small>— bukan skor resmi</small></p>`:""}
- ${katOk&&tTot>0&&pTot>0?(()=>{const[bT,bP]=({koukuu:[65,65],jidousha:[65,60]})[BID]||[65,65],tp=Math.round(tOk/tTot*100),pp=Math.round(pOk/pTot*100),lulus=tp>=bT&&pp>=bP;return`<p class="wscore ${lulus?"pass":"fail"}"><b>Teori ${tp}% · Praktik ${pp}% · ${lulus?"LULUS":"TIDAK LULUS"}</b> <small>(syarat ${bT}%/${bP}%) — bukan kelulusan resmi SSW</small></p>`})():""}
+ ${lls?`<p class="wscore ${lulus?"pass":"fail"}"><b>Teori ${lls.tp}% · Praktik ${lls.pp}% · ${lulus?"LULUS":"TIDAK LULUS"}</b> <small>(syarat ${lls.syarat}) — bukan kelulusan resmi SSW</small></p>`:""}
  <b class="sh">セクション毎の正答率 · Percentage of correct answers per section</b>
  ${bars.map((v,x)=>`<div class="sb"><div class="sl"><b>${cur.bidang?"Bagian "+(x+1):SJ[x][0]}</b><small>${cur.bidang?"Section "+(x+1):SJ[x][1]}</small></div><div class="tr"><i style="width:${v}%"></i></div><span class="pc">${v}%</span></div>`).join("")}</section></article>
  <div id="lkw"></div>
@@ -266,7 +278,7 @@ function res0(){
    /* html2canvas (±46 KB) baru dimuat saat tombol ini ditekan, dari server sendiri (bukan CDN) */
    try{await new Promise((ok,no)=>{if(window.html2canvas)return ok();const s=document.createElement("script");s.src="../assets/vendor/html2canvas.min.js";s.onload=ok;s.onerror=no;document.head.append(s)})}
    catch(e){pb.disabled=false;msg("Belum tersimpan. Cek internetmu.");return}
-   try{const c=await html2canvas(document.querySelector(".cert"),{scale:2,useCORS:true,backgroundColor:getComputedStyle(document.querySelector(".cert")).backgroundColor,onclone:d=>{const e=d.querySelector(".cert");e.style.zoom=1;e.style.borderRadius="0";e.style.border="0";e.style.boxShadow="none"}});
+   try{const c=await html2canvas(document.querySelector(".cert"),{scale:2,useCORS:true,backgroundColor:getComputedStyle(document.querySelector(".cert")).backgroundColor,onclone:d=>{const e=d.querySelector(".cert"),hk=d.querySelector(".hk-res");if(hk)hk.style.animation="none";e.style.zoom=1;e.style.borderRadius="0";e.style.border="0";e.style.boxShadow="none"}});
     const bl=await new Promise(r=>c.toBlob(r,"image/png"));
     if(!bl)throw new Error("toBlob");
     const u=URL.createObjectURL(bl),a=document.createElement("a");

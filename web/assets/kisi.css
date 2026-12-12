@@ -92,11 +92,10 @@
   --max-exam:960px;    /* layar ujian */
   --tap:44px;          /* ukuran sentuh minimum */
   /* Dunia visual "buku latihan" (12 Des 2026, permintaan pemilik "tidak AI slop, ada sentuhan seni"):
-     kertas washi + garis 原稿用紙 (genkō) + coretan 赤ペン (pena merah guru) + pola kisi (lattice) di bidang gelap. */
+     garis 原稿用紙 (genkō) + coretan 赤ペン (pena merah guru) + pola kisi (lattice) di bidang gelap. */
   --pen:#A52A32;         /* coretan pena merah: lingkaran, centang tangan, hanamaru */
   --genko:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='24'%3E%3Cpath d='M.5 0v24M24.5 0v24M0 .5h25' fill='none' stroke='%23A52A32' stroke-opacity='.17'/%3E%3C/svg%3E");   /* sel 原稿用紙 24 px + celah furigana 8 px */
   --kisi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='56'%3E%3Cpath d='M.5 0v56M0 .5h40M20.5 0v56' fill='none' stroke='%23F3EFE6' stroke-opacity='.055'/%3E%3C/svg%3E");      /* pola kisi (bingkai jendela logo) di bidang gelap */
-  --paper:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .27 0 0 0 0 .2 0 0 0 1.4 -.62'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");   /* serat kertas, sangat tipis */
   --deck-skala:.94;    /* kartu paket di belakang tumpukan */
   --deck-dur:.28s; --deck-ease:cubic-bezier(.2,.7,.2,1);   /* gerak ganti kartu paket */
 }
@@ -108,7 +107,7 @@
   --good:#7CC48E; --good-bg:#1F3326; --bad:#E5737A; --bad-bg:#3A2123;
   --shadow:rgba(0,0,0,.6);
   --logo-light:none; --logo-dark:flex; color-scheme:dark;
-  --pen:#E0636B; --genko:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='24'%3E%3Cpath d='M.5 0v24M24.5 0v24M0 .5h25' fill='none' stroke='%23E0636B' stroke-opacity='.16'/%3E%3C/svg%3E"); --paper:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .95 0 0 0 0 .92 0 0 0 0 .86 0 0 0 1.2 -.6'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  --pen:#E0636B; --genko:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='24'%3E%3Cpath d='M.5 0v24M24.5 0v24M0 .5h25' fill='none' stroke='%23E0636B' stroke-opacity='.16'/%3E%3C/svg%3E");
 }}
 :root[data-theme="dark"]{
   --bg:#171717; --card:#202020; --surface:#242220; --sunken:#2A2826;
@@ -118,15 +117,13 @@
   --good:#7CC48E; --good-bg:#1F3326; --bad:#E5737A; --bad-bg:#3A2123;
   --shadow:rgba(0,0,0,.6);
   --logo-light:none; --logo-dark:flex; color-scheme:dark;
-  --pen:#E0636B; --genko:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='24'%3E%3Cpath d='M.5 0v24M24.5 0v24M0 .5h25' fill='none' stroke='%23E0636B' stroke-opacity='.16'/%3E%3C/svg%3E"); --paper:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .95 0 0 0 0 .92 0 0 0 0 .86 0 0 0 1.2 -.6'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+  --pen:#E0636B; --genko:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='24'%3E%3Cpath d='M.5 0v24M24.5 0v24M0 .5h25' fill='none' stroke='%23E0636B' stroke-opacity='.16'/%3E%3C/svg%3E");
 }
 
 /* ---------- 2. Dasar ---------- */
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:var(--t-md);line-height:1.6}
-/* kertas: serat washi sangat tipis di atas warna latar (gambar data, 0 permintaan jaringan) */
-body{background-image:var(--paper);background-size:180px 180px}
 ::selection{background:color-mix(in srgb,var(--red) 22%,transparent);color:inherit}
 input,textarea{caret-color:var(--red)}
 :focus-visible{outline:3px solid var(--acc);outline-offset:3px}

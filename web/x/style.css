@@ -413,3 +413,15 @@ body:has(.cert)::before{background:var(--bg)}   /* pita status bar ikut warna ha
 .kc-op,.kc-fn{background:var(--sunken)}
 .kc-eq{background:var(--red);color:#F3EFE6;border-color:var(--red);grid-row:span 2}
 .kc-z{grid-column:span 2}
+
+/* stempel 合格 di lembar hasil: bentuk sama dengan .hanko di landing (tinta tidak rata, miring), warna tinta pena merah.
+   Hanya muncul bila lulus (ambang di res0). Dicap sekali; tanpa gerak bila pengguna memilih kurangi animasi. */
+.ct{position:relative}
+.hk-res{position:absolute;top:6px;right:12px;width:60px;color:var(--pen);font-family:var(--f-jp);transform:rotate(-8deg);opacity:.9;pointer-events:none}
+.hk-res svg{display:block;width:100%;height:auto}
+.hk-res text{fill:currentColor}
+@media (min-width:640px){.hk-res{top:14px;right:28px;width:88px}}
+@media (prefers-reduced-motion:no-preference){
+ .hk-res{animation:hk-cap .45s cubic-bezier(.2,.8,.3,1.2) .5s both}
+ @keyframes hk-cap{0%{opacity:0;transform:scale(1.9) rotate(-16deg)}70%{opacity:.95;transform:scale(.94) rotate(-7deg)}100%{opacity:.9;transform:scale(1) rotate(-8deg)}}
+}
