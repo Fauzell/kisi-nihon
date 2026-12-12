@@ -244,7 +244,7 @@ window.KN_DATA = function(tr){
     ['Langsung coba Demo JFT, nggak perlu daftar.','登録なしで、すぐJFTデモを試せる。','Jump straight into the JFT demo, no sign-up needed.'],
     ['Simulasi JFT lengkap + materi 1 bidang SSW pilihanmu.','JFT模擬試験の完全版＋好きな特定技能1分野の教材。','Full JFT mock tests + materials for 1 SSW field you pick.'],
     ['Jaga-jaga kalau bidang utamamu lagi tutup.','メイン分野の受け入れが止まったときの備えに。','Just in case your main field stops hiring.'],
-    ['4 sesi · 12 soal · 15 menit. Gratis, tanpa daftar.','4セクション・12問・15分。無料、登録不要。','4 sections · 12 questions · 15 min. Free, no sign-up.'],
+    ['4 sesi · 12 soal · 15 menit. Gratis, cukup masuk dengan Google.','4セクション・12問・15分。無料、Googleでログインするだけ。','4 sections · 12 questions · 15 min. Free, just sign in with Google.'],
     ['Coba gratis sekarang','今すぐ無料で試す','Try it free now'],
     ['Coba latihannya','練習を試す','Try the practice'],
     ['Masuk dan coba gratis','入って無料で試す','Go in and try it free'],
