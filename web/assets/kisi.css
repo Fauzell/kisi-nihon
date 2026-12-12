@@ -93,7 +93,7 @@
   --tap:44px;          /* ukuran sentuh minimum */
   /* Dunia visual "buku latihan" (12 Des 2026, permintaan pemilik "tidak AI slop, ada sentuhan seni"):
      garis 原稿用紙 (genkō) + coretan 赤ペン (pena merah guru) + pola kisi (lattice) di bidang gelap. */
-  --pen:#A52A32;         /* coretan pena merah: lingkaran, centang tangan, hanamaru */
+  --pen:#A52A32;         /* coretan pena merah: lingkaran, centang tangan */
   --genko:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='24'%3E%3Cpath d='M.5 0v24M24.5 0v24M0 .5h25' fill='none' stroke='%23A52A32' stroke-opacity='.17'/%3E%3C/svg%3E");   /* sel 原稿用紙 24 px + celah furigana 8 px */
   --kisi:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='56'%3E%3Cpath d='M.5 0v56M0 .5h40M20.5 0v56' fill='none' stroke='%23F3EFE6' stroke-opacity='.055'/%3E%3C/svg%3E");      /* pola kisi (bingkai jendela logo) di bidang gelap */
   --deck-skala:.94;    /* kartu paket di belakang tumpukan */
