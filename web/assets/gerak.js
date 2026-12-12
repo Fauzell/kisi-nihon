@@ -3,8 +3,9 @@
    Prinsip:
    - Isi halaman tetap terlihat walau skrip gagal dimuat (semua animasi berupa
      "from", keadaan akhirnya = tampilan normal).
-   - Satu momen utama: pembukaan hero (judul, kartu kosakata, lalu furigana
-     muncul di atas kanji). Selebihnya hanya gerak yang membawa arti:
+   - Satu momen utama: pembukaan hero (kolom genkō tertulis, judul terbuka, pena
+     merah melingkari "dua kali" dan mencentang pembeda, kartu kosakata mendarat,
+     lalu furigana muncul di atas kanji). Selebihnya hanya gerak yang membawa arti:
      urutan 4 bagian ujian mengikuti scroll, dan daftar bidang SSW muncul
      sebagai daftar.
    - Lenis (scroll halus) hanya untuk mouse/trackpad, hanya di landing page,
@@ -138,14 +139,18 @@
   /* ---------- momen utama: pembukaan hero ---------- */
   if (heroVisible){
     var tl = gsap.timeline({ defaults: { ease: EASE } });
-    tl.from('.hero .tagline', { autoAlpha: 0, x: -16, duration: 0.6 })
-      .from('.hero h1', { clipPath: 'inset(0 0 100% 0)', y: 28, duration: 0.9, clearProps: 'clipPath,transform' }, '<0.05')
-      .from('.hero-copy > p, .hero .ctas', { autoAlpha: 0, y: 14, duration: 0.6, stagger: 0.07, clearProps: 'all' }, '-=0.6')
-      .from('#hv-card', { autoAlpha: 0, y: 36, rotate: -1.5, duration: 0.9, clearProps: 'all' }, '-=0.65')
+    /* kolom genkō 日本語学習・試験対策 "ditulis" dari atas ke bawah, lalu judul terbuka */
+    tl.from('.hero .genko-col', { clipPath: 'inset(0 0 100% 0)', duration: 1.1, ease: 'power2.inOut', clearProps: 'clipPath' }, 0)
+      .from('.hero h1', { clipPath: 'inset(0 0 100% 0)', y: 28, duration: 0.9, clearProps: 'clipPath,transform' }, 0.1)
+      .from('.hero-copy > p, .hero .ctas', { autoAlpha: 0, y: 14, duration: 0.6, stagger: 0.07, clearProps: 'all' }, 0.4)
+      .from('#hv-card', { autoAlpha: 0, y: 36, rotate: -1.5, duration: 0.9, clearProps: 'all' }, 0.55)
+      /* pena merah guru: melingkari "dua kali", lalu mencentang tiga pembeda satu per satu */
+      .from('.hero .pen-loop path', { strokeDashoffset: 1, duration: 0.75, ease: 'power2.inOut' }, 1.0)
+      .from('.hero-pts .pen-chk path', { strokeDashoffset: 1, duration: 0.3, ease: 'power2.out', stagger: 0.14 }, 1.6)
       /* furigana muncul belakangan, seperti mata yang membaca kanji lalu bacaannya */
-      .from('#hv-card rt', { autoAlpha: 0, y: 5, duration: 0.45, stagger: 0.03, clearProps: 'all' }, '-=0.3')
+      .from('#hv-card rt', { autoAlpha: 0, y: 5, duration: 0.45, stagger: 0.03, clearProps: 'all' }, 1.2)
       /* garis merah di bawah kata utama "ditarik" seperti satu goresan kuas, bukan muncul langsung */
-      .from('#hv-card .target', { scaleX: 0, transformOrigin: 'left', duration: 0.4, clearProps: 'transform' }, '-=0.1');
+      .from('#hv-card .target', { scaleX: 0, transformOrigin: 'left', duration: 0.4, clearProps: 'transform' }, 1.5);
   }
 
   if (!window.ScrollTrigger) return;
