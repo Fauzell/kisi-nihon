@@ -1940,7 +1940,7 @@ body.ovl-open{overflow:hidden}
       <p class="ovl-step" data-no-i18n>Langkah 2 dari 2</p>
       <h2>Bayar dengan QRIS</h2>
       <img class="ck-qr" id="ck-qr-img" alt="Kode QRIS" hidden>
-      <a class="ck-qr-dl" id="ck-qr-dl" download="qris-kisi-nihon.svg" hidden>Unduh QR</a>
+      <a class="ck-qr-dl" id="ck-qr-dl" download="qris-kisi-nihon.png" hidden>Unduh QR</a>
       <p class="ck-total" id="ck-total-row" hidden>Total <b id="ck-harga2" data-no-i18n></b></p>
       <p class="ovl-note" id="ck-status">Menyiapkan pembayaran...</p>
       <div class="cb"><button type="button" class="btn ghost" id="ck-batal2">Tutup</button></div>
@@ -2798,6 +2798,37 @@ body.ovl-open{overflow:hidden}
         cekT = setTimeout(function(){ cekStatus(orderId); }, 4000);
       });
     }
+    /* Unduh QR sebagai PNG (12 Des 2026, permintaan pemilik): SVG dari server digambar ulang di kanvas
+       960 px + margin putih 64 px, supaya bisa dipindai dari galeri HP. Isi QR tidak diubah, hanya formatnya.
+       Putih #fff memang harus putih asli (bukan --bg ivory) agar aplikasi e-wallet mudah membaca. */
+    var qrUrl = '';
+    function qrPng(svgUri){
+      return new Promise(function(ok, gagal){
+        try {
+          var S = 960, M = 64, svg = atob(svgUri.split(',')[1]).replace('<svg ', '<svg width="' + S + '" height="' + S + '" ');
+          var im = new Image();
+          im.onload = function(){
+            try {
+              var c = document.createElement('canvas'); c.width = c.height = S + 2 * M;
+              var g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height);
+              g.imageSmoothingEnabled = false; g.drawImage(im, M, M, S, S);
+              c.toBlob(function(b){ if (b) ok(b); else gagal(); }, 'image/png');
+            } catch (e) { gagal(e); }
+          };
+          im.onerror = gagal;
+          im.src = 'data:image/svg+xml;base64,' + btoa(svg);
+        } catch (e) { gagal(e); }
+      });
+    }
+    function qrUnduh(svgUri){
+      var a = document.getElementById('ck-qr-dl');
+      if (qrUrl){ URL.revokeObjectURL(qrUrl); qrUrl = ''; }
+      qrPng(svgUri).then(function(b){
+        qrUrl = URL.createObjectURL(b); a.href = qrUrl; a.download = 'qris-kisi-nihon.png'; a.hidden = false;
+      }, function(){
+        a.href = svgUri; a.download = 'qris-kisi-nihon.svg'; a.hidden = false;   /* cadangan bila kanvas gagal */
+      });
+    }
     document.getElementById('ck-lanjut').addEventListener('click', function(){
       if (!window.kisiAkun || !kisiAkun.punyaToken()){ err1('Masuk dulu untuk membeli.'); return; }
       var kode = kodeTpl.indexOf('{b}') >= 0 ? kodeTpl.replace('{b}', document.getElementById('ck-bidang').value) : kodeTpl;
@@ -2811,7 +2842,7 @@ body.ovl-open{overflow:hidden}
           return;
         }
         document.getElementById('ck-qr-img').src = r.qr_svg; document.getElementById('ck-qr-img').hidden = false;
-        document.getElementById('ck-qr-dl').href = r.qr_svg; document.getElementById('ck-qr-dl').hidden = false;
+        qrUnduh(r.qr_svg);
         document.getElementById('ck-harga2').textContent = 'Rp' + r.total_amount.toLocaleString('id-ID');
         document.getElementById('ck-total-row').hidden = false;
         document.getElementById('ck-status').textContent = T('Pindai dengan aplikasi e-wallet atau m-banking apa saja yang mendukung QRIS. Berlaku ') + r.expired_in_minutes + T(' menit.');
