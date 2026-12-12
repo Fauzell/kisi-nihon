@@ -74,7 +74,7 @@
 ないけい|内径|diameter dalam|内径
 たんし|端子|terminal listrik|terminal|K
 いおん|異音|bunyi tidak wajar|suara berderak|K
-ずけい|図|gambar, diagram|gambar|K
+ず|図|gambar, diagram|gambar|K
 ねんしょうしつ|燃焼室|ruang bakar|ruang bakar|K
 ねんしょう|燃焼|pembakaran|燃焼
 ふんしゃ|噴射|penyemprotan|injeksi|K

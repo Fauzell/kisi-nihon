@@ -214,7 +214,7 @@
 けいい|敬意|rasa hormat
 はんだん|判断|penilaian, keputusan
 くるまいす|車いす|kursi roda
-よくい|用意|persiapan
+ようい|用意|persiapan
 じゅわき|受話器|gagang telepon
 かんげい|歓迎|sambutan
 いみ|意味|arti
@@ -442,7 +442,7 @@
 こむぎ|小麦|gandum
 ちょうりば|調理場|dapur
 トイレ||toilet
-いりくち|入り口|pintu masuk
+いりぐち|入り口|pintu masuk
 ナプキン||serbet
 ほじゅう|補充|pengisian ulang
 しょり|処理|pengolahan
