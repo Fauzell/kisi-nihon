@@ -86,11 +86,11 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:va
 /* kolom vertikal 日本語学習・試験対策 ditulis di sel genkō (subjudul merek) */
 .genko-col{position:absolute;top:clamp(28px,6vw,64px);right:max(16px,env(safe-area-inset-right,0px));margin:0;writing-mode:vertical-rl;font:700 15px/28px var(--f-jp);letter-spacing:13px;padding:7px 0 0;color:var(--acc);background:repeating-linear-gradient(to bottom,transparent 0 27px,color-mix(in srgb,var(--pen) 45%,transparent) 27px 28px);border:1px solid color-mix(in srgb,var(--pen) 45%,transparent);border-top-width:2px;width:30px;text-align:center;user-select:none}
 @media (min-width:700px){.genko-col{right:max(24px,env(safe-area-inset-right,0px))}}
-@media (min-width:1024px){.genko-col{position:static;order:-1;align-self:flex-start;margin-top:var(--s-2);font-size:17px;line-height:32px;letter-spacing:15px;width:34px;background:repeating-linear-gradient(to bottom,transparent 0 31px,color-mix(in srgb,var(--pen) 45%,transparent) 31px 32px)}}
+@media (min-width:880px){.genko-col{position:static;order:-1;align-self:flex-start;margin-top:var(--s-2);font-size:17px;line-height:32px;letter-spacing:15px;width:34px;background:repeating-linear-gradient(to bottom,transparent 0 31px,color-mix(in srgb,var(--pen) 45%,transparent) 31px 32px)}}
 .hero-copy{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:clamp(18px,3vw,24px)}
 h1{margin:0;font-family:var(--f-head);font-weight:800;font-size:clamp(34px,6.2vw,60px);line-height:1.08;letter-spacing:-.01em}
-.hero h1{padding-right:44px}
-@media (min-width:1024px){.hero h1{padding-right:0}}
+/* di bawah 880px kolom genkō menempel di kanan: seluruh isi hero diberi ruang agar tidak tertimpa */
+@media (max-width:879.98px){.hero-copy{padding-right:44px}}
 /* coretan pena merah guru: lingkaran di "dua kali" dan centang tangan (digambar assets/gerak.js; tanpa skrip langsung tampil) */
 .pen-loop{position:relative;white-space:nowrap}
 .pen-loop svg{position:absolute;left:-9%;top:-14%;width:118%;height:132%;overflow:visible;pointer-events:none}
