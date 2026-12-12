@@ -242,7 +242,7 @@ function res0(){
   w.innerHTML=`<div class="lk"><p>${kosong()?"Beberapa kolom lembar hasilmu masih kosong.":"Lembar hasilmu sudah lengkap."}</p><button type="button" class="btn ghost" id="lkb">${kosong()?"Lengkapi lembar hasil":"Ubah lembar hasil"}</button></div>`;
   const b=document.getElementById("lkb");if(b)b.onclick=openLk};
  const openLk=()=>{const o=document.createElement("div");o.className="ov";
-  o.innerHTML=`<form class="md lkf" role="dialog" aria-modal="true" aria-labelledby="lkt"><p><b id="lkt">Lengkapi lembar hasil</b></p><p class="cf">Opsional. Disimpan di perangkat ini saja.</p>
+  o.innerHTML=`<form class="md lkf" role="dialog" aria-modal="true" aria-labelledby="lkt"><p><b id="lkt">Lengkapi lembar hasil</b></p><p class="cf">Opsional. Disimpan di perangkat ini dan, saat kamu masuk, di akunmu dalam bentuk terenkripsi.</p>
   <label for="lk-nama">Nama sesuai paspor</label><input id="lk-nama" maxlength="60" autocomplete="name">
   <label for="lk-negara">Kewarganegaraan</label><input id="lk-negara" maxlength="40" autocomplete="country-name" placeholder="Contoh: Indonesia">
   <label for="lk-lahir">Tanggal lahir</label><input id="lk-lahir" type="date" min="1940-01-01" max="${new Date().toISOString().slice(0,10)}">
