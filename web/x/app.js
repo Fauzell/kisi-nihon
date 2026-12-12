@@ -242,7 +242,7 @@ function res0(){
   w.innerHTML=`<div class="lk"><p>${kosong()?"Beberapa kolom lembar hasilmu masih kosong.":"Lembar hasilmu sudah lengkap."}</p><button type="button" class="btn ghost" id="lkb">${kosong()?"Lengkapi lembar hasil":"Ubah lembar hasil"}</button></div>`;
   const b=document.getElementById("lkb");if(b)b.onclick=openLk};
  const openLk=()=>{const o=document.createElement("div");o.className="ov";
-  o.innerHTML=`<form class="md lkf" role="dialog" aria-modal="true" aria-labelledby="lkt"><p><b id="lkt">Lengkapi lembar hasil</b></p><p class="cf">Opsional. Disimpan di perangkat ini saja.</p>
+  o.innerHTML=`<form class="md lkf" role="dialog" aria-modal="true" aria-labelledby="lkt"><p><b id="lkt">Lengkapi lembar hasil</b></p><p class="cf">Opsional. Disimpan di perangkat ini dan, saat kamu masuk, di akunmu dalam bentuk terenkripsi.</p>
   <label for="lk-nama">Nama sesuai paspor</label><input id="lk-nama" maxlength="60" autocomplete="name">
   <label for="lk-negara">Kewarganegaraan</label><input id="lk-negara" maxlength="40" autocomplete="country-name" placeholder="Contoh: Indonesia">
   <label for="lk-lahir">Tanggal lahir</label><input id="lk-lahir" type="date" min="1940-01-01" max="${new Date().toISOString().slice(0,10)}">
@@ -299,7 +299,7 @@ function focus(queue,st){
   app.innerHTML=`<div class="fx"><article class="fx-card fx-end"><p class="fx-step">Selesai</p><h2>Semua soal yang salah sudah kamu pelajari</h2><p class="sm">${st.ok} soal dipahami${st.again?` · ${st.again} kali diulang karena masih bingung`:""}.</p><div class="acts"><button class="btn" id="fxr">Ulangi dari awal</button><button class="btn ghost" id="fxb">Kembali ke tinjau jawaban</button></div></article></div>`;
   document.getElementById("fxr").onclick=()=>focus(misses());document.getElementById("fxb").onclick=review;scrollTo(0,0);return}
  const it=queue[0],q=it.q,pct=Math.round(st.ok/st.total*100);
- app.innerHTML=`<div class="fx"><div class="fx-top"><button class="btn ghost fx-x" id="fxx" aria-label="Tutup, kembali ke tinjau jawaban"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="fx-prog"><span>${st.ok} dari ${st.total} dipahami · ${L[it.x].split(" · ")[0]}, soal ${it.i+1}</span><div class="fx-bar"><i style="width:${pct}%"></i></div></div></div>
+ app.innerHTML=`<div class="fx"><div class="fx-top"><button class="btn ghost fx-x" id="fxx" aria-label="Tutup, kembali ke tinjau jawaban"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="fx-prog"><span>${st.ok} dari ${st.total} dipahami · ${Lx(it.x).split(" · ")[0]}, soal ${it.i+1}</span><div class="fx-bar"><i style="width:${pct}%"></i></div></div></div>
  <article class="fx-card"><p class="fx-step" id="fxs">Langkah 1 dari 2 · Coba jawab lagi tanpa melihat pembahasan</p>
  <div class="rv-q" lang="ja">${qh(q,1)}</div>
  ${q.t?`<details class="fx-tr"><summary>Lihat ${q.r?"petunjuk dan arti":"terjemahan"}</summary><p>${q.t}</p></details>`:""}
@@ -326,7 +326,7 @@ function focus(queue,st){
 const res2=()=>{const R=S.R,k=S.kor;res0();S.R=R;S.kor=k};
 /* gerbang akun (prototipe, sama dengan halaman utama): tanpa tanda sesi, arahkan ke Daftar */
 const AKUN=window.kisiSesi?(window.KISI_PROTOTIPE||kisiAkun.punyaToken())&&kisiSesi.ok():true;   /* tanda masuk 7 hari, lihat lindung.js */
-if(!AKUN)location.replace("../#l");   /* #l (Latihan) terkunci → halaman utama mengarahkan ke Daftar dengan pesan */
+if(!AKUN){try{sessionStorage.setItem("kisi-tujuan","x/"+location.search)}catch(e){}location.replace("../#l")}   /* setelah masuk, langsung kembali ke Simulasi yang tadi dibuka (tujuanBuka di index.html) */   /* #l (Latihan) terkunci → halaman utama mengarahkan ke Daftar dengan pesan */
 else loadIndex().then(()=>{
  /* ?d=1: langsung ke aturan Demo ke-1 (urutan di index.json), tanpa daftar pilihan paket.
     ?paket=Nama: alamat lama, tetap didukung */

@@ -363,6 +363,7 @@ footer .lockup{display:flex;--c:30px}
 .vk-ew .pill{align-self:center}
 .vk-eh{font-weight:700;color:var(--acc)}
 .vk-again{color:var(--muted);font-size:var(--t-xs)}
+.vk-sign{display:inline-flex;align-items:center;min-height:var(--tap);margin-top:var(--s-2);color:var(--acc);font-weight:700;font-size:var(--t-sm);text-decoration:none}
 .vk-tips{display:grid;gap:6px}
 .vk-tips:empty{display:none}
 .vk-ex{display:grid;gap:2px}
@@ -1027,7 +1028,7 @@ body.ovl-open{overflow:hidden}
     <div class="wrap cta-in">
       <div>
         <h2>Mau latihan lebih banyak?</h2>
-        <p>Buat akun gratis, semua latihan langsung terbuka.</p>
+        <p>Buat akun gratis: 20 soal kosakata tiap hari dan 2 demo Simulasi JFT.</p>
       </div>
       <div class="cta-act"><a href="#daftar" class="btn inverse">Daftar gratis</a><p class="have-acc on-red">Sudah punya akun? <a href="#masuk">Masuk</a></p></div>
     </div>
@@ -1055,7 +1056,7 @@ body.ovl-open{overflow:hidden}
   </div>
   <header class="app-head">
     <div class="in">
-      <a href="#top" class="brand" aria-label="KISI NIHON, kembali ke halaman utama">
+      <a href="#b" class="brand" aria-label="KISI NIHON, ke beranda">
         <svg class="kn-mark" viewBox="0 0 64 84" aria-hidden="true"><use href="#logo-on-dark"/></svg>
         <svg class="kn-wm" viewBox="0 0 4221 1652" aria-hidden="true"><use href="#logo-wm2"/></svg>
       </a>
@@ -1087,7 +1088,7 @@ body.ovl-open{overflow:hidden}
         <svg class="tile-arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
       </button>
       <div class="tile-row">
-        <button type="button" class="tile tile-sm" data-soon="Bank kosakata">
+        <button type="button" class="tile tile-sm" data-go="#l">
           <span class="ico"><span class="glyph" lang="ja" aria-hidden="true">語</span></span>
           <span class="t"><small lang="ja">語彙・漢字</small><b>Bank Kosakata</b></span>
         </button>
@@ -1117,7 +1118,7 @@ body.ovl-open{overflow:hidden}
         <div class="pr-slide pr-light" role="group" aria-roledescription="slide" aria-label="1 dari 3">
           <span class="pr-k">Gratis</span>
           <b class="pr-h">Coba Demo Simulasi JFT</b>
-          <span class="pr-d">4 sesi · 12 soal · 15 menit. Gratis, tanpa daftar.</span>
+          <span class="pr-d">4 sesi · 12 soal · 15 menit. Gratis, cukup masuk dengan Google.</span>
           <a href="x/?d=1" class="pr-cta">Coba Demo</a>
         </div>
         <div class="pr-slide pr-dark" role="group" aria-roledescription="slide" aria-label="2 dari 3">
@@ -1173,7 +1174,7 @@ body.ovl-open{overflow:hidden}
 <div id="profil" class="app-shell" hidden>
   <header class="app-head">
     <div class="in">
-      <a href="#top" class="brand" aria-label="KISI NIHON, ke halaman utama">
+      <a href="#b" class="brand" aria-label="KISI NIHON, ke beranda">
         <svg class="kn-mark" viewBox="0 0 64 84" aria-hidden="true"><use href="#logo-on-dark"/></svg>
         <svg class="kn-wm" viewBox="0 0 4221 1652" aria-hidden="true"><use href="#logo-wm2"/></svg>
       </a>
@@ -1275,7 +1276,7 @@ body.ovl-open{overflow:hidden}
 <div id="paket" class="app-shell" hidden>
   <header class="app-head">
     <div class="in">
-      <a href="#top" class="brand" aria-label="KISI NIHON, ke halaman utama">
+      <a href="#b" class="brand" aria-label="KISI NIHON, ke beranda">
         <svg class="kn-mark" viewBox="0 0 64 84" aria-hidden="true"><use href="#logo-on-dark"/></svg>
         <svg class="kn-wm" viewBox="0 0 4221 1652" aria-hidden="true"><use href="#logo-wm2"/></svg>
       </a>
@@ -1393,9 +1394,9 @@ body.ovl-open{overflow:hidden}
         <h3>3. Isi latihan</h3>
         <p>Semua soal, pembahasan, dan kosakata disusun sendiri oleh Tim KISI NIHON sebagai bahan latihan. Soal ini bukan soal ujian resmi dan tidak diambil dari ujian sungguhan. Isi latihan masih bisa mengandung kekeliruan. Laporkan lewat menu Saran dan masukan di Profil. Isi situs tidak boleh disalin atau dijual ulang tanpa izin tertulis.</p>
         <h3>4. Versi uji coba</h3>
-        <p>Situs ini masih versi uji coba. Login dengan Google sudah aktif, pembayaran belum aktif. Fitur dan isi dapat berubah sewaktu-waktu.</p>
+        <p>Situs ini masih versi uji coba. Login dengan Google dan pembayaran QRIS sudah aktif. Fitur dan isi dapat berubah sewaktu-waktu.</p>
         <h3>5. Pembelian Paket Materi (nanti)</h3>
-        <p>Harga sekali bayar dengan akses selamanya: JFT-Basic A2 Rp35.000, 1 bidang SSW Rp40.000, Paket JFT + 1 bidang SSW Rp60.000, Paket 2 bidang SSW Rp70.000. Cara bayar dan ketentuan pengembalian dana ([KETENTUAN PENGEMBALIAN DANA]) diumumkan di halaman ini sebelum pembelian dibuka.</p>
+        <p>Harga sekali bayar dengan akses selamanya: JFT-Basic A2 Rp35.000, 1 bidang SSW Rp40.000, Paket JFT + 1 bidang SSW Rp60.000, Paket 2 bidang SSW Rp70.000. Pembayaran lewat QRIS. Ketentuan pengembalian dana sedang disusun dan akan diumumkan di halaman ini.</p>
         <h3>5a. Aturan akun dan pemblokiran</h3>
         <p>Satu akun hanya untuk satu orang dan satu perangkat pada satu waktu. Berbagi akun, menyalin atau menyebarkan materi, menguras isi situs secara otomatis, dan menyalahgunakan formulir Saran dan masukan adalah pelanggaran. Pelanggaran pertama mendapat peringatan di akunmu; pelanggaran berikutnya membuat akun diblokir. Kalau merasa keliru, hubungi Tim KISI NIHON untuk peninjauan ulang.</p>
       </div>
@@ -1439,7 +1440,7 @@ body.ovl-open{overflow:hidden}
           <li data-kredit="chichi-zoo.webp">Chichi, soal 11: "Detroit Zoo Giraffe Encounter.jpg", Dave Hogg, CC BY 2.0, Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Detroit_Zoo_Giraffe_Encounter.jpg); dikecilkan dan dikompres.</li>
         </ul>
         <h3>13. Keberatan atas gambar</h3>
-        <p>Kalau kamu pemilik sebuah gambar dan keberatan, hubungi Tim KISI NIHON lewat formulir Saran dan masukan di menu Profil (pilih jenis Lainnya, sebut soal dan gambarnya). Gambar itu kami tarik dari situs dalam 24 jam sejak laporan diterima, lalu kami periksa. Bagian ini masih draf dan PERLU DICEK ahli hukum.</p>
+        <p>Kalau kamu pemilik sebuah gambar dan keberatan, hubungi Tim KISI NIHON lewat formulir Saran dan masukan di menu Profil (pilih jenis Lainnya, sebut soal dan gambarnya). Gambar itu kami tarik dari situs dalam 24 jam sejak laporan diterima, lalu kami periksa.</p>
       </div>
     </section>
 
@@ -1480,7 +1481,7 @@ body.ovl-open{overflow:hidden}
       </div>
       <p class="pf-note">Nama dan email diambil dari akun Google-mu.</p>
       <h3 class="pf-sub">Untuk lembar hasil (opsional)</h3>
-      <p class="pf-note">Dipakai di lembar hasil Simulasi JFT. Disimpan di perangkat ini saja.</p>
+      <p class="pf-note">Dipakai di lembar hasil Simulasi JFT. Disimpan di perangkat ini dan, saat kamu masuk, di akunmu dalam bentuk terenkripsi.</p>
       <div class="panel pf-list">
         <div class="pf-row pf-ro"><span class="pf-k">Nama sesuai paspor</span><span class="pf-v" id="pf-c-nama"><span class="pill">Opsional</span></span></div>
         <div class="pf-row pf-ro"><span class="pf-k">Kewarganegaraan</span><span class="pf-v" id="pf-c-negara"><span class="pill">Opsional</span></span></div>
@@ -1618,7 +1619,7 @@ body.ovl-open{overflow:hidden}
     <section class="page-title">
       <span class="kicker">Akun KISI NIHON</span>
       <h1>Masuk ke KISI NIHON</h1>
-      <p class="au-gate" id="au-gate" role="status" hidden>Buat akun gratis dulu, ya. Setelah itu semua latihan langsung terbuka.</p>
+      <p class="au-gate" id="au-gate" role="status" hidden>Masuk dulu, ya. Gratis, dan setelah itu kamu langsung lanjut ke halaman tadi.</p>
       <p>Masuk biar progres latihanmu tersimpan.</p>
     </section>
 
@@ -1645,7 +1646,7 @@ body.ovl-open{overflow:hidden}
 <div id="latihan" class="app-shell" hidden>
   <header class="app-head">
     <div class="in">
-      <a href="#top" class="brand" aria-label="KISI NIHON, ke halaman utama">
+      <a href="#b" class="brand" aria-label="KISI NIHON, ke beranda">
         <svg class="kn-mark" viewBox="0 0 64 84" aria-hidden="true"><use href="#logo-on-dark"/></svg>
         <svg class="kn-wm" viewBox="0 0 4221 1652" aria-hidden="true"><use href="#logo-wm2"/></svg>
       </a>
@@ -1723,7 +1724,7 @@ body.ovl-open{overflow:hidden}
 <div id="modul" class="app-shell" hidden>
   <header class="app-head">
     <div class="in">
-      <a href="#top" class="brand" aria-label="KISI NIHON, ke halaman utama">
+      <a href="#b" class="brand" aria-label="KISI NIHON, ke beranda">
         <svg class="kn-mark" viewBox="0 0 64 84" aria-hidden="true"><use href="#logo-on-dark"/></svg>
         <svg class="kn-wm" viewBox="0 0 4221 1652" aria-hidden="true"><use href="#logo-wm2"/></svg>
       </a>
@@ -2031,6 +2032,20 @@ body.ovl-open{overflow:hidden}
   function auIn(){ return window.kisiSesi ? (window.KISI_PROTOTIPE || kisiAkun.punyaToken()) && kisiSesi.ok() : false; }
   function auSet(on){ if (window.kisiSesi){ if (on) kisiSesi.on(); else kisiSesi.off(); } }
   var auGated = false;
+  /* Tujuan setelah masuk (alur): halaman terkunci yang dibuka sebelum masuk (mis. #p dari "Lihat paket", atau x/?d=1 dari Demo)
+     diingat di sessionStorage, lalu dibuka lagi setelah masuk, bukan selalu Beranda. Hanya alamat dari daftar AU_LOCK
+     atau x/ (Simulasi) yang diterima. Tujuan lama dibuang bila pengguna pergi ke halaman lain tanpa masuk. */
+  var AU_TUJUAN = 'kisi-tujuan';
+  function tujuanAda(){ try { return !!sessionStorage.getItem(AU_TUJUAN); } catch(e){ return false; } }
+  function tujuanSimpan(t){ try { sessionStorage.setItem(AU_TUJUAN, t); } catch(e){} }
+  function tujuanHapus(){ try { sessionStorage.removeItem(AU_TUJUAN); } catch(e){} }
+  function tujuanBuka(){
+    var t = null; try { t = sessionStorage.getItem(AU_TUJUAN); } catch(e){}
+    tujuanHapus();
+    if (t && AU_LOCK.indexOf(t) >= 0 && t !== '#b'){ if (location.hash === t) route(); else location.hash = t; return true; }
+    if (t && /^x\/(\?[A-Za-z0-9=&._-]*)?$/.test(t)){ location.href = t; return true; }
+    return false;
+  }
   /* landing bagi yang sudah masuk: ajakan Daftar/Masuk menjadi "Buka aplikasi"; kembali seperti semula bila sudah keluar */
   function lpPaint(){
     var masuk = auIn();
@@ -2049,8 +2064,8 @@ body.ovl-open{overflow:hidden}
     lpPaint();
     var h = location.hash;
     if (AU_LAMA[h]){ h = AU_LAMA[h]; history.replaceState(null, '', h); }
-    if (AU_LOCK.indexOf(h) >= 0 && !auIn()){ auGated = true; history.replaceState(null, '', '#daftar'); h = '#daftar'; }
-    else if (h !== '#daftar' && h !== '#masuk') auGated = false;
+    if (AU_LOCK.indexOf(h) >= 0 && !auIn()){ if (h !== '#b' && !tujuanAda()) tujuanSimpan(h); auGated = true; history.replaceState(null, '', '#daftar'); h = '#daftar'; }
+    else if (h !== '#daftar' && h !== '#masuk'){ auGated = false; tujuanHapus(); }
     var gate = document.getElementById('au-gate'); if (gate) gate.hidden = !auGated;
     var view = h === '#b' ? 'beranda' : h === '#l' ? 'hub' : h === '#s' ? 'latihan' : (h === '#masuk' || h === '#daftar') ? 'masuk' : h === '#u' ? 'profil' : h === '#e' ? 'ubah' : (h === '#syarat' || h === '#kredit') ? 'syarat' : h === '#p' ? 'paket' : h === '#m' ? 'modul' : h === '#mg' ? 'modulgh' : h === '#mb' ? 'modulbaca' : h === '#rp' ? 'riwayatbayar' : h === '#no' ? 'notifhalaman' : 'landing';
     if (view === curView){ if (h === '#kredit'){ var kr = document.getElementById('kredit'); if (kr) kr.scrollIntoView(); } return; }
@@ -2082,7 +2097,7 @@ body.ovl-open{overflow:hidden}
   if (!window.KISI_PROTOTIPE) auNote.hidden = true;
   function auGalat(t){ auErr.textContent = (window.KN ? KN.t(t) : t); auErr.hidden = false; }
   document.getElementById('au-google').addEventListener('click', function(){
-    if (window.KISI_PROTOTIPE){ auSet(true); auGated = false; location.hash = '#b'; return; }
+    if (window.KISI_PROTOTIPE){ auSet(true); auGated = false; if (!tujuanBuka()) location.hash = '#b'; return; }
     auErr.hidden = true;
     kisiAkun.google().catch(function(){ auGalat('Belum bisa masuk dengan Google. Cek koneksimu, lalu coba lagi.'); });
   });
@@ -2204,6 +2219,7 @@ body.ovl-open{overflow:hidden}
         document.getElementById('pg-ok').focus();
       });
       kisiAkun.sinkron(r.uid).then(function(){ pfPaint(); akPaint(); streakPaint(); try { vkQuotaPaint(); vkHub.refresh(); pfProgres(); } catch(e){} });
+      if (tujuanBuka()) return;
       if (location.hash === '' || location.hash === '#masuk' || location.hash === '#daftar') location.hash = '#b';
       else route();
     } else {
@@ -3162,7 +3178,8 @@ body.ovl-open{overflow:hidden}
       $('exp').innerHTML = '<p class="vk-ew"><b lang="ja">' + (cur.k ? '<ruby>'+esc(cur.kf)+'<rt>'+esc(cur.rf)+'</rt></ruby>' : esc(cur.rf)) + '</b>'
         + '<span class="vk-em" data-no-i18n>= ' + esc(cur.m) + '</span><span class="pill">' + vkLvl(cur) + '</span></p>'
         + '<div class="vk-tips"></div>'
-        + (ok ? '' : '<p class="vk-again">Kata ini akan muncul lagi beberapa soal lagi.</p>');
+        + (ok ? '' : '<p class="vk-again">Kata ini akan muncul lagi beberapa soal lagi.</p>')
+        + (pfx === 'hv' && !auIn() ? '<a href="#daftar" class="vk-sign">' + esc(window.KN ? KN.t('Daftar gratis biar progresmu tersimpan') : 'Daftar gratis biar progresmu tersimpan') + ' →</a>' : '');
       $('exp').hidden = false;
       $('card').classList.add('answered'); if (pfx === 'vk') $('next').textContent = 'Soal berikutnya →';
       var shown = cur;
