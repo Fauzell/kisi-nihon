@@ -359,13 +359,12 @@ footer{background:var(--kisi) var(--dark)}
 .vk-opt:hover:not(:disabled){border-color:var(--ink)}
 .vk-opt .n{flex:none;width:16px;font-size:13px;color:var(--muted)}
 .vk-opt .jp{font-family:var(--f-q);font-size:15px;line-height:1.7}
-.vk-opt.right{background:var(--good-bg);border-color:var(--good)}
+/* kartu kosakata tanpa warna hijau/merah (12 Des 2026, permintaan pemilik): benar/salah ditandai pena saja (lingkaran dan coret) */
 /* umpan balik sentuh di halaman aplikasi: elemen yang ditekan sedikit mengecil (0,1 detik) */
 @media (prefers-reduced-motion: no-preference){
   .app .tile,.app .vk-item,.app .pf-row,.app .tab,.vk-opt,.vk-next,.more-btn,.prem-btn,.vk-lock-btn,.btn{transition:transform .1s ease-out}
   .app .tile:active,.app button.vk-item:active,.app a.vk-item:active,.app button.pf-row:active,.app .tab:active,.vk-opt:not(:disabled):active,.vk-next:active,.more-btn:active,.prem-btn:active,.vk-lock-btn:active,.btn:active{transform:scale(.97)}
 }
-.vk-opt.wrong{background:var(--bad-bg);border-color:var(--bad)}
 /* coretan pena merah di huruf pilihan (lihat penTanda): digambar sekali saat jawaban dinilai */
 .vk-opt .n,.opt .key{position:relative}
 .pen-mark{position:absolute;left:50%;top:50%;width:40px;height:40px;transform:translate(-50%,-50%) rotate(-6deg);pointer-events:none}
