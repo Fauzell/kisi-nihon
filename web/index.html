@@ -1392,7 +1392,7 @@ body.ovl-open{overflow:hidden}
         <b class="pk-now" aria-label="Rp70.000"><span class="rp" aria-hidden="true">Rp</span><span aria-hidden="true">70</span><span class="rb" aria-hidden="true">.000</span></b>
         <span class="pk-save">Hemat Rp10.000</span>
       </div>
-      <button type="button" class="prem-btn" data-beli="2 bidang SSW: utama dan cadangan" data-harga="Rp70.000" data-kode="paket2">Beli paket</button>
+      <button type="button" class="prem-btn" data-beli="2 bidang SSW: utama dan cadangan" data-harga="Rp70.000" data-kode="paket2:{b}-{b2}" data-bidang="2">Beli paket</button>
     </section>
     </div>
 
@@ -1968,7 +1968,8 @@ body.ovl-open{overflow:hidden}
       <div class="panel pf-list">
         <div class="pf-row pf-ro"><span class="pf-k" id="ck-nama" data-no-i18n></span><span class="pf-v" id="ck-harga" data-no-i18n></span></div>
         <!-- reset gaya native <select> sengaja inline (sekali pakai, bukan angka token): biar nyatu dengan .pf-v -->
-        <div class="pf-row" id="ck-bidang-row" hidden><span class="pf-k">Pilih bidang SSW</span><select class="pf-v pk-v" id="ck-bidang" style="border:0;background:none;font:inherit;color:inherit"><option value="koukuu">Penerbangan</option><option value="jidousha">Perawatan Mobil</option><option value="chikusan">Peternakan</option><option value="shukuhaku">Akomodasi</option><option value="nogyo">Pertanian</option><option value="inshoku">Pengolahan Makanan</option><option value="truk">Angkutan Truk</option><option value="kaigo">Perawatan Lansia</option><option value="manufaktur">Manufaktur</option></select></div>
+        <div class="pf-row" id="ck-bidang-row" hidden><span class="pf-k" id="ck-b1-satu">Pilih bidang SSW</span><span class="pf-k" id="ck-b1-dua" hidden>Bidang utama</span><select class="pf-v pk-v" id="ck-bidang" style="border:0;background:none;font:inherit;color:inherit"><option value="koukuu">Penerbangan</option><option value="jidousha">Perawatan Mobil</option><option value="chikusan">Peternakan</option><option value="shukuhaku">Akomodasi</option><option value="nogyo">Pertanian</option><option value="inshoku">Pengolahan Makanan</option><option value="truk">Angkutan Truk</option><option value="kaigo">Perawatan Lansia</option><option value="manufaktur">Manufaktur</option></select></div>
+        <div class="pf-row" id="ck-bidang2-row" hidden><span class="pf-k">Bidang cadangan</span><select class="pf-v pk-v" id="ck-bidang2" style="border:0;background:none;font:inherit;color:inherit"><option value="koukuu">Penerbangan</option><option value="jidousha">Perawatan Mobil</option><option value="chikusan">Peternakan</option><option value="shukuhaku">Akomodasi</option><option value="nogyo">Pertanian</option><option value="inshoku">Pengolahan Makanan</option><option value="truk">Angkutan Truk</option><option value="kaigo">Perawatan Lansia</option><option value="manufaktur">Manufaktur</option></select></div>
       </div>
       <p class="ovl-note">Sekali bayar, akses selamanya. Tidak ada biaya berulang.</p>
       <p class="ovl-note ck-err" id="ck-err1" hidden></p>
@@ -2348,6 +2349,12 @@ body.ovl-open{overflow:hidden}
   /* Riwayat pembayaran (2 Des 2026, permintaan pemilik "tiap user berhak lihat apa yg dibayar"),
      halaman tersendiri #rp (lihat komentar HTML di atas markup #riwayatbayar untuk UI/UX laws yang dipakai). */
   var PF_KODE_NAMA = { jft: 'JFT-Basic A2', 'ssw:koukuu': '1 bidang SSW: Penerbangan', 'ssw:jidousha': '1 bidang SSW: Perawatan Mobil', 'ssw:chikusan': '1 bidang SSW: Peternakan', 'ssw:shukuhaku': '1 bidang SSW: Akomodasi', 'ssw:nogyo': '1 bidang SSW: Pertanian', 'ssw:inshoku': '1 bidang SSW: Pengolahan Makanan', 'paket1:inshoku': 'JFT + 1 bidang SSW: Pengolahan Makanan', 'ssw:truk': '1 bidang SSW: Angkutan Truk', 'paket1:truk': 'JFT + 1 bidang SSW: Angkutan Truk', 'ssw:kaigo': '1 bidang SSW: Perawatan Lansia', 'paket1:kaigo': 'JFT + 1 bidang SSW: Perawatan Lansia', 'ssw:manufaktur': '1 bidang SSW: Manufaktur', 'paket1:manufaktur': 'JFT + 1 bidang SSW: Manufaktur', 'paket1:koukuu': 'JFT + 1 bidang SSW: Penerbangan', 'paket1:jidousha': 'JFT + 1 bidang SSW: Perawatan Mobil', 'paket1:chikusan': 'JFT + 1 bidang SSW: Peternakan', 'paket1:shukuhaku': 'JFT + 1 bidang SSW: Akomodasi', 'paket1:nogyo': 'JFT + 1 bidang SSW: Pertanian', paket2: '2 bidang SSW' };
+  /* nama Paket 2 per pasangan bidang (paket2:<a>-<b>, urutan = PF_BIDANG), sama dengan paket_harga di supabase/pembayaran.sql */
+  (function(){
+    var PF_BIDANG = [['koukuu','Penerbangan'],['jidousha','Perawatan Mobil'],['chikusan','Peternakan'],['shukuhaku','Akomodasi'],['nogyo','Pertanian'],['inshoku','Pengolahan Makanan'],['truk','Angkutan Truk'],['kaigo','Perawatan Lansia'],['manufaktur','Manufaktur']];
+    for (var i = 0; i < PF_BIDANG.length; i++) for (var j = i + 1; j < PF_BIDANG.length; j++)
+      PF_KODE_NAMA['paket2:' + PF_BIDANG[i][0] + '-' + PF_BIDANG[j][0]] = '2 bidang SSW: ' + PF_BIDANG[i][1] + ' dan ' + PF_BIDANG[j][1];
+  })();
   var PF_STATUS_NAMA = { paid: 'Lunas', pending: 'Menunggu', expired: 'Kedaluwarsa', gagal: 'Gagal' };
   var PF_STATUS_KELAS = { paid: 'good', pending: 'acc', expired: 'bad', gagal: 'bad' };
   function pfBayarCnt(){
@@ -2825,7 +2832,14 @@ body.ovl-open{overflow:hidden}
         document.getElementById('ck-nama').textContent = b.getAttribute('data-beli');
         document.getElementById('ck-harga').textContent = b.getAttribute('data-harga');
         document.getElementById('ck-harga2').textContent = b.getAttribute('data-harga');
-        document.getElementById('ck-bidang-row').hidden = !b.hasAttribute('data-bidang');
+        /* data-bidang="1": pilih 1 bidang SSW; "2": Paket 2, pilih bidang utama + cadangan (13 Des 2026: dulu Paket 2 selalu
+           memberi Penerbangan + Perawatan Mobil karena tombolnya tidak meminta pilihan) */
+        var nB = b.getAttribute('data-bidang');
+        document.getElementById('ck-bidang-row').hidden = !nB;
+        document.getElementById('ck-bidang2-row').hidden = nB !== '2';
+        document.getElementById('ck-b1-satu').hidden = nB === '2';
+        document.getElementById('ck-b1-dua').hidden = nB !== '2';
+        if (nB === '2'){ var s1 = document.getElementById('ck-bidang'), s2 = document.getElementById('ck-bidang2'); if (s2.value === s1.value) s2.selectedIndex = (s1.selectedIndex + 1) % s2.options.length; }
         p1.hidden = false; p2.hidden = true; ovl.hidden = false; document.body.classList.add('ovl-open');
         document.getElementById('ck-lanjut').focus({ preventScroll: true });
       });
@@ -2872,7 +2886,14 @@ body.ovl-open{overflow:hidden}
     }
     document.getElementById('ck-lanjut').addEventListener('click', function(){
       if (!window.kisiAkun || !kisiAkun.punyaToken()){ err1('Masuk dulu untuk membeli.'); return; }
-      var kode = kodeTpl.indexOf('{b}') >= 0 ? kodeTpl.replace('{b}', document.getElementById('ck-bidang').value) : kodeTpl;
+      var kode = kodeTpl;
+      if (kode.indexOf('{b2}') >= 0){
+        /* Paket 2: dua bidang berbeda; urutan di kode mengikuti urutan pilihan (kode sama dengan paket_harga di supabase/pembayaran.sql) */
+        var s1 = document.getElementById('ck-bidang'), s2 = document.getElementById('ck-bidang2');
+        if (s1.value === s2.value){ err1('Pilih dua bidang yang berbeda.'); return; }
+        var ab = s1.selectedIndex < s2.selectedIndex ? [s1.value, s2.value] : [s2.value, s1.value];
+        kode = kode.replace('{b}', ab[0]).replace('{b2}', ab[1]);
+      } else if (kode.indexOf('{b}') >= 0) kode = kode.replace('{b}', document.getElementById('ck-bidang').value);
       p1.hidden = true; p2.hidden = false;
       document.getElementById('ck-qr-img').hidden = true; document.getElementById('ck-qr-dl').hidden = true; document.getElementById('ck-total-row').hidden = true;
       document.getElementById('ck-status').textContent = T('Menyiapkan pembayaran...');

@@ -42,6 +42,20 @@ insert into public.paket_harga (kode, produk, harga, nama) values
   ('paket2', array['ssw:koukuu','ssw:jidousha'], 70000, '2 bidang SSW: Penerbangan dan Perawatan Mobil')
 on conflict (kode) do update set produk = excluded.produk, harga = excluded.harga, nama = excluded.nama;
 
+-- Paket 2 per pasangan bidang (13 Des 2026). Dulu 'paket2' selalu memberi Penerbangan + Perawatan Mobil, karena
+-- tombolnya tidak meminta pilihan. Sekarang pembeli memilih bidang utama + cadangan, dan kodenya
+-- 'paket2:<a>-<b>' (urutan a lalu b mengikuti daftar di bawah, sama dengan PF_BIDANG di web/index.html; 36 pasangan).
+-- Baris 'paket2' lama tetap ada karena pesanan lama merujuknya; halaman tidak lagi mengirim kode itu.
+insert into public.paket_harga (kode, produk, harga, nama)
+select 'paket2:' || a.slug || '-' || b.slug, array['ssw:' || a.slug, 'ssw:' || b.slug], 70000,
+       '2 bidang SSW: ' || a.nama || ' dan ' || b.nama
+from (values (1,'koukuu','Penerbangan'),(2,'jidousha','Perawatan Mobil'),(3,'chikusan','Peternakan'),(4,'shukuhaku','Akomodasi'),
+             (5,'nogyo','Pertanian'),(6,'inshoku','Pengolahan Makanan'),(7,'truk','Angkutan Truk'),(8,'kaigo','Perawatan Lansia'),(9,'manufaktur','Manufaktur')) as a(i, slug, nama)
+join (values (1,'koukuu','Penerbangan'),(2,'jidousha','Perawatan Mobil'),(3,'chikusan','Peternakan'),(4,'shukuhaku','Akomodasi'),
+             (5,'nogyo','Pertanian'),(6,'inshoku','Pengolahan Makanan'),(7,'truk','Angkutan Truk'),(8,'kaigo','Perawatan Lansia'),(9,'manufaktur','Manufaktur')) as b(i, slug, nama)
+  on a.i < b.i
+on conflict (kode) do update set produk = excluded.produk, harga = excluded.harga, nama = excluded.nama;
+
 -- Pesanan: 1 baris per percobaan bayar. id = order_id kami sendiri; external_id = transactionId dari
 -- Casaku (dipakai webhook untuk mencari baris ini, karena webhook Casaku tidak mengirim order_id kami).
 -- Hanya Edge Function (service_role) yang insert/update; pemilik akun hanya boleh membaca pesanannya sendiri.
