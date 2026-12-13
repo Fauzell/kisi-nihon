@@ -76,7 +76,7 @@ Jangan menganggap izin mengerjakan kode sebagai izin menerbitkan perubahan ke pr
 - `tools/build.mjs` menghapus `dist/` sebelum membangun ulang.
 - Uji hasil build di `dist/`, bukan hanya di `web/`.
 - Jalankan pengujian yang tersedia. Jangan mengklaim pengujian berhasil jika belum dijalankan.
-- Perhatikan perbedaan lingkungan lokal Termux dan lingkungan Netlify.
+- Perhatikan perbedaan lingkungan lokal Termux dan VPS (nginx, `deploy/vps/`).
 - Jangan menambahkan dependensi baru tanpa alasan yang jelas.
 
 ## 8. Alur perubahan

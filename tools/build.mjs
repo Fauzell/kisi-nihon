@@ -1,4 +1,4 @@
-/* KISI NIHON · build untuk deploy (Netlify menjalankan `npm run build`, lalu menayangkan dist/).
+/* KISI NIHON · build untuk deploy (deploy/vps/deploy.sh menjalankan `npm run build`, lalu menayangkan dist/).
    Folder web/ tetap jadi sumber yang dibaca dan diedit. Build ini:
    1. Menyalin web/ ke dist/.
    2. Menyandikan data soal (x/data/*.json → *.dat) dan data kosakata (assets/kosakata-*.js).
@@ -96,7 +96,7 @@ for (const f of walk(OUT).filter((f) => f.endsWith('.js') && !f.includes(path.se
 
 /* 3b + 4. HTML: skrip di dalam halaman diacak lalu DIPINDAH ke file terpisah
    (assets/halaman-<hash>.js), supaya CSP bisa melarang semua skrip sisipan (tanpa 'unsafe-inline').
-   Nama file memakai hash isi, jadi aman di-cache lama (lihat netlify.toml). Buang komentar HTML. */
+   Nama file memakai hash isi, jadi aman di-cache lama (lihat deploy/vps/nginx-kisinihon.conf). Buang komentar HTML. */
 for (const f of walk(OUT).filter((f) => f.endsWith('.html'))) {
   let h = fs.readFileSync(f, 'utf8');
   h = h.replace(/<script>([\s\S]*?)<\/script>/g, (m, code) => {

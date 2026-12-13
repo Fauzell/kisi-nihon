@@ -1,5 +1,5 @@
 /* KISI NIHON · tes data dan konfigurasi (Node murni, tanpa dependensi). Jalankan: npm run tes
-   Memeriksa: paket soal (indeks, jumlah, kunci jawaban, pembahasan, gambar), CSP Netlify = CSP VPS,
+   Memeriksa: paket soal (indeks, jumlah, kunci jawaban, pembahasan, gambar), header keamanan VPS,
    tidak ada skrip/atribut sisipan di HTML. Keluar dengan kode 1 bila ada yang salah. */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -61,11 +61,18 @@ if (fs.existsSync(path.join(DATA, 'img'))) for (const f of fs.readdirSync(path.j
 const idx = baca('web/index.html');
 for (const g of dipakai) if (!/^nogyo-\d+-/.test(g) && !/^jidousha-/.test(g) && !/^inshoku-hiyari-/.test(g) && !/^inshoku-5s-/.test(g) && !/^(soba|shatsu|jimushitsu|kawaii)-/.test(g)) cek(idx.includes(`data-kredit="${g}"`), `${g}: tidak ada di daftar Gambar dan hak cipta (web/index.html, data-kredit)`);
 
-/* 2. CSP Netlify = CSP VPS */
-const csp = (t, re) => (t.match(re) || [])[1];
-const cn = csp(baca('netlify.toml'), /Content-Security-Policy\s*=\s*"([^"]+)"/);
-const cv = csp(baca('deploy/vps/kisi-headers.conf'), /Content-Security-Policy\s+"([^"]+)"/);
-cek(cn && cv && cn === cv, 'CSP di netlify.toml berbeda dari deploy/vps/kisi-headers.conf');
+/* 2. header VPS (deploy/vps/): CSP ketat ada, dan tiap location yang menambah header ikut memuat header keamanan
+   (add_header di dalam location mengganti semua add_header dari luar, jadi yang lupa include kehilangan CSP) */
+{
+  const { situs } = await import('./lib/nginx-header.mjs');
+  const { lokasi } = situs();
+  const csp = (baca('deploy/vps/kisi-headers.conf').match(/Content-Security-Policy\s+"([^"]+)"/) || [])[1] || '';
+  const skrip = (csp.match(/script-src([^;]*)/) || [])[1] || '';
+  cek(csp.includes("default-src 'none'"), "deploy/vps/kisi-headers.conf: CSP tanpa default-src 'none'");
+  cek(skrip.trim() === "'self'", `deploy/vps/kisi-headers.conf: script-src harus 'self' saja (sekarang:${skrip})`);
+  for (const l of lokasi) if (!l.status) cek(l.header['Content-Security-Policy'] === csp, `deploy/vps/nginx-kisinihon.conf: location ${l.jenis} ${l.pola} tidak memuat header keamanan (include snippets/kisi-umum.conf atau kisi-headers.conf)`);
+  cek(lokasi.length > 5, 'deploy/vps/nginx-kisinihon.conf: blok location tidak terbaca');
+}
 
 /* 3. HTML: tanpa atribut on*= dan tanpa skrip sisipan (build juga menolak ini; di sini lebih cepat) */
 for (const f of ['web/index.html', 'web/x/index.html', 'web/404.html']) {
