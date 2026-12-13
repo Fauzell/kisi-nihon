@@ -3,6 +3,8 @@
    Masukan: konten/truk/kata/kerja-sumber.txt (kanji|bacaan|kelompok|arti|kunci) dan benda-sumber.txt (bacaan|kanji|arti|kunci).
    Keluaran: kerja.txt dan benda.txt (format tools/kata-jft.mjs). Pakai: node tools/truk-kata.mjs <sumber1.md> <sumber2.md> */
 import fs from 'node:fs';
+/* pengaman: tanpa buku sumber, semua kata dianggap tidak muncul dan daftar konten/truk/kata/*.txt akan tertimpa kosong */
+if (process.argv.length < 3) { console.error('Butuh berkas buku sumber (.md). Pakai: node tools/truk-kata.mjs <buku.md> [...]. Tidak ada yang diubah.'); process.exit(1); }
 const nf = (t) => t.normalize('NFKC').toLowerCase().replace(/<br>|\s+|`/g, '');
 const md = process.argv.slice(2).map((f) => nf(fs.readFileSync(f, 'utf8'))).join('\n');
 const cnt = (k) => md.split(nf(k)).length - 1;

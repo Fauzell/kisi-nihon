@@ -1,4 +1,5 @@
 # bacaan|kanji (boleh kosong)|arti. Daftar kata dari Minna no Nihongo I-II; bacaan dan arti ditulis sendiri. PERLU DICEK.
+# Baris berawalan "#tidak-di-sumber" = kata yang tidak lolos cek buku sumber saat kosakata-jft-kata.js dibuat (3 Des 2026), jadi tidak tayang. Hapus tandanya bila kata itu memang mau ditayangkan.
 わたし|私|saya
 あなた||Anda; kamu
 かれ|彼|dia (laki-laki); pacar
@@ -32,8 +33,8 @@
 けんきゅうしゃ|研究者|peneliti
 エンジニア||insinyur
 かんごし|看護師|perawat
-うんてんしゅ|運転手|sopir
-てんいん|店員|pegawai toko
+#tidak-di-sumber うんてんしゅ|運転手|sopir
+#tidak-di-sumber てんいん|店員|pegawai toko
 かいしゃ|会社|perusahaan
 じむしょ|事務所|kantor
 しごと|仕事|pekerjaan
@@ -77,8 +78,8 @@
 まど|窓|jendela
 ドア||pintu
 かべ|壁|dinding
-ゆか|床|lantai
-てんじょう|天井|langit-langit
+#tidak-di-sumber ゆか|床|lantai
+#tidak-di-sumber てんじょう|天井|langit-langit
 でんわ|電話|telepon
 けいたいでんわ|携帯電話|ponsel
 テレビ||televisi
@@ -113,8 +114,8 @@
 てちょう|手帳|buku agenda
 めいし|名刺|kartu nama
 えんぴつ|鉛筆|pensil
-ボールペン||bolpoin
-シャープペンシル||pensil mekanik
+#tidak-di-sumber ボールペン||bolpoin
+#tidak-di-sumber シャープペンシル||pensil mekanik
 けしゴム|消しゴム|penghapus
 はさみ||gunting
 のり||lem
@@ -138,13 +139,13 @@
 サッカー||sepak bola
 やきゅう|野球|bisbol
 テニス||tenis
-すいえい|水泳|renang
+#tidak-di-sumber すいえい|水泳|renang
 りょこう|旅行|perjalanan; wisata
 さんぽ|散歩|jalan-jalan
 かいもの|買い物|belanja
 しゅくだい|宿題|pekerjaan rumah
 しけん|試験|ujian
-テスト||tes
+#tidak-di-sumber テスト||tes
 レポート||laporan
 しつもん|質問|pertanyaan
 こたえ|答え|jawaban
@@ -159,8 +160,8 @@
 ようじ|用事|urusan
 やすみ|休み|libur; istirahat
 ひるやすみ|昼休み|istirahat siang
-なつやすみ|夏休み|libur musim panas
-ゴールデンウイーク||Golden Week
+#tidak-di-sumber なつやすみ|夏休み|libur musim panas
+#tidak-di-sumber ゴールデンウイーク||Golden Week
 きょう|今日|hari ini
 きのう|昨日|kemarin
 あした|明日|besok
@@ -193,7 +194,7 @@
 どようび|土曜日|hari Sabtu
 にちようび|日曜日|hari Minggu
 しゅうまつ|週末|akhir pekan
-たんじょうび|誕生日|ulang tahun
+#tidak-di-sumber たんじょうび|誕生日|ulang tahun
 じかん|時間|waktu; jam
 ばんごう|番号|nomor
 でんわばんごう|電話番号|nomor telepon
@@ -240,7 +241,7 @@
 さとう|砂糖|gula
 しょうゆ||kecap asin
 こめ|米|beras
-おべんとう|お弁当|bekal makan
+#tidak-di-sumber おべんとう|お弁当|bekal makan
 でんしゃ|電車|kereta listrik
 ちかてつ|地下鉄|kereta bawah tanah
 しんかんせん|新幹線|Shinkansen
@@ -250,7 +251,7 @@
 ふね|船|kapal
 くるま|車|mobil
 じてんしゃ|自転車|sepeda
-バイク||sepeda motor
+#tidak-di-sumber バイク||sepeda motor
 みち|道|jalan
 しんごう|信号|lampu lalu lintas
 はし|橋|jembatan
@@ -293,7 +294,7 @@
 くすり|薬|obat
 びょうき|病気|penyakit
 けが||luka
-いのち|命|nyawa
+#tidak-di-sumber いのち|命|nyawa
 いろ|色|warna
 あか|赤|merah
 あお|青|biru
@@ -314,7 +315,7 @@
 したぎ|下着|pakaian dalam
 せっけん||sabun
 タオル||handuk
-はみがき|歯磨き|pasta gigi
+#tidak-di-sumber はみがき|歯磨き|pasta gigi
 かがみ|鏡|cermin
 ひきだし|引き出し|laci
 ふくろ|袋|kantong
@@ -327,7 +328,7 @@
 スプーン||sendok
 フォーク||garpu
 ナイフ||pisau (meja)
-ほうちょう|包丁|pisau dapur
+#tidak-di-sumber ほうちょう|包丁|pisau dapur
 なべ|鍋|panci
 おかね|お金|uang
 おつり|お釣り|uang kembalian
@@ -335,9 +336,9 @@
 ねだん|値段|harga
 きゅうりょう|給料|gaji
 ボーナス||bonus
-ぜいきん|税金|pajak
+#tidak-di-sumber ぜいきん|税金|pajak
 りょうきん|料金|biaya; tarif
-たからくじ|宝くじ|lotre
+#tidak-di-sumber たからくじ|宝くじ|lotre
 ちず|地図|peta
 しゅと|首都|ibu kota
 せかい|世界|dunia
@@ -347,7 +348,7 @@
 ぶんか|文化|budaya
 れきし|歴史|sejarah
 かがく|科学|sains
-ぎじゅつ|技術|teknologi
+#tidak-di-sumber ぎじゅつ|技術|teknologi
 きかい|機械|mesin
 こうじょう|工場|pabrik
 せつび|設備|fasilitas
@@ -373,7 +374,7 @@
 うえ|上|atas
 した|下|bawah
 まえ|前|depan; sebelum
-うしろ|後ろ|belakang
+#tidak-di-sumber うしろ|後ろ|belakang
 みぎ|右|kanan
 ひだり|左|kiri
 よこ|横|samping
@@ -383,7 +384,7 @@
 まわり|周り|sekeliling
 むかし|昔|dahulu
 いま|今|sekarang
-さいしょ|最初|pertama; awal
+#tidak-di-sumber さいしょ|最初|pertama; awal
 おわり|終わり|akhir
 はじめ|初め|awal
 ばしょ|場所|tempat
@@ -406,7 +407,7 @@
 じこ|事故|kecelakaan
 かじ|火事|kebakaran
 じしん|地震|gempa bumi
-どろぼう|泥棒|pencuri
+#tidak-di-sumber どろぼう|泥棒|pencuri
 けいさつ|警察|polisi
 しょうぼうしょ|消防署|kantor pemadam kebakaran
 けんこう|健康|kesehatan
@@ -414,7 +415,7 @@
 ゆめ|夢|mimpi
 しゅみ|趣味|hobi
 アニメ||animasi Jepang
-まんが|漫画|komik
+#tidak-di-sumber まんが|漫画|komik
 ゲーム||permainan
 パーティー||pesta
 まつり|祭り|festival
@@ -427,6 +428,6 @@
 かぶき|歌舞伎|kabuki
 カラオケ||karaoke
 ハンカチ||saputangan
-とこや|床屋|tukang cukur
+#tidak-di-sumber とこや|床屋|tukang cukur
 びよういん|美容院|salon kecantikan
-せんたくや|洗濯屋|binatu
+#tidak-di-sumber せんたくや|洗濯屋|binatu

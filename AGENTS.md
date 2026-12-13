@@ -10,7 +10,7 @@ AI adalah alat bantu. Sumber kebenaran proyek adalah kode, data, dokumentasi, da
 
 Sebelum mengerjakan tugas:
 1. Baca `AGENTS.md`.
-2. Baca `CLAUDE.md` untuk identitas merek, keputusan pemilik, aturan desain, dan keputusan konten.
+2. Baca `CLAUDE.md` untuk identitas merek, keputusan pemilik, aturan desain, dan keputusan konten. Rincian folder, tugas, dan riwayat perubahan ada di `docs/aturan/`.
 3. Baca `ARCHITECTURE.md` untuk memahami sistem aktual.
 4. Baca `PROJECT_STATUS.md` untuk mengetahui kondisi dan pekerjaan terakhir.
 5. Baca dokumentasi khusus yang berkaitan dengan tugas.

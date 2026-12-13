@@ -1,4 +1,5 @@
 # kanji|bacaan|kelompok|arti  (bentuk kamus). Daftar kata dari Minna no Nihongo I-II; bacaan dan arti ditulis sendiri. PERLU DICEK.
+# Baris berawalan "#tidak-di-sumber" = kata yang tidak lolos cek buku sumber saat kosakata-jft-kata.js dibuat (3 Des 2026), jadi tidak tayang. Hapus tandanya bila kata itu memang mau ditayangkan.
 行く|いく|1|pergi
 来る|くる|3|datang
 帰る|かえる|1|pulang
@@ -193,7 +194,7 @@
 切れる|きれる|2|putus; habis
 落ちる|おちる|2|jatuh; gagal
 笑う|わらう|1|tertawa
-眠る|ねむる|1|tidur lelap
+#tidak-di-sumber 眠る|ねむる|1|tidur lelap
 泣く|なく|1|menangis
 渡す|わたす|1|menyerahkan
 届く|とどく|1|sampai; tiba
@@ -240,7 +241,7 @@
 足りる|たりる|2|cukup
 過ぎる|すぎる|2|melewati; terlalu
 遅れる|おくれる|2|terlambat
-間に合う|まにあう|1|sempat; tepat waktu
+#tidak-di-sumber 間に合う|まにあう|1|sempat; tepat waktu
 間違える|まちがえる|2|salah; keliru
 滑る|すべる|1|tergelincir
 倒れる|たおれる|2|roboh
@@ -258,9 +259,9 @@
 治る|なおる|1|sembuh
 直る|なおる|1|diperbaiki
 沸く|わく|1|mendidih
-生む|うむ|1|melahirkan
+#tidak-di-sumber 生む|うむ|1|melahirkan
 伺う|うかがう|1|berkunjung; bertanya (merendah)
-受け取る|うけとる|1|menerima
-引っ越す|ひっこす|1|pindah rumah
-持って行く|もっていく|1|membawa pergi
-連れて行く|つれていく|1|mengajak pergi
+#tidak-di-sumber 受け取る|うけとる|1|menerima
+#tidak-di-sumber 引っ越す|ひっこす|1|pindah rumah
+#tidak-di-sumber 持って行く|もっていく|1|membawa pergi
+#tidak-di-sumber 連れて行く|つれていく|1|mengajak pergi
