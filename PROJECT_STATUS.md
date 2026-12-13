@@ -8,7 +8,7 @@ Dokumen ini mencatat apa yang sudah diperiksa, apa yang belum diverifikasi, dan 
 
 ## 1. Ringkasan
 
-KISI NIHON saat ini memiliki implementasi website statis berbasis HTML, CSS, dan JavaScript, dengan proses build Node.js dan konfigurasi deploy Netlify.
+KISI NIHON saat ini memiliki implementasi website statis berbasis HTML, CSS, dan JavaScript, dengan proses build Node.js dan hosting di VPS (nginx, `deploy/vps/`).
 
 Repositori juga memiliki:
 - Sistem desain bersama.
@@ -51,7 +51,6 @@ Hasil pemeriksaan sebelumnya:
 - `npm ci`: berhasil.
 - Audit npm: tidak menemukan kerentanan.
 - Ada peringatan bahwa skrip `opencollective-postinstall` diblokir. Peringatan ini bukan bukti mesin obfuscator gagal dipasang.
-- Netlify dikonfigurasi menggunakan Node.js 22.
 - Build belum dinyatakan berhasil dalam audit ini.
 - Belum ada skrip `test`, `lint`, atau `check` di `package.json`.
 

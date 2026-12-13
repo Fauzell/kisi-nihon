@@ -105,7 +105,7 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 
 - Next.js + TypeScript, Tailwind CSS, shadcn/ui
 - PostgreSQL + Prisma, Supabase Auth dan Storage, hosting di Vercel
-- **Backend Tahap 2 (1 Des 2026, keputusan pemilik): Supabase Free** (proyek `lqhyfmqodilzpbnlbzro`, region Singapore; skema `supabase/schema.sql` sudah dipasang) + situs tetap di Netlify. **VPS Atlantic Server disiapkan tapi tidak dipakai dulu**: sudah aman (SSH key saja, UFW, fail2ban, update otomatis) dan berisi database PostgreSQL `kisi_nihon` rancangan GPT yang belum dipakai dan belum ada backup. Pembayaran ditunda sampai semuanya siap (keputusan pemilik); Supabase Free dijeda bila 1 minggu tidak dipakai, naikkan ke Pro sebelum situs dibuka umum.
+- **Backend Tahap 2 (1 Des 2026, keputusan pemilik): Supabase Free** (proyek `lqhyfmqodilzpbnlbzro`, region Singapore; skema `supabase/schema.sql` sudah dipasang) + situs tetap di Netlify (kemudian pindah ke VPS; Netlify tidak dipakai lagi dan `netlify.toml` dihapus 13 Des 2026). **VPS Atlantic Server disiapkan tapi tidak dipakai dulu**: sudah aman (SSH key saja, UFW, fail2ban, update otomatis) dan berisi database PostgreSQL `kisi_nihon` rancangan GPT yang belum dipakai dan belum ada backup. Pembayaran ditunda sampai semuanya siap (keputusan pemilik); Supabase Free dijeda bila 1 minggu tidak dipakai, naikkan ke Pro sebelum situs dibuka umum.
 - Bank soal diambil dari database, bukan disimpan di halaman
 - Saat ujian, kunci jawaban tidak boleh dikirim ke browser sebelum ujian selesai
 - Kerjakan bertahap: UI dulu, lalu database dan login, lalu mesin ujian
@@ -130,7 +130,7 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 - Data minimum: data sertifikat tetap opsional; pengguna bisa menghapus akun; data tidak aktif dihapus berkala.
 - Pembayaran lewat Midtrans/Xendit; data kartu/e-wallet tidak pernah disimpan di server sendiri.
 - Kebocoran data: beri tahu pengguna maks. 3×24 jam (UU PDP). Perbarui halaman Syarat dan privasi sebelum akun dibuka.
-- Pemilik tetap anonim: email khusus KISI NIHON untuk semua layanan, 2FA di GitHub/Netlify/SumoPod/Supabase, WHOIS privacy domain, commit memakai email noreply. Jangan menulis nama/kontak pribadi pemilik di repo atau situs.
+- Pemilik tetap anonim: email khusus KISI NIHON untuk semua layanan, 2FA di GitHub/SumoPod/Supabase, WHOIS privacy domain, commit memakai email noreply. Jangan menulis nama/kontak pribadi pemilik di repo atau situs.
 
 ## Yang masih perlu dikerjakan
 

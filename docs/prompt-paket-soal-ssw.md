@@ -44,7 +44,7 @@ TAHAP 3: SOAL BERGAMBAR, GAMBAR DIAMBIL DARI SUMBER
 TAHAP 4: TEKNIS
 - Pakai mesin Simulasi yang ada (web/x/app.js, data web/x/data/*.json, format {"n","s":[[{q,o,a,e,t,g,ga,gc,src}]]}). Field gambar g/ga/gc sudah didukung (qg() di app.js). Jangan bikin UI baru. Tampilan ujian ikut Simulasi JFT (kepala timer, kartu soal, laci nomor, tinjau jawaban, tanpa umpan benar/salah saat ujian), kecuali aturan resmi atau tampilan CBT yang saya lampirkan menyatakan lain.
 - Sesi, waktu, dan label bahasa fleksibel per paket sesuai Tahap 1. Paket JFT dan Demo tidak boleh berubah.
-- CSP sudah img-src 'self'. Bila diubah, netlify.toml dan deploy/vps/kisi-headers.conf harus sama.
+- CSP sudah img-src 'self'. Bila diubah, ubah di deploy/vps/kisi-headers.conf.
 - Paket masuk web/x/data/index.json dengan "bidang":"[kode]". Pintu masuk: satu baris bidang di halaman Latihan (VK_SSW_UJIAN di web/index.html), isi akses ssw:[kode].
 - Uji coba: [gratis | berbayar (tanpa "gratis" di index.json)]. Bila berbayar dan perlu dikunci server: tandai "srv":1 dan kirim ke soal_paket (tools/seed-soal.mjs, produk ssw:[kode]).
 - Teks antarmuka baru masuk KAMUS (ID/日本語/EN), gaya copywriting-apple.

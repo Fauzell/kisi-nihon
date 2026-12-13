@@ -30,7 +30,7 @@ Prinsip arsitektur:
 | Dashboard admin | Prototipe di `admin-prototipe/`; fungsi dan keamanannya belum diaudit menyeluruh |
 | Proses build | Node.js |
 | Hasil build | `dist/` |
-| Hosting dan konfigurasi deploy | Netlify |
+| Hosting dan konfigurasi deploy | VPS (nginx, `deploy/vps/`) |
 | Dependensi build | `javascript-obfuscator@4.1.1` |
 
 Tabel ini menggambarkan hasil audit repositori, bukan jaminan bahwa seluruh fitur produk telah selesai atau aktif di website publik.
@@ -46,7 +46,6 @@ kisi-nihon/
 ├── .gitignore
 ├── package.json
 ├── package-lock.json
-├── netlify.toml
 ├── admin-prototipe/
 ├── assets/
 ├── data/
@@ -97,22 +96,17 @@ Sumber halaman dan aset
       dist/
         |
         v
-      Netlify
+      VPS (nginx)
 ```
 
-Konfigurasi Netlify yang telah diperiksa:
-- Build command: `npm ci && npm run build`
-- Publish directory: `dist`
-- Node.js: versi 22 melalui `netlify.toml`
-- CSP dan header keamanan ditentukan di `netlify.toml`.
+Hosting di VPS (nginx), dijalankan `deploy/vps/deploy.sh` di server:
+- Build: `npm ci && npm run build`, lalu `dist/` disalin ke rilis baru.
+- CSP, header keamanan, cache, dan pengalihan `/jft/*` ditentukan di `deploy/vps/` (`kisi-headers.conf`, `kisi-umum.conf`, `nginx-kisinihon.conf`).
 
 Catatan:
-- Lingkungan Termux yang diperiksa menggunakan Node.js 26.13.1, sedangkan Netlify dikonfigurasi menggunakan Node.js 22.
-- Kesetaraan hasil build antara kedua lingkungan belum diverifikasi.
 - `tools/build.mjs` menghapus `dist/` sebelum membangun.
 - Jangan menyimpan sumber atau data permanen di `dist/`.
-- `npm run build` belum dinyatakan berhasil dalam audit ini.
-- `npm run serve` menggunakan konfigurasi Netlify untuk pengujian lokal.
+- `npm run serve` membaca header dari konfigurasi nginx di `deploy/vps/` untuk pengujian lokal.
 - Pengujian dengan server statis biasa tidak menggantikan pengujian header keamanan.
 
 ## 5. Pengolahan data dan konten
@@ -179,7 +173,7 @@ Jangan membuat sistem desain kedua tanpa keputusan pemilik.
 
 ### Sudah dikonfigurasi atau tersedia dalam kode
 
-- CSP ketat dan sejumlah header keamanan di Netlify.
+- CSP ketat dan sejumlah header keamanan di nginx VPS (`deploy/vps/`).
 - HTTPS dan HSTS melalui konfigurasi hosting.
 - Pengacakan JavaScript pada proses build.
 - Penyandian data tertentu di sisi klien.
