@@ -5,9 +5,8 @@
      "from", keadaan akhirnya = tampilan normal).
    - Satu momen utama: pembukaan hero (kolom genkō tertulis, judul terbuka, pena
      merah melingkari "dua kali" dan mencentang pembeda, kartu kosakata mendarat,
-     lalu furigana muncul di atas kanji). Selebihnya hanya gerak yang membawa arti:
-     urutan 4 bagian ujian mengikuti scroll, dan daftar bidang SSW muncul
-     sebagai daftar.
+     lalu furigana muncul di atas kanji). Selebihnya tanpa gerak scroll: isi
+     langsung terlihat (13 Des 2026).
    - Lenis (scroll halus) hanya untuk mouse/trackpad, hanya di landing page,
      dan dimatikan di halaman aplikasi (Beranda, Latihan, Profil, dll.).
    - prefers-reduced-motion: tanpa Lenis dan tanpa gerak posisi; hanya fade singkat.
@@ -157,26 +156,8 @@
 
   if (!window.ScrollTrigger) return;
 
-  /* ---------- 4 bagian ujian: garis merah terisi berurutan 01 → 04 mengikuti scroll ---------- */
-  var parts = document.querySelectorAll('.parts li');
-  if (parts.length){
-    var pt = gsap.timeline({
-      defaults: { ease: 'none' },
-      scrollTrigger: { trigger: '.parts', start: 'top 80%', end: 'bottom 45%', scrub: 0.6 }
-    });
-    parts.forEach(function(li, i){
-      pt.fromTo(li, { '--p': 0 }, { '--p': 1, duration: 1 }, i)
-        .from(li.querySelector('.l'), { opacity: 0.7, duration: 0.6 }, i);   /* 0.7: tetap lolos kontras WCAG sebelum di-scroll */
-    });
-  }
-
-  /* ---------- bidang SSW: muncul sekali sebagai daftar ---------- */
-  if (document.querySelector('.fields li')){
-    gsap.from('.fields li', {
-      autoAlpha: 0, y: 18, duration: 0.6, stagger: 0.05, ease: EASE, clearProps: 'all',
-      scrollTrigger: { trigger: '.fields', start: 'top 85%', once: true }
-    });
-  }
+  /* 4 bagian ujian dan daftar bidang SSW sengaja tanpa gerak scroll (unslop 13 Des 2026):
+     garis progres tidak bermakna bagi pengunjung, dan isi tidak boleh kosong sebelum digulir. */
 
   /* ---------- Lenis: scroll halus untuk mouse/trackpad ---------- */
   if (!window.Lenis) return;

@@ -97,6 +97,7 @@ h1{margin:0;font-family:var(--f-head);font-weight:800;font-size:clamp(34px,6.2vw
 .pen-chk path{stroke-width:2.2}
 .hero-copy p{margin:0;font-size:clamp(16px,2vw,19px);line-height:1.6;color:var(--ink2);max-width:34em}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
+#au-gate:not([hidden]) + p{display:none} /* catatan gerbang menggantikan subjudul, tidak diulang (unslop 13 Des 2026) */
 .have-acc{margin:var(--s-3) 0 0;font-size:var(--t-sm);color:var(--muted)}
 .have-acc a{display:inline-flex;align-items:center;min-height:var(--tap);color:var(--acc);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .have-acc.on-red{margin:0;color:var(--on-red);opacity:.9}
@@ -169,7 +170,11 @@ h1{margin:0;font-family:var(--f-head);font-weight:800;font-size:clamp(34px,6.2vw
 .toc-ja{align-self:start;margin-top:var(--s-1);font:500 var(--t-sm)/1 var(--f-jp);color:var(--muted);writing-mode:vertical-rl;letter-spacing:.18em}
 @media (min-width:700px){.toc{grid-template-columns:repeat(2,minmax(0,1fr))}.toc li{padding-block:var(--s-6)}.toc-cell{width:64px;height:64px}.toc-kj{font-size:34px}}
 /* layar 821–1199 px: label "Mode gelap" disembunyikan (ikon tetap) supaya menu atas tetap satu baris */
-@media (min-width:821px) and (max-width:1199px){#theme-text{display:none}.nav-links{gap:4px 20px}.bar{gap:12px 20px}}
+@media (min-width:821px) and (max-width:1199px){.nav-links{gap:4px 20px}.bar{gap:12px 20px}}
+/* kepala landing tenang (unslop 13 Des 2026): bahasa dan tema tanpa bingkai, tema hanya ikon; yang berbingkai cuma Masuk dan Daftar gratis */
+#theme-text{display:none}
+#landing .tools .lang-sel,#landing .tools .icon-btn{border-color:transparent;background-color:transparent}
+#landing .tools .lang-sel:hover,#landing .tools .icon-btn:hover{background-color:var(--surface)}
 @media (min-width:821px) and (max-width:1023px){.nav-links{display:none}}   /* tablet: tombol Masuk/Daftar lebih penting daripada tautan bagian */
 /* ikon huruf Jepang (語 = kosakata, 字 = kanji), ukuran mengikuti font-size wadah */
 .glyph{display:inline-grid;place-items:center;width:1.3em;height:1.3em;border:2px solid currentColor;border-radius:6px;font:700 .8em/1 var(--f-jp)}
@@ -183,16 +188,10 @@ h1{margin:0;font-family:var(--f-head);font-weight:800;font-size:clamp(34px,6.2vw
 .band-copy .genko-sig{grid-row:1 / span 3}
 .band .lead{color:var(--on-dark2)}
 .parts{flex:1 1 440px;min-width:0;list-style:none;margin:0;padding:0;border-top:1px solid var(--dark-hair)}
-.parts li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--dark-hair)}
-/* garis progres 01→04 (diisi assets/gerak.js mengikuti scroll; tanpa skrip tidak terlihat) */
-.parts li{position:relative}
-.parts li::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--on-dark-acc);transform:scaleX(var(--p,0));transform-origin:left center;pointer-events:none}
+.parts li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--dark-hair)}
 .parts .l{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
-/* nomor bagian sebagai bulatan マークシート (lembar jawaban CBT): terisi merah mengikuti scroll */
-.parts .n{position:relative;display:inline-grid;place-items:center;width:38px;height:24px;border:1.5px solid var(--on-dark-acc);border-radius:50%;font-family:var(--f-head);font-weight:700;font-size:13px;color:var(--on-dark-acc);font-variant-numeric:tabular-nums;isolation:isolate;align-self:center}
-.parts .n::before{content:"";position:absolute;inset:2px;z-index:-1;border-radius:50%;background:var(--red);opacity:var(--p,1)}
-.parts li .n{transition:color .2s}
-.parts li[style*="--p"] .n{color:color-mix(in srgb,var(--on-dark) calc(var(--p,1) * 100%),var(--on-dark-acc))}
+/* nomor bagian sebagai bulatan マークシート (lembar jawaban CBT), statis: tanpa garis progres (13 Des 2026, unslop) */
+.parts .n{position:relative;display:inline-grid;place-items:center;width:38px;height:24px;border:1.5px solid var(--on-dark-acc);border-radius:50%;font-family:var(--f-head);font-weight:700;font-size:var(--t-xs);color:var(--on-dark-acc);font-variant-numeric:tabular-nums;align-self:center}
 .parts .ja{font-family:var(--f-jp);font-weight:700;font-size:22px}
 .parts .id{font-size:16px;color:var(--on-dark2)}
 .band-pill{font-size:13px;font-weight:600;border:1px solid rgba(243,239,230,.5);border-radius:var(--r-3);padding:4px 12px;white-space:nowrap}
@@ -261,8 +260,9 @@ h1{margin:0;font-family:var(--f-head);font-weight:800;font-size:clamp(34px,6.2vw
 .hero-pts .pen-chk{flex:none}
 .hero-copy .hero-free{margin-top:calc(-1 * var(--s-2));font-size:var(--t-sm);color:var(--muted)}
 .hero-copy .have-acc{margin-top:calc(-1 * var(--s-3))}
+@media (min-width:821px){.hero-copy .have-acc{display:none}} /* desktop: Masuk sudah ada di kepala (unslop 13 Des 2026) */
 .hero-card{flex-direction:column;align-items:center;gap:var(--s-3)}
-.hv-try{font:700 var(--t-xs)/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
+.hv-try{font:600 var(--t-sm)/1.4 var(--f-body);color:var(--acc)}
 /* Tata letak bergaya Apple HIG (13 Des 2026, permintaan pemilik): satu garis tepi kiri per bagian.
    Label genkō vertikal jadi kolom tepi (柱) di samping SELURUH isi bagian, bukan hanya di samping judul,
    jadi judul pendek tidak lagi meninggalkan ruang kosong setinggi label di bawahnya.
@@ -351,7 +351,7 @@ footer{background:var(--kisi) var(--dark)}
 .pr-track::-webkit-scrollbar{display:none}
 .pr-track:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .pr-slide{scroll-snap-align:start;min-height:150px;padding:var(--s-4) var(--s-5);border-radius:var(--r-3);display:flex;flex-direction:column;align-items:flex-start;gap:var(--s-1)}
-.pr-k{font:700 var(--t-xs)/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase}
+.pr-k{font:600 var(--t-sm)/1.4 var(--f-body)}
 .pr-h{font:800 var(--t-lg)/1.2 var(--f-head);letter-spacing:.01em}
 .pr-d{font-size:var(--t-sm);line-height:1.45}
 .pr-cta{margin-top:auto;display:inline-flex;align-items:center;min-height:var(--tap);padding:0 var(--s-4);border-radius:var(--r-1);font:700 var(--t-sm) var(--f-body);text-decoration:none}
@@ -417,6 +417,10 @@ footer{background:var(--kisi) var(--dark)}
 .vk-tg input{width:16px;height:16px;accent-color:var(--red);margin:0}
 .vk-next{flex:none;min-height:44px;background:transparent;color:var(--ink);border:1.5px solid var(--ink);border-radius:var(--r-2);padding:0 12px;font:800 13px var(--f-body);cursor:pointer}
 .vk-next:hover{background:var(--ink);color:var(--bg)}
+/* landing: Soal lain tenang sebelum menjawab, jadi tombol utama setelah menjawab (unslop 13 Des 2026; Latihan tidak diubah) */
+#hv-card .vk-next{border:1px solid var(--line);border-radius:var(--r-1);font:600 var(--t-sm) var(--f-body)}
+#hv-card .vk-next:hover{background:var(--surface);color:var(--ink)}
+#hv-card.answered .vk-next{background:var(--red);color:var(--on-red);border-color:var(--red)}
 /* Menu Latihan di HP/tablet (2 Des 2026, permintaan pemilik): setelah menjawab, tombol "Soal berikutnya" menempel
    di atas menu bawah supaya tidak perlu scroll ke bawah (penjelasan panjang) lalu naik lagi. 60px = tinggi .tab. */
 #vk-card{scroll-margin-top:calc(59px + var(--s-3))}
@@ -537,7 +541,7 @@ summary.md-khead:focus-visible{outline:2px solid var(--acc);outline-offset:2px;b
 .md-kbab b{font:800 var(--t-xs)/1.4 var(--f-head);color:var(--ink);letter-spacing:.03em}
 .md-kbab small{font-variant-numeric:tabular-nums}
 .md-buku{margin:0;font-size:var(--t-xs);color:var(--muted)}
-.md-buku b{font:800 var(--t-xs)/1.4 var(--f-head);letter-spacing:.03em;color:var(--acc);text-transform:uppercase;margin-right:var(--s-1)}
+.md-buku b{font:600 var(--t-sm)/1.4 var(--f-body);color:var(--acc);margin-right:var(--s-1)}
 .md-kbab .md-kbuku{grid-column:1/-1;display:block;padding:var(--s-2) 0 0}
 .md-blist .md-kbuku{border-top:0;padding:var(--s-3) 0 var(--s-1)}
 .md-blist .md-kbuku+li{border-top:0}
@@ -632,7 +636,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 }
 .md-idx-kunci svg{flex:none}
 .md-next{border-color:var(--red)}
-.md-next-k{color:var(--acc);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.md-next-k{color:var(--acc);font-weight:600}
 .md-perlu{margin:0;padding-left:var(--s-5)}
 .md-pola{display:grid;gap:var(--s-2);padding:var(--s-3) var(--s-4);border:1px solid var(--line);border-radius:var(--r-2);background:var(--bg)}
 .md-pola+.md-pola{margin-top:var(--s-3)}
@@ -768,7 +772,7 @@ details.md-pola[open]>summary{margin-bottom:var(--s-2)}
 }
 /* laptop/PC: dua kartu berdampingan setinggi sama; blok harga dan tombol rata di bawah */
 @media (min-width:1024px){.pk-deck{display:contents}.pk-card{display:flex;flex-direction:column;align-self:stretch}.pk-card .pk-harga{margin-top:auto}}
-.pk-k{font:700 var(--t-xs)/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.pk-k{font:600 var(--t-sm)/1.4 var(--f-body);color:var(--acc)}
 .pk-card h2{margin:0;font:800 var(--t-lg)/1.25 var(--f-head);letter-spacing:.01em}
 .pk-card>p{margin:0;font-size:var(--t-sm);line-height:1.5;color:var(--muted)}
 .pk-list svg{color:var(--acc)}
@@ -789,7 +793,7 @@ details.md-pola[open]>summary{margin-bottom:var(--s-2)}
 .pk-v{font:800 var(--t-xl)/1 var(--f-head);color:var(--ink);white-space:nowrap}
 .pk-note{margin:0;font-size:var(--t-xs);color:var(--muted)}
 .lg-note{margin:0;padding:var(--s-3) var(--s-4);border-radius:var(--r-1);background:var(--sunken);font-size:var(--t-sm);color:var(--muted)}
-.lg-body{display:grid;gap:var(--s-2);padding:var(--s-4)}
+.lg-body{display:grid;gap:var(--s-2);padding:var(--s-4);overflow-wrap:anywhere} /* alamat sumber gambar yang panjang tidak melebarkan halaman (13 Des 2026) */
 .lg-body h3{margin:var(--s-3) 0 0;font:700 var(--t-md)/1.4 var(--f-head);color:var(--ink)}
 .lg-body h3:first-child{margin-top:0}
 .lg-kredit{margin:0;padding-left:var(--s-5);display:grid;gap:var(--s-2);font-size:var(--t-sm)}
@@ -860,7 +864,7 @@ body.ovl-open{overflow:hidden}
 .notif-out{opacity:0;transform:translateX(var(--s-4))}
 @media (prefers-reduced-motion: no-preference){.notif-item{transition:opacity .2s ease-out,transform .2s ease-out}}
 .notif-empty{padding:var(--s-5) var(--s-4);text-align:center;color:var(--muted);font-size:var(--t-sm)}
-.ovl-step{margin:0;font:700 var(--t-xs)/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.ovl-step{margin:0;font:600 var(--t-sm)/1.4 var(--f-body);color:var(--acc)}
 .ck-qr{display:block;width:200px;height:200px;margin:0 auto;border-radius:var(--r-2)}
 .ck-qr-dl{display:block;width:max-content;margin:var(--s-2) auto 0;min-height:var(--tap);padding:var(--s-2) var(--s-3);display:flex;align-items:center;justify-content:center;font:600 var(--t-sm) var(--f-body);color:var(--acc);text-decoration:none}
 .ck-total{margin:0;text-align:center;font:800 var(--t-lg)/1.2 var(--f-head)}
@@ -1456,7 +1460,7 @@ body.ovl-open{overflow:hidden}
         <p>Semua soal, pembahasan, dan kosakata disusun sendiri oleh Tim KISI NIHON sebagai bahan latihan. Soal ini bukan soal ujian resmi dan tidak diambil dari ujian sungguhan. Isi latihan masih bisa mengandung kekeliruan. Laporkan lewat menu Saran dan masukan di Profil. Isi situs tidak boleh disalin atau dijual ulang tanpa izin tertulis.</p>
         <h3>4. Versi uji coba</h3>
         <p>Situs ini masih versi uji coba. Login dengan Google dan pembayaran QRIS sudah aktif. Fitur dan isi dapat berubah sewaktu-waktu.</p>
-        <h3>5. Pembelian Paket Materi (nanti)</h3>
+        <h3>5. Pembelian Paket Materi</h3>
         <p>Harga sekali bayar dengan akses selamanya: JFT-Basic A2 Rp35.000, 1 bidang SSW Rp40.000, Paket JFT + 1 bidang SSW Rp60.000, Paket 2 bidang SSW Rp70.000. Pembayaran lewat QRIS. Ketentuan pengembalian dana sedang disusun dan akan diumumkan di halaman ini.</p>
         <h3>5a. Aturan akun dan pemblokiran</h3>
         <p>Satu akun hanya untuk satu orang dan satu perangkat pada satu waktu. Berbagi akun, menyalin atau menyebarkan materi, menguras isi situs secara otomatis, dan menyalahgunakan formulir Saran dan masukan adalah pelanggaran. Pelanggaran pertama mendapat peringatan di akunmu; pelanggaran berikutnya membuat akun diblokir. Kalau merasa keliru, hubungi Tim KISI NIHON untuk peninjauan ulang.</p>
@@ -2118,6 +2122,9 @@ body.ovl-open{overflow:hidden}
       if (a.classList.contains('ghost') && a.getAttribute('data-lp-h') === '#masuk') a.hidden = masuk;
     });
     [].slice.call(document.querySelectorAll('#landing .have-acc')).forEach(function(e){ e.hidden = masuk; });
+    /* Syarat dibuka tamu dari footer landing: tombol kembali ke landing, bukan ke Profil */
+    var sb = document.querySelector('#syarat .app-head a.round-btn');
+    if (sb){ sb.setAttribute('href', masuk ? '#u' : '#top'); sb.setAttribute('aria-label', masuk ? 'Kembali ke profil' : 'Kembali ke halaman utama'); }
   }
   /* alamat lama (#beranda, #latihan, ...) tetap bisa dibuka: diganti ke kode pendek */
   var AU_LAMA = { '#beranda': '#b', '#latihan': '#l', '#latihan-jft': '#s', '#paket': '#p', '#profil': '#u', '#ubah-profil': '#e' };
