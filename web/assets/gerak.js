@@ -140,17 +140,19 @@
   if (heroVisible){
     var tl = gsap.timeline({ defaults: { ease: EASE } });
     /* kolom genkō 日本語学習・試験対策 "ditulis" dari atas ke bawah, lalu judul terbuka */
-    tl.from('.hero .genko-col', { clipPath: 'inset(0 0 100% 0)', duration: 1.1, ease: 'power2.inOut', clearProps: 'clipPath' }, 0)
-      .from('.hero h1', { clipPath: 'inset(0 0 100% 0)', y: 28, duration: 0.9, clearProps: 'clipPath,transform' }, 0.1)
-      .from('.hero-copy > p, .hero .ctas', { autoAlpha: 0, y: 14, duration: 0.6, stagger: 0.07, clearProps: 'all' }, 0.4)
-      .from('#hv-card', { autoAlpha: 0, y: 36, rotate: -1.5, duration: 0.9, clearProps: 'all' }, 0.55)
+    /* dipadatkan 13 Des 2026 (prinsip respons Apple/Doherty): semua selesai < 1 detik; tanda pena merah
+       mulai 0,35 dtk (sebelumnya 1,0–1,9 dtk, terasa telat) */
+    tl.from('.hero .genko-col', { clipPath: 'inset(0 0 100% 0)', duration: 0.6, ease: 'power2.inOut', clearProps: 'clipPath' }, 0)
+      .from('.hero h1', { clipPath: 'inset(0 0 100% 0)', y: 20, duration: 0.55, clearProps: 'clipPath,transform' }, 0.05)
+      .from('.hero-copy > p, .hero .ctas', { autoAlpha: 0, y: 10, duration: 0.4, stagger: 0.05, clearProps: 'all' }, 0.2)
+      .from('#hv-card', { autoAlpha: 0, y: 24, rotate: -1.5, duration: 0.55, clearProps: 'all' }, 0.25)
       /* pena merah guru: melingkari "dua kali", lalu mencentang tiga pembeda satu per satu */
-      .from('.hero .pen-loop path', { strokeDashoffset: 1, duration: 0.75, ease: 'power2.inOut' }, 1.0)
-      .from('.hero-pts .pen-chk path', { strokeDashoffset: 1, duration: 0.3, ease: 'power2.out', stagger: 0.14 }, 1.6)
+      .from('.hero .pen-loop path', { strokeDashoffset: 1, duration: 0.45, ease: 'power2.inOut' }, 0.35)
+      .from('.hero-pts .pen-chk path', { strokeDashoffset: 1, duration: 0.2, ease: 'power2.out', stagger: 0.07 }, 0.45)
       /* furigana muncul belakangan, seperti mata yang membaca kanji lalu bacaannya */
-      .from('#hv-card rt', { autoAlpha: 0, y: 5, duration: 0.45, stagger: 0.03, clearProps: 'all' }, 1.2)
+      .from('#hv-card rt', { autoAlpha: 0, y: 5, duration: 0.3, stagger: 0.02, clearProps: 'all' }, 0.55)
       /* garis merah di bawah kata utama "ditarik" seperti satu goresan kuas, bukan muncul langsung */
-      .from('#hv-card .target', { scaleX: 0, transformOrigin: 'left', duration: 0.4, clearProps: 'transform' }, 1.5);
+      .from('#hv-card .target', { scaleX: 0, transformOrigin: 'left', duration: 0.3, clearProps: 'transform' }, 0.7);
   }
 
   if (!window.ScrollTrigger) return;
