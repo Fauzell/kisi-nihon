@@ -5,9 +5,14 @@
   "scripts": {
     "build": "node tools/build.mjs",
     "serve": "node tools/serve.mjs",
-    "tes": "node tools/tes-data.mjs"
+    "tes": "node tools/tes-data.mjs",
+    "data": "node tools/data.mjs",
+    "data:cek": "node tools/data.mjs --cek",
+    "tes:halaman": "node tools/tes-halaman.mjs",
+    "cek": "npm run tes && npm run data:cek && npm run tes:halaman"
   },
   "devDependencies": {
-    "javascript-obfuscator": "4.1.1"
+    "javascript-obfuscator": "4.1.1",
+    "jsdom": "26.1.0"
   }
 }

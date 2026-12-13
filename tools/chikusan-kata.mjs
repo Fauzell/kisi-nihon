@@ -3,6 +3,8 @@
    Masukan: konten/chikusan/kata/kerja-sumber.txt (kanji|bacaan|kelompok|arti|kunci) dan benda-sumber.txt (bacaan|kanji|arti|kunci).
    Keluaran: kerja.txt dan benda.txt (format yang dipakai tools/kata-jft.mjs). Pakai: node tools/chikusan-kata.mjs <PETERNAKAN_1.md> */
 import fs from 'node:fs';
+/* pengaman: tanpa buku sumber, semua kata dianggap tidak muncul dan daftar konten/chikusan/kata/*.txt akan tertimpa kosong */
+if (process.argv.length < 3) { console.error('Butuh berkas buku sumber (.md). Pakai: node tools/chikusan-kata.mjs <buku.md> [...]. Tidak ada yang diubah.'); process.exit(1); }
 const md = fs.readFileSync(process.argv[2], 'utf8').toLowerCase();
 const cnt = (k) => md.split(k.toLowerCase()).length - 1;
 const dir = 'konten/chikusan/kata';

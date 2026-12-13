@@ -1,4 +1,4 @@
-/* KISI NIHON · istilah kerja 工業製品製造業 (pertanian). Dibuat oleh tools/manufaktur-build.mjs dari konten/manufaktur/bab-*.mjs; jangan edit manual.
+/* KISI NIHON · istilah kerja 工業製品製造業 (manufaktur). Dibuat oleh tools/manufaktur-build.mjs dari konten/manufaktur/bab-*.mjs; jangan edit manual.
    Format: [tulisan, bacaan, arti, asal kata, contoh|terjemahan, kode bab]. Semua kalimat ditulis sendiri. PERLU DICEK. */
 var VK_SSWDATA = window.VK_SSWDATA || {};
 VK_SSWDATA["工業製品製造業"] = [

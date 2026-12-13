@@ -6,7 +6,7 @@ Prasyarat: `peta-pengetahuan.md` dan tujuan belajar bab sudah ada (Backward Desi
 2. **Selaraskan** (Constructive Alignment): tiap tujuan punya ≥1 aktivitas dan ≥1 butir evaluasi. Buat tabel penyelarasan.
 3. **Tulis isi** dengan prinsip beban kognitif: satu konsep per layar, contoh bekerja sebelum latihan, hapus detail tak perlu (lihat `references/cognitive-load-theory.md`, `multimedia-learning.md`).
 4. **Tulis sendiri.** Fakta dari sumber, kalimat milik sendiri. Jepang: furigana `漢字{かな}` + terjemahan.
-5. **Format KISI NIHON**: ikuti kolom data proyek (lihat `CLAUDE.md` bagian menu Modul: tujuan, istilah kunci, penjelasan/`pola`, situasi, cek ○×, ringkasan). Sumber data: `konten/<bidang>/*-modul.json`. Untuk bab percobaan di luar format, pakai `templates/lesson-template.md`.
+5. **Format KISI NIHON**: ikuti kolom data proyek (lihat `docs/aturan/isi-folder.md` bagian Modul: tujuan, istilah kunci, penjelasan/`pola`, situasi, cek ○×, ringkasan). Sumber data: `konten/<bidang>/*-modul.json`. Untuk bab percobaan di luar format, pakai `templates/lesson-template.md`.
 6. Tandai **PERLU DICEK** untuk fakta Jepang/teknis yang belum diperiksa pemilik.
 7. Jangan menambah bagian hanya demi memenuhi daftar (`templates/module-template.md` = menu, bukan keharusan).
-8. Validasi struktur: `node tools/modul-pilot.mjs ...` (lihat CLAUDE.md untuk argumen).
+8. Validasi struktur: `npm run data` lalu `npm run cek` (argumen tiap langkah ada di `tools/data.mjs`).

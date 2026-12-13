@@ -74,6 +74,32 @@ for (const f of ['web/index.html', 'web/x/index.html', 'web/404.html']) {
   cek(!/\son[a-z]+\s*=\s*["']/i.test(h.replace(/<script[\s\S]*?<\/script>/gi, '')), `${f}: ada atribut on*=`);
 }
 
+/* 4. data kosakata dan modul tidak boleh hilang (pengaman bila alat atau suntingan tangan memotong file) */
+{
+  const vm = await import('node:vm');
+  const muat = (f) => { const c = { window: {} }; vm.createContext(c); vm.runInContext(baca(f) + ';window.__=this', c); return c; };
+  const { URUT } = await import('./lib/ssw-latihan.mjs');
+  const ssw = muat('web/assets/kosakata-ssw.js').VK_SSWDATA || {};
+  for (const b of URUT) {
+    const rows = ssw[b] || [];
+    cek(rows.length > 0, `kosakata-ssw.js: blok "${b}" hilang atau kosong (buat ulang: npm run data)`);
+    const kosong = rows.filter((x) => !x[4]).length;
+    cek(kosong <= rows.length * 0.1, `kosakata-ssw.js: ${kosong} istilah "${b}" tanpa contoh kalimat (buat ulang: npm run data)`);
+  }
+  for (const f of fs.readdirSync('web/assets').filter((n) => /^kosakata-(modul|[a-z]+-kata|jft-kata)/.test(n))) {
+    const c = muat('web/assets/' + f);
+    const v = Object.keys(c).find((k) => /^(VK_MODUL_|KATA_)/.test(k));
+    const d = v && c[v];
+    const isi = d && (d.bab ? d.bab.length : (d.kk || []).length + (d.kb || []).length);
+    cek(isi > 0, `${f}: data kosong atau variabel VK_MODUL_/KATA_ tidak ditemukan (buat ulang: npm run data)`);
+  }
+}
+
 console.log(`tes-data: ${paket} paket, ${soal} soal diperiksa`);
+/* 5. CLAUDE.md tetap pendek: catatan baru masuk docs/aturan/riwayat-perubahan.md, bukan CLAUDE.md */
+const ukuranClaude = fs.statSync('CLAUDE.md').size;
+cek(ukuranClaude <= 45000, `CLAUDE.md ${Math.round(ukuranClaude / 1000)} KB, batasnya 45 KB. Pindahkan catatan ke docs/aturan/riwayat-perubahan.md`);
+for (const f of ['isi-folder', 'landing', 'daftar-tugas', 'riwayat-perubahan']) cek(fs.existsSync(`docs/aturan/${f}.md`), `docs/aturan/${f}.md hilang (dirujuk CLAUDE.md)`);
+
 if (gagal.length) { console.error(`\n${gagal.length} masalah:\n- ` + gagal.join('\n- ')); process.exit(1); }
 console.log('tes-data: semua lolos');

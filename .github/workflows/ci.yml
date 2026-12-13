@@ -13,4 +13,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run tes
+      - run: npm run data:cek
+      - run: npm run tes:halaman
       - run: npm run build
+      - run: node tools/tes-halaman.mjs dist
