@@ -309,6 +309,26 @@ begin
   perform public.admin_catat('reset_perangkat', p_user::text, null);
 end $$;
 
+-- progres belajar semua pengguna (layar Progres di panel admin), yang paling baru belajar di atas
+create or replace function public.admin_progres() returns table (id uuid, email text, nama text, kata_dikuasai int, kata_dilatih int, bab_tuntas int, simulasi int, terbaik int, terakhir timestamptz)
+language plpgsql stable security definer set search_path = public as $$
+begin
+  perform public.perlu_admin();
+  return query
+    select p.id, p.email, p.display_name, coalesce(k.dikuasai, 0), coalesce(k.dilatih, 0), coalesce(m.tuntas, 0), coalesce(s.n, 0), s.terbaik,
+           greatest(k.diubah, m.diubah, s.akhir)
+    from public.profiles p
+    left join lateral (select count(*) filter (where (e.v ->> 0)::int >= 3)::int dikuasai, count(*)::int dilatih, max(u.diubah) diubah
+                       from public.user_data u, jsonb_each(u.nilai) e(k, v) where u.user_id = p.id and u.kunci = 'kosakata') k on true
+    left join lateral (select count(*) filter (where (e.v ->> 'tuntas') = 'true')::int tuntas, max(u.diubah) diubah
+                       from public.user_data u, jsonb_each(u.nilai) e(k, v) where u.user_id = p.id and u.kunci = 'modul') m on true
+    left join lateral (select count(*) filter (where not r.demo)::int n, max(round(r.benar * 100.0 / nullif(r.total, 0))) filter (where not r.demo)::int terbaik, max(r.selesai) akhir
+                       from public.riwayat_sim r where r.user_id = p.id) s on true
+    where coalesce(k.dilatih, 0) + coalesce(m.tuntas, 0) + coalesce(s.n, 0) > 0 or s.akhir is not null
+    order by greatest(k.diubah, m.diubah, s.akhir) desc nulls last
+    limit 50;
+end $$;
+
 create or replace function public.admin_log() returns table (waktu timestamptz, admin text, aksi text, target text, meta jsonb)
 language plpgsql stable security definer set search_path = public as $$
 begin
@@ -319,11 +339,11 @@ end $$;
 revoke all on function public.akun_ok(), public.akun_status(), public.akun_peringatan_baca(), public.adalah_admin(), public.perlu_admin(),
   public.admin_catat(text, text, jsonb), public.admin_ringkasan(), public.admin_mencurigakan_dalam(), public.admin_mencurigakan(),
   public.admin_cari(text), public.admin_pengguna(uuid), public.admin_beri_akses(uuid, text), public.admin_cabut_akses(uuid, text),
-  public.admin_peringatan(uuid, text), public.admin_blokir(uuid, text), public.admin_pulihkan(uuid, text), public.admin_reset_perangkat(uuid), public.admin_log() from public, anon;
+  public.admin_peringatan(uuid, text), public.admin_blokir(uuid, text), public.admin_pulihkan(uuid, text), public.admin_reset_perangkat(uuid), public.admin_progres(), public.admin_log() from public, anon;
 grant execute on function public.akun_status(), public.akun_peringatan_baca(), public.adalah_admin(),
   public.admin_ringkasan(), public.admin_mencurigakan(), public.admin_cari(text), public.admin_pengguna(uuid),
   public.admin_beri_akses(uuid, text), public.admin_cabut_akses(uuid, text), public.admin_peringatan(uuid, text),
-  public.admin_blokir(uuid, text), public.admin_pulihkan(uuid, text), public.admin_reset_perangkat(uuid), public.admin_log() to authenticated;
+  public.admin_blokir(uuid, text), public.admin_pulihkan(uuid, text), public.admin_reset_perangkat(uuid), public.admin_progres(), public.admin_log() to authenticated;
 -- fungsi dalam (akun_ok, perlu_admin, admin_catat, admin_mencurigakan_dalam) tidak bisa dipanggil dari browser
 revoke execute on function public.akun_ok() from authenticated;
 revoke all on function public.produk_daftar(), public.admin_peran(), public.admin_mode_ambil(), public.admin_mode_set(text), public.akses_saya() from public, anon;

@@ -37,17 +37,36 @@
 .adm-sec{display:grid;gap:var(--s-2)}
 .adm-tab{width:100%;border-collapse:collapse;font-size:var(--t-sm)}
 .adm-tab td{padding:var(--s-1) var(--s-2);border-bottom:1px solid var(--line)}
-/* layar sederhana (13 Des 2026): status dulu, sisanya dilipat */
+/* panel versi HP (13 Des 2026, ui-ux-pro-max): menu bawah 3 tombol, kartu pengguna 3 bagian, sentuhan >= 44px */
 .adm-masalah{display:grid;gap:var(--s-2);padding:var(--s-3);border-radius:var(--r-1);background:var(--bad-bg);color:var(--ink)}
 .adm-masalah p{margin:0;font-size:var(--t-md);line-height:1.5}
 .adm-masalah.info{background:var(--sunken)}
 .adm-masalah.ok{background:var(--good-bg)}
 .adm-masalah .adm-btn{justify-self:start}
+.adm-lain{display:grid;gap:var(--s-2)}
 .adm-lain details,details.adm-lain{border:1px solid var(--line);border-radius:var(--r-1);background:var(--card)}
-.adm-lain summary{min-height:var(--tap);display:flex;align-items:center;padding:0 var(--s-3);font-weight:700;cursor:pointer}
+.adm-lain summary{min-height:var(--tap);display:flex;align-items:center;padding:0 var(--s-3);font-weight:700;font-size:var(--t-md);cursor:pointer}
 .adm-isi{display:grid;gap:var(--s-2);padding:0 var(--s-3) var(--s-3)}
-.adm-sub{margin:var(--s-2) 0 0;font:700 var(--t-md) var(--f-body)}
-#q{font-size:16px}
+.adm-lbl{font-size:var(--t-sm);font-weight:700;color:var(--ink)}
+.adm-in{font-size:16px}
+.adm-btn.kecil{padding:0 var(--s-3);font-size:var(--t-sm)}
+.adm-row b{font-size:var(--t-md)}
+.adm-back{display:inline-flex;align-items:center;gap:var(--s-1);min-height:var(--tap);padding:0 var(--s-2) 0 0;border:0;background:transparent;color:var(--acc);font:700 var(--t-md) var(--f-body);cursor:pointer;align-self:flex-start}
+.adm-seg{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-1);padding:var(--s-1);border-radius:var(--r-1);background:var(--sunken)}
+.adm-seg button{min-height:var(--tap);border:0;border-radius:var(--r-1);background:transparent;color:var(--muted);font:700 var(--t-md) var(--f-body);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:var(--s-1)}
+.adm-seg button[aria-selected="true"]{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.adm-dot{width:8px;height:8px;border-radius:50%;background:var(--bad);display:inline-block}
+.adm-bag{display:flex;flex-direction:column;gap:var(--s-3)}
+.adm-m{display:grid;gap:2px;margin-top:var(--s-2)}
+.adm-m-t{display:flex;justify-content:space-between;gap:var(--s-2);font-size:var(--t-sm);color:var(--muted)}
+.adm-m-t b{color:var(--ink);font-weight:700}
+.adm-m .adm-bar{margin-top:0;height:8px}
+.adm-angka{display:flex;flex-wrap:wrap;gap:var(--s-1) var(--s-4);margin-top:var(--s-2);font-size:var(--t-sm);color:var(--muted)}
+.adm-angka b{color:var(--ink);font-size:var(--t-md)}
+.adm-pg>span{width:100%}
+.adm-nav .in{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:1023px){ .adm-nav .tab{font-size:12px} }
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 </style>
 </head>
 <body class="app">
@@ -64,6 +83,7 @@
   </div>
 </header>
 <main class="app-main"><div class="adm-info" id="info" role="status" aria-live="polite" hidden></div><div id="adm"></div></main>
+<nav class="tabbar adm-nav" id="nav" aria-label="Menu admin" hidden><div class="in"><button type="button" class="tab" data-tab="cari" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><circle cx="18" cy="15" r="3"/><path d="m20.5 17.5 2 2"/></svg>Pengguna</button><button type="button" class="tab" data-tab="progres"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><rect x="5" y="11" width="3" height="6" rx="1"/><rect x="10.5" y="7" width="3" height="10" rx="1"/><rect x="16" y="4" width="3" height="13" rx="1"/></svg>Progres</button><button type="button" class="tab" data-tab="lain"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg>Lainnya</button></div></nav>
 </div>
 <script src="../assets/akun.js"></script>
 <script>
@@ -142,40 +162,28 @@
 
   function rpc(nama, arg){ return c.rpc(nama, arg).then(function(r){ if (r.error) throw r.error; return r.data; }); }
 
-  /* ===== Layar utama: cari pengguna. Yang jarang dipakai ada di "Lainnya" (dilipat, dimuat saat dibuka). ===== */
+  /* ===== Panel admin, versi HP (13 Des 2026, ui-ux-pro-max): menu bawah 3 tombol (Pengguna, Progres, Lainnya).
+     Pengguna = cari lalu kartu dengan 3 bagian (Status, Progres, Riwayat). Lainnya = fitur yang jarang dipakai, dilipat. ===== */
   var STATUS = { aktif: 'Aktif', peringatan: 'Peringatan', blokir: 'Diblokir' };
   var BAYAR = { paid: ['Lunas', 'st-good'], pending: ['Menunggu bayar', 'st-acc'], gagal: ['Batal', 'st-bad'], expired: ['Kedaluwarsa', 'st-bad'] };
-  var qTerakhir = '';
+  var qTerakhir = '', layar = 'cari';
   function namaProduk(k){ return NAMA[k] || k; }
   function rupiah(n){ return 'Rp' + Number(n || 0).toLocaleString('id-ID'); }
   function hari(t){ return t ? new Date(t).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }) : '-'; }
   function pillStatus(s){ return s && s !== 'aktif' ? '<span class="pill st-bad">' + esc(STATUS[s] || s) + '</span>' : ''; }
+  function meter(label, isi, p){ return '<div class="adm-m"><div class="adm-m-t"><span>' + label + '</span><b>' + isi + '</b></div>' + bar(p) + '</div>'; }
 
+  var nav = document.getElementById('nav');
+  function aktifkanTab(t){ layar = t; nav.querySelectorAll('[data-tab]').forEach(function(b){ if (b.getAttribute('data-tab') === t) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }); }
+  nav.addEventListener('click', function(e){ var b = e.target.closest('[data-tab]'); if (!b) return; var t = b.getAttribute('data-tab'); if (t === 'cari') dasbor(); else if (t === 'progres') progres(); else lainnya(); });
   function dasbor(){
-    tampil(judul('Cari pengguna', 'Admin')
-      + '<div class="adm-act"><input class="adm-in" id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Nama atau email" style="flex:1" value="' + esc(qTerakhir) + '"><button type="button" class="adm-btn" id="cari">Cari</button></div>'
-      + '<p class="adm-msg" id="hasil-ket"></p><div class="adm-list" id="hasil"></div>'
-      + '<section class="adm-sec adm-lain"><h2 class="section-title">Lainnya</h2>'
-      + '<details data-muat="ringkas"><summary>Angka ringkas</summary><div class="adm-isi" id="rg"><p class="adm-msg">Memuat...</p></div></details>'
-      + '<details data-muat="curiga"><summary>Tanda mencurigakan</summary><div class="adm-isi adm-list" id="cur"><p class="adm-msg">Memuat...</p></div></details>'
-      + '<details data-muat="tinjau"><summary>Lihat situs sebagai pengguna</summary><div class="adm-isi"><p class="adm-msg">Mengubah tampilan akunmu sendiri, bukan akses orang lain.</p><p class="adm-msg" id="tj-ket">Memuat...</p><div class="adm-act"><button type="button" class="adm-btn" id="tj-b" data-m="berbayar">Sudah beli semua paket</button><button type="button" class="adm-btn ghost" id="tj-g" data-m="gratis">Pengguna gratis</button><a class="adm-btn ghost" href="/" style="display:inline-grid;place-items:center;text-decoration:none">Buka situs</a></div></div></details>'
-      + '<details data-muat="bayar"><summary>Pengaturan pembayaran (Casaku)</summary><div class="adm-isi"><p class="adm-msg" id="bayar-ket">Memuat...</p>'
-      + '<input class="adm-in" id="bayar-qrid" placeholder="QRIS ID (dari dashboard casaku.id)" autocomplete="off">'
-      + '<input class="adm-in" id="bayar-lisensi" type="password" placeholder="License Key (ketik ulang untuk mengganti)" autocomplete="off">'
-      + '<input class="adm-in" id="bayar-webhook" type="password" placeholder="Webhook Secret (ketik ulang untuk mengganti)" autocomplete="off">'
-      + '<div class="adm-act"><button type="button" class="adm-btn" id="bayar-simpan">Simpan</button></div></div></details>'
-      + '<details data-muat="log"><summary>Riwayat tindakan admin</summary><div class="adm-isi adm-list" id="log"><p class="adm-msg">Memuat...</p></div></details>'
-      + '</section>');
-    keluar.hidden = false;
-    var MUAT = { ringkas: muatRingkas, curiga: muatCuriga, tinjau: muatTinjau, bayar: muatBayar, log: muatLog };
-    root.querySelectorAll('details[data-muat]').forEach(function(d){
-      d.addEventListener('toggle', function(){ if (d.open && !d.dataset.ok){ d.dataset.ok = '1'; MUAT[d.getAttribute('data-muat')](); } });
-    });
-    document.getElementById('cari').onclick = cari;
-    document.getElementById('q').onkeydown = function(e){ if (e.key === 'Enter') cari(); };
+    aktifkanTab('cari'); nav.hidden = false; keluar.hidden = false;
+    tampil(judul('Pengguna', 'Admin')
+      + '<form class="adm-act" id="f-cari" role="search"><label class="sr-only" for="q">Cari nama atau email</label><input class="adm-in" id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Cari nama atau email" style="flex:1" value="' + esc(qTerakhir) + '"><button type="submit" class="adm-btn">Cari</button></form>'
+      + '<p class="adm-msg" id="hasil-ket" aria-live="polite"></p><div class="adm-list" id="hasil"></div>');
+    document.getElementById('f-cari').onsubmit = function(e){ e.preventDefault(); document.getElementById('q').blur(); cari(); };
     cari();
   }
-
   function cari(){
     var q = document.getElementById('q').value.trim(); qTerakhir = q;
     var ket = document.getElementById('hasil-ket'); ket.textContent = 'Mencari...';
@@ -189,13 +197,53 @@
     return '<button type="button" class="adm-row" data-u="' + esc(u.id) + '"><span><span data-no-i18n><b>' + esc(u.nama || u.email) + '</b></span><small data-no-i18n>' + esc(u.nama ? u.email : '') + '</small><small>' + esc(ak ? 'Paket: ' + ak : 'Belum punya paket') + '</small></span>' + pillStatus(u.status) + '</button>';
   }
 
-  function muatRingkas(){
+  /* ===== Progres belajar semua pengguna ===== */
+  function progres(){
+    aktifkanTab('progres');
+    tampil(judul('Progres belajar', 'Admin') + '<div id="pg-ring" class="adm-grid"><p class="adm-msg">Memuat...</p></div>'
+      + '<h2 class="section-title">Yang terakhir belajar</h2><p class="adm-msg">Ketuk nama untuk melihat rinciannya.</p><div class="adm-list" id="pg-list"><p class="adm-msg">Memuat...</p></div>');
     rpc('admin_ringkasan').then(function(r){
       var b = r.belajar || {};
+      document.getElementById('pg-ring').innerHTML = [['Pernah latihan kosakata', b.pengguna_kosakata], ['Pernah buka modul', b.pengguna_modul], ['Simulasi 7 hari terakhir', b.simulasi_7h], ['Rata-rata skor simulasi', b.rata_persen_simulasi == null ? '-' : b.rata_persen_simulasi + '%']]
+        .map(function(x){ return '<div class="panel adm-stat"><b>' + esc(x[1] == null ? 0 : x[1]) + '</b><span>' + x[0] + '</span></div>'; }).join('');
+    }).catch(function(x){ document.getElementById('pg-ring').innerHTML = ''; gagal(x, 'Angka progres gagal dimuat'); });
+    rpc('admin_progres').then(function(rows){
+      document.getElementById('pg-list').innerHTML = rows.length ? rows.map(function(u){
+        return '<button type="button" class="adm-row adm-pg" data-u="' + esc(u.id) + '" data-tab-u="progres"><span><span data-no-i18n><b>' + esc(u.nama || u.email) + '</b></span><small>terakhir belajar ' + esc(hari(u.terakhir)) + '</small>'
+          + meter('Kosakata dikuasai', u.kata_dikuasai + ' dari ' + u.kata_dilatih + ' kata', pct(u.kata_dikuasai, u.kata_dilatih))
+          + '<span class="adm-angka"><span><b>' + u.bab_tuntas + '</b> bab modul selesai</span><span><b>' + (u.terbaik == null ? '-' : u.terbaik + '%') + '</b> skor simulasi terbaik</span></span></span></button>';
+      }).join('') : '<p class="adm-msg">Belum ada yang belajar.</p>';
+    }).catch(function(x){
+      var belum = /Could not find the function|PGRST202|does not exist/.test(String(x && (x.message || '') + (x.code || '')));
+      document.getElementById('pg-list').innerHTML = '<p class="adm-msg">' + (belum ? 'Daftar ini belum bisa tampil. Jalankan ulang supabase/admin.sql di Supabase.' : 'Daftar gagal dimuat.') + '</p>';
+      if (!belum) gagal(x, 'Daftar progres gagal dimuat');
+    });
+  }
+
+  /* ===== Lainnya: fitur yang jarang dipakai, dilipat dan dimuat saat dibuka ===== */
+  function lainnya(){
+    aktifkanTab('lain');
+    tampil(judul('Lainnya', 'Admin') + '<section class="adm-lain">'
+      + '<details data-muat="ringkas"><summary>Angka ringkas</summary><div class="adm-isi" id="rg"><p class="adm-msg">Memuat...</p></div></details>'
+      + '<details data-muat="curiga"><summary>Tanda mencurigakan</summary><div class="adm-isi adm-list" id="cur"><p class="adm-msg">Memuat...</p></div></details>'
+      + '<details data-muat="tinjau"><summary>Lihat situs sebagai pengguna</summary><div class="adm-isi"><p class="adm-msg">Mengubah tampilan akunmu sendiri, bukan akses orang lain.</p><p class="adm-msg" id="tj-ket">Memuat...</p><div class="adm-act"><button type="button" class="adm-btn" id="tj-b" data-m="berbayar">Sudah beli semua paket</button><button type="button" class="adm-btn ghost" id="tj-g" data-m="gratis">Pengguna gratis</button><a class="adm-btn ghost" href="/" style="display:inline-grid;place-items:center;text-decoration:none">Buka situs</a></div></div></details>'
+      + '<details data-muat="bayar"><summary>Pengaturan pembayaran (Casaku)</summary><div class="adm-isi"><p class="adm-msg" id="bayar-ket">Memuat...</p>'
+      + '<label class="adm-lbl" for="bayar-qrid">QRIS ID</label><input class="adm-in" id="bayar-qrid" placeholder="dari dashboard casaku.id" autocomplete="off">'
+      + '<label class="adm-lbl" for="bayar-lisensi">License Key</label><input class="adm-in" id="bayar-lisensi" type="password" placeholder="ketik ulang untuk mengganti" autocomplete="off">'
+      + '<label class="adm-lbl" for="bayar-webhook">Webhook Secret</label><input class="adm-in" id="bayar-webhook" type="password" placeholder="ketik ulang untuk mengganti" autocomplete="off">'
+      + '<div class="adm-act"><button type="button" class="adm-btn" id="bayar-simpan">Simpan</button></div></div></details>'
+      + '<details data-muat="log"><summary>Riwayat tindakan admin</summary><div class="adm-isi adm-list" id="log"><p class="adm-msg">Memuat...</p></div></details>'
+      + '</section>');
+    var MUAT = { ringkas: muatRingkas, curiga: muatCuriga, tinjau: muatTinjau, bayar: muatBayar, log: muatLog };
+    root.querySelectorAll('details[data-muat]').forEach(function(d){
+      d.addEventListener('toggle', function(){ if (d.open && !d.dataset.ok){ d.dataset.ok = '1'; MUAT[d.getAttribute('data-muat')](); } });
+    });
+  }
+  function muatRingkas(){
+    rpc('admin_ringkasan').then(function(r){
       var kotak = function(xs){ return '<div class="adm-grid">' + xs.map(function(x){ return '<div class="panel adm-stat"><b>' + esc(x[1]) + '</b><span>' + x[0] + '</span></div>'; }).join('') + '</div>'; };
       var ak = Object.keys(r.akses || {}).map(function(k){ return '<tr><td>' + esc(namaProduk(k)) + '</td><td>' + r.akses[k] + '</td></tr>'; }).join('');
       document.getElementById('rg').innerHTML = kotak([['Pengguna', r.pengguna], ['Baru 7 hari', r.baru_7h], ['Aktif 24 jam', r.aktif_24j], ['Aktif 7 hari', r.aktif_7h], ['Pembeli', r.pembeli], ['Mencurigakan', r.mencurigakan], ['Peringatan', r.peringatan], ['Diblokir', r.blokir]])
-        + '<p class="adm-msg"><b>Belajar</b></p>' + kotak([['Berlatih kosakata', b.pengguna_kosakata], ['Membaca modul', b.pengguna_modul], ['Simulasi 7 hari', b.simulasi_7h], ['Demo 7 hari', b.demo_7h], ['Rata-rata skor simulasi', b.rata_persen_simulasi == null ? '-' : b.rata_persen_simulasi + '%']])
         + (ak ? '<p class="adm-msg"><b>Paket aktif per bidang</b></p><div class="panel"><table class="adm-tab">' + ak + '</table></div>' : '');
     }).catch(function(x){ document.getElementById('rg').innerHTML = ''; gagal(x, 'Angka ringkas gagal dimuat'); });
   }
@@ -238,7 +286,7 @@
     }).catch(function(x){ document.getElementById('log').innerHTML = ''; gagal(x, 'Riwayat tindakan gagal dimuat'); });
   }
 
-  /* ===== Kartu satu pengguna: status dulu (kenapa terkunci + tombol perbaikannya), detail lain dilipat ===== */
+  /* ===== Kartu satu pengguna ===== */
   var HARI30 = 30 * 864e5;
   function periksa(d){
     var pr = d.profil || {}, out = [];
@@ -270,78 +318,86 @@
     return { masalah: out, aktif: aktif };
   }
 
-  function pengguna(id){
+  function pengguna(id, bagian){
     tampil('<p class="adm-msg">Memuat...</p>');
     rpc('admin_pengguna', { p_id: id }).then(function(d){
-      var pr = d.profil || {}, cek = periksa(d), aktif = cek.aktif;
+      var pr = d.profil || {}, cek = periksa(d), aktif = cek.aktif, siapa = pr.nama || pr.email;
       var tersisa = PRODUK.filter(function(p){ return aktif.indexOf(p[0]) < 0; });
       var perAktif = (d.perangkat || []).filter(function(p){ return p.aktif; })[0];
       var adaBayar = 'pesanan' in d, lunas = (d.pesanan || []).some(function(o){ return o.status === 'paid'; });
+      var kv = d.kosakata || {}, sm = d.simulasi || {};
+
+      /* bagian Status: alasan terkunci + perbaikan, paket, perangkat */
       var kotak = cek.masalah.length
         ? cek.masalah.map(function(m, i){ return '<div class="adm-masalah' + (m.info ? ' info' : '') + '"><p>' + esc(m.t) + '</p>' + (m.a ? '<button type="button" class="adm-btn' + (m.ghost ? ' ghost' : '') + '" data-fix="' + i + '">' + esc(m.l) + '</button>' : '') + '</div>'; }).join('')
         : '<div class="adm-masalah ok"><p>Tidak ada yang terkunci. ' + (aktif.length ? 'Paket aktif: ' + esc(aktif.map(namaProduk).join(', ')) + '.' : 'Akun ini belum punya paket' + (adaBayar && !lunas ? ' dan belum pernah bayar' : '') + '.') + '</p></div>';
-      tampil('<button type="button" class="adm-btn ghost" id="kembali">← Kembali ke pencarian</button>'
-        + '<section class="page-title"><span class="kicker">' + esc(STATUS[pr.status] || pr.status || '') + '</span><h1 data-no-i18n>' + esc(pr.nama || pr.email || '-') + '</h1><p class="adm-msg" data-no-i18n>' + esc(pr.email || '') + ' · bergabung ' + esc(hari(pr.dibuat)) + '</p></section>'
-        + '<section class="adm-sec"><h2 class="section-title">Status</h2>' + kotak + '<div id="kembar"></div></section>'
-        + '<section class="adm-sec"><h2 class="section-title">Paket</h2><div class="adm-list">' + (aktif.length ? (d.akses || []).filter(function(a){ return !a.dicabut; }).map(function(a){ return '<div class="adm-row" style="cursor:default"><span>' + esc(namaProduk(a.produk)) + '<small>' + (a.sumber === 'payment' ? 'dibeli' : 'diberi admin') + ' · ' + esc(hari(a.sejak)) + '</small></span></div>'; }).join('') : '<p class="adm-msg">Belum punya paket.</p>') + '</div>'
-        + (tersisa.length ? '<div class="adm-act"><select class="adm-in" id="beri-p" style="flex:1">' + tersisa.map(function(p){ return '<option value="' + esc(p[0]) + '">' + esc(p[1]) + '</option>'; }).join('') + '</select><button type="button" class="adm-btn" id="beri">Beri paket</button></div>' : '') + '</section>'
-        + '<section class="adm-sec"><h2 class="section-title">Pembayaran</h2><div class="adm-list">' + (!adaBayar ? '<p class="adm-msg">Data pembayaran belum tampil. Jalankan ulang supabase/admin.sql di Supabase.</p>' : (d.pesanan.length ? d.pesanan.map(function(o){ var st = BAYAR[o.status] || [o.status, '']; return '<div class="adm-row" style="cursor:default"><span>' + esc((o.produk || []).map(namaProduk).join(' + ')) + '<small>' + rupiah(o.harga) + ' · ' + esc(hari(o.dibuat)) + '</small></span><span class="pill ' + st[1] + '">' + esc(st[0]) + '</span></div>'; }).join('') : '<p class="adm-msg">Belum pernah membuat pesanan.</p>')) + '</div></section>'
-        + '<section class="adm-sec"><h2 class="section-title">Perangkat</h2><p class="adm-msg">' + (perAktif ? 'Dipakai di: <b data-no-i18n>' + esc(perAktif.label || 'Perangkat') + '</b>, terakhir ' + esc(tgl(perAktif.terakhir)) + '.' : 'Tidak ada perangkat terkunci. Pengguna bisa masuk di perangkat mana pun.') + ' Pindah perangkat 30 hari terakhir: ' + (d.pindah_30h || 0) + ' kali.</p>'
-        + (perAktif ? '<div class="adm-act"><button type="button" class="adm-btn ghost" id="reset">Reset perangkat</button></div>' : '') + '</section>'
-        + '<details class="adm-sec adm-lain"><summary>Lainnya: progres belajar, peringatan, blokir, cabut paket</summary><div class="adm-isi" id="lain"></div></details>');
-      document.getElementById('kembali').onclick = dasbor;
+      var hStatus = kotak + '<div id="kembar"></div>'
+        + '<h2 class="section-title">Paket</h2><div class="adm-list">' + (aktif.length ? (d.akses || []).filter(function(a){ return !a.dicabut; }).map(function(a){ return '<div class="adm-row" style="cursor:default"><span>' + esc(namaProduk(a.produk)) + '<small>' + (a.sumber === 'payment' ? 'dibeli' : 'diberi admin') + ' · ' + esc(hari(a.sejak)) + '</small></span><button type="button" class="adm-btn ghost kecil" data-cabut="' + esc(a.produk) + '">Cabut</button></div>'; }).join('') : '<p class="adm-msg">Belum punya paket.</p>') + '</div>'
+        + (tersisa.length ? '<label class="adm-lbl" for="beri-p">Beri paket</label><div class="adm-act"><select class="adm-in" id="beri-p" style="flex:1">' + tersisa.map(function(p){ return '<option value="' + esc(p[0]) + '">' + esc(p[1]) + '</option>'; }).join('') + '</select><button type="button" class="adm-btn" id="beri">Beri</button></div>' : '')
+        + '<h2 class="section-title">Perangkat</h2><p class="adm-msg">' + (perAktif ? 'Dipakai di <b data-no-i18n>' + esc(perAktif.label || 'Perangkat') + '</b>, terakhir ' + esc(tgl(perAktif.terakhir)) + '.' : 'Tidak ada perangkat terkunci. Pengguna bisa masuk di perangkat mana pun.') + ' Pindah perangkat 30 hari terakhir: ' + (d.pindah_30h || 0) + ' kali.</p>'
+        + (perAktif ? '<div class="adm-act"><button type="button" class="adm-btn ghost" id="reset">Reset perangkat</button></div>' : '')
+        + (pr.status !== 'blokir' ? '<details class="adm-lain"><summary>Peringatan atau blokir</summary><div class="adm-isi"><label class="adm-lbl" for="alasan">Alasan (wajib, dibaca pengguna)</label><input class="adm-in" id="alasan" maxlength="300"><div class="adm-act"><button type="button" class="adm-btn ghost" data-t="peringatan">' + (pr.status === 'aktif' ? 'Beri peringatan' : 'Peringatan kedua (blokir)') + '</button><button type="button" class="adm-btn bahaya" data-t="blokir">Blokir sekarang</button></div><p class="adm-msg adm-err" id="e" hidden></p></div></details>' : '');
+
+      /* bagian Progres: kosakata, modul yang sudah dibuka, simulasi */
+      var kd = pct(kv.dikuasai || 0, kv.dicatat || 0), akur = pct(kv.benar || 0, (kv.benar || 0) + (kv.salah || 0));
+      var modul = Object.keys(MD_JUMLAH).map(function(b){ var m = (d.modul || {})[b] || { tuntas: 0, dibuka: 0 }; return { b: b, m: m, p: pct(m.tuntas, MD_JUMLAH[b]) }; })
+        .filter(function(x){ return x.m.dibuka > 0; }).sort(function(a, b){ return b.p - a.p; });
+      var simRows = (sm.terakhir || []).map(function(s){ return '<tr><td>' + esc(s.paket) + (s.demo ? ' (demo)' : '') + '</td><td><b>' + pct(s.benar, s.total) + '%</b> · ' + s.benar + '/' + s.total + '</td><td>' + esc(hari(s.selesai)) + '</td></tr>'; }).join('');
+      var hProgres = '<div class="adm-grid"><div class="panel adm-stat"><b>' + kd + '%</b><span>kosakata dikuasai</span></div><div class="panel adm-stat"><b>' + (sm.terbaik == null ? '-' : sm.terbaik + '%') + '</b><span>skor simulasi terbaik</span></div></div>'
+        + '<h2 class="section-title">Kosakata</h2><div class="panel adm-box">' + meter('Dikuasai', (kv.dikuasai || 0) + ' dari ' + (kv.dicatat || 0) + ' kata', kd) + '<p class="adm-msg">Jawaban benar ' + akur + '%. Latihan hari ini: ' + (d.kuota_hari_ini || 0) + ' soal' + (kv.hari_terakhir ? '.' : '. Belum pernah latihan.') + '</p></div>'
+        + '<h2 class="section-title">Modul</h2>' + (modul.length ? '<div class="panel adm-box">' + modul.map(function(x){ return meter('<span data-no-i18n>' + esc(MD_NAMA[x.b]) + '</span>', x.m.tuntas + ' dari ' + MD_JUMLAH[x.b] + ' bab', x.p); }).join('') + '</div>' : '<p class="adm-msg">Belum membuka modul.</p>')
+        + '<h2 class="section-title">Simulasi</h2><p class="adm-msg">' + (sm.jumlah || 0) + ' ujian penuh, ' + (sm.demo || 0) + ' demo. Rata-rata ' + (sm.rata == null ? '-' : sm.rata + '%') + '.</p>' + (simRows ? '<div class="panel"><table class="adm-tab">' + simRows + '</table></div>' : '');
+
+      /* bagian Riwayat: pembayaran dan peringatan */
+      var hRiwayat = '<h2 class="section-title">Pembayaran</h2><div class="adm-list">' + (!adaBayar ? '<p class="adm-msg">Data pembayaran belum tampil. Jalankan ulang supabase/admin.sql di Supabase.</p>' : (d.pesanan.length ? d.pesanan.map(function(o){ var st = BAYAR[o.status] || [o.status, '']; return '<div class="adm-row" style="cursor:default"><span>' + esc((o.produk || []).map(namaProduk).join(' + ')) + '<small>' + rupiah(o.harga) + ' · ' + esc(hari(o.dibuat)) + '</small></span><span class="pill ' + st[1] + '">' + esc(st[0]) + '</span></div>'; }).join('') : '<p class="adm-msg">Belum pernah membuat pesanan.</p>')) + '</div>'
+        + '<h2 class="section-title">Peringatan dan blokir</h2><div class="adm-list">' + ((d.pelanggaran || []).map(function(p){ return '<div class="adm-row" style="cursor:default"><span><b>' + esc(p.jenis) + '</b><small>' + esc(p.alasan) + ' · ' + esc(tgl(p.dibuat)) + '</small></span></div>'; }).join('') || '<p class="adm-msg">Bersih.</p>') + '</div>';
+
+      var BAG = [['status', 'Status' + (cek.masalah.some(function(m){ return !m.info; }) ? ' <i class="adm-dot" aria-label="ada masalah"></i>' : '')], ['progres', 'Progres'], ['riwayat', 'Riwayat']];
+      tampil('<button type="button" class="adm-back" id="kembali"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>' + (layar === 'progres' ? 'Progres belajar' : 'Pengguna') + '</button>'
+        + '<section class="page-title"><span class="kicker">' + esc(STATUS[pr.status] || pr.status || '') + '</span><h1 data-no-i18n>' + esc(siapa || '-') + '</h1><p class="adm-msg" data-no-i18n>' + esc(pr.email || '') + ' · bergabung ' + esc(hari(pr.dibuat)) + '</p></section>'
+        + '<div class="adm-seg" role="tablist" aria-label="Bagian">' + BAG.map(function(x){ return '<button type="button" role="tab" id="t-' + x[0] + '" aria-controls="b-' + x[0] + '" data-bag="' + x[0] + '">' + x[1] + '</button>'; }).join('') + '</div>'
+        + '<div class="adm-bag" role="tabpanel" id="b-status" aria-labelledby="t-status">' + hStatus + '</div>'
+        + '<div class="adm-bag" role="tabpanel" id="b-progres" aria-labelledby="t-progres">' + hProgres + '</div>'
+        + '<div class="adm-bag" role="tabpanel" id="b-riwayat" aria-labelledby="t-riwayat">' + hRiwayat + '</div>');
+      function pilih(b){
+        BAG.forEach(function(x){ var on = x[0] === b; document.getElementById('t-' + x[0]).setAttribute('aria-selected', on); document.getElementById('b-' + x[0]).hidden = !on; });
+      }
+      root.querySelectorAll('[data-bag]').forEach(function(t){ t.onclick = function(){ pilih(t.getAttribute('data-bag')); }; });
+      pilih(bagian || 'status');
+      document.getElementById('kembali').onclick = function(){ if (layar === 'progres') progres(); else if (layar === 'lain') lainnya(); else dasbor(); };
 
       function jalan(p, ok){ return p.then(function(){ info(ok, true); pengguna(id); }).catch(function(x){ gagal(x, 'Tindakan gagal'); }); }
       function beriSemua(ps){ return ps.reduce(function(pr0, k){ return pr0.then(function(){ return rpc('admin_beri_akses', { p_user: id, p_produk: k }); }); }, Promise.resolve()); }
-      function reset(){ if (confirm('Reset perangkat ' + (pr.nama || pr.email) + '?\n\nPengguna bisa masuk lagi di perangkat mana pun. Perangkat pertama yang dipakai jadi perangkat aktifnya.')) jalan(rpc('admin_reset_perangkat', { p_user: id }), 'Perangkat direset. Minta pengguna masuk lagi.'); }
+      function reset(){ if (confirm('Reset perangkat ' + siapa + '?\n\nPengguna bisa masuk lagi di perangkat mana pun. Perangkat pertama yang dipakai jadi perangkat aktifnya.')) jalan(rpc('admin_reset_perangkat', { p_user: id }), 'Perangkat direset. Minta pengguna masuk lagi.'); }
       root.querySelectorAll('[data-fix]').forEach(function(b){ b.onclick = function(){
         var m = cek.masalah[+b.getAttribute('data-fix')];
         if (m.a === 'reset') return reset();
-        if (m.a === 'pulihkan'){ if (confirm(m.l + ' untuk ' + (pr.nama || pr.email) + '?')) jalan(rpc('admin_pulihkan', { p_user: id, p_alasan: 'dipulihkan admin' }), 'Akun aktif lagi.'); return; }
-        if (m.a === 'beri' && confirm('Aktifkan paket ' + m.p.map(namaProduk).join(', ') + ' untuk ' + (pr.nama || pr.email) + '?')) jalan(beriSemua(m.p), 'Paket aktif lagi. Minta pengguna muat ulang situsnya.');
+        if (m.a === 'pulihkan'){ if (confirm(m.l + ' untuk ' + siapa + '?')) jalan(rpc('admin_pulihkan', { p_user: id, p_alasan: 'dipulihkan admin' }), 'Akun aktif lagi.'); return; }
+        if (m.a === 'beri' && confirm('Aktifkan paket ' + m.p.map(namaProduk).join(', ') + ' untuk ' + siapa + '?')) jalan(beriSemua(m.p), 'Paket aktif lagi. Minta pengguna muat ulang situsnya.');
       }; });
       var rb = document.getElementById('reset'); if (rb) rb.onclick = reset;
       var beri = document.getElementById('beri'); if (beri) beri.onclick = function(){
         var k = document.getElementById('beri-p').value;
-        if (confirm('Beri paket ' + namaProduk(k) + ' ke ' + (pr.nama || pr.email) + '?')) jalan(beriSemua([k]), 'Paket diberikan.');
+        if (confirm('Beri paket ' + namaProduk(k) + ' ke ' + siapa + '?')) jalan(beriSemua([k]), 'Paket diberikan.');
       };
+      root.querySelectorAll('[data-cabut]').forEach(function(b){ b.onclick = function(){ var k = b.getAttribute('data-cabut'); if (confirm('Cabut paket ' + namaProduk(k) + ' dari ' + siapa + '? Pengguna tidak bisa membukanya lagi.')) jalan(rpc('admin_cabut_akses', { p_user: id, p_produk: k }), 'Paket dicabut.'); }; });
+      root.querySelectorAll('[data-t]').forEach(function(b){ b.onclick = function(){
+        var t = b.getAttribute('data-t'), al = document.getElementById('alasan').value.trim(), e = document.getElementById('e');
+        if (!al) return galat(e, 'Isi alasan dulu.');
+        if (!confirm((t === 'blokir' ? 'Blokir' : 'Beri peringatan ke') + ' ' + siapa + '?')) return;
+        jalan(t === 'peringatan' ? rpc('admin_peringatan', { p_user: id, p_alasan: al }) : rpc('admin_blokir', { p_user: id, p_alasan: al }), t === 'peringatan' ? 'Peringatan dicatat.' : 'Akun diblokir.');
+      }; });
 
       /* akun lain bernama sama: sering terjadi bila pengguna masuk dengan akun Google yang berbeda */
       var nm = (pr.nama || '').trim();
       if (nm) rpc('admin_cari', { p_q: nm }).then(function(rows){
-        var lain = rows.filter(function(u){ return u.id !== id; });
-        if (lain.length) document.getElementById('kembar').innerHTML = '<div class="adm-masalah info"><p>Ada ' + lain.length + ' akun lain bernama mirip. Bisa jadi pengguna masuk dengan akun Google yang berbeda dari yang dipakai saat membayar.</p></div><div class="adm-list">' + lain.map(baris).join('') + '</div>';
+        var lain = rows.filter(function(u){ return u.id !== id; }), el = document.getElementById('kembar');
+        if (lain.length && el) el.innerHTML = '<div class="adm-masalah info"><p>Ada ' + lain.length + ' akun lain bernama mirip. Bisa jadi pengguna masuk dengan akun Google yang berbeda dari yang dipakai saat membayar.</p></div><div class="adm-list">' + lain.map(baris).join('') + '</div>';
       }).catch(function(){});
-
-      /* yang jarang dipakai: dibuat saat "Lainnya" dibuka */
-      root.querySelector('details.adm-lain').addEventListener('toggle', function(){
-        if (!this.open || this.dataset.ok) return; this.dataset.ok = '1';
-        var kv = d.kosakata || {}, sm = d.simulasi || {};
-        var modul = Object.keys(MD_JUMLAH).map(function(b){ var m = (d.modul || {})[b] || { tuntas: 0, dibuka: 0 }; var p = pct(m.tuntas, MD_JUMLAH[b]);
-          return '<div class="adm-row" style="cursor:default"><span><span data-no-i18n>' + esc(MD_NAMA[b]) + '</span><small>' + m.tuntas + ' dari ' + MD_JUMLAH[b] + ' bab selesai · ' + m.dibuka + ' dibuka</small>' + bar(p) + '</span><span class="adm-pct">' + p + '%</span></div>'; }).join('');
-        var kd = pct(kv.dikuasai || 0, kv.dicatat || 0), akur = pct(kv.benar || 0, (kv.benar || 0) + (kv.salah || 0));
-        var simRows = (sm.terakhir || []).map(function(s){ return '<tr><td>' + esc(s.paket) + (s.demo ? ' (demo)' : '') + '</td><td>' + s.benar + '/' + s.total + ' · ' + pct(s.benar, s.total) + '%</td><td>' + esc(tgl(s.selesai)) + '</td></tr>'; }).join('');
-        document.getElementById('lain').innerHTML =
-          '<h3 class="adm-sub">Progres belajar</h3><div class="adm-list">'
-          + '<div class="adm-row" style="cursor:default"><span>Kosakata<small>' + (kv.dikuasai || 0) + ' dikuasai dari ' + (kv.dicatat || 0) + ' kata dilatih · jawaban benar ' + akur + '%</small>' + bar(kd) + '</span><span class="adm-pct">' + kd + '%</span></div>'
-          + modul
-          + '<div class="adm-row" style="cursor:default"><span>Simulasi<small>' + (sm.jumlah || 0) + ' ujian penuh · ' + (sm.demo || 0) + ' demo · terbaik ' + (sm.terbaik == null ? '-' : sm.terbaik + '%') + ' · rata-rata ' + (sm.rata == null ? '-' : sm.rata + '%') + '</small></span></div>'
-          + '</div>' + (simRows ? '<div class="panel"><table class="adm-tab">' + simRows + '</table></div>' : '') + '<p class="adm-msg">Jatah kosakata hari ini: ' + (d.kuota_hari_ini || 0) + ' soal.</p>'
-          + '<h3 class="adm-sub">Riwayat peringatan</h3><div class="adm-list">' + ((d.pelanggaran || []).map(function(p){ return '<div class="adm-row" style="cursor:default"><span><b>' + esc(p.jenis) + '</b><small>' + esc(p.alasan) + ' · ' + esc(tgl(p.dibuat)) + '</small></span></div>'; }).join('') || '<p class="adm-msg">Bersih.</p>') + '</div>'
-          + (pr.status !== 'blokir' ? '<h3 class="adm-sub">Peringatan atau blokir</h3><input class="adm-in" id="alasan" maxlength="300" placeholder="Alasan (wajib, dibaca pengguna)"><div class="adm-act"><button type="button" class="adm-btn ghost" data-t="peringatan">' + (pr.status === 'aktif' ? 'Beri peringatan' : 'Peringatan kedua (blokir)') + '</button><button type="button" class="adm-btn bahaya" data-t="blokir">Blokir sekarang</button></div><p class="adm-msg adm-err" id="e" hidden></p>' : '')
-          + (aktif.length ? '<h3 class="adm-sub">Cabut paket</h3><div class="adm-list">' + aktif.map(function(k){ return '<div class="adm-row" style="cursor:default"><span>' + esc(namaProduk(k)) + '</span><button type="button" class="adm-btn ghost" data-cabut="' + esc(k) + '">Cabut</button></div>'; }).join('') + '</div>' : '');
-        root.querySelectorAll('[data-cabut]').forEach(function(b){ b.onclick = function(){ var k = b.getAttribute('data-cabut'); if (confirm('Cabut paket ' + namaProduk(k) + ' dari ' + (pr.nama || pr.email) + '? Pengguna tidak bisa membukanya lagi.')) jalan(rpc('admin_cabut_akses', { p_user: id, p_produk: k }), 'Paket dicabut.'); }; });
-        root.querySelectorAll('[data-t]').forEach(function(b){ b.onclick = function(){
-          var t = b.getAttribute('data-t'), al = document.getElementById('alasan').value.trim(), e = document.getElementById('e');
-          if (!al) return galat(e, 'Isi alasan dulu.');
-          if (!confirm((t === 'blokir' ? 'Blokir' : 'Beri peringatan ke') + ' ' + (pr.nama || pr.email) + '?')) return;
-          jalan(t === 'peringatan' ? rpc('admin_peringatan', { p_user: id, p_alasan: al }) : rpc('admin_blokir', { p_user: id, p_alasan: al }), t === 'peringatan' ? 'Peringatan dicatat.' : 'Akun diblokir.');
-        }; });
-      });
-    }).catch(function(x){ tampil('<button type="button" class="adm-btn ghost" id="kembali">← Kembali ke pencarian</button>'); document.getElementById('kembali').onclick = dasbor; gagal(x, 'Data pengguna gagal dimuat'); });
+    }).catch(function(x){ tampil('<button type="button" class="adm-back" id="kembali">Kembali</button>'); document.getElementById('kembali').onclick = dasbor; gagal(x, 'Data pengguna gagal dimuat'); });
   }
-  /* satu pendengar untuk semua baris pengguna (hasil cari, mencurigakan, akun bernama mirip) */
-  root.addEventListener('click', function(e){ var b = e.target.closest('[data-u]'); if (b) pengguna(b.getAttribute('data-u')); });
+  /* satu pendengar untuk semua baris pengguna (hasil cari, progres, mencurigakan, akun bernama mirip) */
+  root.addEventListener('click', function(e){ var b = e.target.closest('[data-u]'); if (b) pengguna(b.getAttribute('data-u'), b.getAttribute('data-tab-u')); });
 
   var sesiAda = false;
   function mulai(){
