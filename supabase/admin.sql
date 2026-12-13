@@ -230,8 +230,17 @@ begin
        'rata', (select round(avg(benar * 100.0 / total)) from public.riwayat_sim where user_id = p_id and not demo),
        'terakhir', coalesce((select jsonb_agg(jsonb_build_object('paket', paket, 'demo', demo, 'benar', benar, 'total', total, 'detik', detik, 'selesai', selesai) order by selesai desc)
                     from (select * from public.riwayat_sim where user_id = p_id order by selesai desc limit 10) z), '[]'::jsonb)),
-    'kuota_hari_ini', coalesce((select dipakai from public.kuota_harian where user_id = p_id and hari = current_date), 0)
+    'kuota_hari_ini', coalesce((select dipakai from public.kuota_harian where user_id = p_id and hari = current_date), 0),
+    -- untuk kartu status panel admin: kapan terakhir pindah / ditolak pindah perangkat
+    'pindah_terakhir', (select max(moved_at) from public.device_transfers where user_id = p_id),
+    'ditolak_terakhir', (select max(waktu) from public.peristiwa where user_id = p_id and jenis = 'perangkat_ditolak'),
+    'reset_terakhir', (select max(at) from public.audit_logs where action = 'reset_perangkat' and target = p_id::text)
   ) into r;
+  -- pesanan (tabel dari pembayaran.sql, yang dijalankan setelah file ini; dilewati bila belum ada)
+  if to_regclass('public.pesanan') is not null then
+    r := r || jsonb_build_object('pesanan', coalesce((select jsonb_agg(jsonb_build_object('id', id, 'kode', kode, 'produk', produk, 'harga', harga, 'status', status, 'dibuat', created_at, 'dibayar', dibayar_at) order by created_at desc)
+                 from (select * from public.pesanan where user_id = p_id order by created_at desc limit 20) z), '[]'::jsonb));
+  end if;
   return r;
 end $$;
 
@@ -289,6 +298,17 @@ begin
   perform public.admin_catat('pulihkan', p_user::text, jsonb_build_object('alasan', p_alasan));
 end $$;
 
+-- lepas perangkat aktif (kunci 1 akun 1 perangkat): pengguna bisa masuk lagi di perangkat mana pun,
+-- perangkat pertama yang dipakai setelah ini jadi perangkat aktif. Catatan pindah 30 hari tidak dihapus.
+create or replace function public.admin_reset_perangkat(p_user uuid) returns void
+language plpgsql security definer set search_path = public as $$
+begin
+  perform public.perlu_admin();
+  if not exists (select 1 from public.profiles where id = p_user) then raise exception 'pengguna tidak ada'; end if;
+  update public.devices set active = false where user_id = p_user and active;
+  perform public.admin_catat('reset_perangkat', p_user::text, null);
+end $$;
+
 create or replace function public.admin_log() returns table (waktu timestamptz, admin text, aksi text, target text, meta jsonb)
 language plpgsql stable security definer set search_path = public as $$
 begin
@@ -299,11 +319,11 @@ end $$;
 revoke all on function public.akun_ok(), public.akun_status(), public.akun_peringatan_baca(), public.adalah_admin(), public.perlu_admin(),
   public.admin_catat(text, text, jsonb), public.admin_ringkasan(), public.admin_mencurigakan_dalam(), public.admin_mencurigakan(),
   public.admin_cari(text), public.admin_pengguna(uuid), public.admin_beri_akses(uuid, text), public.admin_cabut_akses(uuid, text),
-  public.admin_peringatan(uuid, text), public.admin_blokir(uuid, text), public.admin_pulihkan(uuid, text), public.admin_log() from public, anon;
+  public.admin_peringatan(uuid, text), public.admin_blokir(uuid, text), public.admin_pulihkan(uuid, text), public.admin_reset_perangkat(uuid), public.admin_log() from public, anon;
 grant execute on function public.akun_status(), public.akun_peringatan_baca(), public.adalah_admin(),
   public.admin_ringkasan(), public.admin_mencurigakan(), public.admin_cari(text), public.admin_pengguna(uuid),
   public.admin_beri_akses(uuid, text), public.admin_cabut_akses(uuid, text), public.admin_peringatan(uuid, text),
-  public.admin_blokir(uuid, text), public.admin_pulihkan(uuid, text), public.admin_log() to authenticated;
+  public.admin_blokir(uuid, text), public.admin_pulihkan(uuid, text), public.admin_reset_perangkat(uuid), public.admin_log() to authenticated;
 -- fungsi dalam (akun_ok, perlu_admin, admin_catat, admin_mencurigakan_dalam) tidak bisa dipanggil dari browser
 revoke execute on function public.akun_ok() from authenticated;
 revoke all on function public.produk_daftar(), public.admin_peran(), public.admin_mode_ambil(), public.admin_mode_set(text), public.akses_saya() from public, anon;
