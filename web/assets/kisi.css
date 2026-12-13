@@ -173,7 +173,7 @@ body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-i
 
 /* Judul halaman: label kecil (merah) + judul + kalimat pengantar */
 .page-title{display:flex;flex-direction:column;gap:var(--s-1)}
-.page-title .kicker{font:700 var(--t-xs)/1.4 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.page-title .kicker{font:600 var(--t-sm)/1.4 var(--f-body);color:var(--acc)}
 .page-title h1{margin:0;font:800 var(--t-xl)/1.25 var(--f-head);letter-spacing:0;color:var(--ink)}
 .page-title h1 .hl{color:var(--acc)}  /* kata yang ditonjolkan, mis. nama */
 .page-title p{margin:0;color:var(--muted);font-size:var(--t-sm)}
