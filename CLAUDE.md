@@ -115,7 +115,7 @@ Spesifikasi lengkap dan wajib diikuti: `docs/spesifikasi-teknis.md` (arsitektur,
 ## Perlindungan materi berbayar (wajib di Tahap 2, keputusan pemilik)
 
 - Modul dan soal hanya di server, dikirim per bab/per soal ke akun yang login dan sudah membeli (bukan file statis, bukan PDF). Kunci jawaban dikirim setelah jawaban dikumpulkan.
-- **1 akun = 1 perangkat.** Login di perangkat baru mengeluarkan perangkat lama atau meminta pindah perangkat; pindah perangkat dibatasi (mis. 1× per 30 hari) atau lewat admin.
+- **1 akun = 1 sesi aktif (keputusan pemilik 14 Des 2026).** Login baru mengeluarkan sesi di perangkat lama (tanpa blokir 30 hari lagi); pindah dibatasi `perangkat_batas_harian()` kali per 24 jam (sekarang 1, di `supabase/admin.sql`), selebihnya lewat Reset perangkat di admin. Tanda perangkat ada di localStorage tiap browser, jadi ganti browser = pindah perangkat.
 - Batas laju buka bab/soal per jam; akun yang menguras data diblokir sementara.
 - Watermark samar ID/email pembeli di halaman materi.
 - Penghambat ringan (sudah dipasang di Tahap 1 lewat `web/assets/lindung.js` + aturan `.lindung` di `kisi.css`, dimuat sebelum `i18n.js` di setiap halaman): teks tidak bisa dipilih/disalin/dipotong/diseret, klik kanan dan cetak dimatikan (kolom isian tetap normal), isi diburamkan saat halaman ditinggal atau jendela kehilangan fokus (komputer) dan saat tombol awal pintasan screenshot ditekan (Cmd+Shift di Mac, Win+Shift/PrintScreen di Windows; ditahan min. 3 detik), clipboard dikosongkan setelah PrintScreen. Soal dan pilihan diacak.

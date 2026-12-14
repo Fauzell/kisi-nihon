@@ -2165,6 +2165,23 @@ body.ovl-open{overflow:hidden}
   var auNote = document.getElementById('au-note'), auErr = document.getElementById('au-err');
   if (!window.KISI_PROTOTIPE) auNote.hidden = true;
   function auGalat(t){ auErr.textContent = (window.KN ? KN.t(t) : t); auErr.hidden = false; }
+  /* satu sesi aktif (14 Des 2026): login di perangkat lain mengeluarkan sesi di sini; pindah dibatasi per hari */
+  var AU_KELUAR = 'Akunmu dipakai masuk di perangkat lain, jadi di sini kamu keluar. Masuk lagi untuk lanjut di sini.';
+  function auBlokirPerangkat(iso){
+    var dasar = 'Batas pindah perangkat hari ini sudah habis.';
+    var l = window.KN ? KN.lang : 'id', d = iso ? new Date(iso) : null;
+    dasar = window.KN ? KN.t(dasar) : dasar;
+    if (!d || isNaN(d) || d <= new Date()) return dasar;
+    var w = d.toLocaleString(l === 'ja' ? 'ja-JP' : l === 'en' ? 'en-GB' : 'id-ID', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+    return dasar + (l === 'ja' ? '' : ' ') + (l === 'ja' ? w + 'から再びログインできます。' : l === 'en' ? 'You can sign in here again from ' + w + '.' : 'Kamu bisa masuk di sini lagi mulai ' + w + '.');
+  }
+  /* saat tab dibuka lagi: cek apakah akun sudah masuk di perangkat lain (paling sering 1x per menit, hemat kuota Supabase) */
+  var auCekTerakhir = 0;
+  document.addEventListener('visibilitychange', function(){
+    if (document.hidden || window.KISI_PROTOTIPE || !window.kisiAkun || !kisiAkun.punyaToken() || Date.now() - auCekTerakhir < 6e4) return;
+    auCekTerakhir = Date.now();
+    kisiAkun.cekSesi().then(function(k){ if (!k) return; auSet(false); location.hash = '#masuk'; auGalat(AU_KELUAR); });
+  });
   document.getElementById('au-google').addEventListener('click', function(){
     if (window.KISI_PROTOTIPE){ auSet(true); auGated = false; if (!tujuanBuka()) location.hash = '#b'; return; }
     auErr.hidden = true;
@@ -2293,7 +2310,8 @@ body.ovl-open{overflow:hidden}
       else route();
     } else {
       auSet(false);
-      if (r.perangkat === 'blocked'){ location.hash = '#masuk'; auGalat('Akun ini sedang dipakai di perangkat lain. Pindah perangkat baru bisa 30 hari sekali.'); }
+      if (r.perangkat === 'keluar'){ location.hash = '#masuk'; auGalat(AU_KELUAR); }
+      else if (r.perangkat === 'blocked'){ location.hash = '#masuk'; auGalat(auBlokirPerangkat(r.bolehPindah)); }
       else if (r.perangkat === 'diblokir'){ location.hash = '#masuk'; auGalat('Akunmu diblokir karena melanggar Syarat penggunaan. Kalau merasa keliru, hubungi pengelola KISI NIHON.'); }
       else if (AU_LOCK.indexOf(location.hash) >= 0) route();
     }

@@ -267,22 +267,48 @@ window.kisiAkun = (function(){
     }).then(function(r){ if (r && r.error) throw r.error; });
   }
 
-  /* Dipanggil saat halaman dibuka. Hasil: { masuk: bool, perangkat: 'ok'|'moved'|'blocked', nama, email } */
+  /* Satu sesi aktif (14 Des 2026): login baru (ada ?code= dari Google) mengambil alih perangkat aktif; halaman yang
+     dibuka dengan sesi lama hanya memeriksa. Hasil register_device: 'ok' | 'moved' | 'keluar' (akun sudah dipakai
+     login di perangkat lain) | 'blocked' (batas pindah per hari habis) | 'diblokir' (akun diblokir admin). */
+  function bolehPindah(c){
+    return Promise.resolve(c.rpc('perangkat_boleh_pindah')).then(function(t){ return t && !t.error && t.data ? t.data : null; }, function(){ return null; });
+  }
+  /* Dipanggil saat halaman dibuka. Hasil: { masuk: bool, perangkat, bolehPindah (bila blocked), nama, email } */
   function mulai(){
-    if (!punyaToken() && !/[?&]code=/.test(location.search)) return Promise.resolve({ masuk: false });
+    var baru = /[?&]code=/.test(location.search);
+    if (!punyaToken() && !baru) return Promise.resolve({ masuk: false });
     return muat().then(function(c){
       return c.auth.getSession().then(function(r){
         var s = r.data && r.data.session;
-        if (/[?&]code=/.test(location.search)) history.replaceState(null, '', location.pathname + location.hash);
+        if (baru) history.replaceState(null, '', location.pathname + location.hash);
         if (!s) return { masuk: false };
-        return c.rpc('register_device', { p_hash: idPerangkat(), p_label: labelPerangkat() }).then(function(d){
+        return c.rpc('register_device', { p_hash: idPerangkat(), p_label: labelPerangkat(), p_masuk: baru }).then(function(d){
           var m = s.user.user_metadata || {};
           var hasil = d.error ? 'error' : d.data;
-          if (hasil === 'blocked' || hasil === 'diblokir') return c.auth.signOut().then(function(){ return { masuk: false, perangkat: hasil }; });
+          if (hasil === 'keluar') return keluarSaja(c).then(function(){ return { masuk: false, perangkat: hasil }; });
+          if (hasil === 'blocked') return bolehPindah(c).then(function(boleh){
+            return c.auth.signOut().then(function(){ return { masuk: false, perangkat: hasil, bolehPindah: boleh }; });
+          });
+          if (hasil === 'diblokir') return c.auth.signOut().then(function(){ return { masuk: false, perangkat: hasil }; });
           return { masuk: true, uid: s.user.id, perangkat: hasil, nama: m.full_name || m.name || '', email: s.user.email || '' };
         });
       });
     }).catch(function(){ return { masuk: false, galat: true }; });
+  }
+  /* Dipanggil saat tab dibuka lagi: bila akun sudah login di perangkat lain, keluar di sini. Hasil: true bila dikeluarkan */
+  function cekSesi(){
+    if (!punyaToken()) return Promise.resolve(false);
+    return muat().then(function(c){
+      return c.rpc('register_device', { p_hash: idPerangkat(), p_label: labelPerangkat(), p_masuk: false }).then(function(d){
+        if (d && !d.error && d.data === 'keluar') return keluarSaja(c).then(function(){ return true; });
+        return false;
+      });
+    }).catch(function(){ return false; });
+  }
+  /* dikeluarkan karena login di perangkat lain: data di sini TIDAK dikirim (bisa lebih lama dari data perangkat baru) */
+  function keluarSaja(c){
+    clearTimeout(tunda); tunda = null; clearTimeout(tundaKata); tundaKata = null;
+    return Promise.resolve(c.auth.signOut()).catch(function(){}).then(function(){ hapusLokal(); });
   }
 
   /* Keluar: kirim dulu data yang ada di perangkat, lalu hapus salinannya hanya bila pengirimannya berhasil
@@ -322,5 +348,5 @@ window.kisiAkun = (function(){
       }).catch(function(){ return 'galat'; });
   }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, riwayatBayar: riwayatBayar, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, pesananBatal: pesananBatal, simpanStreak: simpanStreak, kirimSaran: kirimSaran, soal: soal, kunci: kunci, rest: URL + '/rest/v1/', key: KEY };
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, cekSesi: cekSesi, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, riwayatBayar: riwayatBayar, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, pesananBatal: pesananBatal, simpanStreak: simpanStreak, kirimSaran: kirimSaran, soal: soal, kunci: kunci, rest: URL + '/rest/v1/', key: KEY };
 })();

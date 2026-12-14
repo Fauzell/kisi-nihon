@@ -287,7 +287,7 @@
   }
 
   /* ===== Kartu satu pengguna ===== */
-  var HARI30 = 30 * 864e5;
+  var HARI1 = 864e5;
   function periksa(d){
     var pr = d.profil || {}, out = [];
     var aktif = (d.akses || []).filter(function(a){ return !a.dicabut; }).map(function(a){ return a.produk; });
@@ -299,9 +299,9 @@
       out.push({ t: 'Akun sedang diberi peringatan. Masih bisa dipakai, tapi peringatan berikutnya langsung memblokir.', a: 'pulihkan', l: 'Hapus peringatan', ghost: 1 });
     }
     var dt = d.ditolak_terakhir ? new Date(d.ditolak_terakhir) : null, rs = d.reset_terakhir ? new Date(d.reset_terakhir) : null;
-    if (dt && Date.now() - dt < HARI30 && (!rs || dt > rs)){
-      var boleh = d.pindah_terakhir ? hari(new Date(new Date(d.pindah_terakhir).getTime() + HARI30)) : '';
-      out.push({ t: 'Ditolak masuk ' + (d.ditolak_30h || 1) + ' kali karena ganti perangkat (terakhir ' + hari(dt) + '). Aturannya pindah perangkat hanya 1 kali per 30 hari' + (boleh ? ', jadi baru bisa pindah sendiri mulai ' + boleh : '') + '.', a: 'reset', l: 'Reset perangkat' });
+    if (dt && Date.now() - dt < HARI1 && (!rs || dt > rs)){
+      var boleh = d.boleh_pindah ? tgl(d.boleh_pindah) : '';
+      out.push({ t: 'Ditolak masuk ' + (d.ditolak_24j || 1) + ' kali dalam 24 jam karena batas pindah perangkat per hari habis (terakhir ' + tgl(dt) + ')' + (boleh ? '. Bisa masuk sendiri lagi mulai ' + boleh : '') + '.', a: 'reset', l: 'Reset perangkat' });
     }
     (d.pesanan || []).filter(function(o){ return o.status === 'paid'; }).forEach(function(o){
       var kurang = (o.produk || []).filter(function(k){ return aktif.indexOf(k) < 0 && !disebut[k]; });
