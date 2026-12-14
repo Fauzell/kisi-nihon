@@ -22,9 +22,8 @@ window.KN_DATA = function(tr){
     ['Hanya jumlah benar dan persentase. Bukan skor resmi.','正解数と割合のみです。公式スコアではありません。','Only the number correct and the percentage. Not an official score.'],
     ['Penguasaan kosakata','語彙の習熟度','Vocabulary mastery'],
     ['Progres belajar','学習の進み具合','Learning progress'],
-    ['Grup WhatsApp komunitas JFT dan bidang SSW pilihanmu','JFTと自分のSSW分野のWhatsAppコミュニティ','Access to the JFT and your SSW field WhatsApp community groups'],
+    ['Grup WhatsApp komunitas JFT','JFTのWhatsAppコミュニティ','Access to the JFT WhatsApp community group'],
     ['Akses grup WhatsApp komunitas bidang SSW-mu','自分のSSW分野のWhatsAppコミュニティに参加できる','Access to your SSW field WhatsApp community group'],
-    ['Grup WhatsApp komunitas untuk kedua bidang SSW','両方のSSW分野のWhatsAppコミュニティに参加できる','Access to the WhatsApp community groups of both SSW fields'],
     ['Peringatan dari admin','管理者からの警告','Warning from the admin'],
     ['Pelanggaran berikutnya akan membuat akunmu diblokir.','次に違反すると、アカウントがブロックされます。','The next violation will get your account blocked.'],
     ['Mengerti','了解しました','Understood'],
@@ -284,8 +283,8 @@ window.KN_DATA = function(tr){
     ['JFT-Basic A2 & SSW per bidang','JFT-Basic A2・分野別特定技能','JFT-Basic A2 & SSW by field'], ['Bank Kosakata','語彙バンク','Vocabulary Bank'], ['Akses Modul','モジュールを開く','Open modules'],
     ['Kata hari ini','今日のことば','Word of the day'], ['Info dan promo','お知らせ','News and promos'],
     ['[Banner info / promo]','[お知らせバナー]','[News / promo banner]'], ['Gambar 1200×500 · bisa digeser (slider)','画像 1200×500・スライド表示','Image 1200×500 · swipeable slider'],
-    ['Grup Belajar Saya','学習グループ','My study groups'], ['[3] grup sesuai akses kamu','利用できるグループ：[3]','[3] groups for your access'],
-    ['Tutup ▲','閉じる ▲','Close ▲'], ['Buka ▼','開く ▼','Open ▼'], ['Gabung Grup','グループに参加','Join group'],
+    ['Grup Belajar Saya','学習グループ','My study groups'], ['Grup umum terbuka untuk semua','一般グループは誰でも参加できます','The general group is open to everyone'], ['Gabung grup umum','一般グループに参加','Join the general group'],
+    ['Tutup ▲','閉じる ▲','Close ▲'], ['Buka ▼','開く ▼','Open ▼'],
     ['Tanya admin lewat WhatsApp','WhatsAppで管理者に質問','Ask the admin on WhatsApp'], ['Notifikasi, 2 baru','通知（新着2件）','Notifications, 2 new'],
 
     // --- latihan (menu) ---
@@ -492,6 +491,7 @@ window.KN_DATA = function(tr){
   /* Teks yang mengandung angka/nama: [pola, 日本語, English] ($1, $2 ... = bagian yang ditangkap) */
   var POLA = [
     [/^(\d+) bab · (\d+) istilah$/, '$1章・用語$2語', '$1 chapters · $2 terms'],
+    [/^(\d+) grup sesuai akses kamu, plus grup umum$/, '利用できるグループ：$1＋一般グループ', '$1 groups for your access, plus the general group'],
     [/^(\d+) bab lainnya$/, 'ほか$1章', '$1 more chapters'],
     [/^(\d+) bab · (\d+) dibuka$/, '$1章・$2章開いた', '$1 chapters · $2 opened'],
     [/^(\d+) bab$/, '$1章', '$1 chapters'],
