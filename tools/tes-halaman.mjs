@@ -5,7 +5,8 @@
      1. sintaks setiap file JS milik sendiri dan setiap skrip di dalam HTML;
      2. setiap src/href lokal di HTML menunjuk file yang ada;
      3. halaman dibuka di peramban tiruan (jsdom) sebagai tamu dan sebagai pengguna masuk (mode prototipe),
-        lalu tiap menu (#b, #l, #p, ...) dibuka satu per satu: tidak boleh ada error JavaScript.
+        lalu tiap menu (#b, #l, #p, ...) dibuka satu per satu: tidak boleh ada error JavaScript;
+     4. kartu Latihan kosakata terbuka lagi bagi pemilik akses setelah aksesnya termuat (akun palsu, tanpa Supabase).
    Tanpa internet: permintaan ke luar (Supabase, Google) ditolak, file lokal disajikan dari folder yang diuji.
    Keluar dengan kode 1 bila ada yang salah. */
 import fs from 'node:fs';
@@ -64,8 +65,12 @@ const keFile = (u) => {
   return fs.existsSync(p) ? p : null;
 };
 class Pemuat extends ResourceLoader {
+  constructor(tambahan) { super(); this.tambahan = tambahan || {}; }
   fetch(url, opt) {
     const f = keFile(url);
+    /* skenario: kode tambahan di akhir file tertentu (mis. akun palsu setelah assets/akun.js) */
+    const ekor = f && this.tambahan[path.relative(DIR, f).split(path.sep).join('/')];
+    if (ekor) { const p = Promise.resolve(Buffer.from(fs.readFileSync(f, 'utf8') + '\n;' + ekor)); p.abort = () => {}; return p; }
     if (!f) return url.startsWith(ASAL) ? Promise.reject(new Error('tidak ada: ' + url)) : null; /* luar: abaikan diam-diam */
     return super.fetch('file://' + f, opt);
   }
@@ -129,6 +134,51 @@ for (const hal of HALAMAN) {
       dom.window.close();
     }
   }
+}
+
+/* 4. Pemilik akses yang sudah menjawab lebih dari jatah gratis hari ini, lalu membuka halaman di perangkat yang daftar
+   aksesnya masih kosong (mis. baru masuk lagi setelah keluar di perangkat lain). Saat halaman dibuka kartu Latihan
+   kosakata terkunci "jatah habis"; setelah akses akun termuat kartu harus terbuka lagi tanpa muat ulang (bug 15 Des 2026).
+   Juga: materi istilah SSW yang dipilih sebelumnya dipakai lagi setelah aksesnya termuat. Akun Supabase diganti akun palsu. */
+const AKUN_PALSU = `Object.assign(window.kisiAkun, {
+  punyaToken: function(){ return true; },
+  mulai: function(){ return Promise.resolve({ masuk: true, uid: 'tes', perangkat: 'ok' }); },
+  peran: function(){ return Promise.resolve(null); }, statusAkun: function(){ return Promise.resolve(null); },
+  sinkron: function(){ return new Promise(function(r){ setTimeout(function(){ localStorage.setItem('kisi-akses', JSON.stringify(window.__aksesNanti)); r(); }, 200); }); },
+  akses: function(){ return Promise.resolve(JSON.parse(localStorage.getItem('kisi-akses') || '[]')); },
+  simpanKuota: function(){}, simpanKosakata: function(){}, simpanStreak: function(){}, simpanModul: function(){}
+});`;
+for (const sk of [
+  { nama: 'pemilik JFT, jatah gratis hari ini sudah terpakai', akses: ['jft'], src: null },
+  { nama: 'pemilik 介護, materi istilah 介護 dipilih sebelumnya', akses: ['ssw:kaigo'], src: 's:介護' },
+]) {
+  const errs = [];
+  galatTerbuka = errs;
+  const vc = new VirtualConsole();
+  vc.on('jsdomError', (e) => { const m = String(e.detail?.stack || e.detail || e.message); if (!ABAIKAN.test(e.message + m)) errs.push(e.message + ' ' + m.split('\n').slice(0, 2).join(' | ')); });
+  const d = new Date(), hari = d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
+  const dom = new JSDOM(fs.readFileSync(path.join(DIR, 'index.html'), 'utf8'), {
+    url: `${ASAL}/index.html#l`, runScripts: 'dangerously', resources: new Pemuat({ 'assets/akun.js': AKUN_PALSU }), pretendToBeVisual: true, virtualConsole: vc,
+    beforeParse: (win) => {
+      siapkan(win, false, errs);
+      win.__aksesNanti = sk.akses;
+      win.localStorage.setItem('kisi-sesi', String(Date.now()));
+      win.localStorage.setItem('kisi-vk-kuota', JSON.stringify({ d: hari, n: 25 }));
+      if (sk.src) win.localStorage.setItem('kisi-vk-src', sk.src);
+    },
+  });
+  const label = `index.html #l (${sk.nama})`;
+  await new Promise((r) => { dom.window.addEventListener('load', r); setTimeout(r, 5000); });
+  await tunggu(900);
+  dibuka++;
+  const doc = dom.window.document, opts = doc.getElementById('vk-opts');
+  if (doc.querySelector('#vk-card .vk-lock:not([hidden])') || opts.hidden || !opts.children.length)
+    gagal.push(`${label}: kartu Latihan kosakata masih terkunci setelah akses akun termuat`);
+  if (sk.src && doc.getElementById('vk-src').value !== sk.src)
+    gagal.push(`${label}: materi ${sk.src} tidak dipakai lagi setelah akses termuat (terpilih: ${doc.getElementById('vk-src').value})`);
+  for (const e of errs.splice(0)) gagal.push(`${label}: error JavaScript: ${e}`);
+  galatTerbuka = null;
+  dom.window.close();
 }
 
 if (gagal.length) {
