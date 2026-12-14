@@ -334,7 +334,7 @@ footer{background:var(--kisi) var(--dark)}
 .tile-sm .ico{color:var(--on-dark-acc);display:flex;flex:none}
 .tile-sm .t{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3}
 .tile-sm small{font-family:var(--f-jp);font-size:11px;color:var(--on-dark-acc);font-weight:600}
-.tile-sm b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile-sm b{overflow-wrap:break-word}   /* 14 Des 2026: label boleh dua baris, tidak terpotong "Bank Kosak…" di HP 360px */
 .word{display:flex;gap:16px;align-items:center}
 .stamp{flex:none;width:68px;height:68px;border-radius:50%;border:2px solid var(--red);color:var(--acc);display:flex;align-items:center;justify-content:center;transform:rotate(-6deg);font-family:var(--f-jp);font-size:11px;font-weight:700;line-height:1.2;text-align:center}
 .word .body{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}
@@ -422,10 +422,12 @@ footer{background:var(--kisi) var(--dark)}
 #hv-card .vk-next:hover{background:var(--surface);color:var(--ink)}
 #hv-card.answered .vk-next{background:var(--red);color:var(--on-red);border-color:var(--red)}
 /* Menu Latihan di HP/tablet (2 Des 2026, permintaan pemilik): setelah menjawab, tombol "Soal berikutnya" menempel
-   di atas menu bawah supaya tidak perlu scroll ke bawah (penjelasan panjang) lalu naik lagi. 60px = tinggi .tab. */
+   di atas menu bawah supaya tidak perlu scroll ke bawah (penjelasan panjang) lalu naik lagi. 61px = tinggi .tab + garis atasnya.
+   14 Des 2026: pita menempel rapat ke menu bawah (dulu ada celah 8px tempat teks penjelasan tembus) dan selebar isi kartu
+   (margin = padding kartu 16px); setelah menjawab halaman digulir sedikit supaya penjelasan tidak tertutup pita. */
 #vk-card{scroll-margin-top:calc(59px + var(--s-3))}
 @media (max-width:1023px){
-  #vk-card.answered .vk-foot{position:sticky;bottom:calc(60px + env(safe-area-inset-bottom,0px) + var(--s-2));z-index:5;margin-inline:calc(var(--s-3) * -1);padding:var(--s-2) var(--s-3);background:var(--card);border-top:1px solid var(--line)}
+  #vk-card.answered .vk-foot{position:sticky;bottom:calc(61px + env(safe-area-inset-bottom,0px));z-index:5;margin-inline:calc(var(--s-4) * -1);padding:var(--s-2) var(--s-4);background:var(--card);border-top:1px solid var(--line)}
   #vk-card.answered .vk-next{background:var(--red);color:var(--on-red);border-color:var(--red)}
 }
 .vk-credit{font-size:11px;color:var(--muted);letter-spacing:.06em}
@@ -2814,7 +2816,9 @@ body.ovl-open{overflow:hidden}
       cards.forEach(function(c, k){
         c.classList.add('pk-snap'); c.classList.remove('pk-out', 'pk-out-l', 'pk-drag'); c.style.transform = '';
         c.classList.toggle('pk-front', k === i); c.classList.toggle('pk-back', k !== i);
-        if (k === i){ c.removeAttribute('inert'); c.removeAttribute('aria-hidden'); } else { c.setAttribute('inert', ''); c.setAttribute('aria-hidden', 'true'); }
+        /* kartu belakang hanya dikunci saat tumpukan aktif (layar < 1024px). Di layar lebar semua kartu berdampingan
+           dan harus bisa dibeli (14 Des 2026: Paket 2 tidak bisa diklik di tablet mendatar dan laptop). */
+        if (k === i || !mq.matches){ c.removeAttribute('inert'); c.removeAttribute('aria-hidden'); } else { c.setAttribute('inert', ''); c.setAttribute('aria-hidden', 'true'); }
       });
       void deck.offsetWidth;
       cards.forEach(function(c){ c.classList.remove('pk-snap'); });
@@ -2848,6 +2852,7 @@ body.ovl-open{overflow:hidden}
       if (!aktif() || (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft')) return;
       e.preventDefault(); ganti(e.key === 'ArrowRight' ? 1 : -1);
     });
+    if (mq.addEventListener) mq.addEventListener('change', tampil); else if (mq.addListener) mq.addListener(tampil);   /* HP/tablet diputar */
     tampil();
   })();
 
@@ -3364,7 +3369,18 @@ body.ovl-open{overflow:hidden}
       $('exp').hidden = false;
       $('card').classList.add('answered'); if (pfx === 'vk') $('next').textContent = 'Soal berikutnya →';
       var shown = cur;
-      vkLoadData(function(){ if (cur !== shown) return; var b = $('exp').querySelector('.vk-tips'); if (b) b.innerHTML = vkTipHTML(shown); });
+      lihatExp();
+      vkLoadData(function(){ if (cur !== shown) return; var b = $('exp').querySelector('.vk-tips'); if (b){ b.innerHTML = vkTipHTML(shown); lihatExp(); } });
+    }
+    /* HP/tablet: pita "Soal berikutnya" menempel di atas menu bawah dan bisa menutupi penjelasan. Gulir secukupnya supaya
+       penjelasan terlihat di atas pita, tanpa mendorong bagian atas penjelasan ke bawah kepala halaman (59px). */
+    function lihatExp(){
+      if (pfx !== 'vk' || !matchMedia('(max-width:1023px)').matches) return;
+      requestAnimationFrame(function(){
+        var e = $('exp').getBoundingClientRect(), f = $('next').parentNode.getBoundingClientRect();
+        var kurang = e.bottom - f.top + 8, ruang = e.top - (59 + 12), dy = Math.min(kurang, ruang);
+        if (dy > 1) window.scrollBy({ top: dy, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+      });
     }
     $('opts').addEventListener('click', function(e){ var b = e.target.closest('.vk-opt'); if (b) answer(b); });
     $('next').addEventListener('click', next);
