@@ -80,13 +80,19 @@ language sql stable security definer set search_path = public as $$
   end;
 $$;
 
-create or replace function public.register_device(p_hash text, p_label text default null) returns text
+-- Satu sesi aktif (keputusan pemilik 14 Des 2026, menggantikan "pindah 1x per 30 hari"):
+-- login baru (p_masuk = true) mengambil alih dan sesi di perangkat lama keluar sendiri (p_masuk = false -> 'keluar').
+-- Pindah dibatasi perangkat_batas_harian() kali per 24 jam; lewat batas -> 'blocked'.
+create or replace function public.perangkat_batas_harian() returns int
+language sql immutable as $$ select 2 $$;
+
+drop function if exists public.register_device(text, text);
+create or replace function public.register_device(p_hash text, p_label text default null, p_masuk boolean default true) returns text
 language plpgsql security definer set search_path = public as $$
 declare
   uid uuid := auth.uid();
   cur public.devices;
   new_id uuid;
-  last_move timestamptz;
 begin
   if uid is null then raise exception 'not authenticated'; end if;
   if p_hash is null or length(p_hash) < 16 then raise exception 'bad device'; end if;
@@ -104,8 +110,10 @@ begin
     return 'ok';
   end if;
 
-  select max(moved_at) into last_move from public.device_transfers where user_id = uid;
-  if last_move is not null and last_move > now() - interval '30 days' then
+  -- perangkat lain sedang aktif: sesi lama (bukan login baru) keluar, perangkat baru yang menang
+  if not coalesce(p_masuk, true) then return 'keluar'; end if;
+
+  if (select count(*) from public.device_transfers where user_id = uid and moved_at > now() - interval '1 day') >= public.perangkat_batas_harian() then
     insert into public.peristiwa (user_id, jenis) values (uid, 'perangkat_ditolak');
     return 'blocked';
   end if;
@@ -118,6 +126,14 @@ begin
   insert into public.peristiwa (user_id, jenis) values (uid, 'perangkat_pindah');
   return 'moved';
 end $$;
+
+-- kapan boleh pindah lagi setelah batas harian habis (untuk pesan blokir); null = boleh sekarang
+create or replace function public.perangkat_boleh_pindah() returns timestamptz
+language sql stable security definer set search_path = public as $$
+  select moved_at + interval '1 day' from public.device_transfers
+  where user_id = auth.uid() and moved_at > now() - interval '1 day'
+  order by moved_at desc offset public.perangkat_batas_harian() - 1 limit 1;
+$$;
 
 -- status akun untuk pengguna sendiri (peringatan yang belum dibaca)
 create or replace function public.akun_status() returns jsonb
@@ -214,6 +230,9 @@ begin
     'perangkat', coalesce((select jsonb_agg(jsonb_build_object('label', label, 'aktif', active, 'pertama', first_seen, 'terakhir', last_seen) order by last_seen desc) from public.devices where user_id = p_id), '[]'::jsonb),
     'pindah_30h', (select count(*) from public.device_transfers where user_id = p_id and moved_at >= now() - interval '30 days'),
     'ditolak_30h', (select count(*) from public.peristiwa where user_id = p_id and jenis = 'perangkat_ditolak' and waktu >= now() - interval '30 days'),
+    'ditolak_24j', (select count(*) from public.peristiwa where user_id = p_id and jenis = 'perangkat_ditolak' and waktu >= now() - interval '1 day'),
+    'boleh_pindah', (select moved_at + interval '1 day' from public.device_transfers where user_id = p_id and moved_at > now() - interval '1 day'
+                     order by moved_at desc offset public.perangkat_batas_harian() - 1 limit 1),
     'akses', coalesce((select jsonb_agg(jsonb_build_object('produk', product, 'sumber', source, 'sejak', granted_at, 'dicabut', revoked_at) order by granted_at desc) from public.entitlements where user_id = p_id), '[]'::jsonb),
     'pelanggaran', coalesce((select jsonb_agg(jsonb_build_object('jenis', jenis, 'alasan', alasan, 'dibuat', dibuat) order by dibuat desc) from public.pelanggaran where user_id = p_id), '[]'::jsonb),
     'kosakata', (select jsonb_build_object('dicatat', count(*), 'dikuasai', count(*) filter (where (e.v ->> 0)::int >= 3),
@@ -349,4 +368,5 @@ revoke execute on function public.akun_ok() from authenticated;
 revoke all on function public.produk_daftar(), public.admin_peran(), public.admin_mode_ambil(), public.admin_mode_set(text), public.akses_saya() from public, anon;
 grant execute on function public.admin_mode_ambil(), public.admin_mode_set(text), public.akses_saya() to authenticated;
 revoke execute on function public.produk_daftar(), public.admin_peran() from authenticated;
-grant execute on function public.has_entitlement(text), public.register_device(text, text) to authenticated;
+revoke all on function public.register_device(text, text, boolean), public.perangkat_boleh_pindah(), public.perangkat_batas_harian() from public, anon;
+grant execute on function public.has_entitlement(text), public.register_device(text, text, boolean), public.perangkat_boleh_pindah() to authenticated;

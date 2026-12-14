@@ -376,8 +376,8 @@ footer{background:var(--kisi) var(--dark)}
 .wa-toggle small,.wa-state{font-size:11px;color:var(--muted)}
 .wa-state{font-weight:600}
 .wa-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
-.wa-chip{min-height:44px;padding:0 12px;border-radius:var(--r-2);border:1px solid var(--wa-line);background:var(--wa-bg);color:var(--wa-fg);font:inherit;font-weight:600;display:flex;align-items:center;text-align:left;cursor:pointer}
-.wa-join{margin-top:12px;width:100%;min-height:44px;border-radius:var(--r-2);background:var(--dark);color:var(--on-dark);font:inherit;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);cursor:pointer}
+.wa-chip{min-height:44px;text-decoration:none;padding:0 12px;border-radius:var(--r-2);border:1px solid var(--wa-line);background:var(--wa-bg);color:var(--wa-fg);font:inherit;font-weight:600;display:flex;align-items:center;text-align:left;cursor:pointer}
+.wa-join{margin-top:12px;width:100%;min-height:44px;border-radius:var(--r-2);background:var(--dark);color:var(--on-dark);font:inherit;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);cursor:pointer;text-decoration:none}
 .app-copy{text-align:center;font-size:11px;color:var(--muted);padding-top:4px}
 /* ---------- Menu latihan ---------- */
 .vk-src{display:flex;flex-direction:column;gap:var(--s-1);margin:0 0 var(--s-3);padding-bottom:var(--s-3);border-bottom:1px solid var(--line)}
@@ -1203,21 +1203,17 @@ body.ovl-open{overflow:hidden}
       <div class="dots" id="pr-dots"><button type="button" class="pr-dot" data-i="0" aria-label="Promo 1" aria-current="true"></button><button type="button" class="pr-dot" data-i="1" aria-label="Promo 2"></button><button type="button" class="pr-dot" data-i="2" aria-label="Promo 3"></button></div>
     </section>
 
-    <section class="panel" style="padding:var(--s-3) var(--s-4)">
+    <section class="panel" id="wa-sec" style="padding:var(--s-3) var(--s-4)">
       <button type="button" class="wa-toggle" id="wa-toggle" aria-expanded="true" aria-controls="wa-list">
         <span class="wa-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></span>
-        <span class="t"><b>Grup Belajar Saya</b><small>[3] grup sesuai akses kamu</small></span>
+        <span class="t"><b>Grup Belajar Saya</b><small id="wa-n">Grup umum terbuka untuk semua</small></span>
         <span class="wa-state" id="wa-state">Tutup ▲</span>
       </button>
       <div id="wa-list">
-        <div class="wa-groups">
-          <button type="button" class="wa-chip" data-soon="Grup JFT-Basic A2">JFT-Basic A2</button>
-          <button type="button" class="wa-chip" data-soon="Grup bidang SSW">[Bidang SSW 1]</button>
-          <button type="button" class="wa-chip" data-soon="Grup bidang SSW">[Bidang SSW 2]</button>
-        </div>
-        <button type="button" class="wa-join" data-soon="Grup umum">Gabung Grup
+        <div class="wa-groups" id="wa-groups" hidden></div>
+        <a class="wa-join" href="https://chat.whatsapp.com/CC8kvIuDNtg8JuNsrejsJ2" target="_blank" rel="noopener">Gabung grup umum
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
-        </button>
+        </a>
       </div>
     </section>
 
@@ -1366,7 +1362,7 @@ body.ovl-open{overflow:hidden}
       <ul class="prem-list pk-list">
           <li><svg class="pen-chk" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3.5 13.2c1.6.6 3.4 2.6 5 5.6C11 12.6 15.4 7 21 3.6"/></svg><span>Semua paket Simulasi JFT-Basic A2, lengkap dengan pembahasan</span></li>
           <li><svg class="pen-chk" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3.5 13.2c1.6.6 3.4 2.6 5 5.6C11 12.6 15.4 7 21 3.6"/></svg><span>Paket Materi 1 bidang SSW pilihanmu: istilah kerja dan latihan soal SSW (4 bidang segera hadir)</span></li>
-          <li><svg class="pen-chk" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3.5 13.2c1.6.6 3.4 2.6 5 5.6C11 12.6 15.4 7 21 3.6"/></svg><span>Grup WhatsApp komunitas JFT dan bidang SSW pilihanmu</span></li>
+          <li><svg class="pen-chk" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3.5 13.2c1.6.6 3.4 2.6 5 5.6C11 12.6 15.4 7 21 3.6"/></svg><span>Grup WhatsApp JFT, plus grup bidang SSW-mu bila sudah dibuka</span></li>
           <li><svg class="pen-chk" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3.5 13.2c1.6.6 3.4 2.6 5 5.6C11 12.6 15.4 7 21 3.6"/></svg><span>Latihan kosakata N5–N4 tanpa batas harian</span></li>
           <li><svg class="pen-chk" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3.5 13.2c1.6.6 3.4 2.6 5 5.6C11 12.6 15.4 7 21 3.6"/></svg><span><b>Sekali bayar, akses selamanya</b></span></li>
       </ul>
@@ -1383,7 +1379,7 @@ body.ovl-open{overflow:hidden}
       <ul class="prem-list pk-list">
           <li><svg class="pen-chk" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3.5 13.2c1.6.6 3.4 2.6 5 5.6C11 12.6 15.4 7 21 3.6"/></svg><span>Paket Materi bidang SSW utama: istilah kerja dan latihan soal SSW (4 bidang segera hadir)</span></li>
           <li><svg class="pen-chk" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3.5 13.2c1.6.6 3.4 2.6 5 5.6C11 12.6 15.4 7 21 3.6"/></svg><span>Paket Materi bidang SSW cadangan: istilah kerja dan latihan soal SSW (4 bidang segera hadir)</span></li>
-          <li><svg class="pen-chk" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3.5 13.2c1.6.6 3.4 2.6 5 5.6C11 12.6 15.4 7 21 3.6"/></svg><span>Grup WhatsApp komunitas untuk kedua bidang SSW</span></li>
+          <li><svg class="pen-chk" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3.5 13.2c1.6.6 3.4 2.6 5 5.6C11 12.6 15.4 7 21 3.6"/></svg><span>Grup WhatsApp kedua bidang SSW-mu bila sudah dibuka</span></li>
           <li><svg class="pen-chk" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3.5 13.2c1.6.6 3.4 2.6 5 5.6C11 12.6 15.4 7 21 3.6"/></svg><span>Latihan kosakata N5–N4 tanpa batas harian</span></li>
           <li><svg class="pen-chk" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M3.5 13.2c1.6.6 3.4 2.6 5 5.6C11 12.6 15.4 7 21 3.6"/></svg><span><b>Sekali bayar, akses selamanya</b></span></li>
       </ul>
@@ -1443,7 +1439,7 @@ body.ovl-open{overflow:hidden}
     <section class="page-title">
       <span class="kicker">Profil</span>
       <h1>Syarat dan privasi</h1>
-      <p>Draf untuk versi uji coba. Diperbarui 4 Desember 2026.</p>
+      <p>Draf untuk versi uji coba. Diperbarui 14 Desember 2026.</p>
     </section>
 
     <p class="lg-note">Dokumen ini masih draf dan baru tersedia dalam bahasa Indonesia.</p>
@@ -1461,9 +1457,13 @@ body.ovl-open{overflow:hidden}
         <h3>4. Versi uji coba</h3>
         <p>Situs ini masih versi uji coba. Login dengan Google dan pembayaran QRIS sudah aktif. Fitur dan isi dapat berubah sewaktu-waktu.</p>
         <h3>5. Pembelian Paket Materi</h3>
-        <p>Harga sekali bayar dengan akses selamanya: JFT-Basic A2 Rp35.000, 1 bidang SSW Rp40.000, Paket JFT + 1 bidang SSW Rp60.000, Paket 2 bidang SSW Rp70.000. Pembayaran lewat QRIS. Ketentuan pengembalian dana sedang disusun dan akan diumumkan di halaman ini.</p>
+        <p>Harga sekali bayar dengan akses selamanya: JFT-Basic A2 Rp35.000, 1 bidang SSW Rp40.000, Paket JFT + 1 bidang SSW Rp60.000, Paket 2 bidang SSW Rp70.000. Pembayaran lewat QRIS. Akses paket aktif otomatis setelah pembayaran diterima. Aturan pengembalian dana ada di butir 5b.</p>
         <h3>5a. Aturan akun dan pemblokiran</h3>
         <p>Satu akun hanya untuk satu orang dan satu perangkat pada satu waktu. Berbagi akun, menyalin atau menyebarkan materi, menguras isi situs secara otomatis, dan menyalahgunakan formulir Saran dan masukan adalah pelanggaran. Pelanggaran pertama mendapat peringatan di akunmu; pelanggaran berikutnya membuat akun diblokir. Kalau merasa keliru, hubungi Tim KISI NIHON untuk peninjauan ulang.</p>
+        <h3>5b. Pengembalian dana</h3>
+        <p>Materi digital bisa langsung dibuka begitu akses aktif. Karena itu, pembayaran nggak bisa dikembalikan setelah akses paket aktif di akunmu. Cek dulu isi paket dan coba latihan gratisnya sebelum membeli.</p>
+        <p>Uangmu tetap kami kembalikan penuh kalau: (1) kamu tertagih dua kali untuk pesanan yang sama, (2) pembayaran sudah masuk tapi akses belum aktif dan kami nggak bisa mengaktifkannya, atau (3) paket yang aktif bukan yang kamu bayar dan nggak bisa kami perbaiki.</p>
+        <p>Ajukan lewat formulir Saran dan masukan di Profil. Tulis email, waktu bayar, dan nominalnya. Kami balas lewat email untuk proses pengembaliannya.</p>
       </div>
     </section>
 
@@ -2165,6 +2165,23 @@ body.ovl-open{overflow:hidden}
   var auNote = document.getElementById('au-note'), auErr = document.getElementById('au-err');
   if (!window.KISI_PROTOTIPE) auNote.hidden = true;
   function auGalat(t){ auErr.textContent = (window.KN ? KN.t(t) : t); auErr.hidden = false; }
+  /* satu sesi aktif (14 Des 2026): login di perangkat lain mengeluarkan sesi di sini; pindah dibatasi per hari */
+  var AU_KELUAR = 'Akunmu dipakai masuk di perangkat lain, jadi di sini kamu keluar. Masuk lagi untuk lanjut di sini.';
+  function auBlokirPerangkat(iso){
+    var dasar = 'Batas pindah perangkat hari ini sudah habis.';
+    var l = window.KN ? KN.lang : 'id', d = iso ? new Date(iso) : null;
+    dasar = window.KN ? KN.t(dasar) : dasar;
+    if (!d || isNaN(d) || d <= new Date()) return dasar;
+    var w = d.toLocaleString(l === 'ja' ? 'ja-JP' : l === 'en' ? 'en-GB' : 'id-ID', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+    return dasar + (l === 'ja' ? '' : ' ') + (l === 'ja' ? w + 'から再びログインできます。' : l === 'en' ? 'You can sign in here again from ' + w + '.' : 'Kamu bisa masuk di sini lagi mulai ' + w + '.');
+  }
+  /* saat tab dibuka lagi: cek apakah akun sudah masuk di perangkat lain (paling sering 1x per menit, hemat kuota Supabase) */
+  var auCekTerakhir = 0;
+  document.addEventListener('visibilitychange', function(){
+    if (document.hidden || window.KISI_PROTOTIPE || !window.kisiAkun || !kisiAkun.punyaToken() || Date.now() - auCekTerakhir < 6e4) return;
+    auCekTerakhir = Date.now();
+    kisiAkun.cekSesi().then(function(k){ if (!k) return; auSet(false); location.hash = '#masuk'; auGalat(AU_KELUAR); });
+  });
   document.getElementById('au-google').addEventListener('click', function(){
     if (window.KISI_PROTOTIPE){ auSet(true); auGated = false; if (!tujuanBuka()) location.hash = '#b'; return; }
     auErr.hidden = true;
@@ -2179,6 +2196,7 @@ body.ovl-open{overflow:hidden}
   var VK_SSW_UJIAN = { '農業': 'x/?b=nogyo', '介護': 'x/?b=kaigo', '飲食料品製造業': 'x/?b=inshoku', '航空': 'x/?b=koukuu', '自動車整備': 'x/?b=jidousha' };
   function akList(){ return window.KISI_PROTOTIPE || !window.kisiAkun ? [] : kisiAkun.aksesLokal(); }
   function akPaint(){
+    try { waPaint(); } catch(e){}
     var own = akList(), tk = document.getElementById('vk-terkunci'), al = document.getElementById('vk-akses-list');
     try { if (vkDataState === 2) vkSrcBuild(); } catch(e){}
     if (!own.length) return;
@@ -2292,7 +2310,8 @@ body.ovl-open{overflow:hidden}
       else route();
     } else {
       auSet(false);
-      if (r.perangkat === 'blocked'){ location.hash = '#masuk'; auGalat('Akun ini sedang dipakai di perangkat lain. Pindah perangkat baru bisa 30 hari sekali.'); }
+      if (r.perangkat === 'keluar'){ location.hash = '#masuk'; auGalat(AU_KELUAR); }
+      else if (r.perangkat === 'blocked'){ location.hash = '#masuk'; auGalat(auBlokirPerangkat(r.bolehPindah)); }
       else if (r.perangkat === 'diblokir'){ location.hash = '#masuk'; auGalat('Akunmu diblokir karena melanggar Syarat penggunaan. Kalau merasa keliru, hubungi pengelola KISI NIHON.'); }
       else if (AU_LOCK.indexOf(location.hash) >= 0) route();
     }
@@ -2590,6 +2609,30 @@ body.ovl-open{overflow:hidden}
     waBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
     document.getElementById('wa-state').textContent = open ? 'Tutup ▲' : 'Buka ▼';
   });
+  /* Grup WhatsApp (14 Des 2026, pemilik kirim link grup JFT dan grup umum). Grup umum (tombol .wa-join) untuk semua;
+     grup per akses yang dibeli tampil sebagai chip. Grup bidang SSW baru ada untuk sebagian bidang,
+     jadi kartu paket menyebut "bila grupnya sudah dibuka". Tambah link baru di WA_GRUP dengan kode produk (mis. 'ssw:kaigo').
+     Catatan: link ada di kode halaman, jadi panel ini hanya menyembunyikan dari yang belum membeli, bukan kunci. */
+  var WA_GRUP = {
+    'jft': 'https://chat.whatsapp.com/L6MhMx3ZBd5HPzRT8vVU7M',
+    'ssw:nogyo': 'https://chat.whatsapp.com/H0MxbnA4a7R9kE2ExhyfEM',
+    'ssw:inshoku': 'https://chat.whatsapp.com/K13oSElHbUeIqIcBysLVkQ',
+    'ssw:jidousha': 'https://chat.whatsapp.com/LwxppsbQIV21Rg37LMUXks',
+    'ssw:kaigo': 'https://chat.whatsapp.com/IFjMpST0sV23fWBxz0m7qL'
+  };
+  function waPaint(){
+    var own = akList(), box = document.getElementById('wa-groups');
+    var kode = Object.keys(WA_GRUP).filter(function(k){ return own.indexOf(k) >= 0; });
+    box.hidden = !kode.length; if (!kode.length) return;
+    box.innerHTML = '';
+    kode.forEach(function(k){
+      var a = document.createElement('a'); a.className = 'wa-chip'; a.href = WA_GRUP[k];
+      a.target = '_blank'; a.rel = 'noopener'; a.textContent = AK_NAMA[k] || k;
+      box.appendChild(a);
+    });
+    document.getElementById('wa-n').textContent = kode.length + ' grup sesuai akses kamu, plus grup umum';
+  }
+  waPaint();
   /* ---------- Saran dan masukan (Profil): dikirim ke Supabase (kisiAkun.kirimSaran) ---------- */
   (function(){
     var f = document.getElementById('sr-form'); if (!f) return;
