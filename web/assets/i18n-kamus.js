@@ -163,7 +163,7 @@ window.KN_DATA = function(tr){
     ['Istilah kerja SSW tidak ada versi gratisnya. Beli Paket Materi bidang ini, atau latihan gratis dulu dengan N5/N4.','特定技能の仕事用語には無料版がありません。この分野の教材パックを購入するか、無料練習はN5/N4を選んでください。','SSW work terms have no free version. Buy the material pack for this field, or choose N5/N4 for free practice.'],
     ['Berbayar','有料','Paid'],
     ['Tulis saran atau laporkan soal yang keliru','ご意見・問題の誤りを送る','Send a suggestion or report a wrong question'],
-    ['Draf untuk versi uji coba. Diperbarui 24 November 2026.','試験運用版の草案です。2026年11月24日更新。','Draft for the trial version. Updated 24 November 2026.'],
+    ['Draf untuk versi uji coba. Diperbarui 14 Desember 2026.','試験運用版の草案です。2026年12月14日更新。','Draft for the trial version. Updated 14 December 2026.'],
     ['Dokumen ini masih draf dan baru tersedia dalam bahasa Indonesia.','この文書は草案で、現在はインドネシア語のみです。','This document is a draft and is currently available in Indonesian only.'],
     ['Syarat penggunaan','利用規約','Terms of use'],
     ['Kebijakan privasi','プライバシーポリシー','Privacy policy'],
