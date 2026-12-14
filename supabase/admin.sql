@@ -84,7 +84,7 @@ $$;
 -- login baru (p_masuk = true) mengambil alih dan sesi di perangkat lama keluar sendiri (p_masuk = false -> 'keluar').
 -- Pindah dibatasi perangkat_batas_harian() kali per 24 jam; lewat batas -> 'blocked'.
 create or replace function public.perangkat_batas_harian() returns int
-language sql immutable as $$ select 1 $$;
+language sql immutable as $$ select 2 $$;
 
 drop function if exists public.register_device(text, text);
 create or replace function public.register_device(p_hash text, p_label text default null, p_masuk boolean default true) returns text
