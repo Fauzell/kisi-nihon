@@ -2198,7 +2198,7 @@ body.ovl-open{overflow:hidden}
   function akPaint(){
     try { waPaint(); } catch(e){}
     var own = akList(), tk = document.getElementById('vk-terkunci'), al = document.getElementById('vk-akses-list');
-    try { if (vkDataState === 2) vkSrcBuild(); } catch(e){}
+    try { if (vkDataState === 2){ vkSrcBuild(); vkSrcPulih(); } } catch(e){}
     if (!own.length) return;
     var demo = al.querySelector('a[href="x/?d"]'), ikJft = demo ? demo.querySelector('.vk-ico').innerHTML : '';
     if (demo) demo.hidden = true;                       /* Demo hanya untuk yang belum membeli apa pun */
@@ -3370,7 +3370,10 @@ body.ovl-open{overflow:hidden}
     $('next').addEventListener('click', next);
     $('furi').addEventListener('change', function(){ $('card').classList.toggle('nofuri', !this.checked); });
     next();
-    return { refresh: function(){ if (vkUsed() >= vkBatas() && cur) next(); }, next: next, setPool: function(a, p){ pool = a; prem = !!p; queue = []; next(); }, locked: function(){ return locked; }, choose: function(i){ var b = $('opts').querySelectorAll('.vk-opt')[i]; if (b) b.click(); } };
+    /* refresh dipanggil saat pindah halaman dan setelah akses akun termuat: kunci kartu bila jatah habis, dan buka lagi
+       kartu yang terkunci "jatah habis" bila ternyata akun punya akses (15 Des 2026: dulu kartu tetap terkunci sampai
+       halaman dimuat ulang, karena saat halaman dibuka daftar akses di perangkat masih kosong) */
+    return { refresh: function(){ if (cur ? vkUsed() >= vkBatas() : !prem && vkUsed() < vkBatas()) next(); }, next: next, setPool: function(a, p){ pool = a; prem = !!p; queue = []; next(); }, locked: function(){ return locked; }, choose: function(i){ var b = $('opts').querySelectorAll('.vk-opt')[i]; if (b) b.click(); } };
   }
   var vkHub = makeVK('vk'), vkHero = makeVK('hv');
   vkQuotaPaint();
@@ -3399,11 +3402,12 @@ body.ovl-open{overflow:hidden}
     return VK_JLPT;
   }
   function vkSrcApply(v){
-    var o = vkSrc.querySelector('option[value="' + v + '"]');
+    var minta = v, o = vkSrc.querySelector('option[value="' + v + '"]');
     if (!o || o.disabled) v = 'all';
     var a = vkSrcPool(v); if (!a.length){ v = 'all'; a = VK_JLPT; }
     vkSrc.value = v;
-    try { localStorage.setItem(VK_SRC_KEY, v); } catch(e){}
+    /* pilihan yang belum bisa dipakai (mis. akses belum termuat) tidak menimpa pilihan tersimpan */
+    if (v === minta) try { localStorage.setItem(VK_SRC_KEY, v); } catch(e){}
     var milik = v.indexOf('s:') === 0 && akList().some(function(k){ return AK_BIDANG[k] === v.slice(2); });
     vkHub.setPool(a, v.indexOf('s:') === 0 && !milik);
   }
@@ -3413,6 +3417,12 @@ body.ovl-open{overflow:hidden}
     var b = e.target.closest('[data-vk-src]'); if (!b) return;
     var v = b.getAttribute('data-vk-src');
     vkLoadData(function(){ vkSrcBuild(); vkSrcApply(v); document.getElementById('vk-card').scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+  }
+  /* setelah akses termuat: pakai lagi materi istilah SSW yang dipilih sebelumnya bila sekarang sudah bisa dipilih */
+  function vkSrcPulih(){
+    var saved = 'all'; try { saved = localStorage.getItem(VK_SRC_KEY) || 'all'; } catch(e){}
+    var o = vkSrc.querySelector('option[value="' + saved + '"]');
+    if (saved !== 'all' && vkSrc.value !== saved && o && !o.disabled) vkSrcApply(saved);
   }
   document.addEventListener('kisi:lang', vkSrcBuild);
   vkSrcBuild();
