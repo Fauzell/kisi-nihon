@@ -2192,14 +2192,13 @@ body.ovl-open{overflow:hidden}
       if (kode !== 'jft' && VK_SSW_UJIAN[AK_BIDANG[kode]]) {
         it.classList.remove('locked'); it.setAttribute('href', VK_SSW_UJIAN[AK_BIDANG[kode]]);
         it.querySelector('.vk-ico').innerHTML = ikJft;
-        var uj = document.createElement('small'); uj.textContent = 'Latihan ujian'; it.querySelector('.t').appendChild(uj);
         var pu = it.querySelector('.pill'); pu.textContent = 'Dimiliki'; pu.className = 'pill on';
         al.appendChild(it);
         return;
       }
       if (kode !== 'jft') {
         it.removeAttribute('href'); it.setAttribute('data-soon', it.querySelector('b').textContent); it.setAttribute('aria-disabled', 'true');
-        var ps = it.querySelector('.pill'); if (ps) ps.textContent = 'Segera';
+        var ps = it.querySelector('.pill'); if (ps) ps.textContent = 'Segera hadir';
         return;
       }
       it.classList.remove('locked'); it.setAttribute('href', 'x/'); it.setAttribute('data-ms', kode);
@@ -2746,6 +2745,13 @@ body.ovl-open{overflow:hidden}
       [['jft-info', jftList], ['demo-info', on.filter(function(p){ return p.demo; })]].forEach(function(x){
         var el = document.getElementById(x[0]), s = info(x[1]); if (el && s) el.textContent = window.KN ? KN.t(s) : s;
       });
+      /* jumlah paket latihan ujian per bidang SSW, kunci = nama Jepang bidang (AK_BIDANG) */
+      var n = {};
+      on.forEach(function(p){ var ja = p.bidang && AK_BIDANG['ssw:' + p.bidang]; if (ja) n[ja] = (n[ja] || 0) + 1; });
+      window.VK_UJ_N = n;
+      [].forEach.call(document.querySelectorAll('.vk-n[data-uj]'), function(el){
+        var c = n[el.getAttribute('data-uj')], t = c ? c + ' paket latihan ujian' : ''; el.textContent = t && window.KN ? KN.t(t) : t;
+      });
     }
     var P = null;
     KD.json('x/data/index.json', { cache: 'no-cache' }).then(function(d){ P = d; paint(P); }).catch(function(){});
@@ -3071,18 +3077,21 @@ body.ovl-open{overflow:hidden}
   function vkSswItem(s){
     /* SSW tanpa versi gratis: semua bidang tampil terkunci, tapi tetap bisa diklik.
        Bidang yang datanya sudah ada membuka kartu latihan dalam keadaan terkunci (ajakan beli Paket Materi). */
-    if (VK_SSW_SIAP.indexOf(s[1]) >= 0 || VK_SSW_UJIAN[s[1]]) return '<a href="#p" class="vk-item locked"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>'
-      + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small></span><span class="pill">Berbayar</span></a>';
+    if (VK_SSW_UJIAN[s[1]]) return '<a href="#p" class="vk-item locked"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>'
+      + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small>' + vkUjN(s[1]) + '</span><span class="pill">Berbayar</span></a>';
     return '<button type="button" class="vk-item locked" data-soon="' + esc(s[0]) + '"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>'
-      + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small></span><span class="pill">Segera</span></button>';
+      + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small></span><span class="pill">Segera hadir</span></button>';
   }
+  /* jumlah paket latihan ujian per bidang (seperti "7 Paket" di sswgoukaku, permintaan pemilik 14 Des 2026); diisi dari x/data/index.json */
+  function vkUjN(ja){ var n = window.VK_UJ_N && VK_UJ_N[ja]; var t = n ? n + ' paket latihan ujian' : ''; return '<small class="vk-n" data-uj="' + esc(ja) + '">' + esc(window.KN && t ? KN.t(t) : t) + '</small>'; }
   var vkSswUrut = VK_SSW.slice().sort(function(a, b){
     var ia = VK_SSW_LARIS.indexOf(a[1]), ib = VK_SSW_LARIS.indexOf(b[1]);
     return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib) || VK_SSW.indexOf(a) - VK_SSW.indexOf(b);
   });
-  /* bidang yang sudah ada istilah kerjanya (VK_SSW_SIAP) di atas yang masih "Segera", urutan laris tetap jadi tie-break (sort stabil) */
+  /* bidang yang sudah punya latihan ujian paling atas, lalu yang istilah kerjanya sudah ada (VK_SSW_SIAP), lalu sisanya; urutan laris tetap jadi tie-break (sort stabil) */
   document.getElementById('vk-terkunci').insertAdjacentHTML('beforeend', vkSswUrut.concat(VK_SSW_EXTRA).sort(function(a, b){
-    return ((VK_SSW_SIAP.indexOf(a[1]) >= 0 || VK_SSW_UJIAN[a[1]]) ? 0 : 1) - ((VK_SSW_SIAP.indexOf(b[1]) >= 0 || VK_SSW_UJIAN[b[1]]) ? 0 : 1);
+    function r(x){ return VK_SSW_UJIAN[x[1]] ? 0 : VK_SSW_SIAP.indexOf(x[1]) >= 0 ? 1 : 2; }
+    return r(a) - r(b);
   }).map(vkSswItem).join(''));
 
   function vkWord(it){ return it.k ? '<ruby>'+esc(it.kf)+'<rt>'+esc(it.rf)+'</rt></ruby>' : esc(it.rf); }
