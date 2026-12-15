@@ -829,7 +829,7 @@ details.md-pola[open]>summary{margin-bottom:var(--s-2)}
 /* Dialog (checkout, konfirmasi, peringatan): anak langsung <body>, selalu di tengah layar di semua ukuran, di atas menu samping. */
 .ovl{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:var(--s-4);background:var(--shadow);font-size:var(--t-sm);line-height:1.5;overscroll-behavior:contain}
 .ovl[hidden]{display:none}
-.ovl-box{width:min(100%,480px);max-height:calc(100vh - var(--s-4) * 2);max-height:calc(100dvh - var(--s-4) * 2);overflow:auto;background:var(--card);color:var(--ink);border-radius:var(--r-3);padding:var(--s-5);display:grid;gap:var(--s-3)}
+.ovl-box{grid-template-columns:minmax(0,1fr);width:min(100%,480px);max-height:calc(100vh - var(--s-4) * 2);max-height:calc(100dvh - var(--s-4) * 2);overflow:auto;background:var(--card);color:var(--ink);border-radius:var(--r-3);padding:var(--s-5);display:grid;gap:var(--s-3)}
 .ovl-box.sm{width:min(100%,420px)}
 body.ovl-open{overflow:hidden}
 @media (prefers-reduced-motion: no-preference){
@@ -872,8 +872,11 @@ body.ovl-open{overflow:hidden}
 .ck-total{margin:0;text-align:center;font:800 var(--t-lg)/1.2 var(--f-head)}
 .ck-err{color:var(--bad)}
 .cb{display:flex;gap:var(--s-3)}
-.cb .btn{flex:1}
-@media (max-width:359px){.cb{flex-direction:column-reverse}}
+.cb .btn{flex:1;min-width:0}
+/* HP (<480px): tombol bertumpuk, aksi utama di atas, supaya "Lanjut ke pembayaran" tidak terpotong (15 Des 2026) */
+@media (max-width:479px){.cb{flex-direction:column-reverse}}
+/* pilihan bidang di Ringkasan pesanan: lebar <select> mengikuti opsi terpanjang, jadi dibatasi supaya baris tidak melebar keluar kotak */
+#ck-1 select.pf-v{flex:0 1 auto;min-width:0;max-width:60%;text-overflow:ellipsis;text-align:right}
 /* bagian yang dilipat: judul bisa diketuk, panah di kanan */
 .pf-det>summary{cursor:pointer;list-style:none;min-height:var(--tap)}
 .pf-det>summary::-webkit-details-marker{display:none}
