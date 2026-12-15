@@ -875,8 +875,14 @@ body.ovl-open{overflow:hidden}
 .cb .btn{flex:1;min-width:0}
 /* HP (<480px): tombol bertumpuk, aksi utama di atas, supaya "Lanjut ke pembayaran" tidak terpotong (15 Des 2026) */
 @media (max-width:479px){.cb{flex-direction:column-reverse}}
-/* pilihan bidang di Ringkasan pesanan: lebar <select> mengikuti opsi terpanjang, jadi dibatasi supaya baris tidak melebar keluar kotak */
-#ck-1 select.pf-v{flex:0 1 auto;min-width:0;max-width:60%;text-overflow:ellipsis;text-align:right}
+/* Ringkasan pesanan (15 Des 2026, laporan pemilik "berantakan" di HP): pilihan bidang jadi kolom isian selebar kotak, label di atasnya, supaya label tidak terjepit 3 baris */
+#ck-1 .pf-list{margin-block:var(--s-1)}
+#ck-1 .ck-pilih{flex-direction:column;align-items:stretch;gap:6px;padding-block:var(--s-3)}
+#ck-1 .ck-pilih .pf-k{font-weight:500;color:var(--muted)}
+#ck-1 select.pf-v{width:100%;min-width:0;min-height:var(--tap);padding:0 var(--s-3);border:1px solid var(--line);border-radius:var(--r-1);background:var(--card);color:var(--ink);font:600 var(--t-sm) var(--f-body);text-overflow:ellipsis;cursor:pointer}
+#ck-1 select.pf-v:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#ck-harga{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (max-width:479px){#ck-ovl .ovl-box{padding:var(--s-4)}}
 /* bagian yang dilipat: judul bisa diketuk, panah di kanan */
 .pf-det>summary{cursor:pointer;list-style:none;min-height:var(--tap)}
 .pf-det>summary::-webkit-details-marker{display:none}
@@ -1972,9 +1978,8 @@ body.ovl-open{overflow:hidden}
       <h2 id="ck-h">Ringkasan pesanan</h2>
       <div class="panel pf-list">
         <div class="pf-row pf-ro"><span class="pf-k" id="ck-nama" data-no-i18n></span><span class="pf-v" id="ck-harga" data-no-i18n></span></div>
-        <!-- reset gaya native <select> sengaja inline (sekali pakai, bukan angka token): biar nyatu dengan .pf-v -->
-        <div class="pf-row" id="ck-bidang-row" hidden><span class="pf-k" id="ck-b1-satu">Pilih bidang SSW</span><span class="pf-k" id="ck-b1-dua" hidden>Bidang utama</span><select class="pf-v pk-v" id="ck-bidang" style="border:0;background:none;font:inherit;color:inherit"><option value="koukuu">Penerbangan</option><option value="jidousha">Perawatan Mobil</option><option value="chikusan">Peternakan (latihan ujian segera hadir)</option><option value="shukuhaku">Akomodasi (latihan ujian segera hadir)</option><option value="nogyo">Pertanian</option><option value="inshoku">Pengolahan Makanan</option><option value="truk">Angkutan Truk (latihan ujian segera hadir)</option><option value="kaigo">Perawatan Lansia</option><option value="manufaktur">Manufaktur (latihan ujian segera hadir)</option></select></div>
-        <div class="pf-row" id="ck-bidang2-row" hidden><span class="pf-k">Bidang cadangan</span><select class="pf-v pk-v" id="ck-bidang2" style="border:0;background:none;font:inherit;color:inherit"><option value="koukuu">Penerbangan</option><option value="jidousha">Perawatan Mobil</option><option value="chikusan">Peternakan (latihan ujian segera hadir)</option><option value="shukuhaku">Akomodasi (latihan ujian segera hadir)</option><option value="nogyo">Pertanian</option><option value="inshoku">Pengolahan Makanan</option><option value="truk">Angkutan Truk (latihan ujian segera hadir)</option><option value="kaigo">Perawatan Lansia</option><option value="manufaktur">Manufaktur (latihan ujian segera hadir)</option></select></div>
+        <div class="pf-row pf-static ck-pilih" id="ck-bidang-row" hidden><label class="pf-k" id="ck-b1-satu" for="ck-bidang">Pilih bidang SSW</label><label class="pf-k" id="ck-b1-dua" for="ck-bidang" hidden>Bidang utama</label><select class="pf-v pk-v" id="ck-bidang"><option value="koukuu">Penerbangan</option><option value="jidousha">Perawatan Mobil</option><option value="chikusan">Peternakan (latihan ujian segera hadir)</option><option value="shukuhaku">Akomodasi (latihan ujian segera hadir)</option><option value="nogyo">Pertanian</option><option value="inshoku">Pengolahan Makanan</option><option value="truk">Angkutan Truk (latihan ujian segera hadir)</option><option value="kaigo">Perawatan Lansia</option><option value="manufaktur">Manufaktur (latihan ujian segera hadir)</option></select></div>
+        <div class="pf-row pf-static ck-pilih" id="ck-bidang2-row" hidden><label class="pf-k" for="ck-bidang2">Bidang cadangan</label><select class="pf-v pk-v" id="ck-bidang2"><option value="koukuu">Penerbangan</option><option value="jidousha">Perawatan Mobil</option><option value="chikusan">Peternakan (latihan ujian segera hadir)</option><option value="shukuhaku">Akomodasi (latihan ujian segera hadir)</option><option value="nogyo">Pertanian</option><option value="inshoku">Pengolahan Makanan</option><option value="truk">Angkutan Truk (latihan ujian segera hadir)</option><option value="kaigo">Perawatan Lansia</option><option value="manufaktur">Manufaktur (latihan ujian segera hadir)</option></select></div>
       </div>
       <p class="ovl-note">Sekali bayar, akses selamanya. Tidak ada biaya berulang.</p>
       <p class="ovl-note ck-err" id="ck-err1" hidden></p>
