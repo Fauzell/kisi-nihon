@@ -112,6 +112,8 @@ window.KN_DATA = function(tr){
     ['N5 saja','N5のみ','N5 only'],
     ['N4 saja','N4のみ','N4 only'],
     ['Istilah kerja SSW','特定技能の仕事用語','SSW work terms'],
+    ['+ Bidang lain','＋ほかの分野','+ Other fields'],
+    ['+ Pilih bidang SSW','＋特定技能の分野を選ぶ','+ Choose an SSW field'],
     ['kata N5 dari daftar kosakata JLPT tidak resmi.','語（N5・非公式のJLPT語彙リストより）','N5 words from an unofficial JLPT vocabulary list.'],
     ['kata N4 dari daftar kosakata JLPT tidak resmi.','語（N4・非公式のJLPT語彙リストより）','N4 words from an unofficial JLPT vocabulary list.'],
     ['istilah kerja bidang SSW ini.','語（この分野の仕事用語）','work terms for this SSW field.'],
