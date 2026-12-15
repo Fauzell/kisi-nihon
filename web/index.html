@@ -2901,6 +2901,10 @@ body.ovl-open{overflow:hidden}
         document.getElementById('ck-bidang2-row').hidden = nB !== '2';
         document.getElementById('ck-b1-satu').hidden = nB === '2';
         document.getElementById('ck-b1-dua').hidden = nB !== '2';
+        /* datang dari bidang terkunci di Latihan kosakata: bidang itu sudah terpilih */
+        var pra = ''; try { pra = sessionStorage.getItem('kisi-ck-bidang') || ''; } catch(e){}
+        var sb = document.getElementById('ck-bidang');
+        if (nB && pra && sb.querySelector('option[value="' + pra + '"]')){ sb.value = pra; try { sessionStorage.removeItem('kisi-ck-bidang'); } catch(e){} }
         if (nB === '2'){ var s1 = document.getElementById('ck-bidang'), s2 = document.getElementById('ck-bidang2'); if (s2.value === s1.value) s2.selectedIndex = (s1.selectedIndex + 1) % s2.options.length; }
         p1.hidden = false; p2.hidden = true; ovl.hidden = false; document.body.classList.add('ovl-open');
         document.getElementById('ck-lanjut').focus({ preventScroll: true });
@@ -3408,19 +3412,41 @@ body.ovl-open{overflow:hidden}
   /* ---------- Materi latihan (menu Latihan): level JLPT atau istilah kerja SSW (tanpa tema, atas permintaan pemilik) ---------- */
   var vkSrc = document.getElementById('vk-src'), VK_SRC_KEY = 'kisi-vk-src';
   /* Daftar dipendekkan (15 Des 2026, keputusan pemilik "Ya, siapkan PR" untuk daftar lama yang dipendekkan): hanya level JLPT
-     dan bidang SSW yang sudah dibeli, lalu satu baris "+ Bidang lain" yang membuka halaman Paket, supaya daftar tidak penuh satu layar. */
-  var VK_SRC_PAKET = 'paket', vkSrcAkhir = 'all';
+     dan bidang SSW yang sudah dibeli, lalu satu baris "+ Bidang lain" yang membuka halaman Paket, supaya daftar tidak penuh satu layar.
+     Lalu (15 Des 2026, permintaan pemilik "3 teratas yg belum dibeli terlihat, diurutkan berdasarkan ssw best seller", pilihan
+     "Pakai data penjualan"): JLPT urut N5, N4, N5 + N4; di grup SSW, bidang yang sudah dibeli lalu 3 bidang terlaris yang belum
+     dibeli (bertanda gembok, membuka Paket dengan bidang itu terpilih). Urutan dari kisiAkun.terlaris() (supabase/terlaris.sql);
+     seri atau belum ada penjualan: bidang yang punya latihan ujian dulu, lalu urutan VK_SSW. */
+  var VK_SRC_PAKET = 'paket', VK_SRC_BELI = 'b:', VK_SRC_KUNCI_N = 3, vkSrcAkhir = 'all', vkLarisDipakai = '';
+  function vkKode(ja){ for (var k in AK_BIDANG) if (k.indexOf('ssw:') === 0 && AK_BIDANG[k] === ja) return k; return ''; }
+  function vkLaris(){ return window.kisiAkun && kisiAkun.terlarisLokal ? kisiAkun.terlarisLokal() : []; }
   function vkSrcBuild(){
-    var T = function(s){ return window.KN ? KN.t(s) : s; }, h = '', cur = vkSrc.value || 'all', milik = [];
-    h += '<optgroup label="' + esc(T('Level JLPT')) + '"><option value="all">' + esc(T('N5 + N4 (semua)')) + '</option><option value="5">' + esc(T('N5 saja')) + '</option><option value="4">' + esc(T('N4 saja')) + '</option></optgroup>';
+    var T = function(s){ return window.KN ? KN.t(s) : s; }, ja = window.KN && KN.lang === 'ja', h = '', cur = vkSrc.value || 'all', milik = [], kunci = [];
+    h += '<optgroup label="' + esc(T('Level JLPT')) + '"><option value="5">' + esc(T('N5 saja')) + '</option><option value="4">' + esc(T('N4 saja')) + '</option><option value="all">' + esc(T('N5 + N4 (semua)')) + '</option></optgroup>';
     if (vkDataState === 2){
-      milik = VK_SSW.concat(VK_SSW_EXTRA).filter(function(s){ return VK_SSWDATA[s[1]] && akList().some(function(k){ return AK_BIDANG[k] === s[1]; }); });
-      if (milik.length) h += '<optgroup label="' + esc(T('Istilah kerja SSW')) + '">' + milik.map(function(s){
-        return '<option value="s:' + esc(s[1]) + '">' + esc(s[1]) + (window.KN && KN.lang === 'ja' ? '' : ' · ' + esc(T(s[0]))) + '</option>';
+      var ada = VK_SSW.concat(VK_SSW_EXTRA).filter(function(s){ return VK_SSWDATA[s[1]]; }), punya = akList();
+      var dimiliki = function(s){ return punya.some(function(k){ return AK_BIDANG[k] === s[1]; }); };
+      var laris = vkLaris(); vkLarisDipakai = laris.join();
+      var rL = function(s){ var i = laris.indexOf(vkKode(s[1])); return i < 0 ? 999 : i; };
+      var rC = function(s){ return (VK_SSW_UJIAN[s[1]] ? 0 : 100) + ada.indexOf(s); };
+      milik = ada.filter(dimiliki);
+      kunci = ada.filter(function(s){ return !dimiliki(s) && vkKode(s[1]); })
+        .sort(function(a, b){ return rL(a) - rL(b) || rC(a) - rC(b); }).slice(0, VK_SRC_KUNCI_N);
+      var nama = function(s){ return esc(s[1]) + (ja ? '' : ' · ' + esc(T(s[0]))); };
+      if (milik.length || kunci.length) h += '<optgroup label="' + esc(T('Istilah kerja SSW')) + '">' + milik.map(function(s){
+        return '<option value="s:' + esc(s[1]) + '">' + nama(s) + '</option>';
+      }).join('') + kunci.map(function(s){
+        var kd = vkKode(s[1]);
+        return '<option value="' + VK_SRC_BELI + esc(kd.slice(4)) + '">🔒 ' + nama(s) + (laris[0] === kd ? ' · ' + esc(T('Terlaris')) : '') + '</option>';
       }).join('') + '</optgroup>';
     }
-    h += '<option value="' + VK_SRC_PAKET + '">' + esc(T(milik.length ? '+ Bidang lain' : '+ Pilih bidang SSW')) + '</option>';
-    vkSrc.innerHTML = h; vkSrc.value = cur; if (vkSrc.value !== cur || cur === VK_SRC_PAKET) vkSrc.value = 'all';
+    h += '<option value="' + VK_SRC_PAKET + '">' + esc(T(milik.length || kunci.length ? '+ Bidang lain' : '+ Pilih bidang SSW')) + '</option>';
+    vkSrc.innerHTML = h; vkSrc.value = cur; if (vkSrc.value !== cur || cur === VK_SRC_PAKET || cur.indexOf(VK_SRC_BELI) === 0) vkSrc.value = 'all';
+  }
+  /* ambil urutan terlaris terbaru (paling sering 1x per 6 jam); gambar ulang daftar hanya bila urutannya berubah */
+  function vkLarisSegarkan(){
+    if (!window.kisiAkun || !kisiAkun.terlaris) return;
+    kisiAkun.terlaris().then(function(d){ if (vkDataState === 2 && d.join() !== vkLarisDipakai) vkSrcBuild(); });
   }
   function vkSrcPool(v){
     if (v === '5' || v === '4') return VK_JLPT.filter(function(d){ return d.l === +v; });
@@ -3429,7 +3455,7 @@ body.ovl-open{overflow:hidden}
   }
   function vkSrcApply(v){
     var minta = v, o = vkSrc.querySelector('option[value="' + v + '"]');
-    if (!o || o.disabled || v === VK_SRC_PAKET) v = 'all';
+    if (!o || o.disabled || v === VK_SRC_PAKET || v.indexOf(VK_SRC_BELI) === 0) v = 'all';
     var a = vkSrcPool(v); if (!a.length){ v = 'all'; a = VK_JLPT; }
     vkSrc.value = v; vkSrcAkhir = v;
     /* pilihan yang belum bisa dipakai (mis. akses belum termuat) tidak menimpa pilihan tersimpan */
@@ -3439,6 +3465,11 @@ body.ovl-open{overflow:hidden}
   }
   vkSrc.addEventListener('change', function(){
     if (this.value === VK_SRC_PAKET){ this.value = vkSrcAkhir; location.hash = '#p'; return; }
+    /* bidang terkunci: buka Paket; checkout Paket 1 memilih bidang ini lebih dulu (kisi-ck-bidang, sekali pakai) */
+    if (this.value.indexOf(VK_SRC_BELI) === 0){
+      try { sessionStorage.setItem('kisi-ck-bidang', this.value.slice(VK_SRC_BELI.length)); } catch(e){}
+      this.value = vkSrcAkhir; location.hash = '#p'; return;
+    }
     vkSrcApply(this.value);
   });
   document.getElementById('vk-terkunci').addEventListener('click', vkSswClick);
@@ -3457,6 +3488,7 @@ body.ovl-open{overflow:hidden}
   vkSrcBuild();
   function vkSrcInit(){
     vkLoadData(function(){
+      vkLarisSegarkan();
       if (vkSrc.querySelector('optgroup + optgroup') || vkSrc.getAttribute('data-ok')) return;
       vkSrc.setAttribute('data-ok', '1');
       vkSrcBuild();

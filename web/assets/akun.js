@@ -348,5 +348,22 @@ window.kisiAkun = (function(){
       }).catch(function(){ return 'galat'; });
   }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, cekSesi: cekSesi, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, riwayatBayar: riwayatBayar, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, pesananBatal: pesananBatal, simpanStreak: simpanStreak, kirimSaran: kirimSaran, soal: soal, kunci: kunci, rest: URL + '/rest/v1/', key: KEY };
+  /* urutan bidang SSW terlaris (kode saja, dari supabase/terlaris.sql), disimpan 6 jam di perangkat.
+     Tanpa memuat pustaka Supabase; bila fungsi belum dibuat atau jaringan gagal, hasilnya urutan tersimpan atau []. */
+  function terlaris(){
+    var k = 'kisi-laris', lama = null;
+    try { lama = JSON.parse(localStorage.getItem(k)); } catch(e){}
+    if (lama && Array.isArray(lama.d) && Date.now() - lama.t < 6 * 3600e3) return Promise.resolve(lama.d);
+    return fetch(URL + '/rest/v1/rpc/bidang_terlaris', { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: KEY }, body: '{}' })
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(d){
+        if (!Array.isArray(d)) return lama && Array.isArray(lama.d) ? lama.d : [];
+        d = d.filter(function(x){ return typeof x === 'string' && /^ssw:[a-z]+$/.test(x); });
+        try { localStorage.setItem(k, JSON.stringify({ t: Date.now(), d: d })); } catch(e){}
+        return d;
+      }).catch(function(){ return lama && Array.isArray(lama.d) ? lama.d : []; });
+  }
+  function terlarisLokal(){ try { var o = JSON.parse(localStorage.getItem('kisi-laris')); return o && Array.isArray(o.d) ? o.d : []; } catch(e){ return []; } }
+
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, cekSesi: cekSesi, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, riwayatBayar: riwayatBayar, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, pesananBatal: pesananBatal, simpanStreak: simpanStreak, kirimSaran: kirimSaran, terlaris: terlaris, terlarisLokal: terlarisLokal, soal: soal, kunci: kunci, rest: URL + '/rest/v1/', key: KEY };
 })();
