@@ -33,7 +33,7 @@ $$;
 create or replace function public.produk_daftar() returns text[]
 language sql immutable as $$ select array['jft', 'ssw:koukuu', 'ssw:jidousha', 'ssw:chikusan', 'ssw:shukuhaku', 'ssw:nogyo', 'ssw:inshoku', 'ssw:truk', 'ssw:kaigo', 'ssw:manufaktur']::text[] $$;
 
--- admin boleh meninjau situs sebagai pengguna 'berbayar' (semua paket, bawaan) atau 'gratis' (tanpa paket)
+-- admin boleh meninjau situs sebagai pengguna 'berbayar' (semua paket, bawaan) atau 'gratis' (hanya paket milik akunnya sendiri)
 create table if not exists public.admin_mode (
   user_id uuid primary key references auth.users(id) on delete cascade,
   mode text not null check (mode in ('berbayar', 'gratis'))
@@ -58,10 +58,18 @@ begin
   on conflict (user_id) do update set mode = excluded.mode;
 end $$;
 
+-- Mode tinjau 'gratis' (16 Des 2026): admin diperlakukan seperti pengguna biasa, jadi hanya paket yang memang
+-- diberikan ke akunnya sendiri (entitlements) yang terbuka. Dulu mode gratis selalu tanpa paket, sehingga akses yang
+-- diberikan admin ke akunnya sendiri lewat panel tidak pernah terbuka. Mode 'berbayar' tetap membuka semua produk.
+create or replace function public.admin_semua_produk() returns boolean
+language sql stable security definer set search_path = public as $$
+  select public.admin_peran() and coalesce((select mode from public.admin_mode where user_id = auth.uid()), 'berbayar') = 'berbayar';
+$$;
+
 create or replace function public.has_entitlement(p_product text) returns boolean
 language sql stable security definer set search_path = public as $$
   select public.akun_ok() and case
-    when public.admin_peran() then coalesce((select mode from public.admin_mode where user_id = auth.uid()), 'berbayar') = 'berbayar' and p_product = any (public.produk_daftar())
+    when public.admin_semua_produk() then p_product = any (public.produk_daftar())
     else exists (
       select 1 from public.entitlements
       where user_id = auth.uid() and product = p_product
@@ -69,12 +77,12 @@ language sql stable security definer set search_path = public as $$
   end;
 $$;
 
--- daftar akses akun ini untuk tampilan (admin mengikuti mode tinjau)
+-- daftar akses akun ini untuk tampilan (admin mengikuti mode tinjau; mode gratis = paket akunnya sendiri)
 create or replace function public.akses_saya() returns text[]
 language sql stable security definer set search_path = public as $$
   select case
     when not public.akun_ok() then '{}'::text[]
-    when public.admin_peran() then case when coalesce((select mode from public.admin_mode where user_id = auth.uid()), 'berbayar') = 'berbayar' then public.produk_daftar() else '{}'::text[] end
+    when public.admin_semua_produk() then public.produk_daftar()
     else coalesce((select array_agg(product order by product) from public.entitlements
                    where user_id = auth.uid() and revoked_at is null and (expires_at is null or expires_at > now())), '{}'::text[])
   end;
@@ -365,8 +373,8 @@ grant execute on function public.akun_status(), public.akun_peringatan_baca(), p
   public.admin_blokir(uuid, text), public.admin_pulihkan(uuid, text), public.admin_reset_perangkat(uuid), public.admin_progres(), public.admin_log() to authenticated;
 -- fungsi dalam (akun_ok, perlu_admin, admin_catat, admin_mencurigakan_dalam) tidak bisa dipanggil dari browser
 revoke execute on function public.akun_ok() from authenticated;
-revoke all on function public.produk_daftar(), public.admin_peran(), public.admin_mode_ambil(), public.admin_mode_set(text), public.akses_saya() from public, anon;
+revoke all on function public.produk_daftar(), public.admin_peran(), public.admin_semua_produk(), public.admin_mode_ambil(), public.admin_mode_set(text), public.akses_saya() from public, anon;
 grant execute on function public.admin_mode_ambil(), public.admin_mode_set(text), public.akses_saya() to authenticated;
-revoke execute on function public.produk_daftar(), public.admin_peran() from authenticated;
+revoke execute on function public.produk_daftar(), public.admin_peran(), public.admin_semua_produk() from authenticated;
 revoke all on function public.register_device(text, text, boolean), public.perangkat_boleh_pindah(), public.perangkat_batas_harian() from public, anon;
 grant execute on function public.has_entitlement(text), public.register_device(text, text, boolean), public.perangkat_boleh_pindah() to authenticated;
