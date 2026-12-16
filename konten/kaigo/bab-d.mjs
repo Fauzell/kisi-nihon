@@ -26,6 +26,26 @@ export default [
    ['使い捨て手袋','つかいすててぶくろ','sarung tangan sekali pakai','使い捨て (sekali pakai) + 手袋 (sarung tangan).','使い捨て手袋をつけます。|Memakai sarung tangan sekali pakai.','使い捨て手袋'],
    ['浣腸','かんちょう','enema, huknah','浣 (membasuh) + 腸 (usus).','医師の指示で浣腸をします。|Melakukan enema atas arahan dokter.','浣腸'],
   ],
+  /* Isi bab: ditulis ulang dari Buku biru (介護の日本語, 日本介護福祉士会) bab 4, 声かけ「排泄の介護のじゅんびをする」「排泄の介護が終わる」. Level bahasa dan inti sama dengan sumber, tanpa tambahan. PERLU DICEK penutur Jepang. */
+  bacaKata:[['排泄{はいせつ}','buang air'],['ポータブルトイレ','toilet portabel'],['じゅんび','persiapan'],['うつる','pindah'],['ズボン','celana'],['下{お}ろす','menurunkan'],['すっきりする','terasa plong'],['ふく','menyeka, mengelap'],['ナースコール','tombol panggil perawat']],
+  baca:[
+   [['エレンさんは、高橋{たかはし}さんの部屋{へや}で「今日{きょう}はポータブルトイレを使{つか}ってみませんか。」と聞{き}きます。','Di kamar Takahashi-san, Ellen bertanya, "Hari ini mau mencoba memakai toilet portabel?"'],
+    ['高橋{たかはし}さんが「そうね。」と答{こた}えたので、エレンさんはじゅんびをします。','Karena Takahashi-san menjawab, "Ya," Ellen menyiapkannya.']],
+   [['じゅんびができたら、ポータブルトイレにうつります。','Setelah siap, mereka pindah ke toilet portabel.'],
+    ['エレンさんはズボンを下{お}ろして、「ゆっくりすわってくださいね。」と言{い}います。','Ellen menurunkan celana dan berkata, "Silakan duduk pelan-pelan."'],
+    ['そして、「終{お}わるころに、また来{き}ますね。」と言{い}います。','Lalu dia berkata, "Saya akan kembali ketika Anda selesai."']],
+   [['あとで、エレンさんは「しつれいします。すっきりしましたか。」と聞{き}きます。','Kemudian Ellen bertanya, "Permisi. Sudah terasa plong?"'],
+    ['高橋{たかはし}さんは、自分{じぶん}でふくことができます。','Takahashi-san bisa mengelap sendiri.'],
+    ['エレンさんはズボンを上{あ}げて、「手{て}をあらいましょうね。」と言{い}います。','Ellen menaikkan celananya dan berkata, "Ayo cuci tangan."'],
+    ['最後{さいご}に、「何{なに}かあったら、ナースコールをおしてくださいね。」と言{い}います。','Terakhir dia berkata, "Kalau ada apa-apa, tolong tekan tombol panggil perawat."']],
+  ],
+  /* Kuis singkat dari isi bab di atas. PERLU DICEK. */
+  kuis:[
+   {q:'エレンさんは、高橋{たかはし}さんに何{なに}を使{つか}ってみませんかと聞{き}きましたか。',p:['車椅子{くるまいす}','ポータブルトイレ','ナースコール'],a:1,why:'「今日はポータブルトイレを使ってみませんか。」'},
+   {q:'ポータブルトイレにうつったあと、エレンさんは何{なに}をしましたか。',p:['ズボンを下{お}ろした','手{て}をあらった','ナースコールをおした'],a:0,why:'ズボンを下ろして、「ゆっくりすわってくださいね。」'},
+   {q:'終{お}わったあと、エレンさんは高橋{たかはし}さんに何{なに}をすすめましたか。',p:['ねる','手{て}をあらう','おふろに入{はい}る'],a:1,why:'「手をあらいましょうね。」'},
+   {q:'何{なに}かあったとき、高橋{たかはし}さんはどうしますか。',p:['エレンさんの部屋{へや}に行{い}く','大{おお}きい声{こえ}で呼{よ}ぶ','ナースコールをおす'],a:2,why:'「何かあったら、ナースコールをおしてくださいね。」'},
+  ],
   poin:['Pakai **使い捨て手袋** setiap bantu buang air, lalu buang setelah selesai.','Tutup tirai atau pintu agar privasi terjaga, dan tetap dampingi sampai lansia aman duduk di **便座**.','**ナースコール** atau **呼び出しボタン** ditaruh dalam jangkauan tangan. Sebelum pergi, periksa **足元**.'],
   sit:{tanya:'Kamu membantu lansia di toilet. Apa yang kamu pakai sebelum menyentuh area kemaluannya?',jawab:'使い捨て手袋',alasan:'Sarung tangan sekali pakai mencegah penularan.'},
   cek:[['使い捨て手袋は、何回も使います。',false,'Sekali pakai lalu dibuang.'],['ポータブルトイレは、部屋に置けるトイレです。',true,'ポータブルトイレ = toilet portabel.'],['呼び出しボタンは、手が届く場所に置きます。',true,'Harus mudah dijangkau.']],
@@ -42,6 +62,25 @@ export default [
    ['パンツ','ぱんつ','celana dalam','Dari bahasa Inggris pants.','パンツを下げます。|Menurunkan celana dalam.','パンツ'],
    ['着替え','きがえ','ganti baju','着る (memakai) + 替え (mengganti).','着替えを手伝います。|Membantu ganti baju.','着替え'],
    ['更衣','こうい','ganti pakaian (bentuk resmi)','更 (mengganti) + 衣 (pakaian).','更衣の時間です。|Waktunya ganti pakaian.','更衣'],
+  ],
+  /* Isi bab: ditulis ulang dari Buku biru (介護の日本語, 日本介護福祉士会) bab 5, 声かけ「衣服の着脱の介護をする」. Level bahasa dan inti sama dengan sumber, tanpa tambahan. PERLU DICEK penutur Jepang. */
+  bacaKata:[['衣服{いふく}','pakaian'],['着脱{ちゃくだつ}','memakai dan melepas pakaian'],['着{き}がえ','ganti pakaian'],['新{あたら}しい','baru'],['そで','lengan baju'],['通{とお}す','memasukkan (lengan)'],['左{ひだり}','kiri'],['右{みぎ}','kanan'],['着心地{きごこち}','rasa nyaman saat dipakai'],['にあう','cocok']],
+  baca:[
+   [['エレンさんは、高橋{たかはし}さんの部屋{へや}で「着{き}がえをしましょうか。」と聞{き}きます。','Di kamar Takahashi-san, Ellen bertanya, "Mau berganti pakaian?"'],
+    ['高橋{たかはし}さんは「おねがい。」と言{い}います。','Takahashi-san berkata, "Tolong bantu saya."']],
+   [['新{あたら}しい服{ふく}を着{き}ます。','Mereka memakai baju baru.'],
+    ['エレンさんは、左{ひだり}そでを通{とお}します。','Ellen memasukkan lengan kiri.'],
+    ['右{みぎ}そでは、「ご自分{じぶん}で通{とお}していただけますか。」とお願{ねが}いします。','Untuk lengan kanan, dia meminta, "Anda bisa memasukkan lengan kanan sendiri?"'],
+    ['高橋{たかはし}さんは「ありがとう。」と言{い}います。','Takahashi-san berkata, "Terima kasih."']],
+   [['着{き}がえのあと、エレンさんは「着心地{きごこち}はいかがですか。」と聞{き}きます。','Setelah berganti pakaian, Ellen bertanya, "Bagaimana, terasa nyaman?"'],
+    ['高橋{たかはし}さんは「いいわ。」と答{こた}えます。','Takahashi-san menjawab, "Ya, baik."'],
+    ['エレンさんは「よかったですね。おにあいですよ。」と言{い}います。','Ellen berkata, "Syukurlah. Bajunya cocok untuk Anda."']],
+  ],
+  /* Kuis singkat dari isi bab di atas. PERLU DICEK. */
+  kuis:[
+   {q:'エレンさんが通{とお}したのは、どちらのそでですか。',p:['右{みぎ}そで','左{ひだり}そで','両方{りょうほう}のそで'],a:1,why:'エレンさんは、左そでを通します.'},
+   {q:'右{みぎ}そでを通{とお}すのは、だれですか。',p:['高橋{たかはし}さん','エレンさん','家族{かぞく}'],a:0,why:'「ご自分で通していただけますか。」とお願いしました.'},
+   {q:'着{き}がえのあと、エレンさんは何{なん}と聞{き}きましたか。',p:['「さっぱりしましたか。」','「おいしかったですか。」','「着心地{きごこち}はいかがですか。」'],a:2,why:'Setelah berganti pakaian: 「着心地はいかがですか。」'},
   ],
   poin:['Urutan melepas: dahulu sisi **健側**, lalu **患側**. Memakai: sebaliknya, **患側** dulu.','Selalu **声かけ** sebelum membuka pakaian dan jaga tubuh tetap tertutup.','Siapkan **衣類** dan **下着** sebelum mulai agar lansia tidak kedinginan.'],
   sit:{tanya:'Lansia lumpuh di sisi kiri. Lengan mana yang kamu masukkan lebih dulu ke lengan baju?',jawab:'左 (患側)',alasan:'Saat memakai, mulai dari sisi lemah agar tidak perlu menarik.'},
@@ -81,6 +120,24 @@ export default [
    ['洗面器','せんめんき','baskom','洗面 + 器 (wadah).','洗面器にお湯を入れます。|Mengisi baskom dengan air hangat.','洗面器'],
    ['消毒','しょうどく','disinfeksi','消 (menghilangkan) + 毒 (racun).','浴槽を消毒します。|Mendisinfeksi bak mandi.','消毒'],
    ['清潔保持','せいけつほじ','menjaga kebersihan','清潔 (bersih) + 保持 (menjaga).','清潔保持は大切です。|Menjaga kebersihan itu penting.','清潔保持'],
+  ],
+  /* Isi bab: ditulis ulang dari Buku biru (介護の日本語, 日本介護福祉士会) bab 6, 声かけ「髪をあらう（浴室で）」. Level bahasa dan inti sama dengan sumber, tanpa tambahan. PERLU DICEK penutur Jepang. */
+  bacaKata:[['入浴{にゅうよく}','mandi'],['浴室{よくしつ}','kamar mandi'],['髪{かみ}','rambut'],['先{さき}に','lebih dulu'],['おゆ','air hangat'],['かける','menuangkan, menyiram'],['あつい','panas'],['シャンプー','sampo'],['ながす','membilas'],['おさえる','menutup, menahan']],
+  baca:[
+   [['浴室{よくしつ}で、アルさんは小林{こばやし}さんに「からだと髪{かみ}と、どちらを先{さき}にあらいますか。」と聞{き}きます。','Di kamar mandi, Al bertanya kepada Kobayashi-san, "Mana yang dicuci dulu, badan atau rambut?"'],
+    ['小林{こばやし}さんは、髪{かみ}から洗{あら}いたいと言{い}います。','Kobayashi-san bilang ingin mencuci rambut dulu.']],
+   [['アルさんは「おゆをかけますね。」と言{い}って、髪{かみ}におゆをかけます。','Al berkata, "Saya tuangkan air hangat, ya," lalu menuangkan air hangat ke rambut.'],
+    ['そして、「あつくありませんか。」と聞{き}きます。','Lalu dia bertanya, "Apakah terasa panas?"'],
+    ['小林{こばやし}さんは「大丈夫{だいじょうぶ}。」と答{こた}えます。','Kobayashi-san menjawab, "Tidak apa-apa."'],
+    ['アルさんがシャンプーをつけたあと、小林{こばやし}さんは自分{じぶん}で髪{かみ}をあらいます。','Setelah Al menuangkan sampo, Kobayashi-san keramas sendiri.']],
+   [['シャンプーをながすとき、アルさんは「耳{みみ}をおさえてください。」と言{い}います。','Saat membilas sampo, Al berkata, "Tolong tutup telinga."'],
+    ['最後{さいご}におゆをかけて、「終{お}わりましたよ。」と言{い}います。','Terakhir dia menuangkan air hangat dan berkata, "Sudah selesai."']],
+  ],
+  /* Kuis singkat dari isi bab di atas. PERLU DICEK. */
+  kuis:[
+   {q:'小林{こばやし}さんは、何{なに}から洗{あら}いましたか。',p:['からだ','顔{かお}','髪{かみ}'],a:2,why:'小林さんは、髪から洗いたいと言いました.'},
+   {q:'おゆをかけたあと、アルさんは何{なん}と聞{き}きましたか。',p:['「あつくありませんか。」','「さっぱりしましたか。」','「どちらを先{さき}にあらいますか。」'],a:0,why:'おゆをかけて、「あつくありませんか。」と聞きます.'},
+   {q:'シャンプーをながすとき、小林{こばやし}さんは何{なに}をしますか。',p:['目{め}をあける','耳{みみ}をおさえる','立{た}つ'],a:1,why:'「耳をおさえてください。」'},
   ],
   poin:['Cek tiga hal sebelum masuk **浴槽**: **温度** air, kondisi **体調** lansia, dan lantai **浴室** tidak licin.','Bila lansia tidak bisa mandi, lakukan **清拭** dengan **洗面器** berisi air hangat.','**脱衣室** harus hangat dan **消毒** dilakukan setelah dipakai untuk **清潔保持**.'],
   sit:{tanya:'Lansia demam. Apakah ia boleh masuk bak mandi?',jawab:'いいえ。清拭にします',alasan:'Saat demam, mandi berendam tidak aman. Gunakan mandi seka.'},
