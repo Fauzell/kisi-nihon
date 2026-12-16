@@ -2436,7 +2436,7 @@ var VK_SSWDATA = {
 ["削る","けずる","mengikis","肖 (bunyi) + 刂 (pisau): mengikis dengan pisau.","ブレーキディスクの表面{ひょうめん}を削{けず}ります。|Mengikis permukaan cakram rem."],
 ["入れる","いれる","memasukkan","Gambar pintu masuk: memasukkan.","エンジンオイルを入{い}れます。|Memasukkan oli mesin."],
 ["出す","だす","mengeluarkan","Gambar kaki yang keluar dari lubang.","古{ふる}いオイルを出{だ}します。|Mengeluarkan oli lama."],
-["ロックする","ろっくする","mengunci","Dari bahasa Inggris lock + する.","ドアをロックしてください。|Tolong kunci pintunya."],
+["ロックする","ロックする","mengunci","Dari bahasa Inggris lock + する.","ドアをロックしてください。|Tolong kunci pintunya."],
 ["解除する","かいじょする","membuka kunci, membatalkan","解 (mengurai) + 除 (menghilangkan) + する.","サイドブレーキを解除{かいじょ}します。|Melepas rem tangan."],
 ["触る","さわる","menyentuh","角 (tanduk) + 虫: menyentuh dengan ujung.","熱{あつ}いマフラーに触{さわ}らないでください。|Jangan menyentuh knalpot yang panas."],
 ["合わせる","あわせる","menyesuaikan","合 (tutup bertemu wadah): menyesuaikan.","タイヤの空気圧{くうきあつ}を基準{きじゅん}に合{あ}わせます。|Menyesuaikan tekanan ban dengan standar."],
