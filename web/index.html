@@ -388,17 +388,17 @@ footer{background:var(--kisi) var(--dark)}
 .vk-src{display:flex;flex-direction:column;gap:var(--s-1);margin:0 0 var(--s-3);padding-bottom:var(--s-3);border-bottom:1px solid var(--line)}
 .vk-src-l{font-size:var(--t-sm);font-weight:700}
 .vk-src-sel{min-height:var(--tap);width:100%;padding:0 var(--s-3);border:1.5px solid var(--line);border-radius:var(--r-1);background:var(--bg);color:var(--ink);font:var(--t-md) var(--f-body)}
-.vk-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-3);padding:16px;box-shadow:var(--float);font-family:var(--f-body)}
-.vk-prompt{font-size:13px;font-weight:700;line-height:1.35;margin:6px 0 4px;color:var(--muted);text-wrap:balance}
-.vk-stem{font-family:var(--f-q);font-size:24px;font-weight:500;line-height:1.9;margin:0 0 10px;text-wrap:balance}
-.vk-stem.small{font-family:var(--f-body);font-size:19px;line-height:1.4;font-weight:700}
+.vk-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-3);padding:var(--s-4);box-shadow:var(--float);font-family:var(--f-body)}
+.vk-prompt{font-size:var(--t-sm);font-weight:700;line-height:1.35;margin:var(--s-2) 0 var(--s-1);color:var(--muted);text-wrap:balance}
+.vk-stem{font-family:var(--f-q);font-size:var(--t-xl);font-weight:500;line-height:1.9;margin:0 0 var(--s-3);text-wrap:balance}
+.vk-stem.small{font-family:var(--f-body);font-size:var(--t-lg);line-height:1.4;font-weight:700}
 .vk-stem .target{display:inline-block;border-bottom:3px solid var(--red);padding-bottom:1px;line-height:1.3}
 .vk-stem rt{font-size:.42em}
-.vk-opts{display:grid;gap:6px}
-.vk-opt{display:flex;align-items:center;gap:10px;text-align:left;width:100%;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:var(--r-2);padding:6px 10px;cursor:pointer;font:700 15px/1.35 var(--f-body);min-height:44px}
+.vk-opts{display:grid;gap:var(--s-2)}
+.vk-opt{display:flex;align-items:center;gap:var(--s-3);text-align:left;width:100%;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:var(--r-2);padding:var(--s-2) var(--s-3);cursor:pointer;font:700 var(--t-md)/1.35 var(--f-body);min-height:var(--tap)}
 .vk-opt:hover:not(:disabled){border-color:var(--ink)}
-.vk-opt .n{flex:none;width:16px;font-size:13px;color:var(--muted)}
-.vk-opt .jp{font-family:var(--f-q);font-size:15px;line-height:1.7}
+.vk-opt .n{flex:none;width:16px;font-size:var(--t-sm);color:var(--muted)}
+.vk-opt .jp{font-family:var(--f-q);font-size:var(--t-md);line-height:1.7}
 /* kartu kosakata tanpa warna hijau/merah (12 Des 2026, permintaan pemilik): benar/salah ditandai pena saja (lingkaran dan coret) */
 /* umpan balik sentuh di halaman aplikasi: elemen yang ditekan sedikit mengecil (0,1 detik) */
 @media (prefers-reduced-motion: no-preference){
@@ -416,11 +416,11 @@ footer{background:var(--kisi) var(--dark)}
 }
 @keyframes pen-tulis{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 .vk-opt:disabled{cursor:default}
-.vk-opt .gl{margin-left:auto;padding-left:10px;text-align:right;font-size:var(--t-xs);font-weight:500;color:var(--muted);line-height:1.3;max-width:48%}
-.vk-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
+.vk-opt .gl{margin-left:auto;padding-left:var(--s-3);text-align:right;font-size:var(--t-xs);font-weight:500;color:var(--muted);line-height:1.3;max-width:48%}
+.vk-foot{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3);margin-top:var(--s-3)}
 .vk-tg{display:inline-flex;align-items:center;gap:6px;font-size:var(--t-xs);color:var(--muted);cursor:pointer;min-height:44px}
 .vk-tg input{width:16px;height:16px;accent-color:var(--red);margin:0}
-.vk-next{flex:none;min-height:44px;background:transparent;color:var(--ink);border:1.5px solid var(--ink);border-radius:var(--r-2);padding:0 12px;font:800 13px var(--f-body);cursor:pointer}
+.vk-next{flex:none;min-height:var(--tap);background:transparent;color:var(--ink);border:1.5px solid var(--ink);border-radius:var(--r-2);padding:0 var(--s-3);font:800 var(--t-sm) var(--f-body);cursor:pointer}
 .vk-next:hover{background:var(--ink);color:var(--bg)}
 /* landing: Soal lain tenang sebelum menjawab, jadi tombol utama setelah menjawab (unslop 13 Des 2026; Latihan tidak diubah) */
 #hv-card .vk-next{border:1px solid var(--line);border-radius:var(--r-1);font:600 var(--t-sm) var(--f-body)}
@@ -441,7 +441,7 @@ footer{background:var(--kisi) var(--dark)}
 .md-furi-btn{font:700 var(--t-lg)/1 var(--f-jp);color:var(--on-dark);opacity:.75}
 .md-furi-btn[aria-pressed="true"]{color:var(--on-dark-acc);opacity:1}
 /* penjelasan kata setelah menjawab */
-.vk-exp{margin-top:var(--s-3);padding:var(--s-3);border-radius:var(--r-1);background:var(--sunken);display:grid;gap:6px;font-size:var(--t-sm);line-height:1.6}
+.vk-exp{margin-top:var(--s-3);padding:var(--s-3);border-radius:var(--r-1);background:var(--sunken);display:grid;gap:var(--s-2);font-size:var(--t-sm);line-height:1.6}
 .vk-exp p{margin:0}
 .vk-ew{display:flex;align-items:baseline;flex-wrap:wrap;gap:var(--s-2)}
 .vk-ew b{font:700 var(--t-lg)/1.8 var(--f-q)}
@@ -450,39 +450,46 @@ footer{background:var(--kisi) var(--dark)}
 .vk-eh{font-weight:700;color:var(--acc)}
 .vk-again{color:var(--muted);font-size:var(--t-xs)}
 .vk-sign{display:inline-flex;align-items:center;min-height:var(--tap);margin-top:var(--s-2);color:var(--acc);font-weight:700;font-size:var(--t-sm);text-decoration:none}
-.vk-tips{display:grid;gap:6px}
+.vk-tips{display:grid;gap:var(--s-2)}
 .vk-tips:empty{display:none}
 .vk-ex{display:grid;gap:2px}
 .vk-exj{font:500 var(--t-md)/1.9 var(--f-q)}
 .vk-exj rt{font-size:.55em}
 .vk-ext{color:var(--muted)}
 
-.vk-list{display:grid;gap:6px}
-.vk-item{display:flex;align-items:center;gap:10px;padding:10px;border:1px solid var(--line);border-radius:var(--r-2);background:var(--card);color:var(--ink);text-decoration:none;width:100%;text-align:left;font:inherit}
+.vk-list{display:grid;gap:var(--s-2)}
+.vk-item{display:flex;align-items:center;gap:var(--s-3);padding:var(--s-3);border:1px solid var(--line);border-radius:var(--r-2);background:var(--card);color:var(--ink);text-decoration:none;width:100%;text-align:left;font:inherit}
 button.vk-item{cursor:pointer}
 button.vk-item:hover{border-color:var(--ink)}
-.vk-ico{flex:none;width:38px;height:38px;border-radius:var(--r-1);display:grid;place-items:center;background:var(--ink);color:var(--bg)}
+.vk-ico{flex:none;width:40px;height:40px;border-radius:var(--r-1);display:grid;place-items:center;background:var(--ink);color:var(--bg)}
 .vk-item .t{flex:1;min-width:0}
-.vk-item .t b{display:block;font-size:15px;line-height:1.3}
+.vk-item .t b{display:block;font-size:var(--t-md);line-height:1.3}
 .vk-item .t small{display:block;color:var(--muted);font-size:var(--t-xs)}
-.vk-item.locked{border-style:dashed;background:transparent;color:var(--muted)}
+.vk-item.locked{background:transparent;color:var(--muted)}
 a.vk-item.locked{text-decoration:none;cursor:pointer}
 a.vk-item.locked:hover{border-color:var(--line3);color:var(--ink)}
 button.vk-item.locked{width:100%;text-align:left;font:inherit;cursor:pointer}
-button.vk-item.locked:hover{border-color:var(--line3);color:var(--ink)}
+button.vk-item.locked:hover,summary.vk-item.locked:hover{border-color:var(--line3);color:var(--ink)}
+.vk-soon>summary{list-style:none;cursor:pointer}
+.vk-soon>summary::-webkit-details-marker{display:none}
+.vk-soon>summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.vk-soon .chev{flex:none;color:var(--muted);transition:transform .15s ease-out}
+.vk-soon[open]>summary .chev{transform:rotate(180deg)}
+.vk-soon ul{list-style:none;margin:0;padding:var(--s-1) var(--s-3) 0;display:grid}
+.vk-soon li{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s-3);padding:var(--s-2) 0;border-bottom:1px solid var(--line);font-size:var(--t-sm);color:var(--muted)}
+.vk-soon li:last-child{border-bottom:0}
+.vk-soon li small{font:var(--t-xs)/1.4 var(--f-jp)}
+html[lang="ja"] .vk-soon li small{display:none}
 .vk-item.locked .vk-ico{background:var(--line);color:var(--muted)}
-.vk-item.locked .t b{font-size:13px}
 .vk-item.locked .t small{font-family:var(--f-jp)}
 
 html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terkunci button.vk-item.locked .t small{display:none}
 /* ---------- Modul SSW (#m, #mg, #mb) ---------- */
-.md-pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-2)}
-.md-opt{display:flex;align-items:center;gap:var(--s-3);min-width:0;min-height:var(--tap);padding:var(--s-3);border:1.5px solid var(--line);border-radius:var(--r-2);background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
-.md-opt .t{min-width:0}
-.md-opt .t b{display:block;font-size:var(--t-md);line-height:1.3}
-.md-opt .t small{display:block;color:var(--muted);font-size:var(--t-xs);line-height:1.4}
-.md-opt[aria-pressed="true"]{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
-.md-opt .glyph{font-size:15px}
+.md-pick{display:flex;border-bottom:1px solid var(--line)}
+.md-opt{flex:1;min-width:0;min-height:var(--tap);padding:0 var(--s-3);margin-bottom:-1px;border:0;border-bottom:2px solid transparent;background:transparent;color:var(--muted);font:600 var(--t-md)/1.3 var(--f-body);cursor:pointer}
+.md-opt:hover{color:var(--ink)}
+.md-opt[aria-pressed="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--red)}
+.md-opt:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
 .md-bab .vk-ico{font:800 var(--t-sm)/1 var(--f-head);letter-spacing:.03em}
 .md-bab .t small{white-space:normal}
 /* Modul -> Kosakata: satu kartu per bab (kesamaan wadah), baris ringkas yang mudah dipindai,
@@ -492,7 +499,7 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
 .md-khead .t{flex:1;min-width:0}
 .md-khead .t b{display:block;font-size:var(--t-md);line-height:1.3}
 .md-khead .t small{display:block;color:var(--muted);font-size:var(--t-xs)}
-.md-kcode{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:var(--r-1);background:var(--ink);color:var(--bg);font:800 var(--t-sm)/1 var(--f-head);letter-spacing:.03em}
+.md-kcode{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:var(--r-1);background:var(--ink);color:var(--bg);font:800 var(--t-sm)/1 var(--f-head);letter-spacing:.03em}
 .md-latih{width:100%}
 .md-hint{margin:0;font-size:var(--t-xs);color:var(--muted)}
 .md-kel{border-top:1px solid var(--line)}
@@ -535,14 +542,19 @@ html[lang="ja"] .parts .id,html[lang="ja"] .fields .id,html[lang="ja"] #vk-terku
 .md-kmore .ex span:first-child{font:500 var(--t-md)/1.9 var(--f-jp)}
 .md-kmore .ex rt{font-size:.5em;color:var(--muted)}
 .md-kmore .ex span:last-child{color:var(--muted)}
-.md-klock{background:transparent;border-style:dashed;border-color:var(--line3)}
+.md-klock{background:transparent}
 .md-klock .md-kcode{background:var(--line);color:var(--muted)}
 summary.md-khead{min-height:var(--tap);cursor:pointer;list-style:none}
 summary.md-khead::-webkit-details-marker{display:none}
 summary.md-khead:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:var(--r-1)}
 .md-klock .chev,.md-kbk>summary .chev{flex:none;color:var(--muted);transition:transform .15s ease-out}
-.md-klock[open] .chev,.md-kbk[open]>summary .chev{transform:rotate(180deg)}
+.md-klock[open] .chev,.md-klock>details[open] .chev,.md-kbk[open]>summary .chev{transform:rotate(180deg)}
 .md-klock:not([open]),.md-kbk:not([open]){gap:0}
+.md-klock>details{display:grid;gap:var(--s-4)}
+.md-klock>details:not([open]){gap:0}
+section.md-klock{gap:var(--s-3)}
+.md-kbeli{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-3);padding-top:var(--s-3);border-top:1px solid var(--line)}
+.md-kbeli p{margin:0;font-size:var(--t-sm);line-height:1.5;color:var(--muted)}
 .md-kbab{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-1) var(--s-4)}
 .md-kbab li{display:grid;grid-template-columns:2.6em minmax(0,1fr) auto;gap:var(--s-2);align-items:baseline;padding:2px 0;font-size:var(--t-xs);color:var(--muted)}
 .md-kbab b{font:800 var(--t-xs)/1.4 var(--f-head);color:var(--ink);letter-spacing:.03em}
@@ -555,7 +567,7 @@ summary.md-khead:focus-visible{outline:2px solid var(--acc);outline-offset:2px;b
 .md-kbk .md-khead .t b span+span::before{content:" · "}
 html[lang="ja"] .md-kbk .md-id{display:none}
 @media (max-width:420px){.md-kbab{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){.md-klist .chev,.md-klock .chev,.md-kbuka .chev,.md-kbk .chev{transition:none}}
+@media (prefers-reduced-motion:reduce){.vk-soon .chev,.md-klist .chev,.md-klock .chev,.md-kbuka .chev,.md-kbk .chev{transition:none}}
 .md-kw{display:grid;gap:2px;padding:var(--s-3);border:1px solid var(--line);border-radius:var(--r-1);background:var(--card)}
 .md-kw .w{font:600 var(--t-lg)/1.7 var(--f-jp)}
 .md-kw .m{font-weight:700}
@@ -575,7 +587,6 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .md-nav{margin-top:var(--s-4)}
 #modulgh .md-pick{margin-bottom:var(--s-2)}
 #mg-list{gap:var(--s-3)}
-#modulgh .vk-lock{margin-top:var(--s-3)}
 #modulgh .app-main,#modulbaca .app-main{padding-bottom:var(--s-7)}
 .md-step .md-kw .w{margin-bottom:var(--s-1)}
 .md-kset{gap:var(--s-4);padding:var(--s-5) var(--s-4)}
@@ -709,6 +720,7 @@ details.md-pola[open]>summary{margin-bottom:var(--s-2)}
 .streak-row svg{flex:none}
 .pf-edit{flex:none;display:inline-flex;align-items:center;text-decoration:none;min-height:var(--tap);padding:0 var(--s-4);border:1.5px solid var(--ink);border-radius:var(--r-1);background:transparent;color:var(--ink);font:700 var(--t-sm) var(--f-body);cursor:pointer}
 .pf-sec{display:flex;flex-direction:column;gap:var(--s-2)}
+.vk-akses{display:flex;flex-direction:column;gap:var(--s-4)}
 .pf-sec .section-title{margin-top:var(--s-2)}
 /* PC (>=1024px, permintaan pemilik 2 Des 2026): Profil memakai dua kolom rapat (kartu mengalir ke bawah per kolom,
    tanpa celah baris sejajar); Modul memakai daftar bidang 2 kolom selebar penuh. id memenangkan aturan grid kisi.css. */
@@ -1749,8 +1761,9 @@ body.ovl-open{overflow:hidden}
 
   <main class="app-main">
     <section class="page-title">
-      <div class="kicker"><span lang="ja">語彙</span></div>
-      <h1 class="sr-only">Latihan Kosakata</h1>
+      <span class="kicker">Latihan</span>
+      <h1>Latihan JFT dan SSW</h1>
+      <p>Kuis kosakata harian dan simulasi ujian.</p>
     </section>
 
     <div class="vk-card" id="vk-card">
@@ -1768,10 +1781,10 @@ body.ovl-open{overflow:hidden}
         <label class="vk-tg"><input type="checkbox" id="vk-furi" checked> Furigana</label>
         <button class="vk-next" id="vk-next" type="button">Soal lain →</button>
       </div>
-      <div class="vk-credit">© KISI NIHON</div>
     </div>
 
-    <section aria-labelledby="vk-akses" style="display:flex;flex-direction:column;gap:6px">
+    <div class="vk-akses">
+    <section class="pf-sec" aria-labelledby="vk-akses">
       <h2 class="section-title" id="vk-akses">Akses kamu</h2>
       <div class="vk-list" id="vk-akses-list">
         <a href="x/?d" class="vk-item">
@@ -1780,8 +1793,10 @@ body.ovl-open{overflow:hidden}
           <span class="pill on">Mulai</span>
         </a>
       </div>
+    </section>
 
-      <h2 class="section-title">Akses terkunci</h2>
+    <section class="pf-sec" aria-labelledby="vk-tk">
+      <h2 class="section-title" id="vk-tk">Akses terkunci</h2>
       <!-- Satu daftar (tanpa kategori terpisah): JFT-Basic A2 selalu paling atas, lalu semua bidang SSW diurutkan dari yang paling banyak dibeli (VK_SSW_LARIS). -->
       <div class="vk-list" id="vk-terkunci">
         <!--  Simulasi JFT berbayar (seperti SSW): terkunci tapi bisa diklik; yang gratis hanya Demo -->
@@ -1791,9 +1806,8 @@ body.ovl-open{overflow:hidden}
           <span class="pill">Berbayar</span>
         </a>
       </div>
-
-
     </section>
+    </div>
 
     <div class="app-copy">© KISI NIHON · <span lang="ja">日本語学習・試験対策</span></div>
   </main>
@@ -1874,15 +1888,10 @@ body.ovl-open{overflow:hidden}
       <p id="mg-info"></p>
     </section>
     <div class="md-pick" role="group" aria-label="Pilih isi">
-      <button type="button" class="md-opt" id="mg-baca" aria-pressed="true"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="t"><b>Bacaan materi</b><small>Penjelasan dan latihan</small></span></button>
-      <button type="button" class="md-opt" id="mg-kata" aria-pressed="false"><span class="vk-ico"><span class="glyph" lang="ja">語</span></span><span class="t"><b>Kosakata</b><small id="mg-kata-sub">Istilah kerja per bab</small></span></button>
+      <button type="button" class="md-opt" id="mg-baca" aria-pressed="true">Bacaan materi</button>
+      <button type="button" class="md-opt" id="mg-kata" aria-pressed="false">Kosakata</button>
     </div>
     <div class="vk-list" id="mg-list" aria-live="polite"></div>
-    <div class="vk-lock">
-      <b>Bab lain terbuka setelah beli Paket Materi</b>
-      <p>Sekali bayar, akses selamanya.</p>
-      <a href="#p" class="vk-lock-btn">Lihat paket</a>
-    </div>
   </main>
 </div>
 
@@ -1910,7 +1919,7 @@ body.ovl-open{overflow:hidden}
     <div class="md-bar" aria-hidden="true"><i id="mb-bar"></i></div>
     <section class="panel md-step" id="mb-step" aria-live="polite"></section>
     <div class="md-nav">
-      <button type="button" class="btn ghost" id="mb-prev">Kembali</button>
+      <button type="button" class="btn ghost" id="mb-prev">Sebelumnya</button>
       <button type="button" class="btn" id="mb-next">Lanjut</button>
     </div>
   </main>
@@ -3194,12 +3203,19 @@ body.ovl-open{overflow:hidden}
      dipakai urutan VK_SSW. Isi dengan nama Jepang bidang, mis. ['介護', 'ビルクリーニング', ...]. */
   var VK_SSW_LARIS = [];
   function vkSswItem(s){
-    /* SSW tanpa versi gratis: semua bidang tampil terkunci, tapi tetap bisa diklik.
-       Bidang yang datanya sudah ada membuka kartu latihan dalam keadaan terkunci (ajakan beli Paket Materi). */
-    if (VK_SSW_UJIAN[s[1]]) return '<a href="#p" class="vk-item locked"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>'
+    /* SSW tanpa versi gratis: bidang yang sudah punya latihan ujian tampil terkunci dan membuka halaman Paket.
+       Bidang yang belum ada isinya digabung di vkSegera (audit 003 no 1). */
+    return '<a href="#p" class="vk-item locked"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>'
       + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small>' + vkUjN(s[1]) + '</span><span class="pill">Berbayar</span></a>';
-    return '<button type="button" class="vk-item locked" data-soon="' + esc(s[0]) + '"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>'
-      + '<span class="t"><b>'+esc(s[0])+'</b><small lang="ja">'+esc(s[1])+'</small></span><span class="pill">Segera hadir</span></button>';
+  }
+  /* audit 003 no 1: bidang yang belum ada isinya digabung jadi satu baris lipat, supaya bidang yang sudah bisa dibeli tidak tenggelam.
+     list = [[nama, nama Jepang], ...] */
+  function vkSegera(list){
+    if (!list.length) return '';
+    return '<details class="vk-soon"><summary class="vk-item locked"><span class="vk-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>'
+      + '<span class="t"><b>' + list.length + ' bidang lain</b><small>Segera hadir</small></span>'
+      + '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>'
+      + '<ul>' + list.map(function(x){ return '<li><span>' + esc(x[0]) + '</span><small lang="ja">' + esc(x[1]) + '</small></li>'; }).join('') + '</ul></details>';
   }
   /* jumlah paket latihan ujian per bidang (seperti "7 Paket" di sswgoukaku, permintaan pemilik 14 Des 2026); diisi dari x/data/index.json */
   function vkUjN(ja){ var n = window.VK_UJ_N && VK_UJ_N[ja]; var t = n ? n + ' paket latihan ujian' : ''; return '<small class="vk-n" data-uj="' + esc(ja) + '">' + esc(window.KN && t ? KN.t(t) : t) + '</small>'; }
@@ -3208,10 +3224,13 @@ body.ovl-open{overflow:hidden}
     return (ia < 0 ? 999 : ia) - (ib < 0 ? 999 : ib) || VK_SSW.indexOf(a) - VK_SSW.indexOf(b);
   });
   /* bidang yang sudah punya latihan ujian paling atas, lalu yang istilah kerjanya sudah ada (VK_SSW_SIAP), lalu sisanya; urutan laris tetap jadi tie-break (sort stabil) */
-  document.getElementById('vk-terkunci').insertAdjacentHTML('beforeend', vkSswUrut.concat(VK_SSW_EXTRA).sort(function(a, b){
+  var vkTkUrut = vkSswUrut.concat(VK_SSW_EXTRA).sort(function(a, b){
     function r(x){ return VK_SSW_UJIAN[x[1]] ? 0 : VK_SSW_SIAP.indexOf(x[1]) >= 0 ? 1 : 2; }
     return r(a) - r(b);
-  }).map(vkSswItem).join(''));
+  });
+  document.getElementById('vk-terkunci').insertAdjacentHTML('beforeend',
+    vkTkUrut.filter(function(x){ return VK_SSW_UJIAN[x[1]]; }).map(vkSswItem).join('')
+    + vkSegera(vkTkUrut.filter(function(x){ return !VK_SSW_UJIAN[x[1]]; })));
 
   function vkWord(it){ return it.k ? '<ruby>'+esc(it.kf)+'<rt>'+esc(it.rf)+'</rt></ruby>' : esc(it.rf); }
   function vkPickMode(it){ var m = ['meaning','word']; if (it.k) m.push('reading'); return m[Math.floor(Math.random()*m.length)]; }
@@ -3736,7 +3755,12 @@ body.ovl-open{overflow:hidden}
   var mdSemua = [['JFT-Basic A2', 'JFT']].concat(vkSswUrut.concat(MD_EXTRA).sort(function(a, b){
     return (MD_FILES[a[1]] ? 0 : 1) - (MD_FILES[b[1]] ? 0 : 1);
   })), mdMilikHtml = [], mdLainHtml = [];
-  mdSemua.forEach(function(sw){ (mdMilik(sw[1]) ? mdMilikHtml : mdLainHtml).push(mdRow(sw[0], sw[1])); });
+  var mdSegera = [];
+  mdSemua.forEach(function(sw){
+    if (!mdMilik(sw[1]) && !MD_FILES[sw[1]]) mdSegera.push(sw);
+    else (mdMilik(sw[1]) ? mdMilikHtml : mdLainHtml).push(mdRow(sw[0], sw[1]));
+  });
+  mdLainHtml.push(vkSegera(mdSegera));
   document.getElementById('md-milik-sec').hidden = !mdMilikHtml.length;
   document.getElementById('md-milik').innerHTML = mdMilikHtml.join('');
   document.getElementById('md-gratis').innerHTML = mdLainHtml.join('');
@@ -3755,7 +3779,6 @@ body.ovl-open{overflow:hidden}
     var J = MD_JUDUL[md.bidang] || [M.nama, ''];
     document.getElementById('mg-kicker').innerHTML = '<span lang="ja">' + esc(md.bidang) + '</span>' + (J[1] ? ' · ' + esc(J[1]) : '');
     document.getElementById('mg-h1').textContent = J[0];
-    document.getElementById('mg-kata-sub').textContent = M.bidang === 'JFT' ? (mdMilik('JFT') ? 'Kata kerja dan kata benda' : 'Kosakata per bab') : 'Istilah kerja per bab';
     var nKata = 0; M.bab.forEach(function(b){ nKata += b.nIstilah; });
     document.getElementById('mg-info').textContent = md.tab === 'baca' ? M.bab.length + ' bab' : M.bab.length + ' bab · ' + nKata + ' istilah';
     document.getElementById('mg-baca').setAttribute('aria-pressed', md.tab === 'baca');
@@ -3764,12 +3787,13 @@ body.ovl-open{overflow:hidden}
     document.getElementById('modulgh').classList.remove('kt-lebar');
     var CHEV = '<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
     var tutup = M.bab.filter(function(b){ return !b.buka; });
-    var kunci = document.querySelector('#modulgh .vk-lock'); if (kunci) kunci.hidden = !tutup.length;   /* pemilik semua bab: ajakan beli disembunyikan */
     /* Bacaan materi dan Kosakata memakai pola yang sama: bab terbuka = satu kartu dengan satu tombol utama,
        semua bab terkunci digabung jadi satu kartu yang dilipat di awal (progressive disclosure). */
+    /* audit 003 no 8: ajakan beli Paket Materi ada di kartu ini (dulu kotak terpisah di bawah daftar, jadi tampil dua kali) */
     function mdTutup(n, satuan){
-      return '<details class="md-kset md-klock"><summary class="md-khead"><span class="md-kcode">' + MD_LOCK + '</span><span class="t"><b>' + tutup.length + ' bab lainnya</b>' + (satuan === 'istilah' ? '<small>' + n + ' istilah</small>' : '') + '</span><span class="pill">Terkunci</span>' + CHEV + '</summary>'
-        + '<ul class="md-kbab">' + (function(){ var kb = mdPerBuku(tutup, function(x){ return x ? '<li class="md-kbuku">' + x + '</li>' : ''; }); return tutup.map(function(b, i){ return kb[i] + '<li><b>' + esc(mdNo(b.kode).bab) + '</b><span data-no-i18n>' + esc(b.judul) + '</span>' + (satuan === 'istilah' ? '<small>' + b.nIstilah + '</small>' : '') + '</li>'; }).join(''); })() + '</ul></details>';
+      return '<section class="md-kset md-klock"><details><summary class="md-khead"><span class="md-kcode">' + MD_LOCK + '</span><span class="t"><b>' + tutup.length + ' bab lainnya</b>' + (satuan === 'istilah' ? '<small>' + n + ' istilah</small>' : '') + '</span><span class="pill">Terkunci</span>' + CHEV + '</summary>'
+        + '<ul class="md-kbab">' + (function(){ var kb = mdPerBuku(tutup, function(x){ return x ? '<li class="md-kbuku">' + x + '</li>' : ''; }); return tutup.map(function(b, i){ return kb[i] + '<li><b>' + esc(mdNo(b.kode).bab) + '</b><span data-no-i18n>' + esc(b.judul) + '</span>' + (satuan === 'istilah' ? '<small>' + b.nIstilah + '</small>' : '') + '</li>'; }).join(''); })() + '</ul></details>'
+        + '<div class="md-kbeli"><p>Bab lain terbuka setelah beli Paket Materi</p><a href="#p" class="vk-lock-btn">Lihat paket</a></div></section>';
     }
     var buka = M.bab.filter(function(b){ return b.buka; });
     var nx = mdNext(M, prog), adaKemajuan = buka.some(function(b){ return prog[mdPK(b.kode)]; });
@@ -3854,7 +3878,6 @@ body.ovl-open{overflow:hidden}
     document.getElementById('ks-n').textContent = a.length;
   }
   function ksTampil(buka){
-    var kunci = document.querySelector('#modulgh .vk-lock'); if (kunci) kunci.hidden = true;
     var lihat = {}; ksData = [];
     buka.forEach(function(b){ (b.kata || []).forEach(function(x){ if (x && !lihat[x[0]]){ lihat[x[0]] = 1; ksData.push(x); } }); });
     document.getElementById('mg-info').textContent = ksData.length + ' ' + ktT('istilah');
@@ -3911,7 +3934,7 @@ body.ovl-open{overflow:hidden}
     document.getElementById('kt-n-benda').textContent = kb.length;
   }
   function ktTampil(){
-    var box = document.getElementById('mg-list'), kunci = document.querySelector('#modulgh .vk-lock'); if (kunci) kunci.hidden = true;
+    var box = document.getElementById('mg-list');
     document.getElementById('modulgh').classList.add('kt-lebar');
     var buat = function(){
       var K = ktK();
