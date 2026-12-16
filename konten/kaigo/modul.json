@@ -56,6 +56,191 @@
       "**顔色{かおいろ}** adalah tanda kesehatan pertama. Lihat dulu wajah lansia sebelum bekerja.",
       "Waktu bertanya, tunjuk bagiannya dan ucapkan pelan. Misalnya: 「**喉{のど}**が痛{いた}いですか。」"
      ],
+     "bacaKata": [
+      [
+       "介護{かいご}",
+       "perawatan lansia"
+      ],
+      [
+       "利用者{りようしゃ}",
+       "pengguna layanan (lansia yang dirawat)"
+      ],
+      [
+       "部分{ぶぶん}",
+       "bagian"
+      ],
+      [
+       "熱{ねつ}",
+       "demam, panas badan"
+      ],
+      [
+       "調{しら}べる",
+       "memeriksa"
+      ],
+      [
+       "当{あ}てる",
+       "menempelkan"
+      ],
+      [
+       "奥{おく}",
+       "bagian dalam"
+      ],
+      [
+       "通{とお}る",
+       "lewat"
+      ],
+      [
+       "調子{ちょうし}",
+       "kondisi (badan)"
+      ],
+      [
+       "看護師{かんごし}",
+       "perawat (tenaga kesehatan)"
+      ],
+      [
+       "伝{つた}える",
+       "menyampaikan"
+      ]
+     ],
+     "baca": [
+      [
+       [
+        "介護{かいご}の仕事{しごと}では、利用者{りようしゃ}さんの体{からだ}をよく見{み}ます。",
+        "Dalam pekerjaan perawatan lansia, kita sering memperhatikan tubuh pengguna layanan."
+       ],
+       [
+        "体{からだ}の名前{なまえ}がわかると、利用者{りようしゃ}さんの話{はなし}がよくわかります。",
+        "Kalau tahu nama bagian tubuh, kamu lebih paham apa yang dikatakan pengguna layanan."
+       ],
+       [
+        "ここでは、頭{あたま}と顔{かお}のことばを勉強{べんきょう}しましょう。",
+        "Di sini, mari belajar kata-kata untuk kepala dan wajah."
+       ]
+      ],
+      [
+       [
+        "頭{あたま}の前{まえ}の部分{ぶぶん}は額{ひたい}です。",
+        "Bagian depan kepala adalah dahi."
+       ],
+       [
+        "「おでこ」とも言{い}います。",
+        "Dahi juga disebut 「おでこ」."
+       ],
+       [
+        "熱{ねつ}があるか調{しら}べるとき、額{ひたい}に手{て}を当{あ}てます。",
+        "Saat memeriksa apakah ada demam, kita menempelkan tangan di dahi."
+       ],
+       [
+        "顔{かお}には目{め}、耳{みみ}、鼻{はな}、口{くち}があります。",
+        "Di wajah ada mata, telinga, hidung, dan mulut."
+       ],
+       [
+        "口{くち}を閉{と}じたとき、外{そと}に見{み}える赤{あか}い部分{ぶぶん}が唇{くちびる}です。",
+        "Saat mulut tertutup, bagian merah yang terlihat di luar adalah bibir."
+       ],
+       [
+        "喉{のど}は口{くち}の奥{おく}にあります。",
+        "Tenggorokan ada di bagian dalam mulut."
+       ],
+       [
+        "首{くび}の中{なか}の部分{ぶぶん}です。",
+        "Itu bagian di dalam leher."
+       ],
+       [
+        "食{た}べ物{もの}や飲{の}み物{もの}は、喉{のど}を通{とお}ります。",
+        "Makanan dan minuman lewat tenggorokan."
+       ]
+      ],
+      [
+       [
+        "毎朝{まいあさ}、仕事{しごと}を始{はじ}める前{まえ}に、利用者{りようしゃ}さんの顔色{かおいろ}を見{み}ます。",
+        "Setiap pagi, sebelum mulai kerja, kita melihat warna wajah pengguna layanan."
+       ],
+       [
+        "顔色{かおいろ}が悪{わる}いときや、いつもと違{ちが}うときは、体{からだ}の調子{ちょうし}が悪{わる}いかもしれません。",
+        "Kalau wajahnya tampak pucat atau beda dari biasanya, mungkin kondisi badannya sedang tidak baik."
+       ],
+       [
+        "そのときは、すぐにリーダーや看護師{かんごし}に伝{つた}えてください。",
+        "Kalau begitu, segera sampaikan ke ketua tim atau perawat."
+       ]
+      ],
+      [
+       [
+        "利用者{りようしゃ}さんが痛{いた}そうな顔{かお}をしているときは、どこが痛{いた}いか聞{き}きます。",
+        "Saat pengguna layanan tampak kesakitan, tanyakan bagian mana yang sakit."
+       ],
+       [
+        "自分{じぶん}の体{からだ}のその場所{ばしょ}を見{み}せながら、ゆっくり話{はな}しましょう。",
+        "Sambil menunjukkan bagian itu di tubuhmu sendiri, bicaralah pelan-pelan."
+       ],
+       [
+        "たとえば、利用者{りようしゃ}さんが首{くび}に手{て}を当{あ}てていたら、「喉{のど}が痛{いた}いですか。」と聞{き}きます。",
+        "Misalnya, kalau pengguna layanan memegang lehernya, tanyakan 「喉が痛いですか。」 (Apakah tenggorokan Anda sakit?)."
+       ],
+       [
+        "「はい」と答{こた}えたら、そのこともリーダーに伝{つた}えましょう。",
+        "Kalau dia menjawab 「はい」 (ya), sampaikan juga hal itu ke ketua tim."
+       ]
+      ]
+     ],
+     "kuis": [
+      {
+       "q": "熱{ねつ}があるか調{しら}べるとき、どこに手{て}を当{あ}てますか。",
+       "p": [
+        "耳{みみ}",
+        "額{ひたい}",
+        "喉{のど}",
+        "唇{くちびる}"
+       ],
+       "a": 1,
+       "why": "Bacaan: 熱があるか調べるとき、額に手を当てます。"
+      },
+      {
+       "q": "口{くち}を閉{と}じたとき、外{そと}に見{み}える赤{あか}い部分{ぶぶん}は何{なん}ですか。",
+       "p": [
+        "鼻{はな}",
+        "顔色{かおいろ}",
+        "唇{くちびる}",
+        "喉{のど}"
+       ],
+       "a": 2,
+       "why": "唇 = bibir, bagian merah di luar mulut."
+      },
+      {
+       "q": "利用者{りようしゃ}さんが首{くび}に手{て}を当{あ}てています。何{なん}と聞{き}きますか。",
+       "p": [
+        "「喉{のど}が痛{いた}いですか。」",
+        "「耳{みみ}が痛{いた}いですか。」",
+        "「額{ひたい}が痛{いた}いですか。」",
+        "「目{め}が痛{いた}いですか。」"
+       ],
+       "a": 0,
+       "why": "Tenggorokan (喉) ada di dalam leher, jadi tanyakan 喉."
+      },
+      {
+       "q": "毎朝{まいあさ}、仕事{しごと}を始{はじ}める前{まえ}に、利用者{りようしゃ}さんの何{なに}を見{み}ますか。",
+       "p": [
+        "名前{なまえ}",
+        "部屋{へや}",
+        "服{ふく}",
+        "顔色{かおいろ}"
+       ],
+       "a": 3,
+       "why": "Bacaan paragraf 3: 仕事を始める前に、利用者さんの顔色を見ます。"
+      },
+      {
+       "q": "利用者{りようしゃ}さんの顔色{かおいろ}がいつもと違{ちが}います。どうしますか。",
+       "p": [
+        "次{つぎ}の日{ひ}まで待{ま}ちます。",
+        "すぐにリーダーや看護師{かんごし}に伝{つた}えます。",
+        "利用者{りようしゃ}さんの額{ひたい}を洗{あら}います。",
+        "自分{じぶん}の顔色{かおいろ}を見{み}ます。"
+       ],
+       "a": 1,
+       "why": "Wajah yang beda dari biasanya bisa tanda badan tidak sehat, jadi segera sampaikan."
+      }
+     ],
      "situasi": {
       "tanya": "Lansia memegang lehernya dan mengerang. Bagian mana yang kamu tanyakan?",
       "jawab": "喉{のど}が痛{いた}いですか",

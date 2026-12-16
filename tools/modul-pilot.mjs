@@ -47,6 +47,22 @@ for (const b of M.bab) {
         if (tanpa.length) lapor(w, `kanji tanpa furigana di contoh pola: ${tanpa.join(' ')}`);
       }
     }
+    /* bacaan Jepang (opsional): paragraf berisi [kalimat ber-furigana, terjemahan]; kata baru [kata, arti] */
+    if (p.baca) {
+      if (!Array.isArray(p.baca) || !p.baca.length || p.baca.some((par) => !Array.isArray(par) || !par.length)) lapor(w, 'bacaan harus berisi paragraf yang tidak kosong');
+      for (const [jp, id] of [...(p.baca || []).flat(), ...(p.bacaKata || [])]) {
+        if (!jp || !id) lapor(w, `bacaan/kata baru tanpa teks atau arti: ${jp || id}`);
+        const tanpa = [...String(jp).matchAll(KANJI)].filter((m) => !m[1]).map((m) => m[0]);
+        if (tanpa.length) lapor(w, `kanji tanpa furigana di bacaan: ${tanpa.join(' ')}`);
+      }
+      /* modul 3 halaman (Kosakata, Isi bab, Kuis singkat): kuis wajib 3–8 soal pilihan ganda ber-furigana */
+      if (!p.kuis || p.kuis.length < 3 || p.kuis.length > 8) lapor(w, `kuis singkat harus 3–8 soal (ada ${p.kuis?.length || 0})`);
+      for (const k of p.kuis || []) {
+        if (!k.q || !Array.isArray(k.p) || k.p.length < 3 || !Number.isInteger(k.a) || !k.p[k.a] || !k.why) lapor(w, `soal kuis belum lengkap: ${k.q || '?'}`);
+        const tanpa = [k.q, ...(k.p || [])].flatMap((t) => [...String(t).matchAll(KANJI)].filter((m) => !m[1]).map((m) => m[0]));
+        if (tanpa.length) lapor(w, `kanji tanpa furigana di kuis: ${tanpa.join(' ')}`);
+      }
+    }
     for (const c of p.cek || []) {
       nCek++;
       if (typeof c.a !== 'boolean' || !c.why) lapor(w, `cek tanpa jawaban/alasan: ${c.q}`);

@@ -65,7 +65,7 @@ const bab = les.map((l) => {
   for (const x of l.kata) if (!seen.has(x[0])) seen.set(x[0], [...x.slice(0, 5), l.k]);
   return {
     kode: l.k, judul: l.j, tujuan: l.t,
-    pelajaran: [{ judul: l.j, tujuan: l.t, istilah: l.kata.map((x) => x[0]), poin: l.poin, situasi: l.sit,
+    pelajaran: [{ judul: l.j, tujuan: l.t, istilah: l.kata.map((x) => x[0]), poin: l.poin, ...(l.baca ? { bacaKata: l.bacaKata || [], baca: l.baca, kuis: l.kuis || [] } : {}), situasi: l.sit,
       cek: l.cek.map(([q, a, why]) => ({ q, a, why })), ringkas: l.ringkas }],
   };
 });
