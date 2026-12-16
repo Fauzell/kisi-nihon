@@ -127,6 +127,10 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);fo
 ::selection{background:color-mix(in srgb,var(--red) 22%,transparent);color:inherit}
 input,textarea{caret-color:var(--red)}
 :focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+/* Kursor dasar: yang bisa diketuk selalu tangan; yang nonaktif selalu tanda dilarang (pilihan jawaban
+   yang sudah dijawab memakai cursor:default di halamannya, karena itu hasil, bukan larangan). */
+button,summary,select,label[for],[role=button],[role=tab],a[href]{cursor:pointer}
+button:disabled,:is(a,button,div)[aria-disabled="true"]{cursor:not-allowed}
 [hidden]{display:none!important}   /* atribut hidden selalu menang atas display komponen */
 h1,h2,h3{text-wrap:balance}
 rt{font:400 .5em var(--f-card);color:var(--muted)}
@@ -167,7 +171,7 @@ body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-i
 
 .round-btn{position:relative;flex:none;width:var(--tap);height:var(--tap);border:0;border-radius:50%;background:transparent;color:var(--on-dark);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font:inherit}
 .round-btn:hover{background:rgba(243,239,230,.1)}
-.badge{position:absolute;top:6px;right:6px;min-width:16px;height:16px;border-radius:var(--r-pill);background:var(--red);color:#FFFFFF;font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center}   /* ukuran tetap lencana kecil, bukan jarak */
+.badge{position:absolute;top:6px;right:6px;min-width:18px;height:18px;border-radius:var(--r-pill);background:var(--red);color:#FFFFFF;font-size:var(--t-xs);font-weight:700;display:flex;align-items:center;justify-content:center}   /* ukuran tetap lencana kecil, bukan jarak */
 
 .app-main{flex:1;display:flex;flex-direction:column;gap:var(--s-4);padding-block:var(--s-5) 112px;padding-left:max(var(--s-4),env(safe-area-inset-left,0px));padding-right:max(var(--s-4),env(safe-area-inset-right,0px))}   /* 112px = ruang kosong di atas menu bawah .tabbar, bukan jarak biasa */
 
@@ -182,7 +186,7 @@ body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-i
 .panel{padding:var(--s-4);border-radius:var(--r-2);background:var(--card);border:1px solid var(--line)}
 
 /* Label status kecil */
-.pill{flex:none;font-size:11px;font-weight:700;padding:var(--s-1) 10px;border-radius:var(--r-pill);background:var(--bg);color:var(--muted);border:1px solid var(--line);white-space:nowrap}
+.pill{flex:none;font-size:var(--t-xs);font-weight:700;padding:var(--s-1) 10px;border-radius:var(--r-pill);background:var(--bg);color:var(--muted);border:1px solid var(--line);white-space:nowrap}
 .pill.on{background:var(--good-bg);color:var(--good);border-color:transparent}
 .pill.st-good{background:var(--good-bg);color:var(--good);border-color:transparent}
 .pill.st-acc{background:var(--sunken);color:var(--acc);border-color:transparent}
@@ -196,7 +200,7 @@ body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-i
 /* Menu bawah: hanya di halaman tab utama */
 .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
 .tabbar .in{max-width:var(--max-app);margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
-.tab{min-height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:inherit;font-size:11px;white-space:nowrap;letter-spacing:-.01em;color:var(--muted);text-decoration:none;background:transparent;border:0;cursor:pointer}
+.tab{min-height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:inherit;font-size:var(--t-xs);white-space:nowrap;letter-spacing:-.01em;color:var(--muted);text-decoration:none;background:transparent;border:0;cursor:pointer}
 .tab[aria-current="page"]{color:var(--acc);font-weight:700}
 
 /* ---------- Layar lebar (laptop/desktop ≥1024px): bukan tampilan HP yang diperbesar ----------

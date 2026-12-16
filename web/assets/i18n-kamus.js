@@ -192,6 +192,7 @@ window.KN_DATA = function(tr){
     ['Tampilkan lebih sedikit','閉じる','Show less'],
     ['Mulai simulasi ujian','模擬試験を始める','Start the mock test'],
     ['Lihat daftar SSW','特定技能の分野一覧','See the SSW fields'],
+    ['Coba 1 soal dulu','まず1問ためす','Try 1 question first'],
     ['Simulasi JFT lengkap dan materi satu bidang SSW pilihanmu.','JFT模擬試験の完全版と、好きな特定技能1分野の教材。','The full JFT mock test plus materials for one SSW field of your choice.'],
     ['Bidang cadangan siap saat penerimaan bidang utama ditutup.','メイン分野の受け入れが止まっても、予備の分野で備えられます。','A backup field is ready if your main field stops accepting applicants.'],
     ['Gratis','無料','Free'],
@@ -224,6 +225,8 @@ window.KN_DATA = function(tr){
     ['Coba gratis dulu, tanpa daftar.','まずは登録なしで無料体験。','Try it free first, no sign-up.'],
     ['Coba gratis','無料で試す','Try for free'],
     ["Bidang 外食業 (restoran) tidak ditampilkan karena sedang tutup untuk pendaftar baru.", "外食業は新規受け入れ停止中のため表示していません。", "The 外食業 (restaurant) field is hidden because it is closed to new applicants."],
+    ["Bidang 外食業 (restoran) tidak ditampilkan: penerimaan SSW 1 barunya dihentikan mulai 13 April 2026.", "外食業は2026年4月13日から特定技能1号の新規受け入れが停止されたため、表示していません。", "The 外食業 (restaurant) field is hidden: new SSW 1 intake stopped on 13 April 2026."],
+    ["Sumber: Imigrasi Jepang, 27 Maret 2026", "出典：出入国在留管理庁（2026年3月27日）", "Source: Immigration Services Agency of Japan, 27 March 2026"],
     ['Soal latihan orisinal mengikuti format ujian, lengkap dengan furigana dan pembahasan.','試験形式に沿ったオリジナル練習問題。ふりがなと解説つき。','Original practice questions in the exam format, with furigana and explanations.'],
     ['Format CBT + timer. Bukan skor resmi.','CBT形式＋タイマー。公式スコアではありません。','CBT format + timer. Not an official score.'],
     ['Jangan sampai bayar ujian JFT dua kali.','JFT-Basicの受験料を二度払わないために。','Don’t pay for the JFT exam twice.'],
@@ -235,6 +238,7 @@ window.KN_DATA = function(tr){
     ['Istilah kerja bidangmu untuk ujian skill.','技能試験に向けた、自分の分野の仕事用語。','Work terms for your field’s skills test.'],
     ['Ujian bahasa syarat SSW 1 (atau JLPT N4).','特定技能1号に必要な日本語試験（JLPT N4でも可）。','The language test required for SSW 1 (or JLPT N4).'],
     ['Pilih bidang kerjamu','働きたい分野を選ぶ','Choose your work field'],
+    ['Bidang SSW yang tersedia','掲載している特定技能の分野','SSW fields covered here'],
     ['15 bidang buka penerimaan. Siapkan juga bidang cadangan.','受け入れ中は15分野。予備の分野も準備しておこう。','15 fields are hiring. Prepare a backup field too.'],
     ['Coba gratis sebelum bayar ujian','受験料を払う前に、無料で試そう','Try it free before you pay for the exam'],
     ['Demo Simulasi JFT, tanpa daftar.','JFT模擬試験デモ。登録不要。','JFT mock test demo, no sign-up.'],
@@ -248,6 +252,7 @@ window.KN_DATA = function(tr){
     ["Istilah kerja dan latihan ujian skill bidangmu.", "自分の分野の仕事用語と、技能試験の練習。", "Work terms and skills-test practice for your field."],
     ["Simulasi JFT-Basic A2, ujian bahasa buat SSW 1. Nilaimu tampil per bagian, jadi kamu tahu mana yang perlu dikejar.", "特定技能1号のための日本語試験、JFT-Basic A2の模擬試験。結果はセクション別に出るので、弱いところがわかります。", "Mock tests for JFT-Basic A2, the language test for SSW 1. Scores show per section, so you know what to work on."],
     ['Ada 15 bidang Tokutei Ginou yang lagi buka. Siapin juga bidang cadangan, ya.','受け入れ中の特定技能は15分野。予備の分野も用意しておこう。','15 Tokutei Ginou fields are hiring right now. Get a backup field ready too.'],
+    ['Ada 15 bidang Tokutei Ginou di daftar ini, dicek Desember 2026. Siapin juga bidang cadangan, ya.','この一覧の特定技能は15分野（2026年12月確認）。予備の分野も用意しておこう。','This list has 15 Tokutei Ginou fields, checked December 2026. Get a backup field ready too.'],
     ['Coba gratis dulu sebelum bayar ujian','受験料を払う前に、まずは無料で','Try it free before you pay for the exam'],
     ['Langsung coba Demo JFT, nggak perlu daftar.','登録なしで、すぐJFTデモを試せる。','Jump straight into the JFT demo, no sign-up needed.'],
     ['Simulasi JFT lengkap + materi 1 bidang SSW pilihanmu.','JFT模擬試験の完全版＋好きな特定技能1分野の教材。','Full JFT mock tests + materials for 1 SSW field you pick.'],
@@ -324,7 +329,7 @@ window.KN_DATA = function(tr){
     ['Buka dashboard admin (prototipe)','管理画面を開く（プロトタイプ）','Open admin dashboard (prototype)'],
 
     // --- profil ---
-    ['Akun','アカウント','Account'], ['Ubah','編集','Edit'], ['Ubah profil','プロフィール編集','Edit profile'], ['[Nama]','[名前]','[Name]'],
+    ['Akun','アカウント','Account'], ['Ubah','編集','Edit'], ['Ubah profil','プロフィール編集','Edit profile'], ['[Nama]','[名前]','[Name]'], ['Akunmu','あなたのアカウント','Your account'], ['Jeda pergantian promo','お知らせの自動切り替えを一時停止','Pause promo rotation'], ['Lanjutkan pergantian promo','お知らせの自動切り替えを再開','Resume promo rotation'],
     ['· Peserta JFT-Basic A2','・JFT-Basic A2 受験者','· JFT-Basic A2 participant'], ['Ubah email','メールアドレス変更','Change email'],
     ['[email] · Peserta JFT-Basic A2','[email]・JFT-Basic A2 受験者','[email] · JFT-Basic A2 participant'],
     ['Data untuk sertifikat','結果通知書の情報','Details for the result sheet'],
@@ -496,10 +501,17 @@ window.KN_DATA = function(tr){
     ['Halaman tidak ditemukan','ページが見つかりません','Page not found'],
     ['Wah, halamannya nggak ada.','このページは見つかりませんでした。',"Oops, this page doesn't exist."],
     ['Link-nya mungkin salah ketik atau sudah dipindah.','リンクが間違っているか、移動した可能性があります。','The link may be mistyped or the page has moved.'],
-    ['Ke halaman utama','トップページへ','Go to the home page']
+    ['Ke halaman utama','トップページへ','Go to the home page'],
+    // --- progres belajar (audit 002) ---
+    ['Hafal = kata yang sudah kamu jawab benar 3 kali.','「覚えた」＝3回正解した単語です。','Learned = words you have answered correctly 3 times.']
   ];
   /* Teks yang mengandung angka/nama: [pola, 日本語, English] ($1, $2 ... = bagian yang ditangkap) */
   var POLA = [
+    [/^(\d+) dari (\d+) kata hafal$/, '$2語中$1語覚えた', '$1 of $2 words learned'],
+    [/^(\d+) dari (\d+) bab selesai$/, '$2章中$1章完了', '$1 of $2 chapters done'],
+    [/^(\d+) kata hafal · (\d+) bab selesai$/, '$1語覚えた・$2章完了', '$1 words learned · $2 chapters done'],
+    [/^(\d+) kata hafal$/, '$1語覚えた', '$1 words learned'],
+    [/^(\d+) bab selesai$/, '$1章完了', '$1 chapters done'],
     [/^(\d+) bab · (\d+) istilah$/, '$1章・用語$2語', '$1 chapters · $2 terms'],
     [/^(\d+) grup sesuai akses kamu, plus grup umum$/, '利用できるグループ：$1＋一般グループ', '$1 groups for your access, plus the general group'],
     [/^(\d+) bab lainnya$/, 'ほか$1章', '$1 more chapters'],

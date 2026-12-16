@@ -11,12 +11,19 @@
 <link rel="preload" href="../assets/fonts/outfit-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/kisi.css">
 <style>
-.adm-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s-2)}
-.adm-stat{padding:var(--s-3);display:grid;gap:var(--s-1)}
-.adm-stat b{font:800 var(--t-xl)/1 var(--f-head)}
-.adm-stat span{font-size:var(--t-xs);color:var(--muted)}
-.adm-list{display:grid;gap:var(--s-2)}
-.adm-row{display:flex;justify-content:space-between;align-items:center;gap:var(--s-3);padding:var(--s-3);min-height:var(--tap);border:1px solid var(--line);border-radius:var(--r-1);background:var(--card);color:var(--ink);text-align:left;font:inherit;cursor:pointer;width:100%}
+.adm-list{display:grid;border-top:1px solid var(--line)}
+.adm-row{display:flex;justify-content:space-between;align-items:center;gap:var(--s-3);padding:var(--s-3) var(--s-1);min-height:var(--tap);border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;color:var(--ink);text-align:left;font:inherit;cursor:pointer;width:100%}
+button.adm-row:hover{background:var(--sunken)}
+div.adm-row{cursor:default}
+.adm-row .pill{border:0;background:transparent;padding:0;text-transform:uppercase;letter-spacing:.06em}
+/* buku induk: label di kiri, angka di kanan, garis tipis di antara baris (ganti kotak angka besar) */
+.adm-buku{margin:0;border-top:1px solid var(--line)}
+.adm-buku>div{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s-3);padding:var(--s-2) var(--s-1);border-bottom:1px solid var(--line)}
+.adm-buku dt{font-size:var(--t-sm);color:var(--muted)}
+.adm-buku dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+.adm-kal{display:block;margin-top:var(--s-1);font-size:var(--t-sm);color:var(--muted)}
+.adm-kal b{color:var(--ink);font-variant-numeric:tabular-nums}
+.adm-tautan{display:inline-grid;place-items:center;text-decoration:none}
 .adm-row>span:first-child{flex:1;min-width:0}
 .adm-row small{display:block;color:var(--muted);font-size:var(--t-xs)}
 .adm-box{display:grid;gap:var(--s-3)}
@@ -24,11 +31,10 @@
 .adm-btn{min-height:var(--tap);padding:0 var(--s-4);border:0;border-radius:var(--r-1);background:var(--red);color:var(--on-dark);font:700 var(--t-md) var(--f-body);cursor:pointer}
 .adm-btn.ghost{background:transparent;border:1px solid var(--line3);color:var(--ink)}
 .adm-btn.bahaya{background:var(--bad)}
-.adm-btn[disabled]{opacity:.5}
+.adm-btn[disabled]{opacity:.4;cursor:not-allowed}
 .adm-act{display:flex;flex-wrap:wrap;gap:var(--s-2)}
-.adm-bar{display:block;height:6px;margin-top:var(--s-2);border-radius:var(--r-pill);background:var(--line);overflow:hidden}
-.adm-bar i{display:block;height:100%;background:var(--good)}
-.adm-pct{font:800 var(--t-lg) var(--f-head)}
+.adm-grow{flex:1}
+.adm-baris{flex-basis:100%}
 .adm-msg{margin:0;font-size:var(--t-sm);color:var(--muted)}
 .adm-err{color:var(--bad)}
 .adm-info{position:sticky;top:var(--s-2);z-index:5;padding:var(--s-3);border-radius:var(--r-1);background:var(--good-bg);color:var(--good);font-size:var(--t-sm);font-weight:700;overflow-wrap:anywhere}
@@ -52,18 +58,11 @@
 .adm-btn.kecil{padding:0 var(--s-3);font-size:var(--t-sm)}
 .adm-row b{font-size:var(--t-md)}
 .adm-back{display:inline-flex;align-items:center;gap:var(--s-1);min-height:var(--tap);padding:0 var(--s-2) 0 0;border:0;background:transparent;color:var(--acc);font:700 var(--t-md) var(--f-body);cursor:pointer;align-self:flex-start}
-.adm-seg{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-1);padding:var(--s-1);border-radius:var(--r-1);background:var(--sunken)}
-.adm-seg button{min-height:var(--tap);border:0;border-radius:var(--r-1);background:transparent;color:var(--muted);font:700 var(--t-md) var(--f-body);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:var(--s-1)}
-.adm-seg button[aria-selected="true"]{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.adm-seg{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
+.adm-seg button{min-height:var(--tap);border:0;border-bottom:2px solid transparent;border-radius:0;background:transparent;color:var(--muted);font:700 var(--t-md) var(--f-body);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:var(--s-1)}
+.adm-seg button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--red)}
 .adm-dot{width:8px;height:8px;border-radius:50%;background:var(--bad);display:inline-block}
 .adm-bag{display:flex;flex-direction:column;gap:var(--s-3)}
-.adm-m{display:grid;gap:2px;margin-top:var(--s-2)}
-.adm-m-t{display:flex;justify-content:space-between;gap:var(--s-2);font-size:var(--t-sm);color:var(--muted)}
-.adm-m-t b{color:var(--ink);font-weight:700}
-.adm-m .adm-bar{margin-top:0;height:8px}
-.adm-angka{display:flex;flex-wrap:wrap;gap:var(--s-1) var(--s-4);margin-top:var(--s-2);font-size:var(--t-sm);color:var(--muted)}
-.adm-angka b{color:var(--ink);font-size:var(--t-md)}
-.adm-pg>span{width:100%}
 .adm-nav .in{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:1023px){ .adm-nav .tab{font-size:12px} }
 .sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
@@ -97,7 +96,8 @@
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(x){ return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[x]; }); }
   function tgl(t){ return t ? new Date(t).toLocaleString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '-'; }
   function pct(a, b){ return b ? Math.min(100, Math.round(a / b * 100)) : 0; }
-  function bar(p){ return '<span class="adm-bar" aria-hidden="true"><i style="width:' + p + '%"></i></span>'; }
+  /* baris buku induk: [label, nilai yang sudah aman/di-escape] */
+  function buku(xs){ return '<dl class="adm-buku">' + xs.map(function(x){ return '<div><dt>' + x[0] + '</dt><dd>' + x[1] + '</dd></div>'; }).join('') + '</dl>'; }
   function judul(t, k){ return '<section class="page-title">' + (k ? '<span class="kicker">' + esc(k) + '</span>' : '') + '<h1>' + esc(t) + '</h1></section>'; }
   function tampil(h){ root.innerHTML = h; window.scrollTo({ top: 0, behavior: 'instant' }); }
   function galat(el, m){ el.textContent = m; el.hidden = false; }
@@ -134,9 +134,9 @@
       .catch(function(){ location.replace('/404.html'); });
   }
   function kode2fa(faktor, qr){
-    tampil(judul('Verifikasi dua langkah', 'Admin') + '<div class="panel adm-box">'
+    tampil(judul('Verifikasi dua langkah') + '<div class="panel adm-box">'
       + (qr ? '<p class="adm-msg">Pindai kode ini dengan aplikasi autentikator (mis. Google Authenticator). Kalau memakai HP yang sama, salin kunci di bawah ke aplikasinya.</p><img class="adm-qr" alt="Kode QR autentikator" src="' + esc(qr.qr_code) + '"><p class="adm-msg" data-no-i18n>Kunci: <b>' + esc(qr.secret) + '</b></p>' : '<p class="adm-msg">Masukkan 6 angka dari aplikasi autentikator.</p>')
-      + '<input class="adm-in" id="k" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="6 angka"><button type="button" class="adm-btn" id="v">Verifikasi</button><p class="adm-msg adm-err" id="e" hidden></p></div>');
+      + '<label class="adm-lbl" for="k">Kode 6 angka</label><input class="adm-in" id="k" inputmode="numeric" autocomplete="one-time-code" maxlength="6"><button type="button" class="adm-btn" id="v">Verifikasi</button><p class="adm-msg adm-err" id="e" hidden></p></div>');
     var e = document.getElementById('e');
     document.getElementById('v').onclick = function(){
       var kd = document.getElementById('k').value.trim(); e.hidden = true;
@@ -171,15 +171,14 @@
   function rupiah(n){ return 'Rp' + Number(n || 0).toLocaleString('id-ID'); }
   function hari(t){ return t ? new Date(t).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }) : '-'; }
   function pillStatus(s){ return s && s !== 'aktif' ? '<span class="pill st-bad">' + esc(STATUS[s] || s) + '</span>' : ''; }
-  function meter(label, isi, p){ return '<div class="adm-m"><div class="adm-m-t"><span>' + label + '</span><b>' + isi + '</b></div>' + bar(p) + '</div>'; }
 
   var nav = document.getElementById('nav');
   function aktifkanTab(t){ layar = t; nav.querySelectorAll('[data-tab]').forEach(function(b){ if (b.getAttribute('data-tab') === t) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }); }
   nav.addEventListener('click', function(e){ var b = e.target.closest('[data-tab]'); if (!b) return; var t = b.getAttribute('data-tab'); if (t === 'cari') dasbor(); else if (t === 'progres') progres(); else lainnya(); });
   function dasbor(){
     aktifkanTab('cari'); nav.hidden = false; keluar.hidden = false;
-    tampil(judul('Pengguna', 'Admin')
-      + '<form class="adm-act" id="f-cari" role="search"><label class="sr-only" for="q">Cari nama atau email</label><input class="adm-in" id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Cari nama atau email" style="flex:1" value="' + esc(qTerakhir) + '"><button type="submit" class="adm-btn">Cari</button></form>'
+    tampil(judul('Pengguna')
+      + '<form class="adm-act" id="f-cari" role="search"><label class="adm-lbl adm-baris" for="q">Cari nama atau email</label><input class="adm-in adm-grow" id="q" type="search" enterkeyhint="search" autocomplete="off" value="' + esc(qTerakhir) + '"><button type="submit" class="adm-btn">Cari</button></form>'
       + '<p class="adm-msg" id="hasil-ket" aria-live="polite"></p><div class="adm-list" id="hasil"></div>');
     document.getElementById('f-cari').onsubmit = function(e){ e.preventDefault(); document.getElementById('q').blur(); cari(); };
     cari();
@@ -200,18 +199,16 @@
   /* ===== Progres belajar semua pengguna ===== */
   function progres(){
     aktifkanTab('progres');
-    tampil(judul('Progres belajar', 'Admin') + '<div id="pg-ring" class="adm-grid"><p class="adm-msg">Memuat...</p></div>'
+    tampil(judul('Progres belajar') + '<div id="pg-ring"><p class="adm-msg">Memuat...</p></div>'
       + '<h2 class="section-title">Yang terakhir belajar</h2><p class="adm-msg">Ketuk nama untuk melihat rinciannya.</p><div class="adm-list" id="pg-list"><p class="adm-msg">Memuat...</p></div>');
     rpc('admin_ringkasan').then(function(r){
       var b = r.belajar || {};
-      document.getElementById('pg-ring').innerHTML = [['Pernah latihan kosakata', b.pengguna_kosakata], ['Pernah buka modul', b.pengguna_modul], ['Simulasi 7 hari terakhir', b.simulasi_7h], ['Rata-rata skor simulasi', b.rata_persen_simulasi == null ? '-' : b.rata_persen_simulasi + '%']]
-        .map(function(x){ return '<div class="panel adm-stat"><b>' + esc(x[1] == null ? 0 : x[1]) + '</b><span>' + x[0] + '</span></div>'; }).join('');
+      document.getElementById('pg-ring').innerHTML = buku([['Pernah latihan kosakata', esc(b.pengguna_kosakata || 0) + ' orang'], ['Pernah buka modul', esc(b.pengguna_modul || 0) + ' orang'], ['Simulasi 7 hari terakhir', esc(b.simulasi_7h || 0) + ' kali'], ['Rata-rata skor simulasi', b.rata_persen_simulasi == null ? '-' : esc(b.rata_persen_simulasi) + '%']]);
     }).catch(function(x){ document.getElementById('pg-ring').innerHTML = ''; gagal(x, 'Angka progres gagal dimuat'); });
     rpc('admin_progres').then(function(rows){
       document.getElementById('pg-list').innerHTML = rows.length ? rows.map(function(u){
-        return '<button type="button" class="adm-row adm-pg" data-u="' + esc(u.id) + '" data-tab-u="progres"><span><span data-no-i18n><b>' + esc(u.nama || u.email) + '</b></span><small>terakhir belajar ' + esc(hari(u.terakhir)) + '</small>'
-          + meter('Kosakata dikuasai', u.kata_dikuasai + ' dari ' + u.kata_dilatih + ' kata', pct(u.kata_dikuasai, u.kata_dilatih))
-          + '<span class="adm-angka"><span><b>' + u.bab_tuntas + '</b> bab modul selesai</span><span><b>' + (u.terbaik == null ? '-' : u.terbaik + '%') + '</b> skor simulasi terbaik</span></span></span></button>';
+        return '<button type="button" class="adm-row" data-u="' + esc(u.id) + '" data-tab-u="progres"><span><span data-no-i18n><b>' + esc(u.nama || u.email) + '</b></span><small>terakhir belajar ' + esc(hari(u.terakhir)) + '</small>'
+          + '<span class="adm-kal"><b>' + esc(u.kata_dikuasai) + '</b> kata hafal dari ' + esc(u.kata_dilatih) + ' yang pernah dilatih, <b>' + esc(u.bab_tuntas) + '</b> bab modul selesai, skor simulasi terbaik <b>' + (u.terbaik == null ? '-' : esc(u.terbaik) + '%') + '</b></span></span></button>';
       }).join('') : '<p class="adm-msg">Belum ada yang belajar.</p>';
     }).catch(function(x){
       var belum = /Could not find the function|PGRST202|does not exist/.test(String(x && (x.message || '') + (x.code || '')));
@@ -223,10 +220,10 @@
   /* ===== Lainnya: fitur yang jarang dipakai, dilipat dan dimuat saat dibuka ===== */
   function lainnya(){
     aktifkanTab('lain');
-    tampil(judul('Lainnya', 'Admin') + '<section class="adm-lain">'
+    tampil(judul('Lainnya') + '<section class="adm-lain">'
       + '<details data-muat="ringkas"><summary>Angka ringkas</summary><div class="adm-isi" id="rg"><p class="adm-msg">Memuat...</p></div></details>'
       + '<details data-muat="curiga"><summary>Tanda mencurigakan</summary><div class="adm-isi adm-list" id="cur"><p class="adm-msg">Memuat...</p></div></details>'
-      + '<details data-muat="tinjau"><summary>Lihat situs sebagai pengguna</summary><div class="adm-isi"><p class="adm-msg">Mengubah tampilan akunmu sendiri, bukan akses orang lain.</p><p class="adm-msg" id="tj-ket">Memuat...</p><div class="adm-act"><button type="button" class="adm-btn" id="tj-b" data-m="berbayar">Sudah beli semua paket</button><button type="button" class="adm-btn ghost" id="tj-g" data-m="gratis">Pengguna gratis</button><a class="adm-btn ghost" href="/" style="display:inline-grid;place-items:center;text-decoration:none">Buka situs</a></div></div></details>'
+      + '<details data-muat="tinjau"><summary>Lihat situs sebagai pengguna</summary><div class="adm-isi"><p class="adm-msg">Mengubah tampilan akunmu sendiri, bukan akses orang lain.</p><p class="adm-msg" id="tj-ket">Memuat...</p><div class="adm-act"><button type="button" class="adm-btn" id="tj-b" data-m="berbayar">Sudah beli semua paket</button><button type="button" class="adm-btn ghost" id="tj-g" data-m="gratis">Pengguna gratis</button><a class="adm-btn ghost adm-tautan" href="/">Buka situs</a></div></div></details>'
       + '<details data-muat="bayar"><summary>Pengaturan pembayaran (Casaku)</summary><div class="adm-isi"><p class="adm-msg" id="bayar-ket">Memuat...</p>'
       + '<label class="adm-lbl" for="bayar-qrid">QRIS ID</label><input class="adm-in" id="bayar-qrid" placeholder="dari dashboard casaku.id" autocomplete="off">'
       + '<label class="adm-lbl" for="bayar-lisensi">License Key</label><input class="adm-in" id="bayar-lisensi" type="password" placeholder="ketik ulang untuk mengganti" autocomplete="off">'
@@ -241,7 +238,7 @@
   }
   function muatRingkas(){
     rpc('admin_ringkasan').then(function(r){
-      var kotak = function(xs){ return '<div class="adm-grid">' + xs.map(function(x){ return '<div class="panel adm-stat"><b>' + esc(x[1]) + '</b><span>' + x[0] + '</span></div>'; }).join('') + '</div>'; };
+      var kotak = function(xs){ return buku(xs.map(function(x){ return [x[0], esc(x[1] == null ? 0 : x[1])]; })); };
       var ak = Object.keys(r.akses || {}).map(function(k){ return '<tr><td>' + esc(namaProduk(k)) + '</td><td>' + r.akses[k] + '</td></tr>'; }).join('');
       document.getElementById('rg').innerHTML = kotak([['Pengguna', r.pengguna], ['Baru 7 hari', r.baru_7h], ['Aktif 24 jam', r.aktif_24j], ['Aktif 7 hari', r.aktif_7h], ['Pembeli', r.pembeli], ['Mencurigakan', r.mencurigakan], ['Peringatan', r.peringatan], ['Diblokir', r.blokir]])
         + (ak ? '<p class="adm-msg"><b>Paket aktif per bidang</b></p><div class="panel"><table class="adm-tab">' + ak + '</table></div>' : '');
@@ -282,7 +279,7 @@
   }
   function muatLog(){
     rpc('admin_log').then(function(rows){
-      document.getElementById('log').innerHTML = rows.map(function(l){ return '<div class="adm-row" style="cursor:default"><span><b>' + esc(l.aksi) + '</b><small>' + esc(tgl(l.waktu)) + ' · ' + esc(l.admin || '-') + (l.meta ? ' · ' + esc(JSON.stringify(l.meta)) : '') + '</small></span></div>'; }).join('') || '<p class="adm-msg">Belum ada.</p>';
+      document.getElementById('log').innerHTML = rows.map(function(l){ return '<div class="adm-row"><span><b>' + esc(l.aksi) + '</b><small>' + esc(tgl(l.waktu)) + ' · ' + esc(l.admin || '-') + (l.meta ? ' · ' + esc(JSON.stringify(l.meta)) : '') + '</small></span></div>'; }).join('') || '<p class="adm-msg">Belum ada.</p>';
     }).catch(function(x){ document.getElementById('log').innerHTML = ''; gagal(x, 'Riwayat tindakan gagal dimuat'); });
   }
 
@@ -332,25 +329,25 @@
         ? cek.masalah.map(function(m, i){ return '<div class="adm-masalah' + (m.info ? ' info' : '') + '"><p>' + esc(m.t) + '</p>' + (m.a ? '<button type="button" class="adm-btn' + (m.ghost ? ' ghost' : '') + '" data-fix="' + i + '">' + esc(m.l) + '</button>' : '') + '</div>'; }).join('')
         : '<div class="adm-masalah ok"><p>Tidak ada yang terkunci. ' + (aktif.length ? 'Paket aktif: ' + esc(aktif.map(namaProduk).join(', ')) + '.' : 'Akun ini belum punya paket' + (adaBayar && !lunas ? ' dan belum pernah bayar' : '') + '.') + '</p></div>';
       var hStatus = kotak + '<div id="kembar"></div>'
-        + '<h2 class="section-title">Paket</h2><div class="adm-list">' + (aktif.length ? (d.akses || []).filter(function(a){ return !a.dicabut; }).map(function(a){ return '<div class="adm-row" style="cursor:default"><span>' + esc(namaProduk(a.produk)) + '<small>' + (a.sumber === 'payment' ? 'dibeli' : 'diberi admin') + ' · ' + esc(hari(a.sejak)) + '</small></span><button type="button" class="adm-btn ghost kecil" data-cabut="' + esc(a.produk) + '">Cabut</button></div>'; }).join('') : '<p class="adm-msg">Belum punya paket.</p>') + '</div>'
-        + (tersisa.length ? '<label class="adm-lbl" for="beri-p">Beri paket</label><div class="adm-act"><select class="adm-in" id="beri-p" style="flex:1">' + tersisa.map(function(p){ return '<option value="' + esc(p[0]) + '">' + esc(p[1]) + '</option>'; }).join('') + '</select><button type="button" class="adm-btn" id="beri">Beri</button></div>' : '')
+        + '<h2 class="section-title">Paket</h2><div class="adm-list">' + (aktif.length ? (d.akses || []).filter(function(a){ return !a.dicabut; }).map(function(a){ return '<div class="adm-row"><span>' + esc(namaProduk(a.produk)) + '<small>' + (a.sumber === 'payment' ? 'dibeli' : 'diberi admin') + ' · ' + esc(hari(a.sejak)) + '</small></span><button type="button" class="adm-btn ghost kecil" data-cabut="' + esc(a.produk) + '">Cabut</button></div>'; }).join('') : '<p class="adm-msg">Belum punya paket.</p>') + '</div>'
+        + (tersisa.length ? '<label class="adm-lbl" for="beri-p">Beri paket</label><div class="adm-act"><select class="adm-in adm-grow" id="beri-p">' + tersisa.map(function(p){ return '<option value="' + esc(p[0]) + '">' + esc(p[1]) + '</option>'; }).join('') + '</select><button type="button" class="adm-btn" id="beri">Beri</button></div>' : '')
         + '<h2 class="section-title">Perangkat</h2><p class="adm-msg">' + (perAktif ? 'Dipakai di <b data-no-i18n>' + esc(perAktif.label || 'Perangkat') + '</b>, terakhir ' + esc(tgl(perAktif.terakhir)) + '.' : 'Tidak ada perangkat terkunci. Pengguna bisa masuk di perangkat mana pun.') + ' Pindah perangkat 30 hari terakhir: ' + (d.pindah_30h || 0) + ' kali.</p>'
         + (perAktif ? '<div class="adm-act"><button type="button" class="adm-btn ghost" id="reset">Reset perangkat</button></div>' : '')
         + (pr.status !== 'blokir' ? '<details class="adm-lain"><summary>Peringatan atau blokir</summary><div class="adm-isi"><label class="adm-lbl" for="alasan">Alasan (wajib, dibaca pengguna)</label><input class="adm-in" id="alasan" maxlength="300"><div class="adm-act"><button type="button" class="adm-btn ghost" data-t="peringatan">' + (pr.status === 'aktif' ? 'Beri peringatan' : 'Peringatan kedua (blokir)') + '</button><button type="button" class="adm-btn bahaya" data-t="blokir">Blokir sekarang</button></div><p class="adm-msg adm-err" id="e" hidden></p></div></details>' : '');
 
       /* bagian Progres: kosakata, modul yang sudah dibuka, simulasi */
-      var kd = pct(kv.dikuasai || 0, kv.dicatat || 0), akur = pct(kv.benar || 0, (kv.benar || 0) + (kv.salah || 0));
+      var akur = pct(kv.benar || 0, (kv.benar || 0) + (kv.salah || 0));
       var modul = Object.keys(MD_JUMLAH).map(function(b){ var m = (d.modul || {})[b] || { tuntas: 0, dibuka: 0 }; return { b: b, m: m, p: pct(m.tuntas, MD_JUMLAH[b]) }; })
         .filter(function(x){ return x.m.dibuka > 0; }).sort(function(a, b){ return b.p - a.p; });
       var simRows = (sm.terakhir || []).map(function(s){ return '<tr><td>' + esc(s.paket) + (s.demo ? ' (demo)' : '') + '</td><td><b>' + pct(s.benar, s.total) + '%</b> · ' + s.benar + '/' + s.total + '</td><td>' + esc(hari(s.selesai)) + '</td></tr>'; }).join('');
-      var hProgres = '<div class="adm-grid"><div class="panel adm-stat"><b>' + kd + '%</b><span>kosakata dikuasai</span></div><div class="panel adm-stat"><b>' + (sm.terbaik == null ? '-' : sm.terbaik + '%') + '</b><span>skor simulasi terbaik</span></div></div>'
-        + '<h2 class="section-title">Kosakata</h2><div class="panel adm-box">' + meter('Dikuasai', (kv.dikuasai || 0) + ' dari ' + (kv.dicatat || 0) + ' kata', kd) + '<p class="adm-msg">Jawaban benar ' + akur + '%. Latihan hari ini: ' + (d.kuota_hari_ini || 0) + ' soal' + (kv.hari_terakhir ? '.' : '. Belum pernah latihan.') + '</p></div>'
-        + '<h2 class="section-title">Modul</h2>' + (modul.length ? '<div class="panel adm-box">' + modul.map(function(x){ return meter('<span data-no-i18n>' + esc(MD_NAMA[x.b]) + '</span>', x.m.tuntas + ' dari ' + MD_JUMLAH[x.b] + ' bab', x.p); }).join('') + '</div>' : '<p class="adm-msg">Belum membuka modul.</p>')
-        + '<h2 class="section-title">Simulasi</h2><p class="adm-msg">' + (sm.jumlah || 0) + ' ujian penuh, ' + (sm.demo || 0) + ' demo. Rata-rata ' + (sm.rata == null ? '-' : sm.rata + '%') + '.</p>' + (simRows ? '<div class="panel"><table class="adm-tab">' + simRows + '</table></div>' : '');
+      var hProgres = '<h2 class="section-title">Kosakata</h2>' + buku([['Kata hafal (benar 3 kali)', esc(kv.dikuasai || 0) + ' dari ' + esc(kv.dicatat || 0) + ' yang pernah dilatih'], ['Jawaban benar', akur + '%'], ['Latihan hari ini', esc(d.kuota_hari_ini || 0) + ' soal']]) + (kv.hari_terakhir ? '' : '<p class="adm-msg">Belum pernah latihan.</p>')
+        + '<h2 class="section-title">Modul</h2>' + (modul.length ? buku(modul.map(function(x){ return ['<span data-no-i18n>' + esc(MD_NAMA[x.b]) + '</span>', x.m.tuntas + ' dari ' + MD_JUMLAH[x.b] + ' bab']; })) : '<p class="adm-msg">Belum membuka modul.</p>')
+        + '<h2 class="section-title">Simulasi</h2>' + buku([['Skor terbaik', sm.terbaik == null ? '-' : esc(sm.terbaik) + '%']])
+        + '<p class="adm-msg">' + (sm.jumlah || 0) + ' ujian penuh, ' + (sm.demo || 0) + ' demo. Rata-rata ' + (sm.rata == null ? '-' : sm.rata + '%') + '.</p>' + (simRows ? '<div class="panel"><table class="adm-tab">' + simRows + '</table></div>' : '');
 
       /* bagian Riwayat: pembayaran dan peringatan */
-      var hRiwayat = '<h2 class="section-title">Pembayaran</h2><div class="adm-list">' + (!adaBayar ? '<p class="adm-msg">Data pembayaran belum tampil. Jalankan ulang supabase/admin.sql di Supabase.</p>' : (d.pesanan.length ? d.pesanan.map(function(o){ var st = BAYAR[o.status] || [o.status, '']; return '<div class="adm-row" style="cursor:default"><span>' + esc((o.produk || []).map(namaProduk).join(' + ')) + '<small>' + rupiah(o.harga) + ' · ' + esc(hari(o.dibuat)) + '</small></span><span class="pill ' + st[1] + '">' + esc(st[0]) + '</span></div>'; }).join('') : '<p class="adm-msg">Belum pernah membuat pesanan.</p>')) + '</div>'
-        + '<h2 class="section-title">Peringatan dan blokir</h2><div class="adm-list">' + ((d.pelanggaran || []).map(function(p){ return '<div class="adm-row" style="cursor:default"><span><b>' + esc(p.jenis) + '</b><small>' + esc(p.alasan) + ' · ' + esc(tgl(p.dibuat)) + '</small></span></div>'; }).join('') || '<p class="adm-msg">Bersih.</p>') + '</div>';
+      var hRiwayat = '<h2 class="section-title">Pembayaran</h2><div class="adm-list">' + (!adaBayar ? '<p class="adm-msg">Data pembayaran belum tampil. Jalankan ulang supabase/admin.sql di Supabase.</p>' : (d.pesanan.length ? d.pesanan.map(function(o){ var st = BAYAR[o.status] || [o.status, '']; return '<div class="adm-row"><span>' + esc((o.produk || []).map(namaProduk).join(' + ')) + '<small>' + rupiah(o.harga) + ' · ' + esc(hari(o.dibuat)) + '</small></span><span class="pill ' + st[1] + '">' + esc(st[0]) + '</span></div>'; }).join('') : '<p class="adm-msg">Belum pernah membuat pesanan.</p>')) + '</div>'
+        + '<h2 class="section-title">Peringatan dan blokir</h2><div class="adm-list">' + ((d.pelanggaran || []).map(function(p){ return '<div class="adm-row"><span><b>' + esc(p.jenis) + '</b><small>' + esc(p.alasan) + ' · ' + esc(tgl(p.dibuat)) + '</small></span></div>'; }).join('') || '<p class="adm-msg">Bersih.</p>') + '</div>';
 
       var BAG = [['status', 'Status' + (cek.masalah.some(function(m){ return !m.info; }) ? ' <i class="adm-dot" aria-label="ada masalah"></i>' : '')], ['progres', 'Progres'], ['riwayat', 'Riwayat']];
       tampil('<button type="button" class="adm-back" id="kembali"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>' + (layar === 'progres' ? 'Progres belajar' : 'Pengguna') + '</button>'
