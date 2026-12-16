@@ -602,6 +602,7 @@ html[lang="ja"] .md-kbk .md-id{display:none}
 .kt-card{display:grid;gap:var(--s-3)}
 .kt-card .section-title small,.kt-h small{margin-left:var(--s-2);font:600 var(--t-sm)/1 var(--f-body);color:var(--muted)}
 .kt-grp{display:grid;gap:var(--s-2)}
+#kt-kerja{display:grid;gap:var(--s-3)}   /* kartu Kelompok I/II/III dulu saling menempel, jadi tombol halaman terlihat di tepi kartu berikutnya */
 .kt-det{border:1px solid var(--line);border-radius:var(--r-2);background:var(--card)}
 .kt-det>summary{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3);min-height:var(--tap);padding:var(--s-2) var(--s-4);cursor:pointer;list-style:none}
 .kt-det>summary::-webkit-details-marker{display:none}
@@ -3861,6 +3862,24 @@ body.ovl-open{overflow:hidden}
       + '<section class="panel kt-card"><h2 class="section-title">' + esc(ktT('Istilah kerja')) + ' <small id="ks-n"></small></h2><p class="md-hint">' + esc(ktT('Ketuk istilah untuk melihat asal kata dan contoh.')) + '</p><div id="ks-list"></div></section></div>';
     ksPaint();
   }
+  /* Kolom ます ditulis dengan kanji (permintaan pemilik 17 Des 2026), bacaan lewat furigana (tombol ふ).
+     Kanji diambil dari kolom kanji data (x[1]) dan bacaannya (x[2]): akar kanji + sisa bentuk ます.
+     Kata yang di data tidak berkanji tetap kana. Bila tidak cocok, tampil kana seperti dulu. */
+  var KT_KJ = /[一-鿿々〆ヶ]/;
+  function ktRubi(k, r){
+    var parts = k.match(/[一-鿿々〆ヶ]+|[^一-鿿々〆ヶ]+/g) || [];
+    var m = new RegExp('^' + parts.map(function(p){ return KT_KJ.test(p) ? '(.+?)' : '(' + p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')'; }).join('') + '$').exec(r);
+    if (!m) return '<ruby>' + esc(k) + '<rt>' + esc(r) + '</rt></ruby>';
+    return parts.map(function(p, i){ return KT_KJ.test(p) ? '<ruby>' + esc(p) + '<rt>' + esc(m[i + 1]) + '</rt></ruby>' : esc(p); }).join('');
+  }
+  function ktMasu(x){
+    var K = x[1] || '', R = x[2] || '', M = x[4] || '', i = 0, ks, rs;
+    if (!KT_KJ.test(K) || K === R) return esc(M);
+    if (/来る$/.test(K) && /くる$/.test(R) && M === R.slice(0, -2) + 'きます') return ktRubi(K.slice(0, -2) + '来', R.slice(0, -2) + 'き') + 'ます';
+    while (i < K.length && i < R.length && K[K.length - 1 - i] === R[R.length - 1 - i]) i++;
+    ks = K.slice(0, K.length - i); rs = R.slice(0, R.length - i);
+    return rs && M.indexOf(rs) === 0 ? ktRubi(ks, rs) + esc(M.slice(rs.length)) : esc(M);
+  }
   function ktPaint(){
     if (kt.mode === 'ks') return ksPaint();
     var K = ktK(); if (!K) return;
@@ -3875,7 +3894,7 @@ body.ovl-open{overflow:hidden}
       if (!all.length) isi = '<p class="md-muted">' + esc(ktT('Tidak ketemu. Coba ejaan lain.')) + '</p>';
       else isi = '<div class="kt-scroll" tabindex="0" role="region" aria-label="' + esc(ktT('Kelompok')) + ' ' + GR[g] + '"><table class="kt-tb" data-no-i18n><thead><tr>' + KT_KOL.map(function(c, i){ return '<th scope="col"' + (i === 0 ? ' class="kt-1"' : '') + '>' + esc(c[1]) + '</th>'; }).join('') + '</tr></thead><tbody>'
         + rows.map(function(x){
-          return '<tr><th scope="row" class="kt-1" lang="ja"><b>' + esc(x[4]) + '</b></th><td class="kt-ar">' + esc(x[3]) + '</td><td lang="ja">' + (x[1] !== x[2] ? esc(x[1]) : '–') + '</td>'
+          return '<tr><th scope="row" class="kt-1" lang="ja"><b>' + ktMasu(x) + '</b></th><td class="kt-ar">' + esc(x[3]) + '</td><td lang="ja">' + (x[1] !== x[2] ? esc(x[1]) : '–') + '</td>'
             + x.slice(5).map(function(f){ return '<td lang="ja">' + (f ? esc(f) : '–') + '</td>'; }).join('') + '</tr>';
         }).join('') + '</tbody></table></div>' + ktPager(g, all.length);
       h += det(g, esc(ktT('Kelompok')) + ' ' + GR[g], all.length, isi);

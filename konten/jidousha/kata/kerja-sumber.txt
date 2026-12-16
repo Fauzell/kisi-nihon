@@ -39,7 +39,7 @@
 出す|だす|1|mengeluarkan|だす
 押す|おす|1|mendorong, menekan|おす
 回す|まわす|1|memutar|まわす
-ロックする|ろっくする|3|mengunci|ろっく
+ロックする|ロックする|3|mengunci|ろっく
 解除する|かいじょする|3|membuka kunci, membatalkan|かいじょ
 触る|さわる|1|menyentuh|さわる
 合わせる|あわせる|2|menyesuaikan|あわせる
