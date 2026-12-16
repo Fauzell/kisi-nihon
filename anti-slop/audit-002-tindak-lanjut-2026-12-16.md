@@ -26,7 +26,7 @@ Pemilik memilih "Perbaiki semua". Cabang `ux-nyaman-001`, commit 425f635. Warna 
 | Target sentuh 44 px (R-03) | PASS | `.pr-dot` 44x44; baris progres baru memakai `.pf-row` |
 | Label terlihat (R-39) | PASS | 2FA dan cari admin punya `<label for>` terlihat |
 | Kursor konsisten (R-39) | PASS | aturan dasar di `kisi.css` |
-| Teks minimal 12 px (R-06) | PASS | grep tidak menemukan font-size 9 sampai 11.5 px di `web/` |
+| Teks minimal 12 px (R-06) | PASS | grep tidak menemukan font-size 9 sampai 11.5 px di halaman yang diaudit; sisa satu di `assets/progres.css` (halaman Progres Pengembangan, di luar audit, tidak diubah) |
 | Tanpa tanda pisah panjang (R-02) | PASS | grep baris tambahan |
 | Token jarak (R-29) | PASS | tidak ada jarak 13/21/34 di `x/style.css` |
 | Teks baru di tiga bahasa | PASS | KAMUS + POLA di `i18n-kamus.js` |
