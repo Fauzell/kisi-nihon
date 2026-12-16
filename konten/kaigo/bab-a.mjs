@@ -12,6 +12,27 @@ export default [
    ['喉','のど','tenggorokan','Bagian dalam leher, tempat makanan lewat.','喉が痛いですか。|Apakah tenggorokan Anda sakit?','喉'],
    ['顔色','かおいろ','warna wajah','顔 (wajah) + 色 (warna).','今日は顔色がいいです。|Hari ini wajah Anda tampak segar.','顔色'],
   ],
+  /* Isi bab: ditulis ulang dari Buku biru (介護の日本語, 日本介護福祉士会) bab 1, 声かけ「洗顔の見守りをする」. Level bahasa dan inti sama dengan sumber, tanpa tambahan. PERLU DICEK penutur Jepang. */
+  bacaKata:[['洗顔{せんがん}','membasuh muka'],['見守{みまも}る','mengawasi, menemani'],['眠{ねむ}る','tidur'],['起{お}きる','bangun'],['洗{あら}う','mencuci, membasuh'],['そで','lengan baju'],['ぬれる','basah'],['さっぱりする','terasa segar'],['きれい','bersih']],
+  baca:[
+   [['朝{あさ}、エレンさんは小林{こばやし}さんに「おはようございます。」とあいさつします。','Pagi hari, Ellen menyapa Kobayashi-san, "Selamat pagi."'],
+    ['そして、「昨日{きのう}はよく眠{ねむ}れましたか。」と聞{き}きます。','Lalu dia bertanya, "Apakah kemarin bisa tidur nyenyak?"'],
+    ['小林{こばやし}さんは、よく眠{ねむ}れたと答{こた}えます。','Kobayashi-san menjawab bahwa dia bisa tidur nyenyak.'],
+    ['エレンさんは「よかったですね。」と言{い}います。','Ellen berkata, "Syukurlah."']],
+   [['それから、小林{こばやし}さんは起{お}きて、顔{かお}を洗{あら}います。','Setelah itu, Kobayashi-san bangun dan membasuh muka.'],
+    ['エレンさんは、小林{こばやし}さんが顔{かお}を洗{あら}うのを見守{みまも}ります。','Ellen mengawasi saat Kobayashi-san membasuh muka.'],
+    ['そでがぬれないように、「そでをあげましょうか。」と聞{き}きます。','Supaya lengan bajunya tidak basah, dia bertanya, "Saya gulung lengan bajunya, ya?"']],
+   [['顔{かお}を洗{あら}ったあと、エレンさんは「さっぱりしましたか。」と聞{き}きます。','Setelah membasuh muka, Ellen bertanya, "Apakah terasa segar?"'],
+    ['小林{こばやし}さんは「ええ。」と答{こた}えます。','Kobayashi-san menjawab, "Ya."'],
+    ['エレンさんは「きれいになりましたね。」と言{い}います。','Ellen berkata, "Sudah bersih, ya."']],
+  ],
+  /* Kuis singkat dari isi bab di atas. PERLU DICEK. */
+  kuis:[
+   {q:'エレンさんは、はじめに小林{こばやし}さんに何{なに}を聞{き}きましたか。',p:['顔{かお}を洗{あら}ったか','よく眠{ねむ}れたか','何{なに}を食{た}べたいか'],a:1,why:'「昨日はよく眠れましたか。」と聞きました.'},
+   {q:'エレンさんは、どうしてそでをあげましたか。',p:['そでがぬれないように','顔{かお}がきれいになるように','早{はや}く起{お}きるように'],a:0,why:'そでがぬれないように = supaya lengan baju tidak basah.'},
+   {q:'エレンさんは、小林{こばやし}さんが何{なに}をするのを見守{みまも}りましたか。',p:['服{ふく}を着{き}る','ご飯{はん}を食{た}べる','顔{かお}を洗{あら}う'],a:2,why:'Bab ini tentang 洗顔の見守り, mengawasi saat membasuh muka.'},
+   {q:'顔{かお}を洗{あら}ったあと、エレンさんは何{なん}と聞{き}きましたか。',p:['「よく眠{ねむ}れましたか。」','「さっぱりしましたか。」','「どこが痛{いた}いですか。」'],a:1,why:'Setelah membasuh muka: 「さっぱりしましたか。」'},
+  ],
   poin:['Sebut bagian tubuh dengan kata yang tepat: **頭** kepala, **目** mata, **耳** telinga, **鼻** hidung, **口** mulut.','**顔色** adalah tanda kesehatan pertama. Lihat dulu wajah lansia sebelum bekerja.','Waktu bertanya, tunjuk bagiannya dan ucapkan pelan. Misalnya: 「**喉**が痛いですか。」'],
   sit:{tanya:'Lansia memegang lehernya dan mengerang. Bagian mana yang kamu tanyakan?',jawab:'喉が痛いですか',alasan:'喉 adalah tenggorokan, bagian dalam leher.'},
   cek:[['額は、おでこのことです。',true,'額 = dahi.'],['耳は、食べ物を食べるところです。',false,'Itu mulut (口). 耳 adalah telinga.'],['顔色を見ると、体の調子が少しわかります。',true,'顔色 = warna wajah, tanda kondisi tubuh.']],

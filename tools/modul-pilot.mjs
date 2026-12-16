@@ -2,9 +2,10 @@
    Pakai: node tools/modul-pilot.mjs konten/jft/jft-modul.json konten/jft/jft-istilah.js web/assets/kosakata-modul-jft.js VK_MODUL_JFT
    Argumen ke-4 = nama variabel global (bawaan VK_MODUL). Tiap bidang wajib nama sendiri, karena build
    menyandikan tiap file kosakata-*.js terpisah per nama variabel (tools/build.mjs); daftar di MD_FILES (web/index.html).
-   - Cek: tiap bab punya tujuan + pelajaran; tiap pelajaran punya tujuan, 1–3 poin... (≤ 3 poin, template 6 langkah),
-     situasi (tanya/jawab/alasan), ≥ 3 cek cepat, 3 ringkasan; setiap istilah kunci ada di daftar istilah;
-     setiap kanji di soal cek punya furigana {..}.
+   - Cek: tiap bab punya tujuan + pelajaran; tiap pelajaran punya tujuan, 1–3 poin, setiap istilah kunci ada di daftar istilah.
+     Format modul (16 Des 2026, permintaan pemilik): 3 halaman (Kosakata, Isi bab = kolom `baca`, Kuis singkat = kolom `kuis`).
+     Pelajaran lama tanpa `baca` (6 langkah: situasi, ≥ 3 cek cepat ○×, 3 ringkasan) masih dicek supaya isi lama tidak rusak,
+     tapi format itu tidak dipakai lagi untuk bab baru. Semua kanji di bacaan, kuis, dan cek wajib ber-furigana {..}.
    - Hasil: file web berisi DAFTAR semua bab (judul, tujuan, jumlah pelajaran/istilah) tapi ISI hanya untuk bab "pilot".
      Isi lengkap tetap di konten/ (materi berbayar, Tahap 2 dikirim dari server).
    Nama file harus kosakata-*.js supaya build menyandikannya (tools/build.mjs). */
@@ -34,9 +35,11 @@ for (const b of M.bab) {
     const w = `${b.kode} · ${p.judul}`;
     if (!p.tujuan) lapor(w, 'tanpa tujuan');
     if (!p.poin?.length || p.poin.length > 3) lapor(w, `poin harus 1–3 (ada ${p.poin?.length || 0})`);
-    if (!p.situasi?.tanya || !p.situasi?.jawab || !p.situasi?.alasan) lapor(w, 'situasi kerja belum lengkap');
-    if (!p.cek || p.cek.length < 3) lapor(w, 'cek cepat kurang dari 3');
-    if (!p.ringkas || p.ringkas.length !== 3) lapor(w, 'ringkasan harus 3 poin');
+    if (!p.baca) { /* format lama 6 langkah (hanya untuk isi lama yang belum dipindah) */
+      if (!p.situasi?.tanya || !p.situasi?.jawab || !p.situasi?.alasan) lapor(w, 'situasi kerja belum lengkap');
+      if (!p.cek || p.cek.length < 3) lapor(w, 'cek cepat kurang dari 3');
+      if (!p.ringkas || p.ringkas.length !== 3) lapor(w, 'ringkasan harus 3 poin');
+    }
     for (const k of p.istilah || []) if (!istilah.has(k)) lapor(w, `istilah kunci tidak ada di daftar: ${k}`);
     /* kartu pola (modul JFT): rumus, arti, >= 2 contoh ber-furigana */
     for (const o of p.pola || []) {
@@ -45,6 +48,22 @@ for (const b of M.bab) {
         if (!id) lapor(w, `contoh tanpa terjemahan: ${jp}`);
         const tanpa = [...jp.matchAll(KANJI)].filter((m) => !m[1]).map((m) => m[0]);
         if (tanpa.length) lapor(w, `kanji tanpa furigana di contoh pola: ${tanpa.join(' ')}`);
+      }
+    }
+    /* bacaan Jepang (opsional): paragraf berisi [kalimat ber-furigana, terjemahan]; kata baru [kata, arti] */
+    if (p.baca) {
+      if (!Array.isArray(p.baca) || !p.baca.length || p.baca.some((par) => !Array.isArray(par) || !par.length)) lapor(w, 'bacaan harus berisi paragraf yang tidak kosong');
+      for (const [jp, id] of [...(p.baca || []).flat(), ...(p.bacaKata || [])]) {
+        if (!jp || !id) lapor(w, `bacaan/kata baru tanpa teks atau arti: ${jp || id}`);
+        const tanpa = [...String(jp).matchAll(KANJI)].filter((m) => !m[1]).map((m) => m[0]);
+        if (tanpa.length) lapor(w, `kanji tanpa furigana di bacaan: ${tanpa.join(' ')}`);
+      }
+      /* modul 3 halaman (Kosakata, Isi bab, Kuis singkat): kuis wajib 3–8 soal pilihan ganda ber-furigana */
+      if (!p.kuis || p.kuis.length < 3 || p.kuis.length > 8) lapor(w, `kuis singkat harus 3–8 soal (ada ${p.kuis?.length || 0})`);
+      for (const k of p.kuis || []) {
+        if (!k.q || !Array.isArray(k.p) || k.p.length < 3 || !Number.isInteger(k.a) || !k.p[k.a] || !k.why) lapor(w, `soal kuis belum lengkap: ${k.q || '?'}`);
+        const tanpa = [k.q, ...(k.p || [])].flatMap((t) => [...String(t).matchAll(KANJI)].filter((m) => !m[1]).map((m) => m[0]));
+        if (tanpa.length) lapor(w, `kanji tanpa furigana di kuis: ${tanpa.join(' ')}`);
       }
     }
     for (const c of p.cek || []) {

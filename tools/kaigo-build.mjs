@@ -65,11 +65,11 @@ const bab = les.map((l) => {
   for (const x of l.kata) if (!seen.has(x[0])) seen.set(x[0], [...x.slice(0, 5), l.k]);
   return {
     kode: l.k, judul: l.j, tujuan: l.t,
-    pelajaran: [{ judul: l.j, tujuan: l.t, istilah: l.kata.map((x) => x[0]), poin: l.poin, situasi: l.sit,
+    pelajaran: [{ judul: l.j, tujuan: l.t, istilah: l.kata.map((x) => x[0]), poin: l.poin, ...(l.baca ? { bacaKata: l.bacaKata || [], baca: l.baca, kuis: l.kuis || [] } : {}), situasi: l.sit,
       cek: l.cek.map(([q, a, why]) => ({ q, a, why })), ringkas: l.ringkas }],
   };
 });
-const M = { _catatan: 'Modul 介護 · Perawatan lansia, 6 buku, dibuat 4 Des 2026 dengan skill EBLA. Acuan topik dan kosakata: daftar KOSAKATA KAIGO, kosakata kelas kaigo-indonesia, Buku pink dan Buku biru; kalimat dan soal ditulis sendiri. Furigana: 漢字{かな}. PERLU DICEK (fakta, bahasa Jepang) oleh praktisi perawatan lansia dan penutur Jepang.', bidang: '介護', nama: 'Perawatan Lansia', buku: BUKU, pilot: ['A1'], bab };
+const M = { _catatan: 'Modul 介護 · Perawatan lansia, 6 buku, dibuat 4 Des 2026 dengan skill EBLA. Acuan topik dan kosakata: daftar KOSAKATA KAIGO, kosakata kelas kaigo-indonesia, Buku pink dan Buku biru. Isi bab (bacaan) A1, C2, C3, D2, D3, D5, F4 ditulis ulang dari Buku biru (介護の日本語) dengan level dan inti yang sama; kalimat dan soal lain ditulis sendiri. Furigana: 漢字{かな}. PERLU DICEK (fakta, bahasa Jepang) oleh praktisi perawatan lansia dan penutur Jepang.', bidang: '介護', nama: 'Perawatan Lansia', buku: BUKU, pilot: ['A1'], bab };
 fs.writeFileSync(`${dir}/modul.json`, JSON.stringify(M, null, 1) + '\n');
 const head = `/* KISI NIHON · istilah kerja 介護 (perawatan lansia). Dibuat oleh tools/kaigo-build.mjs dari konten/kaigo/bab-*.mjs; jangan edit manual.
    Format: [tulisan, bacaan, arti, asal kata, contoh|terjemahan, kode bab]. Semua kalimat ditulis sendiri. PERLU DICEK. */

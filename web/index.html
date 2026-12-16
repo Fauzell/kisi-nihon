@@ -683,6 +683,24 @@ details.md-pola[open]>summary{margin-bottom:var(--s-2)}
 .md-tr-kata li{display:grid;padding:var(--s-1) var(--s-2);border:1px solid var(--line);border-radius:var(--r-1)}
 .md-tr-kata span{font:500 var(--t-md)/1.9 var(--f-jp)}
 .md-tr-kata small{color:var(--muted);font-size:var(--t-xs)}
+.md-mc{display:grid;gap:var(--s-2)}
+.md-mc button{display:flex;gap:var(--s-3);align-items:center;min-height:var(--tap);padding:var(--s-2) var(--s-3);border:1.5px solid var(--line3);border-radius:var(--r-1);background:var(--card);color:var(--ink);font:500 var(--t-md)/1.8 var(--f-jp);text-align:left;cursor:pointer}
+.md-mc button span{font:700 var(--t-sm) var(--f-body);color:var(--muted)}
+.md-mc button:disabled{cursor:default}
+.md-mc button.right{border-color:var(--good);background:var(--good-bg);color:var(--good)}
+.md-mc button.wrong{border-color:var(--bad);background:var(--bad-bg);color:var(--bad)}
+.md-poin{margin-top:var(--s-5);padding:var(--s-4);border-radius:var(--r-2);background:var(--sunken)}
+.md-poin ul{margin:var(--s-2) 0 0;padding-left:var(--s-5)}
+.md-baca{display:grid;gap:var(--s-4)}
+.md-baca p{margin:0;font:500 var(--t-md)/2.1 var(--f-jp)}
+.md-ks{cursor:pointer;border-radius:var(--r-1);-webkit-tap-highlight-color:transparent}
+.md-ks:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.md-ks.on{background:var(--sunken)}
+.md-ks small{display:none;font:400 var(--t-sm)/1.5 var(--f-body);color:var(--muted);margin:var(--s-1) 0 var(--s-2)}
+.md-ks.on small{display:block}
+.md-bk{margin-bottom:var(--s-3)}
+.md-bk summary{cursor:pointer;min-height:var(--tap);display:flex;align-items:center;font-weight:700}
+.md-baca-semua{margin-top:var(--s-4)}
 .md-tr-pas{list-style:none;margin:0;padding:0;display:grid;gap:var(--s-2)}
 .md-tr-pas li{display:grid}
 .md-tr-pas small{color:var(--muted);font-size:var(--t-sm)}
@@ -3516,6 +3534,9 @@ body.ovl-open{overflow:hidden}
      Kemajuan hanya disimpan di perangkat ini (localStorage kisi-modul); Tahap 2 pindah ke akun. */
   var mdList = document.getElementById('modul'), mdGh = document.getElementById('modulgh'), mdBaca = document.getElementById('modulbaca');
   var MD_STEP = ['Tujuan', 'Istilah kunci', 'Penjelasan', 'Situasi kerja', 'Cek cepat', 'Ringkasan'];
+  /* modul 3 halaman (permintaan pemilik 16 Des 2026): pelajaran yang punya bacaan Jepang (`baca`) memakai 3 langkah ini */
+  var MD_STEP3 = ['Kosakata', 'Isi bab', 'Kuis singkat'];
+  function mdSteps(p){ return p && p.baca ? MD_STEP3 : MD_STEP; }
   var MD_KEY = 'kisi-modul', md = { tab: 'baca', bidang: 'JFT', bab: null, pel: 0, step: 0, jawab: [], lihat: false };
   try { var mdB = localStorage.getItem('kisi-modul-bidang'); if (MD_FILES[mdB]) md.bidang = mdB; } catch(e){}
   function mdM(){ return mdData1(md.bidang); }
@@ -3925,16 +3946,51 @@ body.ovl-open{overflow:hidden}
     }
     return '<span data-no-i18n>' + mdBold(su.jawab) + '</span>';
   }
+  /* 3 halaman: Kosakata (kata sering dipakai + contoh), Isi bab (bacaan Jepang, arti per kalimat diketuk, poin penting),
+     Kuis singkat (pilihan ganda seperti ujian, umpan balik langsung, tuntas >= 80%) */
+  function mdPaint3(b, p){
+    if (md.step === 0){
+      var kata = b.kata.filter(function(x){ return p.istilah.indexOf(x[0] || x[1]) >= 0; });
+      return '<p class="md-hint">Kata yang sering muncul di bab ini. Baca dulu sebelum masuk ke isi bab.</p>' + kata.map(function(x){
+        var c = String(x[4] || '').split('|');
+        return '<div class="md-kw" data-no-i18n><span class="w" lang="ja">' + mdWord(x) + '</span><span class="m">' + esc(x[2]) + '</span>'
+          + (c[0] ? '<p class="x" lang="ja">' + vkFuri(c[0]) + '</p><p class="x">' + esc(c[1] || '') + '</p>' : '') + '</div>';
+      }).join('');
+    }
+    if (md.step === 1){
+      return (p.bacaKata && p.bacaKata.length ? '<details class="md-bk"><summary>Kata baru di bacaan</summary><ul class="md-tr-kata" data-no-i18n>' + p.bacaKata.map(function(k){ return '<li><span lang="ja">' + vkFuri(k[0]) + '</span><small>' + esc(k[1]) + '</small></li>'; }).join('') + '</ul></details>' : '')
+        + '<p class="md-hint">Ketuk kalimat untuk melihat artinya.</p>'
+        + '<div class="md-baca" data-no-i18n>' + p.baca.map(function(par){ return '<p lang="ja">' + par.map(function(k){ return '<span class="md-ks" role="button" tabindex="0" aria-expanded="false">' + vkFuri(k[0]) + '<small lang="id">' + esc(k[1]) + '</small></span>'; }).join('') + '</p>'; }).join('') + '</div>'
+        + '<button type="button" class="btn ghost md-baca-semua" aria-pressed="false">Tampilkan semua arti</button>'
+        + '<div class="md-poin"><b>Poin penting</b><ul data-no-i18n>' + p.poin.map(function(t){ return '<li>' + mdBold(t) + '</li>'; }).join('') + '</ul></div>';
+    }
+    var benar = 0, sudah = 0;
+    var h = p.kuis.map(function(k, i){
+      var j = md.jawab[i], done = j !== undefined;
+      if (done){ sudah++; if (j === k.a) benar++; }
+      return '<div class="md-q"><p class="md-jp" lang="ja" data-no-i18n><b>' + (i + 1) + '.</b> ' + vkFuri(k.q) + '</p><div class="md-mc" lang="ja" data-no-i18n>'
+        + k.p.map(function(o, n){ var cls = done && n === k.a ? ' class="right"' : done && n === j ? ' class="wrong"' : ''; return '<button type="button" data-i="' + i + '" data-n="' + n + '"' + cls + (done ? ' disabled' : '') + '><span>' + (n + 1) + '</span>' + vkFuri(o) + '</button>'; }).join('')
+        + '</div>' + (done ? '<p class="md-fb"><b class="' + (j === k.a ? 'ok">Tepat!' : 'ng">Belum tepat.') + '</b><span data-no-i18n>' + mdBold(k.why) + '</span></p>' : '') + '</div>';
+    }).join('');
+    if (sudah === p.kuis.length){
+      var ok = benar / p.kuis.length >= 0.8, pr = mdProg()[mdPK(b.kode)] || {};
+      h += '<p class="md-muted">Hasil kuis</p><p class="md-score">' + benar + '/' + p.kuis.length + ' benar</p><p>' + (ok ? 'Tuntas! Lanjut ke bab berikutnya.' : 'Belum tuntas (target 80%). Baca lagi isi bab, lalu ulangi besok.') + '</p>';
+      if (md.pel === b.pelajaran.length - 1) mdProgSet(mdPK(b.kode), { tuntas: ok || !!pr.tuntas, skor: benar + '/' + p.kuis.length });
+    }
+    return h;
+  }
   function mdStepPaint(){
     var b = mdBab(md.bab), p = mdPel();
     if (!b || !p){ location.replace('#mg'); return; }
     document.getElementById('mb-kicker').textContent = mdBuku(b.kode) + ' · Bab ' + mdNo(b.kode).bab;
     document.getElementById('mb-judul').textContent = p.judul;
-    document.getElementById('mb-langkah').textContent = 'Langkah ' + (md.pel * MD_STEP.length + md.step + 1) + ' dari ' + b.pelajaran.length * MD_STEP.length;
-    document.getElementById('mb-nama').textContent = md.step === 3 && p.situasi && p.situasi.terjemah ? 'Terjemahkan' : md.step === 3 && md.bidang !== 'JFT' ? 'Contoh bekerja' : MD_STEP[md.step];
-    document.getElementById('mb-bar').style.width = (100 * (md.pel * MD_STEP.length + md.step + 1) / (b.pelajaran.length * MD_STEP.length)) + '%';
+    var ST = mdSteps(p);
+    document.getElementById('mb-langkah').textContent = 'Langkah ' + (md.pel * ST.length + md.step + 1) + ' dari ' + b.pelajaran.length * ST.length;
+    document.getElementById('mb-nama').textContent = p.baca ? ST[md.step] : md.step === 3 && p.situasi && p.situasi.terjemah ? 'Terjemahkan' : md.step === 3 && md.bidang !== 'JFT' ? 'Contoh bekerja' : MD_STEP[md.step];
+    document.getElementById('mb-bar').style.width = (100 * (md.pel * ST.length + md.step + 1) / (b.pelajaran.length * ST.length)) + '%';
     var h = '';
-    if (md.step === 0){
+    if (p.baca) h = mdPaint3(b, p);
+    else if (md.step === 0){
       h = '<p class="md-lead" data-no-i18n>' + esc(p.tujuan) + '</p>'
         + (b.fungsi ? '<div class="md-fungsi"><p class="md-muted">Untuk apa bentuk ini?</p><p data-no-i18n><b>' + mdBold(b.fungsi[0]) + '</b></p><ul data-no-i18n>' + b.fungsi[1].map(function(t){ return '<li>' + mdBold(t) + '</li>'; }).join('') + '</ul></div>' : '')
         + (b.daftar ? '<p class="md-muted">Perubahan bentuk di bab ini</p><ul class="md-daftar" data-no-i18n>' + b.daftar.map(function(x){ return '<li><span lang="ja">' + vkFuri(x[0]) + '</span><small>' + esc(x[1]) + '</small></li>'; }).join('') + '</ul><p class="md-hint">Cara mengubahnya dijelaskan di langkah 3.</p>' : '')
@@ -3988,11 +4044,21 @@ body.ovl-open{overflow:hidden}
     /* langkah pertama: hanya satu tombol Lanjut selebar penuh (keputusan pemilik) */
     document.getElementById('mb-prev').hidden = md.step === 0 && md.pel === 0;
     var nx = document.getElementById('mb-next');
-    nx.textContent = md.step < MD_STEP.length - 1 ? 'Lanjut' : md.pel < b.pelajaran.length - 1 ? 'Lanjut' : 'Selesai';
-    nx.disabled = md.step === 4 && md.jawab.filter(function(v){ return v !== undefined; }).length < p.cek.length;
-    nx.title = nx.disabled ? 'Jawab dulu semua soal cek cepat.' : '';
+    nx.textContent = md.step < ST.length - 1 ? 'Lanjut' : md.pel < b.pelajaran.length - 1 ? 'Lanjut' : 'Selesai';
+    var soal = p.baca ? p.kuis : p.cek;
+    nx.disabled = md.step === (p.baca ? 2 : 4) && md.jawab.filter(function(v){ return v !== undefined; }).length < soal.length;
+    nx.title = nx.disabled ? (p.baca ? 'Jawab dulu semua soal kuis.' : 'Jawab dulu semua soal cek cepat.') : '';
   }
+  function mdKs(el, on){ el.classList.toggle('on', on); el.setAttribute('aria-expanded', on ? 'true' : 'false'); }
+  document.getElementById('mb-step').addEventListener('keydown', function(e){
+    var k = e.target.closest && e.target.closest('.md-ks'); if (!k || (e.key !== 'Enter' && e.key !== ' ')) return;
+    e.preventDefault(); mdKs(k, !k.classList.contains('on'));
+  });
   document.getElementById('mb-step').addEventListener('click', function(e){
+    var mc = e.target.closest('.md-mc button'); if (mc && !mc.disabled){ md.jawab[+mc.getAttribute('data-i')] = +mc.getAttribute('data-n'); mdStepPaint(); return; }
+    var ks = e.target.closest('.md-ks'); if (ks){ mdKs(ks, !ks.classList.contains('on')); return; }
+    var sm = e.target.closest('.md-baca-semua');
+    if (sm){ var on = sm.getAttribute('aria-pressed') !== 'true'; document.querySelectorAll('#mb-step .md-ks').forEach(function(x){ mdKs(x, on); }); sm.setAttribute('aria-pressed', on ? 'true' : 'false'); sm.textContent = on ? 'Sembunyikan semua arti' : 'Tampilkan semua arti'; return; }
     if (e.target.closest('#mb-lihat')){ md.lihat = true; mdStepPaint(); return; }
     var o = e.target.closest('.md-ox button'); if (!o || o.disabled) return;
     md.jawab[+o.getAttribute('data-i')] = o.getAttribute('data-v') === 'true';
@@ -4000,14 +4066,14 @@ body.ovl-open{overflow:hidden}
   });
   document.getElementById('mb-next').addEventListener('click', function(){
     var b = mdBab(md.bab);
-    if (md.step < MD_STEP.length - 1) md.step++;
+    if (md.step < mdSteps(mdPel()).length - 1) md.step++;
     else if (md.pel < b.pelajaran.length - 1){ md.pel++; md.step = 0; md.jawab = []; md.lihat = false; }
     else { location.hash = '#mg'; return; }
     mdStepPaint(); window.scrollTo({ top: 0, behavior: 'instant' });
   });
   document.getElementById('mb-prev').addEventListener('click', function(){
     if (md.step > 0) md.step--;
-    else if (md.pel > 0){ md.pel--; md.step = MD_STEP.length - 1; }
+    else if (md.pel > 0){ md.pel--; md.step = mdSteps(mdPel()).length - 1; }
     mdStepPaint(); window.scrollTo({ top: 0, behavior: 'instant' });
   });
   function mdEnter(view){

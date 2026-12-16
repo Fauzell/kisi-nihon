@@ -1,5 +1,5 @@
 {
- "_catatan": "Modul 介護 · Perawatan lansia, 6 buku, dibuat 4 Des 2026 dengan skill EBLA. Acuan topik dan kosakata: daftar KOSAKATA KAIGO, kosakata kelas kaigo-indonesia, Buku pink dan Buku biru; kalimat dan soal ditulis sendiri. Furigana: 漢字{かな}. PERLU DICEK (fakta, bahasa Jepang) oleh praktisi perawatan lansia dan penutur Jepang.",
+ "_catatan": "Modul 介護 · Perawatan lansia, 6 buku, dibuat 4 Des 2026 dengan skill EBLA. Acuan topik dan kosakata: daftar KOSAKATA KAIGO, kosakata kelas kaigo-indonesia, Buku pink dan Buku biru. Isi bab (bacaan) A1, C2, C3, D2, D3, D5, F4 ditulis ulang dari Buku biru (介護の日本語) dengan level dan inti yang sama; kalimat dan soal lain ditulis sendiri. Furigana: 漢字{かな}. PERLU DICEK (fakta, bahasa Jepang) oleh praktisi perawatan lansia dan penutur Jepang.",
  "bidang": "介護",
  "nama": "Perawatan Lansia",
  "buku": {
@@ -55,6 +55,134 @@
       "Sebut bagian tubuh dengan kata yang tepat: **頭{あたま}** kepala, **目{め}** mata, **耳{みみ}** telinga, **鼻{はな}** hidung, **口{くち}** mulut.",
       "**顔色{かおいろ}** adalah tanda kesehatan pertama. Lihat dulu wajah lansia sebelum bekerja.",
       "Waktu bertanya, tunjuk bagiannya dan ucapkan pelan. Misalnya: 「**喉{のど}**が痛{いた}いですか。」"
+     ],
+     "bacaKata": [
+      [
+       "洗顔{せんがん}",
+       "membasuh muka"
+      ],
+      [
+       "見守{みまも}る",
+       "mengawasi, menemani"
+      ],
+      [
+       "眠{ねむ}る",
+       "tidur"
+      ],
+      [
+       "起{お}きる",
+       "bangun"
+      ],
+      [
+       "洗{あら}う",
+       "mencuci, membasuh"
+      ],
+      [
+       "そで",
+       "lengan baju"
+      ],
+      [
+       "ぬれる",
+       "basah"
+      ],
+      [
+       "さっぱりする",
+       "terasa segar"
+      ],
+      [
+       "きれい",
+       "bersih"
+      ]
+     ],
+     "baca": [
+      [
+       [
+        "朝{あさ}、エレンさんは小林{こばやし}さんに「おはようございます。」とあいさつします。",
+        "Pagi hari, Ellen menyapa Kobayashi-san, \"Selamat pagi.\""
+       ],
+       [
+        "そして、「昨日{きのう}はよく眠{ねむ}れましたか。」と聞{き}きます。",
+        "Lalu dia bertanya, \"Apakah kemarin bisa tidur nyenyak?\""
+       ],
+       [
+        "小林{こばやし}さんは、よく眠{ねむ}れたと答{こた}えます。",
+        "Kobayashi-san menjawab bahwa dia bisa tidur nyenyak."
+       ],
+       [
+        "エレンさんは「よかったですね。」と言{い}います。",
+        "Ellen berkata, \"Syukurlah.\""
+       ]
+      ],
+      [
+       [
+        "それから、小林{こばやし}さんは起{お}きて、顔{かお}を洗{あら}います。",
+        "Setelah itu, Kobayashi-san bangun dan membasuh muka."
+       ],
+       [
+        "エレンさんは、小林{こばやし}さんが顔{かお}を洗{あら}うのを見守{みまも}ります。",
+        "Ellen mengawasi saat Kobayashi-san membasuh muka."
+       ],
+       [
+        "そでがぬれないように、「そでをあげましょうか。」と聞{き}きます。",
+        "Supaya lengan bajunya tidak basah, dia bertanya, \"Saya gulung lengan bajunya, ya?\""
+       ]
+      ],
+      [
+       [
+        "顔{かお}を洗{あら}ったあと、エレンさんは「さっぱりしましたか。」と聞{き}きます。",
+        "Setelah membasuh muka, Ellen bertanya, \"Apakah terasa segar?\""
+       ],
+       [
+        "小林{こばやし}さんは「ええ。」と答{こた}えます。",
+        "Kobayashi-san menjawab, \"Ya.\""
+       ],
+       [
+        "エレンさんは「きれいになりましたね。」と言{い}います。",
+        "Ellen berkata, \"Sudah bersih, ya.\""
+       ]
+      ]
+     ],
+     "kuis": [
+      {
+       "q": "エレンさんは、はじめに小林{こばやし}さんに何{なに}を聞{き}きましたか。",
+       "p": [
+        "顔{かお}を洗{あら}ったか",
+        "よく眠{ねむ}れたか",
+        "何{なに}を食{た}べたいか"
+       ],
+       "a": 1,
+       "why": "「昨日はよく眠れましたか。」と聞きました."
+      },
+      {
+       "q": "エレンさんは、どうしてそでをあげましたか。",
+       "p": [
+        "そでがぬれないように",
+        "顔{かお}がきれいになるように",
+        "早{はや}く起{お}きるように"
+       ],
+       "a": 0,
+       "why": "そでがぬれないように = supaya lengan baju tidak basah."
+      },
+      {
+       "q": "エレンさんは、小林{こばやし}さんが何{なに}をするのを見守{みまも}りましたか。",
+       "p": [
+        "服{ふく}を着{き}る",
+        "ご飯{はん}を食{た}べる",
+        "顔{かお}を洗{あら}う"
+       ],
+       "a": 2,
+       "why": "Bab ini tentang 洗顔の見守り, mengawasi saat membasuh muka."
+      },
+      {
+       "q": "顔{かお}を洗{あら}ったあと、エレンさんは何{なん}と聞{き}きましたか。",
+       "p": [
+        "「よく眠{ねむ}れましたか。」",
+        "「さっぱりしましたか。」",
+        "「どこが痛{いた}いですか。」"
+       ],
+       "a": 1,
+       "why": "Setelah membasuh muka: 「さっぱりしましたか。」"
+      }
      ],
      "situasi": {
       "tanya": "Lansia memegang lehernya dan mengerang. Bagian mana yang kamu tanyakan?",
@@ -484,6 +612,128 @@
       "Sebelum naik kursi roda, kunci **ブレーキ**, lalu cek **タイヤ**. Saat turun juga kunci rem.",
       "Tongkat dipegang di sisi yang sehat (**健側{けんそく}**)."
      ],
+     "bacaKata": [
+      [
+       "車椅子{くるまいす}",
+       "kursi roda"
+      ],
+      [
+       "移動{いどう}",
+       "berpindah"
+      ],
+      [
+       "食堂{しょくどう}",
+       "ruang makan"
+      ],
+      [
+       "動{うご}かす",
+       "menggerakkan"
+      ],
+      [
+       "手伝{てつだ}う",
+       "membantu"
+      ],
+      [
+       "着{つ}く",
+       "sampai"
+      ],
+      [
+       "ブレーキをかける",
+       "mengunci rem"
+      ],
+      [
+       "食事{しょくじ}",
+       "makanan"
+      ],
+      [
+       "待{ま}つ",
+       "menunggu"
+      ]
+     ],
+     "baca": [
+      [
+       [
+        "アルさんは、野村{のむら}さんと部屋{へや}から食堂{しょくどう}へ行{い}きます。",
+        "Al pergi bersama Nomura-san dari kamar ke ruang makan."
+       ],
+       [
+        "野村{のむら}さんは車椅子{くるまいす}で移動{いどう}します。",
+        "Nomura-san berpindah dengan kursi roda."
+       ],
+       [
+        "アルさんは「ご自分{じぶん}で動{うご}かせますか。」と聞{き}きます。",
+        "Al bertanya, \"Anda bisa menggerakkannya sendiri?\""
+       ],
+       [
+        "野村{のむら}さんは「手伝{てつだ}ってくれるかな。」と言{い}います。",
+        "Nomura-san berkata, \"Bisa tolong bantu saya?\""
+       ],
+       [
+        "それで、アルさんは「動{うご}きますね。」と言{い}って、車椅子{くるまいす}を動{うご}かします。",
+        "Jadi Al berkata, \"Saya dorong, ya,\" lalu menggerakkan kursi roda."
+       ]
+      ],
+      [
+       [
+        "食堂{しょくどう}に着{つ}きました。",
+        "Mereka sampai di ruang makan."
+       ],
+       [
+        "アルさんは「ご自分{じぶん}でブレーキをかけてください。」と言{い}います。",
+        "Al berkata, \"Silakan kunci rem sendiri.\""
+       ],
+       [
+        "野村{のむら}さんは「ありがとう。」と言{い}います。",
+        "Nomura-san berkata, \"Terima kasih.\""
+       ],
+       [
+        "アルさんは「お食事{しょくじ}を持{も}ってきますから、お待{ま}ちくださいね。」と言{い}います。",
+        "Al berkata, \"Saya akan membawakan makanannya, mohon tunggu sebentar.\""
+       ]
+      ]
+     ],
+     "kuis": [
+      {
+       "q": "野村{のむら}さんは、どこへ行{い}きますか。",
+       "p": [
+        "お風呂{ふろ}",
+        "食堂{しょくどう}",
+        "トイレ"
+       ],
+       "a": 1,
+       "why": "部屋から食堂へ行きます."
+      },
+      {
+       "q": "車椅子{くるまいす}を動{うご}かしたのは、だれですか。",
+       "p": [
+        "アルさん",
+        "野村{のむら}さん",
+        "看護師{かんごし}"
+       ],
+       "a": 0,
+       "why": "野村さんが「手伝ってくれるかな」と言ったので、アルさんが動かしました."
+      },
+      {
+       "q": "食堂{しょくどう}に着{つ}いたあと、アルさんは野村{のむら}さんに何{なに}をお願{ねが}いしましたか。",
+       "p": [
+        "ご飯{はん}を食{た}べる",
+        "車椅子{くるまいす}をおりる",
+        "自分{じぶん}でブレーキをかける"
+       ],
+       "a": 2,
+       "why": "「ご自分でブレーキをかけてください。」"
+      },
+      {
+       "q": "アルさんは、このあと何{なに}をしますか。",
+       "p": [
+        "食事{しょくじ}を持{も}ってくる",
+        "部屋{へや}にもどる",
+        "車椅子{くるまいす}をかたづける"
+       ],
+       "a": 0,
+       "why": "「お食事を持ってきますから、お待ちくださいね。」"
+      }
+     ],
      "situasi": {
       "tanya": "Lansia akan duduk di kursi roda. Apa yang kamu pastikan dulu?",
       "jawab": "ブレーキをかけます",
@@ -535,6 +785,138 @@
       "Sebelum makan: cuci tangan lansia, pasang **エプロン**, dan lihat kondisi hari itu.",
       "Beri **水分補給{すいぶんほきゅう}** sepanjang hari: **お茶{ちゃ}** atau **麦茶{むぎちゃ}**. Catat **量{りょう}** yang diminum.",
       "Bila lansia makan lebih sedikit dari biasa, laporkan ke **リーダー**."
+     ],
+     "bacaKata": [
+      [
+       "食事{しょくじ}",
+       "makan, makanan"
+      ],
+      [
+       "介護{かいご}",
+       "perawatan"
+      ],
+      [
+       "魚{さかな}",
+       "ikan"
+      ],
+      [
+       "かぼちゃ",
+       "labu kuning"
+      ],
+      [
+       "いただきます",
+       "ucapan sebelum makan"
+      ],
+      [
+       "お茶{ちゃ}",
+       "teh"
+      ],
+      [
+       "ごちそうさまでした",
+       "ucapan setelah makan"
+      ],
+      [
+       "おなかがいっぱい",
+       "kenyang"
+      ]
+     ],
+     "baca": [
+      [
+       [
+        "食堂{しょくどう}で、ホアンさんは高橋{たかはし}さんの食事{しょくじ}の介護{かいご}をします。",
+        "Di ruang makan, Huang membantu Takahashi-san makan."
+       ],
+       [
+        "「今日{きょう}の食事{しょくじ}は、魚{さかな}とかぼちゃですよ。」と言{い}います。",
+        "Dia berkata, \"Makanan hari ini adalah ikan dan labu kuning.\""
+       ],
+       [
+        "高橋{たかはし}さんは「いただきます。」と言{い}います。",
+        "Takahashi-san berkata, \"Itadakimasu.\""
+       ],
+       [
+        "ホアンさんは「お茶{ちゃ}から飲{の}んでみましょうか。」と聞{き}きます。",
+        "Huang bertanya, \"Mau minum teh dulu?\""
+       ],
+       [
+        "それから、「何{なに}から食{た}べますか。」と聞{き}きます。",
+        "Lalu dia bertanya, \"Anda mau makan apa dulu?\""
+       ],
+       [
+        "高橋{たかはし}さんは、かぼちゃから食{た}べると答{こた}えます。",
+        "Takahashi-san menjawab bahwa dia akan makan labu kuning dulu."
+       ]
+      ],
+      [
+       [
+        "食事{しょくじ}のあと、高橋{たかはし}さんは「ごちそうさまでした。」と言{い}います。",
+        "Setelah makan, Takahashi-san berkata, \"Gochisousama deshita.\""
+       ],
+       [
+        "ホアンさんは「終{お}わりにしますか。」と聞{き}きます。",
+        "Huang bertanya, \"Sudah selesai?\""
+       ],
+       [
+        "高橋{たかはし}さんは、もうおなかがいっぱいです。",
+        "Takahashi-san sudah kenyang."
+       ],
+       [
+        "ホアンさんが「おいしく食{た}べられましたか。」と聞{き}くと、高橋{たかはし}さんは「おいしかったわ。」と答{こた}えます。",
+        "Saat Huang bertanya, \"Apakah Anda menikmati makanannya?\", Takahashi-san menjawab, \"Rasanya lezat.\""
+       ]
+      ]
+     ],
+     "kuis": [
+      {
+       "q": "今日{きょう}の食事{しょくじ}は何{なん}ですか。",
+       "p": [
+        "魚{さかな}とかぼちゃ",
+        "肉{にく}とかぼちゃ",
+        "魚{さかな}とごはん"
+       ],
+       "a": 0,
+       "why": "「今日の食事は、魚とかぼちゃですよ。」"
+      },
+      {
+       "q": "高橋{たかはし}さんは、はじめに何{なに}を飲{の}みましたか。",
+       "p": [
+        "水{みず}",
+        "お茶{ちゃ}",
+        "みそしる"
+       ],
+       "a": 1,
+       "why": "「お茶から飲んでみましょうか。」"
+      },
+      {
+       "q": "高橋{たかはし}さんは、何{なに}から食{た}べましたか。",
+       "p": [
+        "魚{さかな}",
+        "ごはん",
+        "かぼちゃ"
+       ],
+       "a": 2,
+       "why": "かぼちゃから食べると答えました."
+      },
+      {
+       "q": "「ごちそうさまでした。」のあと、ホアンさんは何{なん}と聞{き}きましたか。",
+       "p": [
+        "「終{お}わりにしますか。」",
+        "「何{なに}から食{た}べますか。」",
+        "「お茶{ちゃ}を飲{の}みますか。」"
+       ],
+       "a": 0,
+       "why": "Setelah makan: 「終わりにしますか。」"
+      },
+      {
+       "q": "高橋{たかはし}さんは、どうして食事{しょくじ}を終{お}わりにしましたか。",
+       "p": [
+        "おいしくなかったから",
+        "おなかがいっぱいだから",
+        "時間{じかん}がないから"
+       ],
+       "a": 1,
+       "why": "「もう おなかいっぱい。」"
+      }
      ],
      "situasi": {
       "tanya": "Lansia hanya makan sedikit dan tidak mau minum. Apa yang kamu lakukan?",
@@ -748,6 +1130,130 @@
       "Tutup tirai atau pintu agar privasi terjaga, dan tetap dampingi sampai lansia aman duduk di **便座{べんざ}**.",
       "**ナースコール** atau **呼{よ}び出{だ}しボタン** ditaruh dalam jangkauan tangan. Sebelum pergi, periksa **足元{あしもと}**."
      ],
+     "bacaKata": [
+      [
+       "排泄{はいせつ}",
+       "buang air"
+      ],
+      [
+       "ポータブルトイレ",
+       "toilet portabel"
+      ],
+      [
+       "じゅんび",
+       "persiapan"
+      ],
+      [
+       "うつる",
+       "pindah"
+      ],
+      [
+       "ズボン",
+       "celana"
+      ],
+      [
+       "下{お}ろす",
+       "menurunkan"
+      ],
+      [
+       "すっきりする",
+       "terasa plong"
+      ],
+      [
+       "ふく",
+       "menyeka, mengelap"
+      ],
+      [
+       "ナースコール",
+       "tombol panggil perawat"
+      ]
+     ],
+     "baca": [
+      [
+       [
+        "エレンさんは、高橋{たかはし}さんの部屋{へや}で「今日{きょう}はポータブルトイレを使{つか}ってみませんか。」と聞{き}きます。",
+        "Di kamar Takahashi-san, Ellen bertanya, \"Hari ini mau mencoba memakai toilet portabel?\""
+       ],
+       [
+        "高橋{たかはし}さんが「そうね。」と答{こた}えたので、エレンさんはじゅんびをします。",
+        "Karena Takahashi-san menjawab, \"Ya,\" Ellen menyiapkannya."
+       ]
+      ],
+      [
+       [
+        "じゅんびができたら、ポータブルトイレにうつります。",
+        "Setelah siap, mereka pindah ke toilet portabel."
+       ],
+       [
+        "エレンさんはズボンを下{お}ろして、「ゆっくりすわってくださいね。」と言{い}います。",
+        "Ellen menurunkan celana dan berkata, \"Silakan duduk pelan-pelan.\""
+       ],
+       [
+        "そして、「終{お}わるころに、また来{き}ますね。」と言{い}います。",
+        "Lalu dia berkata, \"Saya akan kembali ketika Anda selesai.\""
+       ]
+      ],
+      [
+       [
+        "あとで、エレンさんは「しつれいします。すっきりしましたか。」と聞{き}きます。",
+        "Kemudian Ellen bertanya, \"Permisi. Sudah terasa plong?\""
+       ],
+       [
+        "高橋{たかはし}さんは、自分{じぶん}でふくことができます。",
+        "Takahashi-san bisa mengelap sendiri."
+       ],
+       [
+        "エレンさんはズボンを上{あ}げて、「手{て}をあらいましょうね。」と言{い}います。",
+        "Ellen menaikkan celananya dan berkata, \"Ayo cuci tangan.\""
+       ],
+       [
+        "最後{さいご}に、「何{なに}かあったら、ナースコールをおしてくださいね。」と言{い}います。",
+        "Terakhir dia berkata, \"Kalau ada apa-apa, tolong tekan tombol panggil perawat.\""
+       ]
+      ]
+     ],
+     "kuis": [
+      {
+       "q": "エレンさんは、高橋{たかはし}さんに何{なに}を使{つか}ってみませんかと聞{き}きましたか。",
+       "p": [
+        "車椅子{くるまいす}",
+        "ポータブルトイレ",
+        "ナースコール"
+       ],
+       "a": 1,
+       "why": "「今日はポータブルトイレを使ってみませんか。」"
+      },
+      {
+       "q": "ポータブルトイレにうつったあと、エレンさんは何{なに}をしましたか。",
+       "p": [
+        "ズボンを下{お}ろした",
+        "手{て}をあらった",
+        "ナースコールをおした"
+       ],
+       "a": 0,
+       "why": "ズボンを下ろして、「ゆっくりすわってくださいね。」"
+      },
+      {
+       "q": "終{お}わったあと、エレンさんは高橋{たかはし}さんに何{なに}をすすめましたか。",
+       "p": [
+        "ねる",
+        "手{て}をあらう",
+        "おふろに入{はい}る"
+       ],
+       "a": 1,
+       "why": "「手をあらいましょうね。」"
+      },
+      {
+       "q": "何{なに}かあったとき、高橋{たかはし}さんはどうしますか。",
+       "p": [
+        "エレンさんの部屋{へや}に行{い}く",
+        "大{おお}きい声{こえ}で呼{よ}ぶ",
+        "ナースコールをおす"
+       ],
+       "a": 2,
+       "why": "「何かあったら、ナースコールをおしてくださいね。」"
+      }
+     ],
      "situasi": {
       "tanya": "Kamu membantu lansia di toilet. Apa yang kamu pakai sebelum menyentuh area kemaluannya?",
       "jawab": "使{つか}い捨{す}て手袋{てぶくろ}",
@@ -801,6 +1307,124 @@
       "Urutan melepas: dahulu sisi **健側{けんそく}**, lalu **患側{かんそく}**. Memakai: sebaliknya, **患側{かんそく}** dulu.",
       "Selalu **声{こえ}かけ** sebelum membuka pakaian dan jaga tubuh tetap tertutup.",
       "Siapkan **衣類{いるい}** dan **下着{したぎ}** sebelum mulai agar lansia tidak kedinginan."
+     ],
+     "bacaKata": [
+      [
+       "衣服{いふく}",
+       "pakaian"
+      ],
+      [
+       "着脱{ちゃくだつ}",
+       "memakai dan melepas pakaian"
+      ],
+      [
+       "着{き}がえ",
+       "ganti pakaian"
+      ],
+      [
+       "新{あたら}しい",
+       "baru"
+      ],
+      [
+       "そで",
+       "lengan baju"
+      ],
+      [
+       "通{とお}す",
+       "memasukkan (lengan)"
+      ],
+      [
+       "左{ひだり}",
+       "kiri"
+      ],
+      [
+       "右{みぎ}",
+       "kanan"
+      ],
+      [
+       "着心地{きごこち}",
+       "rasa nyaman saat dipakai"
+      ],
+      [
+       "にあう",
+       "cocok"
+      ]
+     ],
+     "baca": [
+      [
+       [
+        "エレンさんは、高橋{たかはし}さんの部屋{へや}で「着{き}がえをしましょうか。」と聞{き}きます。",
+        "Di kamar Takahashi-san, Ellen bertanya, \"Mau berganti pakaian?\""
+       ],
+       [
+        "高橋{たかはし}さんは「おねがい。」と言{い}います。",
+        "Takahashi-san berkata, \"Tolong bantu saya.\""
+       ]
+      ],
+      [
+       [
+        "新{あたら}しい服{ふく}を着{き}ます。",
+        "Mereka memakai baju baru."
+       ],
+       [
+        "エレンさんは、左{ひだり}そでを通{とお}します。",
+        "Ellen memasukkan lengan kiri."
+       ],
+       [
+        "右{みぎ}そでは、「ご自分{じぶん}で通{とお}していただけますか。」とお願{ねが}いします。",
+        "Untuk lengan kanan, dia meminta, \"Anda bisa memasukkan lengan kanan sendiri?\""
+       ],
+       [
+        "高橋{たかはし}さんは「ありがとう。」と言{い}います。",
+        "Takahashi-san berkata, \"Terima kasih.\""
+       ]
+      ],
+      [
+       [
+        "着{き}がえのあと、エレンさんは「着心地{きごこち}はいかがですか。」と聞{き}きます。",
+        "Setelah berganti pakaian, Ellen bertanya, \"Bagaimana, terasa nyaman?\""
+       ],
+       [
+        "高橋{たかはし}さんは「いいわ。」と答{こた}えます。",
+        "Takahashi-san menjawab, \"Ya, baik.\""
+       ],
+       [
+        "エレンさんは「よかったですね。おにあいですよ。」と言{い}います。",
+        "Ellen berkata, \"Syukurlah. Bajunya cocok untuk Anda.\""
+       ]
+      ]
+     ],
+     "kuis": [
+      {
+       "q": "エレンさんが通{とお}したのは、どちらのそでですか。",
+       "p": [
+        "右{みぎ}そで",
+        "左{ひだり}そで",
+        "両方{りょうほう}のそで"
+       ],
+       "a": 1,
+       "why": "エレンさんは、左そでを通します."
+      },
+      {
+       "q": "右{みぎ}そでを通{とお}すのは、だれですか。",
+       "p": [
+        "高橋{たかはし}さん",
+        "エレンさん",
+        "家族{かぞく}"
+       ],
+       "a": 0,
+       "why": "「ご自分で通していただけますか。」とお願いしました."
+      },
+      {
+       "q": "着{き}がえのあと、エレンさんは何{なん}と聞{き}きましたか。",
+       "p": [
+        "「さっぱりしましたか。」",
+        "「おいしかったですか。」",
+        "「着心地{きごこち}はいかがですか。」"
+       ],
+       "a": 2,
+       "why": "Setelah berganti pakaian: 「着心地はいかがですか。」"
+      }
      ],
      "situasi": {
       "tanya": "Lansia lumpuh di sisi kiri. Lengan mana yang kamu masukkan lebih dulu ke lengan baju?",
@@ -914,6 +1538,120 @@
       "Cek tiga hal sebelum masuk **浴槽{よくそう}**: **温度{おんど}** air, kondisi **体調{たいちょう}** lansia, dan lantai **浴室{よくしつ}** tidak licin.",
       "Bila lansia tidak bisa mandi, lakukan **清拭{せいしき}** dengan **洗面器{せんめんき}** berisi air hangat.",
       "**脱衣室{だついしつ}** harus hangat dan **消毒{しょうどく}** dilakukan setelah dipakai untuk **清潔保持{せいけつほじ}**."
+     ],
+     "bacaKata": [
+      [
+       "入浴{にゅうよく}",
+       "mandi"
+      ],
+      [
+       "浴室{よくしつ}",
+       "kamar mandi"
+      ],
+      [
+       "髪{かみ}",
+       "rambut"
+      ],
+      [
+       "先{さき}に",
+       "lebih dulu"
+      ],
+      [
+       "おゆ",
+       "air hangat"
+      ],
+      [
+       "かける",
+       "menuangkan, menyiram"
+      ],
+      [
+       "あつい",
+       "panas"
+      ],
+      [
+       "シャンプー",
+       "sampo"
+      ],
+      [
+       "ながす",
+       "membilas"
+      ],
+      [
+       "おさえる",
+       "menutup, menahan"
+      ]
+     ],
+     "baca": [
+      [
+       [
+        "浴室{よくしつ}で、アルさんは小林{こばやし}さんに「からだと髪{かみ}と、どちらを先{さき}にあらいますか。」と聞{き}きます。",
+        "Di kamar mandi, Al bertanya kepada Kobayashi-san, \"Mana yang dicuci dulu, badan atau rambut?\""
+       ],
+       [
+        "小林{こばやし}さんは、髪{かみ}から洗{あら}いたいと言{い}います。",
+        "Kobayashi-san bilang ingin mencuci rambut dulu."
+       ]
+      ],
+      [
+       [
+        "アルさんは「おゆをかけますね。」と言{い}って、髪{かみ}におゆをかけます。",
+        "Al berkata, \"Saya tuangkan air hangat, ya,\" lalu menuangkan air hangat ke rambut."
+       ],
+       [
+        "そして、「あつくありませんか。」と聞{き}きます。",
+        "Lalu dia bertanya, \"Apakah terasa panas?\""
+       ],
+       [
+        "小林{こばやし}さんは「大丈夫{だいじょうぶ}。」と答{こた}えます。",
+        "Kobayashi-san menjawab, \"Tidak apa-apa.\""
+       ],
+       [
+        "アルさんがシャンプーをつけたあと、小林{こばやし}さんは自分{じぶん}で髪{かみ}をあらいます。",
+        "Setelah Al menuangkan sampo, Kobayashi-san keramas sendiri."
+       ]
+      ],
+      [
+       [
+        "シャンプーをながすとき、アルさんは「耳{みみ}をおさえてください。」と言{い}います。",
+        "Saat membilas sampo, Al berkata, \"Tolong tutup telinga.\""
+       ],
+       [
+        "最後{さいご}におゆをかけて、「終{お}わりましたよ。」と言{い}います。",
+        "Terakhir dia menuangkan air hangat dan berkata, \"Sudah selesai.\""
+       ]
+      ]
+     ],
+     "kuis": [
+      {
+       "q": "小林{こばやし}さんは、何{なに}から洗{あら}いましたか。",
+       "p": [
+        "からだ",
+        "顔{かお}",
+        "髪{かみ}"
+       ],
+       "a": 2,
+       "why": "小林さんは、髪から洗いたいと言いました."
+      },
+      {
+       "q": "おゆをかけたあと、アルさんは何{なん}と聞{き}きましたか。",
+       "p": [
+        "「あつくありませんか。」",
+        "「さっぱりしましたか。」",
+        "「どちらを先{さき}にあらいますか。」"
+       ],
+       "a": 0,
+       "why": "おゆをかけて、「あつくありませんか。」と聞きます."
+      },
+      {
+       "q": "シャンプーをながすとき、小林{こばやし}さんは何{なに}をしますか。",
+       "p": [
+        "目{め}をあける",
+        "耳{みみ}をおさえる",
+        "立{た}つ"
+       ],
+       "a": 1,
+       "why": "「耳をおさえてください。」"
+      }
      ],
      "situasi": {
       "tanya": "Lansia demam. Apakah ia boleh masuk bak mandi?",
@@ -1343,6 +2081,144 @@
       "Sapa lansia dengan nama dan senyum: 「**おはようございます**、○○さん。」",
       "Sebelum membantu, tanya: 「**お手伝{てつだ}いしましょうか。**」 lalu 「**大丈夫{だいじょうぶ}ですか。**」",
       "Gunakan **ゆっくり** dan jangan memburu lansia. Sabar adalah bagian dari perawatan."
+     ],
+     "bacaKata": [
+      [
+       "あいさつ",
+       "salam"
+      ],
+      [
+       "介護職員{かいごしょくいん}",
+       "staf perawat"
+      ],
+      [
+       "担当{たんとう}",
+       "yang bertugas"
+      ],
+      [
+       "カーテン",
+       "gorden"
+      ],
+      [
+       "天気{てんき}",
+       "cuaca"
+      ],
+      [
+       "散歩{さんぽ}",
+       "jalan-jalan"
+      ],
+      [
+       "家族{かぞく}",
+       "keluarga"
+      ],
+      [
+       "おつかれさまです",
+       "salam kepada rekan kerja"
+      ],
+      [
+       "お先{さき}にしつれいします",
+       "salam saat pulang lebih dulu"
+      ]
+     ],
+     "baca": [
+      [
+       [
+        "朝{あさ}、ワンさんは野村{のむら}さんの部屋{へや}で「おはようございます。」とあいさつします。",
+        "Pagi hari, Wang menyapa Nomura-san di kamarnya, \"Selamat pagi.\""
+       ],
+       [
+        "そして、「介護職員{かいごしょくいん}のワンです。よろしくおねがいします。」と言{い}います。",
+        "Lalu dia berkata, \"Saya Wang, staf perawat. Mohon kerja samanya.\""
+       ]
+      ],
+      [
+       [
+        "小林{こばやし}さんには、「朝{あさ}ですよ。起{お}きましょうか。」と声{こえ}をかけます。",
+        "Kepada Kobayashi-san, dia berkata, \"Sudah pagi. Ayo bangun.\""
+       ],
+       [
+        "「今日{きょう}の担当{たんとう}のワンです。」と言{い}って、「きのうはよくねむれましたか。」と聞{き}きます。",
+        "Dia berkata, \"Hari ini saya, Wang, yang bertugas,\" lalu bertanya, \"Apakah kemarin bisa tidur nyenyak?\""
+       ],
+       [
+        "それから、カーテンを開{あ}けて、「今日{きょう}はいい天気{てんき}ですよ。」と言{い}います。",
+        "Setelah itu dia membuka gorden dan berkata, \"Hari ini cuacanya cerah.\""
+       ],
+       [
+        "小林{こばやし}さんは、散歩{さんぽ}に行{い}きたいと言{い}いました。",
+        "Kobayashi-san bilang ingin berjalan-jalan."
+       ]
+      ],
+      [
+       [
+        "高橋{たかはし}さんの部屋{へや}に、家族{かぞく}のゆかりちゃんが会{あ}いに来{き}ました。",
+        "Yukari-chan, anggota keluarga Takahashi-san, datang menjenguk ke kamarnya."
+       ],
+       [
+        "ゆかりちゃんが帰{かえ}るとき、アルさんは「さようなら。また会{あ}いましょうね。」とあいさつします。",
+        "Saat Yukari-chan pulang, Al berpamitan, \"Sampai jumpa. Mari bertemu lagi.\""
+       ],
+       [
+        "高橋{たかはし}さんには、「ゆかりちゃんに会{あ}えてよかったですね。」と言{い}います。",
+        "Kepada Takahashi-san, dia berkata, \"Senang ya bisa bertemu dengan Yukari-chan.\""
+       ]
+      ],
+      [
+       [
+        "仕事{しごと}が終{お}わったとき、ワンさんは職員{しょくいん}の部屋{へや}で鈴木{すずき}さんに「おつかれさまです。」と言{い}います。",
+        "Saat tugas selesai, Wang berkata kepada Suzuki-san di ruang staf, \"Otsukaresama desu.\""
+       ],
+       [
+        "帰{かえ}るときは、「お先{さき}にしつれいします。」とあいさつします。",
+        "Saat pulang, dia berpamitan, \"Saya pulang duluan.\""
+       ],
+       [
+        "鈴木{すずき}さんは「また明日{あした}よろしくおねがいします。」と言{い}います。",
+        "Suzuki-san berkata, \"Sampai besok, ya.\""
+       ]
+      ]
+     ],
+     "kuis": [
+      {
+       "q": "朝{あさ}、ワンさんは野村{のむら}さんに何{なん}と言{い}いましたか。",
+       "p": [
+        "「お先{さき}にしつれいします。」",
+        "「介護職員{かいごしょくいん}のワンです。」",
+        "「おつかれさまです。」"
+       ],
+       "a": 1,
+       "why": "朝のあいさつ: 「介護職員のワンです。よろしくおねがいします。」"
+      },
+      {
+       "q": "カーテンを開{あ}けたあと、小林{こばやし}さんは何{なに}をしたいと言{い}いましたか。",
+       "p": [
+        "散歩{さんぽ}に行{い}きたい",
+        "もっとねたい",
+        "ご飯{はん}を食{た}べたい"
+       ],
+       "a": 0,
+       "why": "小林さんは、散歩に行きたいと言いました."
+      },
+      {
+       "q": "ゆかりちゃんは、だれに会{あ}いに来{き}ましたか。",
+       "p": [
+        "ワンさん",
+        "鈴木{すずき}さん",
+        "高橋{たかはし}さん"
+       ],
+       "a": 2,
+       "why": "高橋さんの部屋に、家族のゆかりちゃんが会いに来ました."
+      },
+      {
+       "q": "仕事{しごと}が終{お}わって帰{かえ}るとき、何{なん}と言{い}いますか。",
+       "p": [
+        "「お先{さき}にしつれいします。」",
+        "「いただきます。」",
+        "「おはようございます。」"
+       ],
+       "a": 0,
+       "why": "Saat pulang lebih dulu: 「お先にしつれいします。」"
+      }
      ],
      "situasi": {
       "tanya": "Kamu masuk ke kamar lansia pagi hari. Apa yang kamu ucapkan?",

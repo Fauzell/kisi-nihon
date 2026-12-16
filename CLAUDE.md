@@ -7,6 +7,7 @@ Web latihan JFT-Basic A2 dan SSW (soal latihan, modul per bidang, bank kosakata,
 - Pemilik menulis dalam bahasa Indonesia dan paham bahasa Jepang, tapi masih awam soal server dan hosting.
 - Jawab dalam bahasa Indonesia, singkat, dan jelaskan istilah teknis dengan sederhana.
 - Konten Jepang harus akurat: sertakan furigana dan terjemahan Indonesia. Tandai konten yang perlu dicek ulang.
+- Modul baru: tanya dulu ke pemilik bahasa materi dan latihannya, lalu buat 3 halaman (Kosakata, Isi bab, Kuis singkat) sesuai skill EBLA.
 - Jangan pernah menyimpan password, kunci API, atau data login di repo ini.
 - **Baca perintah pemilik dengan teliti dan jangan menebak (permintaan pemilik 1 Des 2026).** Pemilik mengetik dari HP, jadi salah ketik sering terjadi (mis. "netifly" padahal maksudnya VPS). Bila perintah bisa berarti dua hal, cek konteks percakapan dulu, lalu tanya satu pertanyaan pendek. Perintah dari saya ke pemilik: jangan menaruh tanda baca di akhir baris perintah yang akan disalin, dan minta hasil perintah ditempel balik sebelum lanjut.
 - **Penjelasan ke pemilik harus sangat ringkas (permintaan pemilik 1 Des 2026):** hasil dulu, lalu hanya langkah yang perlu dilakukan pemilik; tanpa rincian teknis, tanpa mengulang apa yang sudah jelas. Rincian teknis cukup di `CLAUDE.md`, bukan di jawaban.

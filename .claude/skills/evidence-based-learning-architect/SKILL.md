@@ -42,6 +42,6 @@ Pilih teori per tujuan, bukan semua sekaligus: `references/cognitive-load-theory
 
 ## Saat dipanggil
 
-1. Tanya (maks. 3 pertanyaan) hanya yang belum jelas: sumber mana, bidang/bab mana, tahap mana.
+1. Tanya (maks. 3 pertanyaan) hanya yang belum jelas: sumber mana, bidang/bab mana, tahap mana. **Untuk modul baru dari sumber, selalu tanya dulu bahasa materi dan latihannya** (Jepang, Indonesia, atau campuran), lalu buat dengan format 3 halaman di `workflows/module-development.md`.
 2. Kerjakan tahap yang diminta, simpan hasil ke file, laporkan singkat dengan daftar **PERLU DICEK**.
 3. Akhiri dengan: apa yang diverifikasi, apa yang tidak.
