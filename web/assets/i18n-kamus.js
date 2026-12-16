@@ -501,10 +501,17 @@ window.KN_DATA = function(tr){
     ['Halaman tidak ditemukan','ページが見つかりません','Page not found'],
     ['Wah, halamannya nggak ada.','このページは見つかりませんでした。',"Oops, this page doesn't exist."],
     ['Link-nya mungkin salah ketik atau sudah dipindah.','リンクが間違っているか、移動した可能性があります。','The link may be mistyped or the page has moved.'],
-    ['Ke halaman utama','トップページへ','Go to the home page']
+    ['Ke halaman utama','トップページへ','Go to the home page'],
+    // --- progres belajar (audit 002) ---
+    ['Hafal = kata yang sudah kamu jawab benar 3 kali.','「覚えた」＝3回正解した単語です。','Learned = words you have answered correctly 3 times.']
   ];
   /* Teks yang mengandung angka/nama: [pola, 日本語, English] ($1, $2 ... = bagian yang ditangkap) */
   var POLA = [
+    [/^(\d+) dari (\d+) kata hafal$/, '$2語中$1語覚えた', '$1 of $2 words learned'],
+    [/^(\d+) dari (\d+) bab selesai$/, '$2章中$1章完了', '$1 of $2 chapters done'],
+    [/^(\d+) kata hafal · (\d+) bab selesai$/, '$1語覚えた・$2章完了', '$1 words learned · $2 chapters done'],
+    [/^(\d+) kata hafal$/, '$1語覚えた', '$1 words learned'],
+    [/^(\d+) bab selesai$/, '$1章完了', '$1 chapters done'],
     [/^(\d+) bab · (\d+) istilah$/, '$1章・用語$2語', '$1 chapters · $2 terms'],
     [/^(\d+) grup sesuai akses kamu, plus grup umum$/, '利用できるグループ：$1＋一般グループ', '$1 groups for your access, plus the general group'],
     [/^(\d+) bab lainnya$/, 'ほか$1章', '$1 more chapters'],
