@@ -206,13 +206,13 @@ body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-i
 .tab-bubble{display:none}
 /* Layar HP (<1024px): menu bawah jadi pill melayang berisi ikon saja; teks tetap ada untuk pembaca layar */
 @media (max-width:1023px){
-  .tabbar{left:50%;right:auto;bottom:max(16px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:calc(100% - 32px);max-width:none;background:var(--dark);border:1px solid var(--dark-line);border-radius:var(--r-pill);box-shadow:var(--float);padding:0}
+  .tabbar{left:50%;right:auto;bottom:max(16px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:calc(100% - 32px);max-width:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r-pill);box-shadow:var(--float);padding:0}
   .tabbar .in{display:flex;justify-content:space-evenly;gap:0;padding:7px 10px 3px;grid-template-columns:none;max-width:none;position:relative}
   .tab svg{width:26px;height:26px;transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
-  .tab{min-width:50px;min-height:50px;width:50px;height:50px;border-radius:999px;justify-content:center;color:var(--on-dark2);font-size:0;transition:color .3s ease,background-color .3s ease;position:relative;z-index:1}
+  .tab{min-width:50px;min-height:50px;width:50px;height:50px;border-radius:999px;justify-content:center;color:var(--ink);font-size:0;transition:color .3s ease,background-color .3s ease;position:relative;z-index:1}
   .tab-bubble{display:none}
   /* dot merah kecil di bawah tengah ikon aktif; muncul dengan pegas */
-  .tab[aria-current="page"]{background:var(--dark2);color:var(--on-dark);font-weight:400}
+  .tab[aria-current="page"]{background:var(--sunken);color:var(--ink);font-weight:400}
   .tab[aria-current="page"] svg{transform:scale(1.12)}
   @keyframes kn-dot{from{transform:scale(0)}to{transform:scale(1)}}
   @media (prefers-reduced-motion:reduce){.tab,.tab svg{transition:none}.tab[aria-current="page"]::after{animation:none}}
