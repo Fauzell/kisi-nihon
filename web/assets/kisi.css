@@ -215,7 +215,7 @@ body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-i
   .tab[aria-current="page"]{background:transparent;color:var(--ink);font-weight:400}
   .tab[aria-current="page"] svg{transform:scale(1.12);fill:currentColor}
   /* bulatan aktif: satu elemen yang bergeser ke tab aktif (JS di lindung.js), bukan latar per tab */
-  .tab-ind{display:block;position:absolute;top:50%;left:0;width:60px;height:44px;margin-top:-22px;border-radius:999px;background:color-mix(in srgb,var(--ink) 20%,var(--card));z-index:0;pointer-events:none;opacity:0;transition:transform .42s cubic-bezier(.34,1.2,.64,1),opacity .25s ease}
+  .tab-ind{display:block;position:absolute;top:50%;left:0;width:60px;height:44px;margin-top:-22px;border-radius:999px;background:color-mix(in srgb,var(--ink) 10%,transparent);z-index:0;pointer-events:none;opacity:0;transition:transform .42s cubic-bezier(.34,1.2,.64,1),opacity .25s ease}
   @keyframes kn-dot{from{transform:scale(0)}to{transform:scale(1)}}
   @media (prefers-reduced-motion:reduce){.tab,.tab svg,.tab-ind{transition:none}.tab[aria-current="page"]::after{animation:none}}
   .tab-l{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
