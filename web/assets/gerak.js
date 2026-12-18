@@ -38,6 +38,20 @@
     var items = shell.querySelectorAll('.app-main > *');
     gsap.killTweensOf(items);
     gsap.from(items, Object.assign({ autoAlpha: 0, duration: FAST + 0.05, ease: EASE, stagger: { each: 0.035, amount: 0.25 }, clearProps: 'all' }, move({ y: 12 })));
+    gulirApp(shell);
+  }
+
+  /* 1b. gulir halaman aplikasi: isi bagian yang masih di bawah layar masuk saat digulir (sekali).
+     Target anak bagian, bukan bagian itu sendiri, agar tidak bertabrakan dengan gerak pindah halaman. */
+  function gulirApp(shell){
+    if (reduce || !window.ScrollTrigger) return;
+    [].forEach.call(shell.querySelectorAll('.app-main section > *'), function(el){
+      if (el.dataset.gulir || !el.offsetParent) return;      /* tersembunyi: dicoba lagi saat tampil */
+      el.dataset.gulir = '1';
+      if (el.getBoundingClientRect().top < window.innerHeight * 0.85) return;   /* sudah di layar: tanpa gerak */
+      gsap.from(el, { autoAlpha: 0, y: 20, duration: 0.5, ease: EASE, clearProps: 'all',
+        scrollTrigger: { trigger: el, start: 'top 88%', once: true } });
+    });
   }
   window.addEventListener('hashchange', function(){ requestAnimationFrame(enterView); });
   if (isApp()) requestAnimationFrame(enterView);
