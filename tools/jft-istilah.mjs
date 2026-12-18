@@ -9,7 +9,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 
 const html = fs.readFileSync('web/index.html', 'utf8');
-const VK_DATA = vm.runInNewContext(html.match(/var VK_DATA = (\[[\s\S]*?\]);\n/)[1]);
+const VK_DATA = vm.runInNewContext(html.match(/var VK_DATA = (\[[\s\S]*?\]);\r?\n/)[1]);
 const ctx = {}; vm.createContext(ctx);
 for (const f of ['web/assets/kosakata-asal.js', 'web/assets/kosakata-contoh.js']) vm.runInContext(fs.readFileSync(f, 'utf8'), ctx);
 const { VK_KANJI, VK_KATA, VK_HIRA, VK_EX, VK_GAB } = ctx;

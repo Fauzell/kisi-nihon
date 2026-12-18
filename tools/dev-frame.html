@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KISI NIHON · pratinjau HP (dev)</title>
+<script>
+  /* dev saja: tandai sudah masuk supaya layar aplikasi terbuka, sama seperti tes Playwright */
+  localStorage.setItem('kisi-sesi', String(Date.now()));
+</script>
+<style>
+  html,body{margin:0;min-height:100%;background:radial-gradient(120% 90% at 50% 0%,#2f6b4f 0%,#17372a 60%,#0d1f18 100%);font-family:system-ui,sans-serif}
+  .row{display:flex;gap:48px;justify-content:center;align-items:flex-start;flex-wrap:wrap;padding:32px 24px}
+  .phone{position:relative;width:417px;height:882px;padding:14px;box-sizing:border-box;border-radius:72px;
+    background:linear-gradient(145deg,#4a4a4f,#111 35%,#1b1b1e 65%,#55555a);
+    box-shadow:inset 0 0 0 2px #6b6b70,inset 0 0 0 5px #0b0b0c,0 40px 80px rgba(0,0,0,.55)}
+  .btn{position:absolute;width:4px;background:#2a2a2d;border-radius:2px}
+  .btn.l1{left:-4px;top:180px;height:34px}.btn.l2{left:-4px;top:232px;height:64px}.btn.l3{left:-4px;top:306px;height:64px}
+  .btn.r1{right:-4px;top:250px;height:96px}
+  .screen{position:relative;width:389px;height:854px;border-radius:58px;overflow:hidden;background:#000}
+  .screen iframe{position:absolute;left:0;top:54px;width:389px;height:800px;border:0;display:block}
+  .island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:122px;height:36px;border-radius:20px;background:#000;z-index:3;pointer-events:none}
+  .bar{position:absolute;top:0;left:0;right:0;height:54px;z-index:2;pointer-events:none;display:flex;justify-content:space-between;align-items:center;padding:4px 32px 0 44px;box-sizing:border-box;font:600 16px -apple-system,system-ui,sans-serif;color:#fff}
+  .home{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:134px;height:5px;border-radius:3px;background:#fff;opacity:.85;z-index:3;pointer-events:none}
+  .ico{display:flex;gap:6px;align-items:center}
+  .cap{margin-top:14px;text-align:center;color:#cfe5d9;font:500 14px system-ui,sans-serif;letter-spacing:.02em}
+  .cap b{color:#fff}
+</style>
+</head>
+<body>
+<div class="row" id="row"></div>
+<script>
+  /* tiga layar: Beranda, Latihan, Profil. Iframe memuat halaman asli dari server yang sama. */
+  var LAYAR=[['Beranda','#b'],['Latihan','#l'],['Profil','#u']];
+  var SINYAL='<svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="#fff"/><rect x="5" y="5" width="3" height="7" rx="1" fill="#fff"/><rect x="10" y="2" width="3" height="10" rx="1" fill="#fff"/><rect x="15" y="0" width="3" height="12" rx="1" fill="#fff"/></svg>';
+  var BATERAI='<svg width="26" height="12" viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="#fff" opacity=".5"/><rect x="2" y="2" width="16" height="8" rx="1.5" fill="#fff"/><rect x="24" y="4" width="2" height="4" rx="1" fill="#fff" opacity=".5"/></svg>';
+  document.getElementById('row').innerHTML = LAYAR.map(function(l){
+    return '<figure style="margin:0"><div class="phone"><span class="btn l1"></span><span class="btn l2"></span><span class="btn l3"></span><span class="btn r1"></span>'
+      + '<div class="screen"><iframe src="/'+l[1]+'" title="'+l[0]+'"></iframe><div class="island"></div>'
+      + '<div class="bar"><span>9:41</span><span class="ico">'+SINYAL+BATERAI+'</span></div><div class="home"></div></div></div>'
+      + '<figcaption class="cap"><b>'+l[0]+'</b></figcaption></figure>';
+  }).join('');
+</script>
+</body>
+</html>

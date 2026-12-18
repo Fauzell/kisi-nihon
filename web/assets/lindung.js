@@ -91,7 +91,10 @@
 
   /* halaman ditinggal (pindah aplikasi, daftar aplikasi terbaru): isi diburamkan */
   var holdUntil = 0, holdTimer = 0;
+  /* tes di komputer sendiri (localhost): tanpa blur, supaya tampilan bisa dicek. Situs tayang tetap dilindungi. */
+  var LOKAL = /^(localhost|127\.0\.0\.1|staging\.kisinihon\.my\.id)$/.test(location.hostname);
   function blur(on){
+    if (LOKAL) return;
     if (!on && Date.now() < holdUntil) return;   /* sedang ditahan setelah pintasan screenshot */
     root.classList.toggle('lindung-blur', on);
   }
@@ -107,6 +110,7 @@
      Begitu tombol awal ditekan, isi langsung diburamkan dan ditahan minimal 3 detik,
      lalu kembali jelas saat mouse/keyboard dipakai lagi (paling lama 10 detik). */
   function hold(){
+    if (LOKAL) return;
     holdUntil = Date.now() + 3000;
     root.classList.add('lindung-blur');
     clearTimeout(holdTimer);

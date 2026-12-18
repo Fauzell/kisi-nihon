@@ -5,6 +5,7 @@
   "scripts": {
     "build": "node tools/build.mjs",
     "serve": "node tools/serve.mjs",
+    "dev": "node tools/serve.mjs --dev",
     "tes": "node tools/tes-data.mjs",
     "data": "node tools/data.mjs",
     "data:cek": "node tools/data.mjs --cek",
