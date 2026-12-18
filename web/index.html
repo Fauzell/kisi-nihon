@@ -964,6 +964,13 @@ body.ovl-open{overflow:hidden}
 .pf-det[open]>summary::after{transform:rotate(-135deg)}
 .pf-cnt{margin-left:auto;padding-left:var(--s-3);font:700 var(--t-sm) var(--f-body);color:var(--muted)}
 .pf-riw-skor{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;min-width:88px}
+.pf-tren{display:grid;gap:var(--s-3);padding:var(--s-3) var(--s-4)}
+.pf-tren-h{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s-3)}
+.pf-tren-g{display:flex;align-items:flex-end;gap:var(--s-2)}
+.pf-tren-b{flex:1;display:flex;flex-direction:column;align-items:center;gap:var(--s-1);min-width:0}
+.pf-tren-b small{font-size:var(--t-xs);color:var(--muted);font-variant-numeric:tabular-nums}
+.pf-tren-col{width:100%;height:72px;display:flex;align-items:flex-end;justify-content:center}
+.pf-tren-bar{display:block;width:100%;max-width:32px;background:var(--acc);border-radius:6px 6px 2px 2px}
 /* Riwayat pembayaran: baris transaksi yang dilipat (progressive disclosure) */
 .pf-ro-d>summary{cursor:pointer;list-style:none}
 .pf-ro-d>summary::-webkit-details-marker{display:none}
@@ -2562,13 +2569,13 @@ body.ovl-open{overflow:hidden}
     kisiAkun.riwayat().then(function(rows){
       pfSimRows = rows || [];
       if (!rows || !rows.length){ pfRiwHtml = ''; return; }
-      var box = rows.map(function(r){
-        var tgl = new Date(r.selesai).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
-        var mnt = Math.max(1, Math.round(r.detik / 60));
-        return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + esc(r.paket) + (r.demo ? ' <span class="pill">Demo</span>' : '') + '</span><small data-no-i18n>' + esc(tgl + ' · ' + mnt + ' menit') + '</small></span>'
-          + '<span class="pf-v pf-riw-skor"><span data-no-i18n>' + r.benar + '/' + r.total + ' · ' + Math.round(r.benar / r.total * 100) + '%</span></span></div>';
+      var ambil = rows.slice(0, 5).reverse();   /* 5 terakhir, terlama di kiri */
+      var batang = ambil.map(function(r){
+        var p = Math.round(r.benar / r.total * 100), tg = new Date(r.selesai).toLocaleDateString('id-ID', { day: 'numeric', month: 'short' });
+        return '<div class="pf-tren-b" title="' + tg + ': ' + p + '%"><div class="pf-tren-col"><span class="pf-tren-bar" style="height:' + Math.max(4, Math.round(p * 0.72)) + 'px"></span></div><small data-no-i18n>' + p + '%</small></div>';
       }).join('');
-      pfRiwHtml = '<details class="pf-det" id="pf-riw-det"><summary class="pf-row"><span class="pf-k">Riwayat percobaan</span><span class="pf-v pf-cnt" data-no-i18n>' + rows.length + '</span></summary><div class="pf-list">' + box + '</div><p class="pf-note">Hanya jumlah benar dan persentase. Bukan skor resmi.</p></details>';
+      var akhir = new Date(rows[0].selesai).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
+      pfRiwHtml = '<div class="pf-tren" id="pf-riw-det"><div class="pf-tren-h"><span class="pf-k">Tren simulasi</span><span class="pf-v" data-no-i18n>' + esc('Terakhir ' + akhir) + '</span></div><div class="pf-tren-g">' + batang + '</div><p class="pf-note">5 percobaan terakhir. Hanya jumlah benar dan persentase. Bukan skor resmi.</p></div>';
       pfRiwApply();
       document.getElementById('pf-kata-sec').hidden = false;
       pfProgres();   /* simulasi yang sudah dikerjakan ikut masuk hitungan cincin */
