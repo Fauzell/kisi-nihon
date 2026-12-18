@@ -8,11 +8,9 @@
     gsap.to(svg, { scale: skala, duration: 0.7, ease: 'elastic.out(1, 0.45)', overwrite: true });
   }
 
-  /* pill masuk dari bawah saat halaman aplikasi dibuka */
-  /* animasi pada .tabbar (kapsul berlatar), xPercent -50 menjaga pemusatan dari CSS */
-  /* hanya HP: di layar lebar .tabbar adalah menu samping, tanpa translate */
+  /* Hindari menggeser kapsul fixed agar tidak terpotong di tepi layar saat animasi. */
   if (window.matchMedia('(max-width:1023px)').matches) {
-    gsap.fromTo('.tabbar', { y: 90, opacity: 0, xPercent: -50 }, { y: 0, opacity: 1, xPercent: -50, duration: 0.6, ease: 'back.out(1.4)', clearProps: 'opacity' });
+    gsap.fromTo('.tabbar', { opacity: 0 }, { opacity: 1, duration: 0.2, ease: 'power1.out', clearProps: 'opacity' });
   }
 
   /* ikon tab aktif memantul setiap kali pilihan berganti */
