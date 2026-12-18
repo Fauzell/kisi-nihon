@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 const dir = 'konten/kaigo';
-const BUKU = { A: ['基本', 'Dasar perawatan lansia (Bagian 1)'], B: ['心身', 'Mekanisme mental dan tubuh (Bagian 2)'], C: ['コミュ', 'Keterampilan komunikasi (Bagian 3)'], D: ['生活', 'Keterampilan dukungan kehidupan (Bagian 4) dan Bahasa Jepang untuk perawatan lansia (Bagian 5)'] };
+const BUKU = { A: ['基本', 'Dasar perawatan lansia'], B: ['心身', 'Mekanisme mental dan tubuh'], C: ['コミュ', 'Keterampilan komunikasi'], D: ['生活', 'Dukungan kehidupan dan bahasa Jepang perawatan'] };
 const les = [];
 for (const f of fs.readdirSync(dir).filter((x) => /^bab-.*\.mjs$/.test(x)).sort()) les.push(...(await import(pathToFileURL(path.resolve(dir, f)).href)).default);
 const num = (k) => +k.slice(1);
