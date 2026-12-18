@@ -38,4 +38,16 @@
   document.addEventListener('pointerdown', tekan);
   document.addEventListener('pointerup', lepas);
   document.addEventListener('pointercancel', lepas);
+
+  /* jendela dialog (ovl) muncul dengan GSAP; CSS animasi ovl dimatikan lewat kelas gsap-ok */
+  document.documentElement.classList.add('gsap-ok');
+  new MutationObserver(function (recs) {
+    recs.forEach(function (r) {
+      var o = r.target;
+      if (!o.classList || !o.classList.contains('ovl') || o.hidden) return;
+      var kotak = o.querySelector('.ovl-box');
+      gsap.fromTo(o, { opacity: 0 }, { opacity: 1, duration: 0.18, ease: 'power1.out', overwrite: true, clearProps: 'opacity' });
+      if (kotak) gsap.fromTo(kotak, { opacity: 0, y: 8, scale: 0.97 }, { opacity: 1, y: 0, scale: 1, duration: 0.2, ease: 'power2.out', overwrite: true, clearProps: 'transform,opacity' });
+    });
+  }).observe(document.body, { subtree: true, attributes: true, attributeFilter: ['hidden'] });
 })();

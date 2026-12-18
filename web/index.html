@@ -907,8 +907,9 @@ details.md-pola[open]>summary{margin-bottom:var(--s-2)}
 .ovl-box.sm{width:min(100%,420px)}
 body.ovl-open{overflow:hidden}
 @media (prefers-reduced-motion: no-preference){
-  .ovl:not([hidden]){animation:ovl-bg .18s ease-out}
-  .ovl:not([hidden]) .ovl-box{animation:ovl-in .18s ease-out}
+  /* dilewati bila GSAP aktif (pil.js menganimasikan dialog) */
+  :root:not(.gsap-ok) .ovl:not([hidden]){animation:ovl-bg .18s ease-out}
+  :root:not(.gsap-ok) .ovl:not([hidden]) .ovl-box{animation:ovl-in .18s ease-out}
 }
 @keyframes ovl-bg{from{opacity:0}}
 @keyframes ovl-in{from{opacity:0;transform:translateY(var(--s-2)) scale(.97)}}
