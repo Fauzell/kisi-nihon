@@ -27,6 +27,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kisinihon.my.id/#org","name":"KISI NIHON","url":"https://kisinihon.my.id/","logo":"https://kisinihon.my.id/icon-512.png","description":"Latihan JFT-Basic A2 dan SSW (Tokutei Ginou) dengan furigana dan pembahasan bahasa Indonesia."},{"@type":"WebSite","@id":"https://kisinihon.my.id/#web","name":"KISI NIHON","url":"https://kisinihon.my.id/","inLanguage":"id","publisher":{"@id":"https://kisinihon.my.id/#org"}}]}</script>
 <link rel="preload" href="assets/fonts/outfit-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/kisi.css">
+<script src="assets/awal.js"></script>
 <style>
 /* Layout: one 1200px column; ivory sections alternate with charcoal and red full-width bands. */
 /* Token warna/huruf/jarak/sudut ada di assets/kisi.css. Di sini hanya token khusus halaman ini. */
@@ -2271,6 +2272,7 @@ body.ovl-open{overflow:hidden}
   /* alamat lama (#beranda, #latihan, ...) tetap bisa dibuka: diganti ke kode pendek */
   var AU_LAMA = { '#beranda': '#b', '#latihan': '#l', '#latihan-jft': '#s', '#paket': '#p', '#profil': '#u', '#ubah-profil': '#e' };
   function route(){
+    document.documentElement.classList.remove('pra-app');
     lpPaint();
     var h = location.hash;
     if (AU_LAMA[h]){ h = AU_LAMA[h]; history.replaceState(null, '', h); }

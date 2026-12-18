@@ -270,3 +270,6 @@ body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-i
 
 /* sorotan biru bawaan browser HP saat mengetuk dimatikan; umpan balik tekan diganti efek mengecil (.97) */
 *{-webkit-tap-highlight-color:transparent}
+
+/* kilas landing dicegah: halaman aplikasi (hash aplikasi) tidak menampilkan landing sebelum route() jalan */
+html.pra-app #landing{display:none}
