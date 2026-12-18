@@ -974,8 +974,6 @@ body.ovl-open{overflow:hidden}
 /* catatan "Bukan skor resmi" di dalam Progres belajar: beri jarak ke tepi kartu (dulu menempel di garis bawah) */
 .pf-prog .pf-det>.pf-note{padding:var(--s-3) var(--s-4)}
 .pf-prog .pf-det[open]>summary{border-bottom:1px solid var(--line)}
-.pf-cara{display:grid;gap:var(--s-2);padding:var(--s-3) var(--s-4)}
-.pf-cara p{margin:0;font-size:var(--t-sm);line-height:1.5;color:var(--ink)}
 .pf-isi{display:block;margin-top:var(--s-1);font-size:var(--t-xs);font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
 .pf-bar{display:block;height:6px;margin-top:var(--s-2);border-radius:var(--r-pill);background:var(--line);overflow:hidden}
 .pf-bar i{display:block;height:100%;background:var(--good)}
@@ -2490,13 +2488,16 @@ body.ovl-open{overflow:hidden}
       if (b !== 'JFT' && vkDataState !== 2){ muat = true; return; }   /* kata bidang SSW belum dimuat: tunggu supaya angka tidak salah */
       var n = Math.min(sl.n, jml); bab += n;
       /* progres gabungan, bobot sama: baca bab, kuis bab, kosakata bidang, simulasi bidang (komponen tanpa data dilewati) */
-      var komp = [Math.min(sl.dibuka, jml) / jml, n / jml];
       var kv = b === 'JFT' ? (tal[5] && tal[4] ? { tot: tal[5].tot + tal[4].tot, dk: tal[5].dk + tal[4].dk } : null) : tal[b];
-      if (kv && kv.tot) komp.push(kv.dk / kv.tot);
       var sm = pgSim(b === 'JFT' ? 'jft' : (vkKode(b) || '').slice(4));
-      if (sm) komp.push(sm.n / sm.tot);
-      var p = Math.round(komp.reduce(function(a, c){ return a + c; }, 0) / komp.length * 100);
-      mods.push({ b: b, n: n, jml: jml, p: Math.min(100, p) });
+      /* bobot tiap bagian (persen dari total); bagian tanpa data dilewati, bobot sisanya dinormalisasi */
+      var rin = [{ k: 'Modul', w: 10, v: n / jml, t: n + ' dari ' + jml + ' bab selesai' }];
+      if (kv && kv.tot) rin.push({ k: 'Kosakata', w: 30, v: kv.dk / kv.tot, t: kv.dk + ' dari ' + kv.tot + ' kata hafal' });
+      rin.push({ k: 'Latihan soal', w: 10, v: Math.min(sl.dibuka, jml) / jml, t: Math.min(sl.dibuka, jml) + ' dari ' + jml + ' bab dibuka' });
+      if (sm) rin.push({ k: 'Simulasi', w: 50, v: sm.n / sm.tot, t: sm.n + ' dari ' + sm.tot + ' paket dikerjakan' });
+      var wt = rin.reduce(function(x, c){ return x + c.w; }, 0);
+      var p = Math.round(rin.reduce(function(x, c){ return x + c.w * c.v; }, 0) / wt * 100);
+      mods.push({ b: b, n: n, jml: jml, p: Math.min(100, p), rin: rin, wt: wt });
     });
     return { dilatih: Object.keys(m).length, tot: tot, dk: dk, kata: dk[5] + dk[4], md: mods, muat: muat, lain: Object.keys(MD_JUMLAH).length - mods.length, bab: bab };
   }
@@ -2527,6 +2528,19 @@ body.ovl-open{overflow:hidden}
     });
     return ring;
   }
+  /* rincian hitungan satu bidang: tiap bagian, bobotnya, dan total (dibuka dengan mengetuk cincinnya di Profil) */
+  function pfRinci(b, g){
+    var box = document.getElementById('pf-rinci'), x = g.md.filter(function(m){ return m.b === b; })[0];
+    if (!box || !x) return;
+    var nama = x.b === 'JFT' ? MD_JUDUL[x.b][0] : x.b;
+    var baris = x.rin.map(function(c){
+      return '<div class="pf-row pf-ro"><span class="pf-k">' + esc(c.k) + '<small data-no-i18n>' + esc(c.t) + ' · bobot ' + c.w + '%</small></span><span class="pf-v" data-no-i18n>' + Math.round(c.v * 100) + '%</span></div>';
+    }).join('');
+    box.innerHTML = '<div class="pf-row pf-ro"><span class="pf-k"><b data-no-i18n>' + esc(nama) + '</b><small>Progres dihitung dari bagian di bawah</small></span></div>' + baris
+      + '<div class="pf-row pf-ro"><span class="pf-k"><b>Total progres</b><small>Rata-rata berbobot. Bagian tanpa data tidak dihitung.</small></span><span class="pf-v" data-no-i18n><b>' + x.p + '%</b></span></div>';
+    box.hidden = false;
+    box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
   function pfProgres(){
     var sec = document.getElementById('pf-kata-sec'), T = function(x){ return window.KN ? KN.t(x) : x; }, g = pgHitung();
     var chev = '<svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
@@ -2537,9 +2551,9 @@ body.ovl-open{overflow:hidden}
       KD.json('x/data/index.json').then(function(a){ pfSimIdx = Array.isArray(a) ? a : []; pfProgres(); }, function(){ pfSimIdx = []; });
     }
     sec.hidden = !(g.dilatih || g.md.length || g.muat || pfRiwHtml);
-    var cara = ring.length ? '<details class="pf-det pf-cara-det"><summary class="pf-row"><span class="pf-k" data-no-i18n>Cara menghitung persen</span></summary><div class="pf-cara">' + '<p data-no-i18n><b>Kosakata N5 dan N4:</b> kata yang sudah kamu jawab benar 3 kali, dibagi semua kata di level itu.</p>' + '<p data-no-i18n><b>JFT-Basic A2 dan bidang SSW:</b> rata-rata dari bab yang sudah dibuka, kuis bab yang selesai, kosakata bidang yang sudah hafal, dan paket simulasi yang pernah dikerjakan (Demo tidak dihitung).</p>' + '<p class="pf-note" data-no-i18n>Persen ini menunjukkan seberapa banyak materi yang sudah kamu latih. Bukan nilai ujian.</p></div></details>' : '';
-    document.getElementById('pf-kata').innerHTML = '<div class="pf-rings">' + ring.join('') + '</div>' + cara;
+    document.getElementById('pf-kata').innerHTML = '<div class="pf-rings">' + ring.join('') + '</div><div id="pf-rinci" class="pf-list pf-rinci" hidden></div>';
     pfRiwApply();
+    document.querySelectorAll('#pf-kata a[data-pf-md]').forEach(function(a){ a.onclick = function(e){ e.preventDefault(); pfRinci(a.getAttribute('data-pf-md'), g); }; });
     /* lencana di judul: total yang sudah dicapai, dengan satuannya (dulu persen tertinggi tanpa keterangan) */
     var top = document.getElementById('pf-kata-top'), r = pgRingkas(g, T).split(' · ')[0];   /* satu bagian saja supaya muat di HP */
     top.hidden = !r; top.textContent = r;
