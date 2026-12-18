@@ -963,6 +963,9 @@ body.ovl-open{overflow:hidden}
 #pf-kata-top{margin-left:auto}
 .pf-det[open]>summary::after{transform:rotate(-135deg)}
 .pf-cnt{margin-left:auto;padding-left:var(--s-3);font:700 var(--t-sm) var(--f-body);color:var(--muted)}
+.pf-ring{transition:transform .2s ease-out}
+.pf-ring.on{transform:scale(1.12)}
+.pf-rinci-judul{margin:0;padding:var(--s-4) var(--s-4) var(--s-2);font:700 var(--t-lg,18px)/1.3 var(--f-body);color:var(--ink)}
 /* Riwayat pembayaran: baris transaksi yang dilipat (progressive disclosure) */
 .pf-ro-d>summary{cursor:pointer;list-style:none}
 .pf-ro-d>summary::-webkit-details-marker{display:none}
@@ -2483,20 +2486,27 @@ body.ovl-open{overflow:hidden}
       if (m[h] && m[h][0] >= VK_KUASAI) t.dk++;
     });
     Object.keys(m).forEach(function(k){ if ((idx[k] === 5 || idx[k] === 4) && m[k][0] >= VK_KUASAI) dk[idx[k]]++; });
-    Object.keys(MD_JUMLAH).forEach(function(b){
-      var jml = MD_JUMLAH[b], sl = mdSelesai(b);
+    var daftarB = Object.keys(MD_JUMLAH);
+    Object.keys(AK_BIDANG).forEach(function(k){ var bb = AK_BIDANG[k]; if (daftarB.indexOf(bb) < 0) daftarB.push(bb); });
+    daftarB.forEach(function(b){
+      var jml = MD_JUMLAH[b] || 0, sl = mdSelesai(b);
       var milik = Object.keys(AK_BIDANG).filter(function(x){ return AK_BIDANG[x] === b && own.indexOf(x) >= 0; }).length;
       if (!milik) return;   /* hanya paket yang dimiliki akun; bab yang pernah dibuka tanpa paket tidak ditampilkan */
       if (b !== 'JFT' && vkDataState !== 2){ muat = true; return; }   /* kata bidang SSW belum dimuat: tunggu supaya angka tidak salah */
       var n = Math.min(sl.n, jml); bab += n;
       /* progres gabungan, bobot sama: baca bab, kuis bab, kosakata bidang, simulasi bidang (komponen tanpa data dilewati) */
-      var komp = [Math.min(sl.dibuka, jml) / jml, n / jml];
       var kv = b === 'JFT' ? (tal[5] && tal[4] ? { tot: tal[5].tot + tal[4].tot, dk: tal[5].dk + tal[4].dk } : null) : tal[b];
-      if (kv && kv.tot) komp.push(kv.dk / kv.tot);
       var sm = pgSim(b === 'JFT' ? 'jft' : (vkKode(b) || '').slice(4));
-      if (sm) komp.push(sm.n / sm.tot);
-      var p = Math.round(komp.reduce(function(a, c){ return a + c; }, 0) / komp.length * 100);
-      mods.push({ b: b, n: n, jml: jml, p: Math.min(100, p) });
+      /* bobot tiap bagian (persen dari total); bagian tanpa data dilewati, bobot sisanya dinormalisasi */
+      /* latihan soal per bab adalah bagian dari modul: modul = rata-rata bab yang dibuka dan latihan yang selesai */
+      var dib = Math.min(sl.dibuka, jml);
+      var rin = jml ? [{ k: 'Modul', w: 1, v: (dib / jml + n / jml) / 2, t: dib + ' dari ' + jml + ' bab dibuka, ' + n + ' latihan selesai' }] : [];
+      if (kv && kv.tot) rin.push({ k: 'Kosakata', w: 1, v: kv.dk / kv.tot, t: kv.dk + ' dari ' + kv.tot + ' kata hafal' });
+      if (sm) rin.push({ k: 'Simulasi', w: 1, v: sm.n / sm.tot, t: sm.n + ' dari ' + sm.tot + ' paket dikerjakan' });
+      var wt = rin.reduce(function(x, c){ return x + c.w; }, 0);
+      if (!wt) return;
+      var p = Math.round(rin.reduce(function(x, c){ return x + c.w * c.v; }, 0) / wt * 100);
+      mods.push({ b: b, n: n, jml: jml, p: Math.min(100, p), rin: rin, wt: wt });
     });
     return { dilatih: Object.keys(m).length, tot: tot, dk: dk, kata: dk[5] + dk[4], md: mods, muat: muat, lain: Object.keys(MD_JUMLAH).length - mods.length, bab: bab };
   }
@@ -2507,6 +2517,8 @@ body.ovl-open{overflow:hidden}
     if (g.bab) a.push(T(g.bab + ' bab selesai'));
     return a.join(' · ');
   }
+  var SSW_ID = { '航空': 'Penerbangan', '自動車整備': 'Perawatan Mobil', '畜産': 'Peternakan', '宿泊': 'Akomodasi', '農業': 'Pertanian', '飲食料品製造業': 'Pengolahan Makanan', '自動車運送業': 'Angkutan Truk', '介護': 'Perawatan Lansia', '工業製品製造業': 'Manufaktur' };
+  function pgNamaBidang(b){ return b === 'JFT' ? MD_JUDUL[b][0] : 'SSW ' + (SSW_ID[b] || b); }
   /* urutan: Kosakata N4, N5, JFT A2, lalu bidang SSW dari yang paling dikuasai */
   function pgPct(a, b){ return b ? Math.min(100, Math.round(a / b * 100)) : 0; }
   /* cincin progres: persen di tengah, nama di bawah; ketuk untuk lanjut belajar */
@@ -2522,10 +2534,31 @@ body.ovl-open{overflow:hidden}
     });
     var md = g.md.slice().sort(function(a, b){ return (a.b === 'JFT' ? -1 : 0) - (b.b === 'JFT' ? -1 : 0) || b.p - a.p; });
     md.forEach(function(x){
-      var nama = x.b === 'JFT' ? MD_JUDUL[x.b][0] : x.b;
+      var nama = pgNamaBidang(x.b);
       ring.push(cincin('#mg', ' data-pf-md="' + esc(x.b) + '"', nama, x.p));
     });
     return ring;
+  }
+  /* rincian satu bidang: hanya nama bagian dan persennya, lalu total */
+  function pfRinci(b, g){
+    var box = document.getElementById('pf-rinci'), x = g.md.filter(function(m){ return m.b === b; })[0];
+    if (!box || !x) return;
+    var baris = x.rin.map(function(c){
+      return '<div class="pf-row pf-ro"><span class="pf-k">' + esc(c.k) + '</span><span class="pf-v" data-no-i18n>' + Math.round(c.v * 100) + '%</span></div>';
+    }).join('');
+    box.innerHTML = '<p class="pf-rinci-judul">Progres ' + esc(pgNamaBidang(b)) + ': ' + x.p + '%</p>' + baris;
+    document.querySelectorAll('#pf-kata a[data-pf-md]').forEach(function(r){ r.classList.toggle('on', r.getAttribute('data-pf-md') === b); });
+    /* rincian muncul di bawah baris cincin yang diketuk (lebar penuh di grid) */
+    var cincinList = Array.prototype.slice.call(document.querySelectorAll('#pf-kata .pf-rings > .pf-ring'));
+    var idx = -1;
+    cincinList.forEach(function(r, i){ if (r.getAttribute('data-pf-md') === b) idx = i; });
+    if (idx >= 0){
+      var akhirBaris = Math.min(Math.floor(idx / 4) * 4 + 3, cincinList.length - 1);
+      box.style.gridColumn = '1 / -1';
+      cincinList[akhirBaris].after(box);
+    }
+    box.hidden = false;
+    box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }
   function pfProgres(){
     var sec = document.getElementById('pf-kata-sec'), T = function(x){ return window.KN ? KN.t(x) : x; }, g = pgHitung();
@@ -2537,8 +2570,9 @@ body.ovl-open{overflow:hidden}
       KD.json('x/data/index.json').then(function(a){ pfSimIdx = Array.isArray(a) ? a : []; pfProgres(); }, function(){ pfSimIdx = []; });
     }
     sec.hidden = !(g.dilatih || g.md.length || g.muat || pfRiwHtml);
-    document.getElementById('pf-kata').innerHTML = '<div class="pf-rings">' + ring.join('') + '</div>';
+    document.getElementById('pf-kata').innerHTML = '<div class="pf-rings">' + ring.join('') + '<div id="pf-rinci" class="pf-list pf-rinci" hidden></div></div>';
     pfRiwApply();
+    document.querySelectorAll('#pf-kata a[data-pf-md]').forEach(function(a){ a.onclick = function(e){ e.preventDefault(); pfRinci(a.getAttribute('data-pf-md'), g); }; });
     /* lencana di judul: total yang sudah dicapai, dengan satuannya (dulu persen tertinggi tanpa keterangan) */
     var top = document.getElementById('pf-kata-top'), r = pgRingkas(g, T).split(' · ')[0];   /* satu bagian saja supaya muat di HP */
     top.hidden = !r; top.textContent = r;
@@ -2563,13 +2597,7 @@ body.ovl-open{overflow:hidden}
     kisiAkun.riwayat().then(function(rows){
       pfSimRows = rows || [];
       if (!rows || !rows.length){ pfRiwHtml = ''; return; }
-      var box = rows.map(function(r){
-        var tgl = new Date(r.selesai).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
-        var mnt = Math.max(1, Math.round(r.detik / 60));
-        return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + esc(r.paket) + '</span><small data-no-i18n>' + esc(tgl + ' · ' + mnt + ' menit') + '</small></span>'
-          + '<span class="pf-v"><span data-no-i18n>' + r.benar + '/' + r.total + ' · ' + Math.round(r.benar / r.total * 100) + '%</span>' + (r.demo ? ' <span class="pill">Demo</span>' : '') + '</span></div>';
-      }).join('');
-      pfRiwHtml = '<details class="pf-det" id="pf-riw-det"><summary class="pf-row"><span class="pf-k">Riwayat percobaan</span><span class="pf-v pf-cnt" data-no-i18n>' + rows.length + '</span></summary><div class="pf-list">' + box + '</div><p class="pf-note">Hanya jumlah benar dan persentase. Bukan skor resmi.</p></details>';
+      pfRiwHtml = '';   /* riwayat per paket kini tampil di daftar paket Simulasi, bukan di Profil */
       pfRiwApply();
       document.getElementById('pf-kata-sec').hidden = false;
       pfProgres();   /* simulasi yang sudah dikerjakan ikut masuk hitungan cincin */
