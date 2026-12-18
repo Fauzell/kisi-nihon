@@ -963,6 +963,8 @@ body.ovl-open{overflow:hidden}
 #pf-kata-top{margin-left:auto}
 .pf-det[open]>summary::after{transform:rotate(-135deg)}
 .pf-cnt{margin-left:auto;padding-left:var(--s-3);font:700 var(--t-sm) var(--f-body);color:var(--muted)}
+.pf-ring{transition:transform .2s ease-out}
+.pf-ring.on{transform:scale(1.12)}
 /* Riwayat pembayaran: baris transaksi yang dilipat (progressive disclosure) */
 .pf-ro-d>summary{cursor:pointer;list-style:none}
 .pf-ro-d>summary::-webkit-details-marker{display:none}
@@ -2544,6 +2546,7 @@ body.ovl-open{overflow:hidden}
       return '<div class="pf-row pf-ro"><span class="pf-k">' + esc(c.k) + '</span><span class="pf-v" data-no-i18n>' + Math.round(c.v * 100) + '%</span></div>';
     }).join('');
     box.innerHTML = baris + '<div class="pf-row pf-ro"><span class="pf-k"><b>Total</b></span><span class="pf-v" data-no-i18n><b>' + x.p + '%</b></span></div>';
+    document.querySelectorAll('#pf-kata a[data-pf-md]').forEach(function(r){ r.classList.toggle('on', r.getAttribute('data-pf-md') === b); });
     box.hidden = false;
     box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }
