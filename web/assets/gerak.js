@@ -229,6 +229,14 @@
     gsap.to('.hero .genko-col', { y: -140, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
   }
 
+  /* reveal daftar fitur landing (#fitur .toc): baris masuk berurutan saat terlihat, sekali saja */
+  if (landing && landing.querySelector('.toc > li')){
+    ScrollTrigger.batch(landing.querySelectorAll('.toc > li'), {
+      start: 'top 88%', once: true,
+      onEnter: function(b){ gsap.from(b, { autoAlpha: 0, y: 18, duration: 0.5, ease: EASE, stagger: 0.08, clearProps: 'all' }); }
+    });
+  }
+
   /* ---------- Lenis: scroll halus untuk mouse/trackpad ---------- */
   if (!window.Lenis) return;
   var lenis = null;
