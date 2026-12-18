@@ -2548,7 +2548,7 @@ body.ovl-open{overflow:hidden}
     var baris = x.rin.map(function(c){
       return '<div class="pf-row pf-ro"><span class="pf-k">' + esc(c.k) + '</span><span class="pf-v" data-no-i18n>' + Math.round(c.v * 100) + '%</span></div>';
     }).join('');
-    box.innerHTML = '<p class="pf-rinci-judul">Progres ' + esc(pgNamaBidang(b)) + ': ' + x.p + '%</p>' + baris;
+    box.innerHTML = baris;
     document.querySelectorAll('#pf-kata a[data-pf-md]').forEach(function(r){ r.classList.toggle('on', r.getAttribute('data-pf-md') === b); });
     /* rincian muncul di bawah baris cincin yang diketuk (lebar penuh di grid) */
     var cincinList = Array.prototype.slice.call(document.querySelectorAll('#pf-kata .pf-rings > .pf-ring'));
