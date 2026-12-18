@@ -310,11 +310,8 @@ footer{background:var(--kisi) var(--dark)}
 /* ---------- Beranda (setelah daftar) ---------- */
 /* Background bergerak halus & terus-menerus (permintaan pemilik), ringan (gradient-position saja,
    bukan filter/box-shadow), berhenti otomatis kalau prefers-reduced-motion. */
-.hero2{position:relative;overflow:hidden;padding:12px;border-radius:var(--r-3);background:linear-gradient(120deg,var(--dark) 0%,#241f1b 45%,var(--dark) 100%);background-size:220% 220%;animation:hero2Bg 10s ease-in-out infinite;border:1px solid var(--dark-edge);display:flex;flex-direction:column;gap:8px}
-.hero2::before{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:var(--red);opacity:.22;animation:hero2Glow 10s ease-in-out infinite}
-@keyframes hero2Bg{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
-@keyframes hero2Glow{0%,100%{transform:scale(1) translate(0,0)}50%{transform:scale(1.15) translate(-8px,8px)}}
-@media (prefers-reduced-motion: reduce){.hero2,.hero2::before{animation:none}}
+.hero2{position:relative;overflow:hidden;padding:12px;border-radius:var(--r-3);background:linear-gradient(120deg,var(--dark) 0%,#241f1b 45%,var(--dark) 100%);border:1px solid var(--dark-edge);display:flex;flex-direction:column;gap:8px}
+.hero2::before{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:var(--red);opacity:.22}
 .tile{position:relative;font:inherit;text-align:left;cursor:pointer;border:0;width:100%}
 .tile-main{min-height:68px;padding:var(--s-3);border-radius:var(--r-2);background:var(--red);color:var(--on-red);display:flex;align-items:center;gap:var(--s-3)}
 .tile-main:hover{background:var(--red-hover)}
