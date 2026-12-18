@@ -166,17 +166,17 @@ window.kisiSesi = (function(){
 
 /* tab aktif floating pill (HP): satu bulatan yang bergeser ke tab yang aktif; reduced motion dilayani CSS */
 (function(){
-  function geser(){
-    var bar = document.querySelector('.tabbar .in'); if (!bar) return;
-    var ind = bar.querySelector('.tab-ind'), a = bar.querySelector('.tab[aria-current="page"]');
-    if (!ind){ ind = document.createElement('span'); ind.className = 'tab-ind'; ind.setAttribute('aria-hidden', 'true'); bar.insertBefore(ind, bar.firstChild); }
-    if (!a){ ind.style.opacity = '0'; return; }
-    var awal = !ind.dataset.siap; ind.dataset.siap = '1';
-    if (awal) ind.style.transition = 'none';
-    ind.style.opacity = '1';
-    ind.style.transform = 'translateX(' + (a.offsetLeft + (a.offsetWidth - ind.offsetWidth) / 2) + 'px)';
-    if (awal){ void ind.offsetWidth; ind.style.transition = ''; }
+  function geserSatu(bar){
+    var ind = bar.querySelector(".tab-ind"), a = bar.querySelector(".tab[aria-current=\"page\"]");
+    if (!ind){ ind = document.createElement("span"); ind.className = "tab-ind"; ind.setAttribute("aria-hidden", "true"); bar.insertBefore(ind, bar.firstChild); }
+    if (!a){ ind.style.opacity = "0"; return; }
+    var awal = !ind.dataset.siap; ind.dataset.siap = "1";
+    if (awal) ind.style.transition = "none";
+    ind.style.opacity = "1";
+    ind.style.transform = "translateX(" + (a.offsetLeft + (a.offsetWidth - ind.offsetWidth) / 2) + "px)";
+    if (awal){ void ind.offsetWidth; ind.style.transition = ""; }
   }
+  function geser(){ document.querySelectorAll(".tabbar .in").forEach(geserSatu); }
   document.addEventListener('DOMContentLoaded', geser);
   window.addEventListener('load', geser);
   window.addEventListener('resize', geser);
