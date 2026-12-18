@@ -966,6 +966,7 @@ body.ovl-open{overflow:hidden}
 .pf-riw-skor{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;min-width:88px}
 .pf-tren{display:grid;gap:var(--s-2);padding:var(--s-3) var(--s-4)}
 .pf-tren-h{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s-3)}
+.pf-tren-kalimat{margin:0;font:600 var(--t-base)/1.5 var(--f-body);color:var(--ink)}
 /* Riwayat pembayaran: baris transaksi yang dilipat (progressive disclosure) */
 .pf-ro-d>summary{cursor:pointer;list-style:none}
 .pf-ro-d>summary::-webkit-details-marker{display:none}
@@ -2567,15 +2568,15 @@ body.ovl-open{overflow:hidden}
       var pct = function(r){ return Math.round(r.benar / r.total * 100); };
       var tgl = function(r){ return new Date(r.selesai).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }); };
       var akhir = rows[0], p = pct(akhir);
-      var status = p >= 80 ? 'Sudah 80% atau lebih. Coba paket lain.' : 'Belum 80%. Ulangi simulasi untuk menaikkan skor.';
-      var daftar = rows.slice(0, 5).map(function(r){
-        return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + esc(tgl(r)) + '</span></span><span class="pf-v pf-riw-skor"><span data-no-i18n>' + r.benar + '/' + r.total + ' · ' + pct(r) + '%</span></span></div>';
+      var status = p >= 80 ? 'Sudah di atas 80%. Coba paket lain.' : 'Masih di bawah 80%. Ulangi simulasi ini untuk menaikkan nilai.';
+      var daftar = rows.slice(1, 6).map(function(r){
+        return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + esc(tgl(r)) + '</span></span><span class="pf-v"><span data-no-i18n>' + r.benar + ' dari ' + r.total + ' benar (' + pct(r) + '%)</span></span></div>';
       }).join('');
       pfRiwHtml = '<div class="pf-tren" id="pf-riw-det">'
-        + '<div class="pf-tren-h"><span class="pf-k">Hasil terakhir</span><span class="pf-v pf-riw-skor" data-no-i18n>' + akhir.benar + '/' + akhir.total + ' benar · ' + p + '%</span></div>'
+        + '<p class="pf-tren-kalimat"><span data-no-i18n>Simulasi terakhir: ' + akhir.benar + ' dari ' + akhir.total + ' soal benar (' + p + '%).</span></p>'
         + '<p class="pf-note">' + esc(status) + '</p>'
-        + '<details class="pf-det"><summary class="pf-row"><span class="pf-k">Lihat semua riwayat</span><span class="pf-v pf-cnt" data-no-i18n>' + rows.length + '</span></summary><div class="pf-list">' + daftar + '</div></details>'
-        + '<p class="pf-note">Hanya jumlah benar dan persentase. Bukan skor resmi.</p></div>';
+        + (daftar ? '<details class="pf-det"><summary class="pf-row"><span class="pf-k">Simulasi sebelumnya</span><span class="pf-v pf-cnt" data-no-i18n>' + (rows.length - 1) + '</span></summary><div class="pf-list">' + daftar + '</div></details>' : '')
+        + '<p class="pf-note">Ini latihan, bukan nilai ujian resmi.</p></div>';
       pfRiwApply();
       document.getElementById('pf-kata-sec').hidden = false;
       pfProgres();   /* simulasi yang sudah dikerjakan ikut masuk hitungan cincin */
