@@ -963,10 +963,6 @@ body.ovl-open{overflow:hidden}
 #pf-kata-top{margin-left:auto}
 .pf-det[open]>summary::after{transform:rotate(-135deg)}
 .pf-cnt{margin-left:auto;padding-left:var(--s-3);font:700 var(--t-sm) var(--f-body);color:var(--muted)}
-.pf-riw-skor{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;min-width:88px}
-.pf-tren{display:grid;gap:var(--s-2);padding:var(--s-3) var(--s-4)}
-.pf-tren-h{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s-3)}
-.pf-tren-kalimat{margin:0;font:600 var(--t-base)/1.5 var(--f-body);color:var(--ink)}
 /* Riwayat pembayaran: baris transaksi yang dilipat (progressive disclosure) */
 .pf-ro-d>summary{cursor:pointer;list-style:none}
 .pf-ro-d>summary::-webkit-details-marker{display:none}
@@ -978,6 +974,8 @@ body.ovl-open{overflow:hidden}
 /* catatan "Bukan skor resmi" di dalam Progres belajar: beri jarak ke tepi kartu (dulu menempel di garis bawah) */
 .pf-prog .pf-det>.pf-note{padding:var(--s-3) var(--s-4)}
 .pf-prog .pf-det[open]>summary{border-bottom:1px solid var(--line)}
+.pf-cara{display:grid;gap:var(--s-2);padding:var(--s-3) var(--s-4)}
+.pf-cara p{margin:0;font-size:var(--t-sm);line-height:1.5;color:var(--ink)}
 .pf-isi{display:block;margin-top:var(--s-1);font-size:var(--t-xs);font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
 .pf-bar{display:block;height:6px;margin-top:var(--s-2);border-radius:var(--r-pill);background:var(--line);overflow:hidden}
 .pf-bar i{display:block;height:100%;background:var(--good)}
@@ -2539,7 +2537,8 @@ body.ovl-open{overflow:hidden}
       KD.json('x/data/index.json').then(function(a){ pfSimIdx = Array.isArray(a) ? a : []; pfProgres(); }, function(){ pfSimIdx = []; });
     }
     sec.hidden = !(g.dilatih || g.md.length || g.muat || pfRiwHtml);
-    document.getElementById('pf-kata').innerHTML = '<div class="pf-rings">' + ring.join('') + '</div>';
+    var cara = ring.length ? '<details class="pf-det pf-cara-det"><summary class="pf-row"><span class="pf-k" data-no-i18n>Cara menghitung persen</span></summary><div class="pf-cara">' + '<p data-no-i18n><b>Kosakata N5 dan N4:</b> kata yang sudah kamu jawab benar 3 kali, dibagi semua kata di level itu.</p>' + '<p data-no-i18n><b>JFT-Basic A2 dan bidang SSW:</b> rata-rata dari bab yang sudah dibuka, kuis bab yang selesai, kosakata bidang yang sudah hafal, dan paket simulasi yang pernah dikerjakan (Demo tidak dihitung).</p>' + '<p class="pf-note" data-no-i18n>Persen ini menunjukkan seberapa banyak materi yang sudah kamu latih. Bukan nilai ujian.</p></div></details>' : '';
+    document.getElementById('pf-kata').innerHTML = '<div class="pf-rings">' + ring.join('') + '</div>' + cara;
     pfRiwApply();
     /* lencana di judul: total yang sudah dicapai, dengan satuannya (dulu persen tertinggi tanpa keterangan) */
     var top = document.getElementById('pf-kata-top'), r = pgRingkas(g, T).split(' · ')[0];   /* satu bagian saja supaya muat di HP */
@@ -3504,7 +3503,7 @@ body.ovl-open{overflow:hidden}
   /* Modul per bidang: [file data, nama variabel global] (tools/modul-pilot.mjs) dan judul halaman [Indonesia, sub]. */
   var MD_FILES = { 'JFT': ['assets/kosakata-modul-jft.js', 'VK_MODUL_JFT'], '介護': ['assets/kosakata-modul-kaigo.js', 'VK_MODUL_KAIGO'] };
   /* jumlah bab tiap modul (dipakai Profil untuk persen); build gagal bila tidak sama dengan data */
-  var MD_JUMLAH = { 'JFT': 26, '介護': 1 };
+  var MD_JUMLAH = { 'JFT': 26, '介護': 23 };
   var MD_JUDUL = { 'JFT': ['JFT-Basic A2', '日本語'], '介護': ['Perawatan Lansia', '身体・食事・入浴・介護'] };
   function mdData1(k){ return MD_FILES[k] ? window[MD_FILES[k][1]] : null; }
   var vkDataState = 0, vkDataWait = [];
