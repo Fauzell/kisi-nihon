@@ -39,8 +39,15 @@ function streakCatat(){
  try{localStorage.setItem("kisi-streak",JSON.stringify(s))}catch(e){}
  if(window.kisiAkun&&!window.KISI_PROTOTIPE)kisiAkun.simpanStreak()
 }
+let RIW_LAST=null;   /* paket -> hasil terakhir (dari riwayat_sim), dimuat sekali */
+function riwLoad(f){
+ if(RIW_LAST||!window.kisiAkun||window.KISI_PROTOTIPE||!kisiAkun.punyaToken()||typeof kisiAkun.riwayat!=="function")return;
+ RIW_LAST={};
+ kisiAkun.riwayat().then(rows=>{RIW_LAST={};(rows||[]).forEach(r=>{if(!RIW_LAST[r.paket])RIW_LAST[r.paket]=r});if(!cur)home(f)}).catch(()=>{});
+}
 function home(f=""){
  clearInterval(S.tid);app.className="";
+ riwLoad(f);
  app.innerHTML=`<div class="page-title"><span class="kicker">${BID?`SSW · <span lang="ja">${BN[1]}</span>`:`JFT-Basic A2 · <span lang="ja">模擬試験</span>`}</span>${BID?`<h1>Latihan ujian SSW ${BN[0]}</h1><p>Soal latihan orisinal · pembahasan bahasa Indonesia</p>`:DEMO?`<h1>Demo Simulasi JFT</h1><p>Versi singkat dengan sistem yang sama: 4 sesi · 15 menit · pembahasan dan terjemahan Indonesia</p>`:`<h1>Simulasi JFT-Basic A2</h1><p>4 sesi · 60 menit · pembahasan dan terjemahan Indonesia</p>`}</div>${(()=>{const v=loadSave(),e=v&&P.find(x=>x.n===v.p);return e&&e.demo&&DEMO?`<div class="rsm"><b>Simulasi ${v.p} belum selesai</b><small>Sesi ${v.x+1} · soal ${v.c+1}</small><div class="cb"><button class="btn" id="rs">Lanjutkan</button><button class="btn ghost" id="rd">Hapus</button></div></div>`:""})()}${BID&&P.some(p=>p.bidang===BID&&p.bahasa)?`<div class="bhs" role="group" aria-label="Bahasa soal"><button type="button" data-b="id" aria-pressed="${BHS==="id"}">Indonesia</button><button type="button" data-b="ja" aria-pressed="${BHS==="ja"}"><span lang="ja">日本語</span></button></div>`:""}${SEG[BID]?`<div class="bhs bgn" role="group" aria-label="Bagian latihan">${SEG[BID].map(([k,t])=>`<button type="button" data-g="${k}" aria-pressed="${BG===k}">${t}</button>`).join("")}</div>`:""}<h2 class="section-title">Pilih paket soal</h2><input id="s" aria-label="Cari nama paket" placeholder="Cari nama paket..." value="${f}"><div class="grid"></div>`;
  const g=app.querySelector(".grid");
  if(SEG[BID])app.querySelectorAll(".bgn button").forEach(x=>x.onclick=()=>{BG=x.dataset.g;try{localStorage.setItem("kisi-sim-bagian",BG)}catch(e){}home(f)});
@@ -50,7 +57,8 @@ function home(f=""){
   /* Simulasi lengkap berbayar (seperti SSW): paket tampil terkunci tapi bisa diklik. Yang gratis hanya Demo,
      untuk pengguna yang belum membeli akses atau paket apa pun. Cek pembeli dilakukan di server (Tahap 2). */
   const n=p.on?p.jumlah:0,paid=!p.demo&&!p.gratis&&!OWN().includes(p.bidang?"ssw:"+p.bidang:"jft"),b=document.createElement("button");b.className="pk"+(paid&&n?" locked":"");b.disabled=!n;
-  b.innerHTML=`<span class="tag">${p.demo?"DEMO":p.bidang?"SSW":"JFT"}</span><b>${p.n}</b><small>${n?(p.demo||p.gratis||(p.bidang&&!paid)?n+" soal · "+MENIT(p)+" menit"+(p.gratis?" · Uji coba":""):n+" soal · Berbayar"):"Segera hadir"}</small>`;
+  const lr=RIW_LAST&&RIW_LAST[p.n]&&RIW_LAST[p.n].total?RIW_LAST[p.n]:null,st=!n?"":lr?`Hasil terakhir: ${lr.benar} dari ${lr.total} benar · ${Math.round(lr.benar/lr.total*100)>=80?"sudah 80%":"masih latihan"}`:(RIW_LAST?"Belum dicoba":"");
+  b.innerHTML=`<span class="tag">${p.demo?"DEMO":p.bidang?"SSW":"JFT"}</span><b>${p.n}</b><small>${n?(p.demo||p.gratis||(p.bidang&&!paid)?n+" soal · "+MENIT(p)+" menit"+(p.gratis?" · Uji coba":""):n+" soal · Berbayar"):"Segera hadir"}</small>${st?`<small class="pk-st">${st}</small>`:""}`;
   b.onclick=()=>paid?locked(p):go(p);g.append(b)});
  if(SEG[BID]&&!g.children.length){const si=document.getElementById("s"),ht=app.querySelector("h2.section-title");if(si)si.remove();if(ht)ht.remove();g.insertAdjacentHTML("beforebegin",BG==="listening"?`<div class="rsm" role="status"><b>Soal listening segera hadir</b><small>Menunggu audio.</small></div>`:`<div class="rsm" role="status"><b>Paket segera hadir</b><small>Soal ${BG} menyusul.</small></div>`);g.remove();return}
  const rs=document.getElementById("rs");if(rs){rs.onclick=resume;document.getElementById("rd").onclick=()=>{clearSave();home()}}
