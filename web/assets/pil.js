@@ -9,7 +9,11 @@
   }
 
   /* pill masuk dari bawah saat halaman aplikasi dibuka */
-  gsap.from('.tabbar .in', { y: 60, opacity: 0, duration: 0.6, ease: 'back.out(1.4)', clearProps: 'transform,opacity' });
+  /* animasi pada .tabbar (kapsul berlatar), xPercent -50 menjaga pemusatan dari CSS */
+  /* hanya HP: di layar lebar .tabbar adalah menu samping, tanpa translate */
+  if (window.matchMedia('(max-width:1023px)').matches) {
+    gsap.fromTo('.tabbar', { y: 90, opacity: 0, xPercent: -50 }, { y: 0, opacity: 1, xPercent: -50, duration: 0.6, ease: 'back.out(1.4)', clearProps: 'opacity' });
+  }
 
   /* ikon tab aktif memantul setiap kali pilihan berganti */
   new MutationObserver(function (recs) {

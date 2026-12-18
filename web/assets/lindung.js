@@ -141,6 +141,14 @@ window.kisiFlip = function(btn, ganti){
   var root = document.documentElement;
   ganti();
   if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  /* dengan GSAP (pil.js ikut dimuat): ikon yang tampil berputar masuk lewat GSAP */
+  if (window.gsap && btn && btn.querySelectorAll) {
+    var tampil = Array.prototype.filter.call(btn.querySelectorAll('svg'), function(s){ return getComputedStyle(s).display !== 'none'; });
+    if (tampil.length) {
+      gsap.fromTo(tampil, { rotation: -120, scale: 0.3, opacity: 0 }, { rotation: 0, scale: 1, opacity: 1, duration: 0.45, ease: 'back.out(1.4)', overwrite: true, clearProps: 'transform,opacity' });
+      return;
+    }
+  }
   root.classList.add('th-go');
   clearTimeout(window.kisiFlip._t);
   window.kisiFlip._t = setTimeout(function(){ root.classList.remove('th-go'); }, 500);
