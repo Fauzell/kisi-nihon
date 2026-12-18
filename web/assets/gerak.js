@@ -223,6 +223,11 @@
     });
   }
 
+  /* ---------- parallax hero: teks hero bergeser lebih lambat dari scroll (hanya saat tidak reduced motion) ---------- */
+  if (heroVisible && document.querySelector('.hero-copy')){
+    gsap.to('.hero-copy', { y: -40, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+  }
+
   /* ---------- Lenis: scroll halus untuk mouse/trackpad ---------- */
   if (!window.Lenis) return;
   var lenis = null;
