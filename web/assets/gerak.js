@@ -223,12 +223,6 @@
     });
   }
 
-  /* ---------- parallax hero: teks hero bergeser lebih lambat dari scroll (hanya saat tidak reduced motion) ---------- */
-  /* parallax sungguhan: kolom genkō bergerak lebih cepat dari isi hero (yang diam), sehingga terlihat beda kecepatan */
-  if (heroVisible && document.querySelector('.hero .genko-col')){
-    gsap.to('.hero .genko-col', { y: -140, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-  }
-
   /* reveal daftar fitur landing (#fitur .toc): baris masuk berurutan saat terlihat, sekali saja */
   if (landing && landing.querySelector('.toc > li')){
     ScrollTrigger.batch(landing.querySelectorAll('.toc > li'), {
