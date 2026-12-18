@@ -47,7 +47,7 @@ export default [
  ],
   poin:['Kosakata tubuh dan posisi dipakai saat menjelaskan keluhan dan saat membantu pengguna berpindah.','Posisi dasar: telentang, miring, tengkurap, duduk, dan berdiri.'],
   sit:{tanya:'Pengguna mengeluh nyeri di lengan. Kata Jepang untuk lengan dan siku?', jawab:'Lengan (うで, ude) dan siku (ひじ, hiji).', alasan:'Keduanya ada di tabel tubuh buku teks.'},
-  cek:[['腹 (はら) berarti perut.',true,'Benar, sesuai tabel tubuh.'],['手首 (てくび) berarti telapak tangan.',false,'手首 berarti pergelangan tangan. Telapak tangan adalah 手のひら.'],['仰臥位 (ぎょうがい) berarti posisi tengkurap.',false,'Tengkurap adalah 腹臥位 (ふくがい).']],
+  cek:[["腹 (はら) berarti perut.",true,"Benar, sesuai tabel tubuh."],["手首 (てくび) berarti telapak tangan.",false,"手首 berarti pergelangan tangan. Telapak tangan adalah 手のひら."],["仰臥位 (ぎょうがい) berarti posisi tengkurap.",false,"Tengkurap adalah 腹臥位 (ふくがい)."]],
   ringkas:['Nama bagian tubuh dan posisi dasar dalam bahasa Jepang.','Pergelangan tangan 手首, telapak 手のひら, pergelangan kaki 足首.','Telentang 仰臥位, miring 側臥位, tengkurap 腹臥位.'] },
 { k:'D8', j:'Kosakata penyakit dan gejala', t:'Kamu bisa menyebut nama penyakit dan gejala umum dalam bahasa Jepang.', kata:[
   ['疥癬','かいせん','skabies','疥癬','疥癬がかゆいです|skabies, gatal','疥癬'],
@@ -85,7 +85,7 @@ export default [
  ],
   poin:['Gejala ditanyakan dengan 症状 atau 痛い, 苦しい, 吐き気.','Penyakit lazim pada lansia: 認知症, 高血圧症, 肺炎, 脱水, 熱中症.'],
   sit:{tanya:'Pengguna berkata 吐き気がします. Apa artinya?', jawab:'Mual.', alasan:'吐き気 (はきけ) berarti mual, sesuai tabel gejala.'},
-  cek:[['認知症 (にんちしょう) berarti demensia.',true,'Benar, sesuai tabel penyakit.'],['脱水 (だっすい) berarti diare.',false,'脱水 berarti dehidrasi. Diare adalah 下痢 (げり).'],['発熱 (はつねつ) berarti demam.',true,'Benar.']],
+  cek:[["認知症 (にんちしょう) berarti demensia.",true,"Benar, sesuai tabel penyakit."],["脱水 (だっすい) berarti diare.",false,"脱水 berarti dehidrasi. Diare adalah 下痢 (げり)."],["発熱 (はつねつ) berarti demam.",true,"Benar."]],
   ringkas:['Penyakit: 認知症 demensia, 肺炎 pneumonia, 脱水 dehidrasi.','Gejala: 痛い sakit, 吐き気 mual, 下痢 diare, 発熱 demam.','Istilah lain: 褥瘡 dekubitus, 拘縮 kontraktur.'] },
 { k:'D9', j:'Kosakata berpindah dan perawatan', t:'Kamu bisa menyebut alat bantu dan istilah berpindah dalam bahasa Jepang.', kata:[
   ['移乗','いじょう','beralih (pindah ke kursi, dll.)','移乗','車いすへ移乗します|pindah ke kursi roda','移乗'],
@@ -115,6 +115,6 @@ export default [
  ],
   poin:['Alat bantu berpindah: 車いす, 歩行器, 白杖, 手すり, 移動用リフト.','Istilah tindakan: 移乗 pindah, 体位変換 mengubah posisi, 離床 beranjak dari tempat tidur.'],
   sit:{tanya:'Pengguna mau turun dari tempat tidur. Istilah Jepangnya?', jawab:'離床 (りしょう).', alasan:'離床 berarti beranjak dari tempat tidur, sesuai tabel buku.'},
-  cek:[["Soal P.209 (Dialog I): Pak Sato berlatih berjalan sambil berpegangan pada 手すり.",true,"Jawaban ❸ sesuai dialog. Pak Sato memilih berpegangan pada susuran, bukan tongkat."],["Soal P.209 (Dialog I): Pak Sato berlatih berjalan dengan 杖.",false,"Pak Sato bilang akan berjalan berpegangan pada 手すり hari ini."],["Soal P.210 (Dialog II): Tn. Suzuki bangun sendiri dari tempat tidur.",true,"Jawaban ❶. Ia bangun perlahan."],["Soal P.210 (Dialog II): Tn. Suzuki pergi ke toilet sendirian.",false,"Staf mengajak: 一緒に行きましょう. Jadi tidak sendirian."],["Soal P.211 (Dialog III): Pak Sato jalan-jalan ke taman setelah makan siang.",true,"Jawaban ❶ sesuai dialog."],["Soal P.211 (Dialog III): Pak Sato duduk di シルバーカー saat berangkat ke taman.",false,"Ia baru akan duduk kalau lelah. Belum duduk saat berangkat."],['車いす (くるまいす) berarti kursi roda.',true,'Benar.'],['杖 (つえ) berarti tongkat putih.',false,'Tongkat putih adalah 白杖. 杖 berarti tongkat.'],['寝返り (ねがえり) berarti membalik badan saat tidur.',true,'Benar.']],
+  cek:[["車いす (くるまいす) berarti kursi roda.",true,"Benar."],["杖 (つえ) berarti tongkat putih.",false,"Tongkat putih adalah 白杖. 杖 berarti tongkat."],["寝返り (ねがえり) berarti membalik badan saat tidur.",true,"Benar."]],
   ringkas:['Alat bantu: 車いす kursi roda, 歩行器 alat bantu jalan, 杖 tongkat.','Tindakan: 移乗 pindah, 離床 beranjak dari tempat tidur.','Kata lain: 声かけ sapaan, 誘導 panduan.'] }
 ];

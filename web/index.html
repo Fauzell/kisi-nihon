@@ -963,11 +963,6 @@ body.ovl-open{overflow:hidden}
 #pf-kata-top{margin-left:auto}
 .pf-det[open]>summary::after{transform:rotate(-135deg)}
 .pf-cnt{margin-left:auto;padding-left:var(--s-3);font:700 var(--t-sm) var(--f-body);color:var(--muted)}
-.pf-ring{transition:transform .2s ease-out}
-.pf-ring.on{transform:scale(1.12)}
-.pf-rinci-head{display:flex;justify-content:center;padding:var(--s-4) 0 var(--s-2)}
-.pf-rinci-head .pf-ring-g{width:128px;height:128px}
-.pf-rinci-head .pf-ring-g b{font-size:var(--t-lg,18px)}
 /* Riwayat pembayaran: baris transaksi yang dilipat (progressive disclosure) */
 .pf-ro-d>summary{cursor:pointer;list-style:none}
 .pf-ro-d>summary::-webkit-details-marker{display:none}
@@ -2488,27 +2483,20 @@ body.ovl-open{overflow:hidden}
       if (m[h] && m[h][0] >= VK_KUASAI) t.dk++;
     });
     Object.keys(m).forEach(function(k){ if ((idx[k] === 5 || idx[k] === 4) && m[k][0] >= VK_KUASAI) dk[idx[k]]++; });
-    var daftarB = Object.keys(MD_JUMLAH);
-    Object.keys(AK_BIDANG).forEach(function(k){ var bb = AK_BIDANG[k]; if (daftarB.indexOf(bb) < 0) daftarB.push(bb); });
-    daftarB.forEach(function(b){
-      var jml = MD_JUMLAH[b] || 0, sl = mdSelesai(b);
+    Object.keys(MD_JUMLAH).forEach(function(b){
+      var jml = MD_JUMLAH[b], sl = mdSelesai(b);
       var milik = Object.keys(AK_BIDANG).filter(function(x){ return AK_BIDANG[x] === b && own.indexOf(x) >= 0; }).length;
       if (!milik) return;   /* hanya paket yang dimiliki akun; bab yang pernah dibuka tanpa paket tidak ditampilkan */
       if (b !== 'JFT' && vkDataState !== 2){ muat = true; return; }   /* kata bidang SSW belum dimuat: tunggu supaya angka tidak salah */
       var n = Math.min(sl.n, jml); bab += n;
       /* progres gabungan, bobot sama: baca bab, kuis bab, kosakata bidang, simulasi bidang (komponen tanpa data dilewati) */
+      var komp = [Math.min(sl.dibuka, jml) / jml, n / jml];
       var kv = b === 'JFT' ? (tal[5] && tal[4] ? { tot: tal[5].tot + tal[4].tot, dk: tal[5].dk + tal[4].dk } : null) : tal[b];
+      if (kv && kv.tot) komp.push(kv.dk / kv.tot);
       var sm = pgSim(b === 'JFT' ? 'jft' : (vkKode(b) || '').slice(4));
-      /* bobot tiap bagian (persen dari total); bagian tanpa data dilewati, bobot sisanya dinormalisasi */
-      /* latihan soal per bab adalah bagian dari modul: modul = rata-rata bab yang dibuka dan latihan yang selesai */
-      var dib = Math.min(sl.dibuka, jml);
-      var rin = jml ? [{ k: 'Modul', w: 1, v: (dib / jml + n / jml) / 2, t: dib + ' dari ' + jml + ' bab dibuka, ' + n + ' latihan selesai' }] : [];
-      if (kv && kv.tot) rin.push({ k: 'Kosakata', w: 1, v: kv.dk / kv.tot, t: kv.dk + ' dari ' + kv.tot + ' kata hafal' });
-      if (sm) rin.push({ k: 'Simulasi', w: 1, v: sm.n / sm.tot, t: sm.n + ' dari ' + sm.tot + ' paket dikerjakan' });
-      var wt = rin.reduce(function(x, c){ return x + c.w; }, 0);
-      if (!wt) return;
-      var p = Math.round(rin.reduce(function(x, c){ return x + c.w * c.v; }, 0) / wt * 100);
-      mods.push({ b: b, n: n, jml: jml, p: Math.min(100, p), rin: rin, wt: wt });
+      if (sm) komp.push(sm.n / sm.tot);
+      var p = Math.round(komp.reduce(function(a, c){ return a + c; }, 0) / komp.length * 100);
+      mods.push({ b: b, n: n, jml: jml, p: Math.min(100, p) });
     });
     return { dilatih: Object.keys(m).length, tot: tot, dk: dk, kata: dk[5] + dk[4], md: mods, muat: muat, lain: Object.keys(MD_JUMLAH).length - mods.length, bab: bab };
   }
@@ -2519,8 +2507,6 @@ body.ovl-open{overflow:hidden}
     if (g.bab) a.push(T(g.bab + ' bab selesai'));
     return a.join(' · ');
   }
-  var SSW_ID = { '航空': 'Penerbangan', '自動車整備': 'Perawatan Mobil', '畜産': 'Peternakan', '宿泊': 'Akomodasi', '農業': 'Pertanian', '飲食料品製造業': 'Pengolahan Makanan', '自動車運送業': 'Angkutan Truk', '介護': 'Perawatan Lansia', '工業製品製造業': 'Manufaktur' };
-  function pgNamaBidang(b){ return b === 'JFT' ? MD_JUDUL[b][0] : 'SSW ' + (SSW_ID[b] || b); }
   /* urutan: Kosakata N4, N5, JFT A2, lalu bidang SSW dari yang paling dikuasai */
   function pgPct(a, b){ return b ? Math.min(100, Math.round(a / b * 100)) : 0; }
   /* cincin progres: persen di tengah, nama di bawah; ketuk untuk lanjut belajar */
@@ -2536,31 +2522,10 @@ body.ovl-open{overflow:hidden}
     });
     var md = g.md.slice().sort(function(a, b){ return (a.b === 'JFT' ? -1 : 0) - (b.b === 'JFT' ? -1 : 0) || b.p - a.p; });
     md.forEach(function(x){
-      var nama = pgNamaBidang(x.b);
+      var nama = x.b === 'JFT' ? MD_JUDUL[x.b][0] : x.b;
       ring.push(cincin('#mg', ' data-pf-md="' + esc(x.b) + '"', nama, x.p));
     });
     return ring;
-  }
-  /* rincian satu bidang: hanya nama bagian dan persennya, lalu total */
-  function pfRinci(b, g){
-    var box = document.getElementById('pf-rinci'), x = g.md.filter(function(m){ return m.b === b; })[0];
-    if (!box || !x) return;
-    var baris = x.rin.map(function(c){
-      return '<div class="pf-row pf-ro"><span class="pf-k">' + esc(c.k) + '</span><span class="pf-v" data-no-i18n>' + Math.round(c.v * 100) + '%</span></div>';
-    }).join('');
-    box.innerHTML = '<div class="pf-rinci-head">' + pgCincin(null, '', pgNamaBidang(b), x.p) + '</div>' + baris;
-    document.querySelectorAll('#pf-kata a[data-pf-md]').forEach(function(r){ r.classList.toggle('on', r.getAttribute('data-pf-md') === b); });
-    /* rincian muncul di bawah baris cincin yang diketuk (lebar penuh di grid) */
-    var cincinList = Array.prototype.slice.call(document.querySelectorAll('#pf-kata .pf-rings > .pf-ring'));
-    var idx = -1;
-    cincinList.forEach(function(r, i){ if (r.getAttribute('data-pf-md') === b) idx = i; });
-    if (idx >= 0){
-      var akhirBaris = Math.min(Math.floor(idx / 4) * 4 + 3, cincinList.length - 1);
-      box.style.gridColumn = '1 / -1';
-      cincinList[akhirBaris].after(box);
-    }
-    box.hidden = false;
-    box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }
   function pfProgres(){
     var sec = document.getElementById('pf-kata-sec'), T = function(x){ return window.KN ? KN.t(x) : x; }, g = pgHitung();
@@ -2572,9 +2537,8 @@ body.ovl-open{overflow:hidden}
       KD.json('x/data/index.json').then(function(a){ pfSimIdx = Array.isArray(a) ? a : []; pfProgres(); }, function(){ pfSimIdx = []; });
     }
     sec.hidden = !(g.dilatih || g.md.length || g.muat || pfRiwHtml);
-    document.getElementById('pf-kata').innerHTML = '<div class="pf-rings">' + ring.join('') + '<div id="pf-rinci" class="pf-list pf-rinci" hidden></div></div>';
+    document.getElementById('pf-kata').innerHTML = '<div class="pf-rings">' + ring.join('') + '</div>';
     pfRiwApply();
-    document.querySelectorAll('#pf-kata a[data-pf-md]').forEach(function(a){ a.onclick = function(e){ e.preventDefault(); pfRinci(a.getAttribute('data-pf-md'), g); }; });
     /* lencana di judul: total yang sudah dicapai, dengan satuannya (dulu persen tertinggi tanpa keterangan) */
     var top = document.getElementById('pf-kata-top'), r = pgRingkas(g, T).split(' · ')[0];   /* satu bagian saja supaya muat di HP */
     top.hidden = !r; top.textContent = r;
@@ -2599,7 +2563,13 @@ body.ovl-open{overflow:hidden}
     kisiAkun.riwayat().then(function(rows){
       pfSimRows = rows || [];
       if (!rows || !rows.length){ pfRiwHtml = ''; return; }
-      pfRiwHtml = '';   /* riwayat per paket kini tampil di daftar paket Simulasi, bukan di Profil */
+      var box = rows.map(function(r){
+        var tgl = new Date(r.selesai).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
+        var mnt = Math.max(1, Math.round(r.detik / 60));
+        return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + esc(r.paket) + '</span><small data-no-i18n>' + esc(tgl + ' · ' + mnt + ' menit') + '</small></span>'
+          + '<span class="pf-v"><span data-no-i18n>' + r.benar + '/' + r.total + ' · ' + Math.round(r.benar / r.total * 100) + '%</span>' + (r.demo ? ' <span class="pill">Demo</span>' : '') + '</span></div>';
+      }).join('');
+      pfRiwHtml = '<details class="pf-det" id="pf-riw-det"><summary class="pf-row"><span class="pf-k">Riwayat percobaan</span><span class="pf-v pf-cnt" data-no-i18n>' + rows.length + '</span></summary><div class="pf-list">' + box + '</div><p class="pf-note">Hanya jumlah benar dan persentase. Bukan skor resmi.</p></details>';
       pfRiwApply();
       document.getElementById('pf-kata-sec').hidden = false;
       pfProgres();   /* simulasi yang sudah dikerjakan ikut masuk hitungan cincin */
@@ -4307,7 +4277,37 @@ body.ovl-open{overflow:hidden}
     }
     return '<span data-no-i18n>' + mdBold(su.jawab) + '</span>';
   }
+  /* navigasi antar bab (Sebelumnya / Selanjutnya) dan post test setelah bab terakhir */
+  function mdAdaSesudahPel(b){ return md.pel < b.pelajaran.length - 1 || mdAdaSesudah(); }
+  function mdAdaSesudah(){ var M = mdM(), i = M.bab.findIndex(function(x){ return x.kode === md.bab; }); return M.bab.slice(i + 1).some(function(x){ return x.buka; }); }
+  function mdAdaSebelum(){ if (md.pel > 0) return true; var M = mdM(), i = M.bab.findIndex(function(x){ return x.kode === md.bab; }); return M.bab.slice(0, i).some(function(x){ return x.buka; }); }
+  function mdPostItems(){ var out = []; mdM().bab.filter(function(b){ return b.buka; }).forEach(function(b){ var ps = b.pelajaran, p = ps[Math.floor(ps.length / 2)]; if (p && p.cek && p.cek.length) out.push({ q: p.cek[0].q, a: p.cek[0].a, why: p.cek[0].why, bab: b.kode }); }); return out; }
+  function mdPostPaint(){
+    var it = md.postItems || (md.postItems = mdPostItems()), n = it.length, dij = md.jawab.filter(function(v){ return v !== undefined; }).length, hasil = md.postHasil;
+    document.getElementById('mb-kicker').textContent = 'Post test';
+    document.getElementById('mb-judul').textContent = 'Uji kemampuanmu';
+    document.getElementById('mb-langkah').textContent = hasil ? 'Skor ' + hasil.benar + '/' + n : dij + ' dari ' + n + ' dijawab';
+    document.getElementById('mb-nama').textContent = 'Post test';
+    document.getElementById('mb-bar').style.width = (100 * (hasil ? 1 : dij / n)) + '%';
+    var h = hasil ? '<p class="md-score">' + hasil.benar + '/' + n + ' benar</p><p>' + (hasil.lulus ? 'Lulus. Kamu sudah menguasai isi modul.' : 'Belum lulus (target 80%). Ulangi bab yang masih lemah.') + '</p>' : '';
+    h += '<ol class="md-post" data-no-i18n>' + it.map(function(x, i){ var v = md.jawab[i];
+      return '<li><p>' + esc(x.q) + '</p><div class="md-ox">' + [true, false].map(function(t){ return '<button type="button" data-i="' + i + '" data-v="' + t + '"' + (hasil ? ' disabled' : '') + ' aria-pressed="' + (v === t) + '">' + (t ? 'Benar' : 'Salah') + '</button>'; }).join('') + '</div>'
+        + (hasil ? '<p class="md-hint">' + (x.a === v ? 'Benar' : 'Salah') + '. ' + esc(x.why) + '</p>' : '') + '</li>'; }).join('') + '</ol>';
+    document.getElementById('mb-step').innerHTML = h;
+    document.getElementById('mb-prev').hidden = false;
+    var nx = document.getElementById('mb-next');
+    nx.textContent = hasil ? 'Selesai' : 'Kirim';
+    nx.disabled = !hasil && dij < n; nx.title = nx.disabled ? 'Jawab dulu semua soal.' : '';
+  }
+  function mdPostKirim(){
+    if (md.postHasil){ location.hash = '#mg'; return; }
+    var it = md.postItems || [], n = it.length, benar = it.filter(function(x, i){ return md.jawab[i] === x.a; }).length, lulus = n > 0 && benar / n >= 0.8;
+    md.postHasil = { benar: benar, lulus: lulus };
+    mdProgSet('post:介護', { tuntas: lulus, skor: benar + '/' + n });
+    mdStepPaint(); window.scrollTo({ top: 0, behavior: 'instant' });
+  }
   function mdStepPaint(){
+    if (md.bidang === '介護' && md.post){ mdPostPaint(); return; }
     var b = mdBab(md.bab), p = mdPel();
     if (!b || !p){ location.replace('#mg'); return; }
     var no = mdNo(b.kode);
@@ -4338,9 +4338,9 @@ body.ovl-open{overflow:hidden}
       document.getElementById('mb-langkah').textContent = 'Subab ' + (md.pel + 1) + ' dari ' + b.pelajaran.length;
       document.getElementById('mb-nama').textContent = 'Bacaan';
       document.getElementById('mb-bar').style.width = (100 * (md.pel + 1) / b.pelajaran.length) + '%';
-      document.getElementById('mb-prev').hidden = md.pel === 0;
+      document.getElementById('mb-prev').hidden = !mdAdaSebelum();
       var nk = document.getElementById('mb-next');
-      nk.textContent = md.pel < b.pelajaran.length - 1 ? 'Subab berikutnya' : 'Selesai bab';
+      nk.textContent = mdAdaSesudahPel(b) ? 'Selanjutnya' : 'Post test';
       nk.disabled = false; nk.title = '';
       return;
     }
@@ -4415,8 +4415,12 @@ body.ovl-open{overflow:hidden}
   document.getElementById('mb-next').addEventListener('click', function(){
     var b = mdBab(md.bab);
     if (md.bidang === '介護'){
-      if (md.pel < b.pelajaran.length - 1){ md.pel++; mdStepPaint(); window.scrollTo({ top: 0, behavior: 'instant' }); }
-      else location.hash = '#mg';
+      if (md.post){ mdPostKirim(); return; }
+      if (md.pel < b.pelajaran.length - 1){ md.pel++; mdStepPaint(); window.scrollTo({ top: 0, behavior: 'instant' }); return; }
+      var M = mdM(), i = M.bab.findIndex(function(x){ return x.kode === md.bab; }), sesudah = M.bab.slice(i + 1).filter(function(x){ return x.buka; })[0];
+      if (sesudah){ md.bab = sesudah.kode; md.pel = 0; mdStepPaint(); window.scrollTo({ top: 0, behavior: 'instant' }); return; }
+      md.post = true; md.postItems = null; md.postHasil = null; md.jawab = [];
+      mdStepPaint(); window.scrollTo({ top: 0, behavior: 'instant' });
       return;
     }
     if (md.step < MD_STEP.length - 1) md.step++;
@@ -4425,13 +4429,19 @@ body.ovl-open{overflow:hidden}
     mdStepPaint(); window.scrollTo({ top: 0, behavior: 'instant' });
   });
   document.getElementById('mb-prev').addEventListener('click', function(){
-    if (md.bidang === '介護'){ if (md.pel > 0){ md.pel--; mdStepPaint(); window.scrollTo({ top: 0, behavior: 'instant' }); } return; }
+    if (md.bidang === '介護'){
+      if (md.post){ md.post = false; md.postHasil = null; md.jawab = []; var Mx = mdM(), akhir = Mx.bab.filter(function(x){ return x.buka; }).pop(); if (akhir){ md.bab = akhir.kode; md.pel = akhir.pelajaran.length - 1; } }
+      else if (md.pel > 0) md.pel--;
+      else { var Mp = mdM(), j = Mp.bab.findIndex(function(x){ return x.kode === md.bab; }), sebelum = Mp.bab.slice(0, j).filter(function(x){ return x.buka; }).pop(); if (!sebelum) return; md.bab = sebelum.kode; md.pel = sebelum.pelajaran.length - 1; }
+      mdStepPaint(); window.scrollTo({ top: 0, behavior: 'instant' }); return;
+    }
     if (md.step > 0) md.step--;
     else if (md.pel > 0){ md.pel--; md.step = MD_STEP.length - 1; }
     mdStepPaint(); window.scrollTo({ top: 0, behavior: 'instant' });
   });
   function mdEnter(view){
     if (view === 'modul') return;
+    if (view === 'modulgh') md.post = false;
     mdData(function(){
       if (view === 'modulgh') mdGhPaint();
       else {

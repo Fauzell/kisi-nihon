@@ -239,6 +239,11 @@
       "Kemandirian meliputi kemandirian fisik dan kemandirian mental.",
       "Pengguna memutuskan apa yang akan dilakukan berdasarkan cara hidup dan nilai yang selama ini ia anut."
      ],
+     "gambar": {
+      "file": "kaigo-b1-kemandirian.png",
+      "alt": "Lansia menyiram tanaman di kursi roda sambil didampingi staf",
+      "kredit": "Sumber buku: hal. 12–13, Dukungan kemandirian."
+     },
      "situasi": {
       "tanya": "Seorang pengguna selalu ingin memilih bajunya sendiri, tetapi staf ingin memilihkannya agar cepat selesai. Apa sikap yang benar?",
       "jawab": "Beri waktu dan biarkan pengguna memilih bajunya sendiri.",
@@ -1987,6 +1992,16 @@
        "q": "Berpindah terhubung dengan aktivitas makan dan mandi.",
        "a": true,
        "why": "Berpindah dibutuhkan untuk aktivitas tersebut."
+      },
+      {
+       "q": "Soal P.209 (Dialog I): Pak Sato berlatih berjalan sambil berpegangan pada 手{て}すり.",
+       "a": true,
+       "why": "Jawaban ❸ sesuai dialog. Pak Sato memilih berpegangan pada susuran, bukan tongkat."
+      },
+      {
+       "q": "Soal P.211 (Dialog III): Pak Sato duduk di シルバーカー saat berangkat ke taman.",
+       "a": false,
+       "why": "Ia baru akan duduk kalau lelah. Belum duduk saat berangkat."
       }
      ],
      "ringkas": [
@@ -2027,6 +2042,11 @@
        "q": "Posisi supinasi adalah posisi miring.",
        "a": false,
        "why": "Supinasi adalah telentang."
+      },
+      {
+       "q": "Soal P.209 (Dialog I): Pak Sato berlatih berjalan dengan 杖{つえ}.",
+       "a": false,
+       "why": "Pak Sato bilang akan berjalan berpegangan pada 手{て}すり hari ini."
       }
      ],
      "ringkas": [
@@ -2069,6 +2089,11 @@
        "q": "Kemerahan kulit perlu dilaporkan kepada ahli kesehatan.",
        "a": true,
        "why": "Itu langkah yang dianjurkan."
+      },
+      {
+       "q": "Soal P.210 (Dialog II): Tn. Suzuki bangun sendiri dari tempat tidur.",
+       "a": true,
+       "why": "Jawaban ❶. Ia bangun perlahan."
       }
      ],
      "ringkas": [
@@ -2112,6 +2137,11 @@
        "q": "Sisi sakit disangga agar lutut tidak tertekuk.",
        "a": true,
        "why": "Itu langkah penting saat berdiri."
+      },
+      {
+       "q": "Soal P.210 (Dialog II): Tn. Suzuki pergi ke toilet sendirian.",
+       "a": false,
+       "why": "Staf mengajak: 一緒に行きましょう. Jadi tidak sendirian."
       }
      ],
      "ringkas": [
@@ -2155,6 +2185,11 @@
        "q": "Saat menuruni lereng, kursi roda dihadapkan ke belakang.",
        "a": true,
        "why": "Itu langkah yang dianjurkan."
+      },
+      {
+       "q": "Soal P.211 (Dialog III): Pak Sato jalan-jalan ke taman setelah makan siang.",
+       "a": true,
+       "why": "Jawaban ❶ sesuai dialog."
       }
      ],
      "ringkas": [
@@ -2203,6 +2238,21 @@
        "q": "Gangguan dalam alur makan membuat makan tidak aman.",
        "a": true,
        "why": "Itu definisi gangguan makan dan menelan."
+      },
+      {
+       "q": "Soal P.215 (Dialog I): Pak Sato makan nasi sendiri dengan sendok.",
+       "a": true,
+       "why": "Jawaban ❹. Ia makan sendiri dengan sendok yang dibawa staf."
+      },
+      {
+       "q": "Soal P.216 (Dialog II): Tn. Suzuki menyisakan makanannya.",
+       "a": false,
+       "why": "Ia makan habis: 全部食べました."
+      },
+      {
+       "q": "Soal P.218 (Dialog IV): Pak Sato minta teh dingin.",
+       "a": false,
+       "why": "Ia minta 温{あたた}かい紅茶{こうちゃ}. Teh dingin adalah 冷たい麦茶 yang ditawarkan staf, ditolak."
       }
      ],
      "ringkas": [
@@ -2244,6 +2294,21 @@
        "q": "Pengguna sulit duduk bisa makan di tempat tidur.",
        "a": true,
        "why": "Itu alternatif yang dianjurkan."
+      },
+      {
+       "q": "Soal P.215 (Dialog I): Pak Sato memegang sumpit dengan tangan kiri.",
+       "a": false,
+       "why": "Pak Sato bilang tangan kanannya sakit dan tidak bisa memegang sumpit."
+      },
+      {
+       "q": "Soal P.217 (Dialog III): Pak Sato bisa memilih menu makan siang setiap hari.",
+       "a": true,
+       "why": "Jawaban ❶. 毎日メニューを選ぶことができます."
+      },
+      {
+       "q": "Soal P.218 (Dialog IV): Pak Sato minta 温{あたた}かい紅茶{こうちゃ}.",
+       "a": true,
+       "why": "Jawaban ❸. 温{あたた}かい紅茶{こうちゃ}が飲みたいです."
       }
      ],
      "ringkas": [
@@ -2287,6 +2352,16 @@
        "q": "Staf boleh mengajak bicara saat pengguna mengunyah.",
        "a": false,
        "why": "Jangan bicara saat mengunyah."
+      },
+      {
+       "q": "Soal P.216 (Dialog II): Tn. Suzuki sering tersedak saat minum teh atau sup miso.",
+       "a": true,
+       "why": "Jawaban ❷. Ia sering tersedak saat minum お茶 atau みそ汁."
+      },
+      {
+       "q": "Soal P.217 (Dialog III): Pak Sato akan makan hamburger besok.",
+       "a": false,
+       "why": "Jawaban ❹: besok ia makan ゼリー. Hamburger tidak dipilih."
       }
      ],
      "ringkas": [
@@ -2336,6 +2411,26 @@
        "q": "Postur condong ke depan membantu buang air besar.",
        "a": true,
        "why": "Itu postur yang dianjurkan."
+      },
+      {
+       "q": "Soal P.220 (Dialog I): Pak Sato sudah berganti piyama sebelum pantatnya dibersihkan.",
+       "a": false,
+       "why": "Salah. Pantat dibersihkan dulu: 着替える前に."
+      },
+      {
+       "q": "Soal P.220 (Dialog I): Pak Sato sendiri menghubungi perawat.",
+       "a": false,
+       "why": "Jawaban ❹ salah. Staf yang menghubungi: 看護師に連絡しておきますね."
+      },
+      {
+       "q": "Soal P.222 (Dialog III): Suzuki buang air memakai 尿器{にょうき}.",
+       "a": true,
+       "why": "Jawaban ❹. 尿器{にょうき}で排泄をします."
+      },
+      {
+       "q": "Soal P.223 (Dialog IV): Tombol 呼{よ}び出{だ}しボタン dipakai untuk membuka pintu.",
+       "a": false,
+       "why": "Salah. Pintu dibuka dengan tombol lain (❶)."
       }
      ],
      "ringkas": [
@@ -2378,6 +2473,21 @@
        "q": "Konstipasi diatasi dengan mengurangi serat.",
        "a": false,
        "why": "Serat justru membantu."
+      },
+      {
+       "q": "Soal P.220 (Dialog I): Pak Sato merasa sakit di pantat.",
+       "a": true,
+       "why": "Jawaban ❸. お尻が痛いです."
+      },
+      {
+       "q": "Soal P.221 (Dialog II): Suzuki pergi ke toilet dulu sebelum makan siang.",
+       "a": true,
+       "why": "Jawaban ❹. まずトイレに行きます."
+      },
+      {
+       "q": "Soal P.222 (Dialog III): Suzuki berjalan sendiri ke toilet.",
+       "a": false,
+       "why": "Salah. Pinggangnya sakit, tidak bisa jalan."
       }
      ],
      "ringkas": [
@@ -2421,6 +2531,21 @@
        "q": "Kulit diperiksa setelah membantu ekskresi.",
        "a": true,
        "why": "Itu langkah setelah membantu."
+      },
+      {
+       "q": "Soal P.220 (Dialog I): Pak Sato menurunkan celananya sendiri.",
+       "a": false,
+       "why": "Salah. Staf yang menurunkan: ズボンを下げますね."
+      },
+      {
+       "q": "Soal P.221 (Dialog II): Suzuki pergi makan siang dulu.",
+       "a": false,
+       "why": "Salah. Ia ke toilet dulu."
+      },
+      {
+       "q": "Soal P.223 (Dialog IV): Tombol 呼{よ}び出{だ}しボタン dipakai untuk memberi tahu staf.",
+       "a": true,
+       "why": "Jawaban ❹. ボタンを押して、知らせてください."
       }
      ],
      "ringkas": [
@@ -2468,6 +2593,26 @@
        "q": "Dukungan merapikan diri disesuaikan musim.",
        "a": true,
        "why": "Itu hal yang perlu diperhatikan."
+      },
+      {
+       "q": "Soal P.225 (Dialog I): Suzuki memakai sweter hitam hari ini.",
+       "a": true,
+       "why": "Jawaban ❶. その黒いセーターがいいね."
+      },
+      {
+       "q": "Soal P.226 (Dialog II): Pak Sato akan diperiksa dokter gigi.",
+       "a": true,
+       "why": "Jawaban ❸. 歯医者に診察してもらいます."
+      },
+      {
+       "q": "Soal P.228 (Dialog IV): Pak Sato menyisir rambutnya sendiri.",
+       "a": true,
+       "why": "Jawaban ❹. 自分で髪をとかします."
+      },
+      {
+       "q": "Soal P.229 (Dialog V): Pak Sato harus mengambil sisa makanan sendiri.",
+       "a": false,
+       "why": "Salah. Pak Sato sulit; staf yang ambil."
       }
      ],
      "ringkas": [
@@ -2510,6 +2655,21 @@
        "q": "Kulit wajah sebaiknya dilembapkan setelah dicuci.",
        "a": true,
        "why": "Agar tidak kering."
+      },
+      {
+       "q": "Soal P.225 (Dialog I): Sweter hitam itu hadiah dari menantu Suzuki.",
+       "a": false,
+       "why": "Salah. Hadiah dari 娘 (anak perempuan)."
+      },
+      {
+       "q": "Soal P.227 (Dialog III): Pak Sato paling suka warna kuning.",
+       "a": true,
+       "why": "Jawaban ❹. 黄色が一番好きです."
+      },
+      {
+       "q": "Soal P.228 (Dialog IV): Pak Sato mengeringkan rambutnya sendiri.",
+       "a": false,
+       "why": "Salah. Staf yang mengeringkan dengan ドライヤー."
       }
      ],
      "ringkas": [
@@ -2553,6 +2713,21 @@
        "q": "Pendarahan gusi dilaporkan kepada tenaga medis.",
        "a": true,
        "why": "Itu langkah yang dianjurkan."
+      },
+      {
+       "q": "Soal P.226 (Dialog II): Staf akan membuat janji dengan dokter gigi.",
+       "a": false,
+       "why": "Salah. Staf yang membuat janji (予約します), jawaban ❹ salah."
+      },
+      {
+       "q": "Soal P.227 (Dialog III): Pak Sato memakai mantel karena dingin.",
+       "a": false,
+       "why": "Salah. Dialog: 上着をもう一枚着る, bukan コート."
+      },
+      {
+       "q": "Soal P.229 (Dialog V): Staf yang mengambil sisa makanan di gigi Pak Sato.",
+       "a": true,
+       "why": "Jawaban ❸. 私が取りますね."
       }
      ],
      "ringkas": [
@@ -2601,6 +2776,31 @@
        "q": "Bagian kulit yang berlipat mudah kotor.",
        "a": true,
        "why": "Itu ciri bagian yang mudah kotor."
+      },
+      {
+       "q": "Soal P.231 (Dialog I): Punggung Tn. Suzuki hari ini lebih merah daripada kemarin.",
+       "a": true,
+       "why": "Jawaban ❷. Staf melihat punggung lebih merah dari kemarin."
+      },
+      {
+       "q": "Soal P.232 (Dialog II): Kondisi tubuh Pak Sato buruk hari ini.",
+       "a": false,
+       "why": "Ia bilang sekarang tidak apa-apa; batuk hanya kemarin."
+      },
+      {
+       "q": "Soal P.233 (Dialog III): Pak Sato akan berhati-hati agar tidak terpeleset.",
+       "a": true,
+       "why": "Jawaban ❹. 滑らないように気をつけます."
+      },
+      {
+       "q": "Soal P.235 (Dialog V): Suzuki ingin air lebih dingin.",
+       "a": false,
+       "why": "Salah. Ia minta air lebih panas."
+      },
+      {
+       "q": "Soal P.237 (Dialog VII): Staf akan menanyakan kondisi Suzuki langsung kepada Suzuki.",
+       "a": true,
+       "why": "Jawaban ❸. 鈴木さんに確認します."
       }
      ],
      "ringkas": [
@@ -2643,6 +2843,31 @@
        "q": "Kulit dikeringkan dengan digosok keras.",
        "a": false,
        "why": "Keringkan dengan menyeka dan menyangga."
+      },
+      {
+       "q": "Soal P.231 (Dialog I): Tn. Suzuki sudah mandi hari ini.",
+       "a": false,
+       "why": "Ia belum mandi. Staf masih menanyakan kondisi ke perawat."
+      },
+      {
+       "q": "Soal P.234 (Dialog IV): Lap wajah dimulai dari めがしら (sudut dalam mata) ke めじり (sudut luar).",
+       "a": true,
+       "why": "Jawaban ❹. Pemimpin: 先に目頭を拭きます."
+      },
+      {
+       "q": "Soal P.233 (Dialog III): Lantai kamar mandi tidak licin.",
+       "a": false,
+       "why": "Salah. 床が滑りやすい."
+      },
+      {
+       "q": "Soal P.236 (Dialog VI): Staf akan menyalakan AC.",
+       "a": true,
+       "why": "Jawaban ❶. エアコンをつけますね."
+      },
+      {
+       "q": "Soal P.237 (Dialog VII): Staf akan memeriksa lagi kepada perawat.",
+       "a": false,
+       "why": "Salah. Perawat sudah memeriksa."
       }
      ],
      "ringkas": [
@@ -2685,6 +2910,26 @@
        "q": "Area genital sensitif terhadap suhu air.",
        "a": true,
        "why": "Karena itu air harus sama dengan suhu tubuh."
+      },
+      {
+       "q": "Soal P.232 (Dialog II): Pak Sato keramas hari ini.",
+       "a": true,
+       "why": "Jawaban ❹. Pak Sato belum keramas sejak seminggu."
+      },
+      {
+       "q": "Soal P.234 (Dialog IV): Lap wajah dimulai dari めじり ke めがしら.",
+       "a": false,
+       "why": "Pemimpin bilang urutan itu salah."
+      },
+      {
+       "q": "Soal P.235 (Dialog V): Staf akan membuat air sedikit lebih panas.",
+       "a": true,
+       "why": "Jawaban ❹. 少し熱くしますね."
+      },
+      {
+       "q": "Soal P.236 (Dialog VI): Staf akan membuka jendela.",
+       "a": false,
+       "why": "Salah. Bukan jawaban ❷."
       }
      ],
      "ringkas": [
@@ -2733,6 +2978,26 @@
        "q": "Kebiasaan makan berbeda antarwilayah.",
        "a": true,
        "why": "Itu alasan perlu menghormati budaya."
+      },
+      {
+       "q": "Soal P.239 (Dialog I): Staf dan Pak Sato melipat おしぼり bersama.",
+       "a": true,
+       "why": "Jawaban ❹. おしぼりをたたみます."
+      },
+      {
+       "q": "Soal P.240 (Dialog II): Makan siang besok dibuat bersama: rebusan sayur (野菜{やさい}の煮物{にもの}).",
+       "a": true,
+       "why": "Jawaban ❸."
+      },
+      {
+       "q": "Soal P.242 (Dialog IV): Staf meminta Tn. Suzuki mengajarinya cara melipat cucian.",
+       "a": true,
+       "why": "Jawaban ❸."
+      },
+      {
+       "q": "Soal P.243 (Dialog V): Meja sudah bersih.",
+       "a": true,
+       "why": "Jawaban ❹: テーブルがきれいになりましたね."
       }
      ],
      "ringkas": [
@@ -2775,6 +3040,26 @@
        "q": "Koridor sebaiknya anti selip dan punya pegangan.",
        "a": true,
        "why": "Itu prinsip menata lingkungan."
+      },
+      {
+       "q": "Soal P.239 (Dialog I): Pak Sato menjemur handuk dan おしぼり.",
+       "a": false,
+       "why": "Sudah kering. Yang dilakukan adalah melipat."
+      },
+      {
+       "q": "Soal P.240 (Dialog II): Staf membuat makan siang sendirian.",
+       "a": false,
+       "why": "Dialog: Pak Sato dan staf membuatnya bersama."
+      },
+      {
+       "q": "Soal P.242 (Dialog IV): Tn. Suzuki mencuci pakaian tidur besok.",
+       "a": false,
+       "why": "Pakaian tidur dicuci hari ini, bukan besok."
+      },
+      {
+       "q": "Soal P.243 (Dialog V): Meja masih kotor.",
+       "a": false,
+       "why": "Pak Sato sudah melap meja."
       }
      ],
      "ringkas": [
@@ -2993,36 +3278,6 @@
      },
      "cek": [
       {
-       "q": "Soal P.209 (Dialog I): Pak Sato berlatih berjalan sambil berpegangan pada 手{て}すり.",
-       "a": true,
-       "why": "Jawaban ❸ sesuai dialog. Pak Sato memilih berpegangan pada susuran, bukan tongkat."
-      },
-      {
-       "q": "Soal P.209 (Dialog I): Pak Sato berlatih berjalan dengan 杖{つえ}.",
-       "a": false,
-       "why": "Pak Sato bilang akan berjalan berpegangan pada 手{て}すり hari ini."
-      },
-      {
-       "q": "Soal P.210 (Dialog II): Tn. Suzuki bangun sendiri dari tempat tidur.",
-       "a": true,
-       "why": "Jawaban ❶. Ia bangun perlahan."
-      },
-      {
-       "q": "Soal P.210 (Dialog II): Tn. Suzuki pergi ke toilet sendirian.",
-       "a": false,
-       "why": "Staf mengajak: 一緒{いっしょ}に行{い}きましょう. Jadi tidak sendirian."
-      },
-      {
-       "q": "Soal P.211 (Dialog III): Pak Sato jalan-jalan ke taman setelah makan siang.",
-       "a": true,
-       "why": "Jawaban ❶ sesuai dialog."
-      },
-      {
-       "q": "Soal P.211 (Dialog III): Pak Sato duduk di シルバーカー saat berangkat ke taman.",
-       "a": false,
-       "why": "Ia baru akan duduk kalau lelah. Belum duduk saat berangkat."
-      },
-      {
        "q": "車{くるま}いす (くるまいす) berarti kursi roda.",
        "a": true,
        "why": "Benar."
@@ -3110,46 +3365,6 @@
      },
      "cek": [
       {
-       "q": "Soal P.215 (Dialog I): Pak Sato makan nasi sendiri dengan sendok.",
-       "a": true,
-       "why": "Jawaban ❹. Ia makan sendiri dengan sendok yang dibawa staf."
-      },
-      {
-       "q": "Soal P.215 (Dialog I): Pak Sato memegang sumpit dengan tangan kiri.",
-       "a": false,
-       "why": "Pak Sato bilang tangan kanannya sakit dan tidak bisa memegang sumpit."
-      },
-      {
-       "q": "Soal P.216 (Dialog II): Tn. Suzuki sering tersedak saat minum teh atau sup miso.",
-       "a": true,
-       "why": "Jawaban ❷. Ia sering tersedak saat minum お茶{ちゃ} atau みそ汁{しる}."
-      },
-      {
-       "q": "Soal P.216 (Dialog II): Tn. Suzuki menyisakan makanannya.",
-       "a": false,
-       "why": "Ia makan habis: 全部食{た}べました."
-      },
-      {
-       "q": "Soal P.217 (Dialog III): Pak Sato bisa memilih menu makan siang setiap hari.",
-       "a": true,
-       "why": "Jawaban ❶. 毎日{まいにち}メニューを選{えら}ぶことができます."
-      },
-      {
-       "q": "Soal P.217 (Dialog III): Pak Sato akan makan hamburger besok.",
-       "a": false,
-       "why": "Jawaban ❹: besok ia makan ゼリー. Hamburger tidak dipilih."
-      },
-      {
-       "q": "Soal P.218 (Dialog IV): Pak Sato minta teh dingin.",
-       "a": false,
-       "why": "Ia minta 温{あたた}かい紅茶{ちゃ}. Teh dingin adalah 冷{つめ}たい麦茶{むぎちゃ} yang ditawarkan staf, ditolak."
-      },
-      {
-       "q": "Soal P.218 (Dialog IV): Pak Sato minta 温{あたた}かい紅茶{ちゃ}.",
-       "a": true,
-       "why": "Jawaban ❸. 温{あたた}かい紅茶{ちゃ}が飲{の}みたいです."
-      },
-      {
        "q": "誤嚥{ごえん} (ごえん) berarti aspirasi.",
        "a": true,
        "why": "Benar, sesuai tabel."
@@ -3213,36 +3428,6 @@
      },
      "cek": [
       {
-       "q": "Soal P.231 (Dialog I): Punggung Tn. Suzuki hari ini lebih merah daripada kemarin.",
-       "a": true,
-       "why": "Jawaban ❷. Staf melihat punggung lebih merah dari kemarin."
-      },
-      {
-       "q": "Soal P.231 (Dialog I): Tn. Suzuki sudah mandi hari ini.",
-       "a": false,
-       "why": "Ia belum mandi. Staf masih menanyakan kondisi ke perawat."
-      },
-      {
-       "q": "Soal P.232 (Dialog II): Pak Sato keramas hari ini.",
-       "a": true,
-       "why": "Jawaban ❹. Pak Sato belum keramas sejak seminggu."
-      },
-      {
-       "q": "Soal P.232 (Dialog II): Kondisi tubuh Pak Sato buruk hari ini.",
-       "a": false,
-       "why": "Ia bilang sekarang tidak apa-apa; batuk hanya kemarin."
-      },
-      {
-       "q": "Soal P.234 (Dialog IV): Lap wajah dimulai dari めがしら (sudut dalam mata) ke めじり (sudut luar).",
-       "a": true,
-       "why": "Jawaban ❹. Pemimpin: 先{さき}に目{め}頭{あたま}を拭{ふ}きます."
-      },
-      {
-       "q": "Soal P.234 (Dialog IV): Lap wajah dimulai dari めじり ke めがしら.",
-       "a": false,
-       "why": "Pemimpin bilang urutan itu salah."
-      },
-      {
        "q": "洗髪{せんぱつ} (せんぱつ) berarti keramas.",
        "a": true,
        "why": "Benar."
@@ -3251,46 +3436,6 @@
        "q": "浴槽{よくそう} (よくそう) berarti kamar mandi.",
        "a": false,
        "why": "浴槽{よくそう} berarti bak mandi. Kamar mandi adalah 浴室{よくしつ}."
-      },
-      {
-       "q": "Soal P.233 (Dialog III): Pak Sato akan berhati-hati agar tidak terpeleset.",
-       "a": true,
-       "why": "Jawaban ❹. 滑{すべ}らないように気{き}をつけます."
-      },
-      {
-       "q": "Soal P.233 (Dialog III): Lantai kamar mandi tidak licin.",
-       "a": false,
-       "why": "Salah. 床{ゆか}が滑{すべ}りやすい."
-      },
-      {
-       "q": "Soal P.235 (Dialog V): Staf akan membuat air sedikit lebih panas.",
-       "a": true,
-       "why": "Jawaban ❹. 少{すこ}し熱{あつ}くしますね."
-      },
-      {
-       "q": "Soal P.235 (Dialog V): Suzuki ingin air lebih dingin.",
-       "a": false,
-       "why": "Salah. Ia minta air lebih panas."
-      },
-      {
-       "q": "Soal P.236 (Dialog VI): Staf akan menyalakan AC.",
-       "a": true,
-       "why": "Jawaban ❶. エアコンをつけますね."
-      },
-      {
-       "q": "Soal P.236 (Dialog VI): Staf akan membuka jendela.",
-       "a": false,
-       "why": "Salah. Bukan jawaban ❷."
-      },
-      {
-       "q": "Soal P.237 (Dialog VII): Staf akan menanyakan kondisi Suzuki langsung kepada Suzuki.",
-       "a": true,
-       "why": "Jawaban ❸. 鈴木{すずき}さんに確認{かくにん}します."
-      },
-      {
-       "q": "Soal P.237 (Dialog VII): Staf akan memeriksa lagi kepada perawat.",
-       "a": false,
-       "why": "Salah. Perawat sudah memeriksa."
       },
       {
        "q": "確認{かくにん} (かくにん) berarti memeriksa.",
@@ -3345,46 +3490,6 @@
       "alasan": "モップ berarti alat pel, sesuai tabel buku."
      },
      "cek": [
-      {
-       "q": "Soal P.239 (Dialog I): Staf dan Pak Sato melipat おしぼり bersama.",
-       "a": true,
-       "why": "Jawaban ❹. おしぼりをたたみます."
-      },
-      {
-       "q": "Soal P.239 (Dialog I): Pak Sato menjemur handuk dan おしぼり.",
-       "a": false,
-       "why": "Sudah kering. Yang dilakukan adalah melipat."
-      },
-      {
-       "q": "Soal P.240 (Dialog II): Makan siang besok dibuat bersama: rebusan sayur (野菜{やさい}の煮物{にもの}).",
-       "a": true,
-       "why": "Jawaban ❸."
-      },
-      {
-       "q": "Soal P.240 (Dialog II): Staf membuat makan siang sendirian.",
-       "a": false,
-       "why": "Dialog: Pak Sato dan staf membuatnya bersama."
-      },
-      {
-       "q": "Soal P.242 (Dialog IV): Staf meminta Tn. Suzuki mengajarinya cara melipat cucian.",
-       "a": true,
-       "why": "Jawaban ❸."
-      },
-      {
-       "q": "Soal P.242 (Dialog IV): Tn. Suzuki mencuci pakaian tidur besok.",
-       "a": false,
-       "why": "Pakaian tidur dicuci hari ini, bukan besok."
-      },
-      {
-       "q": "Soal P.243 (Dialog V): Meja sudah bersih.",
-       "a": true,
-       "why": "Jawaban ❹: テーブルがきれいになりましたね."
-      },
-      {
-       "q": "Soal P.243 (Dialog V): Meja masih kotor.",
-       "a": false,
-       "why": "Pak Sato sudah melap meja."
-      },
       {
        "q": "干{ほ}す (ほす) berarti menjemur.",
        "a": true,
@@ -3453,26 +3558,6 @@
      },
      "cek": [
       {
-       "q": "Soal P.220 (Dialog I): Pak Sato sudah berganti piyama sebelum pantatnya dibersihkan.",
-       "a": false,
-       "why": "Salah. Pantat dibersihkan dulu: 着替{きが}える前{まえ}に."
-      },
-      {
-       "q": "Soal P.220 (Dialog I): Pak Sato merasa sakit di pantat.",
-       "a": true,
-       "why": "Jawaban ❸. お尻{しり}が痛{いた}いです."
-      },
-      {
-       "q": "Soal P.220 (Dialog I): Pak Sato menurunkan celananya sendiri.",
-       "a": false,
-       "why": "Salah. Staf yang menurunkan: ズボンを下{さ}げますね."
-      },
-      {
-       "q": "Soal P.220 (Dialog I): Pak Sato sendiri menghubungi perawat.",
-       "a": false,
-       "why": "Jawaban ❹ salah. Staf yang menghubungi: 看護師{かんごし}に連絡{れんらく}しておきますね."
-      },
-      {
        "q": "便座{べんざ} berarti toilet duduk.",
        "a": true,
        "why": "Benar, sesuai tabel."
@@ -3481,36 +3566,6 @@
        "q": "ポータブルトイレ berarti toilet duduk.",
        "a": false,
        "why": "ポータブルトイレ berarti toilet portabel. Toilet duduk adalah 便座{べんざ}."
-      },
-      {
-       "q": "Soal P.221 (Dialog II): Suzuki pergi ke toilet dulu sebelum makan siang.",
-       "a": true,
-       "why": "Jawaban ❹. まずトイレに行{い}きます."
-      },
-      {
-       "q": "Soal P.221 (Dialog II): Suzuki pergi makan siang dulu.",
-       "a": false,
-       "why": "Salah. Ia ke toilet dulu."
-      },
-      {
-       "q": "Soal P.222 (Dialog III): Suzuki buang air memakai 尿器{にょうき}.",
-       "a": true,
-       "why": "Jawaban ❹. 尿器{にょうき}で排泄{はいせつ}をします."
-      },
-      {
-       "q": "Soal P.222 (Dialog III): Suzuki berjalan sendiri ke toilet.",
-       "a": false,
-       "why": "Salah. Pinggangnya sakit, tidak bisa jalan."
-      },
-      {
-       "q": "Soal P.223 (Dialog IV): Tombol 呼{よ}び出{だ}しボタン dipakai untuk memberi tahu staf.",
-       "a": true,
-       "why": "Jawaban ❹. ボタンを押{お}して、知{し}らせてください."
-      },
-      {
-       "q": "Soal P.223 (Dialog IV): Tombol 呼{よ}び出{だ}しボタン dipakai untuk membuka pintu.",
-       "a": false,
-       "why": "Salah. Pintu dibuka dengan tombol lain (❶)."
       },
       {
        "q": "尿意{にょうい} berarti keinginan berkemih.",
@@ -3576,56 +3631,6 @@
      },
      "cek": [
       {
-       "q": "Soal P.225 (Dialog I): Suzuki memakai sweter hitam hari ini.",
-       "a": true,
-       "why": "Jawaban ❶. その黒{くろ}いセーターがいいね."
-      },
-      {
-       "q": "Soal P.225 (Dialog I): Sweter hitam itu hadiah dari menantu Suzuki.",
-       "a": false,
-       "why": "Salah. Hadiah dari 娘{むすめ} (anak perempuan)."
-      },
-      {
-       "q": "Soal P.226 (Dialog II): Staf akan membuat janji dengan dokter gigi.",
-       "a": false,
-       "why": "Salah. Staf yang membuat janji (予約{よやく}します), jawaban ❹ salah."
-      },
-      {
-       "q": "Soal P.226 (Dialog II): Pak Sato akan diperiksa dokter gigi.",
-       "a": true,
-       "why": "Jawaban ❸. 歯医者{はいしゃ}に診察{しんさつ}してもらいます."
-      },
-      {
-       "q": "Soal P.227 (Dialog III): Pak Sato paling suka warna kuning.",
-       "a": true,
-       "why": "Jawaban ❹. 黄色{いろ}が一番{ばん}好{す}きです."
-      },
-      {
-       "q": "Soal P.227 (Dialog III): Pak Sato memakai mantel karena dingin.",
-       "a": false,
-       "why": "Salah. Dialog: 上着{うわぎ}をもう一枚着{き}る, bukan コート."
-      },
-      {
-       "q": "Soal P.228 (Dialog IV): Pak Sato menyisir rambutnya sendiri.",
-       "a": true,
-       "why": "Jawaban ❹. 自分{じぶん}で髪{かみ}をとかします."
-      },
-      {
-       "q": "Soal P.228 (Dialog IV): Pak Sato mengeringkan rambutnya sendiri.",
-       "a": false,
-       "why": "Salah. Staf yang mengeringkan dengan ドライヤー."
-      },
-      {
-       "q": "Soal P.229 (Dialog V): Staf yang mengambil sisa makanan di gigi Pak Sato.",
-       "a": true,
-       "why": "Jawaban ❸. 私{わたし}が取{と}りますね."
-      },
-      {
-       "q": "Soal P.229 (Dialog V): Pak Sato harus mengambil sisa makanan sendiri.",
-       "a": false,
-       "why": "Salah. Pak Sato sulit; staf yang ambil."
-      },
-      {
        "q": "入{い}れ歯{ば} berarti gigi tiruan.",
        "a": true,
        "why": "Benar, sesuai tabel."
@@ -3634,6 +3639,11 @@
        "q": "義歯{ぎし} berarti sikat gigi.",
        "a": false,
        "why": "義歯{ぎし} berarti gigi palsu. Sikat gigi adalah 歯{は}ブラシ."
+      },
+      {
+       "q": "衣類{いるい} (いるい) berarti pakaian.",
+       "a": true,
+       "why": "Benar."
       }
      ],
      "ringkas": [

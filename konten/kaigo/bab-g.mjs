@@ -32,6 +32,7 @@ export default [
       ringkas:['Penyandang disabilitas berhak hidup normal.','Tanpa prasangka dan tanpa menahan diri.','Dukung mereka ikut kegiatan masyarakat.'] },
     { j:'Kemandirian', t:'Kamu bisa menjelaskan arti kemandirian: pengguna memilih cara hidupnya dan membuat keputusan sendiri.',
       pen:['Kemandirian berarti pengguna memilih bagaimana ingin hidup dan membuat keputusan sendiri.','Kemandirian meliputi kemandirian fisik dan kemandirian mental.','Pengguna memutuskan apa yang akan dilakukan berdasarkan cara hidup dan nilai yang selama ini ia anut.'],
+      gambar: G('kaigo-b1-kemandirian.png', 'Lansia menyiram tanaman di kursi roda sambil didampingi staf', 'Sumber buku: hal. 12–13, Dukungan kemandirian.'),
       poin:['Kemandirian berarti pengguna membuat keputusan sendiri.','Kemandirian mencakup fisik dan mental.','Keputusan mengikuti cara hidup dan nilai pengguna.'],
       sit:{tanya:'Seorang pengguna selalu ingin memilih bajunya sendiri, tetapi staf ingin memilihkannya agar cepat selesai. Apa sikap yang benar?', jawab:'Beri waktu dan biarkan pengguna memilih bajunya sendiri.', alasan:'Kemandirian berarti pengguna membuat keputusan sendiri.'},
       cek:[['Kemandirian berarti pengguna membuat keputusan sendiri.',true,'Itu arti kemandirian dalam perawatan lansia.'],['Kemandirian hanya berarti kekuatan fisik.',false,'Kemandirian juga mencakup kemandirian mental.'],['Staf sebaiknya memilihkan semua keputusan agar cepat.',false,'Keputusan tetap dibuat pengguna.']],
