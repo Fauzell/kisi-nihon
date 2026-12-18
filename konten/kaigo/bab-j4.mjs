@@ -1,0 +1,37 @@
+/* Bagian 5 lanjutan · J8 Merapikan diri (berpakaian, gigi, rambut). Kosakata dari tabel buku hal. 224, soal hal. 225–229. Arti Indonesia ditulis ulang dari tabel buku. Kalimat contoh ditulis sendiri. PERLU DICEK. */
+export default [
+{ k:'J8', j:'Merapikan diri (berpakaian, gigi, dan rambut)', t:'Kamu bisa menyebut pakaian, alat merapikan diri, dan kegiatan membantu berpakaian dalam bahasa Jepang.', kata:[
+  ['衣類','いるい','pakaian','','衣類を洗います|mencuci pakaian','衣類'],
+  ['入れ歯','いれば','gigi tiruan','','入れ歯を洗います|mencuci gigi tiruan','入れ歯'],
+  ['うがい','','berkumur','','うがいをします|berkumur','うがい'],
+  ['上着','うわぎ','baju atasan','','上着を着ます|memakai baju atasan','上着'],
+  ['着替え','きがえ','berganti pakaian','','着替えをします|berganti pakaian','着替え'],
+  ['義歯','ぎし','gigi palsu, gigi buatan','','義歯を外します|melepas gigi palsu','義歯'],
+  ['起床','きしょう','bangun tidur','','起床の介護|bantuan saat bangun tidur','起床'],
+  ['くし','','sisir','','くしを使います|memakai sisir','くし'],
+  ['更衣','こうい','berganti pakaian','','更衣室へ行きます|pergi ke ruang ganti','更衣'],
+  ['口腔ケア','こうくうケア','perawatan rongga mulut','','口腔ケアをします|melakukan perawatan rongga mulut','口腔ケア'],
+  ['下着','したぎ','pakaian dalam','','下着を替えます|mengganti pakaian dalam','下着'],
+  ['スカート','','rok','','スカートをはきます|memakai rok','スカート'],
+  ['爪きり','つめきり','gunting kuku','','爪きりを使います|memakai gunting kuku','爪きり'],
+  ['とかす','かみをとかす','menyisir (rambut)','','髪をとかします|menyisir rambut','とかす'],
+  ['ドライヤー','','pengering rambut','','ドライヤーで乾かします|mengeringkan dengan pengering rambut','ドライヤー'],
+  ['ねまき','','pakaian tidur','','ねまきに着替えます|berganti pakaian tidur','ねまき'],
+  ['歯医者','はいしゃ','dokter gigi','','歯医者に行きます|pergi ke dokter gigi','歯医者'],
+  ['歯ブラシ','はブラシ','sikat gigi','','歯ブラシを使います|memakai sikat gigi','歯ブラシ'],
+  ['歯磨き','はみがき','pasta gigi, menyikat gigi','','歯磨きをします|menyikat gigi','歯磨き'],
+  ['パンツ','','celana dalam','','パンツをはきます|memakai celana dalam','パンツ'],
+  ['ひげ剃り','ひげそり','pisau cukur','','ひげ剃りを使います|memakai pisau cukur','ひげ剃り'],
+  ['みじたく','','merapikan diri','','身じたくをします|merapikan diri','みじたく'],
+  ['口をゆすぐ','くちをゆすぐ','membilas (mulut)','','口をゆすぎます|membilas mulut','口をゆすぐ'],
+  ['診察','しんさつ','pemeriksaan medis','','診察を受けます|menjalani pemeriksaan medis','診察'],
+  ['左側','ひだりがわ','sisi kiri','','左側が痛いです|sisi kiri sakit','左側'],
+  ['右側','みぎがわ','sisi kanan','','右側に座ります|duduk di sisi kanan','右側'],
+  ['診る','みる','memeriksa','','医者が診ます|dokter memeriksa','診る'],
+  ['夜中','よなか','tengah malam','','夜中に起きます|bangun tengah malam','夜中']
+  ],
+  poin:['Pakaian: 上着, 下着, ねまき, スカート.','Gigi: 入れ歯, 義歯, 歯ブラシ, 歯医者.','Rambut dan lain: くし, ドライヤー, 爪きり.'],
+  sit:{tanya:'Gigi tiruan disebut apa?', jawab:'入れ歯.', alasan:'入れ歯 berarti gigi tiruan, sesuai tabel buku.'},
+  cek:[["Soal P.225 (Dialog I): Suzuki memakai sweter hitam hari ini.",true,"Jawaban ❶. その黒いセーターがいいね."],["Soal P.225 (Dialog I): Sweter hitam itu hadiah dari menantu Suzuki.",false,"Salah. Hadiah dari 娘 (anak perempuan)."],["Soal P.226 (Dialog II): Staf akan membuat janji dengan dokter gigi.",false,"Salah. Staf yang membuat janji (予約します), jawaban ❹ salah."],["Soal P.226 (Dialog II): Pak Sato akan diperiksa dokter gigi.",true,"Jawaban ❸. 歯医者に診察してもらいます."],["Soal P.227 (Dialog III): Pak Sato paling suka warna kuning.",true,"Jawaban ❹. 黄色が一番好きです."],["Soal P.227 (Dialog III): Pak Sato memakai mantel karena dingin.",false,"Salah. Dialog: 上着をもう一枚着る, bukan コート."],["Soal P.228 (Dialog IV): Pak Sato menyisir rambutnya sendiri.",true,"Jawaban ❹. 自分で髪をとかします."],["Soal P.228 (Dialog IV): Pak Sato mengeringkan rambutnya sendiri.",false,"Salah. Staf yang mengeringkan dengan ドライヤー."],["Soal P.229 (Dialog V): Staf yang mengambil sisa makanan di gigi Pak Sato.",true,"Jawaban ❸. 私が取りますね."],["Soal P.229 (Dialog V): Pak Sato harus mengambil sisa makanan sendiri.",false,"Salah. Pak Sato sulit; staf yang ambil."],['入れ歯 berarti gigi tiruan.',true,'Benar, sesuai tabel.'],['義歯 berarti sikat gigi.',false,'義歯 berarti gigi palsu. Sikat gigi adalah 歯ブラシ.']],
+  ringkas:['Pakaian: 上着, 下着, ねまき, スカート.','Gigi: 入れ歯, 義歯, 歯ブラシ, 歯医者.','Rambut dan lain: くし, ドライヤー, 爪きり.'] }
+];
