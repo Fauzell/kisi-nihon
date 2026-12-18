@@ -36,6 +36,9 @@
     if (!shell || shell === lastShell) return;
     lastShell = shell;
     var items = shell.querySelectorAll('.app-main > *');
+    var main = shell.querySelector('.app-main');
+    /* transisi pindah halaman: isi utama memudar lembut (hanya opacity, aman untuk reduced motion) */
+    if (main) gsap.fromTo(main, { autoAlpha: 0 }, { autoAlpha: 1, duration: reduce ? 0.12 : 0.22, ease: EASE, overwrite: true, clearProps: 'opacity,visibility' });
     gsap.killTweensOf(items);
     gsap.from(items, Object.assign({ autoAlpha: 0, duration: FAST + 0.05, ease: EASE, stagger: { each: 0.035, amount: 0.25 }, clearProps: 'all' }, move({ y: 12 })));
     gulirApp(shell);
