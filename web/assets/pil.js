@@ -10,7 +10,7 @@
 
   /* Hindari menggeser kapsul fixed agar tidak terpotong di tepi layar saat animasi. */
   if (window.matchMedia('(max-width:1023px)').matches) {
-    gsap.fromTo('.tabbar', { opacity: 0 }, { opacity: 1, duration: 0.2, ease: 'power1.out', clearProps: 'opacity' });
+    gsap.fromTo('.tabbar', { y: 90, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: 'back.out(1.4)', clearProps: 'transform,opacity' });
   }
 
   /* ikon tab aktif memantul setiap kali pilihan berganti */
