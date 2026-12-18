@@ -11,12 +11,8 @@
 <link rel="preload" href="../assets/fonts/outfit-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/kisi.css">
 <style>
-.app-main{min-width:0}
-#adm{display:grid;grid-column:1/-1;gap:var(--s-5);align-content:start;min-width:0}
-.app-main>.adm-info{grid-column:1/-1}
-.adm-list{display:grid;gap:var(--s-3);min-width:0}
+.adm-list{display:grid;border-top:1px solid var(--line)}
 .adm-row{display:flex;justify-content:space-between;align-items:center;gap:var(--s-3);padding:var(--s-3) var(--s-1);min-height:var(--tap);border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;color:var(--ink);text-align:left;font:inherit;cursor:pointer;width:100%}
-.adm-list>.adm-row{padding:var(--s-3);border:1px solid var(--line);border-radius:var(--r-2);background:var(--card)}
 button.adm-row:hover{background:var(--sunken)}
 div.adm-row{cursor:default}
 .adm-row .pill{border:0;background:transparent;padding:0;text-transform:uppercase;letter-spacing:.06em}
@@ -30,16 +26,13 @@ div.adm-row{cursor:default}
 .adm-tautan{display:inline-grid;place-items:center;text-decoration:none}
 .adm-row>span:first-child{flex:1;min-width:0}
 .adm-row small{display:block;color:var(--muted);font-size:var(--t-xs)}
-.adm-box{display:grid;gap:var(--s-3);min-width:0;padding:var(--s-4);border:1px solid var(--line);border-radius:var(--r-2);background:var(--card)}
+.adm-box{display:grid;gap:var(--s-3)}
 .adm-in{width:100%;min-height:var(--tap);padding:0 var(--s-3);border:1px solid var(--line3);border-radius:var(--r-1);background:var(--card);color:var(--ink);font:inherit}
 .adm-btn{min-height:var(--tap);padding:0 var(--s-4);border:0;border-radius:var(--r-1);background:var(--red);color:var(--on-dark);font:700 var(--t-md) var(--f-body);cursor:pointer}
 .adm-btn.ghost{background:transparent;border:1px solid var(--line3);color:var(--ink)}
 .adm-btn.bahaya{background:var(--bad)}
 .adm-btn[disabled]{opacity:.4;cursor:not-allowed}
 .adm-act{display:flex;flex-wrap:wrap;gap:var(--s-2)}
-.adm-kl-pemohon{align-items:center}
-.adm-kl-pemohon p{margin:0;min-width:0}
-.adm-pilihan>.adm-btn{flex:1}
 .adm-grow{flex:1}
 .adm-baris{flex-basis:100%}
 .adm-msg{margin:0;font-size:var(--t-sm);color:var(--muted)}
@@ -70,37 +63,9 @@ div.adm-row{cursor:default}
 .adm-seg button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--red)}
 .adm-dot{width:8px;height:8px;border-radius:50%;background:var(--bad);display:inline-block}
 .adm-bag{display:flex;flex-direction:column;gap:var(--s-3)}
-.adm-nav .in{grid-template-columns:repeat(4,minmax(0,1fr))}
+.adm-nav .in{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:1023px){ .adm-nav .tab{font-size:12px} }
 .sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-/* gaya panel (acuan casaku.id, tema KISI NIHON): kartu lapang dengan sudut besar, tombol pil, tinta gelap sebagai aksi utama, merah hanya untuk tanda dan bahaya */
-#adm{gap:var(--s-6)}
-.page-title h1{font-size:var(--t-2xl);line-height:1.1;text-wrap:balance}
-.adm-list{gap:var(--s-2)}
-.adm-list>.adm-row,.adm-box,.adm-lain details,details.adm-lain{border-radius:var(--r-3);background:var(--card);border-color:var(--line)}
-.adm-box{padding:var(--s-5);gap:var(--s-4)}
-.adm-list>.adm-row{padding:var(--s-4)}
-button.adm-row{transition:background-color .15s ease-out,border-color .15s ease-out}
-button.adm-row:hover{background:var(--sunken);border-color:var(--line3)}
-.adm-btn{border-radius:var(--r-pill);padding:0 var(--s-5);background:var(--ink);color:var(--bg);font-weight:600;transition:background-color .15s ease-out}
-.adm-btn:hover:not([disabled]){background:var(--red)}
-.adm-btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line3)}
-.adm-btn.ghost:hover:not([disabled]){background:var(--sunken)}
-.adm-btn.bahaya{background:var(--bad-bg);color:var(--bad)}
-.adm-btn.bahaya:hover:not([disabled]){background:var(--bad);color:var(--on-dark)}
-.adm-in{border-radius:var(--r-2);background:var(--bg);border-color:var(--line3)}
-.adm-in:focus-visible{border-color:var(--ink)}
-.adm-back{color:var(--ink);font-weight:600}
-.adm-info{border-radius:var(--r-pill);padding:var(--s-3) var(--s-4)}
-.adm-masalah{border-radius:var(--r-2)}
-.adm-lain summary{min-height:calc(var(--tap) + var(--s-2));padding:0 var(--s-4)}
-.adm-isi{padding:0 var(--s-4) var(--s-4)}
-.adm-seg{display:inline-grid;width:100%;padding:var(--s-1);gap:var(--s-1);border:0;border-radius:var(--r-pill);background:var(--sunken)}
-.adm-seg button{border:0;border-radius:var(--r-pill);font-weight:600}
-.adm-seg button[aria-selected="true"]{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(23,23,23,.12)}
-.adm-buku dd,.adm-tab td,.adm-kal b{font-variant-numeric:tabular-nums}
-.adm-nav .tab[aria-current="page"]{color:var(--ink)}
-@media (prefers-reduced-motion:reduce){button.adm-row,.adm-btn{transition:none}}
 </style>
 </head>
 <body class="app">
@@ -117,7 +82,7 @@ button.adm-row:hover{background:var(--sunken);border-color:var(--line3)}
   </div>
 </header>
 <main class="app-main"><div class="adm-info" id="info" role="status" aria-live="polite" hidden></div><div id="adm"></div></main>
-<nav class="tabbar adm-nav" id="nav" aria-label="Menu admin" hidden><div class="in"><button type="button" class="tab" data-tab="cari" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><circle cx="18" cy="15" r="3"/><path d="m20.5 17.5 2 2"/></svg>Pengguna</button><button type="button" class="tab" data-tab="progres"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><rect x="5" y="11" width="3" height="6" rx="1"/><rect x="10.5" y="7" width="3" height="10" rx="1"/><rect x="16" y="4" width="3" height="13" rx="1"/></svg>Progres</button><button type="button" class="tab" data-tab="klaim"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 8v4l3 2"/></svg>Klaim</button><button type="button" class="tab" data-tab="lain"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg>Lainnya</button></div></nav>
+<nav class="tabbar adm-nav" id="nav" aria-label="Menu admin" hidden><div class="in"><button type="button" class="tab" data-tab="cari" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><circle cx="18" cy="15" r="3"/><path d="m20.5 17.5 2 2"/></svg>Pengguna</button><button type="button" class="tab" data-tab="progres"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><rect x="5" y="11" width="3" height="6" rx="1"/><rect x="10.5" y="7" width="3" height="10" rx="1"/><rect x="16" y="4" width="3" height="13" rx="1"/></svg>Progres</button><button type="button" class="tab" data-tab="lain"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg>Lainnya</button></div></nav>
 </div>
 <script src="../assets/akun.js"></script>
 <script>
@@ -126,18 +91,15 @@ button.adm-row:hover{background:var(--sunken);border-color:var(--line3)}
   var PRODUK = [['jft', 'JFT-Basic A2'], ['ssw:koukuu', 'Penerbangan'], ['ssw:jidousha', 'Perawatan Mobil'], ['ssw:chikusan', 'Peternakan'], ['ssw:shukuhaku', 'Akomodasi'], ['ssw:nogyo', 'Pertanian'], ['ssw:inshoku', 'Pengolahan Makanan'], ['ssw:truk', 'Angkutan Truk'], ['ssw:kaigo', 'Perawatan Lansia'], ['ssw:manufaktur', 'Manufaktur']];
   var NAMA = {}; PRODUK.forEach(function(p){ NAMA[p[0]] = p[1]; });
   /* jumlah bab tiap modul; build gagal bila tidak sama dengan data modul */
-  var MD_JUMLAH = { 'JFT': 26, '介護': 1 };
+  var MD_JUMLAH = { 'JFT': 26, '宿泊': 27, '畜産': 27, '農業': 25, '飲食料品製造業': 24, '自動車運送業': 31, '自動車整備': 31, '介護': 26, '工業製品製造業': 18, '航空': 14 };
   var MD_NAMA = { 'JFT': 'JFT-Basic A2', '宿泊': 'Akomodasi', '畜産': 'Peternakan', '農業': 'Pertanian', '飲食料品製造業': 'Pengolahan Makanan', '自動車運送業': 'Angkutan Truk', '自動車整備': 'Perawatan Mobil', '介護': 'Perawatan Lansia', '工業製品製造業': 'Manufaktur', '航空': 'Ground Handling' };
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(x){ return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[x]; }); }
   function tgl(t){ return t ? new Date(t).toLocaleString('id-ID', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '-'; }
   function pct(a, b){ return b ? Math.min(100, Math.round(a / b * 100)) : 0; }
   /* baris buku induk: [label, nilai yang sudah aman/di-escape] */
   function buku(xs){ return '<dl class="adm-buku">' + xs.map(function(x){ return '<div><dt>' + x[0] + '</dt><dd>' + x[1] + '</dd></div>'; }).join('') + '</dl>'; }
-  function judul(t, k){ return '<section class="page-title"><h1>' + esc(t) + '</h1></section>'; }
-  function tampil(h){
-    root.querySelectorAll('[data-bukti-url]').forEach(function(box){ URL.revokeObjectURL(box.getAttribute('data-bukti-url')); });
-    root.innerHTML = h; window.scrollTo({ top: 0, behavior: 'instant' });
-  }
+  function judul(t, k){ return '<section class="page-title">' + (k ? '<span class="kicker">' + esc(k) + '</span>' : '') + '<h1>' + esc(t) + '</h1></section>'; }
+  function tampil(h){ root.innerHTML = h; window.scrollTo({ top: 0, behavior: 'instant' }); }
   function galat(el, m){ el.textContent = m; el.hidden = false; }
   var infoEl = document.getElementById('info'), infoT = null;
   function info(m, ok){
@@ -212,7 +174,7 @@ button.adm-row:hover{background:var(--sunken);border-color:var(--line3)}
 
   var nav = document.getElementById('nav');
   function aktifkanTab(t){ layar = t; nav.querySelectorAll('[data-tab]').forEach(function(b){ if (b.getAttribute('data-tab') === t) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }); }
-  nav.addEventListener('click', function(e){ var b = e.target.closest('[data-tab]'); if (!b) return; var t = b.getAttribute('data-tab'); if (t === 'cari') dasbor(); else if (t === 'progres') progres(); else if (t === 'klaim') klaim(); else lainnya(); });
+  nav.addEventListener('click', function(e){ var b = e.target.closest('[data-tab]'); if (!b) return; var t = b.getAttribute('data-tab'); if (t === 'cari') dasbor(); else if (t === 'progres') progres(); else lainnya(); });
   function dasbor(){
     aktifkanTab('cari'); nav.hidden = false; keluar.hidden = false;
     tampil(judul('Pengguna')
@@ -234,126 +196,6 @@ button.adm-row:hover{background:var(--sunken);border-color:var(--line3)}
     return '<button type="button" class="adm-row" data-u="' + esc(u.id) + '"><span><span data-no-i18n><b>' + esc(u.nama || u.email) + '</b></span><small data-no-i18n>' + esc(u.nama ? u.email : '') + '</small><small>' + esc(ak ? 'Paket: ' + ak : 'Belum punya paket') + '</small></span>' + pillStatus(u.status) + '</button>';
   }
 
-  /* ===== Klaim refund (supabase/refund.sql): periksa gambar + progres, lalu Terima / Tolak.
-     Gambar dihapus: klaim diterima langsung, klaim ditolak setelah 7 hari (dibersihkan tiap tab ini dibuka). ===== */
-  var KLAIM_ST = { menunggu: ['Menunggu', 'st-acc'], diterima: ['Diterima', 'st-good'], ditolak: ['Ditolak', 'st-bad'] };
-  var AK_BID = { 'jft': 'JFT', 'ssw:koukuu': '航空', 'ssw:jidousha': '自動車整備', 'ssw:chikusan': '畜産', 'ssw:shukuhaku': '宿泊', 'ssw:nogyo': '農業', 'ssw:inshoku': '飲食料品製造業', 'ssw:truk': '自動車運送業', 'ssw:kaigo': '介護', 'ssw:manufaktur': '工業製品製造業' };
-  var ALASAN_TOLAK = ['Penguasaan bidangmu belum mencapai 80%.', 'Gambar hasil ujian tidak terbaca atau tidak lengkap.', 'Nama pada hasil ujian berbeda dengan nama akun.', 'Tanggal pada hasil ujian tidak sesuai dengan yang kamu isi.', 'Hasil ujian menyatakan lulus.', 'Hasil ujian bukan untuk bidang yang kamu ajukan.'];
-  var refPromise = null;
-  function acuan(){ return refPromise || (refPromise = fetch('progres-ref.json').then(function(r){ if (!r.ok) throw new Error('acuan'); return r.json(); })); }
-  /* persen penguasaan satu bidang: rata-rata baca bab, kuis bab, kosakata, simulasi (komponen tanpa data dilewati); rumus sama dengan kartu Progres belajar di Profil */
-  function hitungPenguasaan(produk, ref, d){
-    var b = AK_BID[produk], jml = MD_JUMLAH[b], mp = d.modul || {}, dib = 0, tun = 0, komp = [];
-    Object.keys(mp).forEach(function(k){
-      if (b === '航空' ? k.indexOf(':') < 0 : k.indexOf(b + ':') === 0){ var v = mp[k]; if (v){ if (v.tuntas) tun++; if (v.buka || v.skor || v.tuntas) dib++; } }
-    });
-    komp.push(Math.min(dib, jml) / jml);
-    komp.push(Math.min(tun, jml) / jml);
-    var kata = produk === 'jft' ? (ref.kata['5'] || []).concat(ref.kata['4'] || []) : (ref.kata[b] || []), km = d.kosakata || {};
-    if (kata.length){ var dk = kata.filter(function(h){ return km[h] && km[h][0] >= ref.kuasai; }).length; komp.push(dk / kata.length); }
-    var nama = ref.sim[produk === 'jft' ? 'jft' : produk.slice(4)] || [];
-    if (nama.length){ var n = nama.filter(function(x){ return (d.sim || []).indexOf(x) >= 0; }).length; komp.push(n / nama.length); }
-    return { p: Math.min(100, Math.round(komp.reduce(function(a, x){ return a + x; }, 0) / komp.length * 100)) };
-  }
-  function hapusGambar(rows){
-    var ps = rows.filter(function(r){ return r.bukti_path; });
-    if (!ps.length) return Promise.resolve();
-    return c.storage.from('bukti-refund').remove(ps.map(function(r){ return r.bukti_path; })).then(function(x){
-      if (x.error) throw x.error;
-      return rpc('admin_refund_selesai', { p_ids: ps.map(function(r){ return r.id; }) });
-    });
-  }
-  /* pesan WhatsApp siap kirim: diterima = konfirmasi + minta data rekening; ditolak = alasan */
-  function pesanWa(r){
-    var nama = (r.nama || r.email.split('@')[0]), paket = namaProduk(r.produk);
-    if (r.status === 'diterima') return 'Halo ' + nama + ', klaim garansi uang kembali untuk paket ' + paket + ' sudah kami setujui. Refund ' + rupiah(r.nominal) + ' akan kami kirim ke rekening atau e-wallet-mu. Balas pesan ini dengan nama bank atau e-wallet, nomornya, dan nama pemilik akunnya. Terima kasih sudah belajar bersama KISI NIHON.';
-    return 'Halo ' + nama + ', klaim garansi uang kembali untuk paket ' + paket + ' belum bisa kami setujui. Alasannya: ' + (r.alasan || '-') + ' Terima kasih sudah belajar bersama KISI NIHON.';
-  }
-  function tautanWaTerima(r, nominal){
-    var nomor = String(r.wa || '').replace(/\D/g, '');
-    if (!nomor) return '';
-    var pesan = pesanWa({ nama: r.nama, email: r.email, produk: r.produk, status: 'diterima', nominal: nominal });
-    return 'https://wa.me/' + nomor + '?text=' + encodeURIComponent(pesan);
-  }
-  function barisPutus(r){
-    var st = KLAIM_ST[r.status] || [r.status, ''], pesan = pesanWa(r);
-    return '<div class="adm-box"><div class="adm-act"><span class="adm-grow" data-no-i18n><b>' + esc(r.nama || r.email) + '</b><br><small>' + esc(namaProduk(r.produk)) + ' · ujian ' + esc(hari(r.tanggal_ujian)) + (r.nominal ? ' · ' + esc(rupiah(r.nominal)) : '') + '</small></span><span class="pill ' + st[1] + '">' + esc(st[0]) + '</span></div>'
-      + (r.wa ? '<div class="adm-act"><a class="adm-btn adm-tautan" target="_blank" rel="noopener" href="https://wa.me/' + esc(r.wa) + '?text=' + encodeURIComponent(pesan) + '">Buka WhatsApp</a></div>' : '<p class="adm-msg">Nomor WhatsApp sudah dihapus (lebih dari 30 hari).</p>') + '</div>';
-  }
-  function klaim(){
-    aktifkanTab('klaim');
-    tampil(judul('Klaim refund') + '<div class="adm-list" id="kl-list"><p class="adm-msg">Memuat...</p></div>'
-      + '<div class="adm-list" id="kl-lalu"></div>');
-    rpc('admin_refund_bersih').then(function(rows){ return hapusGambar(rows || []); }).catch(function(){});
-    rpc('admin_refund_daftar', { p_status: null }).then(function(rows){
-      var baru = rows.filter(function(r){ return r.status === 'menunggu'; }), lalu = rows.filter(function(r){ return r.status !== 'menunggu'; });
-      document.getElementById('kl-list').innerHTML = baru.length ? baru.map(kartuKlaim).join('') : '<p class="adm-msg">Tidak ada klaim yang menunggu.</p>';
-      document.getElementById('kl-lalu').innerHTML = lalu.map(barisPutus).join('');
-      root.querySelectorAll('[data-kl]').forEach(function(el){ var r = baru.filter(function(x){ return String(x.id) === el.getAttribute('data-kl'); })[0]; if (r) pasangKlaim(el, r); });
-    }).catch(function(x){ document.getElementById('kl-list').innerHTML = ''; gagal(x, 'Klaim gagal dimuat. Pastikan supabase/refund.sql sudah dijalankan'); });
-  }
-  function kartuKlaim(r){
-    var nominalOk = Number.isInteger(r.nominal_saran) && r.nominal_saran > 0;
-    return '<div class="adm-box" data-kl="' + esc(r.id) + '"><div class="adm-act adm-kl-pemohon"><p class="adm-grow"><b data-no-i18n>' + esc(r.nama || r.email) + '</b><br><small data-no-i18n>' + esc(r.email) + '</small></p><button type="button" class="adm-btn ghost" data-u="' + esc(r.user_id) + '" data-tab-u="progres">Cek pengguna</button></div>'
-      + buku([['Paket', esc(namaProduk(r.produk))], ['Tanggal ujian', esc(hari(r.tanggal_ujian))], ['WhatsApp', r.wa ? '<span data-no-i18n>+' + esc(r.wa) + '</span>' : '-']]
-        .concat(r.harga ? [['Dibayar', esc(rupiah(r.harga)) + ' (' + esc(r.kode) + ', ' + esc(hari(r.dibayar)) + ')']] : [])
-        .concat([['Penguasaan', '<span data-prog>Menghitung...</span>']]))
-      + '<div data-bukti></div>'
-      + '<div class="adm-act"><label class="adm-lbl adm-baris">Nominal refund (dihitung otomatis)</label><input class="adm-in" type="text" readonly aria-label="Nominal refund dihitung otomatis" value="' + esc(nominalOk ? rupiah(r.nominal_saran) : 'Harga belum tersedia') + '"></div>'
-      + '<div class="adm-act"><label class="adm-lbl adm-baris">Alasan penolakan</label><select class="adm-in adm-grow" data-templ aria-label="Alasan penolakan"><option value="" selected disabled hidden></option>' + ALASAN_TOLAK.map(function(a){ return '<option>' + esc(a) + '</option>'; }).join('') + '</select></div>'
-      + '<div class="adm-act adm-pilihan"><button type="button" class="adm-btn" data-terima' + (nominalOk ? '' : ' disabled') + '>Terima</button><button type="button" class="adm-btn ghost" data-tolak>Tolak</button></div></div>';
-  }
-  function pasangKlaim(el, r){
-    var prog = el.querySelector('[data-prog]'), templ = el.querySelector('[data-templ]');
-    Promise.all([acuan(), rpc('admin_refund_progres', { p_user: r.user_id })]).then(function(x){
-      var h = hitungPenguasaan(r.produk, x[0], x[1]), ok = h.p >= 80;
-      prog.innerHTML = '<b>' + h.p + '%</b> · ' + (ok ? 'Memenuhi syarat' : 'Belum memenuhi syarat');
-      prog.className = ok ? '' : 'adm-err';
-      if (!ok) templ.value = ALASAN_TOLAK[0];
-    }).catch(function(){ prog.textContent = 'Gagal dihitung. Cek pengguna.'; });
-    var box = el.querySelector('[data-bukti]');
-    if (!r.bukti_path){ box.textContent = 'Gambar belum terunggah.'; box.className = 'adm-msg'; }
-    else {
-      box.innerHTML = '<p class="adm-msg">Memuat gambar...</p>';
-      /* diunduh lewat API lalu ditampilkan sebagai blob: CSP situs hanya mengizinkan gambar dari situs sendiri, data:, dan blob: */
-      c.storage.from('bukti-refund').download(r.bukti_path).then(function(x){
-        if (x.error) throw x.error;
-        var u = URL.createObjectURL(x.data);
-        if (!root.contains(box)){ URL.revokeObjectURL(u); return; }
-        box.setAttribute('data-bukti-url', u);
-        box.innerHTML = '<a href="' + u + '" target="_blank" rel="noopener"><img src="' + u + '" alt="Gambar hasil ujian" style="max-width:100%;border:1px solid var(--line);border-radius:var(--r-1)"></a>';
-      }).catch(function(e){ if (!root.contains(box)) return; box.innerHTML = ''; gagal(e, 'Gambar gagal dimuat'); });
-    }
-    function putus(terima){
-      var al = templ.value.trim(), nom = r.nominal_saran;
-      if (terima && !(Number.isInteger(nom) && nom > 0)){ info('Nominal refund belum tersedia. Periksa harga paket.', false); return; }
-      if (!terima && !al){ info('Pilih alasan penolakan.', false); return; }
-      if (!confirm((terima ? 'Terima klaim dan catat refund ' + rupiah(nom) + '?' : 'Tolak klaim ini?') + '\n\n' + (terima ? 'Gambar bukti langsung dihapus.' : 'Gambar bukti dihapus 7 hari lagi.'))) return;
-      var waTab = terima && r.wa ? window.open('about:blank', '_blank') : null;
-      if (waTab) waTab.opener = null;
-      rpc('admin_refund_putuskan', { p_id: r.id, p_terima: terima, p_alasan: al }).then(function(path){
-        return (terima && path ? hapusGambar([{ id: r.id, bukti_path: path }]) : Promise.resolve()).catch(function(){});
-      }).then(function(){
-        if (terima && r.wa){
-          var url = tautanWaTerima(r, nom);
-          if (url){
-            if (waTab && !waTab.closed) waTab.location.href = url;
-            else window.location.href = url;
-            info('Klaim diterima. WhatsApp terbuka dengan pesan siap kirim.', true);
-          } else {
-            if (waTab && !waTab.closed) waTab.close();
-            info('Klaim diterima, tetapi nomor WhatsApp tidak valid.', false);
-          }
-        } else info(terima ? 'Klaim diterima, tetapi nomor WhatsApp tidak tersedia.' : 'Klaim ditolak. Kirim pesan WhatsApp di bawah.', !terima);
-        klaim();
-      }).catch(function(x){
-        if (waTab && !waTab.closed) waTab.close();
-        gagal(x, 'Keputusan gagal disimpan');
-      });
-    }
-    el.querySelector('[data-terima]').onclick = function(){ putus(true); };
-    el.querySelector('[data-tolak]').onclick = function(){ putus(false); };
-  }
   /* ===== Progres belajar semua pengguna ===== */
   function progres(){
     aktifkanTab('progres');

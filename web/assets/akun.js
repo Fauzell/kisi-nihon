@@ -233,30 +233,6 @@ window.kisiAkun = (function(){
       .then(function(r){ return r && !r.error ? (r.data || []) : null; }).catch(function(){ return null; });
   }
 
-  /* ---- garansi uang kembali: status klaim sendiri dan pengajuan baru (gambar bukti ke bucket privat) ---- */
-  function refundSaya(){
-    return muat().then(function(c){ return c.rpc('refund_saya'); }).then(function(r){ return r && !r.error ? (r.data || []) : null; }).catch(function(){ return null; });
-  }
-  /* hasil: { ok: true } atau { ok: false, kode } dengan kode galat dari database (mis. lewat_7_hari, sudah_ada_klaim) */
-  function refundPaket(){
-    return muat().then(function(c){ return c.rpc('refund_paket_saya'); }).then(function(r){ return r && !r.error ? (r.data || []) : null; }).catch(function(){ return null; });
-  }
-  function refundAjukan(produk, tanggal, wa, file){
-    return muat().then(function(c){
-      return c.rpc('refund_ajukan', { p_produk: produk, p_tanggal: tanggal, p_wa: wa }).then(function(r){
-        if (r.error) return { ok: false, kode: String(r.error.message || '') };
-        var id = r.data, ext = /png$/.test(file.type) ? 'png' : /webp$/.test(file.type) ? 'webp' : 'jpg';
-        return c.auth.getUser().then(function(u){
-          var path = u.data.user.id + '/' + id + '.' + ext;
-          return c.storage.from('bukti-refund').upload(path, file, { contentType: file.type, upsert: false }).then(function(up){
-            if (up.error) return c.rpc('refund_batal', { p_id: id }).then(function(){ return { ok: false, kode: 'unggah_gagal' }; });
-            return c.rpc('refund_bukti', { p_id: id, p_path: path }).then(function(b){ return b.error ? { ok: false, kode: String(b.error.message || '') } : { ok: true }; });
-          });
-        });
-      });
-    }).catch(function(){ return { ok: false, kode: 'jaringan' }; });
-  }
-
   /* ---- jatah latihan kosakata harian per akun: angka terbesar yang pernah tercatat hari itu ---- */
   function hariIso(d){ var m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(d); return m ? m[1] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[3]).slice(-2) : null; }
   function hariIni(){ var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
@@ -389,5 +365,5 @@ window.kisiAkun = (function(){
   }
   function terlarisLokal(){ try { var o = JSON.parse(localStorage.getItem('kisi-laris')); return o && Array.isArray(o.d) ? o.d : []; } catch(e){ return []; } }
 
-  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, cekSesi: cekSesi, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, riwayatBayar: riwayatBayar, refundSaya: refundSaya, refundPaket: refundPaket, refundAjukan: refundAjukan, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, pesananBatal: pesananBatal, simpanStreak: simpanStreak, kirimSaran: kirimSaran, terlaris: terlaris, terlarisLokal: terlarisLokal, soal: soal, kunci: kunci, rest: URL + '/rest/v1/', key: KEY };
+  return { profil: profil, punyaToken: punyaToken, google: google, mulai: mulai, cekSesi: cekSesi, keluar: keluar, sinkron: sinkron, akses: akses, aksesLokal: aksesLokal, simpanSim: simpanSim, simpanKuota: simpanKuota, simpanKosakata: simpanKosakata, statusAkun: statusAkun, bacaPeringatan: bacaPeringatan, klien: muat, peran: peran, modeTinjau: modeTinjau, setModeTinjau: setModeTinjau, riwayat: riwayat, riwayatBayar: riwayatBayar, modul: modul, simpanLembar: simpanLembar, simpanModul: simpanModul, bayarMulai: bayarMulai, pesananStatus: pesananStatus, pesananBatal: pesananBatal, simpanStreak: simpanStreak, kirimSaran: kirimSaran, terlaris: terlaris, terlarisLokal: terlarisLokal, soal: soal, kunci: kunci, rest: URL + '/rest/v1/', key: KEY };
 })();

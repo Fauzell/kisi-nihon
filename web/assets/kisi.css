@@ -203,21 +203,19 @@ body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-i
 .tab{min-height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:inherit;font-size:var(--t-xs);white-space:nowrap;letter-spacing:-.01em;color:var(--muted);text-decoration:none;background:transparent;border:0;cursor:pointer}
 .tab[aria-current="page"]{color:var(--acc);font-weight:700}
 
-.tab-bubble,.tab-ind{display:none}
+.tab-bubble{display:none}
 /* Layar HP (<1024px): menu bawah jadi pill melayang berisi ikon saja; teks tetap ada untuk pembaca layar */
 @media (max-width:1023px){
-  .tabbar{left:50%;right:auto;bottom:max(14px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:calc(100% - 32px);max-width:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r-pill);box-shadow:var(--float);padding:0}
-  .tabbar .in{display:flex;justify-content:space-evenly;gap:0;padding:var(--s-2);grid-template-columns:none;max-width:none;position:relative}
-  .tab svg{width:24px;height:24px;transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
-  .tab{min-width:60px;min-height:44px;width:60px;height:44px;border-radius:999px;justify-content:center;color:var(--ink);font-size:0;transition:color .3s ease,background-color .3s ease;position:relative;z-index:1}
+  .tabbar{left:50%;right:auto;bottom:max(12px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:calc(100% - 32px);max-width:none;background:var(--sunken);border:1px solid var(--line);border-radius:999px;box-shadow:0 6px 18px rgba(23,23,23,.14);padding:0}
+  .tabbar .in{display:flex;justify-content:space-evenly;gap:0;padding:5px 10px;grid-template-columns:none;max-width:none}
+  .tab svg{width:26px;height:26px}
+  .tab{min-width:50px;min-height:50px;width:50px;height:50px;border-radius:999px;justify-content:center;color:var(--muted);font-size:0}
+  .tabbar .in{position:relative}
+  .tab{position:relative;z-index:1}
   .tab-bubble{display:none}
-  /* dot merah kecil di bawah tengah ikon aktif; muncul dengan pegas */
+  /* dot merah kecil di bawah tengah ikon aktif */
+  .tab[aria-current="page"]::after{content:"";position:absolute;left:50%;bottom:4px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--red)}
   .tab[aria-current="page"]{background:transparent;color:var(--ink);font-weight:400}
-  .tab[aria-current="page"] svg{transform:scale(1.12);fill:currentColor}
-  /* bulatan aktif: satu elemen yang bergeser ke tab aktif (JS di lindung.js), bukan latar per tab */
-  .tab-ind{display:none;position:absolute;top:50%;left:0;width:60px;height:44px;margin-top:-22px;border-radius:999px;background:color-mix(in srgb,var(--ink) 10%,transparent);z-index:0;pointer-events:none;opacity:0;transition:transform .42s cubic-bezier(.34,1.2,.64,1),opacity .25s ease}
-  @keyframes kn-dot{from{transform:scale(0)}to{transform:scale(1)}}
-  @media (prefers-reduced-motion:reduce){.tab,.tab svg,.tab-ind{transition:none}.tab[aria-current="page"]::after,.tab[aria-current="page"] svg{animation:none}}
   .tab-l{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 }
 
@@ -270,6 +268,3 @@ body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-i
 
 /* sorotan biru bawaan browser HP saat mengetuk dimatikan; umpan balik tekan diganti efek mengecil (.97) */
 *{-webkit-tap-highlight-color:transparent}
-
-/* kilas landing dicegah: halaman aplikasi (hash aplikasi) tidak menampilkan landing sebelum route() jalan */
-html.pra-app #landing{display:none}

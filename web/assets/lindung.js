@@ -91,10 +91,7 @@
 
   /* halaman ditinggal (pindah aplikasi, daftar aplikasi terbaru): isi diburamkan */
   var holdUntil = 0, holdTimer = 0;
-  /* tes di komputer sendiri (localhost): tanpa blur, supaya tampilan bisa dicek. Situs tayang tetap dilindungi. */
-  var LOKAL = /^(localhost|127\.0\.0\.1|staging\.kisinihon\.my\.id)$/.test(location.hostname);
   function blur(on){
-    if (LOKAL) return;
     if (!on && Date.now() < holdUntil) return;   /* sedang ditahan setelah pintasan screenshot */
     root.classList.toggle('lindung-blur', on);
   }
@@ -110,7 +107,6 @@
      Begitu tombol awal ditekan, isi langsung diburamkan dan ditahan minimal 3 detik,
      lalu kembali jelas saat mouse/keyboard dipakai lagi (paling lama 10 detik). */
   function hold(){
-    if (LOKAL) return;
     holdUntil = Date.now() + 3000;
     root.classList.add('lindung-blur');
     clearTimeout(holdTimer);
@@ -141,14 +137,6 @@ window.kisiFlip = function(btn, ganti){
   var root = document.documentElement;
   ganti();
   if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  /* dengan GSAP (pil.js ikut dimuat): ikon yang tampil berputar masuk lewat GSAP */
-  if (window.gsap && btn && btn.querySelectorAll) {
-    var tampil = Array.prototype.filter.call(btn.querySelectorAll('svg'), function(s){ return getComputedStyle(s).display !== 'none'; });
-    if (tampil.length) {
-      gsap.fromTo(tampil, { rotation: -120, scale: 0.3, opacity: 0 }, { rotation: 0, scale: 1, opacity: 1, duration: 0.45, ease: 'back.out(1.4)', overwrite: true, clearProps: 'transform,opacity' });
-      return;
-    }
-  }
   root.classList.add('th-go');
   clearTimeout(window.kisiFlip._t);
   window.kisiFlip._t = setTimeout(function(){ root.classList.remove('th-go'); }, 500);
@@ -170,23 +158,4 @@ window.kisiSesi = (function(){
     on(); return true;
   }
   return { ok: ok, on: on, off: off };
-})();
-
-/* tab aktif floating pill (HP): satu bulatan yang bergeser ke tab yang aktif; reduced motion dilayani CSS */
-(function(){
-  function geserSatu(bar){
-    var ind = bar.querySelector(".tab-ind"), a = bar.querySelector(".tab[aria-current=\"page\"]");
-    if (!ind){ ind = document.createElement("span"); ind.className = "tab-ind"; ind.setAttribute("aria-hidden", "true"); bar.insertBefore(ind, bar.firstChild); }
-    if (!a){ ind.style.opacity = "0"; return; }
-    var awal = !ind.dataset.siap; ind.dataset.siap = "1";
-    if (awal) ind.style.transition = "none";
-    ind.style.opacity = "1";
-    ind.style.transform = "translateX(" + (a.offsetLeft + (a.offsetWidth - ind.offsetWidth) / 2) + "px)";
-    if (awal){ void ind.offsetWidth; ind.style.transition = ""; }
-  }
-  function geser(){ document.querySelectorAll(".tabbar .in").forEach(geserSatu); }
-  document.addEventListener('DOMContentLoaded', geser);
-  window.addEventListener('load', geser);
-  window.addEventListener('resize', geser);
-  new MutationObserver(geser).observe(document.body || document.documentElement, { subtree: true, attributes: true, attributeFilter: ['aria-current'] });
 })();

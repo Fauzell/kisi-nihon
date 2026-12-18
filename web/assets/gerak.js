@@ -5,8 +5,8 @@
      "from", keadaan akhirnya = tampilan normal).
    - Satu momen utama: pembukaan hero (kolom genkō tertulis, judul terbuka, pena
      merah melingkari "dua kali" dan mencentang pembeda, kartu kosakata mendarat,
-     lalu furigana muncul di atas kanji). Selebihnya bagian landing masuk saat
-     digulir (keputusan 13 Des 2026 dibatalkan oleh pemilik).
+     lalu furigana muncul di atas kanji). Selebihnya tanpa gerak scroll: isi
+     langsung terlihat (13 Des 2026).
    - Lenis (scroll halus) hanya untuk mouse/trackpad, hanya di landing page,
      dan dimatikan di halaman aplikasi (Beranda, Latihan, Profil, dll.).
    - prefers-reduced-motion: tanpa Lenis dan tanpa gerak posisi; hanya fade singkat.
@@ -38,20 +38,6 @@
     var items = shell.querySelectorAll('.app-main > *');
     gsap.killTweensOf(items);
     gsap.from(items, Object.assign({ autoAlpha: 0, duration: FAST + 0.05, ease: EASE, stagger: { each: 0.035, amount: 0.25 }, clearProps: 'all' }, move({ y: 12 })));
-    gulirApp(shell);
-  }
-
-  /* 1b. gulir halaman aplikasi: isi bagian yang masih di bawah layar masuk saat digulir (sekali).
-     Target anak bagian, bukan bagian itu sendiri, agar tidak bertabrakan dengan gerak pindah halaman. */
-  function gulirApp(shell){
-    if (reduce || !window.ScrollTrigger) return;
-    [].forEach.call(shell.querySelectorAll('.app-main section > *'), function(el){
-      if (el.dataset.gulir || !el.offsetParent) return;      /* tersembunyi: dicoba lagi saat tampil */
-      el.dataset.gulir = '1';
-      if (el.getBoundingClientRect().top < window.innerHeight * 0.85) return;   /* sudah di layar: tanpa gerak */
-      gsap.from(el, { autoAlpha: 0, y: 20, duration: 0.5, ease: EASE, clearProps: 'all',
-        scrollTrigger: { trigger: el, start: 'top 88%', once: true } });
-    });
   }
   window.addEventListener('hashchange', function(){ requestAnimationFrame(enterView); });
   if (isApp()) requestAnimationFrame(enterView);
@@ -168,57 +154,10 @@
       .from('#hv-card .target', { scaleX: 0, transformOrigin: 'left', duration: 0.3, clearProps: 'transform' }, 0.7);
   }
 
-  /* ---------- interaksi kursor (hanya mouse/trackpad): kartu hero miring mengikuti kursor,
-     tombol utama sedikit tertarik ke kursor. Tidak ada gerak scroll. ---------- */
-  if (heroVisible && window.matchMedia('(pointer: fine)').matches){
-    /* Browser mengirim pointermove "palsu" saat halaman digulir (kursor diam, konten lewat di bawahnya).
-       Efek hanya jalan jika koordinat kursor benar-benar berubah, dan semua efek dikembalikan saat scroll. */
-    var lastX = -1, lastY = -1, resets = [];
-    function realMove(e){
-      var changed = e.clientX !== lastX || e.clientY !== lastY;
-      lastX = e.clientX; lastY = e.clientY;
-      return changed;
-    }
-    var hc = document.getElementById('hv-card');
-    if (hc){
-      gsap.set(hc, { transformPerspective: 900 });
-      var tiltY = gsap.quickTo(hc, 'rotationY', { duration: 0.5, ease: 'power3.out' });
-      var tiltX = gsap.quickTo(hc, 'rotationX', { duration: 0.5, ease: 'power3.out' });
-      hc.addEventListener('pointermove', function(e){
-        if (!realMove(e)) return;
-        var r = hc.getBoundingClientRect();
-        tiltY(((e.clientX - r.left) / r.width - 0.5) * 8);
-        tiltX(-((e.clientY - r.top) / r.height - 0.5) * 8);
-      });
-      hc.addEventListener('pointerleave', function(){ tiltY(0); tiltX(0); });
-      resets.push(function(){ tiltY(0); tiltX(0); });
-    }
-    document.querySelectorAll('.hero .ctas a, .hero .ctas button').forEach(function(b){
-      var mx = gsap.quickTo(b, 'x', { duration: 0.4, ease: 'power3.out' });
-      var my = gsap.quickTo(b, 'y', { duration: 0.4, ease: 'power3.out' });
-      b.addEventListener('pointermove', function(e){
-        if (!realMove(e)) return;
-        var r = b.getBoundingClientRect();
-        mx((e.clientX - r.left - r.width / 2) * 0.18);
-        my((e.clientY - r.top - r.height / 2) * 0.18);
-      });
-      b.addEventListener('pointerleave', function(){ mx(0); my(0); });
-      resets.push(function(){ mx(0); my(0); });
-    });
-    window.addEventListener('scroll', function(){ resets.forEach(function(f){ f(); }); }, { passive: true });
-  }
-
   if (!window.ScrollTrigger) return;
 
-  /* ---------- gulir: setiap bagian landing (selain hero) masuk saat pertama terlihat, sekali saja.
-     Keadaan akhir = tampilan normal; tanpa skrip isi tetap terlihat. Halaman aplikasi tidak ikut
-     (diatur gerak pindah halaman di atas agar tidak bertabrakan). ---------- */
-  if (landing) {
-    [].forEach.call(landing.querySelectorAll('main > section:not(#top)'), function(sec){
-      gsap.from(sec, { autoAlpha: 0, y: 28, duration: 0.7, ease: EASE, clearProps: 'all',
-        scrollTrigger: { trigger: sec, start: 'top 85%', once: true } });
-    });
-  }
+  /* 4 bagian ujian dan daftar bidang SSW sengaja tanpa gerak scroll (unslop 13 Des 2026):
+     garis progres tidak bermakna bagi pengunjung, dan isi tidak boleh kosong sebelum digulir. */
 
   /* ---------- Lenis: scroll halus untuk mouse/trackpad ---------- */
   if (!window.Lenis) return;
