@@ -1,6 +1,6 @@
 /* Bagian 5 lanjutan · J9 Kalimat: kosakata hal. 245–246, soal kondisi pengguna (247–251), cara kerja (252–257), pengumuman (258–261), jadwal dan kegiatan (262–265), laporan dan serah terima (266–269). Arti Indonesia ditulis ulang dari tabel buku. Kalimat contoh ditulis sendiri. PERLU DICEK. */
 export default [
-{ k:'J9', j:'Kalimat: kondisi pengguna, cara kerja, pengumuman, jadwal, dan laporan', t:'Kamu bisa menyebut kosakata kondisi pengguna, jadwal kerja, pengumuman, dan laporan dalam bahasa Jepang.', kata:[
+{ k:'D15', j:'Kalimat: kondisi pengguna, cara kerja, pengumuman, jadwal, dan laporan', t:'Kamu bisa menyebut kosakata kondisi pengguna, jadwal kerja, pengumuman, dan laporan dalam bahasa Jepang.', kata:[
   ['観察','かんさつ','mengamati, observasi','','利用者を観察します|mengamati pengguna','観察'],
   ['行事','ぎょうじ','acara','','行事に参加します|ikut acara','行事'],
   ['禁止','きんし','larangan','','喫煙は禁止です|merokok dilarang','禁止'],

@@ -1,57 +1,53 @@
 {
- "_catatan": "Modul 介護 · Perawatan lansia, 6 buku, dibuat 4 Des 2026 dengan skill EBLA. Acuan topik dan kosakata: daftar KOSAKATA KAIGO, kosakata kelas kaigo-indonesia, Buku pink dan Buku biru; kalimat dan soal ditulis sendiri. Furigana: 漢字{かな}. PERLU DICEK (fakta, bahasa Jepang) oleh praktisi perawatan lansia dan penutur Jepang.",
+ "_catatan": "Modul 介護 · Perawatan lansia, 4 buku (1 bagian = 1 buku), dibuat 4 Des 2026 dengan skill EBLA. Acuan topik dan kosakata: daftar KOSAKATA KAIGO, kosakata kelas kaigo-indonesia, Buku pink dan Buku biru; kalimat dan soal ditulis sendiri. Furigana: 漢字{かな}. PERLU DICEK (fakta, bahasa Jepang) oleh praktisi perawatan lansia dan penutur Jepang.",
  "bidang": "介護",
  "nama": "Perawatan Lansia",
  "buku": {
-  "J": [
-   "日本語",
-   "Bahasa Jepang untuk perawatan lansia (Bagian 5)"
-  ],
-  "G": [
+  "A": [
    "基本",
    "Dasar perawatan lansia (Bagian 1)"
   ],
-  "H": [
+  "B": [
    "心身",
    "Mekanisme mental dan tubuh (Bagian 2)"
   ],
-  "K": [
+  "C": [
    "コミュ",
    "Keterampilan komunikasi (Bagian 3)"
   ],
-  "S": [
+  "D": [
    "生活",
-   "Keterampilan dukungan kehidupan (Bagian 4)"
+   "Keterampilan dukungan kehidupan (Bagian 4) dan Bahasa Jepang untuk perawatan lansia (Bagian 5)"
   ]
  },
  "pilot": [
-  "G1",
-  "G2",
-  "G3",
-  "H1",
-  "H2",
-  "J1",
-  "J2",
-  "J3",
-  "J4",
-  "J5",
-  "J6",
-  "J7",
-  "J8",
-  "J9",
-  "K1",
-  "K2",
-  "K3",
-  "S1",
-  "S2",
-  "S3",
-  "S4",
-  "S5",
-  "S6"
+  "A1",
+  "A2",
+  "A3",
+  "B1",
+  "B2",
+  "C1",
+  "C2",
+  "C3",
+  "D1",
+  "D2",
+  "D3",
+  "D4",
+  "D5",
+  "D6",
+  "D7",
+  "D8",
+  "D9",
+  "D10",
+  "D11",
+  "D12",
+  "D13",
+  "D14",
+  "D15"
  ],
  "bab": [
   {
-   "kode": "G1",
+   "kode": "A1",
    "judul": "Perawatan lansia yang mendukung martabat",
    "tujuan": "Kamu bisa menjelaskan bahwa pengguna tetap manusia yang berhak dihormati, walau butuh bantuan.",
    "pelajaran": [
@@ -368,7 +364,7 @@
    ]
   },
   {
-   "kode": "G2",
+   "kode": "A2",
    "judul": "Peran staf perawat lansia: etika profesi",
    "tujuan": "Kamu bisa menjelaskan peran staf perawat lansia dan etika yang harus dijaga saat bekerja dengan pengguna.",
    "pelajaran": [
@@ -720,7 +716,7 @@
    ]
   },
   {
-   "kode": "G3",
+   "kode": "A3",
    "judul": "Menjamin keselamatan dan manajemen risiko dalam perawatan lansia",
    "tujuan": "Kamu bisa menjelaskan cara menjaga keselamatan pengguna dan staf, mengelola risiko, dan mencegah penularan penyakit.",
    "pelajaran": [
@@ -1028,7 +1024,7 @@
    ]
   },
   {
-   "kode": "H1",
+   "kode": "B1",
    "judul": "Pemahaman atas mekanisme mental dan tubuh",
    "tujuan": "Kamu bisa menjelaskan cara kerja mental dan tubuh manusia, dan mengapa staf perlu memahaminya.",
    "pelajaran": [
@@ -1248,7 +1244,7 @@
    ]
   },
   {
-   "kode": "H2",
+   "kode": "B2",
    "judul": "Pemahaman atas orang yang membutuhkan perawatan lansia",
    "tujuan": "Kamu bisa menjelaskan penuaan, penyakit yang lazim pada lansia, disabilitas, dan demensia.",
    "pelajaran": [
@@ -1473,7 +1469,1324 @@
    ]
   },
   {
-   "kode": "J1",
+   "kode": "C1",
+   "judul": "Dasar komunikasi",
+   "tujuan": "Kamu bisa menjelaskan arti komunikasi dan keterampilan dasar yang dibutuhkan staf.",
+   "pelajaran": [
+    {
+     "judul": "Makna dan cara menyampaikan informasi",
+     "tujuan": "Kamu bisa menjelaskan komunikasi verbal dan non-verbal.",
+     "istilah": [],
+     "poin": [
+      "Komunikasi membangun kepercayaan.",
+      "Komunikasi verbal memakai bahasa.",
+      "Komunikasi non-verbal memakai gerak dan ekspresi."
+     ],
+     "pen": [
+      "Komunikasi berarti saling menyampaikan dan berbagi perasaan dan pemikiran. Keterampilan komunikasi dipakai untuk membangun hubungan saling percaya.",
+      "Komunikasi verbal memakai bahasa, seperti artikulasi kata, bahasa isyarat, dan tulisan.",
+      "Komunikasi non-verbal memakai selain bahasa, seperti gerakan tubuh, tangan, dan ekspresi wajah."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna sulit bicara, tetapi tampak senang saat melihat staf tersenyum dan melambaikan tangan. Jenis komunikasi apa yang terjadi?",
+      "jawab": "Komunikasi non-verbal.",
+      "alasan": "Ekspresi wajah dan gerakan tangan termasuk komunikasi tanpa bahasa."
+     },
+     "cek": [
+      {
+       "q": "Tulisan termasuk komunikasi verbal.",
+       "a": true,
+       "why": "Tulisan menyampaikan pesan dengan bahasa."
+      },
+      {
+       "q": "Ekspresi wajah termasuk komunikasi verbal.",
+       "a": false,
+       "why": "Ekspresi wajah termasuk non-verbal."
+      },
+      {
+       "q": "Komunikasi membangun hubungan saling percaya.",
+       "a": true,
+       "why": "Itu tujuan keterampilan komunikasi."
+      }
+     ],
+     "ringkas": [
+      "Komunikasi: saling menyampaikan dan berbagi.",
+      "Verbal: bahasa, isyarat, tulisan.",
+      "Non-verbal: gerak tubuh dan ekspresi."
+     ]
+    },
+    {
+     "judul": "Menyimak, berempati, dan menerima",
+     "tujuan": "Kamu bisa menjelaskan tiga sikap dasar dalam berkomunikasi.",
+     "istilah": [],
+     "poin": [
+      "Simak dengan penuh perhatian.",
+      "Berempati dengan menempatkan diri pada posisi pengguna.",
+      "Terima perasaan dan pendapat pengguna apa adanya."
+     ],
+     "pen": [
+      "Menyimak berarti mendengarkan dengan penuh perhatian dan akurat, dengan sikap antusias.",
+      "Berempati berarti merasakan apa yang dipikirkan dan dirasakan pihak lain, dengan menempatkan diri pada posisi mereka.",
+      "Menerima berarti menerima perasaan dan pendapat pihak lain apa adanya."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna mengatakan bahwa ia merasa tidak berguna. Apa sikap yang paling tepat dari staf?",
+      "jawab": "Simak dengan penuh perhatian, berempati, dan terima perasaannya tanpa membantah.",
+      "alasan": "Menyimak, berempati, dan menerima membangun kepercayaan."
+     },
+     "cek": [
+      {
+       "q": "Menyimak berarti mendengarkan dengan penuh perhatian.",
+       "a": true,
+       "why": "Itu arti menyimak."
+      },
+      {
+       "q": "Berempati berarti menilai pendapat pihak lain.",
+       "a": false,
+       "why": "Berempati berarti merasakan apa yang dirasakan pihak lain."
+      },
+      {
+       "q": "Menerima berarti menerima perasaan pihak lain apa adanya.",
+       "a": true,
+       "why": "Itu arti menerima."
+      }
+     ],
+     "ringkas": [
+      "Menyimak: dengar dengan penuh perhatian.",
+      "Berempati: rasakan dari sudut pihak lain.",
+      "Menerima: terima apa adanya."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C2",
+   "judul": "Komunikasi dengan pengguna",
+   "tujuan": "Kamu bisa berkomunikasi dengan pengguna sesuai nilai, kondisi, dan kebutuhan mereka.",
+   "pelajaran": [
+    {
+     "judul": "Menghormati nilai dan cara bicara",
+     "tujuan": "Kamu bisa menjelaskan pentingnya menghormati nilai pengguna dan memakai bahasa yang sopan.",
+     "istilah": [],
+     "poin": [
+      "Hormati nilai dan pemikiran pengguna.",
+      "Gunakan bahasa yang sopan."
+     ],
+     "pen": [
+      "Setiap pengguna punya nilai yang berbeda, tergantung zaman tempat mereka lahir dan dibesarkan, serta lingkungannya. Staf menghormati perasaan, pemikiran, ide, dan nilai pengguna.",
+      "Staf berbicara dengan sopan dan menggunakan bahasa yang mudah dipahami."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna lansia selalu ingin dipanggil dengan gelar kehormatan dari masa mudanya, tetapi staf memanggilnya dengan nama depan saja. Apa yang sebaiknya dilakukan staf?",
+      "jawab": "Panggil dengan sebutan yang ia inginkan dan hormati nilainya.",
+      "alasan": "Nilai dan kebiasaan pengguna harus dihormati."
+     },
+     "cek": [
+      {
+       "q": "Nilai setiap pengguna dapat berbeda.",
+       "a": true,
+       "why": "Nilai dipengaruhi zaman dan lingkungan."
+      },
+      {
+       "q": "Staf tidak perlu berbicara sopan kepada pengguna.",
+       "a": false,
+       "why": "Staf harus berbicara dengan sopan."
+      },
+      {
+       "q": "Staf boleh memaksakan nilainya sendiri kepada pengguna.",
+       "a": false,
+       "why": "Nilai pengguna harus dihormati."
+      }
+     ],
+     "ringkas": [
+      "Hormati nilai dan pemikiran pengguna.",
+      "Berbicara sopan dan jelas.",
+      "Panggil sesuai keinginan pengguna."
+     ]
+    },
+    {
+     "judul": "Bertanya dan mengulangi",
+     "tujuan": "Kamu bisa membedakan pertanyaan tertutup dan terbuka, serta memakai pengulangan.",
+     "istilah": [],
+     "poin": [
+      "Gabungkan pertanyaan terbuka dan tertutup.",
+      "Hindari pertanyaan \"mengapa\" yang terus-menerus.",
+      "Ulangi kata-kata pengguna untuk menunjukkan simakan."
+     ],
+     "pen": [
+      "Staf berkomunikasi dua arah, tidak hanya bertanya satu arah.",
+      "Pertanyaan tertutup dijawab dengan satu kata, seperti \"ya\", \"tidak\", atau \"A\" dan \"B\". Jika terus dipakai, komunikasi menjadi sepihak.",
+      "Pertanyaan terbuka, seperti \"Apa pendapat Anda?\", memberi kebebasan menjawab. Hati-hati dengan pertanyaan \"mengapa\" yang terus-menerus, karena pengguna bisa merasa diserang.",
+      "Mengulangi kata-kata pengguna menunjukkan bahwa staf menyimak."
+     ],
+     "situasi": {
+      "tanya": "Staf terus bertanya \"kenapa Ibu tidak mau makan?\" dan pengguna mulai diam. Apa yang sebaiknya diubah?",
+      "jawab": "Ganti dengan pertanyaan terbuka yang lebih lembut, seperti \"Ibu ingin makan apa?\", dan ulangi perasaannya.",
+      "alasan": "Pertanyaan \"mengapa\" yang terus-menerus dapat membuat pengguna merasa diserang."
+     },
+     "cek": [
+      {
+       "q": "Pertanyaan tertutup dijawab dengan satu kata.",
+       "a": true,
+       "why": "Itu ciri pertanyaan tertutup."
+      },
+      {
+       "q": "Pertanyaan \"mengapa\" yang terus-menerus selalu nyaman bagi pengguna.",
+       "a": false,
+       "why": "Pengguna bisa merasa diserang."
+      },
+      {
+       "q": "Mengulangi kata-kata pengguna menunjukkan staf menyimak.",
+       "a": true,
+       "why": "Itu fungsi pengulangan."
+      }
+     ],
+     "ringkas": [
+      "Campur pertanyaan terbuka dan tertutup.",
+      "Jangan terus bertanya \"mengapa\".",
+      "Ulangi kata pengguna untuk menunjukkan simakan."
+     ]
+    },
+    {
+     "judul": "Komunikasi non-verbal",
+     "tujuan": "Kamu bisa menjelaskan kontak mata, nada bicara, postur, dan jarak yang tepat.",
+     "istilah": [],
+     "poin": [
+      "Lakukan kontak mata dan bicara pelan.",
+      "Hadapi pengguna dan jangan menyilangkan tangan.",
+      "Sesuaikan sentuhan dan jarak dengan budaya dan kenyamanan pengguna."
+     ],
+     "pen": [
+      "Staf mengamati gerak-gerik dan ekspresi wajah pengguna, lalu berkomunikasi sesuai dengannya.",
+      "Kontak mata menunjukkan bahwa staf mendengarkan. Berbicaralah dengan nada pelan, tenang, dan beri jeda.",
+      "Mengangguk dan menimpali, seperti \"Iya, ya\", menunjukkan staf berusaha memahami pengguna. Hindari menyilangkan tangan atau kaki, dan jangan menatap pengguna dari atas.",
+      "Makna gerakan tubuh dan jarak berbeda di tiap negara dan budaya. Menyentuh tubuh juga bisa bermakna berbeda, tergantung waktu, kekuatan, dan frekuensinya."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna tampak tidak nyaman saat staf berdiri tinggi dan menyilangkan tangan sambil bicara. Apa yang perlu diubah?",
+      "jawab": "Turunkan posisi tubuh agar sejajar, hadapi pengguna, dan hilangkan sikap menyilangkan tangan.",
+      "alasan": "Postur yang menjulang dan sikap tertutup bisa terasa mengintimidasi."
+     },
+     "cek": [
+      {
+       "q": "Mengangguk dan menimpali menunjukkan staf memahami pengguna.",
+       "a": true,
+       "why": "Itu tanda menyimak."
+      },
+      {
+       "q": "Menyilangkan tangan saat mendengarkan memberi kesan baik.",
+       "a": false,
+       "why": "Sikap itu memberi kesan buruk."
+      },
+      {
+       "q": "Makna gerakan tubuh bisa berbeda antarbudaya.",
+       "a": true,
+       "why": "Gerakan tubuh dapat berbeda maknanya."
+      }
+     ],
+     "ringkas": [
+      "Kontak mata dan nada tenang.",
+      "Hadapi pengguna dan jangan menyilangkan tangan.",
+      "Perhatikan jarak dan sentuhan."
+     ]
+    },
+    {
+     "judul": "Dukungan pengambilan keputusan",
+     "tujuan": "Kamu bisa menjelaskan cara mendukung pengguna memilih dan memutuskan sendiri.",
+     "istilah": [],
+     "poin": [
+      "Tunjukkan pilihan yang ada.",
+      "Jelaskan kelebihan dan kekurangannya.",
+      "Hormati keputusan pengguna."
+     ],
+     "pen": [
+      "Staf mendukung pengguna dalam mengambil keputusan agar mereka bisa menjalani hidupnya sendiri.",
+      "Caranya: tunjukkan pilihan yang ada, jelaskan kelebihan dan kekurangan tiap pilihan, dan beri kesempatan pengguna memilih sendiri.",
+      "Setelah pengguna memutuskan, staf menghormati pilihannya."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna ingin menolak mandi hari ini. Apa yang sebaiknya dilakukan staf?",
+      "jawab": "Jelaskan manfaat dan risiko tidak mandi, beri pilihan waktu lain, dan hormati keputusannya bila ia tetap menolak.",
+      "alasan": "Pengguna berhak memilih setelah mendapat penjelasan."
+     },
+     "cek": [
+      {
+       "q": "Staf menunjukkan pilihan dan menjelaskan kelebihan kekurangannya.",
+       "a": true,
+       "why": "Itu langkah dukungan keputusan."
+      },
+      {
+       "q": "Staf boleh memutuskan sendiri agar lebih cepat.",
+       "a": false,
+       "why": "Pengguna berhak memilih."
+      },
+      {
+       "q": "Pilihan pengguna dihormati setelah ia memutuskan.",
+       "a": true,
+       "why": "Itu bagian dari dukungan keputusan."
+      }
+     ],
+     "ringkas": [
+      "Beri pilihan dan jelaskan manfaatnya.",
+      "Beri kesempatan pengguna memilih.",
+      "Hormati keputusan pengguna."
+     ]
+    },
+    {
+     "judul": "Pengguna dengan gangguan penglihatan dan pendengaran",
+     "tujuan": "Kamu bisa menyebutkan cara berkomunikasi dengan pengguna yang sulit melihat atau mendengar.",
+     "istilah": [],
+     "poin": [
+      "Sapa dengan memanggil nama dan perkenalkan diri.",
+      "Jelaskan lokasi secara konkret.",
+      "Bicara dari depan, pelan, dan jelas."
+     ],
+     "pen": [
+      "Pengguna dengan gangguan penglihatan kurang mendapat informasi visual, sehingga mungkin tidak tahu jarak atau lokasi benda. Jelaskan letak dan ciri benda secara konkret. Sapa dengan memanggil nama dan perkenalkan diri, karena sentuhan tanpa kata mengejutkan.",
+      "Untuk jarak dan arah, gunakan istilah seperti \"di sebelah kanan Anda\". Untuk letak makanan, bisa dipakai posisi jam. Alat bantu seperti huruf braille juga membantu.",
+      "Pengguna dengan gangguan pendengaran bisa merasa sangat kesepian. Bicara dari depan agar wajah dan gerak bibir terlihat, bicara pelan dan jelas, dan pilih tempat yang tenang.",
+      "Komunikasi bisa memakai tulisan, bahasa isyarat, membaca gerak bibir, atau alat bantu dengar."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna yang sulit melihat sedang makan. Staf ingin memberi tahu letak sayur. Bagaimana cara menjelaskannya?",
+      "jawab": "Gunakan posisi jam, misalnya sayur di arah jam tiga.",
+      "alasan": "Posisi jam memberi gambaran letak yang jelas tanpa penglihatan."
+     },
+     "cek": [
+      {
+       "q": "Pengguna yang sulit melihat perlu disapa dengan memanggil nama.",
+       "a": true,
+       "why": "Sentuhan tanpa kata bisa mengejutkan."
+      },
+      {
+       "q": "Pengguna yang sulit mendengar sebaiknya diajak bicara dari belakang.",
+       "a": false,
+       "why": "Bicara dari depan agar gerak bibir terlihat."
+      },
+      {
+       "q": "Posisi jam membantu menjelaskan letak makanan.",
+       "a": true,
+       "why": "Itu cara yang dianjurkan."
+      }
+     ],
+     "ringkas": [
+      "Sapa dengan nama dan perkenalkan diri.",
+      "Jelaskan lokasi secara konkret.",
+      "Bicara dari depan, pelan, dan jelas."
+     ]
+    },
+    {
+     "judul": "Pengguna dengan afasia dan demensia",
+     "tujuan": "Kamu bisa menjelaskan cara berkomunikasi dengan pengguna afasia dan demensia.",
+     "istilah": [],
+     "poin": [
+      "Gunakan kalimat singkat dan gambar.",
+      "Jangan menyangkal perasaan pengguna.",
+      "Ajukan pertanyaan ya atau tidak."
+     ],
+     "pen": [
+      "Afasia terjadi karena kerusakan area otak yang berkaitan dengan bahasa. Pengguna kesulitan mendengar, memahami, berbicara, membaca, dan menulis.",
+      "Untuk afasia: bicara pelan dan jelas dengan kata singkat, pakai gambar, foto, dan gerak tubuh, jangan menunjukkan kesalahan kecil, dan ajukan pertanyaan yang bisa dijawab \"ya\" atau \"tidak\".",
+      "Pengguna demensia bisa sering mengulang pembicaraan dan mudah salah paham. Bicara pelan dengan kalimat singkat, dan tetap menerima serta berempati tanpa menyangkal, walau berbeda dari kenyataan."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna demensia terus mengatakan ingin pulang ke rumah lamanya. Apa yang sebaiknya dilakukan staf?",
+      "jawab": "Terima perasaannya, tanyakan tentang rumah itu dengan lembut, dan alihkan ke kegiatan yang menenangkan.",
+      "alasan": "Menyangkal membuat pengguna makin cemas, sedangkan empati menenangkan."
+     },
+     "cek": [
+      {
+       "q": "Pengguna afasia boleh diajak bicara dengan kalimat singkat.",
+       "a": true,
+       "why": "Itu cara yang dianjurkan."
+      },
+      {
+       "q": "Staf sebaiknya menyangkal pembicaraan pengguna demensia yang tidak sesuai kenyataan.",
+       "a": false,
+       "why": "Harus tetap menerima dan berempati."
+      },
+      {
+       "q": "Gambar dan foto membantu komunikasi dengan pengguna afasia.",
+       "a": true,
+       "why": "Komunikasi non-verbal membantu."
+      }
+     ],
+     "ringkas": [
+      "Afasia: kalimat singkat dan gambar.",
+      "Demensia: terima dan berempati.",
+      "Jangan menyangkal pembicaraan pengguna."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "C3",
+   "judul": "Komunikasi tim",
+   "tujuan": "Kamu bisa menjelaskan cara berbagi informasi lewat catatan dan rapat, serta menjaga kerahasiaan.",
+   "pelajaran": [
+    {
+     "judul": "Berbagi informasi dalam tim",
+     "tujuan": "Kamu bisa menyebutkan cara berbagi informasi pengguna dalam tim.",
+     "istilah": [],
+     "poin": [
+      "Bagikan informasi pengguna kepada tim.",
+      "Gunakan catatan dan rapat."
+     ],
+     "pen": [
+      "Perawatan lansia dilakukan sebagai tim dengan profesi lain, seperti tenaga medis. Detail perawatan dan informasi medis dibagikan kepada tim.",
+      "Berbagi informasi dilakukan lewat catatan, seperti rencana perawatan, catatan kasus, dan buku serah-terima, serta lewat rapat atau serah-terima tugas."
+     ],
+     "situasi": {
+      "tanya": "Seorang staf pulang dan shift berikutnya tidak tahu bahwa pengguna sudah dua kali menolak obat. Apa penyebab masalahnya?",
+      "jawab": "Informasi tidak dibagikan lewat catatan atau serah-terima tugas.",
+      "alasan": "Informasi penting harus dicatat dan disampaikan kepada tim."
+     },
+     "cek": [
+      {
+       "q": "Buku serah-terima tugas termasuk bentuk catatan.",
+       "a": true,
+       "why": "Itu salah satu bentuk catatan."
+      },
+      {
+       "q": "Informasi pengguna cukup diingat satu staf saja.",
+       "a": false,
+       "why": "Informasi dibagikan kepada tim."
+      },
+      {
+       "q": "Rapat termasuk cara berbagi informasi.",
+       "a": true,
+       "why": "Rapat dan serah-terima juga cara berbagi."
+      }
+     ],
+     "ringkas": [
+      "Perawatan dilakukan sebagai tim.",
+      "Bagikan lewat catatan dan rapat.",
+      "Serah-terima tugas juga penting."
+     ]
+    },
+    {
+     "judul": "Penulisan catatan",
+     "tujuan": "Kamu bisa menulis catatan yang jelas dengan fakta dan 5W1H.",
+     "istilah": [],
+     "poin": [
+      "Tulis pada hari yang sama dengan tanggal dan waktu.",
+      "Bedakan fakta subjektif dan objektif.",
+      "Gunakan 5W1H agar jelas."
+     ],
+     "pen": [
+      "Catatan membantu memberi layanan berkualitas dan memastikan kerja tim berjalan. Catat kondisi pengguna, upaya yang dilakukan, dan reaksinya.",
+      "Tulis kejadian pada hari yang sama, catat tanggal dan waktu dengan akurat, dan tulis fakta. Fakta subjektif berasal dari pengguna, seperti keluhan. Fakta objektif berasal dari pengamatan staf, seperti tekanan darah dan suhu.",
+      "Tulis dengan jelas: kapan, di mana, siapa, apa, mengapa, dan bagaimana."
+     ],
+     "situasi": {
+      "tanya": "Staf menulis catatan \"pengguna sakit.\" Apa kekurangannya?",
+      "jawab": "Tidak ada waktu, lokasi, sebab, dan fakta yang jelas, seperti suhu atau keluhan spesifik.",
+      "alasan": "Catatan harus berisi fakta dengan 5W1H agar bisa dipahami tim."
+     },
+     "cek": [
+      {
+       "q": "Catatan sebaiknya ditulis pada hari kejadian.",
+       "a": true,
+       "why": "Itu dasar penulisan catatan."
+      },
+      {
+       "q": "Fakta objektif berasal dari keluhan pengguna.",
+       "a": false,
+       "why": "Keluhan termasuk fakta subjektif."
+      },
+      {
+       "q": "Catatan yang baik memuat kapan, di mana, dan siapa.",
+       "a": true,
+       "why": "Itu bagian dari 5W1H."
+      }
+     ],
+     "ringkas": [
+      "Tulis pada hari yang sama.",
+      "Bedakan fakta subjektif dan objektif.",
+      "Gunakan kapan, di mana, siapa, apa, mengapa, bagaimana."
+     ]
+    },
+    {
+     "judul": "Informasi pribadi dan kerahasiaan",
+     "tujuan": "Kamu bisa menjelaskan batas membagikan informasi pribadi pengguna.",
+     "istilah": [],
+     "poin": [
+      "Bagikan informasi pribadi hanya dengan persetujuan pengguna.",
+      "Jangan membicarakan pengguna di luar tempat kerja.",
+      "Jangan unggah informasi pengguna di media sosial."
+     ],
+     "pen": [
+      "Staf wajib menjaga kerahasiaan sebagai bagian etika profesi. Untuk membagikan informasi pribadi, perlu persetujuan dari pengguna.",
+      "Informasi pribadi meliputi nama, alamat, nomor telepon, dan foto pengguna.",
+      "Jangan membicarakan pengguna dan tempat kerja di luar tempat kerja, dan jangan menulis informasinya di internet atau media sosial."
+     ],
+     "situasi": {
+      "tanya": "Seorang staf memotret pengguna di kegiatan panti lalu mengunggahnya ke media sosial pribadinya. Apa yang salah?",
+      "jawab": "Foto pengguna diunggah tanpa persetujuan pengguna, yang melanggar kerahasiaan.",
+      "alasan": "Foto termasuk informasi pribadi dan tidak boleh dibagikan tanpa izin."
+     },
+     "cek": [
+      {
+       "q": "Nama dan alamat pengguna termasuk informasi pribadi.",
+       "a": true,
+       "why": "Itu jenis informasi pribadi."
+      },
+      {
+       "q": "Foto pengguna boleh diunggah tanpa izin.",
+       "a": false,
+       "why": "Foto harus dengan persetujuan pengguna."
+      },
+      {
+       "q": "Staf boleh membicarakan pengguna di luar tempat kerja.",
+       "a": false,
+       "why": "Itu dilarang."
+      }
+     ],
+     "ringkas": [
+      "Informasi pribadi perlu izin pengguna.",
+      "Jangan bicara soal pengguna di luar kerja.",
+      "Jangan unggah informasi pengguna."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D1",
+   "judul": "Perawatan lansia untuk berpindah",
+   "tujuan": "Kamu bisa menjelaskan arti berpindah, posisi tubuh, dan cara membantu pengguna berpindah dengan aman.",
+   "pelajaran": [
+    {
+     "judul": "Makna berpindah dan ADL/IADL",
+     "tujuan": "Kamu bisa menjelaskan hubungan berpindah dengan ADL dan IADL.",
+     "istilah": [],
+     "poin": [
+      "Berpindah terhubung dengan semua aktivitas hidup.",
+      "ADL untuk gerak dasar, IADL untuk kehidupan di rumah dan masyarakat."
+     ],
+     "pen": [
+      "Berpindah memperluas jangkauan aktivitas. Kita berpindah untuk makan, buang air, dan mandi, jadi berpindah terhubung dengan semua aktivitas hidup.",
+      "ADL adalah gerakan fisik dasar untuk hidup mandiri: bergerak, makan, berpakaian, buang air, dan mandi. IADL adalah kemampuan untuk hidup di rumah dan masyarakat, seperti mengelola uang, belanja, mencuci, naik transportasi, dan memakai alat komunikasi."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna sudah bisa makan sendiri, tetapi tidak bisa pergi ke kamar mandi sendiri. Termasuk ADL atau IADL?",
+      "jawab": "ADL, karena buang air termasuk gerak dasar hidup mandiri.",
+      "alasan": "ADL mencakup buang air dan mandi, sedangkan IADL mencakup belanja dan keuangan."
+     },
+     "cek": [
+      {
+       "q": "Buang air termasuk ADL.",
+       "a": true,
+       "why": "Itu salah satu ADL."
+      },
+      {
+       "q": "Mengelola uang termasuk ADL.",
+       "a": false,
+       "why": "Mengelola uang termasuk IADL."
+      },
+      {
+       "q": "Berpindah terhubung dengan aktivitas makan dan mandi.",
+       "a": true,
+       "why": "Berpindah dibutuhkan untuk aktivitas tersebut."
+      }
+     ],
+     "ringkas": [
+      "Berpindah memperluas aktivitas.",
+      "ADL: gerak dasar hidup mandiri.",
+      "IADL: hidup di rumah dan masyarakat."
+     ]
+    },
+    {
+     "judul": "Posisi tubuh",
+     "tujuan": "Kamu bisa menyebutkan posisi berdiri, duduk, dan rekumben serta posisi santai.",
+     "istilah": [],
+     "poin": [
+      "Ada posisi berdiri, duduk, dan rekumben.",
+      "Posisi santai harus nyaman dan stabil."
+     ],
+     "pen": [
+      "Posisi dasar ada tiga: berdiri, duduk (tegak lurus, selonjor, di kursi, setengah duduk), dan rekumben (telentang/supinasi, miring/lateral, tengkurap/pronasi).",
+      "Posisi santai yang stabil: telentang dengan postur paling stabil. Miring ke kanan dengan bantal di depan dada dan di antara kaki. Setengah duduk dengan kaki bagian bawah diangkat atau diganjal bantal di bawah lutut."
+     ],
+     "situasi": {
+      "tanya": "Pengguna mengeluh tidak nyaman saat berbaring miring tanpa bantal. Apa yang sebaiknya dilakukan staf?",
+      "jawab": "Pasang bantal di depan dada dan di antara kaki agar posisi lateral lebih stabil.",
+      "alasan": "Bantal membantu posisi lateral yang nyaman dan stabil."
+     },
+     "cek": [
+      {
+       "q": "Posisi rekumben terdiri dari supinasi, lateral, dan pronasi.",
+       "a": true,
+       "why": "Itu tiga jenis posisi rekumben."
+      },
+      {
+       "q": "Posisi setengah duduk disebut posisi Fowler.",
+       "a": true,
+       "why": "Posisi Fowler atau semi-Fowler adalah setengah duduk."
+      },
+      {
+       "q": "Posisi supinasi adalah posisi miring.",
+       "a": false,
+       "why": "Supinasi adalah telentang."
+      }
+     ],
+     "ringkas": [
+      "Posisi: berdiri, duduk, rekumben.",
+      "Posisi santai harus stabil.",
+      "Pakai bantal untuk kenyamanan."
+     ]
+    },
+    {
+     "judul": "Sindrom disuse, dekubitus, dan alat bantu",
+     "tujuan": "Kamu bisa menjelaskan sindrom disuse, cara mencegah dekubitus, dan jenis alat bantu.",
+     "istilah": [],
+     "poin": [
+      "Cegah dekubitus dengan ubah posisi.",
+      "Periksa kulit saat berganti pakaian atau mandi.",
+      "Pilih alat bantu sesuai kondisi pengguna."
+     ],
+     "pen": [
+      "Sindrom disuse adalah kondisi mental dan fisik yang muncul saat beristirahat lama atau aktivitas menurun. Penyebabnya bisa penurunan fungsi mental, indra, jantung, paru, dan organ dalam, atrofi otot, dan kontraktur.",
+      "Dekubitus terjadi karena gangguan sirkulasi pada tulang yang tertekan saat berbaring lama. Seprai kusut dan gesekan juga memicu dekubitus. Cegah dengan beranjak dari tempat tidur jika bisa, mengubah posisi berkala, dan asupan gizi yang cukup. Laporkan kemerahan kulit.",
+      "Alat bantu: tongkat T untuk ringan dan mudah dipakai, tongkat banyak titik untuk pijakan tidak stabil, alat bantu jalan yang lebih stabil, dan alat pemindah untuk mengurangi beban staf."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna tidak bisa bergerak sendiri dan tampak kemerahan di tulang pantatnya. Apa yang harus dilakukan staf?",
+      "jawab": "Ubah posisinya secara berkala, periksa kulit, dan laporkan kemerahan kepada tenaga kesehatan.",
+      "alasan": "Kemerahan di area tertekan bisa menjadi dekubitus."
+     },
+     "cek": [
+      {
+       "q": "Dekubitus terjadi karena tekanan dan gangguan sirkulasi.",
+       "a": true,
+       "why": "Itu penyebab dekubitus."
+      },
+      {
+       "q": "Tongkat T cocok untuk pijakan yang tidak stabil.",
+       "a": false,
+       "why": "Tongkat banyak titik cocok untuk pijakan tidak stabil."
+      },
+      {
+       "q": "Kemerahan kulit perlu dilaporkan kepada ahli kesehatan.",
+       "a": true,
+       "why": "Itu langkah yang dianjurkan."
+      }
+     ],
+     "ringkas": [
+      "Ubah posisi cegah dekubitus.",
+      "Laporkan kemerahan kulit.",
+      "Pilih alat bantu yang sesuai."
+     ]
+    },
+    {
+     "judul": "Membantu bangkit dan berpindah",
+     "tujuan": "Kamu bisa menjelaskan langkah dasar membantu pengguna berbalik, bangkit, dan berpindah.",
+     "istilah": [],
+     "poin": [
+      "Periksa kondisi, jelaskan, dan minta persetujuan.",
+      "Atur tinggi tempat tidur.",
+      "Sangga lutut sisi sakit agar tidak tertekuk."
+     ],
+     "pen": [
+      "Langkah dasar untuk semua praktik: periksa kondisi fisik pengguna, jelaskan tujuan dan detailnya, dapatkan persetujuan, lalu atur tinggi tempat tidur agar mudah dan mengurangi beban pinggang.",
+      "Untuk membalik diri, tegakkan lutut, minta pengguna miring menghadap ke sisi yang sehat, tarik pinggang ke belakang, lalu atur posisi kaki. Untuk bangkit dari posisi miring, turunkan kaki ke tepi tempat tidur, minta pengguna menekan siku, lalu angkat tubuh atas.",
+      "Untuk berdiri, tumpukan berat pada kaki sehat dan sangga lutut sisi sakit agar tidak tertekuk. Minta pengguna mencondongkan tubuh ke depan.",
+      "Dorong kemampuan pengguna sendiri. Staf membantu hanya yang tidak bisa dilakukan pengguna."
+     ],
+     "situasi": {
+      "tanya": "Saat pengguna hemiplegia kiri hendak berdiri, lututnya tiba-tiba menekuk. Apa yang harus dilakukan staf?",
+      "jawab": "Sangga lutut sisi sakit dengan tangan, dan minta pengguna berdiri sambil mencondongkan tubuh ke depan.",
+      "alasan": "Lutut yang tertekuk bisa membuat pengguna jatuh ke sisi sakit."
+     },
+     "cek": [
+      {
+       "q": "Atur tinggi tempat tidur agar mengurangi beban pinggang staf.",
+       "a": true,
+       "why": "Itu tujuan pengaturan tinggi tempat tidur."
+      },
+      {
+       "q": "Pengguna sebaiknya ditarik paksa saat bangkit.",
+       "a": false,
+       "why": "Dorong kemampuan pengguna sendiri."
+      },
+      {
+       "q": "Sisi sakit disangga agar lutut tidak tertekuk.",
+       "a": true,
+       "why": "Itu langkah penting saat berdiri."
+      }
+     ],
+     "ringkas": [
+      "Periksa, jelaskan, minta persetujuan.",
+      "Atur tinggi tempat tidur.",
+      "Sangga sisi sakit, dorong kemampuan sendiri."
+     ]
+    },
+    {
+     "judul": "Berjalan, tangga, dan kursi roda",
+     "tujuan": "Kamu bisa menjelaskan cara mendampingi pengguna berjalan, menaiki tangga, dan memakai kursi roda dengan aman.",
+     "istilah": [],
+     "poin": [
+      "Pakai cara berjalan 3 gerakan agar stabil.",
+      "Gunakan rem kursi roda saat berhenti.",
+      "Jelaskan dulu saat berpindah medan."
+     ],
+     "pen": [
+      "Berjalan dengan tongkat untuk hemiplegia: cara 2 gerakan (tongkat dan sisi sakit, lalu sisi sehat) atau 3 gerakan (tongkat, sisi sakit, lalu sisi sehat). Cara 3 gerakan lebih stabil.",
+      "Naik tangga: staf satu langkah di belakang. Urutannya tongkat, kaki sehat, lalu kaki sakit. Turun tangga: staf di depan, urutannya tongkat, kaki sakit, lalu kaki sehat. Gunakan susuran jika ada.",
+      "Kursi roda: periksa tekanan ban dan rem sebelum dipakai. Gunakan rem setiap kali berhenti, walau tidak ada orang di kursi. Saat berpindah dari tempat tidur, kursi roda diletakkan di sisi sehat dan rem diaktifkan.",
+      "Saat menaiki atau menuruni undakan, jelaskan dulu kepada pengguna. Saat menuruni lereng curam, kursi roda dihadapkan ke belakang agar pengguna tidak merosot."
+     ],
+     "situasi": {
+      "tanya": "Staf akan membawa pengguna menuruni lereng curam dengan kursi roda. Bagaimana posisi kursi roda yang benar?",
+      "jawab": "Hadapkan kursi roda ke belakang, jelaskan dulu kepada pengguna, dan jaga kaki pengguna.",
+      "alasan": "Posisi menghadap ke belakang mencegah pengguna merosot dari kursi."
+     },
+     "cek": [
+      {
+       "q": "Cara berjalan 3 gerakan lebih stabil dibanding 2 gerakan.",
+       "a": true,
+       "why": "Itu perbandingannya."
+      },
+      {
+       "q": "Rem kursi roda cukup dipakai saat ada orang duduk.",
+       "a": false,
+       "why": "Rem harus dipakai setiap berhenti."
+      },
+      {
+       "q": "Saat menuruni lereng, kursi roda dihadapkan ke belakang.",
+       "a": true,
+       "why": "Itu langkah yang dianjurkan."
+      }
+     ],
+     "ringkas": [
+      "Berjalan: cara 3 gerakan lebih stabil.",
+      "Tangga dan lereng: atur posisi staf.",
+      "Rem kursi roda selalu dipakai saat berhenti."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D2",
+   "judul": "Perawatan lansia untuk makan",
+   "tujuan": "Kamu bisa menjelaskan arti makan, alur makan dan menelan, serta cara membantu makan dengan aman.",
+   "pelajaran": [
+    {
+     "judul": "Makna dan alur makan",
+     "tujuan": "Kamu bisa menjelaskan fase makan dan menelan.",
+     "istilah": [],
+     "poin": [
+      "Makan penting untuk gizi dan ritme hidup.",
+      "Gangguan menelan bisa membuat tersedak."
+     ],
+     "pen": [
+      "Makan memasukkan gizi ke tubuh dan membantu menjaga ritme hidup. Makan juga kesenangan dan kesempatan berkomunikasi.",
+      "Alur makan dan menelan: fase pendahuluan (mengenali makanan dan keluar air liur), fase persiapan (mengunyah dan membentuk bolus), fase rongga mulut (lidah mengantar bolus ke faring), fase faring (refleks menelan, epiglotis menutup trakea), dan fase esofagus (bolus turun ke lambung).",
+      "Gangguan di salah satu alur membuat makan tidak aman. Ini disebut gangguan makan dan menelan."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna sering batuk saat menelan dan makanan sering tersisa di mulut. Fase apa yang mungkin terganggu?",
+      "jawab": "Fase faring atau rongga mulut, karena refleks menelan atau pengantaran bolus terganggu.",
+      "alasan": "Batuk saat menelan dan sisa makanan menandakan gangguan menelan."
+     },
+     "cek": [
+      {
+       "q": "Epiglotis menutup untuk mencegah bolus masuk trakea.",
+       "a": true,
+       "why": "Itu fungsi epiglotis pada fase faring."
+      },
+      {
+       "q": "Fase pendahuluan adalah saat bolus turun ke lambung.",
+       "a": false,
+       "why": "Itu fase esofagus."
+      },
+      {
+       "q": "Gangguan dalam alur makan membuat makan tidak aman.",
+       "a": true,
+       "why": "Itu definisi gangguan makan dan menelan."
+      }
+     ],
+     "ringkas": [
+      "Makan: gizi dan kesenangan.",
+      "Alur makan punya lima fase.",
+      "Gangguan menelan bisa membuat tersedak."
+     ]
+    },
+    {
+     "judul": "Bentuk makanan dan postur",
+     "tujuan": "Kamu bisa menyebutkan bentuk makanan sesuai kemampuan mengunyah dan postur makan yang aman.",
+     "istilah": [],
+     "poin": [
+      "Sesuaikan bentuk makanan dengan kemampuan mengunyah.",
+      "Jaga postur dagu tidak naik."
+     ],
+     "pen": [
+      "Bentuk makanan disesuaikan: cincang (dipotong kecil), pasta (dihaluskan), lunak (tetap bentuk asli tapi lebih lunak), dan kental (dikentalkan agar tidak tersedak).",
+      "Postur duduk benar: kaki di lantai, badan condong sedikit ke depan, dagu ditarik. Dagu yang naik membuat mudah salah menelan.",
+      "Jika sulit duduk, makan di tempat tidur dengan sandaran dinaikkan. Jika sulit tegak, pengguna bisa berbaring miring, dengan sisi sehat di bawah bila hemiplegia."
+     ],
+     "situasi": {
+      "tanya": "Seorang lansia sulit mengunyah daging keras. Bentuk makanan apa yang sebaiknya disiapkan?",
+      "jawab": "Makanan cincang atau lunak, sesuai kemampuan mengunyahnya.",
+      "alasan": "Bentuk makanan harus sesuai kemampuan mengunyah dan menelan."
+     },
+     "cek": [
+      {
+       "q": "Makanan kental membantu orang yang sulit menelan agar tidak tersedak.",
+       "a": true,
+       "why": "Itu tujuan makanan kental."
+      },
+      {
+       "q": "Dagu sebaiknya dinaikkan saat makan agar mudah menelan.",
+       "a": false,
+       "why": "Dagu naik membuat mudah salah menelan."
+      },
+      {
+       "q": "Pengguna sulit duduk bisa makan di tempat tidur.",
+       "a": true,
+       "why": "Itu alternatif yang dianjurkan."
+      }
+     ],
+     "ringkas": [
+      "Bentuk makanan sesuai kemampuan.",
+      "Postur badan condong, dagu ditarik.",
+      "Makan di tempat tidur jika perlu."
+     ]
+    },
+    {
+     "judul": "Praktik membantu makan",
+     "tujuan": "Kamu bisa menjelaskan urutan membantu makan dan langkah setelahnya.",
+     "istilah": [],
+     "poin": [
+      "Periksa pantangan makanan sebelum makan.",
+      "Tarik sendok mendatar dan jangan mengajak bicara saat mengunyah.",
+      "Pengguna tetap duduk 30 menit setelah makan."
+     ],
+     "pen": [
+      "Urutan: periksa kondisi dan pantangan makanan karena pengobatan atau alergi, minta pengguna cuci tangan, pindah ke meja makan, lalu letakkan makanan di depan pengguna. Staf duduk di sisi tangan dominan atau menyerong di depan sisi sehat.",
+      "Selama makan: minta minum dulu, sesuaikan kecepatan dengan pengguna, suapkan dari sudut mulut sisi sehat pada pengguna lumpuh, dan jangan mengajak bicara saat mengunyah. Tarik sendok mendatar, bukan ke atas.",
+      "Setelah makan: pastikan tidak ada sisa makanan di mulut, lakukan perawatan rongga mulut, dan minta pengguna tetap duduk sekitar 30 menit untuk mencegah pneumonia aspirasi.",
+      "Untuk pengguna tunanetra, gunakan posisi jam, misalnya sumpit di arah jam enam."
+     ],
+     "situasi": {
+      "tanya": "Setelah makan, seorang pengguna langsung minta dibaringkan. Apa yang sebaiknya dilakukan staf?",
+      "jawab": "Minta pengguna tetap duduk sekitar 30 menit dan lakukan perawatan rongga mulut.",
+      "alasan": "Berbaring setelah makan meningkatkan risiko pneumonia aspirasi."
+     },
+     "cek": [
+      {
+       "q": "Pengguna sebaiknya tetap duduk sekitar 30 menit setelah makan.",
+       "a": true,
+       "why": "Itu untuk mencegah pneumonia aspirasi."
+      },
+      {
+       "q": "Sendok ditarik ke atas saat menyuapi.",
+       "a": false,
+       "why": "Sendok ditarik mendatar."
+      },
+      {
+       "q": "Staf boleh mengajak bicara saat pengguna mengunyah.",
+       "a": false,
+       "why": "Jangan bicara saat mengunyah."
+      }
+     ],
+     "ringkas": [
+      "Periksa pantangan dan kondisi.",
+      "Suapi dengan tenang, sendok mendatar.",
+      "Tetap duduk 30 menit setelah makan."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D3",
+   "judul": "Perawatan lansia untuk ekskresi",
+   "tujuan": "Kamu bisa menjelaskan mekanisme berkemih dan buang air besar, serta cara membantu dengan menjaga martabat.",
+   "pelajaran": [
+    {
+     "judul": "Mekanisme berkemih dan buang air besar",
+     "tujuan": "Kamu bisa menjelaskan cara urine dan feses terbentuk dan keluar.",
+     "istilah": [],
+     "poin": [
+      "Urine normal sekitar 1000–1500 ml per hari.",
+      "Feses normal 1–2 kali per hari.",
+      "Postur condong ke depan membantu buang air besar."
+     ],
+     "pen": [
+      "Urine dibuat di ginjal, disimpan di kandung kemih (kapasitas sekitar 500 ml), lalu keluar lewat uretra. Keinginan berkemih muncul saat urine sekitar 200–300 ml terkumpul.",
+      "Makanan dicerna di lambung dan usus halus, nutrisi diserap, lalu sisanya menjadi feses di usus besar. Keinginan buang air besar muncul saat feses menumpuk di rektum.",
+      "Postur saat buang air besar: condong ke depan dan tumit dinaikkan, agar anus lurus dengan rektum."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna mengeluarkan urine lebih dari 3000 ml per hari dan sering buang air kecil. Apa artinya?",
+      "jawab": "Poliuria, yang perlu dilaporkan kepada tenaga medis.",
+      "alasan": "Volume urine di atas 2000 ml per hari termasuk poliuria."
+     },
+     "cek": [
+      {
+       "q": "Keinginan berkemih muncul saat urine sekitar 200–300 ml.",
+       "a": true,
+       "why": "Itu batas keinginan berkemih."
+      },
+      {
+       "q": "Urine normal sekitar 300–500 ml per hari.",
+       "a": false,
+       "why": "Itu oliguria, urine normal 1000–1500 ml."
+      },
+      {
+       "q": "Postur condong ke depan membantu buang air besar.",
+       "a": true,
+       "why": "Itu postur yang dianjurkan."
+      }
+     ],
+     "ringkas": [
+      "Urine: ginjal, kandung kemih, uretra.",
+      "Feses: usus besar lalu rektum.",
+      "Catat jumlah dan warna urine."
+     ]
+    },
+    {
+     "judul": "Inkontinensia dan konstipasi",
+     "tujuan": "Kamu bisa menyebutkan jenis inkontinensia, konstipasi, dan diare serta cara mengatasinya.",
+     "istilah": [],
+     "poin": [
+      "Kenali jenis inkontinensia.",
+      "Cegah dehidrasi saat diare.",
+      "Laporkan diare akut dan konstipasi yang tidak membaik."
+     ],
+     "pen": [
+      "Inkontinensia urine adalah urine keluar tidak terkontrol. Jenisnya: stres (saat batuk atau bersin), urgensi (tidak sempat ke toilet), luapan (saluran tertutup), refleks (akibat cedera saraf), dan fungsional (gerak atau lokasi toilet tidak diketahui).",
+      "Konstipasi adalah berkurangnya frekuensi atau volume buang air besar. Atasi dengan kebiasaan teratur, cairan cukup, serat, dan olahraga. Laporkan bila tidak membaik.",
+      "Diare adalah feses encer dan banyak air. Cegah dehidrasi, berikan air hangat atau minuman olahraga, bersihkan kulit sekitar anus, dan laporkan diare akut karena bisa penyakit menular."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna mengompol saat batuk tetapi tidak merasa ingin berkemih. Jenis inkontinensia apa ini?",
+      "jawab": "Inkontinensia urine stres.",
+      "alasan": "Mengompol saat ada tekanan di perut, seperti batuk, adalah inkontinensia stres."
+     },
+     "cek": [
+      {
+       "q": "Inkontinensia urine urgensi terjadi karena tidak sempat ke toilet.",
+       "a": true,
+       "why": "Itu ciri urgensi."
+      },
+      {
+       "q": "Diare akut bisa dicurigai sebagai penyakit menular.",
+       "a": true,
+       "why": "Karena itu harus dilaporkan."
+      },
+      {
+       "q": "Konstipasi diatasi dengan mengurangi serat.",
+       "a": false,
+       "why": "Serat justru membantu."
+      }
+     ],
+     "ringkas": [
+      "Kenali jenis inkontinensia.",
+      "Diare: cegah dehidrasi, laporkan.",
+      "Konstipasi: serat, cairan, gerak."
+     ]
+    },
+    {
+     "judul": "Praktik membantu ekskresi",
+     "tujuan": "Kamu bisa menjelaskan cara membantu pengguna ke toilet, memakai pispot, dan mengganti popok dengan menjaga martabat.",
+     "istilah": [],
+     "poin": [
+      "Jaga martabat dan privasi.",
+      "Gunakan sarung tangan sekali pakai.",
+      "Bersihkan dari uretra ke anus pada wanita."
+     ],
+     "pen": [
+      "Dasarnya: jaga rasa malu pengguna, pakai sarung tangan dan celemek sekali pakai, dan pilih alat yang sesuai kondisi.",
+      "Ke toilet: pandu pengguna, minta berpegangan pada sisi sehat, turunkan celana dengan pengguna di posisi stabil, lalu keluar dan masuk lagi saat pengguna memberi isyarat selesai.",
+      "Pispot: tutup tirai, atur tinggi tempat tidur, beri lembaran kedap air, dan jaga privasi dengan handuk di perut. Untuk popok, bersihkan area genital dengan air hangat setara suhu tubuh. Untuk wanita, bersihkan dari uretra ke anus.",
+      "Setelah membantu, periksa kulit, rapikan pakaian dan seprai, dan atur pergantian udara."
+     ],
+     "situasi": {
+      "tanya": "Saat mengganti popok seorang wanita, staf membersihkan dari anus ke uretra. Apa yang salah?",
+      "jawab": "Pembersihan harus dari uretra ke anus untuk mencegah infeksi.",
+      "alasan": "Membersihkan dari anus ke uretra dapat membawa bakteri ke saluran kemih."
+     },
+     "cek": [
+      {
+       "q": "Air pembersih sebaiknya sama dengan suhu tubuh.",
+       "a": true,
+       "why": "Area genital sensitif terhadap suhu."
+      },
+      {
+       "q": "Pembersihan area genital wanita dilakukan dari anus ke uretra.",
+       "a": false,
+       "why": "Dari uretra ke anus."
+      },
+      {
+       "q": "Kulit diperiksa setelah membantu ekskresi.",
+       "a": true,
+       "why": "Itu langkah setelah membantu."
+      }
+     ],
+     "ringkas": [
+      "Jaga martabat dan privasi.",
+      "Air sama suhu tubuh, dari uretra ke anus.",
+      "Periksa kulit setelah membantu."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D4",
+   "judul": "Perawatan lansia untuk merapikan diri",
+   "tujuan": "Kamu bisa menjelaskan arti merapikan diri dan cara membantu berpakaian, mencuci muka, dan merawat gigi.",
+   "pelajaran": [
+    {
+     "judul": "Makna merapikan diri",
+     "tujuan": "Kamu bisa menjelaskan manfaat merapikan diri.",
+     "istilah": [],
+     "poin": [
+      "Merapikan diri menunjukkan jati diri.",
+      "Dukungan disesuaikan musim dan kondisi pengguna."
+     ],
+     "pen": [
+      "Merapikan diri berarti merawat diri sendiri, seperti mencuci muka, menata rambut, dan berpakaian. Ini membantu kebersihan, mengekspresikan individualitas, dan menjaga hubungan dengan masyarakat.",
+      "Manfaatnya: mengatur suhu dan kondisi kulit, menjaga fungsi mental dan fisik, menciptakan rasa aman dan nyaman, meningkatkan ritme hidup, dan membantu mengekspresikan jati diri."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna selalu memakai pakaian rapi saat masih bekerja, tetapi sekarang hanya mau memakai baju tidur. Apa yang sebaiknya dilakukan staf?",
+      "jawab": "Hormati gaya hidupnya, tawarkan pilihan pakaian yang sesuai musim, dan ajak ikut memilih.",
+      "alasan": "Merapikan diri berkaitan dengan jati diri dan gaya hidup pengguna."
+     },
+     "cek": [
+      {
+       "q": "Merapikan diri membantu mengekspresikan individualitas.",
+       "a": true,
+       "why": "Itu salah satu manfaatnya."
+      },
+      {
+       "q": "Pakaian harus selalu sama untuk semua pengguna.",
+       "a": false,
+       "why": "Pakaian sesuai gaya hidup dan preferensi pengguna."
+      },
+      {
+       "q": "Dukungan merapikan diri disesuaikan musim.",
+       "a": true,
+       "why": "Itu hal yang perlu diperhatikan."
+      }
+     ],
+     "ringkas": [
+      "Merapikan diri: jati diri dan kebersihan.",
+      "Hormati gaya hidup pengguna.",
+      "Sesuaikan dengan musim dan kondisi."
+     ]
+    },
+    {
+     "judul": "Berpakaian dan merawat wajah",
+     "tujuan": "Kamu bisa menjelaskan cara membantu pengguna berganti pakaian dan merawat wajah.",
+     "istilah": [],
+     "poin": [
+      "Lepas pakaian dari sisi sehat dan pakai dari sisi sakit.",
+      "Pastikan pakaian tidak kusut.",
+      "Lembapkan kulit setelah mencuci muka."
+     ],
+     "pen": [
+      "Hindari kulit terbuka dan pertimbangkan rasa malu. Pengguna lumpuh melepas pakaian dari sisi sehat dan memakai dari sisi sakit.",
+      "Berganti baju atasan dengan posisi duduk: lepas dari sisi sehat, pakai dari sisi sakit, lalu pastikan tidak ada yang kusut. Celana panjang dilepas dan dipakai dengan bantuan berdiri atau mengangkat pinggang sesuai kemampuan.",
+      "Mencuci muka setelah bangun dapat membersihkan dan menyegarkan kulit. Pengguna yang tidak bisa sendiri dibantu menyeka wajah dengan handuk hangat, lalu dilembapkan. Penyikatan kulit kepala membantu sirkulasi."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna hemiplegia kanan akan dipakaikan baju atasan. Dari sisi mana dipakaikan?",
+      "jawab": "Dari lengan sisi sakit dulu, lalu sisi sehat.",
+      "alasan": "Sisi sakit lebih sulit digerakkan, jadi dipakaikan lebih dulu saat pakaian masih longgar."
+     },
+     "cek": [
+      {
+       "q": "Pengguna lumpuh melepas pakaian dari sisi sehat.",
+       "a": true,
+       "why": "Itu langkah yang dianjurkan."
+      },
+      {
+       "q": "Pakaian dipakai dari sisi sehat dulu pada pengguna lumpuh.",
+       "a": false,
+       "why": "Sisi sakit dulu saat memakai."
+      },
+      {
+       "q": "Kulit wajah sebaiknya dilembapkan setelah dicuci.",
+       "a": true,
+       "why": "Agar tidak kering."
+      }
+     ],
+     "ringkas": [
+      "Lepas dari sisi sehat, pakai dari sisi sakit.",
+      "Pastikan pakaian tidak kusut.",
+      "Lembapkan setelah cuci muka."
+     ]
+    },
+    {
+     "judul": "Merawat kuku, cukur, dan gigi",
+     "tujuan": "Kamu bisa menjelaskan cara merawat kuku, mencukur, dan menjaga kebersihan mulut serta gigi palsu.",
+     "istilah": [],
+     "poin": [
+      "Potong kuku setelah mandi.",
+      "Gosok gigi tanpa menaikkan dagu.",
+      "Simpan gigi palsu dalam air."
+     ],
+     "pen": [
+      "Kuku dipotong setelah mandi saat kuku melunak. Periksa kulit di sekitarnya, dan laporkan kelainan kepada tenaga medis.",
+      "Saat mencukur dengan alat listrik, pegang tegak lurus kulit, regangkan kerutan kulit, dan lindungi kulit dengan losion.",
+      "Perawatan rongga mulut mencegah lubang gigi, penyakit gusi, bau napas, dan pneumonia aspirasi. Gosok gigi satu per satu, dari depan atau belakang, tanpa menaikkan dagu. Perhatikan sisi yang lumpuh karena sisa makanan sering tertinggal di sana.",
+      "Gigi palsu dilepas dan dicuci setiap habis makan, lalu disimpan dalam air atau pembersih khusus agar tidak retak."
+     ],
+     "situasi": {
+      "tanya": "Gusi seorang pengguna berdarah saat disikat. Apa yang sebaiknya dilakukan staf?",
+      "jawab": "Hentikan penyikatan di area itu dan laporkan kepada tenaga medis.",
+      "alasan": "Pendarahan atau pembengkakan gusi harus dilaporkan kepada tenaga medis."
+     },
+     "cek": [
+      {
+       "q": "Gigi palsu sebaiknya disimpan dalam keadaan kering.",
+       "a": false,
+       "why": "Gigi palsu bisa retak jika kering, simpan dalam air."
+      },
+      {
+       "q": "Kuku dipotong saat kondisinya melunak setelah mandi.",
+       "a": true,
+       "why": "Itu waktu yang dianjurkan."
+      },
+      {
+       "q": "Pendarahan gusi dilaporkan kepada tenaga medis.",
+       "a": true,
+       "why": "Itu langkah yang dianjurkan."
+      }
+     ],
+     "ringkas": [
+      "Kuku dipotong setelah mandi.",
+      "Gosok gigi tanpa menaikkan dagu.",
+      "Simpan gigi palsu dalam air."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D5",
+   "judul": "Perawatan lansia untuk mandi dan menjaga kebersihan tubuh",
+   "tujuan": "Kamu bisa menjelaskan manfaat mandi, fungsi kulit, dan langkah membantu mandi serta mandi seka dengan aman.",
+   "pelajaran": [
+    {
+     "judul": "Manfaat mandi dan fungsi kulit",
+     "tujuan": "Kamu bisa menjelaskan manfaat mandi dan fungsi kulit.",
+     "istilah": [],
+     "poin": [
+      "Mandi menyegarkan dan memperbaiki sirkulasi.",
+      "Bagian berlipat perlu dibersihkan dengan teliti."
+     ],
+     "pen": [
+      "Mandi menghilangkan kotoran dan menjaga kebersihan. Mandi juga melebarkan pembuluh darah, melancarkan sirkulasi, mengurangi nyeri sendi dan otot, meningkatkan nafsu makan, dan mengurangi stres.",
+      "Kulit melindungi organ dalam, mencegah zat berbahaya, menjaga kelembapan, dan mengatur suhu tubuh. Kelenjar ekrin tersebar dan tidak berbau. Kelenjar apokrin di ketiak dan area lain berbau.",
+      "Bagian kulit yang berlipat paling mudah kotor."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna mengeluh tubuhnya terasa kaku dan nafsu makannya kurang. Apa manfaat mandi yang bisa membantu?",
+      "jawab": "Mandi melancarkan sirkulasi, mengurangi nyeri otot dan sendi, serta meningkatkan nafsu makan.",
+      "alasan": "Mandi memperbaiki sirkulasi dan fungsi pencernaan."
+     },
+     "cek": [
+      {
+       "q": "Kelenjar apokrin tersebar di seluruh tubuh dan tidak berbau.",
+       "a": false,
+       "why": "Yang tidak berbau adalah kelenjar ekrin."
+      },
+      {
+       "q": "Mandi dapat mengurangi nyeri sendi dan otot.",
+       "a": true,
+       "why": "Itu salah satu efek mandi."
+      },
+      {
+       "q": "Bagian kulit yang berlipat mudah kotor.",
+       "a": true,
+       "why": "Itu ciri bagian yang mudah kotor."
+      }
+     ],
+     "ringkas": [
+      "Mandi menyegarkan dan melancarkan sirkulasi.",
+      "Kulit melindungi dan mengatur suhu.",
+      "Bersihkan bagian berlipat dengan teliti."
+     ]
+    },
+    {
+     "judul": "Persiapan dan langkah mandi",
+     "tujuan": "Kamu bisa menjelaskan persiapan lingkungan dan langkah membantu mandi.",
+     "istilah": [],
+     "poin": [
+      "Atur suhu ruangan dan air hangat.",
+      "Hindari mandi saat perut kosong.",
+      "Keluar bak dengan perlahan."
+     ],
+     "pen": [
+      "Persiapan: atur suhu ruangan agar tidak terjadi kejutan panas, cek alat bantu, hindari undakan dan lantai licin, dan atur suhu air hangat agar tidak terlalu panas. Hindari mandi saat perut kosong atau segera setelah makan, dan hidrasi pengguna sebelum mandi.",
+      "Selama mandi: dampingi saat berpindah, periksa suhu air dengan tangan staf dan pengguna, siramkan dari ujung jari ke seluruh tubuh, dan sabuni tanpa menggosok keras. Pengguna lumpuh masuk bak dari sisi sehat. Berhati-hati saat keluar bak karena bisa hipotensi ortostatik.",
+      "Setelah mandi: keringkan dengan menyeka dan menyangga kulit, jangan digosok. Jangan lupa bagian berlipat dan oleskan pelembap. Keringkan rambut dengan pengering dan arahkan udara ke tangan staf dulu. Dorong pengguna minum air dan istirahat."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna pusing dan hampir jatuh saat bangkit dari bak mandi. Apa penyebabnya dan apa yang harus dilakukan?",
+      "jawab": "Kemungkinan hipotensi ortostatik. Bantu pengguna bangkit perlahan dan pegang kuat.",
+      "alasan": "Bangkit mendadak dari bak dapat menurunkan tekanan darah."
+     },
+     "cek": [
+      {
+       "q": "Air hangat yang terlalu panas membebani tubuh.",
+       "a": true,
+       "why": "Karena itu suhu air perlu diatur."
+      },
+      {
+       "q": "Mandi sebaiknya dilakukan segera setelah makan.",
+       "a": false,
+       "why": "Hindari mandi segera setelah makan."
+      },
+      {
+       "q": "Kulit dikeringkan dengan digosok keras.",
+       "a": false,
+       "why": "Keringkan dengan menyeka dan menyangga."
+      }
+     ],
+     "ringkas": [
+      "Atur suhu ruangan dan air.",
+      "Dampingi dan siram dari ujung jari.",
+      "Keluar bak perlahan, keringkan dengan menyeka."
+     ]
+    },
+    {
+     "judul": "Area genital, mandi seka, dan mandi sebagian",
+     "tujuan": "Kamu bisa menjelaskan cara membersihkan area genital, mandi seka, dan mandi sebagian.",
+     "istilah": [],
+     "poin": [
+      "Gunakan air sama dengan suhu tubuh di area genital.",
+      "Mandi seka dimulai dari wajah.",
+      "Tutupi area yang sudah diseka agar tidak tersingkap."
+     ],
+     "pen": [
+      "Area genital mudah kotor dan terinfeksi. Jaga privasi, gunakan sarung tangan sekali pakai, gunakan air sama dengan suhu tubuh, dan keringkan dengan menahan pelan. Wanita dibersihkan dari uretra ke anus. Pria dibersihkan dengan meluruskan bagian belakang buah pelir. Laporkan kemerahan.",
+      "Mandi seka dipakai saat pengguna tidak bisa masuk bak atau pancuran. Mandi seka seluruh tubuh dilakukan di atas tempat tidur dengan urutan wajah, lengan, dada dan perut, punggung, kaki, dan area genital. Air hangat disiapkan lebih panas dari suhu mandi karena cepat dingin.",
+      "Mandi tangan dan kaki membuat kuku melunak sehingga mudah dipotong. Rendam baskom dengan air hangat, lalu siram air hangat di akhir."
+     ],
+     "situasi": {
+      "tanya": "Saat mandi seka, staf membersihkan dada seorang pengguna lalu langsung membiarkan area itu terbuka. Apa yang salah?",
+      "jawab": "Area yang sudah diseka harus ditutup agar kulit tidak tersingkap dan pengguna tetap nyaman.",
+      "alasan": "Menjaga privasi dan kenyamanan pengguna adalah prinsip dasar."
+     },
+     "cek": [
+      {
+       "q": "Mandi seka seluruh tubuh dimulai dari wajah.",
+       "a": true,
+       "why": "Itu urutan mandi seka."
+      },
+      {
+       "q": "Area genital pria dibersihkan dari anus ke depan.",
+       "a": false,
+       "why": "Pria dibersihkan dengan meluruskan bagian belakang buah pelir."
+      },
+      {
+       "q": "Area genital sensitif terhadap suhu air.",
+       "a": true,
+       "why": "Karena itu air harus sama dengan suhu tubuh."
+      }
+     ],
+     "ringkas": [
+      "Area genital: privasi, sarung tangan, suhu tubuh.",
+      "Mandi seka: wajah dulu, lalu urutan tubuh.",
+      "Tutupi area yang sudah diseka."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D6",
+   "judul": "Perawatan lansia untuk pekerjaan rumah tangga",
+   "tujuan": "Kamu bisa menjelaskan pekerjaan rumah tangga sebagai IADL dan cara mendukung memasak, membersihkan, mencuci, serta menata lingkungan.",
+   "pelajaran": [
+    {
+     "judul": "Memasak dan menyajikan makan",
+     "tujuan": "Kamu bisa menjelaskan langkah memasak yang disesuaikan kondisi pengguna.",
+     "istilah": [],
+     "poin": [
+      "Sesuaikan masakan dengan penyakit dan alergi.",
+      "Hormati selera dan kebiasaan makan pengguna."
+     ],
+     "pen": [
+      "Pekerjaan rumah tangga termasuk IADL seperti memasak, membersihkan, mencuci, mengatur pakaian, dan berbelanja. Pekerjaan ini sangat individual karena tiap orang punya gaya hidup sendiri.",
+      "Memasak dilakukan dengan urutan: tentukan menu, siapkan bahan, masak, tata di piring, sajikan, dan bereskan. Pilih bahan dan cara masak sesuai penyakit dan alergi pengguna.",
+      "Kebiasaan makan berbeda antarwilayah dan budaya. Di Jepang, makanan juga disesuaikan dengan tradisi dan musim."
+     ],
+     "situasi": {
+      "tanya": "Seorang pengguna diabetes ingin makan kue manis. Apa yang sebaiknya dilakukan staf saat memasak atau menyajikan?",
+      "jawab": "Periksa dulu pantangan dari tenaga medis, lalu pilih bahan dan cara masak yang sesuai.",
+      "alasan": "Pilihan bahan harus mempertimbangkan penyakit pengguna."
+     },
+     "cek": [
+      {
+       "q": "Bahan masakan harus mempertimbangkan penyakit dan alergi.",
+       "a": true,
+       "why": "Itu prinsip memasak untuk pengguna."
+      },
+      {
+       "q": "Selera makan pengguna tidak perlu dihormati.",
+       "a": false,
+       "why": "Setiap orang punya selera berbeda."
+      },
+      {
+       "q": "Kebiasaan makan berbeda antarwilayah.",
+       "a": true,
+       "why": "Itu alasan perlu menghormati budaya."
+      }
+     ],
+     "ringkas": [
+      "Pekerjaan rumah tangga termasuk IADL.",
+      "Masak sesuai penyakit dan alergi.",
+      "Hormati selera dan budaya makan."
+     ]
+    },
+    {
+     "judul": "Membersihkan, mencuci, dan menata lingkungan",
+     "tujuan": "Kamu bisa menjelaskan cara membersihkan barang, mencuci, dan menata lingkungan tinggal yang aman.",
+     "istilah": [],
+     "poin": [
+      "Tanyakan dulu sebelum membuang barang pengguna.",
+      "Cuci pakaian terkena penyakit menular secara terpisah.",
+      "Tata lingkungan agar aman dan mudah dipakai."
+     ],
+     "pen": [
+      "Membersihkan menciptakan lingkungan bersih dan aman. Saat menyortir atau membuang barang, tanyakan dulu kepada pengguna dan dapatkan persetujuannya, karena barang kecil pun bisa penting bagi pengguna.",
+      "Mencuci dilakukan sesuai bahan. Pakaian yang terkena feses, muntahan, atau darah pengguna penyakit menular dicuci terpisah.",
+      "Lingkungan tinggal ditata sesuai kondisi fisik dan mental. Lorong dan tangga sebaiknya anti selip dan punya pegangan. Kamar mandi dan toilet dibuat mudah dipakai. Suhu, kelembapan, dan pergantian udara juga diperhatikan. Alat bantu disiapkan sesuai kondisi fisik."
+     ],
+     "situasi": {
+      "tanya": "Staf ingin membuang barang lama pengguna yang tampak tidak penting. Apa yang sebaiknya dilakukan?",
+      "jawab": "Tanyakan kepada pengguna dan minta persetujuannya sebelum membuang.",
+      "alasan": "Barang yang tampak tidak penting bisa berarti bagi pengguna."
+     },
+     "cek": [
+      {
+       "q": "Pakaian terkena muntahan penyakit menular dicuci terpisah.",
+       "a": true,
+       "why": "Itu aturan pencucian."
+      },
+      {
+       "q": "Staf boleh membuang barang pengguna tanpa bertanya.",
+       "a": false,
+       "why": "Harus minta persetujuan pengguna."
+      },
+      {
+       "q": "Koridor sebaiknya anti selip dan punya pegangan.",
+       "a": true,
+       "why": "Itu prinsip menata lingkungan."
+      }
+     ],
+     "ringkas": [
+      "Tanya dulu sebelum membuang barang.",
+      "Cuci pakaian penyakit menular terpisah.",
+      "Tata lingkungan agar aman."
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "D7",
    "judul": "Kosakata tubuh dan posisi tubuh",
    "tujuan": "Kamu bisa menyebut bagian tubuh dan posisi tubuh dalam bahasa Jepang.",
    "pelajaran": [
@@ -1560,7 +2873,7 @@
    ]
   },
   {
-   "kode": "J2",
+   "kode": "D8",
    "judul": "Kosakata penyakit dan gejala",
    "tujuan": "Kamu bisa menyebut nama penyakit dan gejala umum dalam bahasa Jepang.",
    "pelajaran": [
@@ -1636,7 +2949,7 @@
    ]
   },
   {
-   "kode": "J3",
+   "kode": "D9",
    "judul": "Kosakata berpindah dan perawatan",
    "tujuan": "Kamu bisa menyebut alat bantu dan istilah berpindah dalam bahasa Jepang.",
    "pelajaran": [
@@ -1734,7 +3047,7 @@
    ]
   },
   {
-   "kode": "J4",
+   "kode": "D10",
    "judul": "Kosakata makan dan daftar makanan",
    "tujuan": "Kamu bisa menyebut kegiatan makan, cara membantu makan, dan nama makanan dalam bahasa Jepang.",
    "pelajaran": [
@@ -1861,7 +3174,7 @@
    ]
   },
   {
-   "kode": "J5",
+   "kode": "D11",
    "judul": "Kosakata mandi dan menjaga kebersihan tubuh",
    "tujuan": "Kamu bisa menyebut kegiatan mandi, alat mandi, dan cara menjaga kebersihan tubuh dalam bahasa Jepang.",
    "pelajaran": [
@@ -1994,7 +3307,7 @@
    ]
   },
   {
-   "kode": "J6",
+   "kode": "D12",
    "judul": "Kosakata pekerjaan rumah tangga",
    "tujuan": "Kamu bisa menyebut pekerjaan rumah tangga dan alat yang dipakai dalam bahasa Jepang.",
    "pelajaran": [
@@ -2097,7 +3410,7 @@
    ]
   },
   {
-   "kode": "J7",
+   "kode": "D13",
    "judul": "Ekskresi (buang air kecil dan besar)",
    "tujuan": "Kamu bisa menyebut kosakata ekskresi, alat bantu toilet, dan kalimat untuk membantu pasien ke toilet dalam bahasa Jepang.",
    "pelajaran": [
@@ -2214,7 +3527,7 @@
    ]
   },
   {
-   "kode": "J8",
+   "kode": "D14",
    "judul": "Merapikan diri (berpakaian, gigi, dan rambut)",
    "tujuan": "Kamu bisa menyebut pakaian, alat merapikan diri, dan kegiatan membantu berpakaian dalam bahasa Jepang.",
    "pelajaran": [
@@ -2332,7 +3645,7 @@
    ]
   },
   {
-   "kode": "J9",
+   "kode": "D15",
    "judul": "Kalimat: kondisi pengguna, cara kerja, pengumuman, jadwal, dan laporan",
    "tujuan": "Kamu bisa menyebut kosakata kondisi pengguna, jadwal kerja, pengumuman, dan laporan dalam bahasa Jepang.",
    "pelajaran": [
@@ -2641,1323 +3954,6 @@
       "Kondisi pengguna: 自立{じりつ}, 見守{みまも}り, 状況{じょうきょう}.",
       "Cara kerja: 確認{かくにん}, 安全{あんぜん}, 報告{ほうこく}.",
       "Jadwal dan laporan: 出勤{しゅっきん}, 退勤{たいきん}, 申{もう}し送{おく}り, 事故{じこ}."
-     ]
-    }
-   ]
-  },
-  {
-   "kode": "K1",
-   "judul": "Dasar komunikasi",
-   "tujuan": "Kamu bisa menjelaskan arti komunikasi dan keterampilan dasar yang dibutuhkan staf.",
-   "pelajaran": [
-    {
-     "judul": "Makna dan cara menyampaikan informasi",
-     "tujuan": "Kamu bisa menjelaskan komunikasi verbal dan non-verbal.",
-     "istilah": [],
-     "poin": [
-      "Komunikasi membangun kepercayaan.",
-      "Komunikasi verbal memakai bahasa.",
-      "Komunikasi non-verbal memakai gerak dan ekspresi."
-     ],
-     "pen": [
-      "Komunikasi berarti saling menyampaikan dan berbagi perasaan dan pemikiran. Keterampilan komunikasi dipakai untuk membangun hubungan saling percaya.",
-      "Komunikasi verbal memakai bahasa, seperti artikulasi kata, bahasa isyarat, dan tulisan.",
-      "Komunikasi non-verbal memakai selain bahasa, seperti gerakan tubuh, tangan, dan ekspresi wajah."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna sulit bicara, tetapi tampak senang saat melihat staf tersenyum dan melambaikan tangan. Jenis komunikasi apa yang terjadi?",
-      "jawab": "Komunikasi non-verbal.",
-      "alasan": "Ekspresi wajah dan gerakan tangan termasuk komunikasi tanpa bahasa."
-     },
-     "cek": [
-      {
-       "q": "Tulisan termasuk komunikasi verbal.",
-       "a": true,
-       "why": "Tulisan menyampaikan pesan dengan bahasa."
-      },
-      {
-       "q": "Ekspresi wajah termasuk komunikasi verbal.",
-       "a": false,
-       "why": "Ekspresi wajah termasuk non-verbal."
-      },
-      {
-       "q": "Komunikasi membangun hubungan saling percaya.",
-       "a": true,
-       "why": "Itu tujuan keterampilan komunikasi."
-      }
-     ],
-     "ringkas": [
-      "Komunikasi: saling menyampaikan dan berbagi.",
-      "Verbal: bahasa, isyarat, tulisan.",
-      "Non-verbal: gerak tubuh dan ekspresi."
-     ]
-    },
-    {
-     "judul": "Menyimak, berempati, dan menerima",
-     "tujuan": "Kamu bisa menjelaskan tiga sikap dasar dalam berkomunikasi.",
-     "istilah": [],
-     "poin": [
-      "Simak dengan penuh perhatian.",
-      "Berempati dengan menempatkan diri pada posisi pengguna.",
-      "Terima perasaan dan pendapat pengguna apa adanya."
-     ],
-     "pen": [
-      "Menyimak berarti mendengarkan dengan penuh perhatian dan akurat, dengan sikap antusias.",
-      "Berempati berarti merasakan apa yang dipikirkan dan dirasakan pihak lain, dengan menempatkan diri pada posisi mereka.",
-      "Menerima berarti menerima perasaan dan pendapat pihak lain apa adanya."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna mengatakan bahwa ia merasa tidak berguna. Apa sikap yang paling tepat dari staf?",
-      "jawab": "Simak dengan penuh perhatian, berempati, dan terima perasaannya tanpa membantah.",
-      "alasan": "Menyimak, berempati, dan menerima membangun kepercayaan."
-     },
-     "cek": [
-      {
-       "q": "Menyimak berarti mendengarkan dengan penuh perhatian.",
-       "a": true,
-       "why": "Itu arti menyimak."
-      },
-      {
-       "q": "Berempati berarti menilai pendapat pihak lain.",
-       "a": false,
-       "why": "Berempati berarti merasakan apa yang dirasakan pihak lain."
-      },
-      {
-       "q": "Menerima berarti menerima perasaan pihak lain apa adanya.",
-       "a": true,
-       "why": "Itu arti menerima."
-      }
-     ],
-     "ringkas": [
-      "Menyimak: dengar dengan penuh perhatian.",
-      "Berempati: rasakan dari sudut pihak lain.",
-      "Menerima: terima apa adanya."
-     ]
-    }
-   ]
-  },
-  {
-   "kode": "K2",
-   "judul": "Komunikasi dengan pengguna",
-   "tujuan": "Kamu bisa berkomunikasi dengan pengguna sesuai nilai, kondisi, dan kebutuhan mereka.",
-   "pelajaran": [
-    {
-     "judul": "Menghormati nilai dan cara bicara",
-     "tujuan": "Kamu bisa menjelaskan pentingnya menghormati nilai pengguna dan memakai bahasa yang sopan.",
-     "istilah": [],
-     "poin": [
-      "Hormati nilai dan pemikiran pengguna.",
-      "Gunakan bahasa yang sopan."
-     ],
-     "pen": [
-      "Setiap pengguna punya nilai yang berbeda, tergantung zaman tempat mereka lahir dan dibesarkan, serta lingkungannya. Staf menghormati perasaan, pemikiran, ide, dan nilai pengguna.",
-      "Staf berbicara dengan sopan dan menggunakan bahasa yang mudah dipahami."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna lansia selalu ingin dipanggil dengan gelar kehormatan dari masa mudanya, tetapi staf memanggilnya dengan nama depan saja. Apa yang sebaiknya dilakukan staf?",
-      "jawab": "Panggil dengan sebutan yang ia inginkan dan hormati nilainya.",
-      "alasan": "Nilai dan kebiasaan pengguna harus dihormati."
-     },
-     "cek": [
-      {
-       "q": "Nilai setiap pengguna dapat berbeda.",
-       "a": true,
-       "why": "Nilai dipengaruhi zaman dan lingkungan."
-      },
-      {
-       "q": "Staf tidak perlu berbicara sopan kepada pengguna.",
-       "a": false,
-       "why": "Staf harus berbicara dengan sopan."
-      },
-      {
-       "q": "Staf boleh memaksakan nilainya sendiri kepada pengguna.",
-       "a": false,
-       "why": "Nilai pengguna harus dihormati."
-      }
-     ],
-     "ringkas": [
-      "Hormati nilai dan pemikiran pengguna.",
-      "Berbicara sopan dan jelas.",
-      "Panggil sesuai keinginan pengguna."
-     ]
-    },
-    {
-     "judul": "Bertanya dan mengulangi",
-     "tujuan": "Kamu bisa membedakan pertanyaan tertutup dan terbuka, serta memakai pengulangan.",
-     "istilah": [],
-     "poin": [
-      "Gabungkan pertanyaan terbuka dan tertutup.",
-      "Hindari pertanyaan \"mengapa\" yang terus-menerus.",
-      "Ulangi kata-kata pengguna untuk menunjukkan simakan."
-     ],
-     "pen": [
-      "Staf berkomunikasi dua arah, tidak hanya bertanya satu arah.",
-      "Pertanyaan tertutup dijawab dengan satu kata, seperti \"ya\", \"tidak\", atau \"A\" dan \"B\". Jika terus dipakai, komunikasi menjadi sepihak.",
-      "Pertanyaan terbuka, seperti \"Apa pendapat Anda?\", memberi kebebasan menjawab. Hati-hati dengan pertanyaan \"mengapa\" yang terus-menerus, karena pengguna bisa merasa diserang.",
-      "Mengulangi kata-kata pengguna menunjukkan bahwa staf menyimak."
-     ],
-     "situasi": {
-      "tanya": "Staf terus bertanya \"kenapa Ibu tidak mau makan?\" dan pengguna mulai diam. Apa yang sebaiknya diubah?",
-      "jawab": "Ganti dengan pertanyaan terbuka yang lebih lembut, seperti \"Ibu ingin makan apa?\", dan ulangi perasaannya.",
-      "alasan": "Pertanyaan \"mengapa\" yang terus-menerus dapat membuat pengguna merasa diserang."
-     },
-     "cek": [
-      {
-       "q": "Pertanyaan tertutup dijawab dengan satu kata.",
-       "a": true,
-       "why": "Itu ciri pertanyaan tertutup."
-      },
-      {
-       "q": "Pertanyaan \"mengapa\" yang terus-menerus selalu nyaman bagi pengguna.",
-       "a": false,
-       "why": "Pengguna bisa merasa diserang."
-      },
-      {
-       "q": "Mengulangi kata-kata pengguna menunjukkan staf menyimak.",
-       "a": true,
-       "why": "Itu fungsi pengulangan."
-      }
-     ],
-     "ringkas": [
-      "Campur pertanyaan terbuka dan tertutup.",
-      "Jangan terus bertanya \"mengapa\".",
-      "Ulangi kata pengguna untuk menunjukkan simakan."
-     ]
-    },
-    {
-     "judul": "Komunikasi non-verbal",
-     "tujuan": "Kamu bisa menjelaskan kontak mata, nada bicara, postur, dan jarak yang tepat.",
-     "istilah": [],
-     "poin": [
-      "Lakukan kontak mata dan bicara pelan.",
-      "Hadapi pengguna dan jangan menyilangkan tangan.",
-      "Sesuaikan sentuhan dan jarak dengan budaya dan kenyamanan pengguna."
-     ],
-     "pen": [
-      "Staf mengamati gerak-gerik dan ekspresi wajah pengguna, lalu berkomunikasi sesuai dengannya.",
-      "Kontak mata menunjukkan bahwa staf mendengarkan. Berbicaralah dengan nada pelan, tenang, dan beri jeda.",
-      "Mengangguk dan menimpali, seperti \"Iya, ya\", menunjukkan staf berusaha memahami pengguna. Hindari menyilangkan tangan atau kaki, dan jangan menatap pengguna dari atas.",
-      "Makna gerakan tubuh dan jarak berbeda di tiap negara dan budaya. Menyentuh tubuh juga bisa bermakna berbeda, tergantung waktu, kekuatan, dan frekuensinya."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna tampak tidak nyaman saat staf berdiri tinggi dan menyilangkan tangan sambil bicara. Apa yang perlu diubah?",
-      "jawab": "Turunkan posisi tubuh agar sejajar, hadapi pengguna, dan hilangkan sikap menyilangkan tangan.",
-      "alasan": "Postur yang menjulang dan sikap tertutup bisa terasa mengintimidasi."
-     },
-     "cek": [
-      {
-       "q": "Mengangguk dan menimpali menunjukkan staf memahami pengguna.",
-       "a": true,
-       "why": "Itu tanda menyimak."
-      },
-      {
-       "q": "Menyilangkan tangan saat mendengarkan memberi kesan baik.",
-       "a": false,
-       "why": "Sikap itu memberi kesan buruk."
-      },
-      {
-       "q": "Makna gerakan tubuh bisa berbeda antarbudaya.",
-       "a": true,
-       "why": "Gerakan tubuh dapat berbeda maknanya."
-      }
-     ],
-     "ringkas": [
-      "Kontak mata dan nada tenang.",
-      "Hadapi pengguna dan jangan menyilangkan tangan.",
-      "Perhatikan jarak dan sentuhan."
-     ]
-    },
-    {
-     "judul": "Dukungan pengambilan keputusan",
-     "tujuan": "Kamu bisa menjelaskan cara mendukung pengguna memilih dan memutuskan sendiri.",
-     "istilah": [],
-     "poin": [
-      "Tunjukkan pilihan yang ada.",
-      "Jelaskan kelebihan dan kekurangannya.",
-      "Hormati keputusan pengguna."
-     ],
-     "pen": [
-      "Staf mendukung pengguna dalam mengambil keputusan agar mereka bisa menjalani hidupnya sendiri.",
-      "Caranya: tunjukkan pilihan yang ada, jelaskan kelebihan dan kekurangan tiap pilihan, dan beri kesempatan pengguna memilih sendiri.",
-      "Setelah pengguna memutuskan, staf menghormati pilihannya."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna ingin menolak mandi hari ini. Apa yang sebaiknya dilakukan staf?",
-      "jawab": "Jelaskan manfaat dan risiko tidak mandi, beri pilihan waktu lain, dan hormati keputusannya bila ia tetap menolak.",
-      "alasan": "Pengguna berhak memilih setelah mendapat penjelasan."
-     },
-     "cek": [
-      {
-       "q": "Staf menunjukkan pilihan dan menjelaskan kelebihan kekurangannya.",
-       "a": true,
-       "why": "Itu langkah dukungan keputusan."
-      },
-      {
-       "q": "Staf boleh memutuskan sendiri agar lebih cepat.",
-       "a": false,
-       "why": "Pengguna berhak memilih."
-      },
-      {
-       "q": "Pilihan pengguna dihormati setelah ia memutuskan.",
-       "a": true,
-       "why": "Itu bagian dari dukungan keputusan."
-      }
-     ],
-     "ringkas": [
-      "Beri pilihan dan jelaskan manfaatnya.",
-      "Beri kesempatan pengguna memilih.",
-      "Hormati keputusan pengguna."
-     ]
-    },
-    {
-     "judul": "Pengguna dengan gangguan penglihatan dan pendengaran",
-     "tujuan": "Kamu bisa menyebutkan cara berkomunikasi dengan pengguna yang sulit melihat atau mendengar.",
-     "istilah": [],
-     "poin": [
-      "Sapa dengan memanggil nama dan perkenalkan diri.",
-      "Jelaskan lokasi secara konkret.",
-      "Bicara dari depan, pelan, dan jelas."
-     ],
-     "pen": [
-      "Pengguna dengan gangguan penglihatan kurang mendapat informasi visual, sehingga mungkin tidak tahu jarak atau lokasi benda. Jelaskan letak dan ciri benda secara konkret. Sapa dengan memanggil nama dan perkenalkan diri, karena sentuhan tanpa kata mengejutkan.",
-      "Untuk jarak dan arah, gunakan istilah seperti \"di sebelah kanan Anda\". Untuk letak makanan, bisa dipakai posisi jam. Alat bantu seperti huruf braille juga membantu.",
-      "Pengguna dengan gangguan pendengaran bisa merasa sangat kesepian. Bicara dari depan agar wajah dan gerak bibir terlihat, bicara pelan dan jelas, dan pilih tempat yang tenang.",
-      "Komunikasi bisa memakai tulisan, bahasa isyarat, membaca gerak bibir, atau alat bantu dengar."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna yang sulit melihat sedang makan. Staf ingin memberi tahu letak sayur. Bagaimana cara menjelaskannya?",
-      "jawab": "Gunakan posisi jam, misalnya sayur di arah jam tiga.",
-      "alasan": "Posisi jam memberi gambaran letak yang jelas tanpa penglihatan."
-     },
-     "cek": [
-      {
-       "q": "Pengguna yang sulit melihat perlu disapa dengan memanggil nama.",
-       "a": true,
-       "why": "Sentuhan tanpa kata bisa mengejutkan."
-      },
-      {
-       "q": "Pengguna yang sulit mendengar sebaiknya diajak bicara dari belakang.",
-       "a": false,
-       "why": "Bicara dari depan agar gerak bibir terlihat."
-      },
-      {
-       "q": "Posisi jam membantu menjelaskan letak makanan.",
-       "a": true,
-       "why": "Itu cara yang dianjurkan."
-      }
-     ],
-     "ringkas": [
-      "Sapa dengan nama dan perkenalkan diri.",
-      "Jelaskan lokasi secara konkret.",
-      "Bicara dari depan, pelan, dan jelas."
-     ]
-    },
-    {
-     "judul": "Pengguna dengan afasia dan demensia",
-     "tujuan": "Kamu bisa menjelaskan cara berkomunikasi dengan pengguna afasia dan demensia.",
-     "istilah": [],
-     "poin": [
-      "Gunakan kalimat singkat dan gambar.",
-      "Jangan menyangkal perasaan pengguna.",
-      "Ajukan pertanyaan ya atau tidak."
-     ],
-     "pen": [
-      "Afasia terjadi karena kerusakan area otak yang berkaitan dengan bahasa. Pengguna kesulitan mendengar, memahami, berbicara, membaca, dan menulis.",
-      "Untuk afasia: bicara pelan dan jelas dengan kata singkat, pakai gambar, foto, dan gerak tubuh, jangan menunjukkan kesalahan kecil, dan ajukan pertanyaan yang bisa dijawab \"ya\" atau \"tidak\".",
-      "Pengguna demensia bisa sering mengulang pembicaraan dan mudah salah paham. Bicara pelan dengan kalimat singkat, dan tetap menerima serta berempati tanpa menyangkal, walau berbeda dari kenyataan."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna demensia terus mengatakan ingin pulang ke rumah lamanya. Apa yang sebaiknya dilakukan staf?",
-      "jawab": "Terima perasaannya, tanyakan tentang rumah itu dengan lembut, dan alihkan ke kegiatan yang menenangkan.",
-      "alasan": "Menyangkal membuat pengguna makin cemas, sedangkan empati menenangkan."
-     },
-     "cek": [
-      {
-       "q": "Pengguna afasia boleh diajak bicara dengan kalimat singkat.",
-       "a": true,
-       "why": "Itu cara yang dianjurkan."
-      },
-      {
-       "q": "Staf sebaiknya menyangkal pembicaraan pengguna demensia yang tidak sesuai kenyataan.",
-       "a": false,
-       "why": "Harus tetap menerima dan berempati."
-      },
-      {
-       "q": "Gambar dan foto membantu komunikasi dengan pengguna afasia.",
-       "a": true,
-       "why": "Komunikasi non-verbal membantu."
-      }
-     ],
-     "ringkas": [
-      "Afasia: kalimat singkat dan gambar.",
-      "Demensia: terima dan berempati.",
-      "Jangan menyangkal pembicaraan pengguna."
-     ]
-    }
-   ]
-  },
-  {
-   "kode": "K3",
-   "judul": "Komunikasi tim",
-   "tujuan": "Kamu bisa menjelaskan cara berbagi informasi lewat catatan dan rapat, serta menjaga kerahasiaan.",
-   "pelajaran": [
-    {
-     "judul": "Berbagi informasi dalam tim",
-     "tujuan": "Kamu bisa menyebutkan cara berbagi informasi pengguna dalam tim.",
-     "istilah": [],
-     "poin": [
-      "Bagikan informasi pengguna kepada tim.",
-      "Gunakan catatan dan rapat."
-     ],
-     "pen": [
-      "Perawatan lansia dilakukan sebagai tim dengan profesi lain, seperti tenaga medis. Detail perawatan dan informasi medis dibagikan kepada tim.",
-      "Berbagi informasi dilakukan lewat catatan, seperti rencana perawatan, catatan kasus, dan buku serah-terima, serta lewat rapat atau serah-terima tugas."
-     ],
-     "situasi": {
-      "tanya": "Seorang staf pulang dan shift berikutnya tidak tahu bahwa pengguna sudah dua kali menolak obat. Apa penyebab masalahnya?",
-      "jawab": "Informasi tidak dibagikan lewat catatan atau serah-terima tugas.",
-      "alasan": "Informasi penting harus dicatat dan disampaikan kepada tim."
-     },
-     "cek": [
-      {
-       "q": "Buku serah-terima tugas termasuk bentuk catatan.",
-       "a": true,
-       "why": "Itu salah satu bentuk catatan."
-      },
-      {
-       "q": "Informasi pengguna cukup diingat satu staf saja.",
-       "a": false,
-       "why": "Informasi dibagikan kepada tim."
-      },
-      {
-       "q": "Rapat termasuk cara berbagi informasi.",
-       "a": true,
-       "why": "Rapat dan serah-terima juga cara berbagi."
-      }
-     ],
-     "ringkas": [
-      "Perawatan dilakukan sebagai tim.",
-      "Bagikan lewat catatan dan rapat.",
-      "Serah-terima tugas juga penting."
-     ]
-    },
-    {
-     "judul": "Penulisan catatan",
-     "tujuan": "Kamu bisa menulis catatan yang jelas dengan fakta dan 5W1H.",
-     "istilah": [],
-     "poin": [
-      "Tulis pada hari yang sama dengan tanggal dan waktu.",
-      "Bedakan fakta subjektif dan objektif.",
-      "Gunakan 5W1H agar jelas."
-     ],
-     "pen": [
-      "Catatan membantu memberi layanan berkualitas dan memastikan kerja tim berjalan. Catat kondisi pengguna, upaya yang dilakukan, dan reaksinya.",
-      "Tulis kejadian pada hari yang sama, catat tanggal dan waktu dengan akurat, dan tulis fakta. Fakta subjektif berasal dari pengguna, seperti keluhan. Fakta objektif berasal dari pengamatan staf, seperti tekanan darah dan suhu.",
-      "Tulis dengan jelas: kapan, di mana, siapa, apa, mengapa, dan bagaimana."
-     ],
-     "situasi": {
-      "tanya": "Staf menulis catatan \"pengguna sakit.\" Apa kekurangannya?",
-      "jawab": "Tidak ada waktu, lokasi, sebab, dan fakta yang jelas, seperti suhu atau keluhan spesifik.",
-      "alasan": "Catatan harus berisi fakta dengan 5W1H agar bisa dipahami tim."
-     },
-     "cek": [
-      {
-       "q": "Catatan sebaiknya ditulis pada hari kejadian.",
-       "a": true,
-       "why": "Itu dasar penulisan catatan."
-      },
-      {
-       "q": "Fakta objektif berasal dari keluhan pengguna.",
-       "a": false,
-       "why": "Keluhan termasuk fakta subjektif."
-      },
-      {
-       "q": "Catatan yang baik memuat kapan, di mana, dan siapa.",
-       "a": true,
-       "why": "Itu bagian dari 5W1H."
-      }
-     ],
-     "ringkas": [
-      "Tulis pada hari yang sama.",
-      "Bedakan fakta subjektif dan objektif.",
-      "Gunakan kapan, di mana, siapa, apa, mengapa, bagaimana."
-     ]
-    },
-    {
-     "judul": "Informasi pribadi dan kerahasiaan",
-     "tujuan": "Kamu bisa menjelaskan batas membagikan informasi pribadi pengguna.",
-     "istilah": [],
-     "poin": [
-      "Bagikan informasi pribadi hanya dengan persetujuan pengguna.",
-      "Jangan membicarakan pengguna di luar tempat kerja.",
-      "Jangan unggah informasi pengguna di media sosial."
-     ],
-     "pen": [
-      "Staf wajib menjaga kerahasiaan sebagai bagian etika profesi. Untuk membagikan informasi pribadi, perlu persetujuan dari pengguna.",
-      "Informasi pribadi meliputi nama, alamat, nomor telepon, dan foto pengguna.",
-      "Jangan membicarakan pengguna dan tempat kerja di luar tempat kerja, dan jangan menulis informasinya di internet atau media sosial."
-     ],
-     "situasi": {
-      "tanya": "Seorang staf memotret pengguna di kegiatan panti lalu mengunggahnya ke media sosial pribadinya. Apa yang salah?",
-      "jawab": "Foto pengguna diunggah tanpa persetujuan pengguna, yang melanggar kerahasiaan.",
-      "alasan": "Foto termasuk informasi pribadi dan tidak boleh dibagikan tanpa izin."
-     },
-     "cek": [
-      {
-       "q": "Nama dan alamat pengguna termasuk informasi pribadi.",
-       "a": true,
-       "why": "Itu jenis informasi pribadi."
-      },
-      {
-       "q": "Foto pengguna boleh diunggah tanpa izin.",
-       "a": false,
-       "why": "Foto harus dengan persetujuan pengguna."
-      },
-      {
-       "q": "Staf boleh membicarakan pengguna di luar tempat kerja.",
-       "a": false,
-       "why": "Itu dilarang."
-      }
-     ],
-     "ringkas": [
-      "Informasi pribadi perlu izin pengguna.",
-      "Jangan bicara soal pengguna di luar kerja.",
-      "Jangan unggah informasi pengguna."
-     ]
-    }
-   ]
-  },
-  {
-   "kode": "S1",
-   "judul": "Perawatan lansia untuk berpindah",
-   "tujuan": "Kamu bisa menjelaskan arti berpindah, posisi tubuh, dan cara membantu pengguna berpindah dengan aman.",
-   "pelajaran": [
-    {
-     "judul": "Makna berpindah dan ADL/IADL",
-     "tujuan": "Kamu bisa menjelaskan hubungan berpindah dengan ADL dan IADL.",
-     "istilah": [],
-     "poin": [
-      "Berpindah terhubung dengan semua aktivitas hidup.",
-      "ADL untuk gerak dasar, IADL untuk kehidupan di rumah dan masyarakat."
-     ],
-     "pen": [
-      "Berpindah memperluas jangkauan aktivitas. Kita berpindah untuk makan, buang air, dan mandi, jadi berpindah terhubung dengan semua aktivitas hidup.",
-      "ADL adalah gerakan fisik dasar untuk hidup mandiri: bergerak, makan, berpakaian, buang air, dan mandi. IADL adalah kemampuan untuk hidup di rumah dan masyarakat, seperti mengelola uang, belanja, mencuci, naik transportasi, dan memakai alat komunikasi."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna sudah bisa makan sendiri, tetapi tidak bisa pergi ke kamar mandi sendiri. Termasuk ADL atau IADL?",
-      "jawab": "ADL, karena buang air termasuk gerak dasar hidup mandiri.",
-      "alasan": "ADL mencakup buang air dan mandi, sedangkan IADL mencakup belanja dan keuangan."
-     },
-     "cek": [
-      {
-       "q": "Buang air termasuk ADL.",
-       "a": true,
-       "why": "Itu salah satu ADL."
-      },
-      {
-       "q": "Mengelola uang termasuk ADL.",
-       "a": false,
-       "why": "Mengelola uang termasuk IADL."
-      },
-      {
-       "q": "Berpindah terhubung dengan aktivitas makan dan mandi.",
-       "a": true,
-       "why": "Berpindah dibutuhkan untuk aktivitas tersebut."
-      }
-     ],
-     "ringkas": [
-      "Berpindah memperluas aktivitas.",
-      "ADL: gerak dasar hidup mandiri.",
-      "IADL: hidup di rumah dan masyarakat."
-     ]
-    },
-    {
-     "judul": "Posisi tubuh",
-     "tujuan": "Kamu bisa menyebutkan posisi berdiri, duduk, dan rekumben serta posisi santai.",
-     "istilah": [],
-     "poin": [
-      "Ada posisi berdiri, duduk, dan rekumben.",
-      "Posisi santai harus nyaman dan stabil."
-     ],
-     "pen": [
-      "Posisi dasar ada tiga: berdiri, duduk (tegak lurus, selonjor, di kursi, setengah duduk), dan rekumben (telentang/supinasi, miring/lateral, tengkurap/pronasi).",
-      "Posisi santai yang stabil: telentang dengan postur paling stabil. Miring ke kanan dengan bantal di depan dada dan di antara kaki. Setengah duduk dengan kaki bagian bawah diangkat atau diganjal bantal di bawah lutut."
-     ],
-     "situasi": {
-      "tanya": "Pengguna mengeluh tidak nyaman saat berbaring miring tanpa bantal. Apa yang sebaiknya dilakukan staf?",
-      "jawab": "Pasang bantal di depan dada dan di antara kaki agar posisi lateral lebih stabil.",
-      "alasan": "Bantal membantu posisi lateral yang nyaman dan stabil."
-     },
-     "cek": [
-      {
-       "q": "Posisi rekumben terdiri dari supinasi, lateral, dan pronasi.",
-       "a": true,
-       "why": "Itu tiga jenis posisi rekumben."
-      },
-      {
-       "q": "Posisi setengah duduk disebut posisi Fowler.",
-       "a": true,
-       "why": "Posisi Fowler atau semi-Fowler adalah setengah duduk."
-      },
-      {
-       "q": "Posisi supinasi adalah posisi miring.",
-       "a": false,
-       "why": "Supinasi adalah telentang."
-      }
-     ],
-     "ringkas": [
-      "Posisi: berdiri, duduk, rekumben.",
-      "Posisi santai harus stabil.",
-      "Pakai bantal untuk kenyamanan."
-     ]
-    },
-    {
-     "judul": "Sindrom disuse, dekubitus, dan alat bantu",
-     "tujuan": "Kamu bisa menjelaskan sindrom disuse, cara mencegah dekubitus, dan jenis alat bantu.",
-     "istilah": [],
-     "poin": [
-      "Cegah dekubitus dengan ubah posisi.",
-      "Periksa kulit saat berganti pakaian atau mandi.",
-      "Pilih alat bantu sesuai kondisi pengguna."
-     ],
-     "pen": [
-      "Sindrom disuse adalah kondisi mental dan fisik yang muncul saat beristirahat lama atau aktivitas menurun. Penyebabnya bisa penurunan fungsi mental, indra, jantung, paru, dan organ dalam, atrofi otot, dan kontraktur.",
-      "Dekubitus terjadi karena gangguan sirkulasi pada tulang yang tertekan saat berbaring lama. Seprai kusut dan gesekan juga memicu dekubitus. Cegah dengan beranjak dari tempat tidur jika bisa, mengubah posisi berkala, dan asupan gizi yang cukup. Laporkan kemerahan kulit.",
-      "Alat bantu: tongkat T untuk ringan dan mudah dipakai, tongkat banyak titik untuk pijakan tidak stabil, alat bantu jalan yang lebih stabil, dan alat pemindah untuk mengurangi beban staf."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna tidak bisa bergerak sendiri dan tampak kemerahan di tulang pantatnya. Apa yang harus dilakukan staf?",
-      "jawab": "Ubah posisinya secara berkala, periksa kulit, dan laporkan kemerahan kepada tenaga kesehatan.",
-      "alasan": "Kemerahan di area tertekan bisa menjadi dekubitus."
-     },
-     "cek": [
-      {
-       "q": "Dekubitus terjadi karena tekanan dan gangguan sirkulasi.",
-       "a": true,
-       "why": "Itu penyebab dekubitus."
-      },
-      {
-       "q": "Tongkat T cocok untuk pijakan yang tidak stabil.",
-       "a": false,
-       "why": "Tongkat banyak titik cocok untuk pijakan tidak stabil."
-      },
-      {
-       "q": "Kemerahan kulit perlu dilaporkan kepada ahli kesehatan.",
-       "a": true,
-       "why": "Itu langkah yang dianjurkan."
-      }
-     ],
-     "ringkas": [
-      "Ubah posisi cegah dekubitus.",
-      "Laporkan kemerahan kulit.",
-      "Pilih alat bantu yang sesuai."
-     ]
-    },
-    {
-     "judul": "Membantu bangkit dan berpindah",
-     "tujuan": "Kamu bisa menjelaskan langkah dasar membantu pengguna berbalik, bangkit, dan berpindah.",
-     "istilah": [],
-     "poin": [
-      "Periksa kondisi, jelaskan, dan minta persetujuan.",
-      "Atur tinggi tempat tidur.",
-      "Sangga lutut sisi sakit agar tidak tertekuk."
-     ],
-     "pen": [
-      "Langkah dasar untuk semua praktik: periksa kondisi fisik pengguna, jelaskan tujuan dan detailnya, dapatkan persetujuan, lalu atur tinggi tempat tidur agar mudah dan mengurangi beban pinggang.",
-      "Untuk membalik diri, tegakkan lutut, minta pengguna miring menghadap ke sisi yang sehat, tarik pinggang ke belakang, lalu atur posisi kaki. Untuk bangkit dari posisi miring, turunkan kaki ke tepi tempat tidur, minta pengguna menekan siku, lalu angkat tubuh atas.",
-      "Untuk berdiri, tumpukan berat pada kaki sehat dan sangga lutut sisi sakit agar tidak tertekuk. Minta pengguna mencondongkan tubuh ke depan.",
-      "Dorong kemampuan pengguna sendiri. Staf membantu hanya yang tidak bisa dilakukan pengguna."
-     ],
-     "situasi": {
-      "tanya": "Saat pengguna hemiplegia kiri hendak berdiri, lututnya tiba-tiba menekuk. Apa yang harus dilakukan staf?",
-      "jawab": "Sangga lutut sisi sakit dengan tangan, dan minta pengguna berdiri sambil mencondongkan tubuh ke depan.",
-      "alasan": "Lutut yang tertekuk bisa membuat pengguna jatuh ke sisi sakit."
-     },
-     "cek": [
-      {
-       "q": "Atur tinggi tempat tidur agar mengurangi beban pinggang staf.",
-       "a": true,
-       "why": "Itu tujuan pengaturan tinggi tempat tidur."
-      },
-      {
-       "q": "Pengguna sebaiknya ditarik paksa saat bangkit.",
-       "a": false,
-       "why": "Dorong kemampuan pengguna sendiri."
-      },
-      {
-       "q": "Sisi sakit disangga agar lutut tidak tertekuk.",
-       "a": true,
-       "why": "Itu langkah penting saat berdiri."
-      }
-     ],
-     "ringkas": [
-      "Periksa, jelaskan, minta persetujuan.",
-      "Atur tinggi tempat tidur.",
-      "Sangga sisi sakit, dorong kemampuan sendiri."
-     ]
-    },
-    {
-     "judul": "Berjalan, tangga, dan kursi roda",
-     "tujuan": "Kamu bisa menjelaskan cara mendampingi pengguna berjalan, menaiki tangga, dan memakai kursi roda dengan aman.",
-     "istilah": [],
-     "poin": [
-      "Pakai cara berjalan 3 gerakan agar stabil.",
-      "Gunakan rem kursi roda saat berhenti.",
-      "Jelaskan dulu saat berpindah medan."
-     ],
-     "pen": [
-      "Berjalan dengan tongkat untuk hemiplegia: cara 2 gerakan (tongkat dan sisi sakit, lalu sisi sehat) atau 3 gerakan (tongkat, sisi sakit, lalu sisi sehat). Cara 3 gerakan lebih stabil.",
-      "Naik tangga: staf satu langkah di belakang. Urutannya tongkat, kaki sehat, lalu kaki sakit. Turun tangga: staf di depan, urutannya tongkat, kaki sakit, lalu kaki sehat. Gunakan susuran jika ada.",
-      "Kursi roda: periksa tekanan ban dan rem sebelum dipakai. Gunakan rem setiap kali berhenti, walau tidak ada orang di kursi. Saat berpindah dari tempat tidur, kursi roda diletakkan di sisi sehat dan rem diaktifkan.",
-      "Saat menaiki atau menuruni undakan, jelaskan dulu kepada pengguna. Saat menuruni lereng curam, kursi roda dihadapkan ke belakang agar pengguna tidak merosot."
-     ],
-     "situasi": {
-      "tanya": "Staf akan membawa pengguna menuruni lereng curam dengan kursi roda. Bagaimana posisi kursi roda yang benar?",
-      "jawab": "Hadapkan kursi roda ke belakang, jelaskan dulu kepada pengguna, dan jaga kaki pengguna.",
-      "alasan": "Posisi menghadap ke belakang mencegah pengguna merosot dari kursi."
-     },
-     "cek": [
-      {
-       "q": "Cara berjalan 3 gerakan lebih stabil dibanding 2 gerakan.",
-       "a": true,
-       "why": "Itu perbandingannya."
-      },
-      {
-       "q": "Rem kursi roda cukup dipakai saat ada orang duduk.",
-       "a": false,
-       "why": "Rem harus dipakai setiap berhenti."
-      },
-      {
-       "q": "Saat menuruni lereng, kursi roda dihadapkan ke belakang.",
-       "a": true,
-       "why": "Itu langkah yang dianjurkan."
-      }
-     ],
-     "ringkas": [
-      "Berjalan: cara 3 gerakan lebih stabil.",
-      "Tangga dan lereng: atur posisi staf.",
-      "Rem kursi roda selalu dipakai saat berhenti."
-     ]
-    }
-   ]
-  },
-  {
-   "kode": "S2",
-   "judul": "Perawatan lansia untuk makan",
-   "tujuan": "Kamu bisa menjelaskan arti makan, alur makan dan menelan, serta cara membantu makan dengan aman.",
-   "pelajaran": [
-    {
-     "judul": "Makna dan alur makan",
-     "tujuan": "Kamu bisa menjelaskan fase makan dan menelan.",
-     "istilah": [],
-     "poin": [
-      "Makan penting untuk gizi dan ritme hidup.",
-      "Gangguan menelan bisa membuat tersedak."
-     ],
-     "pen": [
-      "Makan memasukkan gizi ke tubuh dan membantu menjaga ritme hidup. Makan juga kesenangan dan kesempatan berkomunikasi.",
-      "Alur makan dan menelan: fase pendahuluan (mengenali makanan dan keluar air liur), fase persiapan (mengunyah dan membentuk bolus), fase rongga mulut (lidah mengantar bolus ke faring), fase faring (refleks menelan, epiglotis menutup trakea), dan fase esofagus (bolus turun ke lambung).",
-      "Gangguan di salah satu alur membuat makan tidak aman. Ini disebut gangguan makan dan menelan."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna sering batuk saat menelan dan makanan sering tersisa di mulut. Fase apa yang mungkin terganggu?",
-      "jawab": "Fase faring atau rongga mulut, karena refleks menelan atau pengantaran bolus terganggu.",
-      "alasan": "Batuk saat menelan dan sisa makanan menandakan gangguan menelan."
-     },
-     "cek": [
-      {
-       "q": "Epiglotis menutup untuk mencegah bolus masuk trakea.",
-       "a": true,
-       "why": "Itu fungsi epiglotis pada fase faring."
-      },
-      {
-       "q": "Fase pendahuluan adalah saat bolus turun ke lambung.",
-       "a": false,
-       "why": "Itu fase esofagus."
-      },
-      {
-       "q": "Gangguan dalam alur makan membuat makan tidak aman.",
-       "a": true,
-       "why": "Itu definisi gangguan makan dan menelan."
-      }
-     ],
-     "ringkas": [
-      "Makan: gizi dan kesenangan.",
-      "Alur makan punya lima fase.",
-      "Gangguan menelan bisa membuat tersedak."
-     ]
-    },
-    {
-     "judul": "Bentuk makanan dan postur",
-     "tujuan": "Kamu bisa menyebutkan bentuk makanan sesuai kemampuan mengunyah dan postur makan yang aman.",
-     "istilah": [],
-     "poin": [
-      "Sesuaikan bentuk makanan dengan kemampuan mengunyah.",
-      "Jaga postur dagu tidak naik."
-     ],
-     "pen": [
-      "Bentuk makanan disesuaikan: cincang (dipotong kecil), pasta (dihaluskan), lunak (tetap bentuk asli tapi lebih lunak), dan kental (dikentalkan agar tidak tersedak).",
-      "Postur duduk benar: kaki di lantai, badan condong sedikit ke depan, dagu ditarik. Dagu yang naik membuat mudah salah menelan.",
-      "Jika sulit duduk, makan di tempat tidur dengan sandaran dinaikkan. Jika sulit tegak, pengguna bisa berbaring miring, dengan sisi sehat di bawah bila hemiplegia."
-     ],
-     "situasi": {
-      "tanya": "Seorang lansia sulit mengunyah daging keras. Bentuk makanan apa yang sebaiknya disiapkan?",
-      "jawab": "Makanan cincang atau lunak, sesuai kemampuan mengunyahnya.",
-      "alasan": "Bentuk makanan harus sesuai kemampuan mengunyah dan menelan."
-     },
-     "cek": [
-      {
-       "q": "Makanan kental membantu orang yang sulit menelan agar tidak tersedak.",
-       "a": true,
-       "why": "Itu tujuan makanan kental."
-      },
-      {
-       "q": "Dagu sebaiknya dinaikkan saat makan agar mudah menelan.",
-       "a": false,
-       "why": "Dagu naik membuat mudah salah menelan."
-      },
-      {
-       "q": "Pengguna sulit duduk bisa makan di tempat tidur.",
-       "a": true,
-       "why": "Itu alternatif yang dianjurkan."
-      }
-     ],
-     "ringkas": [
-      "Bentuk makanan sesuai kemampuan.",
-      "Postur badan condong, dagu ditarik.",
-      "Makan di tempat tidur jika perlu."
-     ]
-    },
-    {
-     "judul": "Praktik membantu makan",
-     "tujuan": "Kamu bisa menjelaskan urutan membantu makan dan langkah setelahnya.",
-     "istilah": [],
-     "poin": [
-      "Periksa pantangan makanan sebelum makan.",
-      "Tarik sendok mendatar dan jangan mengajak bicara saat mengunyah.",
-      "Pengguna tetap duduk 30 menit setelah makan."
-     ],
-     "pen": [
-      "Urutan: periksa kondisi dan pantangan makanan karena pengobatan atau alergi, minta pengguna cuci tangan, pindah ke meja makan, lalu letakkan makanan di depan pengguna. Staf duduk di sisi tangan dominan atau menyerong di depan sisi sehat.",
-      "Selama makan: minta minum dulu, sesuaikan kecepatan dengan pengguna, suapkan dari sudut mulut sisi sehat pada pengguna lumpuh, dan jangan mengajak bicara saat mengunyah. Tarik sendok mendatar, bukan ke atas.",
-      "Setelah makan: pastikan tidak ada sisa makanan di mulut, lakukan perawatan rongga mulut, dan minta pengguna tetap duduk sekitar 30 menit untuk mencegah pneumonia aspirasi.",
-      "Untuk pengguna tunanetra, gunakan posisi jam, misalnya sumpit di arah jam enam."
-     ],
-     "situasi": {
-      "tanya": "Setelah makan, seorang pengguna langsung minta dibaringkan. Apa yang sebaiknya dilakukan staf?",
-      "jawab": "Minta pengguna tetap duduk sekitar 30 menit dan lakukan perawatan rongga mulut.",
-      "alasan": "Berbaring setelah makan meningkatkan risiko pneumonia aspirasi."
-     },
-     "cek": [
-      {
-       "q": "Pengguna sebaiknya tetap duduk sekitar 30 menit setelah makan.",
-       "a": true,
-       "why": "Itu untuk mencegah pneumonia aspirasi."
-      },
-      {
-       "q": "Sendok ditarik ke atas saat menyuapi.",
-       "a": false,
-       "why": "Sendok ditarik mendatar."
-      },
-      {
-       "q": "Staf boleh mengajak bicara saat pengguna mengunyah.",
-       "a": false,
-       "why": "Jangan bicara saat mengunyah."
-      }
-     ],
-     "ringkas": [
-      "Periksa pantangan dan kondisi.",
-      "Suapi dengan tenang, sendok mendatar.",
-      "Tetap duduk 30 menit setelah makan."
-     ]
-    }
-   ]
-  },
-  {
-   "kode": "S3",
-   "judul": "Perawatan lansia untuk ekskresi",
-   "tujuan": "Kamu bisa menjelaskan mekanisme berkemih dan buang air besar, serta cara membantu dengan menjaga martabat.",
-   "pelajaran": [
-    {
-     "judul": "Mekanisme berkemih dan buang air besar",
-     "tujuan": "Kamu bisa menjelaskan cara urine dan feses terbentuk dan keluar.",
-     "istilah": [],
-     "poin": [
-      "Urine normal sekitar 1000–1500 ml per hari.",
-      "Feses normal 1–2 kali per hari.",
-      "Postur condong ke depan membantu buang air besar."
-     ],
-     "pen": [
-      "Urine dibuat di ginjal, disimpan di kandung kemih (kapasitas sekitar 500 ml), lalu keluar lewat uretra. Keinginan berkemih muncul saat urine sekitar 200–300 ml terkumpul.",
-      "Makanan dicerna di lambung dan usus halus, nutrisi diserap, lalu sisanya menjadi feses di usus besar. Keinginan buang air besar muncul saat feses menumpuk di rektum.",
-      "Postur saat buang air besar: condong ke depan dan tumit dinaikkan, agar anus lurus dengan rektum."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna mengeluarkan urine lebih dari 3000 ml per hari dan sering buang air kecil. Apa artinya?",
-      "jawab": "Poliuria, yang perlu dilaporkan kepada tenaga medis.",
-      "alasan": "Volume urine di atas 2000 ml per hari termasuk poliuria."
-     },
-     "cek": [
-      {
-       "q": "Keinginan berkemih muncul saat urine sekitar 200–300 ml.",
-       "a": true,
-       "why": "Itu batas keinginan berkemih."
-      },
-      {
-       "q": "Urine normal sekitar 300–500 ml per hari.",
-       "a": false,
-       "why": "Itu oliguria, urine normal 1000–1500 ml."
-      },
-      {
-       "q": "Postur condong ke depan membantu buang air besar.",
-       "a": true,
-       "why": "Itu postur yang dianjurkan."
-      }
-     ],
-     "ringkas": [
-      "Urine: ginjal, kandung kemih, uretra.",
-      "Feses: usus besar lalu rektum.",
-      "Catat jumlah dan warna urine."
-     ]
-    },
-    {
-     "judul": "Inkontinensia dan konstipasi",
-     "tujuan": "Kamu bisa menyebutkan jenis inkontinensia, konstipasi, dan diare serta cara mengatasinya.",
-     "istilah": [],
-     "poin": [
-      "Kenali jenis inkontinensia.",
-      "Cegah dehidrasi saat diare.",
-      "Laporkan diare akut dan konstipasi yang tidak membaik."
-     ],
-     "pen": [
-      "Inkontinensia urine adalah urine keluar tidak terkontrol. Jenisnya: stres (saat batuk atau bersin), urgensi (tidak sempat ke toilet), luapan (saluran tertutup), refleks (akibat cedera saraf), dan fungsional (gerak atau lokasi toilet tidak diketahui).",
-      "Konstipasi adalah berkurangnya frekuensi atau volume buang air besar. Atasi dengan kebiasaan teratur, cairan cukup, serat, dan olahraga. Laporkan bila tidak membaik.",
-      "Diare adalah feses encer dan banyak air. Cegah dehidrasi, berikan air hangat atau minuman olahraga, bersihkan kulit sekitar anus, dan laporkan diare akut karena bisa penyakit menular."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna mengompol saat batuk tetapi tidak merasa ingin berkemih. Jenis inkontinensia apa ini?",
-      "jawab": "Inkontinensia urine stres.",
-      "alasan": "Mengompol saat ada tekanan di perut, seperti batuk, adalah inkontinensia stres."
-     },
-     "cek": [
-      {
-       "q": "Inkontinensia urine urgensi terjadi karena tidak sempat ke toilet.",
-       "a": true,
-       "why": "Itu ciri urgensi."
-      },
-      {
-       "q": "Diare akut bisa dicurigai sebagai penyakit menular.",
-       "a": true,
-       "why": "Karena itu harus dilaporkan."
-      },
-      {
-       "q": "Konstipasi diatasi dengan mengurangi serat.",
-       "a": false,
-       "why": "Serat justru membantu."
-      }
-     ],
-     "ringkas": [
-      "Kenali jenis inkontinensia.",
-      "Diare: cegah dehidrasi, laporkan.",
-      "Konstipasi: serat, cairan, gerak."
-     ]
-    },
-    {
-     "judul": "Praktik membantu ekskresi",
-     "tujuan": "Kamu bisa menjelaskan cara membantu pengguna ke toilet, memakai pispot, dan mengganti popok dengan menjaga martabat.",
-     "istilah": [],
-     "poin": [
-      "Jaga martabat dan privasi.",
-      "Gunakan sarung tangan sekali pakai.",
-      "Bersihkan dari uretra ke anus pada wanita."
-     ],
-     "pen": [
-      "Dasarnya: jaga rasa malu pengguna, pakai sarung tangan dan celemek sekali pakai, dan pilih alat yang sesuai kondisi.",
-      "Ke toilet: pandu pengguna, minta berpegangan pada sisi sehat, turunkan celana dengan pengguna di posisi stabil, lalu keluar dan masuk lagi saat pengguna memberi isyarat selesai.",
-      "Pispot: tutup tirai, atur tinggi tempat tidur, beri lembaran kedap air, dan jaga privasi dengan handuk di perut. Untuk popok, bersihkan area genital dengan air hangat setara suhu tubuh. Untuk wanita, bersihkan dari uretra ke anus.",
-      "Setelah membantu, periksa kulit, rapikan pakaian dan seprai, dan atur pergantian udara."
-     ],
-     "situasi": {
-      "tanya": "Saat mengganti popok seorang wanita, staf membersihkan dari anus ke uretra. Apa yang salah?",
-      "jawab": "Pembersihan harus dari uretra ke anus untuk mencegah infeksi.",
-      "alasan": "Membersihkan dari anus ke uretra dapat membawa bakteri ke saluran kemih."
-     },
-     "cek": [
-      {
-       "q": "Air pembersih sebaiknya sama dengan suhu tubuh.",
-       "a": true,
-       "why": "Area genital sensitif terhadap suhu."
-      },
-      {
-       "q": "Pembersihan area genital wanita dilakukan dari anus ke uretra.",
-       "a": false,
-       "why": "Dari uretra ke anus."
-      },
-      {
-       "q": "Kulit diperiksa setelah membantu ekskresi.",
-       "a": true,
-       "why": "Itu langkah setelah membantu."
-      }
-     ],
-     "ringkas": [
-      "Jaga martabat dan privasi.",
-      "Air sama suhu tubuh, dari uretra ke anus.",
-      "Periksa kulit setelah membantu."
-     ]
-    }
-   ]
-  },
-  {
-   "kode": "S4",
-   "judul": "Perawatan lansia untuk merapikan diri",
-   "tujuan": "Kamu bisa menjelaskan arti merapikan diri dan cara membantu berpakaian, mencuci muka, dan merawat gigi.",
-   "pelajaran": [
-    {
-     "judul": "Makna merapikan diri",
-     "tujuan": "Kamu bisa menjelaskan manfaat merapikan diri.",
-     "istilah": [],
-     "poin": [
-      "Merapikan diri menunjukkan jati diri.",
-      "Dukungan disesuaikan musim dan kondisi pengguna."
-     ],
-     "pen": [
-      "Merapikan diri berarti merawat diri sendiri, seperti mencuci muka, menata rambut, dan berpakaian. Ini membantu kebersihan, mengekspresikan individualitas, dan menjaga hubungan dengan masyarakat.",
-      "Manfaatnya: mengatur suhu dan kondisi kulit, menjaga fungsi mental dan fisik, menciptakan rasa aman dan nyaman, meningkatkan ritme hidup, dan membantu mengekspresikan jati diri."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna selalu memakai pakaian rapi saat masih bekerja, tetapi sekarang hanya mau memakai baju tidur. Apa yang sebaiknya dilakukan staf?",
-      "jawab": "Hormati gaya hidupnya, tawarkan pilihan pakaian yang sesuai musim, dan ajak ikut memilih.",
-      "alasan": "Merapikan diri berkaitan dengan jati diri dan gaya hidup pengguna."
-     },
-     "cek": [
-      {
-       "q": "Merapikan diri membantu mengekspresikan individualitas.",
-       "a": true,
-       "why": "Itu salah satu manfaatnya."
-      },
-      {
-       "q": "Pakaian harus selalu sama untuk semua pengguna.",
-       "a": false,
-       "why": "Pakaian sesuai gaya hidup dan preferensi pengguna."
-      },
-      {
-       "q": "Dukungan merapikan diri disesuaikan musim.",
-       "a": true,
-       "why": "Itu hal yang perlu diperhatikan."
-      }
-     ],
-     "ringkas": [
-      "Merapikan diri: jati diri dan kebersihan.",
-      "Hormati gaya hidup pengguna.",
-      "Sesuaikan dengan musim dan kondisi."
-     ]
-    },
-    {
-     "judul": "Berpakaian dan merawat wajah",
-     "tujuan": "Kamu bisa menjelaskan cara membantu pengguna berganti pakaian dan merawat wajah.",
-     "istilah": [],
-     "poin": [
-      "Lepas pakaian dari sisi sehat dan pakai dari sisi sakit.",
-      "Pastikan pakaian tidak kusut.",
-      "Lembapkan kulit setelah mencuci muka."
-     ],
-     "pen": [
-      "Hindari kulit terbuka dan pertimbangkan rasa malu. Pengguna lumpuh melepas pakaian dari sisi sehat dan memakai dari sisi sakit.",
-      "Berganti baju atasan dengan posisi duduk: lepas dari sisi sehat, pakai dari sisi sakit, lalu pastikan tidak ada yang kusut. Celana panjang dilepas dan dipakai dengan bantuan berdiri atau mengangkat pinggang sesuai kemampuan.",
-      "Mencuci muka setelah bangun dapat membersihkan dan menyegarkan kulit. Pengguna yang tidak bisa sendiri dibantu menyeka wajah dengan handuk hangat, lalu dilembapkan. Penyikatan kulit kepala membantu sirkulasi."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna hemiplegia kanan akan dipakaikan baju atasan. Dari sisi mana dipakaikan?",
-      "jawab": "Dari lengan sisi sakit dulu, lalu sisi sehat.",
-      "alasan": "Sisi sakit lebih sulit digerakkan, jadi dipakaikan lebih dulu saat pakaian masih longgar."
-     },
-     "cek": [
-      {
-       "q": "Pengguna lumpuh melepas pakaian dari sisi sehat.",
-       "a": true,
-       "why": "Itu langkah yang dianjurkan."
-      },
-      {
-       "q": "Pakaian dipakai dari sisi sehat dulu pada pengguna lumpuh.",
-       "a": false,
-       "why": "Sisi sakit dulu saat memakai."
-      },
-      {
-       "q": "Kulit wajah sebaiknya dilembapkan setelah dicuci.",
-       "a": true,
-       "why": "Agar tidak kering."
-      }
-     ],
-     "ringkas": [
-      "Lepas dari sisi sehat, pakai dari sisi sakit.",
-      "Pastikan pakaian tidak kusut.",
-      "Lembapkan setelah cuci muka."
-     ]
-    },
-    {
-     "judul": "Merawat kuku, cukur, dan gigi",
-     "tujuan": "Kamu bisa menjelaskan cara merawat kuku, mencukur, dan menjaga kebersihan mulut serta gigi palsu.",
-     "istilah": [],
-     "poin": [
-      "Potong kuku setelah mandi.",
-      "Gosok gigi tanpa menaikkan dagu.",
-      "Simpan gigi palsu dalam air."
-     ],
-     "pen": [
-      "Kuku dipotong setelah mandi saat kuku melunak. Periksa kulit di sekitarnya, dan laporkan kelainan kepada tenaga medis.",
-      "Saat mencukur dengan alat listrik, pegang tegak lurus kulit, regangkan kerutan kulit, dan lindungi kulit dengan losion.",
-      "Perawatan rongga mulut mencegah lubang gigi, penyakit gusi, bau napas, dan pneumonia aspirasi. Gosok gigi satu per satu, dari depan atau belakang, tanpa menaikkan dagu. Perhatikan sisi yang lumpuh karena sisa makanan sering tertinggal di sana.",
-      "Gigi palsu dilepas dan dicuci setiap habis makan, lalu disimpan dalam air atau pembersih khusus agar tidak retak."
-     ],
-     "situasi": {
-      "tanya": "Gusi seorang pengguna berdarah saat disikat. Apa yang sebaiknya dilakukan staf?",
-      "jawab": "Hentikan penyikatan di area itu dan laporkan kepada tenaga medis.",
-      "alasan": "Pendarahan atau pembengkakan gusi harus dilaporkan kepada tenaga medis."
-     },
-     "cek": [
-      {
-       "q": "Gigi palsu sebaiknya disimpan dalam keadaan kering.",
-       "a": false,
-       "why": "Gigi palsu bisa retak jika kering, simpan dalam air."
-      },
-      {
-       "q": "Kuku dipotong saat kondisinya melunak setelah mandi.",
-       "a": true,
-       "why": "Itu waktu yang dianjurkan."
-      },
-      {
-       "q": "Pendarahan gusi dilaporkan kepada tenaga medis.",
-       "a": true,
-       "why": "Itu langkah yang dianjurkan."
-      }
-     ],
-     "ringkas": [
-      "Kuku dipotong setelah mandi.",
-      "Gosok gigi tanpa menaikkan dagu.",
-      "Simpan gigi palsu dalam air."
-     ]
-    }
-   ]
-  },
-  {
-   "kode": "S5",
-   "judul": "Perawatan lansia untuk mandi dan menjaga kebersihan tubuh",
-   "tujuan": "Kamu bisa menjelaskan manfaat mandi, fungsi kulit, dan langkah membantu mandi serta mandi seka dengan aman.",
-   "pelajaran": [
-    {
-     "judul": "Manfaat mandi dan fungsi kulit",
-     "tujuan": "Kamu bisa menjelaskan manfaat mandi dan fungsi kulit.",
-     "istilah": [],
-     "poin": [
-      "Mandi menyegarkan dan memperbaiki sirkulasi.",
-      "Bagian berlipat perlu dibersihkan dengan teliti."
-     ],
-     "pen": [
-      "Mandi menghilangkan kotoran dan menjaga kebersihan. Mandi juga melebarkan pembuluh darah, melancarkan sirkulasi, mengurangi nyeri sendi dan otot, meningkatkan nafsu makan, dan mengurangi stres.",
-      "Kulit melindungi organ dalam, mencegah zat berbahaya, menjaga kelembapan, dan mengatur suhu tubuh. Kelenjar ekrin tersebar dan tidak berbau. Kelenjar apokrin di ketiak dan area lain berbau.",
-      "Bagian kulit yang berlipat paling mudah kotor."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna mengeluh tubuhnya terasa kaku dan nafsu makannya kurang. Apa manfaat mandi yang bisa membantu?",
-      "jawab": "Mandi melancarkan sirkulasi, mengurangi nyeri otot dan sendi, serta meningkatkan nafsu makan.",
-      "alasan": "Mandi memperbaiki sirkulasi dan fungsi pencernaan."
-     },
-     "cek": [
-      {
-       "q": "Kelenjar apokrin tersebar di seluruh tubuh dan tidak berbau.",
-       "a": false,
-       "why": "Yang tidak berbau adalah kelenjar ekrin."
-      },
-      {
-       "q": "Mandi dapat mengurangi nyeri sendi dan otot.",
-       "a": true,
-       "why": "Itu salah satu efek mandi."
-      },
-      {
-       "q": "Bagian kulit yang berlipat mudah kotor.",
-       "a": true,
-       "why": "Itu ciri bagian yang mudah kotor."
-      }
-     ],
-     "ringkas": [
-      "Mandi menyegarkan dan melancarkan sirkulasi.",
-      "Kulit melindungi dan mengatur suhu.",
-      "Bersihkan bagian berlipat dengan teliti."
-     ]
-    },
-    {
-     "judul": "Persiapan dan langkah mandi",
-     "tujuan": "Kamu bisa menjelaskan persiapan lingkungan dan langkah membantu mandi.",
-     "istilah": [],
-     "poin": [
-      "Atur suhu ruangan dan air hangat.",
-      "Hindari mandi saat perut kosong.",
-      "Keluar bak dengan perlahan."
-     ],
-     "pen": [
-      "Persiapan: atur suhu ruangan agar tidak terjadi kejutan panas, cek alat bantu, hindari undakan dan lantai licin, dan atur suhu air hangat agar tidak terlalu panas. Hindari mandi saat perut kosong atau segera setelah makan, dan hidrasi pengguna sebelum mandi.",
-      "Selama mandi: dampingi saat berpindah, periksa suhu air dengan tangan staf dan pengguna, siramkan dari ujung jari ke seluruh tubuh, dan sabuni tanpa menggosok keras. Pengguna lumpuh masuk bak dari sisi sehat. Berhati-hati saat keluar bak karena bisa hipotensi ortostatik.",
-      "Setelah mandi: keringkan dengan menyeka dan menyangga kulit, jangan digosok. Jangan lupa bagian berlipat dan oleskan pelembap. Keringkan rambut dengan pengering dan arahkan udara ke tangan staf dulu. Dorong pengguna minum air dan istirahat."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna pusing dan hampir jatuh saat bangkit dari bak mandi. Apa penyebabnya dan apa yang harus dilakukan?",
-      "jawab": "Kemungkinan hipotensi ortostatik. Bantu pengguna bangkit perlahan dan pegang kuat.",
-      "alasan": "Bangkit mendadak dari bak dapat menurunkan tekanan darah."
-     },
-     "cek": [
-      {
-       "q": "Air hangat yang terlalu panas membebani tubuh.",
-       "a": true,
-       "why": "Karena itu suhu air perlu diatur."
-      },
-      {
-       "q": "Mandi sebaiknya dilakukan segera setelah makan.",
-       "a": false,
-       "why": "Hindari mandi segera setelah makan."
-      },
-      {
-       "q": "Kulit dikeringkan dengan digosok keras.",
-       "a": false,
-       "why": "Keringkan dengan menyeka dan menyangga."
-      }
-     ],
-     "ringkas": [
-      "Atur suhu ruangan dan air.",
-      "Dampingi dan siram dari ujung jari.",
-      "Keluar bak perlahan, keringkan dengan menyeka."
-     ]
-    },
-    {
-     "judul": "Area genital, mandi seka, dan mandi sebagian",
-     "tujuan": "Kamu bisa menjelaskan cara membersihkan area genital, mandi seka, dan mandi sebagian.",
-     "istilah": [],
-     "poin": [
-      "Gunakan air sama dengan suhu tubuh di area genital.",
-      "Mandi seka dimulai dari wajah.",
-      "Tutupi area yang sudah diseka agar tidak tersingkap."
-     ],
-     "pen": [
-      "Area genital mudah kotor dan terinfeksi. Jaga privasi, gunakan sarung tangan sekali pakai, gunakan air sama dengan suhu tubuh, dan keringkan dengan menahan pelan. Wanita dibersihkan dari uretra ke anus. Pria dibersihkan dengan meluruskan bagian belakang buah pelir. Laporkan kemerahan.",
-      "Mandi seka dipakai saat pengguna tidak bisa masuk bak atau pancuran. Mandi seka seluruh tubuh dilakukan di atas tempat tidur dengan urutan wajah, lengan, dada dan perut, punggung, kaki, dan area genital. Air hangat disiapkan lebih panas dari suhu mandi karena cepat dingin.",
-      "Mandi tangan dan kaki membuat kuku melunak sehingga mudah dipotong. Rendam baskom dengan air hangat, lalu siram air hangat di akhir."
-     ],
-     "situasi": {
-      "tanya": "Saat mandi seka, staf membersihkan dada seorang pengguna lalu langsung membiarkan area itu terbuka. Apa yang salah?",
-      "jawab": "Area yang sudah diseka harus ditutup agar kulit tidak tersingkap dan pengguna tetap nyaman.",
-      "alasan": "Menjaga privasi dan kenyamanan pengguna adalah prinsip dasar."
-     },
-     "cek": [
-      {
-       "q": "Mandi seka seluruh tubuh dimulai dari wajah.",
-       "a": true,
-       "why": "Itu urutan mandi seka."
-      },
-      {
-       "q": "Area genital pria dibersihkan dari anus ke depan.",
-       "a": false,
-       "why": "Pria dibersihkan dengan meluruskan bagian belakang buah pelir."
-      },
-      {
-       "q": "Area genital sensitif terhadap suhu air.",
-       "a": true,
-       "why": "Karena itu air harus sama dengan suhu tubuh."
-      }
-     ],
-     "ringkas": [
-      "Area genital: privasi, sarung tangan, suhu tubuh.",
-      "Mandi seka: wajah dulu, lalu urutan tubuh.",
-      "Tutupi area yang sudah diseka."
-     ]
-    }
-   ]
-  },
-  {
-   "kode": "S6",
-   "judul": "Perawatan lansia untuk pekerjaan rumah tangga",
-   "tujuan": "Kamu bisa menjelaskan pekerjaan rumah tangga sebagai IADL dan cara mendukung memasak, membersihkan, mencuci, serta menata lingkungan.",
-   "pelajaran": [
-    {
-     "judul": "Memasak dan menyajikan makan",
-     "tujuan": "Kamu bisa menjelaskan langkah memasak yang disesuaikan kondisi pengguna.",
-     "istilah": [],
-     "poin": [
-      "Sesuaikan masakan dengan penyakit dan alergi.",
-      "Hormati selera dan kebiasaan makan pengguna."
-     ],
-     "pen": [
-      "Pekerjaan rumah tangga termasuk IADL seperti memasak, membersihkan, mencuci, mengatur pakaian, dan berbelanja. Pekerjaan ini sangat individual karena tiap orang punya gaya hidup sendiri.",
-      "Memasak dilakukan dengan urutan: tentukan menu, siapkan bahan, masak, tata di piring, sajikan, dan bereskan. Pilih bahan dan cara masak sesuai penyakit dan alergi pengguna.",
-      "Kebiasaan makan berbeda antarwilayah dan budaya. Di Jepang, makanan juga disesuaikan dengan tradisi dan musim."
-     ],
-     "situasi": {
-      "tanya": "Seorang pengguna diabetes ingin makan kue manis. Apa yang sebaiknya dilakukan staf saat memasak atau menyajikan?",
-      "jawab": "Periksa dulu pantangan dari tenaga medis, lalu pilih bahan dan cara masak yang sesuai.",
-      "alasan": "Pilihan bahan harus mempertimbangkan penyakit pengguna."
-     },
-     "cek": [
-      {
-       "q": "Bahan masakan harus mempertimbangkan penyakit dan alergi.",
-       "a": true,
-       "why": "Itu prinsip memasak untuk pengguna."
-      },
-      {
-       "q": "Selera makan pengguna tidak perlu dihormati.",
-       "a": false,
-       "why": "Setiap orang punya selera berbeda."
-      },
-      {
-       "q": "Kebiasaan makan berbeda antarwilayah.",
-       "a": true,
-       "why": "Itu alasan perlu menghormati budaya."
-      }
-     ],
-     "ringkas": [
-      "Pekerjaan rumah tangga termasuk IADL.",
-      "Masak sesuai penyakit dan alergi.",
-      "Hormati selera dan budaya makan."
-     ]
-    },
-    {
-     "judul": "Membersihkan, mencuci, dan menata lingkungan",
-     "tujuan": "Kamu bisa menjelaskan cara membersihkan barang, mencuci, dan menata lingkungan tinggal yang aman.",
-     "istilah": [],
-     "poin": [
-      "Tanyakan dulu sebelum membuang barang pengguna.",
-      "Cuci pakaian terkena penyakit menular secara terpisah.",
-      "Tata lingkungan agar aman dan mudah dipakai."
-     ],
-     "pen": [
-      "Membersihkan menciptakan lingkungan bersih dan aman. Saat menyortir atau membuang barang, tanyakan dulu kepada pengguna dan dapatkan persetujuannya, karena barang kecil pun bisa penting bagi pengguna.",
-      "Mencuci dilakukan sesuai bahan. Pakaian yang terkena feses, muntahan, atau darah pengguna penyakit menular dicuci terpisah.",
-      "Lingkungan tinggal ditata sesuai kondisi fisik dan mental. Lorong dan tangga sebaiknya anti selip dan punya pegangan. Kamar mandi dan toilet dibuat mudah dipakai. Suhu, kelembapan, dan pergantian udara juga diperhatikan. Alat bantu disiapkan sesuai kondisi fisik."
-     ],
-     "situasi": {
-      "tanya": "Staf ingin membuang barang lama pengguna yang tampak tidak penting. Apa yang sebaiknya dilakukan?",
-      "jawab": "Tanyakan kepada pengguna dan minta persetujuannya sebelum membuang.",
-      "alasan": "Barang yang tampak tidak penting bisa berarti bagi pengguna."
-     },
-     "cek": [
-      {
-       "q": "Pakaian terkena muntahan penyakit menular dicuci terpisah.",
-       "a": true,
-       "why": "Itu aturan pencucian."
-      },
-      {
-       "q": "Staf boleh membuang barang pengguna tanpa bertanya.",
-       "a": false,
-       "why": "Harus minta persetujuan pengguna."
-      },
-      {
-       "q": "Koridor sebaiknya anti selip dan punya pegangan.",
-       "a": true,
-       "why": "Itu prinsip menata lingkungan."
-      }
-     ],
-     "ringkas": [
-      "Tanya dulu sebelum membuang barang.",
-      "Cuci pakaian penyakit menular terpisah.",
-      "Tata lingkungan agar aman."
      ]
     }
    ]

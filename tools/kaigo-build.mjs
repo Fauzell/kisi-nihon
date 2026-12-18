@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 const dir = 'konten/kaigo';
-const BUKU = { J: ['日本語', 'Bahasa Jepang untuk perawatan lansia (Bagian 5)'], G: ['基本', 'Dasar perawatan lansia (Bagian 1)'], H: ['心身', 'Mekanisme mental dan tubuh (Bagian 2)'], K: ['コミュ', 'Keterampilan komunikasi (Bagian 3)'], S: ['生活', 'Keterampilan dukungan kehidupan (Bagian 4)'] };
+const BUKU = { A: ['基本', 'Dasar perawatan lansia (Bagian 1)'], B: ['心身', 'Mekanisme mental dan tubuh (Bagian 2)'], C: ['コミュ', 'Keterampilan komunikasi (Bagian 3)'], D: ['生活', 'Keterampilan dukungan kehidupan (Bagian 4) dan Bahasa Jepang untuk perawatan lansia (Bagian 5)'] };
 const les = [];
 for (const f of fs.readdirSync(dir).filter((x) => /^bab-.*\.mjs$/.test(x)).sort()) les.push(...(await import(pathToFileURL(path.resolve(dir, f)).href)).default);
 const num = (k) => +k.slice(1);
@@ -70,7 +70,7 @@ const bab = les.map((l) => {
       cek: l.cek.map(([q, a, why]) => ({ q, a, why })), ringkas: l.ringkas }],
   };
 });
-const M = { _catatan: 'Modul 介護 · Perawatan lansia, 6 buku, dibuat 4 Des 2026 dengan skill EBLA. Acuan topik dan kosakata: daftar KOSAKATA KAIGO, kosakata kelas kaigo-indonesia, Buku pink dan Buku biru; kalimat dan soal ditulis sendiri. Furigana: 漢字{かな}. PERLU DICEK (fakta, bahasa Jepang) oleh praktisi perawatan lansia dan penutur Jepang.', bidang: '介護', nama: 'Perawatan Lansia', buku: BUKU, pilot: les.map((l) => l.k), bab };
+const M = { _catatan: 'Modul 介護 · Perawatan lansia, 4 buku (1 bagian = 1 buku), dibuat 4 Des 2026 dengan skill EBLA. Acuan topik dan kosakata: daftar KOSAKATA KAIGO, kosakata kelas kaigo-indonesia, Buku pink dan Buku biru; kalimat dan soal ditulis sendiri. Furigana: 漢字{かな}. PERLU DICEK (fakta, bahasa Jepang) oleh praktisi perawatan lansia dan penutur Jepang.', bidang: '介護', nama: 'Perawatan Lansia', buku: BUKU, pilot: les.map((l) => l.k), bab };
 fs.writeFileSync(`${dir}/modul.json`, JSON.stringify(M, null, 1) + '\n');
 const head = `/* KISI NIHON · istilah kerja 介護 (perawatan lansia). Dibuat oleh tools/kaigo-build.mjs dari konten/kaigo/bab-*.mjs; jangan edit manual.
    Format: [tulisan, bacaan, arti, asal kata, contoh|terjemahan, kode bab]. Semua kalimat ditulis sendiri. PERLU DICEK. */

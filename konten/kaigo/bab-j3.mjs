@@ -1,6 +1,6 @@
 /* Bagian 5 lanjutan · J7 Ekskresi (buang air). Kosakata dari tabel buku hal. 219, soal Dialog I hal. 220. Arti Indonesia ditulis ulang dari tabel buku. Kalimat contoh ditulis sendiri. PERLU DICEK. */
 export default [
-{ k:'J7', j:'Ekskresi (buang air kecil dan besar)', t:'Kamu bisa menyebut kosakata ekskresi, alat bantu toilet, dan kalimat untuk membantu pasien ke toilet dalam bahasa Jepang.', kata:[
+{ k:'D13', j:'Ekskresi (buang air kecil dan besar)', t:'Kamu bisa menyebut kosakata ekskresi, alat bantu toilet, dan kalimat untuk membantu pasien ke toilet dalam bahasa Jepang.', kata:[
   ['上げる','あげる','memakai (celana), menaikkan','','ズボンを上げます|menaikkan celana','上げる'],
   ['足元','あしもと','kaki','','足元を見ます|melihat kaki','足元'],
   ['陰部','いんぶ','area genital','','陰部を洗います|membersihkan area genital','陰部'],

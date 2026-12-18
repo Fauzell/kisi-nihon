@@ -1,6 +1,6 @@
 /* Bagian 4 · Keterampilan dukungan kehidupan (S1 berpindah, S2 makan, S3 ekskresi, S4 merapikan diri, S5 mandi, S6 pekerjaan rumah tangga). Ditulis ulang dengan kalimat sendiri dari buku teks ujian, hal. 120–203 PDF. Kosakata Jepang di hal. 204–209 belum dimasukkan. PERLU DICEK. */
 export default [
-{ k:'S1', j:'Perawatan lansia untuk berpindah', t:'Kamu bisa menjelaskan arti berpindah, posisi tubuh, dan cara membantu pengguna berpindah dengan aman.', kata:[],
+{ k:'D1', j:'Perawatan lansia untuk berpindah', t:'Kamu bisa menjelaskan arti berpindah, posisi tubuh, dan cara membantu pengguna berpindah dengan aman.', kata:[],
   sub:[
     { j:'Makna berpindah dan ADL/IADL', t:'Kamu bisa menjelaskan hubungan berpindah dengan ADL dan IADL.',
       pen:['Berpindah memperluas jangkauan aktivitas. Kita berpindah untuk makan, buang air, dan mandi, jadi berpindah terhubung dengan semua aktivitas hidup.','ADL adalah gerakan fisik dasar untuk hidup mandiri: bergerak, makan, berpakaian, buang air, dan mandi. IADL adalah kemampuan untuk hidup di rumah dan masyarakat, seperti mengelola uang, belanja, mencuci, naik transportasi, dan memakai alat komunikasi.'],
@@ -34,7 +34,7 @@ export default [
       ringkas:['Berjalan: cara 3 gerakan lebih stabil.','Tangga dan lereng: atur posisi staf.','Rem kursi roda selalu dipakai saat berhenti.'] }
   ],
   poin:[], sit:{tanya:'', jawab:'', alasan:''}, cek:[], ringkas:[] },
-{ k:'S2', j:'Perawatan lansia untuk makan', t:'Kamu bisa menjelaskan arti makan, alur makan dan menelan, serta cara membantu makan dengan aman.', kata:[],
+{ k:'D2', j:'Perawatan lansia untuk makan', t:'Kamu bisa menjelaskan arti makan, alur makan dan menelan, serta cara membantu makan dengan aman.', kata:[],
   sub:[
     { j:'Makna dan alur makan', t:'Kamu bisa menjelaskan fase makan dan menelan.',
       pen:['Makan memasukkan gizi ke tubuh dan membantu menjaga ritme hidup. Makan juga kesenangan dan kesempatan berkomunikasi.','Alur makan dan menelan: fase pendahuluan (mengenali makanan dan keluar air liur), fase persiapan (mengunyah dan membentuk bolus), fase rongga mulut (lidah mengantar bolus ke faring), fase faring (refleks menelan, epiglotis menutup trakea), dan fase esofagus (bolus turun ke lambung).','Gangguan di salah satu alur membuat makan tidak aman. Ini disebut gangguan makan dan menelan.'],
@@ -56,7 +56,7 @@ export default [
       ringkas:['Periksa pantangan dan kondisi.','Suapi dengan tenang, sendok mendatar.','Tetap duduk 30 menit setelah makan.'] }
   ],
   poin:[], sit:{tanya:'', jawab:'', alasan:''}, cek:[], ringkas:[] },
-{ k:'S3', j:'Perawatan lansia untuk ekskresi', t:'Kamu bisa menjelaskan mekanisme berkemih dan buang air besar, serta cara membantu dengan menjaga martabat.', kata:[],
+{ k:'D3', j:'Perawatan lansia untuk ekskresi', t:'Kamu bisa menjelaskan mekanisme berkemih dan buang air besar, serta cara membantu dengan menjaga martabat.', kata:[],
   sub:[
     { j:'Mekanisme berkemih dan buang air besar', t:'Kamu bisa menjelaskan cara urine dan feses terbentuk dan keluar.',
       pen:['Urine dibuat di ginjal, disimpan di kandung kemih (kapasitas sekitar 500 ml), lalu keluar lewat uretra. Keinginan berkemih muncul saat urine sekitar 200–300 ml terkumpul.','Makanan dicerna di lambung dan usus halus, nutrisi diserap, lalu sisanya menjadi feses di usus besar. Keinginan buang air besar muncul saat feses menumpuk di rektum.','Postur saat buang air besar: condong ke depan dan tumit dinaikkan, agar anus lurus dengan rektum.'],
@@ -78,7 +78,7 @@ export default [
       ringkas:['Jaga martabat dan privasi.','Air sama suhu tubuh, dari uretra ke anus.','Periksa kulit setelah membantu.'] }
   ],
   poin:[], sit:{tanya:'', jawab:'', alasan:''}, cek:[], ringkas:[] },
-{ k:'S4', j:'Perawatan lansia untuk merapikan diri', t:'Kamu bisa menjelaskan arti merapikan diri dan cara membantu berpakaian, mencuci muka, dan merawat gigi.', kata:[],
+{ k:'D4', j:'Perawatan lansia untuk merapikan diri', t:'Kamu bisa menjelaskan arti merapikan diri dan cara membantu berpakaian, mencuci muka, dan merawat gigi.', kata:[],
   sub:[
     { j:'Makna merapikan diri', t:'Kamu bisa menjelaskan manfaat merapikan diri.',
       pen:['Merapikan diri berarti merawat diri sendiri, seperti mencuci muka, menata rambut, dan berpakaian. Ini membantu kebersihan, mengekspresikan individualitas, dan menjaga hubungan dengan masyarakat.','Manfaatnya: mengatur suhu dan kondisi kulit, menjaga fungsi mental dan fisik, menciptakan rasa aman dan nyaman, meningkatkan ritme hidup, dan membantu mengekspresikan jati diri.'],
@@ -100,7 +100,7 @@ export default [
       ringkas:['Kuku dipotong setelah mandi.','Gosok gigi tanpa menaikkan dagu.','Simpan gigi palsu dalam air.'] }
   ],
   poin:[], sit:{tanya:'', jawab:'', alasan:''}, cek:[], ringkas:[] },
-{ k:'S5', j:'Perawatan lansia untuk mandi dan menjaga kebersihan tubuh', t:'Kamu bisa menjelaskan manfaat mandi, fungsi kulit, dan langkah membantu mandi serta mandi seka dengan aman.', kata:[],
+{ k:'D5', j:'Perawatan lansia untuk mandi dan menjaga kebersihan tubuh', t:'Kamu bisa menjelaskan manfaat mandi, fungsi kulit, dan langkah membantu mandi serta mandi seka dengan aman.', kata:[],
   sub:[
     { j:'Manfaat mandi dan fungsi kulit', t:'Kamu bisa menjelaskan manfaat mandi dan fungsi kulit.',
       pen:['Mandi menghilangkan kotoran dan menjaga kebersihan. Mandi juga melebarkan pembuluh darah, melancarkan sirkulasi, mengurangi nyeri sendi dan otot, meningkatkan nafsu makan, dan mengurangi stres.','Kulit melindungi organ dalam, mencegah zat berbahaya, menjaga kelembapan, dan mengatur suhu tubuh. Kelenjar ekrin tersebar dan tidak berbau. Kelenjar apokrin di ketiak dan area lain berbau.','Bagian kulit yang berlipat paling mudah kotor.'],
@@ -122,7 +122,7 @@ export default [
       ringkas:['Area genital: privasi, sarung tangan, suhu tubuh.','Mandi seka: wajah dulu, lalu urutan tubuh.','Tutupi area yang sudah diseka.'] }
   ],
   poin:[], sit:{tanya:'', jawab:'', alasan:''}, cek:[], ringkas:[] },
-{ k:'S6', j:'Perawatan lansia untuk pekerjaan rumah tangga', t:'Kamu bisa menjelaskan pekerjaan rumah tangga sebagai IADL dan cara mendukung memasak, membersihkan, mencuci, serta menata lingkungan.', kata:[],
+{ k:'D6', j:'Perawatan lansia untuk pekerjaan rumah tangga', t:'Kamu bisa menjelaskan pekerjaan rumah tangga sebagai IADL dan cara mendukung memasak, membersihkan, mencuci, serta menata lingkungan.', kata:[],
   sub:[
     { j:'Memasak dan menyajikan makan', t:'Kamu bisa menjelaskan langkah memasak yang disesuaikan kondisi pengguna.',
       pen:['Pekerjaan rumah tangga termasuk IADL seperti memasak, membersihkan, mencuci, mengatur pakaian, dan berbelanja. Pekerjaan ini sangat individual karena tiap orang punya gaya hidup sendiri.','Memasak dilakukan dengan urutan: tentukan menu, siapkan bahan, masak, tata di piring, sajikan, dan bereskan. Pilih bahan dan cara masak sesuai penyakit dan alergi pengguna.','Kebiasaan makan berbeda antarwilayah dan budaya. Di Jepang, makanan juga disesuaikan dengan tradisi dan musim.'],

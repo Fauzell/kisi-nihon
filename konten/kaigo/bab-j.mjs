@@ -1,6 +1,6 @@
 /* Bagian 5 · Bahasa Jepang untuk perawatan lansia (J1 tubuh dan posisi, J2 penyakit dan gejala, J3 berpindah dan perawatan). Kosakata dari buku teks ujian, hal. 204–208 PDF (hal. cetak 202–206). Arti Indonesia ditulis ulang dari tabel buku. Contoh kalimat belum diisi karena teks soal dialog (hal. 209–210) belum diproses. PERLU DICEK. */
 export default [
-{ k:'J1', j:'Kosakata tubuh dan posisi tubuh', t:'Kamu bisa menyebut bagian tubuh dan posisi tubuh dalam bahasa Jepang.', kata:[
+{ k:'D7', j:'Kosakata tubuh dan posisi tubuh', t:'Kamu bisa menyebut bagian tubuh dan posisi tubuh dalam bahasa Jepang.', kata:[
   ['頭','あたま','kepala','頭','頭が痛いです|kepala saya sakit','頭'],
   ['額','ひたい','dahi','額','額に手を当てます|meletakkan tangan di dahi','額'],
   ['目','め','mata','目','目が見えにくいです|mata sulit melihat','目'],
@@ -49,7 +49,7 @@ export default [
   sit:{tanya:'Pengguna mengeluh nyeri di lengan. Kata Jepang untuk lengan dan siku?', jawab:'Lengan (うで, ude) dan siku (ひじ, hiji).', alasan:'Keduanya ada di tabel tubuh buku teks.'},
   cek:[['腹 (はら) berarti perut.',true,'Benar, sesuai tabel tubuh.'],['手首 (てくび) berarti telapak tangan.',false,'手首 berarti pergelangan tangan. Telapak tangan adalah 手のひら.'],['仰臥位 (ぎょうがい) berarti posisi tengkurap.',false,'Tengkurap adalah 腹臥位 (ふくがい).']],
   ringkas:['Nama bagian tubuh dan posisi dasar dalam bahasa Jepang.','Pergelangan tangan 手首, telapak 手のひら, pergelangan kaki 足首.','Telentang 仰臥位, miring 側臥位, tengkurap 腹臥位.'] },
-{ k:'J2', j:'Kosakata penyakit dan gejala', t:'Kamu bisa menyebut nama penyakit dan gejala umum dalam bahasa Jepang.', kata:[
+{ k:'D8', j:'Kosakata penyakit dan gejala', t:'Kamu bisa menyebut nama penyakit dan gejala umum dalam bahasa Jepang.', kata:[
   ['疥癬','かいせん','skabies','疥癬','疥癬がかゆいです|skabies, gatal','疥癬'],
   ['風邪','かぜ','masuk angin (flu)','風邪','風邪をひきました|terkena masuk angin','風邪'],
   ['高血圧症','こうけつあつしょう','hipertensi','高血圧症','高血圧症の薬を飲みます|minum obat hipertensi','高血圧症'],
@@ -87,7 +87,7 @@ export default [
   sit:{tanya:'Pengguna berkata 吐き気がします. Apa artinya?', jawab:'Mual.', alasan:'吐き気 (はきけ) berarti mual, sesuai tabel gejala.'},
   cek:[['認知症 (にんちしょう) berarti demensia.',true,'Benar, sesuai tabel penyakit.'],['脱水 (だっすい) berarti diare.',false,'脱水 berarti dehidrasi. Diare adalah 下痢 (げり).'],['発熱 (はつねつ) berarti demam.',true,'Benar.']],
   ringkas:['Penyakit: 認知症 demensia, 肺炎 pneumonia, 脱水 dehidrasi.','Gejala: 痛い sakit, 吐き気 mual, 下痢 diare, 発熱 demam.','Istilah lain: 褥瘡 dekubitus, 拘縮 kontraktur.'] },
-{ k:'J3', j:'Kosakata berpindah dan perawatan', t:'Kamu bisa menyebut alat bantu dan istilah berpindah dalam bahasa Jepang.', kata:[
+{ k:'D9', j:'Kosakata berpindah dan perawatan', t:'Kamu bisa menyebut alat bantu dan istilah berpindah dalam bahasa Jepang.', kata:[
   ['移乗','いじょう','beralih (pindah ke kursi, dll.)','移乗','車いすへ移乗します|pindah ke kursi roda','移乗'],
   ['移動','いどう','berpindah','移動','部屋の移動を手伝います|membantu berpindah ruangan','移動'],
   ['移動用リフト','いどうようリフト','alat pemindah (lift)','移動用リフト','移動用リフトを使います|menggunakan alat pemindah','移動用リフト'],

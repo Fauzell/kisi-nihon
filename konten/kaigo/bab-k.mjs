@@ -1,6 +1,6 @@
 /* Bagian 3 · Keterampilan komunikasi (K1 dasar, K2 dengan pengguna, K3 tim). Ditulis ulang dengan kalimat sendiri dari buku teks ujian, hal. 98–117 PDF. Belum ada kosakata Jepang. PERLU DICEK. */
 export default [
-{ k:'K1', j:'Dasar komunikasi', t:'Kamu bisa menjelaskan arti komunikasi dan keterampilan dasar yang dibutuhkan staf.', kata:[],
+{ k:'C1', j:'Dasar komunikasi', t:'Kamu bisa menjelaskan arti komunikasi dan keterampilan dasar yang dibutuhkan staf.', kata:[],
   sub:[
     { j:'Makna dan cara menyampaikan informasi', t:'Kamu bisa menjelaskan komunikasi verbal dan non-verbal.',
       pen:['Komunikasi berarti saling menyampaikan dan berbagi perasaan dan pemikiran. Keterampilan komunikasi dipakai untuk membangun hubungan saling percaya.','Komunikasi verbal memakai bahasa, seperti artikulasi kata, bahasa isyarat, dan tulisan.','Komunikasi non-verbal memakai selain bahasa, seperti gerakan tubuh, tangan, dan ekspresi wajah.'],
@@ -16,7 +16,7 @@ export default [
       ringkas:['Menyimak: dengar dengan penuh perhatian.','Berempati: rasakan dari sudut pihak lain.','Menerima: terima apa adanya.'] }
   ],
   poin:[], sit:{tanya:'', jawab:'', alasan:''}, cek:[], ringkas:[] },
-{ k:'K2', j:'Komunikasi dengan pengguna', t:'Kamu bisa berkomunikasi dengan pengguna sesuai nilai, kondisi, dan kebutuhan mereka.', kata:[],
+{ k:'C2', j:'Komunikasi dengan pengguna', t:'Kamu bisa berkomunikasi dengan pengguna sesuai nilai, kondisi, dan kebutuhan mereka.', kata:[],
   sub:[
     { j:'Menghormati nilai dan cara bicara', t:'Kamu bisa menjelaskan pentingnya menghormati nilai pengguna dan memakai bahasa yang sopan.',
       pen:['Setiap pengguna punya nilai yang berbeda, tergantung zaman tempat mereka lahir dan dibesarkan, serta lingkungannya. Staf menghormati perasaan, pemikiran, ide, dan nilai pengguna.','Staf berbicara dengan sopan dan menggunakan bahasa yang mudah dipahami.'],
@@ -56,7 +56,7 @@ export default [
       ringkas:['Afasia: kalimat singkat dan gambar.','Demensia: terima dan berempati.','Jangan menyangkal pembicaraan pengguna.'] }
   ],
   poin:[], sit:{tanya:'', jawab:'', alasan:''}, cek:[], ringkas:[] },
-{ k:'K3', j:'Komunikasi tim', t:'Kamu bisa menjelaskan cara berbagi informasi lewat catatan dan rapat, serta menjaga kerahasiaan.', kata:[],
+{ k:'C3', j:'Komunikasi tim', t:'Kamu bisa menjelaskan cara berbagi informasi lewat catatan dan rapat, serta menjaga kerahasiaan.', kata:[],
   sub:[
     { j:'Berbagi informasi dalam tim', t:'Kamu bisa menyebutkan cara berbagi informasi pengguna dalam tim.',
       pen:['Perawatan lansia dilakukan sebagai tim dengan profesi lain, seperti tenaga medis. Detail perawatan dan informasi medis dibagikan kepada tim.','Berbagi informasi dilakukan lewat catatan, seperti rencana perawatan, catatan kasus, dan buku serah-terima, serta lewat rapat atau serah-terima tugas.'],

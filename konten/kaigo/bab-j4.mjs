@@ -1,6 +1,6 @@
 /* Bagian 5 lanjutan · J8 Merapikan diri (berpakaian, gigi, rambut). Kosakata dari tabel buku hal. 224, soal hal. 225–229. Arti Indonesia ditulis ulang dari tabel buku. Kalimat contoh ditulis sendiri. PERLU DICEK. */
 export default [
-{ k:'J8', j:'Merapikan diri (berpakaian, gigi, dan rambut)', t:'Kamu bisa menyebut pakaian, alat merapikan diri, dan kegiatan membantu berpakaian dalam bahasa Jepang.', kata:[
+{ k:'D14', j:'Merapikan diri (berpakaian, gigi, dan rambut)', t:'Kamu bisa menyebut pakaian, alat merapikan diri, dan kegiatan membantu berpakaian dalam bahasa Jepang.', kata:[
   ['衣類','いるい','pakaian','','衣類を洗います|mencuci pakaian','衣類'],
   ['入れ歯','いれば','gigi tiruan','','入れ歯を洗います|mencuci gigi tiruan','入れ歯'],
   ['うがい','','berkumur','','うがいをします|berkumur','うがい'],

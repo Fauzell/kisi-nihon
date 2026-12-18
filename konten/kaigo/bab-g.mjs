@@ -1,7 +1,7 @@
 /* Bab 1 · Perawatan lansia yang mendukung martabat (ditulis ulang dengan kalimat sendiri dari buku teks ujian, hal. 12–16 PDF). Belum ada kosakata Jepang. PERLU DICEK. */
 const G = (f, alt, kredit) => ({ file: f, alt, kredit });
 export default [
-{ k:'G1', j:'Perawatan lansia yang mendukung martabat', t:'Kamu bisa menjelaskan bahwa pengguna tetap manusia yang berhak dihormati, walau butuh bantuan.', kata:[],
+{ k:'A1', j:'Perawatan lansia yang mendukung martabat', t:'Kamu bisa menjelaskan bahwa pengguna tetap manusia yang berhak dihormati, walau butuh bantuan.', kata:[],
   /* sub-bab = pelajaran (1.1–1.4); pen/gambar/poin/sit/cek/ringkas per sub-bab */
   sub:[
     { j:'Martabat dan penghormatan atas hak asasi', t:'Kamu bisa menjelaskan bahwa martabat manusia adalah dasar dari semua dukungan, dan bantuan tidak menghilangkan hak.',
@@ -52,7 +52,7 @@ export default [
       ringkas:['Cara hidup tiap orang berbeda.','Pahami kebiasaan dan ritme pengguna.','Dukung sesuai keinginan, dengan menjaga keselamatannya.'] }
   ],
   poin:[], sit:{tanya:'', jawab:'', alasan:''}, cek:[], ringkas:[] },
-{ k:'G2', j:'Peran staf perawat lansia: etika profesi', t:'Kamu bisa menjelaskan peran staf perawat lansia dan etika yang harus dijaga saat bekerja dengan pengguna.', kata:[],
+{ k:'A2', j:'Peran staf perawat lansia: etika profesi', t:'Kamu bisa menjelaskan peran staf perawat lansia dan etika yang harus dijaga saat bekerja dengan pengguna.', kata:[],
   sub:[
     { j:'Peran staf perawat lansia', t:'Kamu bisa menjelaskan bahwa staf mendukung kehidupan sehari-hari dan mengamati perubahan kondisi pengguna.',
       pen:['Dukungan kehidupan sehari-hari diberikan agar kondisi pengguna yang membutuhkan perawatan lansia tidak bertambah buruk.','Staf harus mengamati dengan cermat untuk menyadari perubahan pada pengguna.','Staf bekerja sama dengan berbagai profesi agar pengguna bisa menjalani kehidupan yang ia inginkan.'],
@@ -106,7 +106,7 @@ export default [
       ringkas:['Ada empat tahap proses.','Rencana dibuat untuk tiap pengguna.','Evaluasi menilai kesesuaian rencana.'] }
   ],
   poin:[], sit:{tanya:'', jawab:'', alasan:''}, cek:[], ringkas:[] },
-{ k:'G3', j:'Menjamin keselamatan dan manajemen risiko dalam perawatan lansia', t:'Kamu bisa menjelaskan cara menjaga keselamatan pengguna dan staf, mengelola risiko, dan mencegah penularan penyakit.', kata:[],
+{ k:'A3', j:'Menjamin keselamatan dan manajemen risiko dalam perawatan lansia', t:'Kamu bisa menjelaskan cara menjaga keselamatan pengguna dan staf, mengelola risiko, dan mencegah penularan penyakit.', kata:[],
   sub:[
     { j:'Observasi', t:'Kamu bisa menjelaskan mengapa observasi penting dan apa yang dicatat dan disampaikan.',
       pen:['Observasi berarti melihat dengan cermat untuk mengetahui kondisi pengguna.','Hasil observasi dipakai untuk memperbaiki kehidupan pengguna.','Staf mencatat hal yang diamati dan menyampaikannya kepada semua staf.','Informasi bisa diperoleh dari interaksi dengan pengguna, seperti ucapan dan tindakannya, dan dari pengukuran seperti suhu tubuh dan tekanan darah.'],

@@ -1,6 +1,6 @@
 /* Bagian 2 · Mekanisme mental dan tubuh (H1) dan orang yang membutuhkan perawatan lansia (H2). Ditulis ulang dengan kalimat sendiri dari buku teks ujian, hal. 42–96 PDF. Belum ada kosakata Jepang. PERLU DICEK. */
 export default [
-{ k:'H1', j:'Pemahaman atas mekanisme mental dan tubuh', t:'Kamu bisa menjelaskan cara kerja mental dan tubuh manusia, dan mengapa staf perlu memahaminya.', kata:[],
+{ k:'B1', j:'Pemahaman atas mekanisme mental dan tubuh', t:'Kamu bisa menjelaskan cara kerja mental dan tubuh manusia, dan mengapa staf perlu memahaminya.', kata:[],
   sub:[
     { j:'Perasaan, semangat, dan stres', t:'Kamu bisa menjelaskan bahwa perasaan dan cara berpikir berbeda tiap orang, serta penyebab stres.',
       pen:['Setiap orang punya perasaan, cara berpikir, dan cara mengekspresikan diri yang berbeda. Perasaan berubah seiring usia dan tampak sebagai emosi dan motivasi.','Semangat adalah perasaan ingin melakukan sesuatu sendiri. Staf membantu pengguna menjalani hidup dengan semangat.','Stres adalah keadaan tegang pada pikiran dan tubuh. Penyebabnya bisa faktor fisik (suara bising, suhu), kondisi tubuh (kelelahan, kurang tidur, lapar), dan kondisi mental atau sosial (khawatir, takut, hubungan sosial).'],
@@ -34,7 +34,7 @@ export default [
       ringkas:['Tidur penting untuk mental dan fisik.','Ritme harian diatur cahaya pagi.','Lansia lebih sering terbangun.'] }
   ],
   poin:[], sit:{tanya:'', jawab:'', alasan:''}, cek:[], ringkas:[] },
-{ k:'H2', j:'Pemahaman atas orang yang membutuhkan perawatan lansia', t:'Kamu bisa menjelaskan penuaan, penyakit yang lazim pada lansia, disabilitas, dan demensia.', kata:[],
+{ k:'B2', j:'Pemahaman atas orang yang membutuhkan perawatan lansia', t:'Kamu bisa menjelaskan penuaan, penyakit yang lazim pada lansia, disabilitas, dan demensia.', kata:[],
   sub:[
     { j:'Penuaan', t:'Kamu bisa menjelaskan perubahan mental dan fisik akibat penuaan.',
       pen:['Seiring bertambah usia, fungsi mental dan fisik menurun. Ini disebut penuaan, dan terjadi pada semua orang. Penuaan berbeda pada tiap orang dan dipengaruhi gaya hidup.','Perubahan mental dipengaruhi sejarah hidup, kondisi zaman, dan lingkungan. Lansia bisa merasa khawatir dan tidak sabar karena tidak lagi bisa melakukan hal yang dulu mampu. Rasa kehilangan dan tidak berdaya juga bisa muncul, dan membuat lebih rentan depresi.','Perubahan fisik: kekuatan otot menurun sehingga mudah jatuh, penglihatan dan pendengaran menurun, kemampuan mengunyah dan menelan melemah, dan dinding pembuluh darah menebal.'],
