@@ -2481,8 +2481,10 @@ body.ovl-open{overflow:hidden}
       if (m[h] && m[h][0] >= VK_KUASAI) t.dk++;
     });
     Object.keys(m).forEach(function(k){ if ((idx[k] === 5 || idx[k] === 4) && m[k][0] >= VK_KUASAI) dk[idx[k]]++; });
-    Object.keys(MD_JUMLAH).forEach(function(b){
-      var jml = MD_JUMLAH[b], sl = mdSelesai(b);
+    var daftarB = Object.keys(MD_JUMLAH);
+    Object.keys(AK_BIDANG).forEach(function(k){ var bb = AK_BIDANG[k]; if (daftarB.indexOf(bb) < 0) daftarB.push(bb); });
+    daftarB.forEach(function(b){
+      var jml = MD_JUMLAH[b] || 0, sl = mdSelesai(b);
       var milik = Object.keys(AK_BIDANG).filter(function(x){ return AK_BIDANG[x] === b && own.indexOf(x) >= 0; }).length;
       if (!milik) return;   /* hanya paket yang dimiliki akun; bab yang pernah dibuka tanpa paket tidak ditampilkan */
       if (b !== 'JFT' && vkDataState !== 2){ muat = true; return; }   /* kata bidang SSW belum dimuat: tunggu supaya angka tidak salah */
@@ -2491,11 +2493,12 @@ body.ovl-open{overflow:hidden}
       var kv = b === 'JFT' ? (tal[5] && tal[4] ? { tot: tal[5].tot + tal[4].tot, dk: tal[5].dk + tal[4].dk } : null) : tal[b];
       var sm = pgSim(b === 'JFT' ? 'jft' : (vkKode(b) || '').slice(4));
       /* bobot tiap bagian (persen dari total); bagian tanpa data dilewati, bobot sisanya dinormalisasi */
-      var rin = [{ k: 'Modul', w: 10, v: n / jml, t: n + ' dari ' + jml + ' bab selesai' }];
+      var rin = jml ? [{ k: 'Modul', w: 10, v: n / jml, t: n + ' dari ' + jml + ' bab selesai' }] : [];
       if (kv && kv.tot) rin.push({ k: 'Kosakata', w: 30, v: kv.dk / kv.tot, t: kv.dk + ' dari ' + kv.tot + ' kata hafal' });
-      rin.push({ k: 'Latihan soal', w: 10, v: Math.min(sl.dibuka, jml) / jml, t: Math.min(sl.dibuka, jml) + ' dari ' + jml + ' bab dibuka' });
+      if (jml) rin.push({ k: 'Latihan soal', w: 10, v: Math.min(sl.dibuka, jml) / jml, t: Math.min(sl.dibuka, jml) + ' dari ' + jml + ' bab dibuka' });
       if (sm) rin.push({ k: 'Simulasi', w: 50, v: sm.n / sm.tot, t: sm.n + ' dari ' + sm.tot + ' paket dikerjakan' });
       var wt = rin.reduce(function(x, c){ return x + c.w; }, 0);
+      if (!wt) return;
       var p = Math.round(rin.reduce(function(x, c){ return x + c.w * c.v; }, 0) / wt * 100);
       mods.push({ b: b, n: n, jml: jml, p: Math.min(100, p), rin: rin, wt: wt });
     });
@@ -2508,6 +2511,8 @@ body.ovl-open{overflow:hidden}
     if (g.bab) a.push(T(g.bab + ' bab selesai'));
     return a.join(' · ');
   }
+  var SSW_ID = { '航空': 'Penerbangan', '自動車整備': 'Perawatan Mobil', '畜産': 'Peternakan', '宿泊': 'Akomodasi', '農業': 'Pertanian', '飲食料品製造業': 'Pengolahan Makanan', '自動車運送業': 'Angkutan Truk', '介護': 'Perawatan Lansia', '工業製品製造業': 'Manufaktur' };
+  function pgNamaBidang(b){ return b === 'JFT' ? MD_JUDUL[b][0] : 'SSW ' + (SSW_ID[b] || b); }
   /* urutan: Kosakata N4, N5, JFT A2, lalu bidang SSW dari yang paling dikuasai */
   function pgPct(a, b){ return b ? Math.min(100, Math.round(a / b * 100)) : 0; }
   /* cincin progres: persen di tengah, nama di bawah; ketuk untuk lanjut belajar */
@@ -2523,7 +2528,7 @@ body.ovl-open{overflow:hidden}
     });
     var md = g.md.slice().sort(function(a, b){ return (a.b === 'JFT' ? -1 : 0) - (b.b === 'JFT' ? -1 : 0) || b.p - a.p; });
     md.forEach(function(x){
-      var nama = x.b === 'JFT' ? MD_JUDUL[x.b][0] : x.b;
+      var nama = pgNamaBidang(x.b);
       ring.push(cincin('#mg', ' data-pf-md="' + esc(x.b) + '"', nama, x.p));
     });
     return ring;
@@ -2532,7 +2537,7 @@ body.ovl-open{overflow:hidden}
   function pfRinci(b, g){
     var box = document.getElementById('pf-rinci'), x = g.md.filter(function(m){ return m.b === b; })[0];
     if (!box || !x) return;
-    var nama = x.b === 'JFT' ? MD_JUDUL[x.b][0] : x.b;
+    var nama = pgNamaBidang(x.b);
     var baris = x.rin.map(function(c){
       return '<div class="pf-row pf-ro"><span class="pf-k">' + esc(c.k) + '<small data-no-i18n>' + esc(c.t) + ' · bobot ' + c.w + '%</small></span><span class="pf-v" data-no-i18n>' + Math.round(c.v * 100) + '%</span></div>';
     }).join('');
