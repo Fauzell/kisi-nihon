@@ -218,11 +218,10 @@
       gsap.from(sec, { autoAlpha: 0, y: 28, duration: 0.7, ease: EASE, clearProps: 'all',
         scrollTrigger: { trigger: sec, start: 'top 85%', once: true } });
     });
-    /* label kolom genkō (.genko-sig dan sejenis): "ditulis" dari atas ke bawah mengikuti gulir,
-       sepanjang bagian tempatnya berada (scrub). Gulir balik = tulisan ikut mundur. */
+    /* label kolom genkō (.genko-sig dan sejenis): bergeser naik-turun mengikuti gerak gulir,
+       dari saat masuk dari bawah layar sampai keluar dari atas layar (scrub). */
     [].forEach.call(landing.querySelectorAll('.genko-sig'), function(el){
-      /* rentang penuh: mulai saat label masuk dari bawah layar, selesai saat keluar dari atas layar */
-      gsap.fromTo(el, { clipPath: 'inset(0 0 100% 0)' }, { clipPath: 'inset(0 0 0% 0)', ease: 'none',
+      gsap.fromTo(el, { y: 140 }, { y: -140, ease: 'none',
         scrollTrigger: { trigger: el, start: 'top bottom', end: 'bottom top', scrub: 0.3 } });
     });
   }
