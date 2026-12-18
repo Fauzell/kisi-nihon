@@ -213,7 +213,7 @@ body.app::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-i
   .tab-bubble{display:none}
   /* dot merah kecil di bawah tengah ikon aktif; muncul dengan pegas */
   .tab[aria-current="page"]{background:var(--sunken);color:var(--ink);font-weight:400}
-  .tab[aria-current="page"] svg{transform:scale(1.12)}
+  .tab[aria-current="page"] svg{transform:scale(1.12);fill:currentColor}
   @keyframes kn-dot{from{transform:scale(0)}to{transform:scale(1)}}
   @media (prefers-reduced-motion:reduce){.tab,.tab svg{transition:none}.tab[aria-current="page"]::after{animation:none}}
   .tab-l{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
