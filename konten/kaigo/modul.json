@@ -50,6 +50,85 @@
    "kode": "A1",
    "judul": "Perawatan lansia yang mendukung martabat",
    "tujuan": "Kamu bisa menjelaskan bahwa pengguna tetap manusia yang berhak dihormati, walau butuh bantuan.",
+   "kuis": [
+    {
+     "q": "Apa dasar dari semua dukungan perawatan lansia?",
+     "pil": [
+      "Kemudahan bagi staf",
+      "Martabat manusia",
+      "Kecepatan kerja",
+      "Aturan tempat kerja"
+     ],
+     "kunci": 1,
+     "why": "Martabat manusia adalah dasar dari semua dukungan."
+    },
+    {
+     "q": "Siapa pelaku utama dalam kehidupan pengguna?",
+     "pil": [
+      "Staf perawat",
+      "Keluarga",
+      "Dokter",
+      "Pengguna sendiri"
+     ],
+     "kunci": 3,
+     "why": "Pengguna bertanggung jawab atas hidupnya sendiri."
+    },
+    {
+     "q": "Apa arti QOL?",
+     "pil": [
+      "Kualitas hidup",
+      "Kuantitas obat",
+      "Kecepatan pelayanan",
+      "Kualitas makanan"
+     ],
+     "kunci": 0,
+     "why": "QOL adalah kualitas hidup, termasuk rasa puas dan bahagia."
+    },
+    {
+     "q": "Apa arti normalisasi?",
+     "pil": [
+      "Penyandang disabilitas dibedakan dari orang lain",
+      "Penyandang disabilitas hidup normal tanpa prasangka",
+      "Penyandang disabilitas tinggal terpisah",
+      "Penyandang disabilitas dibatasi aktivitasnya"
+     ],
+     "kunci": 1,
+     "why": "Normalisasi berarti hidup normal tanpa prasangka dan dengan hak asasi yang dilindungi."
+    },
+    {
+     "q": "Apa arti kemandirian dalam perawatan lansia?",
+     "pil": [
+      "Pengguna tidak perlu bantuan sama sekali",
+      "Staf memutuskan semua hal",
+      "Pengguna membuat keputusan sendiri",
+      "Pengguna hanya menerima perintah"
+     ],
+     "kunci": 2,
+     "why": "Kemandirian berarti pengguna memilih cara hidupnya sendiri."
+    },
+    {
+     "q": "Dukungan kemandirian harus disesuaikan dengan apa?",
+     "pil": [
+      "Keinginan staf",
+      "Kemampuan pengguna",
+      "Jadwal fasilitas",
+      "Kebiasaan keluarga saja"
+     ],
+     "kunci": 1,
+     "why": "Dukungan mengikuti kemampuan pengguna."
+    },
+    {
+     "q": "Bagaimana kehidupan pengguna sebaiknya dipahami?",
+     "pil": [
+      "Disamakan dengan semua orang",
+      "Dipahami cara hidup dan ritmenya",
+      "Diikuti kebiasaan staf",
+      "Diabaikan kegiatan hariannya"
+     ],
+     "kunci": 1,
+     "why": "Cara hidup dan ritme tiap orang berbeda."
+    }
+   ],
    "pelajaran": [
     {
      "judul": "Martabat dan penghormatan atas hak asasi",
@@ -372,6 +451,96 @@
    "kode": "A2",
    "judul": "Peran staf perawat lansia: etika profesi",
    "tujuan": "Kamu bisa menjelaskan peran staf perawat lansia dan etika yang harus dijaga saat bekerja dengan pengguna.",
+   "kuis": [
+    {
+     "q": "Apa yang harus dicegah staf pada kondisi pengguna?",
+     "pil": [
+      "Pemeriksaan rutin",
+      "Memburuknya kondisi perawatan",
+      "Komunikasi dengan keluarga",
+      "Pencatatan kegiatan"
+     ],
+     "kunci": 1,
+     "why": "Dukungan harian bertujuan agar kondisi pengguna tidak bertambah buruk."
+    },
+    {
+     "q": "Mengapa privasi pengguna saat mandi harus dihormati?",
+     "pil": [
+      "Agar pengguna tidak merasa malu",
+      "Agar pekerjaan lebih cepat",
+      "Agar pengguna tidak perlu dibantu",
+      "Agar staf tidak perlu hadir"
+     ],
+     "kunci": 0,
+     "why": "Pengguna memperlihatkan kulitnya, jadi harus dijaga agar tidak malu."
+    },
+    {
+     "q": "Kapan informasi pribadi pengguna boleh dibagikan kepada orang lain?",
+     "pil": [
+      "Ketika staf merasa perlu",
+      "Ketika pengguna sudah menyetujuinya",
+      "Ketika keluarga bertanya",
+      "Ketika sudah ada di media sosial"
+     ],
+     "kunci": 1,
+     "why": "Informasi pribadi hanya dibagikan dengan persetujuan pengguna."
+    },
+    {
+     "q": "Pembatasan fisik adalah tindakan yang?",
+     "pil": [
+      "Membantu pengguna berjalan",
+      "Merampas kebebasan pengguna",
+      "Memberi pelindung saat jatuh",
+      "Memberi obat"
+     ],
+     "kunci": 1,
+     "why": "Pembatasan fisik merampas kebebasan pengguna dan dilarang."
+    },
+    {
+     "q": "Pengabaian perawatan lansia termasuk jenis?",
+     "pil": [
+      "Kekerasan fisik",
+      "Kekerasan psikis",
+      "Kekerasan ekonomi",
+      "Kekerasan (neglect)"
+     ],
+     "kunci": 3,
+     "why": "Pengabaian (neglect) adalah salah satu dari lima jenis kekerasan."
+    },
+    {
+     "q": "Dalam kerja sama tim, tindakan medis dilakukan oleh?",
+     "pil": [
+      "Semua staf",
+      "Dokter dan perawat",
+      "Pengguna sendiri",
+      "Terapis"
+     ],
+     "kunci": 1,
+     "why": "Perawatan medis dilakukan dokter dan perawat, sementara tiap profesi membantu sesuai bidangnya."
+    },
+    {
+     "q": "Layanan kunjungan perawatan lansia dilakukan di mana?",
+     "pil": [
+      "Di fasilitas",
+      "Di rumah pengguna",
+      "Di rumah sakit",
+      "Di pusat kota"
+     ],
+     "kunci": 1,
+     "why": "Layanan kunjungan dilakukan di rumah pengguna."
+    },
+    {
+     "q": "Urutan tahap perawatan lansia yang benar adalah?",
+     "pil": [
+      "Penilaian, penyusunan rencana, pelaksanaan, evaluasi",
+      "Pelaksanaan, rencana, penilaian, evaluasi",
+      "Evaluasi, penilaian, rencana, pelaksanaan",
+      "Rencana, evaluasi, penilaian, pelaksanaan"
+     ],
+     "kunci": 0,
+     "why": "Ada empat tahap, dimulai dari penilaian."
+    }
+   ],
    "pelajaran": [
     {
      "judul": "Peran staf perawat lansia",
@@ -724,6 +893,85 @@
    "kode": "A3",
    "judul": "Menjamin keselamatan dan manajemen risiko dalam perawatan lansia",
    "tujuan": "Kamu bisa menjelaskan cara menjaga keselamatan pengguna dan staf, mengelola risiko, dan mencegah penularan penyakit.",
+   "kuis": [
+    {
+     "q": "Apa yang dilakukan staf dalam observasi?",
+     "pil": [
+      "Mengamati dan mencatat kondisi pengguna",
+      "Menunggu pengguna memanggil",
+      "Menghindari pengguna",
+      "Mengganti jadwal"
+     ],
+     "kunci": 0,
+     "why": "Observasi berarti mengamati dengan cermat dan mencatat hasilnya."
+    },
+    {
+     "q": "Pencegahan jatuh dilakukan dengan cara?",
+     "pil": [
+      "Memeriksa alat bantu sebelum dipakai",
+      "Membiarkan pengguna berjalan sendiri",
+      "Melepas alas kaki",
+      "Menutup pintu kamar"
+     ],
+     "kunci": 0,
+     "why": "Alat bantu harus diperiksa sebelum dipakai agar tidak menyebabkan jatuh."
+    },
+    {
+     "q": "Manajemen risiko dimulai dengan apa?",
+     "pil": [
+      "Menyalahkan staf",
+      "Memprediksi bahaya sebelum terjadi",
+      "Menunggu kecelakaan",
+      "Mencatat hanya kecelakaan besar"
+     ],
+     "kunci": 1,
+     "why": "Bahaya diprediksi dan dicegah sebelum terjadi."
+    },
+    {
+     "q": "Tiga unsur penyakit menular adalah?",
+     "pil": [
+      "Sumber infeksi, jalur infeksi, dan inang",
+      "Obat, dokter, dan rumah sakit",
+      "Demam, batuk, dan muntah",
+      "Usia, jenis kelamin, dan pekerjaan"
+     ],
+     "kunci": 0,
+     "why": "Penyakit menular terjadi bila sumber, jalur, dan inang bertemu."
+    },
+    {
+     "q": "Cairan tubuh pengguna sebaiknya dianggap?",
+     "pil": [
+      "Tidak berisiko",
+      "Berisiko infeksi",
+      "Selalu bersih",
+      "Hanya perlu dicatat"
+     ],
+     "kunci": 1,
+     "why": "Kewaspadaan standar menganggap semua cairan tubuh berisiko infeksi."
+    },
+    {
+     "q": "Saat memindahkan pengguna, staf sebaiknya?",
+     "pil": [
+      "Menarik pengguna dengan tangan saja",
+      "Mendekatkan pusat berat ke pengguna dan memakai otot besar",
+      "Berdiri jauh dari pengguna",
+      "Menahan napas sambil mengangkat"
+     ],
+     "kunci": 1,
+     "why": "Mekanika tubuh melindungi punggung staf."
+    },
+    {
+     "q": "Kepada siapa kecemasan staf sebaiknya dibicarakan?",
+     "pil": [
+      "Pengguna",
+      "Rekan kerja",
+      "Keluarga pengguna",
+      "Tidak perlu dibicarakan"
+     ],
+     "kunci": 1,
+     "why": "Kecemasan dibicarakan dengan rekan kerja agar kesehatan mental terjaga."
+    }
+   ],
    "pelajaran": [
     {
      "judul": "Observasi",
@@ -1032,6 +1280,63 @@
    "kode": "B1",
    "judul": "Pemahaman atas mekanisme mental dan tubuh",
    "tujuan": "Kamu bisa menjelaskan cara kerja mental dan tubuh manusia, dan mengapa staf perlu memahaminya.",
+   "kuis": [
+    {
+     "q": "Apa yang dilakukan staf untuk mendorong semangat pengguna?",
+     "pil": [
+      "Melakukan semua hal untuk pengguna",
+      "Mendorong pengguna melakukan sendiri",
+      "Menghindari pengguna",
+      "Membiarkan pengguna diam"
+     ],
+     "kunci": 1,
+     "why": "Semangat didorong dengan mendukung pengguna melakukan sendiri."
+    },
+    {
+     "q": "Kebutuhan apa yang harus dipenuhi lebih dulu?",
+     "pil": [
+      "Aktualisasi diri",
+      "Kebutuhan dasar",
+      "Kebutuhan sosial",
+      "Hiburan"
+     ],
+     "kunci": 1,
+     "why": "Kebutuhan dasar harus terpenuhi sebelum kebutuhan lain."
+    },
+    {
+     "q": "Tanda bahaya yang perlu diwaspadai pada tanda-tanda vital adalah?",
+     "pil": [
+      "Sianosis",
+      "Berkeringat sedikit",
+      "Berjalan santai",
+      "Tidur cukup"
+     ],
+     "kunci": 0,
+     "why": "Sianosis (kebiruan) adalah tanda bahaya."
+    },
+    {
+     "q": "Saraf otonom bekerja?",
+     "pil": [
+      "Dengan disadari",
+      "Tanpa disadari",
+      "Hanya saat tidur",
+      "Hanya saat berbicara"
+     ],
+     "kunci": 1,
+     "why": "Saraf otonom bekerja tanpa disadari."
+    },
+    {
+     "q": "Agar ritme harian terjaga, pengguna dianjurkan?",
+     "pil": [
+      "Tidur siang panjang",
+      "Terkena cahaya pagi",
+      "Berada di kamar gelap siang hari",
+      "Tidak bergerak"
+     ],
+     "kunci": 1,
+     "why": "Cahaya pagi membantu menjaga ritme harian."
+    }
+   ],
    "pelajaran": [
     {
      "judul": "Perasaan, semangat, dan stres",
@@ -1252,6 +1557,63 @@
    "kode": "B2",
    "judul": "Pemahaman atas orang yang membutuhkan perawatan lansia",
    "tujuan": "Kamu bisa menjelaskan penuaan, penyakit yang lazim pada lansia, disabilitas, dan demensia.",
+   "kuis": [
+    {
+     "q": "Bagaimana lansia sebaiknya dirawat?",
+     "pil": [
+      "Sama untuk semua",
+      "Sesuai kondisi masing-masing",
+      "Dengan aktivitas dibatasi",
+      "Dengan pola yang sama"
+     ],
+     "kunci": 1,
+     "why": "Setiap lansia berbeda dan dirawat sesuai kondisinya."
+    },
+    {
+     "q": "Cara mencegah dehidrasi pada lansia?",
+     "pil": [
+      "Memberi cairan cukup dan memantaunya",
+      "Membatasi minum",
+      "Hanya memberi makanan",
+      "Membiarkan pengguna tidur lama"
+     ],
+     "kunci": 0,
+     "why": "Cairan yang cukup dan pemantauan mencegah dehidrasi."
+    },
+    {
+     "q": "Agar tidak terjadi aspirasi, pengguna sebaiknya?",
+     "pil": [
+      "Berbaring setelah makan",
+      "Duduk setelah makan",
+      "Makan sambil berjalan",
+      "Minum banyak air saat makan"
+     ],
+     "kunci": 1,
+     "why": "Duduk setelah makan mencegah aspirasi."
+    },
+    {
+     "q": "Disabilitas sebaiknya dipandang dari?",
+     "pil": [
+      "Kekurangannya saja",
+      "Kemampuan pengguna",
+      "Usianya saja",
+      "Jenis obatnya"
+     ],
+     "kunci": 1,
+     "why": "Disabilitas dipandang dari sisi kemampuan, tidak hanya kekurangan."
+    },
+    {
+     "q": "Saat menghadapi pengguna demensia, staf sebaiknya?",
+     "pil": [
+      "Mengkritik setiap perkataan",
+      "Menerima perkataan tanpa mengkritik",
+      "Memaksa pengguna mengingat",
+      "Mengabaikan perasaannya"
+     ],
+     "kunci": 1,
+     "why": "Perkataan pengguna diterima tanpa dikritik."
+    }
+   ],
    "pelajaran": [
     {
      "judul": "Penuaan",
@@ -1477,6 +1839,30 @@
    "kode": "C1",
    "judul": "Dasar komunikasi",
    "tujuan": "Kamu bisa menjelaskan arti komunikasi dan keterampilan dasar yang dibutuhkan staf.",
+   "kuis": [
+    {
+     "q": "Komunikasi non-verbal memakai?",
+     "pil": [
+      "Bahasa lisan",
+      "Gerak tubuh dan ekspresi",
+      "Tulisan saja",
+      "Kata-kata sopan"
+     ],
+     "kunci": 1,
+     "why": "Komunikasi non-verbal memakai gerak tubuh dan ekspresi."
+    },
+    {
+     "q": "Berempati berarti?",
+     "pil": [
+      "Menyuruh pengguna diam",
+      "Menempatkan diri pada posisi pengguna",
+      "Menghakimi pendapat pengguna",
+      "Mengabaikan perasaan pengguna"
+     ],
+     "kunci": 1,
+     "why": "Berempati berarti memahami dari sudut pandang pengguna."
+    }
+   ],
    "pelajaran": [
     {
      "judul": "Makna dan cara menyampaikan informasi",
@@ -1568,6 +1954,74 @@
    "kode": "C2",
    "judul": "Komunikasi dengan pengguna",
    "tujuan": "Kamu bisa berkomunikasi dengan pengguna sesuai nilai, kondisi, dan kebutuhan mereka.",
+   "kuis": [
+    {
+     "q": "Menghormati nilai pengguna berarti?",
+     "pil": [
+      "Memaksakan nilai staf",
+      "Menghargai pemikiran pengguna",
+      "Mengabaikan cara bicaranya",
+      "Mengubah kebiasaannya"
+     ],
+     "kunci": 1,
+     "why": "Nilai dan pemikiran pengguna dihargai."
+    },
+    {
+     "q": "Pertanyaan yang sebaiknya dihindari adalah?",
+     "pil": [
+      "Pertanyaan terbuka",
+      "Pertanyaan mengapa yang terus-menerus",
+      "Pertanyaan tertutup",
+      "Pertanyaan sederhana"
+     ],
+     "kunci": 1,
+     "why": "Pertanyaan mengapa berulang bisa membuat pengguna tertekan."
+    },
+    {
+     "q": "Saat berbicara dengan pengguna, staf sebaiknya?",
+     "pil": [
+      "Menyilangkan tangan",
+      "Melakukan kontak mata dan bicara pelan",
+      "Berdiri membelakangi pengguna",
+      "Berbicara dari jauh"
+     ],
+     "kunci": 1,
+     "why": "Kontak mata dan bicara pelan membuat komunikasi lebih jelas."
+    },
+    {
+     "q": "Staf membantu pengambilan keputusan dengan?",
+     "pil": [
+      "Memilih untuk pengguna",
+      "Menunjukkan pilihan beserta kelebihannya",
+      "Menyembunyikan pilihan",
+      "Memaksa pengguna memilih"
+     ],
+     "kunci": 1,
+     "why": "Pilihan dan kelebihan-kekurangannya dijelaskan, lalu keputusan dihormati."
+    },
+    {
+     "q": "Untuk pengguna yang sulit melihat atau mendengar, staf sebaiknya?",
+     "pil": [
+      "Berbicara dari belakang dengan keras",
+      "Memanggil nama, memperkenalkan diri, dan bicara dari depan",
+      "Tidak perlu menyapa",
+      "Hanya menulis di kertas"
+     ],
+     "kunci": 1,
+     "why": "Sapaan, posisi di depan, dan bicara pelan membantu pengguna."
+    },
+    {
+     "q": "Untuk pengguna afasia, staf sebaiknya?",
+     "pil": [
+      "Memakai kalimat panjang",
+      "Memakai kalimat singkat dan gambar",
+      "Berbicara sambil berjalan",
+      "Memotong pembicaraannya"
+     ],
+     "kunci": 1,
+     "why": "Kalimat singkat dan gambar memudahkan pengguna afasia."
+    }
+   ],
    "pelajaran": [
     {
      "judul": "Menghormati nilai dan cara bicara",
@@ -1828,6 +2282,41 @@
    "kode": "C3",
    "judul": "Komunikasi tim",
    "tujuan": "Kamu bisa menjelaskan cara berbagi informasi lewat catatan dan rapat, serta menjaga kerahasiaan.",
+   "kuis": [
+    {
+     "q": "Informasi pengguna dibagikan dalam tim melalui?",
+     "pil": [
+      "Gosip",
+      "Catatan dan rapat",
+      "Media sosial",
+      "Percakapan di luar kerja"
+     ],
+     "kunci": 1,
+     "why": "Informasi dibagikan lewat catatan dan rapat."
+    },
+    {
+     "q": "Catatan sebaiknya ditulis?",
+     "pil": [
+      "Beberapa hari kemudian",
+      "Pada hari yang sama, dengan tanggal dan waktu",
+      "Tanpa tanggal",
+      "Menurut ingatan"
+     ],
+     "kunci": 1,
+     "why": "Catatan ditulis di hari yang sama dengan tanggal dan waktu."
+    },
+    {
+     "q": "Apakah informasi pribadi pengguna boleh dibicarakan di luar tempat kerja?",
+     "pil": [
+      "Boleh jika sudah akrab",
+      "Tidak boleh",
+      "Boleh jika keluarga bertanya",
+      "Boleh jika nama tidak disebut"
+     ],
+     "kunci": 1,
+     "why": "Informasi pribadi pengguna dijaga kerahasiaannya."
+    }
+   ],
    "pelajaran": [
     {
      "judul": "Berbagi informasi dalam tim",
@@ -1959,6 +2448,63 @@
    "kode": "D1",
    "judul": "Perawatan lansia untuk berpindah",
    "tujuan": "Kamu bisa menjelaskan arti berpindah, posisi tubuh, dan cara membantu pengguna berpindah dengan aman.",
+   "kuis": [
+    {
+     "q": "ADL adalah?",
+     "pil": [
+      "Aktivitas dasar kehidupan sehari-hari",
+      "Aktivitas di masyarakat saja",
+      "Alat bantu jalan",
+      "Jenis posisi tidur"
+     ],
+     "kunci": 0,
+     "why": "ADL mencakup gerak dasar kehidupan sehari-hari."
+    },
+    {
+     "q": "Posisi tubuh dasar yang termasuk adalah?",
+     "pil": [
+      "Berdiri, duduk, dan rekumben",
+      "Berlari, melompat, dan merangkak",
+      "Tengkurap dan jongkok saja",
+      "Berjalan dan berlari"
+     ],
+     "kunci": 0,
+     "why": "Posisi dasar adalah berdiri, duduk, dan rekumben."
+    },
+    {
+     "q": "Untuk mencegah dekubitus, yang dilakukan?",
+     "pil": [
+      "Mengubah posisi secara berkala",
+      "Membiarkan pengguna diam",
+      "Menutup kulit dengan selimut tebal",
+      "Memijat keras"
+     ],
+     "kunci": 0,
+     "why": "Dekubitus dicegah dengan mengubah posisi berkala."
+    },
+    {
+     "q": "Sebelum membantu pengguna bangkit, staf sebaiknya?",
+     "pil": [
+      "Langsung menarik pengguna",
+      "Memeriksa kondisi, menjelaskan, dan minta persetujuan",
+      "Menyuruh pengguna sendiri",
+      "Mengabaikan kondisinya"
+     ],
+     "kunci": 1,
+     "why": "Kondisi diperiksa dan persetujuan diminta lebih dulu."
+    },
+    {
+     "q": "Saat berjalan di tangga atau lereng, staf sebaiknya?",
+     "pil": [
+      "Menjelaskan dulu dan mengatur posisi diri",
+      "Melepas pegangan pengguna",
+      "Berjalan di depan pengguna",
+      "Mempercepat langkah"
+     ],
+     "kunci": 0,
+     "why": "Penjelasan dan posisi staf yang tepat membuat pengguna aman."
+    }
+   ],
    "pelajaran": [
     {
      "judul": "Makna berpindah dan ADL/IADL",
@@ -2204,6 +2750,41 @@
    "kode": "D2",
    "judul": "Perawatan lansia untuk makan",
    "tujuan": "Kamu bisa menjelaskan arti makan, alur makan dan menelan, serta cara membantu makan dengan aman.",
+   "kuis": [
+    {
+     "q": "Makan penting untuk?",
+     "pil": [
+      "Gizi dan ritme hidup",
+      "Hiburan saja",
+      "Mengurangi aktivitas",
+      "Menambah waktu tidur"
+     ],
+     "kunci": 0,
+     "why": "Makan penting untuk gizi dan ritme hidup."
+    },
+    {
+     "q": "Saat makan, dagu pengguna sebaiknya?",
+     "pil": [
+      "Naik ke atas",
+      "Tidak naik",
+      "Menempel rapat di dada",
+      "Miring ke samping"
+     ],
+     "kunci": 1,
+     "why": "Postur dagu yang tidak naik membantu menelan dengan aman."
+    },
+    {
+     "q": "Setelah makan, pengguna sebaiknya?",
+     "pil": [
+      "Langsung tidur",
+      "Tetap duduk sekitar 30 menit",
+      "Berjalan jauh",
+      "Berbaring telentang"
+     ],
+     "kunci": 1,
+     "why": "Pengguna tetap duduk sekitar 30 menit setelah makan."
+    }
+   ],
    "pelajaran": [
     {
      "judul": "Makna dan alur makan",
@@ -2376,6 +2957,41 @@
    "kode": "D3",
    "judul": "Perawatan lansia untuk ekskresi",
    "tujuan": "Kamu bisa menjelaskan mekanisme berkemih dan buang air besar, serta cara membantu dengan menjaga martabat.",
+   "kuis": [
+    {
+     "q": "Jumlah urine normal per hari sekitar?",
+     "pil": [
+      "100–200 ml",
+      "1000–1500 ml",
+      "5000–6000 ml",
+      "Tidak ada batasan"
+     ],
+     "kunci": 1,
+     "why": "Urine normal sekitar 1000–1500 ml per hari."
+    },
+    {
+     "q": "Diare akut sebaiknya?",
+     "pil": [
+      "Dibiarkan saja",
+      "Dicegah dehidrasi dan dilaporkan",
+      "Diberi obat sendiri tanpa lapor",
+      "Makanannya ditahan"
+     ],
+     "kunci": 1,
+     "why": "Dehidrasi dicegah dan diare akut dilaporkan."
+    },
+    {
+     "q": "Saat membantu ekskresi, staf sebaiknya?",
+     "pil": [
+      "Menjaga martabat dan privasi",
+      "Membiarkan pengguna dilihat orang lain",
+      "Mengabaikan kebersihan",
+      "Berbicara keras"
+     ],
+     "kunci": 0,
+     "why": "Martabat dan privasi pengguna selalu dijaga."
+    }
+   ],
    "pelajaran": [
     {
      "judul": "Mekanisme berkemih dan buang air besar",
@@ -2560,6 +3176,41 @@
    "kode": "D4",
    "judul": "Perawatan lansia untuk merapikan diri",
    "tujuan": "Kamu bisa menjelaskan arti merapikan diri dan cara membantu berpakaian, mencuci muka, dan merawat gigi.",
+   "kuis": [
+    {
+     "q": "Merapikan diri menunjukkan?",
+     "pil": [
+      "Kebiasaan yang tidak penting",
+      "Jati diri pengguna",
+      "Kewajiban staf saja",
+      "Hal yang tidak perlu dibantu"
+     ],
+     "kunci": 1,
+     "why": "Merapikan diri menunjukkan jati diri pengguna."
+    },
+    {
+     "q": "Saat memakaikan baju pada pengguna yang sisi tubuhnya sakit, yang dilakukan?",
+     "pil": [
+      "Lepas dari sisi sakit dan pakai dari sisi sehat",
+      "Lepas dari sisi sehat dan pakai dari sisi sakit",
+      "Lepas dan pakai dari sisi sehat saja",
+      "Pakai dari sisi sehat dulu"
+     ],
+     "kunci": 1,
+     "why": "Baju dilepas dari sisi sehat dan dipakai dari sisi sakit."
+    },
+    {
+     "q": "Gigi palsu sebaiknya disimpan?",
+     "pil": [
+      "Di udara terbuka",
+      "Dalam air",
+      "Di saku baju",
+      "Di tempat panas"
+     ],
+     "kunci": 1,
+     "why": "Gigi palsu disimpan dalam air agar tidak kering dan rusak."
+    }
+   ],
    "pelajaran": [
     {
      "judul": "Makna merapikan diri",
@@ -2742,6 +3393,41 @@
    "kode": "D5",
    "judul": "Perawatan lansia untuk mandi dan menjaga kebersihan tubuh",
    "tujuan": "Kamu bisa menjelaskan manfaat mandi, fungsi kulit, dan langkah membantu mandi serta mandi seka dengan aman.",
+   "kuis": [
+    {
+     "q": "Mandi bermanfaat untuk?",
+     "pil": [
+      "Menyegarkan dan memperbaiki sirkulasi",
+      "Menambah berat badan",
+      "Mengurangi waktu tidur",
+      "Mengganti pakaian"
+     ],
+     "kunci": 0,
+     "why": "Mandi menyegarkan dan membantu sirkulasi."
+    },
+    {
+     "q": "Sebelum mandi, staf sebaiknya?",
+     "pil": [
+      "Membiarkan air dingin",
+      "Mengatur suhu ruangan dan air hangat",
+      "Mandi saat perut kosong",
+      "Menyuruh mandi tanpa persiapan"
+     ],
+     "kunci": 1,
+     "why": "Suhu ruangan dan air hangat disiapkan lebih dulu."
+    },
+    {
+     "q": "Mandi seka dimulai dari?",
+     "pil": [
+      "Kaki",
+      "Wajah",
+      "Punggung",
+      "Tangan"
+     ],
+     "kunci": 1,
+     "why": "Mandi seka dimulai dari wajah."
+    }
+   ],
    "pelajaran": [
     {
      "judul": "Manfaat mandi dan fungsi kulit",
@@ -2944,6 +3630,30 @@
    "kode": "D6",
    "judul": "Perawatan lansia untuk pekerjaan rumah tangga",
    "tujuan": "Kamu bisa menjelaskan pekerjaan rumah tangga sebagai IADL dan cara mendukung memasak, membersihkan, mencuci, serta menata lingkungan.",
+   "kuis": [
+    {
+     "q": "Sebelum membuang barang pengguna, staf sebaiknya?",
+     "pil": [
+      "Langsung membuangnya",
+      "Bertanya dulu kepada pengguna",
+      "Meminta keluarga memutuskan",
+      "Membuangnya saat pengguna tidur"
+     ],
+     "kunci": 1,
+     "why": "Pengguna ditanya dulu sebelum barangnya dibuang."
+    },
+    {
+     "q": "Pakaian yang terkena penyakit menular sebaiknya?",
+     "pil": [
+      "Dicuci bersama pakaian lain",
+      "Dicuci terpisah",
+      "Dibuang tanpa dicuci",
+      "Dijemur di ruang umum"
+     ],
+     "kunci": 1,
+     "why": "Pakaian yang terkena penyakit menular dicuci terpisah."
+    }
+   ],
    "pelajaran": [
     {
      "judul": "Memasak dan menyajikan makan",
@@ -3074,6 +3784,7 @@
    "kode": "D7",
    "judul": "Kosakata tubuh dan posisi tubuh",
    "tujuan": "Kamu bisa menyebut bagian tubuh dan posisi tubuh dalam bahasa Jepang.",
+   "kuis": null,
    "pelajaran": [
     {
      "judul": "Kosakata tubuh dan posisi tubuh",
@@ -3161,6 +3872,7 @@
    "kode": "D8",
    "judul": "Kosakata penyakit dan gejala",
    "tujuan": "Kamu bisa menyebut nama penyakit dan gejala umum dalam bahasa Jepang.",
+   "kuis": null,
    "pelajaran": [
     {
      "judul": "Kosakata penyakit dan gejala",
@@ -3237,6 +3949,7 @@
    "kode": "D9",
    "judul": "Kosakata berpindah dan perawatan",
    "tujuan": "Kamu bisa menyebut alat bantu dan istilah berpindah dalam bahasa Jepang.",
+   "kuis": null,
    "pelajaran": [
     {
      "judul": "Kosakata berpindah dan perawatan",
@@ -3305,6 +4018,7 @@
    "kode": "D10",
    "judul": "Kosakata makan dan daftar makanan",
    "tujuan": "Kamu bisa menyebut kegiatan makan, cara membantu makan, dan nama makanan dalam bahasa Jepang.",
+   "kuis": null,
    "pelajaran": [
     {
      "judul": "Kosakata makan dan daftar makanan",
@@ -3392,6 +4106,7 @@
    "kode": "D11",
    "judul": "Kosakata mandi dan menjaga kebersihan tubuh",
    "tujuan": "Kamu bisa menyebut kegiatan mandi, alat mandi, dan cara menjaga kebersihan tubuh dalam bahasa Jepang.",
+   "kuis": null,
    "pelajaran": [
     {
      "judul": "Kosakata mandi dan menjaga kebersihan tubuh",
@@ -3455,6 +4170,7 @@
    "kode": "D12",
    "judul": "Kosakata pekerjaan rumah tangga",
    "tujuan": "Kamu bisa menyebut pekerjaan rumah tangga dan alat yang dipakai dalam bahasa Jepang.",
+   "kuis": null,
    "pelajaran": [
     {
      "judul": "Kosakata pekerjaan rumah tangga",
@@ -3518,6 +4234,7 @@
    "kode": "D13",
    "judul": "Ekskresi (buang air kecil dan besar)",
    "tujuan": "Kamu bisa menyebut kosakata ekskresi, alat bantu toilet, dan kalimat untuk membantu pasien ke toilet dalam bahasa Jepang.",
+   "kuis": null,
    "pelajaran": [
     {
      "judul": "Ekskresi (buang air kecil dan besar)",
@@ -3585,6 +4302,7 @@
    "kode": "D14",
    "judul": "Merapikan diri (berpakaian, gigi, dan rambut)",
    "tujuan": "Kamu bisa menyebut pakaian, alat merapikan diri, dan kegiatan membantu berpakaian dalam bahasa Jepang.",
+   "kuis": null,
    "pelajaran": [
     {
      "judul": "Merapikan diri (berpakaian, gigi, dan rambut)",
@@ -3658,6 +4376,7 @@
    "kode": "D15",
    "judul": "Kalimat: kondisi pengguna, cara kerja, pengumuman, jadwal, dan laporan",
    "tujuan": "Kamu bisa menyebut kosakata kondisi pengguna, jadwal kerja, pengumuman, dan laporan dalam bahasa Jepang.",
+   "kuis": null,
    "pelajaran": [
     {
      "judul": "Kalimat: kondisi pengguna, cara kerja, pengumuman, jadwal, dan laporan",

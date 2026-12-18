@@ -69,7 +69,7 @@ const web = {
     const pr = (b.pelajaran || []).flatMap((p) => (p.pola || []).map((x) => x.r));
     if (pr.length) o.pr = pr;
     if (o.buka) {
-      o.pelajaran = b.pelajaran;
+      o.pelajaran = b.pelajaran; o.kuis = b.kuis;
       if (b.fungsi) o.fungsi = b.fungsi;
       if (b.daftar) o.daftar = b.daftar;
       o.kata = kata.map((k) => istilah.get(k));

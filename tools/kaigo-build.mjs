@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+const KUIS = (await import(pathToFileURL(path.resolve('konten/kaigo/kuis.mjs')).href)).default;
 const dir = 'konten/kaigo';
 const BUKU = { A: ['基本', 'Dasar perawatan lansia'], B: ['心身', 'Mekanisme mental dan tubuh'], C: ['コミュ', 'Keterampilan komunikasi'], D: ['生活', 'Dukungan kehidupan dan bahasa Jepang perawatan'] };
 const les = [];
@@ -61,11 +62,12 @@ for (const l of les) {
   l.cek = l.cek.map(([q, a, why]) => [annot(q), a, annot(why)]);
 }
 if (gagal.size) console.log('Furigana belum ada untuk:', [...gagal].join(' '));
+function kuisBab(l){ const q = KUIS[l.k]; if (!q) return null; const n = l.sub ? l.sub.length : 1; if (q.length !== n) throw new Error('kuis ' + l.k + ': ' + q.length + ' soal, ' + n + ' subab'); return q; }
 const seen = new Map();
 const bab = les.map((l) => {
   for (const x of l.kata) if (!seen.has(x[0])) seen.set(x[0], [...x.slice(0, 5), l.k]);
   return {
-    kode: l.k, judul: l.j, tujuan: l.t,
+    kode: l.k, judul: l.j, tujuan: l.t, kuis: kuisBab(l),
     pelajaran: l.sub ? l.sub.map((s) => ({ judul: s.j, tujuan: s.t, istilah: [], poin: s.poin, pen: s.pen, gambar: s.gambar, situasi: s.sit, cek: s.cek.map(([q, a, why]) => ({ q, a, why })), ringkas: s.ringkas })) : [{ judul: l.j, tujuan: l.t, istilah: l.kata.map((x) => x[0]), poin: l.poin, pen: l.pen, gambar: l.gambar, situasi: l.sit,
       cek: l.cek.map(([q, a, why]) => ({ q, a, why })), ringkas: l.ringkas }],
   };
