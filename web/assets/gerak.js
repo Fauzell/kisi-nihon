@@ -150,7 +150,7 @@
     if (heroVisible) gsap.from('.hero-copy > *, .hero-card', { autoAlpha: 0, duration: 0.25, stagger: 0.04, clearProps: 'all' });
     return;
   }
-  if (window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
+  if (window.ScrollTrigger) { gsap.registerPlugin(ScrollTrigger); ScrollTrigger.config({ ignoreMobileResize: true }); }
 
   /* ---------- momen utama: pembukaan hero ---------- */
   if (heroVisible){
