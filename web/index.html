@@ -963,6 +963,7 @@ body.ovl-open{overflow:hidden}
 #pf-kata-top{margin-left:auto}
 .pf-det[open]>summary::after{transform:rotate(-135deg)}
 .pf-cnt{margin-left:auto;padding-left:var(--s-3);font:700 var(--t-sm) var(--f-body);color:var(--muted)}
+.pf-riw-skor{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;min-width:88px}
 /* Riwayat pembayaran: baris transaksi yang dilipat (progressive disclosure) */
 .pf-ro-d>summary{cursor:pointer;list-style:none}
 .pf-ro-d>summary::-webkit-details-marker{display:none}
@@ -2564,8 +2565,8 @@ body.ovl-open{overflow:hidden}
       var box = rows.map(function(r){
         var tgl = new Date(r.selesai).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
         var mnt = Math.max(1, Math.round(r.detik / 60));
-        return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + esc(r.paket) + '</span><small data-no-i18n>' + esc(tgl + ' · ' + mnt + ' menit') + '</small></span>'
-          + '<span class="pf-v"><span data-no-i18n>' + r.benar + '/' + r.total + ' · ' + Math.round(r.benar / r.total * 100) + '%</span>' + (r.demo ? ' <span class="pill">Demo</span>' : '') + '</span></div>';
+        return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + esc(r.paket) + (r.demo ? ' <span class="pill">Demo</span>' : '') + '</span><small data-no-i18n>' + esc(tgl + ' · ' + mnt + ' menit') + '</small></span>'
+          + '<span class="pf-v pf-riw-skor"><span data-no-i18n>' + r.benar + '/' + r.total + ' · ' + Math.round(r.benar / r.total * 100) + '%</span></span></div>';
       }).join('');
       pfRiwHtml = '<details class="pf-det" id="pf-riw-det"><summary class="pf-row"><span class="pf-k">Riwayat percobaan</span><span class="pf-v pf-cnt" data-no-i18n>' + rows.length + '</span></summary><div class="pf-list">' + box + '</div><p class="pf-note">Hanya jumlah benar dan persentase. Bukan skor resmi.</p></details>';
       pfRiwApply();
