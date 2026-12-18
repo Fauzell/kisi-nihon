@@ -218,6 +218,13 @@
       gsap.from(sec, { autoAlpha: 0, y: 28, duration: 0.7, ease: EASE, clearProps: 'all',
         scrollTrigger: { trigger: sec, start: 'top 85%', once: true } });
     });
+    /* label kolom genkō (.genko-sig dan sejenis): "ditulis" dari atas ke bawah mengikuti gulir,
+       sepanjang bagian tempatnya berada (scrub). Gulir balik = tulisan ikut mundur. */
+    [].forEach.call(landing.querySelectorAll('.genko-sig'), function(el){
+      var sec = el.closest('section') || el.parentElement;
+      gsap.fromTo(el, { clipPath: 'inset(0 0 100% 0)' }, { clipPath: 'inset(0 0 0% 0)', ease: 'none',
+        scrollTrigger: { trigger: sec, start: 'top 80%', end: 'bottom 40%', scrub: true } });
+    });
   }
 
   /* ---------- Lenis: scroll halus untuk mouse/trackpad ---------- */
