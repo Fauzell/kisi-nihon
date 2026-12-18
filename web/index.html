@@ -2550,6 +2550,15 @@ body.ovl-open{overflow:hidden}
     }).join('');
     box.innerHTML = '<div class="pf-rinci-head">' + pgCincin(null, '', pgNamaBidang(b), x.p) + '</div>' + baris;
     document.querySelectorAll('#pf-kata a[data-pf-md]').forEach(function(r){ r.classList.toggle('on', r.getAttribute('data-pf-md') === b); });
+    /* rincian muncul di bawah baris cincin yang diketuk (lebar penuh di grid) */
+    var cincinList = Array.prototype.slice.call(document.querySelectorAll('#pf-kata .pf-rings > .pf-ring'));
+    var idx = -1;
+    cincinList.forEach(function(r, i){ if (r.getAttribute('data-pf-md') === b) idx = i; });
+    if (idx >= 0){
+      var akhirBaris = Math.min(Math.floor(idx / 4) * 4 + 3, cincinList.length - 1);
+      box.style.gridColumn = '1 / -1';
+      cincinList[akhirBaris].after(box);
+    }
     box.hidden = false;
     box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }
@@ -2563,7 +2572,7 @@ body.ovl-open{overflow:hidden}
       KD.json('x/data/index.json').then(function(a){ pfSimIdx = Array.isArray(a) ? a : []; pfProgres(); }, function(){ pfSimIdx = []; });
     }
     sec.hidden = !(g.dilatih || g.md.length || g.muat || pfRiwHtml);
-    document.getElementById('pf-kata').innerHTML = '<div class="pf-rings">' + ring.join('') + '</div><div id="pf-rinci" class="pf-list pf-rinci" hidden></div>';
+    document.getElementById('pf-kata').innerHTML = '<div class="pf-rings">' + ring.join('') + '<div id="pf-rinci" class="pf-list pf-rinci" hidden></div></div>';
     pfRiwApply();
     document.querySelectorAll('#pf-kata a[data-pf-md]').forEach(function(a){ a.onclick = function(e){ e.preventDefault(); pfRinci(a.getAttribute('data-pf-md'), g); }; });
     /* lencana di judul: total yang sudah dicapai, dengan satuannya (dulu persen tertinggi tanpa keterangan) */
