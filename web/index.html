@@ -2493,9 +2493,10 @@ body.ovl-open{overflow:hidden}
       var kv = b === 'JFT' ? (tal[5] && tal[4] ? { tot: tal[5].tot + tal[4].tot, dk: tal[5].dk + tal[4].dk } : null) : tal[b];
       var sm = pgSim(b === 'JFT' ? 'jft' : (vkKode(b) || '').slice(4));
       /* bobot tiap bagian (persen dari total); bagian tanpa data dilewati, bobot sisanya dinormalisasi */
-      var rin = jml ? [{ k: 'Modul', w: 1, v: n / jml, t: n + ' dari ' + jml + ' bab selesai' }] : [];
+      /* latihan soal per bab adalah bagian dari modul: modul = rata-rata bab yang dibuka dan latihan yang selesai */
+      var dib = Math.min(sl.dibuka, jml);
+      var rin = jml ? [{ k: 'Modul', w: 1, v: (dib / jml + n / jml) / 2, t: dib + ' dari ' + jml + ' bab dibuka, ' + n + ' latihan selesai' }] : [];
       if (kv && kv.tot) rin.push({ k: 'Kosakata', w: 1, v: kv.dk / kv.tot, t: kv.dk + ' dari ' + kv.tot + ' kata hafal' });
-      if (jml) rin.push({ k: 'Latihan soal', w: 1, v: Math.min(sl.dibuka, jml) / jml, t: Math.min(sl.dibuka, jml) + ' dari ' + jml + ' bab dibuka' });
       if (sm) rin.push({ k: 'Simulasi', w: 1, v: sm.n / sm.tot, t: sm.n + ' dari ' + sm.tot + ' paket dikerjakan' });
       var wt = rin.reduce(function(x, c){ return x + c.w; }, 0);
       if (!wt) return;
