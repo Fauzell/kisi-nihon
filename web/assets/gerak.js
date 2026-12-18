@@ -221,9 +221,9 @@
     /* label kolom genkō (.genko-sig dan sejenis): "ditulis" dari atas ke bawah mengikuti gulir,
        sepanjang bagian tempatnya berada (scrub). Gulir balik = tulisan ikut mundur. */
     [].forEach.call(landing.querySelectorAll('.genko-sig'), function(el){
-      var sec = el.closest('section') || el.parentElement;
+      /* rentang penuh: mulai saat label masuk dari bawah layar, selesai saat keluar dari atas layar */
       gsap.fromTo(el, { clipPath: 'inset(0 0 100% 0)' }, { clipPath: 'inset(0 0 0% 0)', ease: 'none',
-        scrollTrigger: { trigger: sec, start: 'top 80%', end: 'bottom 40%', scrub: true } });
+        scrollTrigger: { trigger: el, start: 'top bottom', end: 'bottom top', scrub: 0.3 } });
     });
   }
 
