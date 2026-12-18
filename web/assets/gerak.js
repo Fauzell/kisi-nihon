@@ -154,6 +154,46 @@
       .from('#hv-card .target', { scaleX: 0, transformOrigin: 'left', duration: 0.3, clearProps: 'transform' }, 0.7);
   }
 
+  /* ---------- interaksi kursor (hanya mouse/trackpad): kartu hero miring mengikuti kursor,
+     tombol utama sedikit tertarik ke kursor. Tidak ada gerak scroll. ---------- */
+  if (heroVisible && window.matchMedia('(pointer: fine)').matches){
+    /* Browser mengirim pointermove "palsu" saat halaman digulir (kursor diam, konten lewat di bawahnya).
+       Efek hanya jalan jika koordinat kursor benar-benar berubah, dan semua efek dikembalikan saat scroll. */
+    var lastX = -1, lastY = -1, resets = [];
+    function realMove(e){
+      var changed = e.clientX !== lastX || e.clientY !== lastY;
+      lastX = e.clientX; lastY = e.clientY;
+      return changed;
+    }
+    var hc = document.getElementById('hv-card');
+    if (hc){
+      gsap.set(hc, { transformPerspective: 900 });
+      var tiltY = gsap.quickTo(hc, 'rotationY', { duration: 0.5, ease: 'power3.out' });
+      var tiltX = gsap.quickTo(hc, 'rotationX', { duration: 0.5, ease: 'power3.out' });
+      hc.addEventListener('pointermove', function(e){
+        if (!realMove(e)) return;
+        var r = hc.getBoundingClientRect();
+        tiltY(((e.clientX - r.left) / r.width - 0.5) * 8);
+        tiltX(-((e.clientY - r.top) / r.height - 0.5) * 8);
+      });
+      hc.addEventListener('pointerleave', function(){ tiltY(0); tiltX(0); });
+      resets.push(function(){ tiltY(0); tiltX(0); });
+    }
+    document.querySelectorAll('.hero .ctas a, .hero .ctas button').forEach(function(b){
+      var mx = gsap.quickTo(b, 'x', { duration: 0.4, ease: 'power3.out' });
+      var my = gsap.quickTo(b, 'y', { duration: 0.4, ease: 'power3.out' });
+      b.addEventListener('pointermove', function(e){
+        if (!realMove(e)) return;
+        var r = b.getBoundingClientRect();
+        mx((e.clientX - r.left - r.width / 2) * 0.18);
+        my((e.clientY - r.top - r.height / 2) * 0.18);
+      });
+      b.addEventListener('pointerleave', function(){ mx(0); my(0); });
+      resets.push(function(){ mx(0); my(0); });
+    });
+    window.addEventListener('scroll', function(){ resets.forEach(function(f){ f(); }); }, { passive: true });
+  }
+
   if (!window.ScrollTrigger) return;
 
   /* 4 bagian ujian dan daftar bidang SSW sengaja tanpa gerak scroll (unslop 13 Des 2026):
