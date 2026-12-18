@@ -735,6 +735,18 @@ details.md-pola[open]>summary{margin-bottom:var(--s-2)}
 .pf-sub{margin:var(--s-4) 0 0;font-size:var(--t-sm);font-weight:700}
 .pf-note{margin:0;font-size:var(--t-xs);color:var(--muted)}
 .pf-list{padding:0;overflow:hidden}
+.pf-rings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s-4) var(--s-2);padding:var(--s-4)}
+@media (max-width:520px){.pf-rings{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pf-ring{display:flex;flex-direction:column;align-items:center;gap:var(--s-2);min-width:0;color:var(--ink);text-decoration:none;text-align:center}
+.pf-ring-g{position:relative;display:block;width:72px;height:72px}
+.pf-ring-g svg{display:block;width:100%;height:100%;transform:rotate(-90deg)}
+.pf-ring-g circle{fill:none;stroke-width:6}
+.pf-ring-g .t{stroke:var(--line)}
+.pf-ring-g .v{stroke:var(--good);stroke-linecap:round;stroke-dasharray:100;transition:stroke-dashoffset .3s ease-out}
+.pf-ring-g b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:var(--t-sm);font-weight:600;font-variant-numeric:tabular-nums}
+.pf-ring-n{font-size:var(--t-xs);line-height:1.3;color:var(--muted);overflow-wrap:anywhere}
+.pf-ring:hover .pf-ring-n,.pf-ring:focus-visible .pf-ring-n{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.pf-ring-g .v{transition:none}}
 .pf-row{display:flex;align-items:center;gap:var(--s-3);width:100%;min-height:52px;padding:var(--s-2) var(--s-4);border:0;border-top:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer;text-decoration:none}
 .pf-ro{cursor:default}   /* baris yang hanya dibaca (data dari Google / lembar hasil) */
 .pf-list>.pf-row:first-child{border-top:0}
@@ -2375,6 +2387,26 @@ body.ovl-open{overflow:hidden}
     if (g.bab) a.push(T(g.bab + ' bab selesai'));
     return a.join(' · ');
   }
+  /* urutan: Kosakata N4, N5, JFT A2, lalu bidang SSW dari yang paling dikuasai */
+  function pgPct(a, b){ return b ? Math.min(100, Math.round(a / b * 100)) : 0; }
+  /* cincin progres: persen di tengah, nama di bawah; ketuk untuk lanjut belajar */
+  function pgCincin(href, attr, nama, p){
+    var tg = href ? 'a' : 'span';
+    return '<' + tg + (href ? ' href="' + href + '"' : '') + ' class="pf-ring"' + attr + ' aria-label="' + esc(nama) + ', ' + p + '%"><span class="pf-ring-g"><svg viewBox="0 0 72 72" aria-hidden="true"><circle class="t" cx="36" cy="36" r="30" pathLength="100"/><circle class="v" cx="36" cy="36" r="30" pathLength="100" style="stroke-dashoffset:' + (100 - p) + '"/></svg><b data-no-i18n>' + p + '%</b></span><span class="pf-ring-n" data-no-i18n>' + esc(nama) + '</span></' + tg + '>';
+  }
+  function pgCincinList(g, T, statis){
+    var cincin = statis ? function(h, a, n, p){ return pgCincin(null, '', n, p); } : pgCincin, pct = pgPct;
+    var ring = [];
+    [[4, 'N4'], [5, 'N5']].forEach(function(x){
+      ring.push(cincin('#l', '', T('Kosakata') + ' ' + x[1], pct(g.dk[x[0]], g.tot[x[0]])));
+    });
+    var md = g.md.map(function(x){ return { b: x.b, n: x.n, jml: x.jml, p: pct(x.n, x.jml) }; }).sort(function(a, b){ return (a.b === 'JFT' ? -1 : 0) - (b.b === 'JFT' ? -1 : 0) || b.p - a.p; });
+    md.forEach(function(x){
+      var nama = x.b === 'JFT' ? MD_JUDUL[x.b][0] : x.b;
+      ring.push(cincin('#mg', ' data-pf-md="' + esc(x.b) + '"', nama, x.p));
+    });
+    return ring;
+  }
   function pfProgres(){
     var sec = document.getElementById('pf-kata-sec'), T = function(x){ return window.KN ? KN.t(x) : x; }, g = pgHitung();
     var chev = '<svg class="pf-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
@@ -2382,15 +2414,10 @@ body.ovl-open{overflow:hidden}
     function baris(href, attr, nama, isi, p){
       return '<a href="' + href + '" class="pf-row"' + attr + '><span class="pf-k"><span data-no-i18n>' + nama + '</span><span class="pf-bar" aria-hidden="true"><i style="width:' + p + '%"></i></span><small class="pf-isi" data-no-i18n>' + isi + '</small></span>' + chev + '</a>';
     }
-    var rows = ['<p class="pf-note pf-arti">' + esc(T('Hafal = kata yang sudah kamu jawab benar 3 kali.')) + '</p>'];
-    [[5, 'N5'], [4, 'N4']].forEach(function(x){
-      rows.push(baris('#l', '', esc(T('Kosakata') + ' ' + x[1]), esc(T(g.dk[x[0]] + ' dari ' + g.tot[x[0]] + ' kata hafal')), pct(g.dk[x[0]], g.tot[x[0]])));
-    });
-    g.md.forEach(function(x){
-      rows.push(baris('#mg', ' data-pf-md="' + esc(x.b) + '"', esc(T('Modul') + ' ' + MD_JUDUL[x.b][0]), esc(T(x.n + ' dari ' + x.jml + ' bab selesai')), pct(x.n, x.jml)));
-    });
+    var note = '<p class="pf-note pf-arti">' + esc(T('Hafal = kata yang sudah kamu jawab benar 3 kali.')) + '</p>';
+    var ring = pgCincinList(g, T);
     sec.hidden = !(g.dilatih || g.md.length || pfRiwHtml);
-    document.getElementById('pf-kata').innerHTML = rows.join('');
+    document.getElementById('pf-kata').innerHTML = note + '<div class="pf-rings">' + ring.join('') + '</div>';
     pfRiwApply();
     /* lencana di judul: total yang sudah dicapai, dengan satuannya (dulu persen tertinggi tanpa keterangan) */
     var top = document.getElementById('pf-kata-top'), r = pgRingkas(g, T).split(' · ')[0];   /* satu bagian saja supaya muat di HP */
