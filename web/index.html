@@ -2539,10 +2539,11 @@ body.ovl-open{overflow:hidden}
     if (!box || !x) return;
     var nama = pgNamaBidang(x.b);
     var baris = x.rin.map(function(c){
-      return '<div class="pf-row pf-ro"><span class="pf-k">' + esc(c.k) + '<small data-no-i18n>' + esc(c.t) + ' · bobot ' + c.w + '%</small></span><span class="pf-v" data-no-i18n>' + Math.round(c.v * 100) + '%</span></div>';
+      return '<div class="pf-row pf-ro"><span class="pf-k">' + esc(c.k) + '<small data-no-i18n>' + esc(c.t) + ' · menyumbang ' + c.w + '%</small></span><span class="pf-v" data-no-i18n>' + Math.round(c.v * 100) + '%</span></div>';
     }).join('');
-    box.innerHTML = '<div class="pf-row pf-ro"><span class="pf-k"><b data-no-i18n>' + esc(nama) + '</b><small>Progres dihitung dari bagian di bawah</small></span></div>' + baris
-      + '<div class="pf-row pf-ro"><span class="pf-k"><b>Total progres</b><small>Rata-rata berbobot. Bagian tanpa data tidak dihitung.</small></span><span class="pf-v" data-no-i18n><b>' + x.p + '%</b></span></div>';
+    box.innerHTML = '<div class="pf-row pf-ro"><span class="pf-k"><b data-no-i18n>' + esc(nama) + '</b><small>Dihitung dari bagian di bawah</small></span></div>' + baris
+      + '<p class="pf-note" data-no-i18n>Angka ini untuk memantau kemajuanmu sendiri. Ini bukan nilai resmi.</p>'
+      + '<div class="pf-row pf-ro"><span class="pf-k"><b>Total progres</b><small>Dihitung dari bagian di atas. Bagian yang belum ada datanya tidak ikut dihitung.</small></span><span class="pf-v" data-no-i18n><b>' + x.p + '%</b></span></div>';
     box.hidden = false;
     box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }
