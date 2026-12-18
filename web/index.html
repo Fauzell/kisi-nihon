@@ -965,6 +965,9 @@ body.ovl-open{overflow:hidden}
 .pf-cnt{margin-left:auto;padding-left:var(--s-3);font:700 var(--t-sm) var(--f-body);color:var(--muted)}
 .pf-ring{transition:transform .2s ease-out}
 .pf-ring.on{transform:scale(1.12)}
+.pf-rinci-head{display:flex;justify-content:center;padding:var(--s-4) 0 var(--s-2)}
+.pf-rinci-head .pf-ring-g{width:128px;height:128px}
+.pf-rinci-head .pf-ring-g b{font-size:var(--t-lg,18px)}
 /* Riwayat pembayaran: baris transaksi yang dilipat (progressive disclosure) */
 .pf-ro-d>summary{cursor:pointer;list-style:none}
 .pf-ro-d>summary::-webkit-details-marker{display:none}
@@ -2545,7 +2548,7 @@ body.ovl-open{overflow:hidden}
     var baris = x.rin.map(function(c){
       return '<div class="pf-row pf-ro"><span class="pf-k">' + esc(c.k) + '</span><span class="pf-v" data-no-i18n>' + Math.round(c.v * 100) + '%</span></div>';
     }).join('');
-    box.innerHTML = baris + '<div class="pf-row pf-ro"><span class="pf-k"><b>Total</b></span><span class="pf-v" data-no-i18n><b>' + x.p + '%</b></span></div>';
+    box.innerHTML = '<div class="pf-rinci-head">' + pgCincin(null, '', pgNamaBidang(b), x.p) + '</div>' + baris;
     document.querySelectorAll('#pf-kata a[data-pf-md]').forEach(function(r){ r.classList.toggle('on', r.getAttribute('data-pf-md') === b); });
     box.hidden = false;
     box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
