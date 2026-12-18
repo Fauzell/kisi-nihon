@@ -2493,10 +2493,10 @@ body.ovl-open{overflow:hidden}
       var kv = b === 'JFT' ? (tal[5] && tal[4] ? { tot: tal[5].tot + tal[4].tot, dk: tal[5].dk + tal[4].dk } : null) : tal[b];
       var sm = pgSim(b === 'JFT' ? 'jft' : (vkKode(b) || '').slice(4));
       /* bobot tiap bagian (persen dari total); bagian tanpa data dilewati, bobot sisanya dinormalisasi */
-      var rin = jml ? [{ k: 'Modul', w: 10, v: n / jml, t: n + ' dari ' + jml + ' bab selesai' }] : [];
-      if (kv && kv.tot) rin.push({ k: 'Kosakata', w: 30, v: kv.dk / kv.tot, t: kv.dk + ' dari ' + kv.tot + ' kata hafal' });
-      if (jml) rin.push({ k: 'Latihan soal', w: 10, v: Math.min(sl.dibuka, jml) / jml, t: Math.min(sl.dibuka, jml) + ' dari ' + jml + ' bab dibuka' });
-      if (sm) rin.push({ k: 'Simulasi', w: 50, v: sm.n / sm.tot, t: sm.n + ' dari ' + sm.tot + ' paket dikerjakan' });
+      var rin = jml ? [{ k: 'Modul', w: 1, v: n / jml, t: n + ' dari ' + jml + ' bab selesai' }] : [];
+      if (kv && kv.tot) rin.push({ k: 'Kosakata', w: 1, v: kv.dk / kv.tot, t: kv.dk + ' dari ' + kv.tot + ' kata hafal' });
+      if (jml) rin.push({ k: 'Latihan soal', w: 1, v: Math.min(sl.dibuka, jml) / jml, t: Math.min(sl.dibuka, jml) + ' dari ' + jml + ' bab dibuka' });
+      if (sm) rin.push({ k: 'Simulasi', w: 1, v: sm.n / sm.tot, t: sm.n + ' dari ' + sm.tot + ' paket dikerjakan' });
       var wt = rin.reduce(function(x, c){ return x + c.w; }, 0);
       if (!wt) return;
       var p = Math.round(rin.reduce(function(x, c){ return x + c.w * c.v; }, 0) / wt * 100);
@@ -2539,7 +2539,7 @@ body.ovl-open{overflow:hidden}
     if (!box || !x) return;
     var nama = pgNamaBidang(x.b);
     var baris = x.rin.map(function(c){
-      return '<div class="pf-row pf-ro"><span class="pf-k">' + esc(c.k) + '<small data-no-i18n>' + esc(c.t) + ' · menyumbang ' + c.w + '%</small></span><span class="pf-v" data-no-i18n>' + Math.round(c.v * 100) + '%</span></div>';
+      return '<div class="pf-row pf-ro"><span class="pf-k">' + esc(c.k) + '<small data-no-i18n>' + esc(c.t) + ' · menyumbang ' + Math.round(c.w / x.wt * 100) + '%</small></span><span class="pf-v" data-no-i18n>' + Math.round(c.v * 100) + '%</span></div>';
     }).join('');
     box.innerHTML = '<div class="pf-row pf-ro"><span class="pf-k"><b data-no-i18n>' + esc(nama) + '</b><small>Dihitung dari bagian di bawah</small></span></div>' + baris
       + '<p class="pf-note" data-no-i18n>Angka ini untuk memantau kemajuanmu sendiri. Ini bukan nilai resmi.</p>'
