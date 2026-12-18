@@ -221,7 +221,7 @@
     /* label kolom genkō (.genko-sig dan sejenis): bergeser naik-turun mengikuti gerak gulir,
        dari saat masuk dari bawah layar sampai keluar dari atas layar (scrub). */
     [].forEach.call(landing.querySelectorAll('.genko-sig'), function(el){
-      gsap.fromTo(el, { y: 140 }, { y: -140, ease: 'none',
+      gsap.fromTo(el, { y: -140 }, { y: 140, ease: 'none',
         scrollTrigger: { trigger: el, start: 'top bottom', end: 'bottom top', scrub: 0.3 } });
     });
   }
