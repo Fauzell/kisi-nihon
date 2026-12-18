@@ -2564,10 +2564,18 @@ body.ovl-open{overflow:hidden}
     kisiAkun.riwayat().then(function(rows){
       pfSimRows = rows || [];
       if (!rows || !rows.length){ pfRiwHtml = ''; return; }
-      var akhir = rows[0], terbaik = rows.reduce(function(m, r){ return (r.benar / r.total) > (m.benar / m.total) ? r : m; }, rows[0]);
-      var pct = function(r){ return Math.round(r.benar / r.total * 100) + '%'; };
+      var pct = function(r){ return Math.round(r.benar / r.total * 100); };
       var tgl = function(r){ return new Date(r.selesai).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' }); };
-      pfRiwHtml = '<div class="pf-tren" id="pf-riw-det"><div class="pf-tren-h"><span class="pf-k">Simulasi terakhir</span><span class="pf-v" data-no-i18n>' + pct(akhir) + '</span></div><div class="pf-tren-h"><span class="pf-k">Skor tertinggi</span><span class="pf-v" data-no-i18n>' + pct(terbaik) + '</span></div><p class="pf-note">' + esc(rows.length + ' percobaan. Hanya jumlah benar dan persentase. Bukan skor resmi.') + '</p></div>';
+      var akhir = rows[0], p = pct(akhir);
+      var status = p >= 80 ? 'Sudah 80% atau lebih. Coba paket lain.' : 'Belum 80%. Ulangi simulasi untuk menaikkan skor.';
+      var daftar = rows.slice(0, 5).map(function(r){
+        return '<div class="pf-row pf-ro"><span class="pf-k"><span data-no-i18n>' + esc(tgl(r)) + '</span></span><span class="pf-v pf-riw-skor"><span data-no-i18n>' + r.benar + '/' + r.total + ' · ' + pct(r) + '%</span></span></div>';
+      }).join('');
+      pfRiwHtml = '<div class="pf-tren" id="pf-riw-det">'
+        + '<div class="pf-tren-h"><span class="pf-k">Hasil terakhir</span><span class="pf-v pf-riw-skor" data-no-i18n>' + akhir.benar + '/' + akhir.total + ' benar · ' + p + '%</span></div>'
+        + '<p class="pf-note">' + esc(status) + '</p>'
+        + '<details class="pf-det"><summary class="pf-row"><span class="pf-k">Lihat semua riwayat</span><span class="pf-v pf-cnt" data-no-i18n>' + rows.length + '</span></summary><div class="pf-list">' + daftar + '</div></details>'
+        + '<p class="pf-note">Hanya jumlah benar dan persentase. Bukan skor resmi.</p></div>';
       pfRiwApply();
       document.getElementById('pf-kata-sec').hidden = false;
       pfProgres();   /* simulasi yang sudah dikerjakan ikut masuk hitungan cincin */
