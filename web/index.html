@@ -2545,6 +2545,13 @@ body.ovl-open{overflow:hidden}
   function pfRinci(b, g){
     var box = document.getElementById('pf-rinci'), x = g.md.filter(function(m){ return m.b === b; })[0];
     if (!box || !x) return;
+    /* ketuk cincin yang sama lagi = tutup rincian */
+    if (!box.hidden && box.getAttribute('data-md') === b){
+      box.hidden = true; box.removeAttribute('data-md');
+      document.querySelectorAll('#pf-kata a[data-pf-md]').forEach(function(r){ r.classList.remove('on'); });
+      return;
+    }
+    box.setAttribute('data-md', b);
     var baris = x.rin.map(function(c){
       return '<div class="pf-row pf-ro"><span class="pf-k">' + esc(c.k) + '</span><span class="pf-v" data-no-i18n>' + Math.round(c.v * 100) + '%</span></div>';
     }).join('');
