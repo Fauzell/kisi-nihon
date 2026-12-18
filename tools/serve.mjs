@@ -15,7 +15,7 @@ if(DEV){
   fs.watch(path.resolve('web'),{recursive:true},()=>{clearTimeout(t);t=setTimeout(bangun,300)});
 }
 http.createServer((q,r)=>{let u=decodeURIComponent(q.url.split('?')[0]);
-  if(DEV&&u==='/__frame.js'){r.writeHead(200,{'Content-Type':'text/javascript'});return r.end('if(window.top!==window){window.KISI_PROTOTIPE=true}')}
+  if(DEV&&u==='/__frame.js'){r.writeHead(200,{'Content-Type':'text/javascript'});return r.end('window.KISI_PROTOTIPE=true;try{if(!localStorage.getItem("kisi-sesi"))localStorage.setItem("kisi-sesi",String(Date.now()))}catch(e){}')}
   if(DEV&&u==='/__frame'){r.writeHead(200,{'Content-Type':T['.html'],'Cache-Control':'no-cache'});return r.end(fs.readFileSync(path.resolve('tools/dev-frame.html')))}
   if(DEV&&u==='/__dev.js'){r.writeHead(200,{'Content-Type':'text/javascript'});return r.end('new EventSource("/__dev").onmessage=()=>location.reload();'+'if(window.top!==window){window.KISI_PROTOTIPE=true;dispatchEvent(new HashChangeEvent("hashchange"))}')}
   if(DEV&&u==='/__dev'){r.writeHead(200,{'Content-Type':'text/event-stream','Cache-Control':'no-cache',Connection:'keep-alive'});kl.add(r);q.on('close',()=>kl.delete(r));return}
